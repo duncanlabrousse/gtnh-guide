@@ -1,0 +1,306 @@
+---
+title: Gas, benzene and turbines
+description: Producing Benzene and Nitrobenzene, building a Large Gas Turbine at the right flow rate, sizing an EV then IV power plant and hooking it into the ME network.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: turning wood or oil into power, from MV to IV, with the same chain upgraded at each tier.
+- **Recommended tier**: EV. The Large Gas Turbine controller needs an EV Hull and EV circuits.<Ref id="C5455" />
+- **Requirements**: a Distillation Tower, plenty of Stainless Steel, and a [titanium line](/en/montages/ligne-titane/) before moving to Nitrobenzene.<Ref id="Q5402" />
+- **Remember**: the rotor decides everything. A good rotor, a flow rate set to the liter, and a fuel reserve that the ME network fills but doesn't control.
+
+To choose between the fuel lines, see [Which power at which tier](/en/energie/choisir/).
+
+## What each fuel is worth
+
+Values in EU per liter, before generator efficiency.
+
+| Fuel | EU per liter | Burns in | Source |
+|---|---|---|---|
+| Methane | 104 | Gas turbine | <Ref id="C5402" /> |
+| Refinery Gas | 160 | Gas turbine | <Ref id="C5403" /> |
+| Naphtha | 220 | Gas turbine | <Ref id="C5404" /> |
+| Phenol | 288 | Gas turbine | <Ref id="C5405" /> |
+| LPG | 320 | Gas turbine | <Ref id="C5406" /> |
+| Toluene | 328 | Gas turbine | <Ref id="C5407" /> |
+| **Benzene** | **360** | Gas turbine | <Ref id="C5400" /> |
+| **Nitrobenzene** | **1,600** | Gas turbine | <Ref id="C5401" /> |
+| Light Fuel | 305 | Combustion engine | <Ref id="C5412" /> |
+| Bio Diesel | 320 | Combustion engine | <Ref id="C5408" /> |
+| Diesel | 480 | Combustion engine | <Ref id="C5409" /> |
+| Cetane-Boosted Diesel | 1,000 | Combustion engine | <Ref id="C5410" /> |
+| High Octane Gasoline | 2,500 | Combustion engine | <Ref id="C5411" /> |
+| RP-1 Rocket Fuel | 512 | Rocket Engine | <Ref id="C5413" /> |
+| H8N4C2O4 fuel | 4,196 | Rocket Engine | <Ref id="C5414" /> |
+
+Keep Phenol and Toluene for chemistry: the quest book recommends burning Benzene first.<Ref id="Q5410" />
+
+## Producing Benzene
+
+### From wood
+
+1. **Pyrolyse Oven**: circuit 9, 16 logs give 20 Charcoal and 1,500 L of Wood Tar, in 32 s.<Ref id="C5462" /> On circuit 10, with 1,000 L of nitrogen, the same recipe drops to 16 s, at 96 EU/t.<Ref id="C5463" />
+2. **Fluid Extractor**: each Charcoal gives back another 100 L of Wood Tar, in 1.5 s.<Ref id="C5464" />
+3. **Distillation Tower**: 1,000 L of Wood Tar give 400 L of Benzene, 250 L of Creosote, 100 L of Phenol, 100 L of Toluene and 150 L of Dimethylbenzene.<Ref id="C5465" />
+
+*Math: 1,500 + 20 × 100 = 3,500 L of Wood Tar, that is 1,400 L of Benzene for 16 logs.*
+
+Without step 2, you lose more than half the tar.
+
+The speed of the Pyrolyse Oven depends on its coils: duration × 2 ÷ (1 + coil tier).<Ref id="C5466 C5467" />
+
+| Coils | Coil tier | Duration with nitrogen | Logs per second |
+|---|---|---|---|
+| Cupronickel | 0 | 32 s | 0.5 |
+| Kanthal | 1 | 16 s | 1 |
+| Nichrome | 2 | 10.7 s | 1.5 |
+| TPV | 3 | 8 s | 2 |
+
+*Coil tiers: <Ref id="C5468" />. Durations calculated without overclock.*
+
+### From oil
+
+100 L of Oil give 30 L of Sulfuric Heavy Fuel, 100 L of Sulfuric Light Fuel, 40 L of Sulfuric Naphtha and 120 L of Sulfuric Gas.<Ref id="C5470" /> Once desulfurized, 100 L of Heavy Fuel give 40 L of Benzene in a Distillery.<Ref id="C5469" />
+
+So oil gives little Benzene. Its real place is Diesel: 20,000 L of Light Fuel and 4,000 L of Heavy Fuel make 24,000 L of Diesel.<Ref id="C5471" /> If you already have a deposit, burn the Naphtha and Refinery Gas in turbines, and the Diesel in engines. <Conseil />
+
+### Nitrobenzene
+
+It does exist in 2.9.3, and it's the EV upgrade. Same volume, 4.4 times more energy.
+
+*Math: 1,600 ÷ 360 = 4.44.*
+
+| Machine | Inputs | Output | Duration and tier |
+|---|---|---|---|
+| ExxonMobil Chemical Plant, circuit 12 | 5,000 L Benzene, 1,000 L Sulfuric Acid, 5,000 L Nitric Acid, 10,000 L distilled water | 5,000 L | 30 s, HV<Ref id="C5472" /> |
+| Large Chemical Reactor, circuit 1 | The same, but 3,000 L of Sulfuric Acid | 5,000 L, and the acid comes back diluted | 6 s, IV<Ref id="C5478" /> |
+
+In EV, it's the Chemical Plant. Four things to know before placing it:
+
+- **The casings are tier 4**<Ref id="C5473" />: Stable Titanium Machine Casings.<Ref id="C5501 C5502" /> You need 70 to 91 of them, hence the stacks of titanium.<Ref id="C5503 Q5402" />
+- **Its Machine Casings follow the Energy Hatch.** Their tier must be at least that of its hatches, or the structure is rejected.<Ref id="C5511" />
+- **It processes 2 recipes in parallel per Pipe Casing tier.**<Ref id="C5475 C5476" />
+- **Its coils follow the same rule as the Pyrolyse Oven**: Kanthal gives the displayed duration.<Ref id="C5477" />
+
+*Math: 5,000 L ÷ 30 s = 167 L/s per parallel recipe, with Kanthal.*
+
+## Single block turbines
+
+| Tier | Name | Efficiency | Benzene consumed at full power |
+|---|---|---|---|
+| LV | Basic Gas Turbine | 95%<Ref id="C5415" /> | 1.9 L/s |
+| MV | Advanced Gas Turbine | 90%<Ref id="C5416" /> | 7.9 L/s |
+| HV | Turbo Gas Turbine | 85%<Ref id="C5417" /> | 33.5 L/s |
+| EV | Turbo Gas Turbine II | 60%<Ref id="C5418" /> | 190 L/s |
+| IV | Turbo Gas Turbine III | 50%<Ref id="C5419" /> | 910 L/s |
+
+*Math, in EV: 2,048 ÷ (360 × 0.60) = 9.5 L/t, that is 190 L/s.*
+
+- Each one outputs one packet at its tier's voltage<Ref id="C5420" />, through its front face.<Ref id="C5423" />
+- It only burns if its internal buffer has room: when stopped, it wastes nothing.<Ref id="C5422" />
+- It holds 16,000 L of fuel.<Ref id="C5421" />
+
+Stop at HV. In EV, a single block turbine consumes almost twice as much Benzene as a modest Large Gas Turbine, for similar power: 190 L/s against 100.
+
+## The Large Gas Turbine
+
+### Its shape
+
+<Schema id="lgt-forme" legende="The same multiblock, assembled then pulled apart. Tin Item Pipe Casings fill the central axis and the corners of slices 4 and 5. The position of the hatches on slices 4 and 5 is free." />
+
+| Block | Amount | Source |
+|---|---|---|
+| Stainless Steel Turbine Casing | 8 to 13 | <Ref id="C5427 C5429" /> |
+| Stainless Steel Frame Box | 14 | <Ref id="C5426" /> |
+| Tin Item Pipe Casing | 12 | <Ref id="C5428 C5430" /> |
+| Dynamo Hatch | 1, at the center of the back face | <Ref id="C5431" /> |
+| Input Hatch, Maintenance Hatch, Muffler Hatch | 1 of each | <Ref id="C5424" /> |
+| Rotor | 1, in the controller | <Ref id="C5499" /> |
+
+It all fits in 3 × 3 × 6<Ref id="C5425" />, with 3 × 3 air blocks in front of the controller.<Ref id="C5432" /> A Stainless Steel Turbine Casing is made with a Turbine Casing and 6 Stainless Steel plates.<Ref id="C5456" />
+
+An ordinary EV Dynamo Hatch outputs 1 A, that is 2,048 EU/t. Aim for the **4 A** version: 8,192 EU/t. It's made in an HV Assembler from the EV Dynamo Hatch.<Ref id="C5458" /> An ordinary multiblock accepts no more than 4 A.<Ref id="C5457" />
+
+The EV Dynamo Hatch takes 4 Tungstensteel ingots.<Ref id="C4054 C4062 C4060 C4061" /> **No tungsten yet?** Build a 4 A HV Dynamo Hatch: it does without and lets 2,048 EU/t out.<Ref id="C4063" /> You'll replace it later.
+
+### The rotor
+
+Three formulas are enough:
+
+- **Efficiency** = 0.5 + (0.5 + size damage + material quality) × 0.1.<Ref id="C5440" /> Damage is 2.5 for Normal, 5 for Large, 7.5 for Huge.<Ref id="C5443 C5444 C5445" />
+- **Optimal flow** (in EU/t of fuel) = 50 × material speed × 2, 3 or 4 depending on size.<Ref id="C5441 C5443 C5444 C5445" /> A few rare materials also have a gas multiplier; the ones in the table don't.<Ref id="C5512" />
+- **Optimal flow rate** (in L/t) = optimal flow ÷ fuel value, **rounded down to the liter**.<Ref id="C5434" />
+
+Rounding changes the ranking. With Nitrobenzene, a rotor with 2,700 EU/t of flow only consumes 1 L/t: it loses 40% of its power.
+
+| Rotor | Efficiency | With Benzene | With Nitrobenzene |
+|---|---|---|---|
+| Vibrant Alloy, Normal<Ref id="C5446" /> | 120% | 5 L/t → 2,160 EU/t | 1 L/t → 1,920 EU/t |
+| Vibrant Alloy, Large | 145% | 7 L/t → 3,654 EU/t | 1 L/t → 2,320 EU/t |
+| Shadow Metal, Normal<Ref id="C5447" /> | 120% | 8 L/t → 3,456 EU/t | 2 L/t → 3,840 EU/t |
+| Manyullyn, Large<Ref id="C5448" /> | 155% | 10 L/t → 5,580 EU/t | 2 L/t → 4,960 EU/t |
+| Shadow Metal, Large | 145% | 13 L/t → 6,786 EU/t | 3 L/t → 6,960 EU/t |
+| Oriharukon, Large<Ref id="C5449" /> | 155% | 13 L/t → 7,254 EU/t | 3 L/t → 7,440 EU/t |
+| HSS-S, Large<Ref id="C5450" /> | 185% | 13 L/t → 8,658 EU/t | 3 L/t → 8,880 EU/t |
+
+*Math, Shadow Metal Large: 50 × 32 × 3 = 4,800; 4,800 ÷ 1,600 = 3 L/t; 3 × 1,600 × 1.45 = 6,960 EU/t.*
+
+Crafting, in the Assembler:
+
+| Size | Blades | Rod | Source |
+|---|---|---|---|
+| Normal | 8 | Long Titanium Rod | <Ref id="C5451" /> |
+| Large | 12 | Long Tungstensteel Rod | <Ref id="C5452" /> |
+| Huge | 16 | Long Americium Rod | <Ref id="C5453" /> |
+
+So a Large rotor needs Tungstensteel, which cooks at 4,000 K in EV: you need TPV coils first.<Ref id="C5510" /> Before that, stay on Normal size. The line is in [Tungsten](/en/lignes/tungstene/).
+
+- **First rotor in EV**: Vibrant Alloy. It goes through the Electric Blast Furnace at MV, at 3,600 K, or 3,000 K with hydrogen.<Ref id="C5454" /> In Normal size, it only needs titanium.
+- **Nitrobenzene rotor**: the quest book names Manyullyn and Shadow Metal.<Ref id="Q5403" /> The table gives Shadow Metal the edge. It's made in the Thaumcraft Crucible, then goes to the Vacuum Freezer; the research is in the Maleficia section of the Thaumonomicon.<Ref id="Q5412" />
+- **Wear**: the rotor wears with power, then breaks.<Ref id="C5461 C5474" /> A Shadow Metal Large at 6,960 EU/t lasts about 340 hours of running. Keep a spare rotor. <Conseil />
+
+*Math: durability 8,192 × 3 × 100 = 2,457,600; wear 6,960^0.6 ≈ 202, one time in two every 50 s; 2,457,600 ÷ 101 × 50 s ≈ 338 h.*
+
+### The flow rate
+
+| Supplied flow rate | Effect |
+|---|---|
+| Below optimal | Efficiency drops proportionally: at half flow rate, a quarter of the power<Ref id="C5437" /> |
+| At optimal | Maximum efficiency |
+| Above | More power, less efficiency<Ref id="C5435 C5436" /> |
+
+The upper limit depends on rotor quality: 150%, 300% or 450% of the optimal flow rate, for 112%, 180% or 252% of the power.<Ref id="C5442 Q5401" /> Vibrant Alloy, Manyullyn, Shadow Metal and Oriharukon are on the 300% step, HSS-S on the 450% step.
+
+A turbine without a regulator drinks all it can, and the power is cut at the Dynamo Hatch limit.<Ref id="C5435 C5438" /> A Shadow Metal Large on a 4 A EV hatch would burn 9 L/t for 8,192 EU/t, instead of 3 L/t for 6,960.
+
+So put a **Fluid Regulator** on the supply. The LV version passes 32 L per tick, which is enough for every rotor in the table.<Ref id="C5460" /> Set it through its interface, or with a screwdriver.<Ref id="Q5400" /> Placed on the pipe, it works in Export; placed on the Input Hatch, in Import.<Ref id="C5508" />
+
+## Building a power plant
+
+<Schema id="centrale-gaz" legende="The tank feeds the pipe through its front face; each Fluid Regulator sits at a turbine's input. On the left, in green, the fuel subnet. The main network, in blue, only has one bus to read the stock." />
+
+1. **Build the first turbine** and its 4 A EV Dynamo Hatch, or 4 A HV while waiting for Tungstensteel. Do the maintenance: as long as its six points are faulty, the turbine won't start.<Ref id="C5496" />
+2. **Place the rotor** in the controller.
+3. **Place the Super Tank**, lock it to the fuel, enable auto output. It pushes into the block in front of the front face.<Ref id="C2110 C2117" />
+4. **Set the Fluid Regulator** to your rotor's optimal flow rate, in liters per tick.
+5. **Connect the Dynamo Hatch** to the central battery. Cables and buffers: [Power supply](/en/montages/alimentation/).
+6. **Wait for the ramp up.** Power climbs in steps of 1% of the gap, 10 EU/t at least<Ref id="C5459" />, and the internal efficiency takes 1,000 ticks, that is 50 s, to reach 100%.<Ref id="C5505" />
+
+*You should see*: after about a minute, the controller's EU/t matches the table.
+
+### Sizing for EV
+
+| Step | Turbines | Power | Fuel | Wood |
+|---|---|---|---|---|
+| Start | 1 Vibrant Alloy Normal, Benzene | 2,160 EU/t | 100 L/s | 1.1 logs/s |
+| Comfort on Benzene | 2 Shadow Metal Normal, Benzene | 6,912 EU/t | 320 L/s | 3.7 logs/s |
+| Without Tungstensteel | 2 Shadow Metal Normal, Nitrobenzene | 7,680 EU/t | 80 L/s | 0.9 logs/s |
+| **Target** | 1 Shadow Metal Large, Nitrobenzene | 6,960 EU/t | 60 L/s | 0.7 logs/s |
+
+*Math, logs: liters of Benzene ÷ 1,400 × 16. For the target: 60 ÷ 1,400 × 16 = 0.69.*
+
+The target holds with a single Pyrolyse Oven with Kanthal, nitrogen, two Fluid Extractors, one Distillation Tower and one Chemical Plant. The target needs five times less wood than comfort on Benzene, for the same power.
+
+### Sizing for IV
+
+Aim for 4 A IV, that is 32,768 EU/t. You need five Shadow Metal Large on Nitrobenzene:
+
+| Item | Need | Machines |
+|---|---|---|
+| Turbines | 5 × 6,960 = 34,800 EU/t | 5 |
+| Nitrobenzene | 5 × 60 = 300 L/s | 1 Chemical Plant, 2 recipes in parallel (333 L/s) |
+| Nitric Acid | 300 L/s | Its own line |
+| Sulfuric Acid | 60 L/s | Its own line |
+| Distilled water | 600 L/s | A separate reserve |
+| Wood Tar | 750 L/s | 2 Distillation Towers |
+| Logs | 3.4 per second | 4 Kanthal Pyrolyse Ovens, or 2 with TPV |
+| Charcoal to melt down | 4.3 per second | 7 LV Fluid Extractors, or 2 at HV<Ref id="C5464" /> |
+
+*Math, Distillation Tower: 1,000 L in 40 ticks, that is 500 L/s per tower at HV.*<Ref id="C5465" /> *Charcoal: 3.43 ÷ 16 × 20 = 4.3 per second; × 1.5 s = 6.4 LV machines.*
+
+With HSS-S Large rotors, four turbines are enough: 4 × 8,880 = 35,520 EU/t. They then need a 4 A IV Dynamo Hatch: 8,880 exceeds the 8,192 EU/t of both a 4 A EV hatch and a 1 A IV hatch.
+
+In LuV, the XL Turbo Gas Turbine takes over, but it **refuses Benzene**: the Nitrobenzene line will serve it.<Ref id="C5489 Q5411" />
+
+## Hooking it into the ME network
+
+The rule: the ME network **fills** the reserve, the pipe **feeds** the turbines. If a turbine depended on an Export Bus, a network failure would cut the power, and therefore the network. <Conseil />
+
+1. **Create a subnet for the fuel line.** The Chemical Plant output goes through an Output Hatch (ME) of this subnet.
+2. **Place an ME Fluid Storage Bus** of the subnet against the Super Tank, away from its front face.<Ref id="C2119 C2111" /> It's the subnet's only storage: all the fuel goes there.
+3. **Place an ME Dual Interface** on the subnet, with nothing configured in it. An ME Fluid Storage Bus of the main network against it shows the stock in your terminals.<Ref id="C2124" />
+4. **Power the subnet** with a Quartz Fiber.<Ref id="Q24" />
+5. **Set the main network's bus to "Extract Only"**<Ref id="C5507" /> and filter it to your fuel: the main network sees the stock and can take from it, but stores nothing there. <Conseil />
+6. **Stop production when the tank is full**: a Fluid Detector Cover on the tank, a Machine Controller Cover on the Chemical Plant.<Ref id="C2131 C2133 C2134" />
+
+Under eight channels, this subnet needs no controller.<Ref id="C07" /> The principles are in [Subnets](/en/ae2/sous-reseaux/), the tank wall in [Fluid reserves](/en/montages/reserves-de-liquides/).
+
+**How big a reserve?** An IV Super Tank holds 32,000,000 L.<Ref id="C2101" />
+
+| Power plant | Consumption | Runtime of an IV Super Tank |
+|---|---|---|
+| EV on Benzene, 6,912 EU/t | 320 L/s | about 28 hours |
+| EV on Nitrobenzene, 6,960 EU/t | 60 L/s | about 6 days |
+| IV on Nitrobenzene, 34,800 EU/t | 300 L/s | about 30 hours |
+
+*Math: 32,000,000 ÷ 60 = 533,333 s, that is 148 hours.*
+
+## The other options in EV and IV
+
+| Generator | Power | Fuel | What to know |
+|---|---|---|---|
+| Large Combustion Engine | 2,048 EU/t, or 6,144 with oxygen<Ref id="C5480 C5479" /> | Diesel, Cetane-Boosted Diesel, High Octane Gasoline | 40 L/s of oxygen<Ref id="C5482" />, an IV circuit for the controller<Ref id="C5497" /> |
+| Extreme Combustion Engine | 10,900 EU/t, or 32,700 with liquid oxygen<Ref id="C5485 C5506" /> | At least 1,500 EU per liter<Ref id="C5484" /> | A LuV circuit for the controller<Ref id="C5498" /> |
+| Solid-Oxide Fuel Cell Mk I | 2,048 EU/t<Ref id="C5486" />, plus 20,000 L/s of steam<Ref id="C5488" /> | Gas | 100 L/s of oxygen, no pollution<Ref id="C5487 Q5404" /> |
+| Rocket Engine | 1 A of its tier | Rocket fuels | Several Chemical Plants for the fuel<Ref id="Q5408" /> |
+
+- **Cetane-Boosted Diesel**: with oxygen, a Large Combustion Engine burns 4 L/t of it for 6,144 EU/t.<Ref id="C5494" /> It takes 100 s to reach full power.<Ref id="C5504 C5481" /> Plan a 4 A EV Dynamo Hatch.<Ref id="Q5405" />
+- **High Octane Gasoline**: rejected without oxygen.<Ref id="C5483" /> Its final mix is done in EV<Ref id="C5495" />, and its chain doesn't reuse Cetane-Boosted Diesel.<Ref id="Q5406" />
+- **Bio Diesel**: without oil, from Seed Oil or Fish Oil. It's only worth it upgraded: 1 L gives 0.9 L of Cetane-Boosted Diesel.<Ref id="Q5407" />
+- **Methane**: distilling Fermented Biomass gives back 60% of the volume as it.<Ref id="Q5409" /> A good top up, not very dense.
+
+**Pollution**, per second: 300 for a Large Gas Turbine<Ref id="C5491" />, 480 for a Large Combustion Engine<Ref id="C5492" />, 3,840 for an Extreme Combustion Engine.<Ref id="C5493" /> A single block turbine starts from 40, a bit less at each tier.<Ref id="C5490" />
+
+## Recommended
+
+<Recommande>
+- **A Large Gas Turbine as soon as you enter EV**, with a Vibrant Alloy Normal rotor, on your current Benzene. <Conseil />
+- **Titanium, then the Shadow Metal Normal rotor, then the Chemical Plant.** On Nitrobenzene, a Vibrant Alloy Normal rotor gives less than on Benzene: change it first. Doing titanium first avoids getting stuck on the casings.<Ref id="Q5402" />
+- **A Fluid Extractor behind every Pyrolyse Oven.** Charcoal carries 57% of the tar.<Ref id="C5464" />
+- **A 4 A Dynamo Hatch on every turbine.** A 1 A hatch cuts everything above 2,048 EU/t.<Ref id="C5438" />
+- **A single fuel per turbine.** It only burns the first one found.<Ref id="C5439" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Lining up Turbo Gas Turbines II and III.** 60% and 50% efficiency.<Ref id="C5418 C5419" />
+- **Putting Nitrobenzene on a small rotor.** Rounding to the liter eats the power.<Ref id="C5434" /> If the rotor produces less than 1,600 EU/t, it still burns 1 L per tick.<Ref id="C5433" /> Worse: if it goes over 1,600 EU/t while its flow is under 1,600, the flow rate rounds to zero and the turbine produces nothing.<Ref id="C5433 C5434" />
+- **Hooking up the turbine without a Fluid Regulator.** It triples its consumption for less than twice the power.<Ref id="Q5401" />
+- **Feeding the turbines through the ME network.** A power failure becomes impossible to restart from. <Conseil />
+- **Burning all the Benzene, Toluene and Phenol.** Keep a stock for chemistry.<Ref id="Q5410" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The turbine stops suddenly.** Rotor broken or missing, or six maintenance points faulty.<Ref id="C5499 C5496" />
+- **It produces far less than expected.** The flow rate doesn't reach optimal: the loss counts twice, in fuel and in efficiency.<Ref id="C5437" />
+- **Power stays stuck at 2,048 or 8,192.** That's the Dynamo Hatch limit.<Ref id="C5438" />
+- **The structure doesn't form.** Check the 3 × 3 air blocks in front of the controller and the Muffler Hatch.<Ref id="C5432" />
+- **The Chemical Plant ignores the Nitrobenzene recipe.** Its casings are too low a tier.<Ref id="C5473" />
+
+:::note[Explosion from excess flow]
+The quest book warns that a turbine explodes if the flow rate is too high. In the 2.9.3 code of the Large Gas Turbine, power is only capped and the fuel wasted.<Ref id="C5438" />
+:::
+
+## Sources
+
+<Sources />

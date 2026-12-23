@@ -1,0 +1,281 @@
+---
+title: Nuclear, fusion and beyond
+description: IC2 reactors, LFTR, heat exchangers, Large Naquadah Reactor and Fusion Reactor in 2.9.3. Real tier, output, effort and verdict for each, with a Thorium loop managed by AE2.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: producing EU with radioactive fuel, then with plasma. Nuclear also gives Lutetium, which you won't regret having stocked.<Ref id="Q5605" />
+- **Recommended tier**: first IC2 (IndustrialCraft 2) reactor in EV,<Ref id="Q5600" /> LFTR in late IV,<Ref id="Q5622" /> fusion in LuV.<Ref id="C5686" />
+- **Requirements in EV**: Titanium as dense plates and a Platinum cable.<Ref id="C5601 C5603" /> See [Titanium line](/en/montages/ligne-titane/) and [Platinum](/en/lignes/platine/).
+- **Remember**: in EV, a Thorium reactor is worth it for its Lutetium. For power, go with gas.<Conseil />
+
+The comparison of all sources by tier is in [Choosing your power](/en/energie/choisir/). Gas and its turbines are in [Gas and turbines](/en/energie/gaz-et-turbines/).
+
+| Source | Real tier | Output | Effort | Verdict in EV <Conseil /> |
+|---|---|---|---|---|
+| IC2 reactor, Thorium | EV<Ref id="Q5600" /> | 1,920 EU/t<Ref id="Q5601" /> | Medium | Just one, for the Lutetium |
+| IC2 reactor, Uranium | EV to IV | 4,200 EU/t<Ref id="Q5602" /> | Medium, Uranium is rare in EV<Ref id="Q5615" /> | Wait for IV |
+| Fluid nuke + exchanger | IV<Ref id="Q5635" /> | about 34,500 to 35,900 EU/t, turbines at 170% | High | Later, if Uranium is plentiful |
+| Vacuum nuke | EV to IV | up to 43,600 EU/t<Ref id="Q5620" /> | High and dangerous<Ref id="Q5619" /> | No |
+| LFTR, Fuel 1 | Late IV<Ref id="Q5622" /> | 32,768 EU/t<Ref id="C5636 C5642" /> | Very high | Prepare it in IV |
+| MK I fusion | LuV<Ref id="C5686" /> | 640,000 EU/t before turbines<Ref id="Q5612" /> | Very high | LuV goal |
+| Large Naquadah Reactor | UV<Ref id="C5660 C5661" /> | depends on the fuel | Very high | Forget it for now |
+
+## The IC2 reactor
+
+### What it costs
+
+The Nuclear Reactor is a single block. You stick up to 6 Reactor Chambers to it to enlarge its grid.<Ref id="Q5601" /> Both are made in the Assembler.
+
+| Block | Main ingredients | Source |
+|---|---|---|
+| Reactor Chamber | 4 dense Lead plates, 2 dense Titanium plates | <Ref id="C5600 C5601" /> |
+| Nuclear Reactor | 3 Reactor Chambers, 2 dense Lead plates, 2 Titanium ones, an 8x Platinum cable, an EV circuit | <Ref id="C5602 C5603 C5604" /> |
+
+So a reactor with 6 chambers consumes 9 of them.
+*Math: 9 chambers × 2 + 2 = 20 dense Titanium plates; 9 × 4 + 2 = 38 of Lead.*
+
+### Thorium or Uranium
+
+| | Thorium | Uranium | Source |
+|---|---|---|---|
+| Quad rods per reactor | 10 | 7 | <Ref id="Q5601 Q5602" /> |
+| Output | 1,920 EU/t | 4,200 EU/t | <Ref id="Q5601 Q5602" /> |
+| Rod lifetime | 50,000 s | 20,000 s | <Ref id="Q5636" /> |
+| EV amps | 0.94 | 2.05 | <Ref id="C2200" /> |
+
+*Math: 1,920 ÷ 2,048 = 0.94 A; 4,200 ÷ 2,048 = 2.05 A. 50,000 s is 13 h 53.*
+
+### Why run Thorium anyway
+
+- A depleted quad gives back 2 Lutetium Dust, 4 Thorium Dust and 6 Iron Dust in the Thermal Centrifuge.<Ref id="C5612" />
+- Americium is made in fusion, from equal amounts of Lutetium and Chrome. You need an MK II.<Ref id="C5683 Q5623" />
+- The first goal is 141 Americium ingots.<Ref id="Q5623" />
+
+*Math: 10 quads × 2 = 20 Lutetium per 13 h 53 cycle. For 141, you need 8 cycles, that is 111 h of loaded reactor.* Start it in EV: the stock fills while you work your way up to MK II fusion.<Conseil />
+
+The same reactor works for Sunnarium: a Glowstone rod placed next to the fuel gets irradiated.<Ref id="Q5608" />
+
+### Safety
+
+The pack sets the maximum explosion power to 100.<Ref id="C5608" /> Place the reactor 20 chunks from the base or surround it with blast resistant blocks, corners included.<Ref id="Q5603" /> Run the cables out at a right angle.<Ref id="Q5604" />
+
+:::caution[Draw it before placing it]
+Test every layout in an IC2 Reactor Planner. Only keep a layout that stays at 0 heat. A single misplaced part changes the whole balance.
+:::
+
+According to the wiki, the "Thorium v3" layout gives 1,920 EU/t and stays at 0% heat. It needs 10 quads, 26 Overclocked Heat Vents, 4 Component Heat Vents and 8 Component Heat Exchangers.<Ref id="W5600" /> The wiki gives the position of each part.
+
+## Thorium loop with AE2
+
+AE2 keeps new rods in stock, fills the reactor, pulls out depleted rods and recycles them.
+
+<Schema id="boucle-thorium" legende="One of the six Reactor Chambers goes under the reactor: it isn't drawn." />
+
+| Step | Machine | Inputs | Outputs | Source |
+|---|---|---|---|---|
+| 1. Single rod | Canning Machine | 1 empty rod (Fuel Rod), 3 Thorium Dust | 1 Fuel Rod (Thorium) | <Ref id="C5610" /> |
+| 2. Quad rod | Assembling Machine, circuit 4 | 4 Fuel Rods (Thorium), 6 Long Steel Rods | 1 Quad Fuel Rod (Thorium) | <Ref id="C5611" /> |
+| 3. Recycling | Thermal Centrifuge | 1 Quad Fuel Rod (Depleted Thorium) | 2 Lutetium, 4 Thorium, 6 Iron | <Ref id="C5612" /> |
+
+*Math for 10 quads: 40 empty rods, 120 Thorium Dust, 60 Long Steel Rods. Return: 40 Thorium, 20 Lutetium, 60 Iron. You're short 80 Thorium Dust per cycle.*
+
+This route doesn't return the empty rods: plan 40 per cycle.<Ref id="C5612" /> Thorium is mined in the Nether with a Multiblock Miner.<Ref id="Q5637" />
+
+1. Place the reactor and its 6 chambers. Leave it without a redstone signal.
+   **You should see**: the reactor grid grows with each chamber.
+2. Place the layout's components by hand. Put a Reactor Plating in every free slot, except the rod ones.<Ref id="Q5606" />
+   **You should see**: only the 10 rod slots remain empty.
+3. Place an ME Export Bus against a chamber. Filter: Quad Fuel Rod (Thorium). Without a card, it sends one item per operation.<Ref id="C1031" />
+   **You should see**: the 10 rods take their place, and no other slot moves.
+4. Place an ME Import Bus against another chamber. Filter: Quad Fuel Rod (Depleted Thorium), and nothing else.<Ref id="Q5607" />
+   **You should see**: no component leaves the reactor. Without a filter, it would empty everything.<Ref id="Q2402" />
+5. Place an ME Export Bus filtered on the depleted rod against the Thermal Centrifuge. Stick an ME Interface against it and set auto output towards that Interface.<Ref id="G606" />
+   **You should see**: Lutetium arrives in your terminal.
+6. Encode the two crafting patterns, one per ME Interface.<Ref id="Q600" /> Set the auto output of the Canning Machine and the Assembling Machine towards their Interface, or the rods stay in the machine. Set an ME Level Maintainer to 10 quad rods.<Ref id="Q23" />
+   **You should see**: AE2 starts crafting when the stock drops.
+7. Connect a chamber to a Battery Buffer. A GregTech cable pulls EU through any chamber.<Ref id="C5613" />
+8. Cut the buses, give the redstone signal and watch the heat for a few minutes. Then reconnect.
+   **You should see**: heat stays at 0.
+
+The build takes 9 channels. A normal cable carries 8:<Ref id="C01" /> keep a dense trunk. Details in [Autocrafting with GregTech](/en/ae2/autocraft-gregtech/) and [Minimum stocks](/en/ae2/stocks-minimum/). If the reactor is far from the base, see [Linking bases](/en/ae2/relier-des-bases/).
+
+:::note[To test in your world]
+IC2's code isn't public. The buses' access to the reactor slots comes from the quest, not the code. Do steps 3 and 4 with the reactor off, with a single rod.
+:::
+
+## Heat to steam: fluid nuke and exchangers
+
+A direct EU reactor takes a 50% penalty.<Ref id="Q5617" /> Surrounded by a 5 × 5 × 5 cube of Reactor Pressure Vessels, it becomes a fluid nuke. It then outputs no EU, only Hot Coolant.<Ref id="Q5616" /> An exchanger turns it into steam for turbines.
+
+| Exchanger | Access | Hot Coolant per second | Without distilled water | Source |
+|---|---|---|---|---|
+| Large Heat Exchanger (LHE) | EV: Titanium pipes, EV Electric Pumps | 800 L in regular steam, 1,600 L at most in Superheated Steam | explodes after 100 s | <Ref id="C5614 C5615 C5616 C5617 Q5609" /> |
+| Whakawhiti Wera XL | LuV | as much as 32 LHE | explodes immediately | <Ref id="C5619 C5620" /> |
+| Extreme Heat Exchanger | IV Hull and MAR-Ce-M200 | Supercritical Steam from 8,000 L, 128,000 L at most | explodes immediately | <Ref id="C5621 C5622 C5624" /> |
+
+At 100% turbine efficiency, an LHE fed with Hot Coolant gives 8,000 EU/t in regular steam and 24,000 EU/t in Superheated Steam.<Ref id="Q5609 Q5610" /> Superheated Steam goes through a Large HP Steam Turbine, then through a Large Steam Turbine.<Ref id="Q5609" />
+
+**What a fluid nuke gives.** The quest offers two Uranium layouts, at 1,352 and 1,408 HU.<Ref id="Q5618" /> According to the wiki, 1 HU per second gives 1 L/s of Hot Coolant.<Ref id="W5601" /> So a single LHE is enough, in Superheated Steam. Each liter goes through turbines twice: 1 EU in the Large HP Steam Turbine, then 0.5 EU in the Large Steam Turbine, times the rotor efficiency.<Ref id="C5659 C5667" />
+
+*Math: 1,352 × 20 × 0.5 = 13,520 L/t of Superheated Steam<Ref id="C5656 C5657 C5658" />; × 1.5 × 1.7 = 34,476 EU/t. With 1,408 HU: 35,904 EU/t.*
+
+The quest announces 36,288 and 38,016 EU/t at 170%.<Ref id="Q5618" /> Its second figure actually matches an efficiency of 180%. Count 34,500 EU/t for sizing, and three or more turbines of each type.<Ref id="Q5639" />
+
+The Extreme Heat Exchanger also accepts plasma and gets Dense Supercritical Steam out of it.<Ref id="C5623" />
+
+**Verdict**: the fluid nuke is better built in IV.<Ref id="Q5635" /> It explodes if coolant runs out: add a redstone cutoff.<Ref id="Q5634" />
+
+## LFTR (Liquid Fluoride Thorium Reactor)
+
+The LFTR burns molten salts. It doesn't explode.<Ref id="Q5627" />
+
+| Fuel | Dynamos | Output | 1,000 L give | Source |
+|---|---|---|---|---|
+| LFTR Fuel 1 | 4 in EV, 4A | 32,768 EU/t | 655 M EU | <Ref id="C5636 C5639 C5641 C5642" /> |
+| LFTR Fuel 2 | 4 in IV, 4A | 131,072 EU/t | 2.62 G EU | <Ref id="C5636 C5639 C5643" /> |
+| LFTR Fuel 3 | 4 in LuV, 4A | 524,288 EU/t | 10.49 G EU | <Ref id="C5636 C5639 C5644" /> |
+
+Each cycle lasts 100 s and takes 100 L of fuel and 200 L of LFTB (Li2BeF4).<Ref id="C5641 C5645 C5646" />
+*Math: 1,000 L = 10 cycles = 1,000 s = 20,000 ticks; 20,000 × 32,768 = 655 M EU.*
+
+**What you need**:
+
+- four 4A Dynamo Hatches and four IV or better Muffler Hatches, no more, no less. Take dynamos at the exact tier of the fuel: above it, output is limited to a single hatch.<Ref id="C5649 C5629" /> The code declares pollution: give the mufflers open air;<Ref id="C5631 C5632 C5635 C5638" />
+- IV or better Input Hatches, and 4 IV or better Output Hatches;<Ref id="C5633 C5634" />
+- a single Output Hatch (ME) replaces the four outputs;<Ref id="C5634 C5637" />
+- Naquadah for the controller cable, and one LV Field Generator per Reactor Shield Casing;<Ref id="C5647 C5648" />
+- a Reactor Fuel Processing Plant to make the fuel.<Ref id="Q5622" />
+
+Warm up takes 250 s.<Ref id="C5630" /> If an input is missing, the reactor stops.<Ref id="C5640" /> Keep a reserve of fuel and LFTB: see [Fluid reserves](/en/montages/reserves-de-liquides/).
+
+With Fuel 3 and the U Salt switched to Helium, the 2 input recipe is enough to remake all the fuel.<Ref id="Q5633" />
+
+Fuel 1 is slow to make: 30 minutes and 1,920 EU/t for 1,000 L, with 240 L of molten Uranium 235.<Ref id="C5628" />
+*Math: 1,920 × 36,000 ticks = 69 M EU, for 655 M returned. The LFTR burns those 1,000 L in 1,000 s, the recipe takes 1,800: you need two Reactor Fuel Processing Plants per LFTR without overclock.*
+
+**Verdict**: a good late IV project if you want dense power with no explosion. Fuel 1 alone yields one LuV amp for a big chemical chain.<Conseil /> Compare with gas before you start.
+
+## Pebble bed reactors
+
+| Reactor | Used for | Good to know | Source |
+|---|---|---|---|
+| Thorium High Temperature Reactor (THTR) | Lots of Hot Coolant | 730,000 L of Helium, 100,000 pebbles to start, 675,000 for full power | <Ref id="C5650 C5651 C5653" /> |
+| High Temperature Gas-cooled Reactor (HTGR) | Producing rare materials, Lutetium included | Controller: a Nuclear Reactor, 4 IV Machine Casings and 4 ZPM circuits | <Ref id="Q5632 C5655 C5669" /> |
+
+Full, the THTR outputs 4,800 L of Hot Coolant per tick.<Ref id="C5652" /> *Math: 4,800 × 20 = 96,000 L/s, that is 60 LHE at 1,600 L/s, or a single Extreme Heat Exchanger.* Half full, it drops to about 18%: efficiency follows the square of the fill.<Ref id="C5654" />
+
+Both controllers need ZPM circuits: two for the THTR, four for the HTGR.<Ref id="C5668 C5655 C5669" /> So these aren't EV or early IV projects.
+
+**Verdict**: the HTGR is worth it if you're short on Lutetium. The THTR needs a huge pebble stock.<Conseil />
+
+## Fusion Reactor
+
+### The levels
+
+The startup reserve is the sum of the Energy Hatches. A recipe only starts if this reserve exceeds its cost.<Ref id="C5695" />
+
+| Level | Tier | Maximum reserve | Source |
+|---|---|---|---|
+| MK I | LuV | 160 M EU | <Ref id="C5670" /> |
+| MK II | ZPM | 320 M EU | <Ref id="C5671" /> |
+| MK III | UV | 640 M EU | <Ref id="C5672" /> |
+| MK IV | UHV | 5.12 G EU | <Ref id="C5673" /> |
+| MK V | UEV | 20.48 G EU | <Ref id="C5674" /> |
+
+For a complete MK I, you need 16 LuV Energy Hatches. Each one stores 10 M EU and draws 2,048 EU/t.<Ref id="Q5611 C5675" />
+*Math: 16 × 2,048 = 32,768 EU/t. Filling 40 M takes 1,221 ticks, that is 61 s; 160 M take 244 s.*
+
+The MK I controller is made on the Assembly Line. It needs four ZPM circuits, two LuV Field Generators and a dense Netherite plate.<Ref id="C5686 C5687" />
+
+### The recipes useful for power
+
+| Inputs per 16 tick cycle | Output | Startup | Source |
+|---|---|---|---|
+| 125 L of Deuterium, 125 L of Tritium | 125 L of Helium plasma | 40 M EU | <Ref id="C5677 C5678 C5679" /> |
+| 125 L of Deuterium, 125 L of Helium-3 | 125 L of Helium plasma | 60 M EU | <Ref id="C5680 C5681" /> |
+| 144 L of Silver, 375 L of Helium-3 | Tin plasma, from the MK II | 280 M EU | <Ref id="C5682 C5694" /> |
+
+Helium plasma is worth 81,920 EU per liter, Tin plasma 150,000.<Ref id="C5684 C5685" />
+*Math on the MK I: 125 ÷ 16 = 7.8125 L/t; × 81,920 = 640,000 EU/t before turbines.* The quest gives the same figure, and 960,000 EU/t with 150% turbines.<Ref id="Q5612" />
+
+### The real bottleneck: gas and turbines
+
+Deuterium and Tritium come from the Centrifuge.
+
+- 160 L of Hydrogen give 40 L of Deuterium in 8 s.<Ref id="C5688" />
+- 160 L of Deuterium give 40 L of Tritium in 8 s.<Ref id="C5689" />
+- 80 L of Helium give 5 L of Helium-3 in 8 s.<Ref id="C5690" />
+
+*Math for an MK I: it burns 156 L/s of each gas. Tritium asks for 625 L/s of extra Deuterium, so 781 L/s of Deuterium and 3,125 L/s of Hydrogen.* Plan multiblock centrifuges and a big gas buffer.<Conseil />
+
+In LuV, a plasma turbine outputs at most one ZPM amp, that is 131,072 EU/t.<Ref id="Q5613 C5691" /> *Math: 960,000 ÷ 131,072 = 7.3, so 8 turbines.* With ZPM dynamos, three turbines are enough if the rotor is good.<Ref id="Q5621" /> Their body is Tungstensteel, their controller Naquadah.<Ref id="Q5614" /> Controller recipe: check in NEI.
+
+:::tip[One recipe per reactor]
+Changing recipe charges the startup cost again.<Ref id="C5676" /> So does a simple stop: empty input or full output.<Ref id="C9614" /> Dedicate one reactor to power and another to materials.
+:::
+
+**Verdict**: build the first MK I for materials, it's mandatory. Add power when your turbines can keep up.<Conseil />
+
+## Endgame, in short
+
+| Source | Access | Idea | Figure source |
+|---|---|---|---|
+| Large Naquadah Reactor | UV | Liquid fuel and 2,400 L/s of Liquid Air | <Ref id="C5660 C5661 C5665" /> |
+| Compact Fusion Reactor | 48 ordinary controllers of the same tier | 64 recipes in parallel from the MK I | <Ref id="Q5624 Q5625" /> |
+| Dyson Swarm | UIV | Up to 10,000 modules, to be replaced continuously | <Ref id="C5692 Q5630" /> |
+| SLAM (antimatter) | UMV | Antimatter and matter annihilation | <Ref id="C5693 Q5631" /> |
+
+The Large Naquadah Reactor multiplies fuel with two additives: a coolant and a booster.<Ref id="C5663 C5664" /> The coolant is a real gain; the booster burns that much more fuel.<Ref id="Q5638" /> Without Liquid Air, the reactor consumes its fuel while producing nothing.<Ref id="Q5640" />
+*Math, Excited Plutonium, Cryotheum and Atomic Separation Catalyst: 32,400 × 2.75 × 16 = 1,425,600 EU/t.*<Ref id="C5662 Q5628" />
+Its common use is still the Naquadah fuels.<Ref id="Q5629" /> It stops if production exceeds the dynamo.<Ref id="C5666" />
+
+The XL Turbo Plasma Turbine penalizes Helium plasma by 86.1%, even with a good rotor.<Ref id="Q5626" /> Plan a denser plasma before building one.<Conseil />
+
+What comes next is in [UV](/en/progression/uv/) and [After UV](/en/progression/apres-uv/).
+
+## Recommended
+
+<Recommande>
+
+- In EV: a single Thorium reactor, far from the base, to stock Lutetium.<Conseil />
+- A heat neutral layout, with no part that wears out.<Ref id="Q5606" />
+- A reserve of one full load of new rods before each end of cycle.<Conseil />
+- In IV: prepare Fluorine and Naquadah if you're aiming for the LFTR.<Conseil />
+- In LuV: work out your turbines before starting the plasma.<Conseil />
+
+</Recommande>
+
+## Avoid
+
+<AEviter>
+
+- Four Thorium reactors to make one IV amp: too much Titanium for too little.<Ref id="Q5601" />
+- A vacuum nuke on a server with no backup.<Ref id="Q5619" />
+- An unfiltered ME Import Bus on a reactor.<Ref id="Q2402" />
+- A Fusion Reactor shared between power and materials.<Ref id="C5676" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| The reactor heats up after a reload | A rod landed in a slot meant for a part | Cut the redstone, put the Reactor Platings back<Ref id="Q5606" /> |
+| The reactor stays full of depleted rods | Filter on the wrong rod, or Import Bus cut | Filter the Depleted version<Ref id="Q5607" /> |
+| The LHE explodes | No distilled water for 100 s | Water buffer and alarm<Ref id="C5615" /> |
+| The LFTR restarts from zero | An input ran empty | Fuel and LFTB reserve<Ref id="C5640" /> |
+| The LFTR loses EU | A dynamo too small or full | 4A dynamos at the fuel's tier<Ref id="C5638 C5640" /> |
+| Fusion doesn't start | Reserve too low for the recipe | 16 full Energy Hatches<Ref id="Q5611" /> |
+
+## Sources
+
+<Sources />

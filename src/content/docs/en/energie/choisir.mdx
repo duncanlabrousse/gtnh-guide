@@ -1,0 +1,232 @@
+---
+title: Which power at which tier
+description: From steam to fusion, which source to build at each GTNH tier, when to leave it and how to switch over without cutting power to the base.
+---
+
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: knowing what to build next, when, and how to move from one source to another without shutting down the base.
+- **Recommended tier**: all of them. The [You are in EV](#you-are-in-ev) section details your case.
+- **Requirements**: the power rules and the Battery Buffer, in [Power supply](/en/montages/alimentation/).
+- **Remember**: up to HV, you add single block generators. From EV on, you build multiblocks.<Ref id="Q5208" /> One well automated fuel line is better than three half done ones. <Conseil />
+
+## Overview
+
+| Tier | Recommended source | Typical output | Fuel | Effort | When to leave it |
+|---|---|---|---|---|---|
+| Steam | Boilers | Steam, no EU | Charcoal, water | Low | From the first LV machine |
+| LV | Steam Turbine, then Combustion Generator | 32 EU/t each | Steam, then Light Fuel | Low | At the first Electric Blast Furnace, then go MV |
+| MV | Gas Turbine or Combustion Generator | 128 EU/t each | Benzene or Diesel<Ref id="Q5203 Q5204" /> | Medium | When you line up more than eight generators |
+| HV | The same, in HV | 512 EU/t each | Benzene, or Cetane-Boosted Diesel<Ref id="Q5206" /> | Medium | Before running titanium nonstop |
+| **EV** | Large Gas Turbine or Large Combustion Engine | 2,000 to 7,000 EU/t | Nitrobenzene or Cetane-Boosted Diesel | High | When 8,192 EU/t is no longer enough |
+| IV | Several Large Gas Turbines, Extreme Combustion Engine or nuclear | 10,000 to 35,000 EU/t | Nitrobenzene, High Octane Gasoline, nuclear fuel | High | Before fusion |
+| LuV | XL Turbo Gas Turbine, Universal Chemical Fuel Engine, reactors | Several LuV amps | The same, at scale | High | When the first Fusion Reactor is running |
+| ZPM, UV | Fusion and plasma turbines | 640,000 EU/t of plasma per Mark I reactor<Ref id="Q5212" /> | Helium Plasma | Very high | With the plasma chains |
+| After UV | Compact Fusion Reactor and XL Plasma Turbines<Ref id="Q5218" />, Large Naquadah Reactor<Ref id="Q5213" /> | Millions of EU/t | Heavy plasmas, liquid naquadah | Very high | |
+
+The "when to leave it" thresholds are player benchmarks, not game rules. <Conseil />
+
+The details of each fuel line are in [Gas, benzene and turbines](/en/energie/gaz-et-turbines/) and [Nuclear and fusion](/en/energie/nucleaire-et-fusion/).
+
+## Mechanics to know
+
+### Voltage and amps
+
+| Tier | EU per amp |
+|---|---|
+| LV | 32 |
+| MV | 128 |
+| HV | 512 |
+| EV | 2,048 |
+| IV | 8,192 |
+| LuV | 32,768 |
+| ZPM | 131,072 |
+| UV | 524,288 |
+
+*Source: <Ref id="C2200" />.* Each tier is worth four times the previous one. So four generators of one tier make one amp of the next tier.
+
+A cable loses power per block and per amp.<Ref id="C2208 C2209" /> Produce as close as possible, or transport at the highest voltage.<Ref id="Q2205" />
+
+### Efficiency drops with tier
+
+A single block generator outputs 1 A of its tier.<Ref id="C5208" /> The bigger it is, the more it wastes:
+
+| Tier | Steam Turbine | Combustion Generator | Gas Turbine |
+|---|---|---|---|
+| LV | 86% | 95%<Ref id="C5202" /> | 95%<Ref id="C5204" /> |
+| HV | 67% | 85%, last tier<Ref id="C5203" /> | 85%<Ref id="C5205" /> |
+| EV | none | none | 60%<Ref id="C5206" /> |
+| IV | none | none | 50%<Ref id="C5207" /> |
+
+*Math, steam: a Steam Turbine drinks 6 + tier liters for 3 EU.<Ref id="C5200 C5201" /> At LV, 7 L for 3 EU, out of 3.5 EU possible at 0.5 EU per liter: 86%.*
+
+A large turbine, on the other hand, gets its efficiency and power from its **rotor**: it goes over 100%.<Ref id="C5227 C5232" /> That's what makes EV interesting.
+
+### An idle generator burns nothing
+
+A single block generator stops when its internal buffer is full.<Ref id="C5209" /> So you can leave two sources plugged into the same Battery Buffer. A multiblock, however, burns continuously: plan a buffer and a way to stop it. <Conseil />
+
+### The Dynamo Hatch limits output
+
+- A Large Gas Turbine is capped by its hatch, and loses the surplus.<Ref id="C5228" />
+- In the general case, a multiblock that produces more than its hatches can accept **explodes**.<Ref id="C5229" />
+- An ordinary multiblock accepts Dynamo Hatches of 4 A at most.<Ref id="C5230" />
+
+## Switching over without an outage
+
+The same method works for every transition. The Battery Buffer is the meeting point: it accepts 2 A per battery as input, on all its faces except the front one.<Ref id="C2221 C2222" />
+
+1. **Place a Battery Buffer of the new tier** next to the old one, with its batteries. It will become the heart of the base.
+2. **Connect the old source to the new buffer** through a Transformer reversed with the Soft Mallet: 4 A of the old tier go in, 1 A of the new one comes out.<Ref id="C2215 C2217" />
+3. **Connect the new buffer to the old network** through a second Transformer, in the normal direction: 1 A goes in, 4 A come out.<Ref id="C2215 C2216" /> Disconnect the old direct link first, or the power goes round in circles. The old buffer, full, holds the base in the meantime.
+4. **Plug the new source** into a free face of the new buffer. Both sources run in parallel.
+5. **Turn off the old source** without dismantling it: a disabled machine outputs nothing.<Ref id="C5208" />
+6. **Watch a whole session.** If the buffer charge holds with all machines running, the new source is enough. <Conseil />
+7. **Then dismantle**, keeping one or two old generators with a full tank to restart the base after a failure. <Conseil />
+
+*You should see*: at step 5, the buffer charge keeps rising or stays stable.
+
+:::caution[Keep the ME network separate]
+An ME network that's off no longer delivers fuel. Give it its own Battery Buffer, as in [Power supply](/en/montages/alimentation/), and store the fuel in a tank connected to the generators by a pipe.
+:::
+
+## The transitions, one by one
+
+### Steam → LV
+
+- **Sign**: you have your first electric machine.
+- **Build**: LV Steam Turbines, on the boilers you already have. At full power, each one drinks 75 L of steam per tick.
+- **Switchover**: none. Steam machines and LV machines live side by side.
+- **Dismantle**: nothing. Steam still serves all of LV.
+
+*Math: 32 ÷ 3 × 7 = 75 L/t.*<Ref id="C5200 C5201" />
+
+The details of the tier are in [LV](/en/progression/lv/).
+
+### LV → MV
+
+- **Sign**: your Electric Blast Furnace stops for lack of power. The quest book recommends four LV Combustion Generators just for it.<Ref id="Q5201" />
+- **Build**: a fuel line you'll keep for a long time. Two choices:
+  - **Benzene**, if you want renewable: wood, a Pyrolyse Oven, a distillation, Gas Turbines.<Ref id="Q5203" />
+  - **Diesel**, if you have oil: Light Fuel and Heavy Fuel mixed, then Combustion Generators.<Ref id="Q5204" />
+- **Switchover**: keep steam on the old LV network, and feed MV with the new source.
+- **Dismantle**: the Steam Turbines, once the new fuel is stable. At MV, their efficiency drops and steam needs big pipes.<Ref id="Q5202" />
+
+If you stay on steam, a Large Bronze Boiler supplies the equivalent of 480 EU/t and a Large Steel Boiler 1,200 EU/t, before turbine losses.<Ref id="C5210 C5211" />
+
+### MV → HV
+
+- **Sign**: you're lining up more than eight MV generators, that is two HV amps. <Conseil />
+- **Build**: the same fuel line, bigger. The Distillation Tower replaces the Distilleries, and the generators move to HV.
+- **Diesel**: upgrade it to Cetane-Boosted Diesel, from 480 to 1,000 EU per liter.<Ref id="C5219 C5220" />
+- **Benzene**: no upgrade at HV.<Ref id="Q5207" /> Increase the volume.
+- **Dismantle**: the MV generators. Keep the tanks and pipes.
+- **Avoid**: steam as your only source at HV.<Ref id="Q5205" />
+
+### HV → EV
+
+- **Sign**: your titanium Electric Blast Furnaces run nonstop and drain the battery.
+- **Build**: a Large Gas Turbine, or a Large Combustion Engine. See the next section.
+- **Switchover**: four HV generators go into a reversed High Voltage Transformer and give 1 A EV.
+- **Dismantle**: the HV generators, except two as backup. <Conseil />
+
+### EV → IV
+
+- **Sign**: a single IV recipe asks for more than your whole production.
+- **Build**, your choice:
+  - **More Large Gas Turbines** on Nitrobenzene, with better rotors. That's the simplest next step if you went with gas. <Conseil />
+  - **Extreme Combustion Engine**: 10,900 EU/t, or 32,700 with liquid oxygen.<Ref id="C5215 C5216" /> Its controller needs a LuV circuit.<Ref id="C5226" />
+  - **Nuclear**: Fluid Nukes or Vac Nukes.<Ref id="Q5214" /> See [Nuclear and fusion](/en/energie/nucleaire-et-fusion/).
+- **Switchover**: move the central battery to IV. EV turbines feed into it through a reversed Transformer, 4 A EV for 1 A IV.
+- **Dismantle**: nothing. EV turbines are still worth it at IV.
+
+### IV → LuV
+
+- **Sign**: you're preparing the first Fusion Reactor, buildable in late LuV.<Ref id="Q5211" />
+- **Build**: the same fuel line in giant form.
+  - **XL Turbo Gas Turbine**: it refuses Benzene, it needs Nitrobenzene.<Ref id="Q5221" />
+  - **Universal Chemical Fuel Engine**: diesel, gas and rocket fuels, with Combustion Promoter.<Ref id="Q5215" />
+  - **Large Tungstensteel Boiler**: the equivalent of 19,200 EU/t in superheated steam.<Ref id="C5213" />
+- **Dismantle**: the Large Combustion Engines, if their fuel is more useful elsewhere. <Conseil />
+
+### LuV → ZPM, UV and beyond
+
+Fusion becomes mandatory: its Europium opens ZPM.<Ref id="Q5219" /> The same reactor produces Helium Plasma, that is 640,000 EU/t at 100% efficiency.<Ref id="Q5212" /> The limit is no longer production but the number of plasma turbines. The details are in [Nuclear and fusion](/en/energie/nucleaire-et-fusion/).
+
+Keep your LuV power plant: it's what starts the reactor. <Conseil />
+
+## You are in EV
+
+The change is easy to sum up: single block generators stop here. The Combustion Generator doesn't exist in EV<Ref id="C5203" />, and the Turbo Gas Turbine II falls to 60%.<Ref id="C5206" /> You need a multiblock.
+
+### Which fuel line?
+
+| You already have | Build | Then |
+|---|---|---|
+| Benzene | Large Gas Turbine | Nitrobenzene, as soon as titanium is automated<Ref id="Q5209" /> |
+| Diesel or Cetane-Boosted Diesel | Large Combustion Engine | High Octane Gasoline, for IV |
+| Still on steam | A Benzene line, right away | Large Gas Turbine |
+| Lots of oxygen and little room for pollution | Solid-Oxide Fuel Cell Mk I | Large Gas Turbine |
+
+| Criterion | Large Gas Turbine | Large Combustion Engine | Solid-Oxide Fuel Cell Mk I |
+|---|---|---|---|
+| Power | 2,160 to 7,440 EU/t depending on rotor | 6,144 EU/t with oxygen<Ref id="C5214" /> | 2,048 EU/t, plus steam<Ref id="C5223" /> |
+| Controller | EV hull and circuits<Ref id="C5224" /> | EV hull, **IV** circuit, Tungstensteel cable<Ref id="C5225" /> | HV hull and circuits<Ref id="C5231" /> |
+| Fuel | All gases | All diesels | All gases |
+| Also to supply | A spare rotor | Oxygen<Ref id="C5233" /> and Lubricant | Oxygen |
+| Pollution | Yes | Yes, more | None<Ref id="Q5220" /> |
+
+**The default choice**: the Large Gas Turbine. It needs no IV circuit, drinks no oxygen, and the same multiblock triples in power when you change rotor and fuel. <Conseil />
+
+### Recommended order
+
+1. **Count.** Add up the EU/t you want at the same time. A target of 8,192 EU/t, that is 4 A EV, keeps several Electric Blast Furnaces and the ME network alive. <Conseil />
+2. **Place the EV central battery** and switch your HV generators onto it, as explained above.
+3. **Build a first Large Gas Turbine** with a Vibrant Alloy Normal rotor and your Benzene. It gives 2,160 EU/t. Start with a 4 A HV Dynamo Hatch, no tungsten: it lets 2,048 EU/t through.<Ref id="C4063" /> Move to 4 A EV with your first Tungstensteel: the EV hatch takes 4 ingots of it.<Ref id="C4054 C4062 C4060 C4061" />
+4. **Put this power into [titanium](/en/montages/ligne-titane/).** It's what unlocks what comes next.
+5. **Change the rotor** to a Shadow Metal Normal. It only costs extra titanium, and gives 3,456 EU/t on Benzene.
+6. **Build the Chemical Plant**, then move to Nitrobenzene: 1,600 EU per liter instead of 360.<Ref id="C5217 C5218" /> The same rotor gives 3,840 EU/t for four times less fuel. Once you have Tungstensteel, a Shadow Metal Large goes up to 6,960 EU/t.
+7. **Double the turbine** before entering IV. The second one is a backup during maintenance. <Conseil />
+
+Every step has numbers in [Gas, benzene and turbines](/en/energie/gaz-et-turbines/): flow rates, logs per second, reserve size.
+
+### What about solar?
+
+An EV Solar Panel gives 2,048 EU/t, an IV one 8,192 EU/t.<Ref id="Q5216 Q5217" /> No fuel, no failures. But each panel is a big autocraft, and the quest book considers IV the last worthwhile tier.<Ref id="Q5217" /> Keep them for an isolated site, like a farm or an outpost. <Conseil />
+
+## Recommended
+
+<Recommande>
+- **Build the next source before you run short.** Being a tier ahead on power avoids stopping every line. <Conseil />
+- **Stick to one fuel line.** Benzene then Nitrobenzene, or Diesel then Cetane-Boosted Diesel. <Conseil />
+- **Keep two days of fuel** in a tank, visible from the ME network. <Conseil />
+- **Measure before expanding.** Shortages often come from a cable or a Transformer that's too small, not from the generators. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Steam beyond MV.** It works up to IV, but gets tedious at scale.<Ref id="Q5200" />
+- **A row of Turbo Gas Turbines II.** It drinks far more fuel than a single multiblock.<Ref id="C5206" />
+- **Starting High Octane Gasoline just for EV.** Its chain is long; it makes sense with the Extreme Combustion Engine. <Conseil />
+- **Dismantling the old source on switchover day.** Wait a full session. <Conseil />
+- **Installing a Dynamo Hatch that's too small.** Depending on the multiblock, you lose the surplus or everything explodes.<Ref id="C5228 C5229" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The battery drains even though everything is running.** Compare actual production to the sum of the recipes. A badly set up turbine produces far less than its displayed value.
+- **The generators stop while the base is short of power.** The input Transformer may be the wrong way round: a Soft Mallet hit reverses it.<Ref id="C2217" />
+- **A cable burns after the switchover.** The new buffer can output 1 A per battery all at once.<Ref id="C2220" /> Size the cable for that maximum.
+- **A machine explodes.** It received the new network's voltage without a Transformer.<Ref id="C2214" />
+- **The whole base is off.** Restart with the backup generators and their tank, the ME network's buffer first. <Conseil />
+
+## Sources
+
+<Sources />
