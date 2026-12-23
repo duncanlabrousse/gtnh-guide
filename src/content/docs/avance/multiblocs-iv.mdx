@@ -1,0 +1,290 @@
+---
+title: "L'usine IV : passer aux multiblocs"
+description: Quels multiblocs remplacent tes machines simples entre la fin de l'EV et le LuV, dans quel ordre les acheter, comment les alimenter, et un atelier d'alliages complet branché à AE2.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : remplacer une rangée de machines simples par un seul multibloc, qui traite plusieurs recettes à la fois et consomme moins par recette.
+- **Tier conseillé** : lis cette page en fin d'EV. Les premiers contrôleurs se font en EV, la plupart en IV, les Mega en LuV et en ZPM.
+- **Prérequis** : [Multiblocs et AE2](/ae2/multiblocs/), [Intégrer une ligne au réseau](/lignes/integrer-au-reseau/) et la feuille de route [IV](/progression/iv/).
+- **À retenir** : un multibloc vaut ce que vaut son alimentation. Avec un seul Energy Hatch ordinaire, il ne compte qu'un ampère.<Ref id="C8200 C8201" /> Pose-en toujours deux.
+
+## La puissance d'un multibloc
+
+Trois règles expliquent tout le reste.
+
+1. **Les hatches.** Un seul Energy Hatch ordinaire : 1 A compté. Deux ou plus : tous les ampères comptent, à raison de 2 A par hatch.<Ref id="C8201 C2227" />
+2. **Les parallèles.** Un parallèle est une recette de plus dans le même cycle. Leur maximum dépend souvent du tier, et ce tier se lit sur la **somme** des tensions des hatches.<Ref id="C8213 C8202" /> La puissance disponible peut le réduire.<Ref id="C8204" />
+3. **L'overclock.** Il vient après, avec la puissance que les parallèles n'ont pas prise.<Ref id="C8205 C8206" /> Chaque cran coûte 4 fois plus d'EU/t et divise la durée par 2.<Ref id="C2052 C2053" />
+
+Le tier de la recette acceptée, lui, se lit sur la **moyenne** des hatches, avec un tier de tolérance.<Ref id="C8203 C8207" /> L'Alloy Blast Smelter n'a pas cette tolérance.<Ref id="C8287" />
+
+| Hatches | Puissance comptée | Tier pour les parallèles |
+|---|---|---|
+| 1 EV | 2 048 EU/t | EV (4) |
+| 2 EV | 8 192 EU/t | IV (5) |
+| 1 IV | 8 192 EU/t | IV (5) |
+| 2 IV | 32 768 EU/t | LuV (6) |
+
+<Ref id="C2200 C2227 C8201 C8202" /> *Calcul : 2 hatches × 2 A × 2 048 = 8 192. 2 × 2 × 8 192 = 32 768.*
+
+**Deux Energy Hatches EV valent donc un Energy Hatch IV.** C'est utile : le hatch IV attend l'Iridium, voir [IV](/progression/iv/).
+
+### Exemple 1 : une petite recette
+
+L'électrolyse du sel : 2 Salt, 16 s, 30 EU/t.<Ref id="C2022 C2025 C2026" />
+
+| Machine | Parallèles | Overclocks | EU/t | Durée | Recettes par seconde |
+|---|---|---|---|---|---|
+| Electrolyzer IV simple | 1 | 4 | 7 680 | 1 s | 1 |
+| Industrial Electrolyzer, 1 hatch IV | 20 | 1 | 2 160 | 2,85 s | 7 |
+| Industrial Electrolyzer, 2 hatches IV | 24 | 2 | 10 368 | 1,4 s | 17 |
+
+<Ref id="C8210 C8211 C8212 C2052 C2053" />
+
+*Calcul, 1 hatch : 4 × 5 = 20 parallèles. 20 × 30 × 0,9 = 540 EU/t. 8 192 ÷ 540 = 15, soit 1 overclock (× 4). 16 ÷ 2,8 ÷ 2 = 2,85 s.*
+*Calcul, 2 hatches : 4 × 6 = 24. 24 × 30 × 0,9 = 648. 32 768 ÷ 648 = 50, soit 2 overclocks (× 16). 16 ÷ 2,8 ÷ 4 = 1,4 s.*
+
+Avec un hatch, chaque recette coûte environ 6 200 EU, contre 153 600 dans la machine simple. *Calcul : 2 160 × 57 ticks ÷ 20, et 7 680 × 20 ticks.* Un multibloc multiplie les parallèles, une machine simple brûle son avance en overclocks.
+
+### Exemple 2 : une recette de ton tier
+
+Même machine, recette EV à 1 920 EU/t. Une recette en parallèle prend 1 728 EU/t. *Calcul : 1 920 × 0,9.*
+
+- **1 hatch IV** : 4 parallèles sur 20. *Calcul : 8 192 ÷ 1 728 = 4,7.*
+- **2 hatches IV** : 18 sur 24. *Calcul : 32 768 ÷ 1 728 = 18,9.*
+
+Sur les recettes lourdes, le nombre de hatches compte plus que le bonus de la machine.
+
+### Les Energy Hatches multi-ampères
+
+Un hatch 4 A ou 16 A compte tous ses ampères, même seul.<Ref id="C8214 C8201" /> Le 4 A IV se fait avec un Energy Hatch IV et 2 plaques de Tungstensteel.<Ref id="C8215 C8216 C8217" /> Le 16 A IV ajoute un transformateur LuV vers IV au 4 A.<Ref id="C8218 C8219" />
+
+Avant d'en fabriquer, vérifie que la structure l'accepte :
+
+| Multibloc | Hatch multi-ampères | Source |
+|---|---|---|
+| Industrial Electrolyzer | Refusé | <Ref id="C8221" /> |
+| Industrial Mixer | Avec un verre UIV | <Ref id="C8220" /> |
+| Hyper-Intensity Laser Engraver | Avec un verre UEV | <Ref id="C8222" /> |
+| Mega Chemical Reactor | Accepté | <Ref id="C8223" /> |
+
+En IV, ils ne servent donc presque à rien sur les machines de production. Mets deux hatches ordinaires, ou plus.
+Quand la machine en accepte un, elle en veut un seul, sans hatch ordinaire à côté.<Ref id="C8224 C8225" />
+
+### Deux cas à part
+
+- **Large Chemical Reactor et Mega Chemical Reactor** : overclock parfait. La durée est divisée par 4 pour 4 fois plus d'EU/t : tu ne perds rien.<Ref id="C8209 C8331" />
+- **Batch Mode** : la machine regroupe plusieurs lots dans un cycle.<Ref id="C8208" /> Active-le sur les recettes très courtes, pour soulager le serveur.<Conseil />
+
+## Quel multibloc remplace quoi
+
+« Tier réel » : celui des pièces du contrôleur, pas celui des recettes qu'il accepte. Vitesse et EU/t se comparent à la recette de base.
+
+| Multibloc | Remplace | Tier réel | Parallèles | Vitesse ; EU/t | Coût notable | Priorité | Source |
+|---|---|---|---|---|---|---|---|
+| Industrial Maceration Stack | Macerator | EV | 2 par tier | 1,6 ; 1 | 4 Macerators EV | Selon tes minerais | <Ref id="C8270 C8271 C8272 C8273" /> |
+| Ore Washing Plant | Ore Washing Plant simple | EV | 4 par tier | 5 ; 1 | Grisium, Talonite | Selon tes minerais | <Ref id="C8268 C8269" /> |
+| Industrial Centrifuge | Centrifuge | EV | 4 par tier, puis 8 | 2, puis 3 ; 0,9 | Centrifuge EV, Inconel-792 | Haute | <Ref id="C8230 C8231 C8232 C8233 C8234 C8235 C8236" /> |
+| Industrial Bending Machine | Bending Machine | EV | 6 par tier | 6 ; 1 | Bending Machine EV, Gear de Tantalloy-60 | Moyenne | <Ref id="C8237 C8238 C8239" /> |
+| **Industrial Electrolyzer** | Electrolyzer | IV | 4 par tier | 2,8 ; 0,9 | Electrolyzer IV, Stellite | **Haute** | <Ref id="C8210 C8211 C8212 C8240 C8241" /> |
+| **Industrial Mixer** | Mixer | IV | 8 par tier | 3 au départ ; 1 | Mixer IV, 2 circuits IV, Maraging Steel 250 et 300 | **Haute** | <Ref id="C8242 C8243 C8244 C8245 C8246 C8247" /> |
+| Industrial Wire Factory | Wiremill | IV | 4 par tier | 1,5 au départ ; 0,75 | Wiremill IV, 2 circuits IV | Haute | <Ref id="C8248 C8249 C8250 C8251" /> |
+| Industrial Extrusion Machine | Extruder | IV | 6 par tier | 3,5 ; 1 | Extruder IV, 2 Electric Pistons IV | Moyenne | <Ref id="C8252 C8253" /> |
+| Industrial Cutting Factory | Cutting Machine | IV | 2 par tier | 2,5 ; 0,9 | Cutting Machine IV, une lame | Moyenne | <Ref id="C8254 C8255" /> |
+| Hyper-Intensity Laser Engraver | Laser Engraver | IV, circuit LuV | Selon la source laser | 3,5 ; 0,8 | Laser Engraver IV, 3 Emitters IV, Nitinol 60 | Haute, après l'Iridium | <Ref id="C8258 C8259 C8260 C8261 C8262" /> |
+| Mass Solidifier | Fluid Solidifier | IV, circuits LuV | 10 par tier | 1, puis 3 ; 0,8 | Fluid Solidifier IV, 2 circuits LuV | Moyenne | <Ref id="C8263 C8264 C8265 C8266 C8267" /> |
+| Volcanus | Electric Blast Furnace | IV, circuits ZPM | 8 | 2,2 ; 0,9 | Computer Cube | Haute, fin d'IV | <Ref id="C8310 C8311 C8312 C8316 C8317 C8318" /> |
+| Cryogenic Freezer | Vacuum Freezer | IV, circuits ZPM | 16 | 3 ; 0,9 | Computer Cube, Grisium | Haute, fin d'IV | <Ref id="C8319 C8320 C8321 C8323 C8324 C8325 C8318" /> |
+
+La colonne Priorité est un avis.<Conseil /> Pour les machines à minerai, voir [Minerais](/lignes/minerais/).
+
+À savoir avant d'acheter :
+
+- **Mixer et Wire Factory** : leur vitesse suit les Item Pipe Casings de la structure. Avec l'étain, le premier tier, tu as 3 et 1,5. Chaque tier ajoute 1 au Mixer et 0,5 à la Wire Factory.<Ref id="C8243 C8244 C8245 C8249" />
+- **Centrifuge et Mass Solidifier** montent en régime. Ils donnent leur mieux sur de longues séries.<Ref id="C8232 C8264" />
+- **Cutting Factory** : le contrôleur ne fait rien sans sa lame. La première demande 16 Gears de Tungsten Titanium Carbide et une Forming Press IV.<Ref id="C8256 C8257" /> Elle limite les Energy Hatches au LuV.<Ref id="C8254" />
+- **Laser Engraver** : les parallèles sont la racine cubique des ampères de la Laser Source Hatch.<Ref id="C8260" /> *Calcul : une source de 256 A donne 6.* Cette hatch n'alimente pas la machine : il faut aussi un Energy Hatch.
+- **Beaucoup consomment la machine simple IV du même type.**<Ref id="Q8203" /> N'achète donc une machine simple IV que si elle finit dans un multibloc.<Conseil />
+
+## L'Alloy Blast Smelter
+
+L'Alloy Blast Smelter (ABS) n'accélère rien : il ouvre la porte. Il fond les poudres d'un alliage directement en liquide. Les multiblocs qu'il débloque travaillent sans cellules et comptent comme une cleanroom quand il en faut une.<Ref id="Q8200" />
+
+- **Contrôleur** : 1 Alloy Smelter IV, dans une recette d'Assembler EV.<Ref id="C8280 C8281" />
+- **Circuit programmé** : il porte le nombre d'ingrédients de l'alliage.<Ref id="C8289" /> Quelques recettes sont écrites à part : vérifie dans NEI.
+- **Sortie** : 144 L par poudre.<Ref id="C8288" />
+- **Tension** : elle suit le tier de l'alliage.<Ref id="C8291" /> Une recette d'un tier supérieur à la moyenne de tes hatches est refusée, même avec deux hatches.<Ref id="C8287" />
+
+Conséquence : le Nitinol 60 est une recette IV.<Ref id="C8302 C8303" /> Il lui faut un vrai Energy Hatch IV, donc de l'Iridium. Le Laser Engraver, qui prend des plaques de Nitinol 60, passe après.<Ref id="C8262" />
+
+## Volcanus et Cryogenic Freezer
+
+Ils forment un couple : le premier sort les lingots chauds, le second les refroidit. Tous deux prennent un Computer Cube, donc 2 circuits ZPM chacun.<Ref id="C8316 C8325 C8318" />
+
+| | Volcanus | Cryogenic Freezer |
+|---|---|---|
+| Débit maximal face à la machine de base | 17,6 fois | 48 fois |
+| Fluide consommé | 10 L/s de Pyrotheum<Ref id="C8314" /> | 10 L/s de Cryotheum<Ref id="C8322" /> |
+| Soit par heure de marche | 36 000 L | 36 000 L |
+
+*Calcul : 8 × 2,2 = 17,6. 16 × 3 = 48. 10 × 3 600 = 36 000.* Ce débit suppose assez de puissance pour tous les parallèles.
+
+- **Le Volcanus perd le bonus de chaleur.** Seules ses 16 coils comptent.<Ref id="C8313 C8326" /> Un EBF avec un hatch IV gagne 300 K, pas lui.<Ref id="C2041 C2042 C2043" /> *Calcul : 100 × (5 − 2).* Une recette qui passait de justesse dans ton EBF peut demander les coils suivantes.
+- **À sec, il casse.** Sans Pyrotheum, il s'arrête et prend un problème de maintenance.<Ref id="C8315" /> Garde un stock avec un [Level Maintainer](/ae2/stocks-minimum/).
+- **Le Cryotheum a sa propre entrée**, la Cryotheum Cooling Hatch. Une Input Hatch ordinaire ne la remplace pas.<Ref id="Q8201" />
+
+Garde tes EBF et tes Vacuum Freezers : les versions Mega en avalent 64.<Ref id="C8340 C8342" />
+
+## Les Mega multiblocs
+
+Aucun n'est un achat d'IV. Tous passent par l'[Assembly Line](/avance/assembly-line/).
+
+| Mega | Recette | Coût notable | Gain | Source |
+|---|---|---|---|---|
+| Mega Chemical Reactor | LuV | 64 Large Chemical Reactors | 256 parallèles, overclock parfait | <Ref id="C8330 C8331 C8332 C8333" /> |
+| Mega Distillation Tower | LuV | 64 Distillation Towers | 1,5 fois plus rapide en mode tour | <Ref id="C8334 C8335 C8336" /> |
+| Mega Oil Cracker | LuV | 64 Oil Crackers, 8 coils de Naquadah | À vérifier dans NEI | <Ref id="C8337 C8338" /> |
+| Exothermic Hearth | ZPM | 64 EBF, 8 Volcanus | Remplace le Volcanus | <Ref id="C8339 C8340 C8341" /> |
+| Endothermic Fridge | ZPM | 64 Vacuum Freezers, 8 Cryogenic Freezers | Remplace le Cryogenic Freezer | <Ref id="C8342 C8343 C8344" /> |
+
+Le Mega Chemical Reactor est le premier à viser : le LuV et le ZPM tournent à la chimie.<Conseil /> Il accepte les hatches multi-ampères ; seuls les hatches laser y demandent du verre UV.<Ref id="C8345" />
+
+## Ordre d'achat
+
+1. **Fin d'EV : l'Industrial Centrifuge**, puis les machines à minerai si ton stock en dépend. Bending Machine quand les plaques bloquent.
+2. **Entrée en IV : l'Alloy Blast Smelter**, avec deux Energy Hatches EV. Monte tout de suite l'atelier ci-dessous.
+3. **Industrial Electrolyzer**, puis **Industrial Mixer** : tes lignes de [platine](/lignes/platine/) et de [tungstène](/lignes/tungstene/) en profitent.
+4. **Industrial Wire Factory**, avant les gros lots de fils fins.
+5. **Extrusion Machine ou Cutting Factory**, selon ce qui bloque.
+6. **Iridium disponible : Energy Hatches IV.** Remplace les EV par paires, d'abord sur l'ABS.
+7. **Hyper-Intensity Laser Engraver**, puis **Mass Solidifier**.
+8. **Premiers circuits ZPM : Volcanus et Cryogenic Freezer**, avec leurs stocks de Pyrotheum et de Cryotheum prêts.
+9. **LuV : Mega Chemical Reactor.** **ZPM : Hearth et Fridge.**
+
+Cet ordre est un avis, pas une contrainte du jeu.<Conseil />
+
+## L'atelier d'alliages, branché à AE2
+
+Le montage type : un multibloc et sa machine de finition dans un sous-réseau. Le réseau principal ne voit que « poudres vers lingots ». Le métal fondu n'en sort jamais.
+
+Exemple avec la Stellite, qu'il faut pour l'Industrial Electrolyzer :<Ref id="C8241" />
+
+| Étape | Entrée | Sortie | Durée en EV | Source |
+|---|---|---|---|---|
+| ABS, circuit 4 | 7 Cobalt Dust, 7 Chrome Dust, 4 Manganese Dust, 2 Titanium Dust | 2 880 L de Stellite fondue | 40 s | <Ref id="C8293 C8294 C8295 C8296 C8288 C8289 C8290 C8297 C8298" /> |
+| Fluid Solidifier, moule à lingot | 144 L | 1 Stellite Ingot | 3 s | <Ref id="C8299 C8300 C8301 C8307" /> |
+
+*Calcul : 35 : 35 : 20 : 10 se réduit à 7 : 7 : 4 : 2, soit 20 poudres. 20 × 144 = 2 880 L. 200 ticks × 4 = 40 s.*
+
+Un Fluid Solidifier EV met 60 s à vider un lot : il freine l'ABS. Prends-le en IV : 30 s. *Calcul : 20 × 3 s, puis ÷ 2 par l'overclock.*<Ref id="C2053" />
+
+<Schema id="iv-atelier-alliages" legende="En cyan, le réseau principal, avec 2 canaux : les patterns partent de la Dual Interface de gauche, les lingots reviennent par celle de droite. En vert, le sous-réseau, avec 5 canaux et aucun ME Drive. En orange, le câble EU." />
+
+La forme : 3 × 3 sur 4 de haut. Le contrôleur est au milieu de la face avant, en bas. Au milieu, deux anneaux font 16 Heat Containment Coils, creux au centre.<Ref id="C8282 C8283 C8284" /> Les hatches vont en bas ou sur le toit, avec au moins 3 casings.<Ref id="C8285 C8286" />
+
+1. **Monte l'ABS** avec l'hologramme. Input Hatch, Input Bus et Output Hatch (ME) sur le même côté, Energy Hatch et Maintenance Hatch ailleurs. Muffler Hatch sur le toit, avec de l'air devant.<Ref id="C8361" />
+2. **Règle le circuit sur 4** dans la case de l'Input Bus, pas dans le pattern.<Ref id="C2049" />
+3. **Pose un ME Storage Bus vert** contre l'Input Bus, et un **ME Fluid Storage Bus vert** contre l'Input Hatch. Le premier ne traite que les objets.<Ref id="C718" />
+4. **Filtre le bus de l'Input Hatch** sur les gaz d'entrée, comme l'Hydrogen du Grisium.<Ref id="C8304 C8305" /> Compte 1 000 L par part de gaz.<Ref id="C8292" /> La Stellite n'en a pas besoin. Sans filtre, ce bus avalerait aussi le métal fondu.
+5. **Relie l'Output Hatch (ME) au câble vert**, par sa face avant.<Ref id="C823" /> Elle est de tier EV.<Ref id="C801 C806" />
+6. **Pose le Fluid Solidifier** avec son moule. Place contre lui un ME Fluid Storage Bus vert, filtré sur tes métaux fondus. Sa face avant regarde dehors : rien n'entre par là.<Ref id="C618" />
+7. **Pose la plaque ME Dual Interface verte**, face à la **ME Dual Interface du principal** qui porte les patterns. Ce qu'elle reçoit va droit dans le stockage du sous-réseau.<Ref id="C904" />
+8. **Colle une autre Dual Interface du principal** contre la face de sortie du Solidifier et active l'éjection automatique.<Ref id="C615 G606" /> Le lingot doit entrer dans le réseau qui l'a commandé.<Ref id="G12" />
+9. **Ajoute une Quartz Fiber** entre les deux réseaux pour l'énergie AE2, puis le câble EU.<Ref id="Q24" />
+10. **Écris le pattern** : les 20 poudres en entrée, 20 Stellite Ingots en sortie.
+
+**Tu dois voir** : les poudres quittent le réseau, l'ABS tourne, le Solidifier démarre à la fin du cycle, puis 20 lingots reviennent et le CPU se libère.
+
+### Plusieurs alliages dans le même atelier
+
+- **Groupe-les par circuit.** Tous les alliages à 4 ingrédients vont dans un ABS, ceux à 5 dans un autre.<Ref id="C8289" />
+- **Empêche les mélanges.** La Talonite a aussi 4 ingrédients, dont du Cobalt et du Chrome.<Ref id="C8306" /> Mets une Advanced Blocking Card dans la plaque verte et le Blocking Mode dans l'Interface aux patterns.<Ref id="Q905 C917" /> Laisse le ME Storage Bus de l'Input Bus en **Bidirectional**, avec **Report Inaccessible Items** sur **Yes** : la carte ne bloque que sur ce qu'il montre.<Ref id="C6005 C6006 C6008" />
+- **Vérifie la tension** de chaque alliage avant d'ajouter son pattern.<Ref id="C8287" />
+
+### Copier ce montage
+
+| Multibloc | Ce qui change |
+|---|---|
+| Industrial Electrolyzer, Centrifuge | Pas de Solidifier. Output Bus (ME) et Output Hatch (ME) câblés au principal |
+| Industrial Mixer | Idem. Un seul pattern par sorte de circuit |
+| Volcanus et Cryogenic Freezer | Output Bus (ME) du Volcanus sur le vert, Storage Bus vert sur l'Input Bus du Freezer, sortie du Freezer sur le principal |
+
+En LuV, le Crafting Input Bus (ME) isole chaque pattern et remplace l'Interface, mais il refuse les fluides.<Ref id="C804 C807 C839" />
+
+## Maintenance
+
+- **Chaque problème coûte 10 % d'efficacité.** La machine s'arrête quand tout est cassé.<Ref id="C8350 C8353" />
+- **La fréquence** : environ toutes les 50 s de marche, 1 chance sur 6 000.<Ref id="C8351 C8352" /> *Calcul : 6 000 × 50 s = 83 heures de marche en moyenne.* Avec 20 multiblocs, compte un problème toutes les 4 heures.
+
+| Solution | Tier réel | Coût notable | Source |
+|---|---|---|---|
+| Maintenance Hatch et outils | Dès maintenant | Ton temps | |
+| Drone Centre et Drone Downlink Modules | IV | 2 Sensors IV, 4 Lapotronic Energy Orbs, puis 1 Sensor IV par module | <Ref id="C8356 C8357 C8358 C8359" /> |
+| Auto Maintenance Hatch | LuV | LuV Machine Hull, 2 Robot Arms LuV, 4 circuits ZPM | <Ref id="C8354 C8355" /> |
+
+Le Drone Centre ne consomme pas d'EU, mais il lui faut un drone.<Ref id="Q8202" /> À partir d'une dizaine de multiblocs, il vaut son prix.<Conseil />
+
+## Pollution
+
+| Machine | Pollution par seconde | Avec un Muffler EV | Avec un Muffler IV | Source |
+|---|---|---|---|---|
+| Alloy Blast Smelter | 200 | 125 | 100 | <Ref id="C8363" /> |
+| Industrial Electrolyzer | 300 | 187 | 150 | <Ref id="C8365" /> |
+| Volcanus, Cryogenic Freezer | 500 | 312 | 250 | <Ref id="C8364 C8368" /> |
+| Industrial Mixer | 800 | 500 | 400 | <Ref id="C8366" /> |
+| Industrial Extrusion Machine | 1 000 | 625 | 500 | <Ref id="C8367" /> |
+
+*Calcul : le Muffler retire 12,5 % par tier au-dessus de LV. EV laisse passer 62,5 %, IV 50 %.*<Ref id="C8360" />
+
+Dans un chunk, le smog commence à 550 000, le poison à 750 000, la pluie acide à 2 000 000.<Ref id="C8369 C8370 C8371" /> Espace les gros pollueurs de quelques chunks, loin de tes cultures.<Conseil />
+L'Exothermic Hearth change d'échelle : 102 400 par seconde.<Ref id="C8372" /> Prévois-lui un endroit à part.
+
+## Recommandé
+
+<Recommande>
+
+- Deux Energy Hatches par multibloc, dès le premier.
+- Un ABS par nombre d'ingrédients, chacun avec son sous-réseau.
+- Des filtres sur tous les ME Fluid Storage Bus d'un atelier qui garde un fluide intermédiaire.
+- Le même côté pour les entrées de tous tes multiblocs : tu recopies le câblage sans réfléchir.
+- Garder les machines simples remplacées pour les petites commandes, ou pour les recettes des Mega.
+
+</Recommande>
+
+## À éviter
+
+<AEviter>
+
+- Fabriquer des hatches multi-ampères pour des machines qui les refusent.
+- Construire un multibloc pour une recette que tu lances deux fois par jour.
+- Acheter le Volcanus sans production de Pyrotheum.
+- Mettre dans un pattern un sous-produit à chance.<Ref id="Q603" />
+- Poser un Muffler Hatch contre un mur ou sous un plafond.
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Solution |
+|---|---|---|
+| Peu de parallèles malgré les entrées pleines | Un seul Energy Hatch, donc 1 A compté<Ref id="C8201" /> | Ajoute un deuxième hatch |
+| L'ABS refuse une recette | Tier de la recette au-dessus de la moyenne des hatches<Ref id="C8287" /> | Remplace **tous** les hatches par le tier supérieur |
+| L'ABS reçoit ses poudres et ne part pas | Mauvais circuit, ou gaz manquant | Compte les ingrédients, vérifie l'Input Hatch |
+| Le métal fondu reste dans l'ABS | Il est revenu par le bus de l'Input Hatch | Filtre ce bus, vide la hatch |
+| Le Solidifier reste vide | Bus posé sur sa face avant<Ref id="C618" /> | Tourne la machine |
+| La commande ne finit jamais | Les lingots sortent dans le sous-réseau<Ref id="G12" /> | Interface de retour sur le principal |
+| Arrêt immédiat d'un multibloc | Muffler bouché<Ref id="C8362 C8361" /> | Libère le bloc devant lui |
+| Le Volcanus refuse un lingot que l'EBF faisait | Pas de bonus de chaleur<Ref id="C8313" /> | Coils supérieures |
+
+## Sources
+
+<Sources />

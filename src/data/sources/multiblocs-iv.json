@@ -1,0 +1,1108 @@
+{
+  "C8200": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "mEnergyHatches.size() == 1 && mExoticEnergyHatches.isEmpty();",
+    "fait": "Multibloc : cas particulier quand il n’y a qu’un seul Energy Hatch ordinaire",
+    "ligne": 1176
+  },
+  "C8201": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "logic.setAvailableAmperage(useSingleAmp ? 1 : getMaxInputAmps());",
+    "fait": "Un seul hatch ordinaire : 1 A compté ; sinon, tous les ampères",
+    "ligne": 1178
+  },
+  "C8202": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "for (MTEHatchEnergy tHatch : validMTEList(mEnergyHatches)) rVoltage += tHatch.getBaseMetaTileEntity()",
+    "fait": "La tension « maximale » d’un multibloc est la somme de ses hatches",
+    "ligne": 1693
+  },
+  "C8203": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "logic.setAvailableVoltage(getAverageInputVoltage());",
+    "fait": "La tension comparée à la recette est la moyenne des hatches",
+    "ligne": 1177
+  },
+  "C8204": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/ParallelHelper.java",
+    "extrait": "(int) Math.min(maxParallelBeforeBatchMode, availableEUt / tRecipeEUt)",
+    "fait": "Les parallèles sont limités par la puissance disponible",
+    "ligne": 479
+  },
+  "C8205": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "double recipePower = recipeEUt * parallel * eutModifier * calculateHeatDiscountMultiplier();",
+    "fait": "L’overclock part de la puissance déjà prise par les parallèles",
+    "ligne": 394
+  },
+  "C8206": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "overclocks = Math.min(maxOverclocks, tiersAbove);",
+    "fait": "Le nombre d’overclocks dépend de la puissance restante",
+    "ligne": 416
+  },
+  "C8207": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "protected int maxTierSkip = 1;",
+    "fait": "Une recette ne peut dépasser la tension moyenne que d’un tier",
+    "ligne": 23
+  },
+  "C8208": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "logic.setBatchSize(isBatchModeEnabled() ? getMaxBatchSize() : 1);",
+    "fait": "Batch Mode : plusieurs lots dans un seul cycle",
+    "ligne": 1166
+  },
+  "C8209": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "return new ProcessingLogic().enablePerfectOverclock();",
+    "fait": "Large Chemical Reactor : overclock parfait",
+    "ligne": 157
+  },
+  "C8210": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialElectrolyzer.java",
+    "extrait": "PARALLEL_PER_TIER = 4;",
+    "fait": "Industrial Electrolyzer : 4 parallèles par tier",
+    "ligne": 54
+  },
+  "C8211": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialElectrolyzer.java",
+    "extrait": "SPEED = 2.8D;",
+    "fait": "Industrial Electrolyzer : 2,8 fois plus rapide",
+    "ligne": 55
+  },
+  "C8212": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialElectrolyzer.java",
+    "extrait": "EU_EFFICIENCY = 0.9D;",
+    "fait": "Industrial Electrolyzer : 0,9 fois l’EU/t",
+    "ligne": 56
+  },
+  "C8213": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialElectrolyzer.java",
+    "extrait": "return (PARALLEL_PER_TIER * GTUtility.getTier(this.getMaxInputVoltage()));",
+    "fait": "Industrial Electrolyzer : les parallèles suivent la somme des tensions",
+    "ligne": 177
+  },
+  "C8214": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchEnergyMulti.java",
+    "extrait": "return Amperes;",
+    "fait": "Hatch multi-ampères : tous ses ampères comptent",
+    "ligne": 148
+  },
+  "C8215": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.eM_energyMulti4_IV.get(1))",
+    "fait": "Il existe un Energy Hatch IV 4 A",
+    "ligne": 716
+  },
+  "C8216": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": "ItemList.Hatch_Energy_IV.get(1),",
+    "fait": "Energy Hatch IV 4 A : 1 Energy Hatch IV",
+    "ligne": 713
+  },
+  "C8217": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.TungstenSteel, 2))",
+    "fait": "Energy Hatch IV 4 A : 2 plaques de Tungstensteel",
+    "ligne": 715
+  },
+  "C8218": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": "ItemList.Transformer_LuV_IV.get(1),",
+    "fait": "Energy Hatch IV 16 A : 1 transformateur LuV vers IV",
+    "ligne": 833
+  },
+  "C8219": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": "CustomItemList.eM_energyMulti4_IV.get(1),",
+    "fait": "Energy Hatch IV 16 A : 1 hatch IV 4 A",
+    "ligne": 834
+  },
+  "C8220": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMixer.java",
+    "extrait": "GLASS_TIER_FOR_MULTI_AMP = VoltageIndex.UIV;",
+    "fait": "Industrial Mixer : verre UIV pour un hatch multi-ampères",
+    "ligne": 70
+  },
+  "C8221": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialElectrolyzer.java",
+    "extrait": ".atLeast(InputBus, OutputBus, InputHatch, OutputHatch, Maintenance, Energy, Muffler)",
+    "fait": "Industrial Electrolyzer : seuls les Energy Hatches ordinaires sont admis",
+    "ligne": 116
+  },
+  "C8222": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialLaserEngraver.java",
+    "extrait": "laser_need_uev",
+    "fait": "Hyper-Intensity Laser Engraver : verre UEV pour un hatch multi-ampères",
+    "ligne": 299
+  },
+  "C8223": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMegaChemicalReactor.java",
+    "extrait": "Energy.or(ExoticEnergy)",
+    "fait": "Mega Chemical Reactor : hatches ordinaires ou multi-ampères",
+    "ligne": 87
+  },
+  "C8224": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMixer.java",
+    "extrait": "if (mExoticEnergyHatches.size() != 1)",
+    "fait": "Un seul hatch multi-ampères par machine",
+    "ligne": 275
+  },
+  "C8225": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMixer.java",
+    "extrait": "if (!mEnergyHatches.isEmpty()) errors.add(",
+    "fait": "Pas de mélange avec un Energy Hatch ordinaire",
+    "ligne": 274
+  },
+  "C8230": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "BASE_PARALLEL_PER_TIER = 4;",
+    "fait": "Industrial Centrifuge : 4 parallèles par tier au départ",
+    "ligne": 81
+  },
+  "C8231": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "return BASE_PARALLEL_PER_TIER + BASE_PARALLEL_PER_TIER * momentum / MOMENTUM_MAX;",
+    "fait": "Industrial Centrifuge : jusqu’à 8 parallèles par tier une fois lancée",
+    "ligne": 250
+  },
+  "C8232": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "return 1.0D / (SPEED + EXTRA_SPEED * momentum / MOMENTUM_MAX);",
+    "fait": "Industrial Centrifuge : la vitesse monte avec l’élan",
+    "ligne": 241
+  },
+  "C8233": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "SPEED = 2.0D;",
+    "fait": "Industrial Centrifuge : 2 fois plus rapide au départ",
+    "ligne": 82
+  },
+  "C8234": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "EXTRA_SPEED = 1.0D;",
+    "fait": "Industrial Centrifuge : 3 fois plus rapide à pleine vitesse",
+    "ligne": 83
+  },
+  "C8235": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "EU_EFFICIENCY = 0.9D;",
+    "fait": "Industrial Centrifuge : 0,9 fois l’EU/t",
+    "ligne": 84
+  },
+  "C8236": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.Machine_EV_Centrifuge,",
+    "fait": "Industrial Centrifuge : 1 Centrifuge EV et des plaques d’Inconel-792",
+    "ligne": 1560
+  },
+  "C8237": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialBendingMachine.java",
+    "extrait": ".addBulkMachineInfo(6, 6f, 1f)",
+    "fait": "Industrial Bending Machine : 6 par tier, 6 fois plus rapide",
+    "ligne": 89
+  },
+  "C8238": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "'F', ItemList.Machine_EV_Bender",
+    "fait": "Industrial Bending Machine : 1 Bending Machine EV",
+    "ligne": 453
+  },
+  "C8239": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "MaterialsAlloy.TANTALLOY_60.getGear(1)",
+    "fait": "Industrial Bending Machine : 1 Gear de Tantalloy-60",
+    "ligne": 452
+  },
+  "C8240": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.Casing_IV, 'M', ItemList.Machine_IV_Electrolyzer",
+    "fait": "Industrial Electrolyzer : 1 Electrolyzer IV",
+    "ligne": 1581
+  },
+  "C8241": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "MaterialsAlloy.STELLITE.getPlate(1), 'C', \"circuitElite\"",
+    "fait": "Industrial Electrolyzer : 4 plaques de Stellite et 1 circuit IV",
+    "ligne": 1580
+  },
+  "C8242": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMixer.java",
+    "extrait": "PARALLEL_PER_TIER = 8;",
+    "fait": "Industrial Mixer : 8 parallèles par tier",
+    "ligne": 67
+  },
+  "C8243": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMixer.java",
+    "extrait": "return 1.0D / (SPEED_INCREASE_TIER + (itemPipeTier + 1));",
+    "fait": "Industrial Mixer : vitesse = tier des Item Pipe Casings + 2",
+    "ligne": 227
+  },
+  "C8244": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/blocks/BlockCasings11.java",
+    "extrait": "register(0, ItemList.Casing_Item_Pipe_Tin);",
+    "fait": "Le Tin Item Pipe Casing est le premier de la série",
+    "ligne": 23
+  },
+  "C8245": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTStructureUtility.java",
+    "extrait": "return meta + 1;",
+    "fait": "Le premier Item Pipe Casing compte pour le tier 1",
+    "ligne": 986
+  },
+  "C8246": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "MaterialsAlloy.MARAGING300.getPlate(1), 'C', \"circuitElite\"",
+    "fait": "Industrial Mixer : 4 plaques de Maraging Steel 300 et 2 circuits IV",
+    "ligne": 1587
+  },
+  "C8247": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "'M', ItemList.Machine_IV_Mixer",
+    "fait": "Industrial Mixer : 1 Mixer IV et 2 plaques de Maraging Steel 250",
+    "ligne": 1588
+  },
+  "C8248": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialWireMill.java",
+    "extrait": "PARALLEL_PER_TIER = 4;",
+    "fait": "Industrial Wire Factory : 4 parallèles par tier",
+    "ligne": 56
+  },
+  "C8249": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialWireMill.java",
+    "extrait": "return 1.0D / (BASE_SPEED + SPEED_INCREASE_TIER * itemPipeTier);",
+    "fait": "Industrial Wire Factory : 1 + 0,5 par tier d’Item Pipe Casing",
+    "ligne": 172
+  },
+  "C8250": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialWireMill.java",
+    "extrait": "EU_EFFICIENCY = 0.75D;",
+    "fait": "Industrial Wire Factory : 0,75 fois l’EU/t",
+    "ligne": 58
+  },
+  "C8251": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.Casing_IV, 'C', \"circuitElite\", 'M', ItemList.Machine_IV_Wiremill",
+    "fait": "Industrial Wire Factory : 1 Wiremill IV, 2 circuits IV, 4 IV Machine Casings",
+    "ligne": 1574
+  },
+  "C8252": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialExtruder.java",
+    "extrait": ".addBulkMachineInfo(6, 3.5f, 1f)",
+    "fait": "Industrial Extrusion Machine : 6 par tier, 3,5 fois plus rapide",
+    "ligne": 105
+  },
+  "C8253": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "ItemList.Electric_Piston_IV, 'M', ItemList.Machine_IV_Extruder",
+    "fait": "Industrial Extrusion Machine : 1 Extruder IV et 2 Electric Pistons IV",
+    "ligne": 782
+  },
+  "C8254": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCuttingMachine.java",
+    "extrait": "TungstenTitaniumCarbide(2, 2.5D, 0.9D, VoltageIndex.LuV, false),",
+    "fait": "Cutting Factory, première lame : 2 par tier, 2,5 fois plus rapide, 0,9 fois l’EU/t, hatches LuV au plus",
+    "ligne": 115
+  },
+  "C8255": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "'M', ItemList.Machine_IV_Cutter",
+    "fait": "Industrial Cutting Factory : 1 Cutting Machine IV",
+    "ligne": 755
+  },
+  "C8256": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FormingPressRecipes.java",
+    "extrait": "MaterialsAlloy.TUNGSTEN_TITANIUM_CARBIDE.getGear(16),",
+    "fait": "Première lame : 16 Gears de Tungsten Titanium Carbide",
+    "ligne": 243
+  },
+  "C8257": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FormingPressRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "Première lame : Forming Press IV",
+    "ligne": 250
+  },
+  "C8258": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialLaserEngraver.java",
+    "extrait": "SPEED_BONUS = 3.5D;",
+    "fait": "Hyper-Intensity Laser Engraver : 3,5 fois plus rapide",
+    "ligne": 75
+  },
+  "C8259": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialLaserEngraver.java",
+    "extrait": "EU_MODIFIER = 0.8D;",
+    "fait": "Hyper-Intensity Laser Engraver : 0,8 fois l’EU/t",
+    "ligne": 76
+  },
+  "C8260": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialLaserEngraver.java",
+    "extrait": "laserAmps = (int) Math.cbrt(laserSource.maxAmperesOut());",
+    "fait": "Parallèles = racine cubique des ampères de la Laser Source Hatch",
+    "ligne": 132
+  },
+  "C8261": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "'A', ItemList.Machine_IV_LaserEngraver, 'F',",
+    "fait": "Hyper-Intensity Laser Engraver : 1 Laser Engraver IV",
+    "ligne": 704
+  },
+  "C8262": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.LuV), 'C', NITINOL_60.getPlate(1), 'E',",
+    "fait": "Hyper-Intensity Laser Engraver : 1 circuit LuV, plaques de Nitinol 60",
+    "ligne": 705
+  },
+  "C8263": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMassSolidifier.java",
+    "extrait": "PARALLELS_PER_TIER = 10;",
+    "fait": "Mass Solidifier : 10 parallèles par tier",
+    "ligne": 79
+  },
+  "C8264": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMassSolidifier.java",
+    "extrait": "MAX_SPEEDUP = 3.0D;",
+    "fait": "Mass Solidifier : jusqu’à 3 fois plus rapide",
+    "ligne": 77
+  },
+  "C8265": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMassSolidifier.java",
+    "extrait": "EU_MODIFIER = 0.8D;",
+    "fait": "Mass Solidifier : 0,8 fois l’EU/t",
+    "ligne": 78
+  },
+  "C8266": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "new Object[] { \"CFC\", \"EAE\", \"CFC\", 'A', ItemList.Machine_IV_FluidSolidifier, 'E',",
+    "fait": "Mass Solidifier : 1 Fluid Solidifier IV ; F, le circuit, y est 2 fois",
+    "ligne": 734
+  },
+  "C8267": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "ItemList.Electric_Pump_IV, 'F', OrePrefixes.circuit.get(Materials.LuV), 'C',",
+    "fait": "Mass Solidifier : circuits LuV et 2 Electric Pumps IV",
+    "ligne": 735
+  },
+  "C8268": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreWashingPlant.java",
+    "extrait": ".addBulkMachineInfo(4, 5f, 1f)",
+    "fait": "Ore Washing Plant : 4 par tier, 5 fois plus rapide",
+    "ligne": 116
+  },
+  "C8269": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "ItemList.Machine_EV_OreWasher, 'T', MaterialsAlloy.TALONITE.getPlate(1), 'C', \"circuitData\"",
+    "fait": "Ore Washing Plant : 1 Ore Washing Plant simple EV, 1 circuit EV, Talonite",
+    "ligne": 721
+  },
+  "C8270": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMacerator.java",
+    "extrait": "PARALLEL_T1 = 2;",
+    "fait": "Industrial Maceration Stack : 2 parallèles par tier",
+    "ligne": 94
+  },
+  "C8271": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMacerator.java",
+    "extrait": "SPEED_T1 = 1.6D;",
+    "fait": "Industrial Maceration Stack : 1,6 fois plus rapide",
+    "ligne": 97
+  },
+  "C8272": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "new Object[] { \"PMP\", \"MCM\", \"PMP\", 'P', OrePrefixes.plate.get(Materials.Titanium), 'M',",
+    "fait": "Industrial Maceration Stack : la machine simple y est 4 fois",
+    "ligne": 489
+  },
+  "C8273": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "ItemList.Machine_EV_Macerator, 'C', \"circuitData\"",
+    "fait": "Industrial Maceration Stack : Macerators EV et 1 circuit EV",
+    "ligne": 490
+  },
+  "C8280": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Machine_IV_AlloySmelter.get(1),",
+    "fait": "Alloy Blast Smelter : 1 Alloy Smelter IV",
+    "ligne": 3358
+  },
+  "C8281": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_EV).addTo(assemblerRecipes);",
+    "fait": "Contrôleur de l’Alloy Blast Smelter : recette EV à l’Assembler",
+    "ligne": 3363
+  },
+  "C8282": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTEAlloyBlastSmelter.java",
+    "extrait": "{ \"A~A\", \"AAA\", \"AAA\" } };",
+    "fait": "Alloy Blast Smelter : contrôleur au milieu de la face avant, étage du bas",
+    "ligne": 63
+  },
+  "C8283": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTEAlloyBlastSmelter.java",
+    "extrait": "{ \"BBB\", \"B-B\", \"BBB\" },",
+    "fait": "Alloy Blast Smelter : deux anneaux de coils, creux au centre",
+    "ligne": 61
+  },
+  "C8284": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTEAlloyBlastSmelter.java",
+    "extrait": ".addCasing(\"16\", Casings.BlastSmelterHeatContainmentCoil",
+    "fait": "Alloy Blast Smelter : 16 Heat Containment Coils",
+    "ligne": 89
+  },
+  "C8285": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTEAlloyBlastSmelter.java",
+    "extrait": ".addCasing(\"3-12\", Casings.BlastSmelterCasing",
+    "fait": "Alloy Blast Smelter : 3 casings au moins",
+    "ligne": 90
+  },
+  "C8286": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTEAlloyBlastSmelter.java",
+    "extrait": ".atLeast(InputBus, InputHatch, OutputBus, OutputHatch, Maintenance, Energy, Muffler)",
+    "fait": "Alloy Blast Smelter : hatches admis sur les étages du haut et du bas",
+    "ligne": 110
+  },
+  "C8287": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTEAlloyBlastSmelter.java",
+    "extrait": "if (GTUtility.getTier(getAverageInputVoltage()) < GTUtility.getTier(recipe.mEUt))",
+    "fait": "Alloy Blast Smelter : recette refusée si son tier dépasse la moyenne des hatches",
+    "ligne": 184
+  },
+  "C8288": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/RecipeGenBlastSmelter.java",
+    "extrait": "fluidAmount = 144 * inputStackCount;",
+    "fait": "Alloy Blast Smelter : 144 L par poudre",
+    "ligne": 158
+  },
+  "C8289": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/RecipeGenBlastSmelter.java",
+    "extrait": "builder.circuit(mMaterialListSize);",
+    "fait": "Alloy Blast Smelter : le circuit porte le nombre d’ingrédients",
+    "ligne": 169
+  },
+  "C8290": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/RecipeGenBlastSmelter.java",
+    "extrait": "duration = 20 * tier * 10;",
+    "fait": "Alloy Blast Smelter : durée de 200 ticks par tier jusqu’au tier 4",
+    "ligne": 75
+  },
+  "C8291": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/RecipeGenBlastSmelter.java",
+    "extrait": "long aVoltage = VP[tier];",
+    "fait": "Alloy Blast Smelter : la tension suit le tier du matériau",
+    "ligne": 69
+  },
+  "C8292": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/RecipeGenBlastSmelter.java",
+    "extrait": "final int mathmatics = (r * 1000);",
+    "fait": "Alloy Blast Smelter : 1 000 L par part de gaz ou de liquide",
+    "ligne": 141
+  },
+  "C8293": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/material/MaterialsAlloy.java",
+    "extrait": "MaterialsElements.getInstance().COBALT, 35)",
+    "fait": "Stellite : 35 parts de Cobalt",
+    "ligne": 276
+  },
+  "C8294": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/material/MaterialsAlloy.java",
+    "extrait": "MaterialsElements.getInstance().CHROMIUM, 35)",
+    "fait": "Stellite : 35 parts de Chrome",
+    "ligne": 277
+  },
+  "C8295": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/material/MaterialsAlloy.java",
+    "extrait": "MaterialsElements.getInstance().MANGANESE, 20)",
+    "fait": "Stellite : 20 parts de Manganese",
+    "ligne": 278
+  },
+  "C8296": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/material/MaterialsAlloy.java",
+    "extrait": "MaterialsElements.getInstance().TITANIUM, 10)",
+    "fait": "Stellite : 10 parts de Titanium",
+    "ligne": 279
+  },
+  "C8297": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/material/MaterialsAlloy.java",
+    "extrait": "4310, // Melting Point in C",
+    "fait": "Stellite : fusion à 4 310, donc matériau de tier 4",
+    "ligne": 270
+  },
+  "C8298": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/util/minecraft/MaterialUtils.java",
+    "extrait": "MathUtils.roundToClosestInt(aMeltingPoint / 1000f)",
+    "fait": "Tier d’un alliage GT++ : point de fusion divisé par 1 000, arrondi",
+    "ligne": 144
+  },
+  "C8299": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/RecipeGenFluids.java",
+    "extrait": ".fluidInputs(material.getFluidStack(144))",
+    "fait": "Fluid Solidifier : 144 L pour 1 lingot",
+    "ligne": 52
+  },
+  "C8300": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/RecipeGenFluids.java",
+    "extrait": ".itemInputs(ItemList.Shape_Mold_Ingot.get(0))",
+    "fait": "Fluid Solidifier : le moule à lingot n’est pas consommé",
+    "ligne": 50
+  },
+  "C8301": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/RecipeGenFluids.java",
+    "extrait": ".duration(3 * SECONDS)",
+    "fait": "Fluid Solidifier : 3 s par lingot",
+    "ligne": 53
+  },
+  "C8302": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": ".itemInputs(Materials.Titanium.getDust(3), Materials.Nickel.getDust(2))",
+    "fait": "Nitinol 60 : 3 Titanium et 2 Nickel",
+    "ligne": 986
+  },
+  "C8303": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "Nitinol 60 : recette IV à l’Alloy Blast Smelter",
+    "ligne": 989
+  },
+  "C8304": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/material/MaterialsAlloy.java",
+    "extrait": "MaterialsElements.getInstance().HYDROGEN, 10)",
+    "fait": "Le Grisium contient de l’Hydrogen",
+    "ligne": 501
+  },
+  "C8305": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/material/MaterialsAlloy.java",
+    "extrait": "\"Grisium\", // Material Name",
+    "fait": "Nom en jeu : Grisium",
+    "ligne": 488
+  },
+  "C8306": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/material/MaterialsAlloy.java",
+    "extrait": "MaterialsElements.getInstance().MOLYBDENUM, 10)",
+    "fait": "Talonite : quatre ingrédients aussi, dont le Molybdenum",
+    "ligne": 294
+  },
+  "C8307": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/RecipeGenFluids.java",
+    "extrait": ".eut(material.voltageMultiplier)",
+    "fait": "Fluid Solidifier : la tension suit le tier du matériau",
+    "ligne": 54
+  },
+  "C8310": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvEBF.java",
+    "extrait": "return 8;",
+    "fait": "Volcanus : 8 parallèles",
+    "ligne": 304
+  },
+  "C8311": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvEBF.java",
+    "extrait": "}.setSpeedBonus(1.0D / 2.2D)",
+    "fait": "Volcanus : 2,2 fois plus rapide",
+    "ligne": 259
+  },
+  "C8312": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvEBF.java",
+    "extrait": ".setEuModifier(0.9D)",
+    "fait": "Volcanus : 0,9 fois l’EU/t",
+    "ligne": 260
+  },
+  "C8313": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvEBF.java",
+    "extrait": "return recipe.mSpecialValue <= getCoilLevel().getHeat()",
+    "fait": "Volcanus : seule la chaleur des coils compte",
+    "ligne": 247
+  },
+  "C8314": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvEBF.java",
+    "extrait": "PYROTHEUM_PER_SECOND = 10;",
+    "fait": "Volcanus : 10 L de Pyrotheum par seconde",
+    "ligne": 80
+  },
+  "C8315": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvEBF.java",
+    "extrait": "this.causeMaintenanceIssue();",
+    "fait": "Volcanus à sec : un problème de maintenance en plus de l’arrêt",
+    "ligne": 279
+  },
+  "C8316": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GregtechItemList.Gregtech_Computer_Cube.get(1))",
+    "fait": "Volcanus : 1 Computer Cube",
+    "ligne": 1828
+  },
+  "C8317": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_IV).addTo(assemblerRecipes);",
+    "fait": "Contrôleur du Volcanus : recette IV",
+    "ligne": 1830
+  },
+  "C8318": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachines.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.ZPM, 2))",
+    "fait": "Computer Cube : 2 circuits ZPM",
+    "ligne": 41
+  },
+  "C8319": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECryogenicFreezer.java",
+    "extrait": "PARALLELS = 16;",
+    "fait": "Cryogenic Freezer : 16 parallèles",
+    "ligne": 64
+  },
+  "C8320": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECryogenicFreezer.java",
+    "extrait": "SPEED_BONUS = 3.0D;",
+    "fait": "Cryogenic Freezer : 3 fois plus rapide",
+    "ligne": 65
+  },
+  "C8321": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECryogenicFreezer.java",
+    "extrait": "EU_MODIFIER = 0.9D;",
+    "fait": "Cryogenic Freezer : 0,9 fois l’EU/t",
+    "ligne": 66
+  },
+  "C8322": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECryogenicFreezer.java",
+    "extrait": "CRYOTHEUM_PER_SECOND = 10;",
+    "fait": "Cryogenic Freezer : 10 L de Cryotheum par seconde",
+    "ligne": 67
+  },
+  "C8323": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "MaterialsAlloy.LEAGRISIUM.getPlateDouble(2),",
+    "fait": "Cryogenic Freezer : 2 doubles plaques de Grisium",
+    "ligne": 1836
+  },
+  "C8324": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.CryogenicFreezer.get(1)).duration(10 * SECONDS).eut(TierEU.RECIPE_IV)",
+    "fait": "Contrôleur du Cryogenic Freezer : recette IV",
+    "ligne": 1841
+  },
+  "C8325": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GregtechItemList.Gregtech_Computer_Cube.get(1))",
+    "fait": "Cryogenic Freezer : 1 Computer Cube",
+    "ligne": 1840
+  },
+  "C8326": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvEBF.java",
+    "extrait": ".addCasing(\"16\", StatCollector.translateToLocal(\"GT5U.structure.heating_coil\"), true)",
+    "fait": "Volcanus : 16 coils",
+    "ligne": 123
+  },
+  "C8330": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMegaChemicalReactor.java",
+    "extrait": "PARALLELS = 256;",
+    "fait": "Mega Chemical Reactor : 256 parallèles",
+    "ligne": 62
+  },
+  "C8331": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMegaChemicalReactor.java",
+    "extrait": "return new ProcessingLogic().enablePerfectOverclock()",
+    "fait": "Mega Chemical Reactor : overclock parfait",
+    "ligne": 175
+  },
+  "C8332": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Machine_Multi_LargeChemicalReactor.get(64),",
+    "fait": "Mega Chemical Reactor : 64 Large Chemical Reactors",
+    "ligne": 1162
+  },
+  "C8333": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV / 2)",
+    "fait": "Mega Chemical Reactor : recette LuV à l’Assembly Line",
+    "ligne": 1175
+  },
+  "C8334": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Distillation_Tower.get(64),",
+    "fait": "Mega Distillation Tower : 64 Distillation Towers",
+    "ligne": 1140
+  },
+  "C8335": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV / 2)",
+    "fait": "Mega Distillation Tower : recette LuV",
+    "ligne": 1153
+  },
+  "C8336": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMegaDistillationTower.java",
+    "extrait": "TOWER_SPEED = 1.5D;",
+    "fait": "Mega Distillation Tower : 1,5 fois plus rapide en mode tour",
+    "ligne": 567
+  },
+  "C8337": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.OilCracker.get(64),",
+    "fait": "Mega Oil Cracker : 64 Oil Crackers",
+    "ligne": 1184
+  },
+  "C8338": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Casing_Coil_Naquadah.get(8),",
+    "fait": "Mega Oil Cracker : 8 coils de Naquadah",
+    "ligne": 1190
+  },
+  "C8339": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GregtechItemList.Machine_Adv_BlastFurnace.get(8),",
+    "fait": "Exothermic Hearth : 8 Volcanus",
+    "ligne": 1116
+  },
+  "C8340": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Machine_Multi_BlastFurnace.get(64),",
+    "fait": "Exothermic Hearth : 64 Electric Blast Furnaces",
+    "ligne": 1115
+  },
+  "C8341": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM / 2)",
+    "fait": "Exothermic Hearth : recette ZPM",
+    "ligne": 1131
+  },
+  "C8342": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Machine_Multi_VacuumFreezer.get(64),",
+    "fait": "Endothermic Fridge : 64 Vacuum Freezers",
+    "ligne": 1090
+  },
+  "C8343": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.CryogenicFreezer.get(8),",
+    "fait": "Endothermic Fridge : 8 Cryogenic Freezers",
+    "ligne": 1091
+  },
+  "C8344": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM / 2)",
+    "fait": "Endothermic Fridge : recette ZPM",
+    "ligne": 1106
+  },
+  "C8345": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMegaChemicalReactor.java",
+    "extrait": "if (this.glassTier < VoltageIndex.UV) {",
+    "fait": "Mega Chemical Reactor : contrôle du verre UV pour les hatches multi-ampères",
+    "ligne": 214
+  },
+  "C8350": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "mEfficiency = (10000 - (getIdealStatus() - getRepairStatus()) * 1000);",
+    "fait": "Maintenance : 10 % d’efficacité en moins par problème",
+    "ligne": 1139
+  },
+  "C8351": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "getRandomNumber(6000) == 0",
+    "fait": "Maintenance : 1 chance sur 6 000 à chaque tirage",
+    "ligne": 1528
+  },
+  "C8352": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "if (mRuntime++ > 1000) {",
+    "fait": "Maintenance : un tirage tous les 1 000 ticks de marche environ",
+    "ligne": 1526
+  },
+  "C8353": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "stopMachine(ShutDownReasonRegistry.NO_REPAIR);",
+    "fait": "Maintenance : arrêt quand plus rien n’est réparé",
+    "ligne": 1523
+  },
+  "C8354": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "'M', ItemList.Hull_LuV, 'H', ItemList.Hatch_Maintenance, 'A',",
+    "fait": "Auto Maintenance Hatch : 1 LuV Machine Hull",
+    "ligne": 2728
+  },
+  "C8355": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.Robot_Arm_LuV, 'C', OrePrefixes.circuit.get(Materials.ZPM) });",
+    "fait": "Auto Maintenance Hatch : Robot Arms LuV et circuits ZPM",
+    "ligne": 2729
+  },
+  "C8356": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Energy_LapotronicOrb.get(4),",
+    "fait": "Drone Centre : 4 Lapotronic Energy Orbs",
+    "ligne": 653
+  },
+  "C8357": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Sensor_IV.get(2),",
+    "fait": "Drone Centre : 2 Sensors IV",
+    "ligne": 652
+  },
+  "C8358": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "Drone Centre : recette IV",
+    "ligne": 660
+  },
+  "C8359": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Sensor_IV.get(1),",
+    "fait": "Drone Downlink Module : 1 Sensor IV",
+    "ligne": 667
+  },
+  "C8360": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchMuffler.java",
+    "extrait": "(100F - 12.5F * ((float) mTier - 1F)) / 100F",
+    "fait": "Muffler Hatch : 12,5 % de pollution en moins par tier au-dessus de LV",
+    "ligne": 190
+  },
+  "C8361": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchMuffler.java",
+    "extrait": "getAirAtSide(getBaseMetaTileEntity().getFrontFacing());",
+    "fait": "Muffler Hatch : il faut de l’air devant",
+    "ligne": 194
+  },
+  "C8362": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "stopMachine(ShutDownReasonRegistry.POLLUTION_FAIL);",
+    "fait": "Muffler bouché : arrêt",
+    "ligne": 841
+  },
+  "C8363": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "pollutionPerSecondMultiABS=200",
+    "fait": "Alloy Blast Smelter : 200 par seconde",
+    "ligne": 126
+  },
+  "C8364": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "pollutionPerSecondMultiAdvEBF=500",
+    "fait": "Volcanus : 500 par seconde",
+    "ligne": 135
+  },
+  "C8365": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "pollutionPerSecondMultiIndustrialElectrolyzer=300",
+    "fait": "Industrial Electrolyzer : 300 par seconde",
+    "ligne": 171
+  },
+  "C8366": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "pollutionPerSecondMultiIndustrialMixer=800",
+    "fait": "Industrial Mixer : 800 par seconde",
+    "ligne": 189
+  },
+  "C8367": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "pollutionPerSecondMultiIndustrialExtruder=1000",
+    "fait": "Industrial Extrusion Machine : 1 000 par seconde",
+    "ligne": 174
+  },
+  "C8368": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "pollutionPerSecondMultiIndustrialVacuumFreezer=500",
+    "fait": "Cryogenic Freezer : 500 par seconde",
+    "ligne": 216
+  },
+  "C8369": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "pollutionSmogLimit=550000",
+    "fait": "Smog dès 550 000",
+    "ligne": 307
+  },
+  "C8370": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "pollutionPoisonLimit=750000",
+    "fait": "Poison dès 750 000",
+    "ligne": 252
+  },
+  "C8371": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "pollutionSourRainLimit=2000000",
+    "fait": "Pluie acide dès 2 000 000",
+    "ligne": 310
+  },
+  "C8372": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEExothermicHearth.java",
+    "extrait": "pollutionPerSecond = 400 * 256;",
+    "fait": "Exothermic Hearth : 102 400 par seconde",
+    "ligne": 392
+  },
+  "Q8200": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MallardRustSmell-AAAAAAAAAAAAAAAAAAAFiA==.json",
+    "extrait": "use a single multiblock for many different extruder shapes. They also act as cleanrooms where needed.",
+    "fait": "Les multiblocs ouverts par l’Alloy Blast Smelter servent de cleanroom et travaillent sans cellules",
+    "ligne": 24
+  },
+  "Q8201": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/FrozenStiff-AAAAAAAAAAAAAAAAAAAH8w==.json",
+    "extrait": "It must be supplied with Cryotheum via a Cryotheum Cooling Hatch",
+    "fait": "Le Cryotheum entre par un Cryotheum Cooling Hatch",
+    "ligne": 24
+  },
+  "Q8202": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/DronesarenotDron-prKPwVNgSgOE1NGPiEEF-g==.json",
+    "extrait": "It requires no power",
+    "fait": "Le Drone Centre ne consomme pas d’énergie, il lui faut un drone",
+    "ligne": 20
+  },
+  "Q8203": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/InsaneVoltageMul-RFgYQ7LAQD-p1gHMaeg5Sg==.json",
+    "extrait": "just by having the respective IV singleblock equivalent",
+    "fait": "Beaucoup de multiblocs demandent la machine simple IV équivalente",
+    "ligne": 24
+  }
+}

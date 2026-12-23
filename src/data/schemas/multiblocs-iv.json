@@ -1,0 +1,100 @@
+{
+  "iv-atelier-alliages": {
+    "alt": "Un Alloy Blast Smelter de 3 × 3 sur 4 de haut : contrôleur au milieu de la face avant, Input Hatch, Input Bus et Output Hatch (ME) côté est, deux anneaux de coils, Muffler Hatch au centre du toit. À droite, le sous-réseau vert, un Fluid Solidifier et les deux ME Dual Interfaces du réseau principal.",
+    "canaux": 2,
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "u": "muffler",
+      "n": "hatch-energie:n",
+      "w": "maintenance:o",
+      "1": "hatch-entree-fluide:e",
+      "2": "bus-entree:e",
+      "O": "hatch-me-fluide:e@B",
+      "x": "smart@B+storage-bus-fluide:o",
+      "y": "smart@B+storage-bus:o",
+      "v": "smart@B+storage-bus-fluide:e",
+      "z": "smart@B+interface:s+fibre:e",
+      "G": "machine:e",
+      "I": "interface",
+      "R": "interface"
+    },
+    "noms": {
+      "K": "Alloy Blast Smelter",
+      "#": "Blast Smelter Casing Block",
+      "o": "Blast Smelter Heat Containment Coil",
+      "G": "Fluid Solidifier, moule à lingot",
+      "I": "ME Dual Interface aux patterns",
+      "R": "ME Dual Interface de retour"
+    },
+    "vues": [
+      {
+        "titre": "L’atelier d’alliages, forme réelle",
+        "etages": [
+          [
+            "eeeeee.",
+            "n#1x.e.",
+            "w#2yvG.",
+            "#KOzSR.",
+            "...IS..",
+            "SSSSS.."
+          ],
+          [
+            ".......",
+            "ooo....",
+            "o.o....",
+            "ooo....",
+            ".......",
+            "......."
+          ],
+          [
+            ".......",
+            "ooo....",
+            "o.o....",
+            "ooo....",
+            ".......",
+            "......."
+          ],
+          [
+            ".......",
+            "###....",
+            "#u#....",
+            "###....",
+            ".......",
+            "......."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 4.6,
+            "z": 2.5,
+            "texte": "Muffler Hatch, air au-dessus"
+          },
+          {
+            "x": 3.5,
+            "y": 1.8,
+            "z": 1.4,
+            "texte": "Sous-réseau : 5 canaux"
+          },
+          {
+            "x": 5.6,
+            "y": 1.8,
+            "z": 2.4,
+            "texte": "Fluid Solidifier"
+          },
+          {
+            "x": 0.8,
+            "y": 1.6,
+            "z": 5.5,
+            "texte": "Vers le réseau principal"
+          }
+        ],
+        "angle": [
+          1.0,
+          0.6
+        ]
+      }
+    ]
+  }
+}
