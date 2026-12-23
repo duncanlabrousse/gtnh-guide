@@ -1,0 +1,97 @@
+---
+title: Dépannage
+description: Du symptôme à la solution, pour un réseau AE2 en 2.9 qui ne répond plus.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : trouver la panne en suivant toujours le même ordre.
+- **À retenir** : énergie, puis canaux, puis stockage, puis craft. Une panne d'énergie imite toutes les autres. <Conseil />
+- **Outils** : le Network Tool pour la consommation, le Network Visualization Tool pour le tracé des canaux.<Ref id="Q19 Q212" />
+
+## Les quatre questions
+
+1. **Le réseau a-t-il du courant ?** Clique dessus avec le Network Tool. Compare la réserve et la consommation.<Ref id="Q212" />
+2. **L'appareil a-t-il un canal ?** Regarde les traits du Smart Cable qui le dessert.<Ref id="Q22" />
+3. **Le stockage accepte-t-il l'objet ?** Vert, il reste de la place. Orange, il n'y a plus de type libre.<Ref id="Q223 Q214" />
+4. **Un CPU est-il libre ?** Un CPU occupé refuse toute autre commande.<Ref id="C58" />
+
+Arrête-toi à la première réponse « non ». C'est elle qu'il faut réparer.
+
+## Rien ne marche
+
+| Symptôme | Cause probable | Solution |
+|---|---|---|
+| Tout s'est éteint après la pose d'un appareil, sans contrôleur | Le 9ᵉ canal fait tomber le réseau entier<Ref id="C08" /> | Retire-le, puis pose un ME Controller |
+| Tout s'est éteint après la pose d'un contrôleur ou d'un pont | Deux groupes de contrôleurs sur un réseau : aucun canal<Ref id="C06 C54" /> | Retire l'un des deux, ou sépare en deux réseaux |
+| Le contrôleur s'est coupé après un agrandissement | Un bloc est encadré sur deux axes<Ref id="C04 C05" /> | Reviens à une colonne, un anneau ou un cadre |
+| Le réseau s'éteint par à-coups | La réserve d'énergie est trop petite pour les pics<Ref id="G101" /> | Ajoute une Energy Cell<Ref id="Q05" /> |
+| Il met du temps à se rallumer | Il attend 30 ticks stables<Ref id="C121" /> | Normal. Si ça se répète, l'alimentation est trop faible |
+
+## Un appareil reste éteint
+
+<Schema id="panne-neuvieme" quantites={false} legende="Première vue, neuf appareils sur un câble qui porte huit canaux. Seconde vue, les mêmes neuf répartis sur plusieurs branches d'une dorsale." />
+
+| Symptôme | Cause probable | Solution |
+|---|---|---|
+| Un seul appareil éteint au bout d'une branche | Le câble normal a déjà ses 8 canaux<Ref id="C01" /> | Ouvre une nouvelle branche |
+| Toute une dorsale est pleine | 32 canaux au plus par face de contrôleur<Ref id="C02" /> | Pars d'une autre face |
+| Un appareil proche est éteint, un plus loin marche | Deux groupes se touchent et leurs canaux se mélangent<Ref id="C56 G13" /> | Laisse une case vide entre eux |
+| Un bus refuse de se poser | Le câble est dense<Ref id="C25 C26" /> | Ajoute un morceau de câble normal |
+| Deux câbles ne se rejoignent pas | Leurs couleurs diffèrent<Ref id="C36" /> | Même couleur, ou un câble Fluix entre les deux |
+| Un P2P Tunnel ne donne aucun canal | Il passe dans un autre P2P ME<Ref id="C17" /> | Fais-le partir du contrôleur |
+| Le Wireless Connector refuse la liaison | Les deux blocs sont dans des dimensions différentes<Ref id="C20" /> | Prends un [Quantum Bridge](/ae2/relier-des-bases/) |
+
+<Schema id="panne-contact" quantites={false} legende="Des ME Drives collés relient les deux branches. Les canaux passent alors de l'une à l'autre." />
+
+## Le stockage se comporte mal
+
+| Symptôme | Cause probable | Solution |
+|---|---|---|
+| Il reste des octets, mais un nouvel objet est refusé | Les 63 types sont pris<Ref id="C40 Q214" /> | Ajoute une cellule |
+| Un objet filtré n'entre plus nulle part | Une Sticky Card interdit le surplus ailleurs<Ref id="C39" /> | Agrandis ce stockage ou retire la carte |
+| Le vrac reste dans les cellules générales | Il y était avant la nouvelle priorité<Ref id="G402" /> | Passe les cellules dans un ME IO Port |
+| Des objets disparaissent | Une Void Cell sans partition est trop prioritaire<Ref id="Q400 G404" /> | Partitionne-la |
+| Le principal ne voit pas le sous-réseau | L'Interface de liaison garde un stock<Ref id="C901" /> | Vide sa configuration |
+
+Les priorités et les partitions sont détaillées dans [Stockage](/ae2/stockage/), les liaisons dans [Sous-réseaux](/ae2/sous-reseaux/).
+
+## L'autocraft se bloque
+
+| Symptôme | Cause probable | Solution |
+|---|---|---|
+| Le bouton Start est grisé | Il manque un ingrédient, ou aucun CPU ne convient<Ref id="C513 C514" /> | Lis la ligne Missing, puis libère un CPU |
+| Le CPU ne se forme pas | Un trou dans le pavé, ou un autre CPU collé<Ref id="C502 C503" /> | Bouche avec une Crafting Unit, ou écarte |
+| La commande reste en attente à la fin | Le produit n'est pas rentré dans le réseau<Ref id="G12" /> | Retour par ME Interface ou Import Bus, jamais par Storage Bus |
+| La machine a tout reçu mais ne démarre pas | Mauvais circuit dans la Ghost Circuit Slot<Ref id="C621" /> | Corrige le circuit |
+| L'Interface ne pousse plus rien | Un ancien lot n'a pas pu entrer en entier<Ref id="C623" /> | Vide les entrées de la machine |
+| Deux recettes se mélangent | Le Blocking Mode ignore les circuits et les moules<Ref id="C602" /> | Une machine par numéro de circuit |
+| Un Level Maintainer reste en Idling sous le seuil | Aucun CPU libre<Ref id="C1008" /> | [Réserve-lui un CPU](/ae2/stocks-minimum/) |
+
+## Recommandé
+
+<Recommande>
+- **Note la dernière chose que tu as posée.** C'est presque toujours elle. <Conseil />
+- **Défais une étape à la fois**, puis regarde les Smart Cables avant de continuer. <Conseil />
+- **Coupe le réseau en deux** pour une panne introuvable : débranche une dorsale, puis l'autre. <Conseil />
+- **Lis l'écran du CPU.** Il donne la raison de l'attente.<Ref id="C632" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Ajouter un contrôleur pour avoir plus de canaux.** Séparé du premier, il coupe tout.<Ref id="C06" />
+- **Casser un ME Drive pour voir.** Le problème est rarement là, et tu perds ton repère. <Conseil />
+- **Annuler une commande avant d'avoir vidé la machine.** Ses ingrédients restent dedans et bloquent la suivante. <Conseil />
+</AEviter>
+
+## Sources
+
+<Sources />

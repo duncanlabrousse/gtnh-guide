@@ -1,0 +1,25 @@
+{
+  "panne-neuvieme": {
+    "alt": "Une branche de câble normal portant neuf ME Interfaces : la dernière n'a pas de canal. À côté, la même branche coupée en deux depuis une dorsale dense.",
+    "panne": true,
+    "vues": [
+      {
+        "titre": "En panne : 9 sur une branche",
+        "etages": [["..IIIII", "CSSSSSS", "..IIII."]],
+        "etiquettes": [{ "x": 6.5, "y": 1.4, "z": 0.5, "texte": "Pas de canal pour l'un d'eux" }]
+      },
+      {
+        "titre": "Réparé : plusieurs branches",
+        "etages": [["..III.II", "..SSS.SS", "CDDDDDD.", "..S.....", "..SSSS..", "..IIII.."]],
+        "etiquettes": [{ "x": 3, "y": 1.4, "z": 2.5, "texte": "Dorsale dense" }]
+      }
+    ]
+  },
+  "panne-contact": {
+    "alt": "Deux branches dont les ME Drives se touchent, puis les mêmes branches séparées par une case vide.",
+    "vues": [
+      { "titre": "À éviter : les deux groupes se touchent", "etages": [["CDDDDD", ".S..S.", ".SMMS.", ".SMMS."]] },
+      { "titre": "Correct : une case vide entre eux", "etages": [["CDDDDDD", ".S...S.", ".SM.MS.", ".SM.MS."]] }
+    ]
+  }
+}

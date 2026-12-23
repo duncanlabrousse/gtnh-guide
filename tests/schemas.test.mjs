@@ -51,7 +51,9 @@ for (const [id, schema] of Object.entries(schemas)) {
 
     for (const [r, b] of Object.entries(reseaux)) {
       if (b.controleur) {
-        test(`${nom} : réseau ${r}, ${b.demandes} canaux demandés, tous servis`, () => assert.equal(b.servis, b.demandes));
+        // « panne » : la première vue montre volontairement un appareil sans canal.
+        const manque = schema.panne && vue === schema.vues[0] ? 1 : 0;
+        test(`${nom} : réseau ${r}, ${b.demandes} canaux demandés, ${b.demandes - manque} servis`, () => assert.equal(b.servis, b.demandes - manque));
       } else {
         test(`${nom} : réseau ${r} sans contrôleur, 8 canaux au plus`, () => assert.ok(b.demandes <= 8, `${b.demandes} canaux`));
       }
