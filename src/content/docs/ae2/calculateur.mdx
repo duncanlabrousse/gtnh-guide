@@ -1,0 +1,29 @@
+---
+title: Calculateur de canaux
+description: Du nombre d'appareils au nombre de câbles, de faces de contrôleur et de P2P Tunnels.
+---
+
+import Calculateur from '../../../components/Calculateur.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+Compte tes appareils, le calculateur donne le câblage. Pour savoir ce qui prend un canal, vois [le tableau de la page Contrôleur et câblage](/ae2/controleur-et-cablage/#qui-consomme-un-canal-).
+
+<Calculateur />
+
+## Comment c'est calculé
+
+- 8 appareils par branche, 32 par dorsale dense, 32 par face de contrôleur.<Ref id="C01 C02" />
+- Une colonne de N contrôleurs offre 4 × N + 2 faces, avec 7 blocs au maximum.<Ref id="C03 C04" />
+- Un P2P Tunnel à chaque bout d'une dorsale, un canal chacun, 8 par câble porteur.<Ref id="C15 Q02" />
+- 30 AE/t par bloc contrôleur.<Ref id="C11 C12" />
+- Chaque canal en transit coûte de l'énergie à chaque bloc de dorsale.<Ref id="C10 C12 C55" />
+
+Les branches et les appareils ajoutent leur propre consommation, non comptée ici.
+
+Le résultat est un minimum. Garde une ou deux faces libres pour la suite. <Conseil />
+
+## Sources
+
+<Sources />

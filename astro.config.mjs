@@ -23,7 +23,13 @@ export default defineConfig({
         { label: 'Accueil', link: '/' },
         {
           label: 'Applied Energistics 2',
-          items: ['ae2/controleur-et-cablage', 'ae2/bonnes-pratiques'],
+          items: [
+            'ae2/comprendre',
+            'ae2/premier-reseau',
+            'ae2/controleur-et-cablage',
+            'ae2/bonnes-pratiques',
+            'ae2/calculateur',
+          ],
         },
         { label: 'Sources et licences', slug: 'sources-et-licences' },
       ],
