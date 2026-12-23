@@ -5,7 +5,11 @@ set -euo pipefail
 VERSION="${1:-2.9.3}"
 ORG=https://github.com/GTNewHorizons
 RAW=https://raw.githubusercontent.com/GTNewHorizons/DreamAssemblerXXL/master/releases/manifests
-MODS=(Applied-Energistics-2-Unofficial AE2FluidCraft-Rework GT5-Unofficial EnderIO ForestryMC gendustry PersonalSpace NotEnoughEnergistics ThaumicEnergistics CropsNH NewHorizonsCoreMod)
+MODS=(Applied-Energistics-2-Unofficial AE2FluidCraft-Rework GT5-Unofficial EnderIO ForestryMC gendustry PersonalSpace NotEnoughEnergistics ThaumicEnergistics CropsNH NewHorizonsCoreMod
+  MagicBees Binnie BeeBetterAtBees-GTNH BloodMagic BloodArsenal Botania Botanic-horizons
+  ThaumicTinkerer ThaumicBases Gadomancy WarpTheory WitchingGadgets ForbiddenMagic Automagy-GTNH Electro-Magic-Tools thaumcraft-research-tweaks TCNodeTracker ThaumicBoots
+  twilightforest Hardcore-Ender-Expansion Draconic-Evolution TinkersConstruct IguanaTweaksTConstruct Railcraft LogisticsPipes ProjectRed Steve-s-Factory-Manager OpenComputers
+  StorageDrawers Jabba Infernal-Mobs WitcheryExtras MatterManipulator VendingMachine ServerUtilities Gravitation-Suite-Neo Nutrition SpiceOfLife Avaritia EnderStorage)
 mkdir -p sources && cd sources
 for V in "$VERSION"; do
   mkdir -p "$V"

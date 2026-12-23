@@ -1,4 +1,5 @@
 ---
-const { titre = 'À éviter' } = Astro.props;
+import { textes } from '../i18n.mjs';
+const { titre = textes(Astro.locals.starlightRoute.lang).aEviter } = Astro.props;
 ---
 <section class="avis non"><p class="avis-titre"><span aria-hidden="true">✕</span> {titre}</p><slot /></section>

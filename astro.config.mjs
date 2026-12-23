@@ -11,10 +11,10 @@ export default defineConfig({
   base,
   integrations: [
     starlight({
-      title: 'Guide GTNH',
+      title: { fr: 'Guide GTNH', en: 'GTNH Guide' },
       logo: { src: './src/assets/logo.svg' },
       description: 'Tutoriels en français pour GregTech: New Horizons 2.9. Site non officiel.',
-      locales: { root: { label: 'Français', lang: 'fr' } },
+      locales: { root: { label: 'Français', lang: 'fr' }, en: { label: 'English', lang: 'en' } },
       customCss: ['./src/styles/guide.css'],
       // Thème sombre à la première visite ; le sélecteur de Starlight reste disponible.
       head: [
@@ -27,9 +27,9 @@ export default defineConfig({
       // Les liens se vérifient sur la version sans préfixe.
       plugins: base ? [] : [starlightLinksValidator()],
       sidebar: [
-        { label: 'Accueil', link: '/' },
+        { label: 'Accueil', translations: { en: 'Home' }, link: '/' },
         {
-          label: 'Progression par phase',
+          label: 'Progression par phase', translations: { en: 'Progression by tier' },
           items: [
             'progression/age-de-pierre',
             'progression/steam',
@@ -50,11 +50,11 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Énergie',
+          label: 'Énergie', translations: { en: 'Power' },
           items: ['energie/choisir', 'energie/gaz-et-turbines', 'energie/nucleaire-et-fusion'],
         },
         {
-          label: 'Lignes de production',
+          label: 'Lignes de production', translations: { en: 'Production lines' },
           items: [
             'lignes/integrer-au-reseau',
             'lignes/minerais',
@@ -68,7 +68,7 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Chantiers IV et au-delà',
+          label: 'Chantiers IV et au-delà', translations: { en: 'IV projects and beyond' },
           items: [
             'avance/multiblocs-iv',
             'avance/assembly-line',
@@ -84,7 +84,7 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Cultures (CropsNH)',
+          label: 'Cultures (CropsNH)', translations: { en: 'Crops (CropsNH)' },
           items: ['cultures/bases', 'cultures/graines', 'cultures/automatiser'],
         },
         {
@@ -107,7 +107,7 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Montages complets',
+          label: 'Montages complets', translations: { en: 'Complete builds' },
           items: [
             'montages/base-complete',
             'montages/alimentation',

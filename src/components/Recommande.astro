@@ -1,4 +1,5 @@
 ---
-const { titre = 'Recommandé' } = Astro.props;
+import { textes } from '../i18n.mjs';
+const { titre = textes(Astro.locals.starlightRoute.lang).recommande } = Astro.props;
 ---
 <section class="avis oui"><p class="avis-titre"><span aria-hidden="true">✓</span> {titre}</p><slot /></section>

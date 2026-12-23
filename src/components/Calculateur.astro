@@ -1,22 +1,24 @@
 ---
 import { calculer } from '../lib/calcul.mjs';
-const nombre = (n: number) => n.toLocaleString('fr-FR', { maximumFractionDigits: 1 });
+const en = Astro.locals.starlightRoute.lang === 'en';
+const t = (fr: string, anglais: string) => (en ? anglais : fr);
+const nombre = (n: number) => n.toLocaleString(en ? 'en-GB' : 'fr-FR', { maximumFractionDigits: 1 });
 const d = calculer({ appareils: 60, reservees: 2, distance: 20 });
 const lignes = [
-  ['branches', 'Branches de câble normal (8 appareils chacune)', d.branches],
-  ['dorsales', 'Dorsales denses, une par face de contrôleur', d.dorsales],
-  ['hauteur', 'Hauteur de la colonne de contrôleurs', d.hauteur],
-  ['facesLibres', 'Faces encore libres sur cette colonne', d.facesLibres],
-  ['extremitesP2P', 'P2P Tunnels, si tu remplaces les dorsales', d.extremitesP2P],
-  ['porteurs', 'Câbles porteurs normaux pour ces P2P', d.porteurs],
-  ['controleur', 'Consommation des contrôleurs (AE/t)', d.controleur],
-  ['transit', 'Consommation des canaux dans les dorsales (AE/t)', d.transit],
+  ['branches', t('Branches de câble normal (8 appareils chacune)', 'Normal cable branches (8 devices each)'), d.branches],
+  ['dorsales', t('Dorsales denses, une par face de contrôleur', 'Dense trunks, one per controller face'), d.dorsales],
+  ['hauteur', t('Hauteur de la colonne de contrôleurs', 'Height of the controller column'), d.hauteur],
+  ['facesLibres', t('Faces encore libres sur cette colonne', 'Faces still free on that column'), d.facesLibres],
+  ['extremitesP2P', t('P2P Tunnels, si tu remplaces les dorsales', 'P2P Tunnels, if you replace the trunks'), d.extremitesP2P],
+  ['porteurs', t('Câbles porteurs normaux pour ces P2P', 'Normal carrier cables for those P2Ps'), d.porteurs],
+  ['controleur', t('Consommation des contrôleurs (AE/t)', 'Controller power use (AE/t)'), d.controleur],
+  ['transit', t('Consommation des canaux dans les dorsales (AE/t)', 'Channel power use in the trunks (AE/t)'), d.transit],
 ] as const;
 ---
 <form class="calculateur not-content">
-  <label>Appareils qui prennent un canal <input name="appareils" type="number" inputmode="numeric" min="0" max="5000" value="60" /></label>
-  <label>Faces réservées (énergie, extension) <input name="reservees" type="number" inputmode="numeric" min="0" max="30" value="2" /></label>
-  <label>Longueur de chaque dorsale, en blocs <input name="distance" type="number" inputmode="numeric" min="0" max="1000" value="20" /></label>
+  <label>{t('Appareils qui prennent un canal', 'Devices that use a channel')} <input name="appareils" type="number" inputmode="numeric" min="0" max="5000" value="60" /></label>
+  <label>{t('Faces réservées (énergie, extension)', 'Reserved faces (power, expansion)')} <input name="reservees" type="number" inputmode="numeric" min="0" max="30" value="2" /></label>
+  <label>{t('Longueur de chaque dorsale, en blocs', 'Length of each trunk, in blocks')} <input name="distance" type="number" inputmode="numeric" min="0" max="1000" value="20" /></label>
   <dl aria-live="polite">
     {lignes.map(([cle, texte, v]) => <div><dt>{texte}</dt><dd data-cle={cle}>{nombre(v)}</dd></div>)}
   </dl>
@@ -24,6 +26,7 @@ const lignes = [
 </form>
 <script>
   import { calculer } from '../lib/calcul.mjs';
+  const en = document.documentElement.lang === 'en';
   document.querySelectorAll<HTMLFormElement>('.calculateur').forEach((f) => {
     const maj = () => {
       const v = (n: string) => (f.elements.namedItem(n) as HTMLInputElement).valueAsNumber;
@@ -31,12 +34,12 @@ const lignes = [
       f.querySelectorAll<HTMLElement>('[data-cle]').forEach((e) => {
         const k = e.dataset.cle!;
         const horsColonne = !r.possible && ['hauteur', 'facesLibres', 'controleur'].includes(k);
-        e.textContent = horsColonne ? '—' : r[k].toLocaleString('fr-FR', { maximumFractionDigits: 1 });
+        e.textContent = horsColonne ? '—' : r[k].toLocaleString(en ? 'en-GB' : 'fr-FR', { maximumFractionDigits: 1 });
       });
       f.querySelector('.avis-calcul')!.textContent = !r.possible
-        ? 'Une colonne de 7 blocs ne suffit plus : passe à un cadre de cube, ou sépare en sous-réseaux.'
+        ? (en ? 'A 7-block column is no longer enough: move to a cube frame, or split into subnets.' : 'Une colonne de 7 blocs ne suffit plus : passe à un cadre de cube, ou sépare en sous-réseaux.')
         : r.sansControleur
-          ? 'Jusqu’à 8 canaux, tu peux encore te passer de contrôleur.'
+          ? (en ? 'Up to 8 channels, you can still do without a controller.' : 'Jusqu’à 8 canaux, tu peux encore te passer de contrôleur.')
           : '';
     };
     f.addEventListener('input', maj);

@@ -1,7 +1,8 @@
 ---
 import { sources } from '../data/tout.mjs';
+import { fait } from '../i18n.mjs';
 // Appel de source : <Ref id="C01" /> ou <Ref id="C01 Q02" />.
 const ids: string[] = Astro.props.id.split(' ');
 for (const id of ids) if (!(id in sources)) throw new Error(`Source inconnue : ${id}`);
 ---
-<sup class="ref">{ids.map((id) => <a href={`#src-${id}`} title={(sources as any)[id].fait}>{id}</a>)}</sup>
+<sup class="ref">{ids.map((id) => <a href={`#src-${id}`} title={fait(Astro.locals.starlightRoute.lang, id, (sources as any)[id])}>{id}</a>)}</sup>

@@ -1,1 +1,5 @@
-<span class="conseil" title="Avis de joueur, pas un fait vérifié dans le code">conseil</span>
+---
+import { textes } from '../i18n.mjs';
+const t = textes(Astro.locals.starlightRoute.lang);
+---
+<span class="conseil" title={t.avisJoueur}>{t.conseil}</span>
