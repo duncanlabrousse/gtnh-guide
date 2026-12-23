@@ -1,0 +1,320 @@
+---
+title: "Circuits avancés : Quantum, Crystal, Wetware et au-delà"
+description: "De l'IV à l'UIV en 2.9.3 : familles de circuits, puces de cristal, cultures de cellules, cartes, SMD avancés, wafers, Circuit Assembly Line, PCB Factory et atelier AE2."
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+- **À quoi ça sert** : produire en série les circuits de l'EV à l'UIV, sans payer six fois le prix.
+- **Tier conseillé** : à lire en fin d'IV. Tu construis la ligne de cristal en LuV, le Wetware en ZPM et en UV, le Bioware en UHV.
+- **Prérequis** : la page [Circuits et cleanroom](/lignes/circuits-et-cleanroom/), une ligne d'Europium et une Assembly Line.
+- **À retenir** : à partir du cristal, le Circuit Assembler ne sert qu'à faire le premier exemplaire. La suite passe par une Circuit Assembly Line (CAL) par circuit.<Ref id="Q4421 Q4422" />
+
+## Les familles et leurs tiers
+| Famille | Processor | Assembly | Supercomputer | Mainframe | Ce qui bloque | Quand |
+|---|---|---|---|---|---|---|
+| Quantum | EV | IV | LuV | ZPM | QBit Processing Unit | IV |
+| Crystal | IV | LuV | ZPM | UV | Europium, laser LuV | LuV |
+| Wetware | LuV | ZPM | UV | UHV | Stemcells, cartes Wetware | ZPM pour l'Assembly, UV pour la suite |
+| Bioware | ZPM | UV | UHV | UEV | Biocells, Mutated Living Solder | UHV |
+| Optical | UV | UHV | UEV | UIV | Boule optique, Space Assembler | UEV |
+
+Sources des tiers : Quantum,<Ref id="C7209 C7210 C7211 C7212" /> Crystal,<Ref id="C4494 C8600 C4783 C4495" /> Wetware,<Ref id="C8601 C4785 C8602 C8603" /> Bioware,<Ref id="C8604 C8605 C8606 C8607" /> Optical.<Ref id="C8608 C8609 C8610 C8611" />
+Le tier d'un circuit n'est pas la tension de sa recette. Un Optical Processor compte comme un circuit UV, mais sa recette demande 614 400 EU/t, donc une machine UHV.<Ref id="C8608 C8612 C2200" />
+
+### Le même tier pour moins cher
+Chaque famille finit par offrir un processeur à quatre ingrédients. Il remplace les vieilles chaînes, une fois la tension disponible. L'imprint déjà posé sur la CAL reste valable pour la nouvelle recette.<Ref id="Q8600" />
+
+| Circuit | Recette courte à la CAL | EU/t | Machine | Source |
+|---|---|---|---|---|
+| LV | Microprocessor avec SoC, par 32 | 600 | EV | <Ref id="C8613 C8614" /> |
+| MV | Integrated Processor avec SoC | 2 400 | IV | <Ref id="C8615 C8616" /> |
+| HV | Nano Processor avec ASoC | 9 600 | LuV | <Ref id="C8617 C8618 Q8601" /> |
+| EV | Quantum Processor avec ASoC | 38 400 | ZPM | <Ref id="C8619 C8620 Q8602" /> |
+| IV | Crystal Processor avec Crystal SoC | 153 600 | UV | <Ref id="C8621 C8622 Q8603" /> |
+| LuV | Wetware Processor avec Living Crystal Chip | 614 400 | UHV | <Ref id="C8623 C8624 Q8604" /> |
+| ZPM | Bioware Processor avec Living Bio Chip | 2 457 600 | UEV | <Ref id="C8625 C8626" /> |
+
+La colonne Machine donne le premier tier dont la tension couvre la recette.<Ref id="C2200" /> ASoC et SoC sont des puces découpées dans des wafers : voir plus bas.
+
+## Quantum : la famille de transition
+Elle se fabrique au Circuit Assembler sans surcoût : une carte et deux puces par Processor.<Ref id="C7246 C7247" /> Les recettes et les wafers sont sur [Circuits et cleanroom](/lignes/circuits-et-cleanroom/).
+Le Quantum Mainframe prend 2 Supercomputers, 24 RAM et 2 frames d'aluminium. Avec des SMD avancés, il passe de 80 à 40 s.<Ref id="C8627 C4260 C8628" />
+Il t'en faut un stock dès l'entrée en [LuV](/progression/luv/). Prends-y de l'avance avant de lancer le cristal. <Conseil />
+**Quand l'abandonner** : le Mainframe quand le Crystal Supercomputer tourne, l'Assembly quand le Crystal Processor tourne. Garde le Processor : l'ASoC le rend rentable en ZPM.<Ref id="Q8602" /> <Conseil />
+
+## Crystal : la ligne du LuV
+### Obtenir la première puce
+1. Prépare une **Exquisite Emerald** ou une **Exquisite Olivine** et 16 L d'Europium.<Ref id="C8629 C4492" />
+2. Passe-les dans un Autoclave HV, en Cleanroom et en gravité faible : Asteroids ou station spatiale.<Ref id="C4492 Q8605" /> L'Industrial Autoclave évite ce déplacement.<Ref id="Q8605" />
+3. Compte sur la répétition : la recette dure 10 min et ne réussit qu'à **10 %**.<Ref id="C8630" /> *Calcul : 1 ÷ 0,1 = 10 essais en moyenne, soit 10 gemmes, 160 L d'Europium et 100 min.*
+
+### Multiplier les puces
+Tu n'as besoin que d'une réussite. Ensuite, la puce se cultive :
+
+1. Forge Hammer HV : 1 Raw Crystal Chip donne 9 Raw Crystal Chip Parts.<Ref id="C8631" />
+2. Autoclave HV : 1 Part et 16 L d'Europium redonnent 1 puce, à coup sûr, en 10 min.<Ref id="C4493 C8632" />
+3. Renvoie 1 puce sur 9 au Forge Hammer. Les 8 autres partent en production. *Calcul d'un tour : 9 × 16 L = 144 L, soit 1 lingot d'Europium pour 8 puces nettes et 90 min d'Autoclave HV.*
+
+L'Autoclave est le goulot : le livre de quêtes conseille l'Industrial Autoclave pour cette ligne.<Ref id="Q8606" />
+Deux liquides remplacent l'Europium : 250 L de Bacterial Sludge à 60 %, ou 250 L de Mutagen à 80 %.<Ref id="C8633 C8634" /> La ligne Wetware en rend.
+
+### De la puce au processeur
+| Étape | Machine | Entrée | Durée | EU/t | Source |
+|---|---|---|---|---|---|
+| Engraved Crystal Chip | EBF, 5 000 K, avec gaz | 1 puce, 1 plaque d'Emerald ou d'Olivine | 45 s | HV | <Ref id="C8635" /> |
+| Crystal Processing Unit (Crystal CPU) | Laser LuV, lentille verte | 1 Engraved Crystal Chip | 30 s | 10 000 | <Ref id="C8636" /> |
+| Crystal SoC | Laser ZPM, lentille bleue | 1 Crystal CPU | 30 s | 40 000 | <Ref id="C8637" /> |
+| Raw Advanced Crystal Chip | Laser ZPM, lentille verte | 1 Crystal SoC | 60 s | 80 000 | <Ref id="C8638" /> |
+| Living Crystal Chip | Laser UV, lentille de diamant | 1 Raw Advanced Crystal Chip, 50 L de Sterilized Bio Medium | 60 s | 160 000 | <Ref id="C8639" /> |
+
+Ces gravures demandent la Cleanroom dans une machine simple, pas dans un multibloc.<Ref id="C8640 Q7217" />
+**En UV, change de source.** Une gemme de LuAG dopée au cérium donne d'un coup 16 Crystal SoC (lentille verte) ou 16 Raw Advanced Crystal Chips (lentille bleue), en 40 s à 160 000 EU/t.<Ref id="C8641 C8642 C8643" /> Garde des gemmes pour relancer la pousse.<Ref id="Q8607" />
+
+## Wetware : la ligne de cellules
+La mise en route est décrite pas à pas sur la page [UV](/progression/uv/) : bactéries, premier milieu, premières Stemcells. Ici, les chiffres pour la faire grossir.
+
+### Le milieu de culture
+Deux milieux passent par le Bacterial Vat, puis par un Fluid Heater : IV pour le Growth Medium, LuV pour le Bio Medium. Il rend 1 000 L stériles pour 1 000 L bruts.<Ref id="C8644 C8645" />
+
+| Produit brut | Liquide d'entrée | Rendement | Recette | Verre | Source |
+|---|---|---|---|---|---|
+| Growth Medium | Bacteria | 4 L → 1 L | IV | IV | <Ref id="C8646" /> |
+| Growth Medium | Bacterial Sludge | 4 L → 2 L | LuV | LuV | <Ref id="C8647" /> |
+| Growth Medium | Mutagen | 4 L → 4 L | ZPM | ZPM | <Ref id="C8648" /> |
+| Bio Medium | Growth Medium, 64 Stemcells | 8 L → 2 L | LuV | LuV | <Ref id="C8649" /> |
+| Bio Medium | Growth Medium, 16 Stemcells | 5 L → 5 L | ZPM | ZPM | <Ref id="C8650" /> |
+| Bio Medium | Growth Medium, 8 Biocells | 5 L → 10 L | UV | UV | <Ref id="C8651" /> |
+
+Les recettes de Bio Medium prennent aussi du TCetiE-Seaweed Extract, et les deux premières 16 cristaux.<Ref id="C8652 C8653" />
+Les trois recettes de Growth Medium gardent la même culture, Ova Evolutionis.<Ref id="C8654" /> Le Bio Medium change de culture : la première part d'une Stemcell, les deux autres d'une Biocell.<Ref id="C8655 C8656 C8657 C8658" /> Les deux ne réussissent qu'à 7,5 % au Bio Lab.<Ref id="C8657 C8658" /> *Calcul : 1 ÷ 0,075 ≈ 13 essais en moyenne.*
+
+### Stemcells et Biocells
+| Produit | Entrées | Sortie en plus | Tension | Source |
+|---|---|---|---|---|
+| 64 Stemcells | 4 Mysterious Crystals, 2 Osmiridium Dust, 1 000 L de Sterilized Growth Medium | **1 000 L de Bacterial Sludge** | LuV, 30 s | <Ref id="C8659 C8660" /> |
+| 32 Biocells | 32 Stemcells, 4 Cosmic Neutronium Dust, 2 000 L de Sterilized Bio Medium | **2 000 L de Mutagen** | UV, 60 s | <Ref id="C8661 C8662" /> |
+
+Le nom du cristal est à vérifier dans NEI : les quêtes l'appellent aussi Unknown Crystal.
+Prévois une sortie pour ces deux liquides, sinon le réacteur s'arrête. Le plus utile est de les renvoyer au Bacterial Vat : 1 000 L de Sludge refont 500 L de Raw Growth Medium.<Ref id="C8647" />
+*Calcul : 1 000 × 2 ÷ 4 = 500 L, la moitié du milieu consommé par le lot de Stemcells.*
+
+### Du neurone au Mainframe
+1. **Neuro Processing Unit** (NeuroCPU), en Assembly Line ZPM, 30 s : 1 Extreme Wetware Lifesupport Circuit Board, 16 Stemcells, 250 L de Sterilized Growth Medium et 250 L de UU-Matter.<Ref id="C8663 C4699" />
+2. **Wetware Processor** : NeuroCPU, Crystal CPU et NanoCPU à parts égales. 38 400 EU/t, donc ZPM.<Ref id="C8664 C8665" />
+3. **Assembly**, puis **Supercomputer**, à la même tension.<Ref id="C8666 C8667" />
+4. **Mainframe** : Assembly Line seulement, donc pas d'imprint.<Ref id="Q8608" /> La recherche demande 24 000 de calcul, à 64 par seconde.<Ref id="C8668" /> La recette prend 2 Supercomputers, 48 RAM et 300 000 EU/t.<Ref id="C8669 C4863" />
+
+La recette à **Living Crystal Chip** saute l'étape 1 : une puce vivante et une carte par Processor, sans NeuroCPU.<Ref id="C8623" /> C'est le meilleur gain de l'UHV pour cette famille. <Conseil />
+
+## Bioware : même méthode, un étage plus haut
+| Pièce | Recette | Tension | Source |
+|---|---|---|---|
+| Bio Processing Unit (BioCPU) | Assembly Line : 1 Ultra Bio Mutated Circuit Board, 16 Biocells, 500 L de Sterilized Bio Medium, 500 L de UU-Matter | demi-tension UHV, 30 s | <Ref id="C8670 C8671" /> |
+| Bioware Processor | 1 BioCPU, 1 Raw Advanced Crystal Chip, 2 NanoCPU | 153 600, UV | <Ref id="C8672 C8673" /> |
+| Bioware Assembly | 2 Processors, 1 carte | 153 600, UV | <Ref id="C8674 C8675" /> |
+| Bioware Supercomputer | Assembly Line : 2 Assemblies, 2 cartes, 10 lingots de Mutated Living Solder | UV, recherche de 48 000 | <Ref id="C8676 C8677" /> |
+| Bioware Mainframe | Assembly Line : 2 Supercomputers, 4 frames de Tritanium, 20 lingots de Mutated Living Solder | UHV, recherche de 96 000 | <Ref id="C8678 C8679" /> |
+
+La CAL s'arrête à l'Assembly : il n'existe pas d'imprint pour le Supercomputer ni pour le Mainframe.<Ref id="C8680" />
+En UEV, un Living Bio Wafer se découpe en **16 Living Bio Chips et 16 Biocells**, avec 8 000 L de UU-Matter.<Ref id="C8681" /> Le wafer se fait en Autoclave UHV : 1 Photonically Prepared Wafer, 1 Hypogen Dust et 8 000 L de Sterilized Bio Medium.<Ref id="C8682" />
+Le reste de l'étape est sur [Après l'UV](/progression/apres-uv/).
+
+## Optical et suivants
+1. **Boule optique** : une boule à l'Americium, trois lentilles non consommées et 16 000 L de UU-Matter, à 7 864 320 EU/t.<Ref id="C8683" />
+2. **Découpe UEV** : 16 Photonically Prepared Wafers avec 1 000 L d'eau de grade 7, ou 24 avec du grade 8.<Ref id="C8684 C8685" />
+3. **Photonically Enhanced Wafer** : ajoute un nanite de Glowstone, 1 000 L de plasma d'étain et 4 000 L d'Oganesson. Récupère l'étain fondu.<Ref id="C8686" />
+4. **Forge Hammer UEV** : 8 Raw Exposed Optical Chips avec du grade 7, 12 avec du grade 8.<Ref id="C8687 C8688 C8689" />
+5. **Optical CPU Containment Housing** : une Optical Circuit Board et des feuilles, en Forming Press UEV.<Ref id="C8690" />
+6. **Space Assembler** : la puce et son boîtier donnent un Optically Perfected CPU.<Ref id="C8691" /> Il fait aussi l'Optically Compatible Memory.<Ref id="C8692" />
+7. **Optical Processor** : pour 16, compte 16 CPU et 32 mémoires à la CAL.<Ref id="C8693" />
+
+Assembly, Supercomputer et Mainframe passent ensuite par l'Assembly Line, avec 192 000, 384 000 et 768 000 de recherche.<Ref id="C8694 C8695 C8696" />
+Le livre de quêtes prévient : la CAL et l'Assembly Line coûtent bien plus cher que le Nanochip Assembly Complex (NAC) pour cette famille.<Ref id="Q8609" /> Fais donc tes premiers circuits optiques ainsi, puis passe au NAC. <Conseil />
+Les circuits Pico (UMV) et Quantum (UXV) exigent un NAC.<Ref id="Q8610 Q8611" /> Une note de quête annonce leur possible disparition : ne bâtis rien de définitif dessus.<Ref id="Q8612" />
+
+## Les cartes
+Au Chemical Reactor, ces cartes demandent la Cleanroom.<Ref id="C8697" /> Les trois dernières s'attaquent à l'Iron III Chloride. Sur les cartes Elite et Extreme, le Sodium Persulfate marche aussi, au double du volume.<Ref id="C8697 C8698 C8699 C8700" />
+
+| Carte | Pour une carte | Durée | Source |
+|---|---|---|---|
+| Multilayer Fiber-Reinforced | 2 Fiber-Reinforced Circuit Boards, 16 feuilles de palladium, 500 L de Sulfuric Acid | 30 s, HV | <Ref id="C8701" /> |
+| Elite | 1 Multilayer, 8 feuilles de platine, 2 000 L d'Iron III Chloride | 2 min, MV | <Ref id="C8697 C8702" /> |
+| Extreme Wetware Lifesupport | 1 Wetware Lifesupport, 32 feuilles de Niobium-Titanium, 5 000 L | 2 min 30, HV | <Ref id="C8699" /> |
+| Ultra Bio Mutated | 1 Bio Circuit Board, 24 feuilles de Neutronium, 7 500 L | 3 min, EV | <Ref id="C8703" /> |
+
+La carte Wetware Lifesupport sort par 16 du Circuit Assembler : 16 Multilayer, 1 Petri Dish, 1 pompe LuV, 1 Sensor IV, 1 circuit IV et 4 000 L de Sterilized Growth Medium.<Ref id="C8704 C4910" /> La pompe et le Sensor sont consommés : mets-les en stock.
+
+### PCB Factory : à construire en UV
+Elle demande 4 Circuit Assemblers ZPM et 32 frames de Neutronium.<Ref id="C4870 C8705" /> Elle part de la plaque de plastique et saute toutes les cartes intermédiaires :
+
+| Elite Circuit Board | Chemical Reactor | PCB Factory T1, plaque d'Epoxid |
+|---|---|---|
+| Cartes produites | 1 | 8<Ref id="C8706" /> |
+| Feuilles de palladium | 16<Ref id="C8701" /> | 16, soit 2 par carte<Ref id="C8707" /> |
+| Feuilles de platine | 8<Ref id="C8702" /> | 16, soit 2 par carte<Ref id="C8707" /> |
+| Iron III Chloride | 2 000 L<Ref id="C8697" /> | 2 000 L, soit 250 L par carte<Ref id="C8708" /> |
+
+- **Un meilleur plastique rend plus.** L'ordre est Epoxid (4), fibre d'époxy renforcée (5), Polybenzimidazole (6), Kevlar (7), Radox (8).<Ref id="C8709 C8710 C8711 C8712 C8713" /> Au Polybenzimidazole, une plaque donne 16 cartes Elite, pour 27 feuilles de chaque métal.<Ref id="C8706 C8707" /> *Calcul : 8 × √(2^(6 − 4)) = 16 ; 16 × √(6 − 3) = 27,7, tronqué à 27.*
+- **Les cartes Wetware et Bio veulent la Bio Chamber**, à 16 blocs au plus.<Ref id="C8714 Q8613" />
+- **Sans refroidissement, pas d'overclock.**<Ref id="C8715 Q8614" />
+- **Tier 2 et 3** : nanites d'argent, puis d'or. Les parallèles montent avec leur nombre à la puissance 0,75, jusqu'à 256.<Ref id="C8716 C8717 Q8615 Q8616" />
+- **L'Optical Circuit Board ne se fait que là**, à partir du Kevlar.<Ref id="C8718 C8712" />
+
+## SMD avancés et optiques
+Les **Advanced SMD** (ASMD) sont obligatoires à partir du cristal.<Ref id="Q8617" /> Tous sortent par 64 d'un Assembler EV, circuit 6, avec 576 L de Polybenzimidazole fondu et 4 boulons de Tungstensteel.<Ref id="C8719 C8720" /> Rien n'empêche donc de les lancer dès l'IV, si tu as ce plastique.
+
+| ASMD | Le reste de la recette | Durée | Source |
+|---|---|---|---|
+| Resistor | 2 Graphene Dust, 16 fils fins de platine | 15 s | <Ref id="C8721 C8720" /> |
+| Diode | 1 Indium Gallium Phosphide Dust, 16 fils fins de Niobium-Titanium | 15 s | <Ref id="C8722" /> |
+| Transistor | 2 feuilles de Vanadium-Gallium, 16 fils fins de HSS-G | 15 s | <Ref id="C8723" /> |
+| Capacitor | 4 feuilles de Polybenzimidazole, 2 feuilles de HSS-S | 15 s | <Ref id="C8724" /> |
+| Inductor | 1 anneau de Samarium, 32 fils fins de HSS-E | 8 s | <Ref id="C8725" /> |
+Sur un circuit plus ancien, ils divisent la quantité de SMD par quatre et la durée par deux.<Ref id="Q8617" /> C'est rentable sur le Quantum Mainframe dès que la ligne tourne. <Conseil />
+
+Les **Optical SMD** demandent un Assembler ZPM et du Xenoxene.<Ref id="C8726" /> Sur le Wetware Processor, ils font tomber le lot de 16 de 2 min à 15 s, mais la recette monte à 153 600 EU/t.<Ref id="C8665 C8727" /> Ils deviennent obligatoires au-delà de l'UEV.<Ref id="Q8618" />
+
+## Les wafers à partir du LuV
+| Gravure | Naquadah | Europium | Americium | Source |
+|---|---|---|---|---|
+| CPU | 8 | 16 | 32 | <Ref id="C7335 C8728 C8729" /> |
+| NAND | 4 | 8 | 16 | <Ref id="C7348 C8730 C8731" /> |
+| NOR | 4 | 8 | 16 | <Ref id="C7350 C8732 C8733" /> |
+| RAM | 8 | 16 | 32 | <Ref id="C7332 C8734 C8735" /> |
+| SoC | 1 | 4 | 8 | <Ref id="C7346 C8736 C8737" /> |
+| ASoC | 1 | 2 | 4 | <Ref id="C8738 C8739 C8740" /> |
+| Tension de gravure | EV | IV | LuV | <Ref id="C8738 C8739 C8740" /> |
+| Eau, 100 L par gravure | distillée | grade 3 ou 4 | grade 5 ou 6 | <Ref id="C7327 C4676 C8741" /> |
+| Wafers par boule | 64, ou 128 à l'eau purifiée | 96 | 128 | <Ref id="C7319 C8742 C4674 C4852" /> |
+
+La meilleure eau du couple divise le temps de gravure par deux.<Ref id="C8743 C8744" /> Un wafer ASoC donne 6 puces.<Ref id="C8745" />
+La boule à l'Europium demande 2 lingots et 6 484 K, celle à l'Americium 4 lingots et 9 000 K.<Ref id="C4677 C4678 C4855 C4856" /> En UEV, un seul Photonically Prepared Wafer donne 32 wafers ASoC.<Ref id="C8746" /> Réserve l'Europium aux NAND, NOR et RAM : ce sont eux qui mangent les wafers. <Conseil />
+
+## La Circuit Assembly Line
+### Prérequis et montage
+La CAL se fabrique en Assembly Line : un Circuit Assembler LuV, 4 Robot Arms, 4 moteurs, 1 Field Generator, 1 Emitter et 1 Sensor LuV, 8 plaques de Rhodium-Plated Palladium et 10 lingots d'Indalloy 140.<Ref id="C8747" /> La recette est à la tension ZPM, qu'une [Assembly Line LuV](/progression/luv/) atteint avec assez d'ampères.<Ref id="C8748 C4405 C4406" />
+
+1. Aligne **2 à 7 tranches** de 3 × 3. Une recette à six ingrédients en demande 7.<Ref id="C8749 C8750" />
+2. Sur chaque tranche, de haut en bas : trois Grate Machine Casings, puis verre, Assembly Line Casing, verre, puis deux Solid Steel Machine Casings autour d'un Input Bus.<Ref id="C8751 C8752 C8753" /> Le verre est de tier EV au moins.<Ref id="C8754" />
+3. Mets le contrôleur en haut, au bout de la première tranche, et l'Output Bus au bas de la dernière.<Ref id="C8755 C8756" />
+4. Ajoute une Energy Hatch en haut, une Maintenance Hatch et une Input Hatch sur les côtés du bas.<Ref id="C8757 C8758 C8759" />
+5. Mets **un seul objet par Input Bus, dans l'ordre affiché par NEI**. Le contrôleur est le point de départ. Un bus inversé, et la recette n'existe plus.<Ref id="C8760 C8761 Q8619" />
+
+### Fabriquer un imprint
+1. Coupe un exemplaire du circuit au Cutting Machine avec une Slicer Blade, en Cleanroom, 15 s.<Ref id="C8762" /> La lame reste.
+2. Fais un Raw Imprint Supporting Board : 1 Magneto Resonatic Dust et 4 Circuit Compound MK3 Dust, au Forming Press HV.<Ref id="C8763" />
+3. Grave-le au laser EV avec une lentille jaune et 576 L de Soldering Alloy.<Ref id="C8764" />
+4. À l'établi, entoure le circuit coupé de 2 Imprint Supporting Boards et de 2 Exquisite Prasiolites.<Ref id="C8765" />
+5. Pose l'imprint dans la case du contrôleur, ou frappe le contrôleur avec.<Ref id="C8766 C8767" />
+
+L'imprint est consommé et définitif, mais le contrôleur le garde quand tu le casses.<Ref id="C8768 C8769 Q4422" /> Tu peux donc déplacer une CAL.
+
+### Ce que tu gagnes
+Un *wrap* est un paquet de 16 objets, fait à l'Assembler avec 72 L de Polyethylene et le circuit 16.<Ref id="C8770" /> La CAL sort 16 circuits par recette.<Ref id="C4490" />
+
+| Pour un Crystal Processor | Circuit Assembler | CAL | Source |
+|---|---|---|---|
+| Crystal CPU | 6 | 1 | <Ref id="C4488 C4491" /> |
+| NanoCPU | 12 | 2 | <Ref id="C8771 C8772" /> |
+| Cartes Elite | 6 | 1 | <Ref id="C8773 C8772" /> |
+| Indalloy 140 | 288 L | 4,5 L | <Ref id="C8774 C8775" /> |
+| Durée | 20 s | 3,75 s | <Ref id="C8774 C8775" /> |
+
+*Calcul : 1 wrap ÷ 16 circuits = 1 pièce par circuit ; 72 L ÷ 16 = 4,5 L ; 60 s ÷ 16 = 3,75 s.*
+
+| Coût total d'un Mainframe | Au Circuit Assembler | À la CAL |
+|---|---|---|
+| Crystal : Crystal CPU | 48 | 8 |
+| Crystal : cartes Elite | 84 | 14 |
+| Wetware : NeuroCPU | 48 | 8 |
+| Wetware : cartes Extreme, NeuroCPU compris | 96 | 16 |
+
+*Calcul : un Mainframe contient 2 Supercomputers, 4 Assemblies et 8 Processors.*<Ref id="C8776 C8777 C8778 C8669 C8779 C8780" /> *Cartes Crystal à la CAL : 8 + 4 + 2 = 14.*<Ref id="C8772 C8778 C8777" /> *Cartes Wetware à la CAL : 8 pour les NeuroCPU, 4 pour les Assemblies, 2 × 2 pour les Supercomputers.*<Ref id="C8663 C8780 C8779" /> *Au Circuit Assembler, chaque poste est multiplié par six.*<Ref id="C4488 C4905 C4907 C4909" />
+
+La CAL a aussi un mode Circuit Assembler, au tournevis. Il veut 5 tranches et limite la recette à un tier sous l'Energy Hatch.<Ref id="C8781 C8782 C8783" /> Il évite la Cleanroom.<Ref id="Q7217" /> Pour le premier Crystal Processor, à 9 600 EU/t, prévois donc une Energy Hatch ZPM.<Ref id="C4489" />
+*Calcul : LuV 32 768 ÷ 4 = 8 192 EU/t, trop peu ; ZPM 131 072 ÷ 4 = 32 768 EU/t.*<Ref id="C2200" />
+
+## Dans quel ordre automatiser
+Cet ordre est un avis, tiré des tiers ci-dessus. <Conseil />
+
+1. **IV : Quantum complet et ASMD.** Commence le stock de NanoCPU et de RAM.
+2. **Entrée en LuV : une ligne d'Europium, puis la culture de Raw Crystal Chips.** Lance-la avant d'avoir la CAL, elle est lente.
+3. **LuV : un exemplaire de chaque circuit de cristal, les quatre imprints, quatre CAL.** Le livre de quêtes compte bien quatre machines par famille.<Ref id="Q8620" />
+4. **LuV : Nano Processor avec ASoC.** Il décharge la vieille chaîne HV.<Ref id="Q8601" />
+5. **ZPM : wafers à l'Europium, Quantum Processor avec ASoC.**<Ref id="Q8602" />
+6. **ZPM et UV : Wetware**, avec trois CAL et une Assembly Line pour le Mainframe.
+7. **UV : PCB Factory et Bio Chamber**, puis gemmes de LuAG.
+8. **UHV : Living Crystal Chips, Optical SMD, Bioware.**
+9. **UEV : NAC.** Voir [Après l'UV](/progression/apres-uv/).
+
+## L'atelier AE2
+En mode CAL, la machine **refuse le Crafting Input Bus (ME)**.<Ref id="C8784 C849" /> Elle lit bien le Stocking Input Bus (ME), à condition que chaque bus ne vise qu'un seul objet.<Ref id="C8785 C8786" /> La solution : un petit sous-réseau par CAL.
+
+<Schema id="atelier-cal" legende="Une CAL de 7 tranches, surélevée d'un bloc. En vert, son sous-réseau : 6 Stocking Input Bus, un Drive et une ME Interface, soit 8 canaux. En cyan, le réseau principal apporte les patterns et l'Indalloy, puis reprend les circuits." />
+
+1. **Construis la CAL un bloc au-dessus du sol.** Tourne les bus du bas vers le sol : seule la face avant d'un hatch ME se connecte.<Ref id="C823 C825" />
+2. **Tire le câble vert** sous les six premiers bus. Ajoute un ME Drive avec une petite cellule, et une ME Interface vierge.
+3. **Règle chaque Stocking Input Bus sur un seul objet**, dans l'ordre de NEI, en partant du contrôleur.
+4. **Côté principal, pose une ME Interface en plaque face à l'Interface verte**, avec le pattern de 16 circuits. La plaque ne relie pas les deux réseaux.<Ref id="G904" />
+5. **Sors les circuits** par un ME Import Bus sous l'Output Bus. Son câble cyan touche le vert sans s'y connecter : les couleurs diffèrent.<Ref id="C36" />
+6. **Laisse la soudure hors du pattern** : un ME Fluid Export Bus du principal garde l'Input Hatch plein.<Ref id="C719" /> Le pattern ne contient ainsi que des objets, et une Interface ordinaire suffit.
+7. **Alimente le sous-réseau** par une Quartz Fiber.<Ref id="Q24" />
+8. **Contrôle** : commande 16 circuits. Les six bus doivent afficher leur objet, puis le Drive se vider.
+
+Sans contrôleur, un sous-réseau s'arrête à 8 canaux.<Ref id="C07 C08" /> Le montage est donc plein : n'y ajoute rien. Pas besoin de mode bloquant, car cette CAL ne connaît qu'une recette. <Conseil />
+**Les wraps** se font sur un Assembler LV commun, avec le Polyethylene dans le pattern : prends une ME Dual Interface.<Ref id="C8770 Q609" /> **Les seuils** se règlent au ME Level Maintainer du réseau principal, 5 demandes par bloc.<Ref id="C35" /> Voir [Stocks minimum](/ae2/stocks-minimum/) et [Sous-réseaux](/ae2/sous-reseaux/).
+
+## Les stocks à prévoir
+Pour un lot de **16 Crystal Mainframes**, la chaîne tourne en 1 lot de Mainframe, 2 de Supercomputer, 4 d'Assembly et 8 de Processor.
+
+| Ressource | Wraps | Pièces | Calcul des wraps |
+|---|---|---|---|
+| Crystal CPU | 8 | 128 | 8 × 1 |
+| NanoCPU | 16 | 256 | 8 × 2 |
+| Cartes Elite | 14 | 224 | 8 + 4 + 2 |
+| ASMD Capacitor | 96 | 1 536 | 8 × 6 + 4 × 8 + 16 |
+| ASMD Transistor | 48 | 768 | 8 × 6 |
+| ASMD Inductor | 32 | 512 | 4 × 6 + 8 |
+| RAM | 136 | 2 176 | 4 × 24 + 2 × 4 + 32 |
+| NOR | 64 | 1 024 | 2 × 32 |
+| NAND | 128 | 2 048 | 2 × 64 |
+
+Recettes : Processor,<Ref id="C4491 C8772" /> Assembly,<Ref id="C8778" /> Supercomputer,<Ref id="C8777" /> Mainframe.<Ref id="C8776" />
+
+- **Les quatre CAL finissent ensemble** : 8 min chacune, sans overclock.<Ref id="C8775 C8787 C8788 C8789" /> *Calcul : 8 × 1 = 4 × 2 = 2 × 4 = 1 × 8 min.*
+- **L'Autoclave ne suit pas.** *Calcul : 128 puces = 16 tours de culture, soit 16 lingots d'Europium et 144 × 10 min = 24 h d'Autoclave HV.* C'est lui qu'il faut multiplier ou remplacer.
+- **Les wafers suivent.** *Calcul à l'Europium : RAM 2 176 ÷ 32 ÷ 16 = 4,25 ; NOR 1 024 ÷ 16 ÷ 8 = 8 ; NAND 2 048 ÷ 32 ÷ 8 = 8 ; NanoCPU 256 ÷ 8 ÷ 16 = 2. Total : 23 wafers, sur les 96 d'une boule.*<Ref id="C7356 C7360 C3807 C7358" />
+Garde en permanence un lot d'avance de chaque circuit intermédiaire, et deux lots de RAM. <Conseil />
+
+## Recommandé
+
+<Recommande>
+- **Un imprint dès le premier exemplaire.** Chaque circuit fait ensuite au Circuit Assembler coûte six fois trop.<Ref id="Q4421" />
+- **Garder 9 Raw Crystal Chip Parts dans un coffre à part.** Si la culture se vide, tu repars à 10 % de réussite.<Ref id="C8630" /> <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Un même Stocking Input Bus réglé sur deux objets.** La CAL ne reconnaît plus la recette.<Ref id="C8786" />
+- **Brancher les Stocking Input Bus d'une CAL sur le réseau principal.** Elle consommerait tes composants dès qu'ils sont en stock, sans commande. <Conseil />
+</AEviter>
+
+## Pièges et pannes
+| Symptôme | Cause | Remède |
+|---|---|---|
+| La CAL dit qu'aucune recette ne correspond | Bus dans le mauvais ordre, ou moins de bus que d'ingrédients | Compare l'ordre avec NEI, depuis le contrôleur<Ref id="C8760 C8761" /> |
+| La CAL refuse de démarrer | Elle n'a pas reçu d'imprint | Pose-le dans la case du contrôleur<Ref id="C8766" /> |
+| La structure tombe après l'ajout d'un Crafting Input Bus (ME) | Refusé en mode CAL | Stocking Input Bus (ME)<Ref id="C8784 C849" /> |
+| Le mode Circuit Assembler ne part pas | Moins de 5 tranches, ou recette au tier de l'Energy Hatch | Allonge, ou monte l'Energy Hatch<Ref id="C8782 C8783" /> |
+
+## Sources
+
+<Sources />

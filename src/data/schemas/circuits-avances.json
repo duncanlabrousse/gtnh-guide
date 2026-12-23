@@ -1,0 +1,52 @@
+{
+  "atelier-cal": {
+    "alt": "Une Circuit Assembly Line de 7 tranches, posée un bloc au-dessus du sol. Dessous, un câble vert touche six Stocking Input Bus, un ME Drive et une ME Interface. Un câble cyan du réseau principal porte une ME Interface en plaque, un ME Fluid Export Bus sous l'Input Hatch et un ME Import Bus sous l'Output Bus. Le contrôleur est en haut, au bout de la première tranche.",
+    "symboles": {
+      "K": "interface@B",
+      "M": "drive@B",
+      "i": "smart+interface:o",
+      "Q": "smart@B+fibre:s",
+      "O": "smart+import-bus:h",
+      "X": "smart+export-bus-fluide:h",
+      "u": "hatch-me-entree:b@B",
+      "o": "bus-sortie:b",
+      "h": "hatch-entree-fluide:b",
+      "m": "maintenance:s",
+      "Z": "controleur-multibloc:s",
+      "N": "hatch-energie:h",
+      "g": "casing",
+      "l": "casing",
+      "t": "casing"
+    },
+    "noms": { "#": "Solid Steel Machine Casing", "g": "Verre EV ou mieux", "l": "Assembly Line Casing", "t": "Grate Machine Casing" },
+    "vues": [
+      {
+        "titre": "La CAL et son sous-réseau",
+        "etages": [
+          ["..M.KiSSS", "..QbbbbbO", "CSSSXSSSS"],
+          ["..#######", "..uuuuuuo", "..m#h####"],
+          ["..ggggggg", "..lllllll", "..ggggggg"],
+          ["..ttttttt", "..ttttttN", "..Ztttttt"]
+        ],
+        "etiquettes": [
+          { "x": 0.6, "y": 1.7, "z": 2.5, "texte": "Réseau principal" },
+          { "x": 2.5, "y": 4.4, "z": 2.5, "texte": "Contrôleur : premier ingrédient" },
+          { "x": 8.5, "y": 4.4, "z": 1.5, "texte": "Énergie" }
+        ]
+      },
+      {
+        "titre": "Dessous : les câbles et les bus",
+        "etages": [
+          ["..M.KiSSS", "..QbbbbbO", "CSSSXSSSS"],
+          ["........." , "..uuuuuuo", "....h...."]
+        ],
+        "etiquettes": [
+          { "x": 5.5, "y": 1.5, "z": 0.3, "texte": "Patterns → Interface verte" },
+          { "x": 3.5, "y": 2.4, "z": 1.5, "texte": "Un objet par bus" },
+          { "x": 4.5, "y": 2.4, "z": 2.8, "texte": "Indalloy" },
+          { "x": 8.6, "y": 2.4, "z": 1.5, "texte": "Circuits finis" }
+        ]
+      }
+    ]
+  }
+}
