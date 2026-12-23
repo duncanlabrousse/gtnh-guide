@@ -1,0 +1,192 @@
+{
+  "purification-ph": {
+    "alt": "Unité de pH de 15 blocs de large : deux tours reliées par un pont bas. Au sommet de la tour ouest, un ME Export Bus alimente le bus de soude, à côté d’un Machine Hull récepteur. Au sommet de la tour est, une ME Dual Interface est posée sur le hatch d’acide. Sous le contrôleur, deux pH Sensor Hatches font face à deux Machine Hulls émetteurs. Au dos, le câble du réseau relie l’entrée et la sortie d’eau.",
+    "canaux": 4,
+    "symboles": {
+      "a": "casing",
+      "n": "casing",
+      "q": "casing",
+      "v": "casing",
+      "k": "controleur-multibloc:n",
+      "w": "maintenance:n",
+      "1": "bus-entree:h",
+      "2": "hatch-entree-fluide:h",
+      "3": "hatch-entree-fluide:s",
+      "F": "hatch-me-fluide:s",
+      "x": "smart+export-bus-fluide:n",
+      "y": "smart+export-bus:b",
+      "H": "machine:e",
+      "g": "machine:s",
+      "h": "machine:s"
+    },
+    "noms": {
+      "a": "Inert Neutralization Water Plant Casing",
+      "n": "Stabilized Naquadah Water Plant Casing",
+      "q": "Naquadah Alloy Frame Box",
+      "v": "Chemical Grade Glass",
+      "k": "pH Neutralization Purification Unit",
+      "w": "pH Sensor Hatch",
+      "1": "Input Bus (soude)",
+      "2": "Input Hatch (acide)",
+      "3": "Input Hatch (eau grade 3)",
+      "I": "ME Dual Interface (acide)",
+      "H": "Machine Hull, récepteur canal 1",
+      "g": "Machine Hull, émetteur canal 1",
+      "h": "Machine Hull, émetteur canal 2"
+    },
+    "vues": [
+      {
+        "titre": "Vu de dos : l’eau et le réseau",
+        "etages": [
+          [
+            "qaaaq.....qaaaq",
+            "aaaaa.g.h.aaaaa",
+            "aaaaanwnwnaaaaa",
+            "aaaaa.....aaaaa",
+            "qaaaq..C..qaaaq"
+          ],
+          [
+            "qavaq.....qavaq",
+            "a...annknna...a",
+            "v.............v",
+            "a...an3nFna...a",
+            "qavaq.xSS.qavaq"
+          ],
+          [
+            "qavaq.....qavaq",
+            "a...a.....a...a",
+            "v...annnnna...v",
+            "a...a.....a...a",
+            "qavaq..S..qavaq"
+          ],
+          [
+            "qavaq.....qavaq",
+            "a...a.....a...a",
+            "v...a.....a...v",
+            "a...a.....a...a",
+            "qavaq..S..qavaq"
+          ],
+          [
+            "qaaaq.....qaaaq",
+            "a...a.....a...a",
+            "a...a.....a...a",
+            "a...a.....a...a",
+            "qaaaq..S..qaaaq"
+          ],
+          [
+            "q...q.....q...q",
+            ".aaa.......aaa.",
+            ".a1a.......a2a.",
+            ".aaa.......aaa.",
+            "q...q..S..q...q"
+          ],
+          [
+            "...............",
+            "...............",
+            ".HySSSSSSSSSI..",
+            ".......S.......",
+            ".......S......."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 7.6,
+            "z": 2.5,
+            "texte": "Soude"
+          },
+          {
+            "x": 12.5,
+            "y": 7.6,
+            "z": 2.5,
+            "texte": "Acide"
+          },
+          {
+            "x": 8.8,
+            "y": 2.4,
+            "z": 4,
+            "texte": "Eau"
+          }
+        ]
+      },
+      {
+        "titre": "Vu de face : les capteurs",
+        "angle": [
+          2.75,
+          0.3
+        ],
+        "etages": [
+          [
+            "qaaaq.....qaaaq",
+            "aaaaa.g.h.aaaaa",
+            "aaaaanwnwnaaaaa",
+            "aaaaa.....aaaaa",
+            "qaaaq..C..qaaaq"
+          ],
+          [
+            "qavaq.....qavaq",
+            "a...annknna...a",
+            "v.............v",
+            "a...an3nFna...a",
+            "qavaq.xSS.qavaq"
+          ],
+          [
+            "qavaq.....qavaq",
+            "a...a.....a...a",
+            "v...annnnna...v",
+            "a...a.....a...a",
+            "qavaq..S..qavaq"
+          ],
+          [
+            "qavaq.....qavaq",
+            "a...a.....a...a",
+            "v...a.....a...v",
+            "a...a.....a...a",
+            "qavaq..S..qavaq"
+          ],
+          [
+            "qaaaq.....qaaaq",
+            "a...a.....a...a",
+            "a...a.....a...a",
+            "a...a.....a...a",
+            "qaaaq..S..qaaaq"
+          ],
+          [
+            "q...q.....q...q",
+            ".aaa.......aaa.",
+            ".a1a.......a2a.",
+            ".aaa.......aaa.",
+            "q...q..S..q...q"
+          ],
+          [
+            "...............",
+            "...............",
+            ".HySSSSSSSSSI..",
+            ".......S.......",
+            ".......S......."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 7.6,
+            "z": 2.5,
+            "texte": "Soude"
+          },
+          {
+            "x": 12.5,
+            "y": 7.6,
+            "z": 2.5,
+            "texte": "Acide"
+          },
+          {
+            "x": 7.5,
+            "y": 0.6,
+            "z": 0.4,
+            "texte": "Capteurs"
+          }
+        ]
+      }
+    ]
+  }
+}

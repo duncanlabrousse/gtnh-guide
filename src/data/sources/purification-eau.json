@@ -1,0 +1,1384 @@
+{
+  "C9800": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationPlant.java",
+    "extrait": "MAX_UNIT_DISTANCE = 64;",
+    "fait": "Unités à 64 blocs au plus sur chaque axe",
+    "ligne": 76
+  },
+  "C9801": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationPlant.java",
+    "extrait": "CYCLE_TIME_TICKS = 120 * SECONDS;",
+    "fait": "Un cycle dure 120 s",
+    "ligne": 81
+  },
+  "C9802": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationPlant.java",
+    "extrait": "CYCLE_TIME_IN_DEBUG = 30 * SECONDS;",
+    "fait": "Debug Mode : cycle de 30 s",
+    "ligne": 99
+  },
+  "C9803": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationPlant.java",
+    "extrait": "if (status == PurificationUnitStatus.IDLE || status == PurificationUnitStatus.ACTIVE) {",
+    "fait": "Seules les unités allumées et formées sont lancées, au début du cycle",
+    "ligne": 344
+  },
+  "C9804": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationPlant.java",
+    "extrait": "euT += unit.metaTileEntity()",
+    "fait": "L’usine paie le courant de toutes les unités actives",
+    "ligne": 379
+  },
+  "C9805": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationPlant.java",
+    "extrait": ".stopMachine(ShutDownReasonRegistry.POWER_LOSS);",
+    "fait": "Manque de courant : toutes les unités actives s’arrêtent",
+    "ligne": 318
+  },
+  "C9806": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationPlant.java",
+    "extrait": "return ImmutableList.of(Maintenance, Energy, ExoticEnergy);",
+    "fait": "L’usine reçoit les Energy Hatches et la maintenance",
+    "ligne": 215
+  },
+  "C9807": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationPlant.java",
+    "extrait": "tag.setString(\"type\", \"PurificationPlant\");",
+    "fait": "Clic gauche avec un Data Stick : enregistre l’usine",
+    "ligne": 408
+  },
+  "C9808": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "if (tryLinkDataStick(aPlayer)) {",
+    "fait": "Clic droit sur l’unité avec le Data Stick : liaison",
+    "ligne": 596
+  },
+  "C9809": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationPlant.java",
+    "extrait": ".beginStructureBlock(7, 9, 8, true)",
+    "fait": "Usine : 7 × 9 × 8",
+    "ligne": 169
+  },
+  "C9810": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "protected int maxParallel = 1;",
+    "fait": "Une unité neuve travaille à 1 parallèle",
+    "ligne": 117
+  },
+  "C9811": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "* Configured parallel amount. Only water I/O and power scale.",
+    "fait": "Les parallèles ne multiplient que l’eau et le courant",
+    "ligne": 115
+  },
+  "C9812": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "effectiveParallel = (int) Math.min(maxParallel, Math.floorDiv(amountAvailable, waterInput.amount));",
+    "fait": "Parallèles réels : limités par l’eau présente au début du cycle",
+    "ligne": 234
+  },
+  "C9813": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "WATER_BOOST_NEEDED_FLUID = 0.1f;",
+    "fait": "Boost : 10 % de la sortie",
+    "ligne": 61
+  },
+  "C9814": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "WATER_BOOST_BONUS_CHANCE = 0.15f;",
+    "fait": "Boost : +15 points de réussite",
+    "ligne": 65
+  },
+  "C9815": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "// 50% chance to not output anything at all",
+    "fait": "Échec : une fois sur deux, rien ne sort",
+    "ligne": 446
+  },
+  "C9816": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "// 50% chance every time of degrading into the previous tier",
+    "fait": "Échec : l’eau descend d’un grade, puis d’un autre une fois sur deux",
+    "ligne": 450
+  },
+  "C9817": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "return GTModHandler.getDistilledWater(amount);",
+    "fait": "Échec au grade 1 : de l’eau distillée au mieux",
+    "ligne": 457
+  },
+  "C9818": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "// Deplete inputs from water boost if enabled.",
+    "fait": "Le boost se paie au début du cycle, sans condition sur le Debug Mode",
+    "ligne": 338
+  },
+  "C9819": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "// Consume inputs, only if debug mode is off",
+    "fait": "Debug Mode : les entrées de la recette ne sont pas prises",
+    "ligne": 344
+  },
+  "C9820": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "if (this.protectsExcessFluid() && !this.canOutputAll(recipe.mFluidOutputs)) {",
+    "fait": "La place en sortie se vérifie pour une recette, pas pour tous les parallèles",
+    "ligne": 198
+  },
+  "C9821": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBase.java",
+    "extrait": "protected boolean supportsCraftingMEBuffer() {",
+    "fait": "Les unités refusent le Crafting Input Buffer",
+    "ligne": 732
+  },
+  "C9822": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "int ejected = ejectionHelper.ejectFluids(outputs, 1);",
+    "fait": "Sortie : le lot part en entier ou pas du tout",
+    "ligne": 1832
+  },
+  "C9823": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "2_097_152L, 8_388_608L, 33_554_432L, 134_217_728L, 536_870_912L, Integer.MAX_VALUE - 7,",
+    "fait": "Tensions UHV et UEV : 2 097 152 et 8 388 608 EU/t",
+    "ligne": 93
+  },
+  "C9824": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": ".multiply(BigInteger.valueOf(30))",
+    "fait": "Tension des recettes : 30/32 de la tension du tier",
+    "ligne": 105
+  },
+  "C9825": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "8192L, 32_768L, 131_072L, 524_288L,",
+    "fait": "Tensions LuV, ZPM et UV : 32 768, 131 072 et 524 288 EU/t",
+    "ligne": 92
+  },
+  "C9830": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV).addTo(AssemblyLine);",
+    "fait": "Water Purification Plant : recette LuV",
+    "ligne": 1211
+  },
+  "C9831": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV).addTo(AssemblyLine);",
+    "fait": "Clarifier Purification Unit : recette LuV",
+    "ligne": 1231
+  },
+  "C9832": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV).addTo(AssemblyLine);",
+    "fait": "Ozonation Purification Unit : recette LuV",
+    "ligne": 1256
+  },
+  "C9833": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM).addTo(AssemblyLine);",
+    "fait": "Flocculation Purification Unit : recette ZPM",
+    "ligne": 1282
+  },
+  "C9834": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM).addTo(AssemblyLine);",
+    "fait": "pH Neutralization Purification Unit : recette ZPM",
+    "ligne": 1308
+  },
+  "C9835": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UV).addTo(AssemblyLine);",
+    "fait": "Extreme Temperature Fluctuation Purification Unit : recette UV",
+    "ligne": 1334
+  },
+  "C9836": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UV).addTo(AssemblyLine);",
+    "fait": "High Energy Laser Purification Unit : recette UV",
+    "ligne": 1360
+  },
+  "C9837": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UEV).addTo(AssemblyLine);",
+    "fait": "Residual Decontaminant Degasser Purification Unit : recette UEV",
+    "ligne": 1385
+  },
+  "C9838": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UIV).addTo(AssemblyLine);",
+    "fait": "Absolute Baryonic Perfection Purification Unit : recette UIV",
+    "ligne": 1410
+  },
+  "C9840": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.ZPM), 2 }",
+    "fait": "Clarifier Purification Unit : 2 circuits ZPM",
+    "ligne": 1224
+  },
+  "C9841": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.ZPM), 4 }",
+    "fait": "Ozonation Purification Unit : 4 circuits ZPM",
+    "ligne": 1248
+  },
+  "C9842": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.SuperconductorUHV), 2 }",
+    "fait": "Flocculation Purification Unit : 2 circuits UV",
+    "ligne": 1274
+  },
+  "C9843": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.SuperconductorUHV), 4 }",
+    "fait": "pH Neutralization Purification Unit : 4 circuits UV",
+    "ligne": 1300
+  },
+  "C9844": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.SuperconductorUHV), 8 }",
+    "fait": "Extreme Temperature Fluctuation Purification Unit : 8 circuits UV",
+    "ligne": 1326
+  },
+  "C9845": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UHV), 4 }",
+    "fait": "High Energy Laser Purification Unit : 4 circuits UHV",
+    "ligne": 1352
+  },
+  "C9846": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UEV), 4 }",
+    "fait": "Residual Decontaminant Degasser Purification Unit : 4 circuits UEV",
+    "ligne": 1377
+  },
+  "C9847": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UEV), 8 }",
+    "fait": "Absolute Baryonic Perfection Purification Unit : 8 circuits UEV",
+    "ligne": 1402
+  },
+  "C9848": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "metadata(RESEARCH_ITEM, Materials.Grade7PurifiedWater.getCells(1))",
+    "fait": "Chaque unité se recherche avec une cellule du grade précédent (exemple : l’unité 8)",
+    "ligne": 1388
+  },
+  "C9850": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitClarifier.java",
+    "extrait": ".beginStructureBlock(11, 4, 11",
+    "fait": "Grade 1 : 11 × 4 × 11 blocs",
+    "ligne": 187
+  },
+  "C9851": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitOzonation.java",
+    "extrait": ".beginStructureBlock(9, 10, 5",
+    "fait": "Grade 2 : 9 × 10 × 5 blocs",
+    "ligne": 191
+  },
+  "C9852": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitFlocculation.java",
+    "extrait": ".beginStructureBlock(9, 5, 8",
+    "fait": "Grade 3 : 9 × 5 × 8 blocs",
+    "ligne": 281
+  },
+  "C9853": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": ".beginStructureBlock(15, 6, 5",
+    "fait": "Grade 4 : 15 × 6 × 5 blocs",
+    "ligne": 337
+  },
+  "C9854": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": ".beginStructureBlock(23, 15, 15",
+    "fait": "Grade 5 : 23 × 15 × 15 blocs",
+    "ligne": 281
+  },
+  "C9855": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitUVTreatment.java",
+    "extrait": ".beginStructureBlock(13, 9, 9",
+    "fait": "Grade 6 : 13 × 9 × 9 blocs",
+    "ligne": 235
+  },
+  "C9856": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": ".beginStructureBlock(17, 25, 17",
+    "fait": "Grade 7 : 17 × 25 × 17 blocs",
+    "ligne": 310
+  },
+  "C9857": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBaryonicPerfection.java",
+    "extrait": ".beginStructureBlock(17, 17, 17",
+    "fait": "Grade 8 : 17 × 17 × 17 blocs",
+    "ligne": 281
+  },
+  "C9858": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitClarifier.java",
+    "extrait": "return TierEU.RECIPE_LuV;",
+    "fait": "Grade 1 : une tension de recette LuV par parallèle",
+    "ligne": 132
+  },
+  "C9859": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitOzonation.java",
+    "extrait": "return TierEU.RECIPE_LuV;",
+    "fait": "Grade 2 : une tension de recette LuV par parallèle",
+    "ligne": 255
+  },
+  "C9860": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitFlocculation.java",
+    "extrait": "return TierEU.RECIPE_ZPM;",
+    "fait": "Grade 3 : une tension de recette ZPM par parallèle",
+    "ligne": 377
+  },
+  "C9861": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "return TierEU.RECIPE_ZPM;",
+    "fait": "Grade 4 : une tension de recette ZPM par parallèle",
+    "ligne": 462
+  },
+  "C9862": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": "return TierEU.RECIPE_UV;",
+    "fait": "Grade 5 : une tension de recette UV par parallèle",
+    "ligne": 450
+  },
+  "C9863": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitUVTreatment.java",
+    "extrait": "return TierEU.RECIPE_UV;",
+    "fait": "Grade 6 : une tension de recette UV par parallèle",
+    "ligne": 351
+  },
+  "C9864": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "return TierEU.RECIPE_UHV;",
+    "fait": "Grade 7 : une tension de recette UHV par parallèle",
+    "ligne": 532
+  },
+  "C9865": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBaryonicPerfection.java",
+    "extrait": "return TierEU.RECIPE_UEV;",
+    "fait": "Grade 8 : une tension de recette UEV par parallèle",
+    "ligne": 503
+  },
+  "C9866": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Grade1PurifiedWater.getFluid(900))",
+    "fait": "Grade 1 : 900 L par parallèle ; tous les grades rendent autant",
+    "ligne": 57
+  },
+  "C9867": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".metadata(BASE_CHANCE, 70.0f)",
+    "fait": "Grade 1 : 70 % de base",
+    "ligne": 62
+  },
+  "C9868": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitClarifier.java",
+    "extrait": "FILTER_DAMAGE_RATE = 20.0f;",
+    "fait": "Clarifier : le filtre casse une fois sur cinq",
+    "ligne": 68
+  },
+  "C9869": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "Materials.ActivatedCarbon.getDust(64),",
+    "fait": "Filtre : 64 Activated Carbon Dust",
+    "ligne": 90
+  },
+  "C9870": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.foil, Materials.Zinc, 16))",
+    "fait": "Filtre : 16 Zinc Foil",
+    "ligne": 91
+  },
+  "C9871": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".fluidInputs(Materials.PhosphoricAcid.getFluid(1_000))",
+    "fait": "Charbon : 1 000 L de Phosphoric Acid par poudre, au Large Chemical Reactor",
+    "ligne": 68
+  },
+  "C9872": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".fluidOutputs(Materials.PhosphoricAcid.getFluid(1_000))",
+    "fait": "Charbon : l’acide revient en entier au Chemical Bath",
+    "ligne": 84
+  },
+  "C9873": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".specialValue((int) HeatingCoilLevel.EV.getHeat())",
+    "fait": "Charbon : EBF à la chaleur des coils EV",
+    "ligne": 78
+  },
+  "C9874": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "Materials.Water.getFluid(1_000)",
+    "fait": "Grade 1 : 1 000 L d’eau ordinaire",
+    "ligne": 56
+  },
+  "C9875": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "Materials.Ozone.getGas(1000 * (long) GTUtility.powInt(2, (tier + 6))))",
+    "fait": "Ozone : 128 000, 256 000, 512 000 ou 1 024 000 L",
+    "ligne": 115
+  },
+  "C9876": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitOzonation.java",
+    "extrait": "SUCCESS_PER_OZONE_DOUBLING = 20.0f;",
+    "fait": "Ozone : +20 points par palier",
+    "ligne": 83
+  },
+  "C9877": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitOzonation.java",
+    "extrait": "if (fluid.amount > MAX_OZONE_GAS_FOR_EXPLOSION) {",
+    "fait": "Plus de 1 024 000 L d’ozone : explosion",
+    "ligne": 226
+  },
+  "C9878": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInput.java",
+    "extrait": "return 8000 * (1 << mTier);",
+    "fait": "Input Hatch : 8 000 L × 2 puissance tier",
+    "ligne": 211
+  },
+  "C9879": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchInputME.java",
+    "extrait": "if (slot.extracted != null) fluids.add(slot.extracted);",
+    "fait": "Stocking Input Hatch : présente tout le stock du réseau pendant le contrôle de recette",
+    "ligne": 282
+  },
+  "C9880": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".fluidInputs(Materials.Air.getGas(10_000))",
+    "fait": "Ozone : 10 000 L d’air au Laser Engraver",
+    "ligne": 101
+  },
+  "C9881": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Ozone.getGas(2_000))",
+    "fait": "Ozone : 2 000 L par recette",
+    "ligne": 102
+  },
+  "C9882": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".duration(1 * SECONDS)",
+    "fait": "Ozone : 1 s par recette",
+    "ligne": 103
+  },
+  "C9883": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV)",
+    "fait": "Ozone : tension LuV",
+    "ligne": 104
+  },
+  "C9884": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.mbtt.structure.ozonation_input_hatch=End of reactive gas chamber (ozone)",
+    "fait": "L’ozone a son Input Hatch, au bout de la chambre à gaz",
+    "ligne": 2234
+  },
+  "C9885": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitFlocculation.java",
+    "extrait": "INPUT_CHEMICAL_PER_LEVEL = 100000;",
+    "fait": "Tranche de 100 000 L de Polyaluminium Chloride",
+    "ligne": 74
+  },
+  "C9886": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".metadata(BASE_CHANCE, 1 * 10.0f)",
+    "fait": "Grade 3 : 10 % de base",
+    "ligne": 141
+  },
+  "C9887": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitFlocculation.java",
+    "extrait": "Math.pow(2.0f, overflowPct * -10.0);",
+    "fait": "Tranche entamée : réussite multipliée par 2 puissance −10 × fraction",
+    "ligne": 362
+  },
+  "C9888": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitFlocculation.java",
+    "extrait": "long amount = levels * WASTE_WATER_PER_LEVEL;",
+    "fait": "Le liquide usé sort même en cas d’échec, par tranche complète",
+    "ligne": 318
+  },
+  "C9889": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".itemInputs(Materials.Aluminiumhydroxide.getDust(8))",
+    "fait": "Polyaluminium Chloride : 8 Aluminium Hydroxide Dust",
+    "ligne": 161
+  },
+  "C9890": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".fluidInputs(Materials.HydrochloricAcid.getFluid(3_000))",
+    "fait": "Polyaluminium Chloride : 3 000 L d’acide pour 1 000 L",
+    "ligne": 162
+  },
+  "C9891": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Oxygen.getGas(30_000), Materials.HydrochloricAcid.getFluid(30_000))",
+    "fait": "Recyclage : 10 000 L de liquide usé rendent 30 000 L d’acide",
+    "ligne": 171
+  },
+  "C9892": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".itemOutputs(Materials.Aluminium.getDust(20))",
+    "fait": "Recyclage : 20 Aluminium Dust",
+    "ligne": 170
+  },
+  "C9893": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverFluidRegulator.java",
+    "extrait": "return mTransferRate * tickRate;",
+    "fait": "Fluid Regulator : quantité par opération jusqu’à débit × intervalle",
+    "ligne": 203
+  },
+  "C9894": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "context -> new CoverFluidRegulator(context, 32768, TextureFactory.of(OVERLAY_PUMP)));",
+    "fait": "Fluid Regulator LuV : 32 768 L par tick",
+    "ligne": 4315
+  },
+  "C9895": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.cover.wireless_activity_detector.name=Wireless Activity Detector Cover",
+    "fait": "Le Wireless Activity Detector Cover envoie l’activité par radio",
+    "ligne": 6656
+  },
+  "C9896": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.interact.desc.fluid_regulator.MachProcState=Use Machine Processing State",
+    "fait": "Fluid Regulator : peut suivre l’état de la machine",
+    "ligne": 5224
+  },
+  "C9897": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitFlocculation.java",
+    "extrait": "checkHatchMax(errors, InputHatch, 3);",
+    "fait": "Flocculation : trois Input Hatches au plus",
+    "ligne": 242
+  },
+  "C9898": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "INITIAL_PH_DEVIATION = 2.5f;",
+    "fait": "pH de départ à 2,5 au plus de 7",
+    "ligne": 97
+  },
+  "C9899": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "PH_MAX_DEVIATION = 0.05f;",
+    "fait": "pH accepté à 0,05 près",
+    "ligne": 107
+  },
+  "C9900": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "PH_PER_ALKALINE_DUST = 0.01f;",
+    "fait": "+0,01 pH par Sodium Hydroxide Dust",
+    "ligne": 112
+  },
+  "C9901": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "PH_PER_10_ACID_LITER = -0.01f;",
+    "fait": "−0,01 pH par 10 L de Hydrochloric Acid",
+    "ligne": 117
+  },
+  "C9902": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "CONSUME_INTERVAL = 1 * SECONDS;",
+    "fait": "L’unité vide le bus et le hatch spéciaux chaque seconde",
+    "ligne": 92
+  },
+  "C9903": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "stopMachine(SimpleShutDownReason.ofNormal(\"critical_ph_value\"));",
+    "fait": "pH à 0 ou 14 : arrêt",
+    "ligne": 430
+  },
+  "C9904": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEHatchPHSensor.java",
+    "extrait": "isOn = (pH > threshold) ^ inverted;",
+    "fait": "Capteur : signal si le pH dépasse le seuil, ou l’inverse",
+    "ligne": 105
+  },
+  "C9905": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEHatchPHSensor.java",
+    "extrait": "side == facing && isOn ? (byte) 15 : (byte) 0",
+    "fait": "Capteur : signal sur sa face avant seulement",
+    "ligne": 112
+  },
+  "C9906": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "\"AAAAABRBRBAAAAA\"",
+    "fait": "Forme : deux places de capteur sous le contrôleur",
+    "ligne": 76
+  },
+  "C9907": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "\" AXA       AYA \"",
+    "fait": "Forme : bus de soude et hatch d’acide au sommet des tours",
+    "ligne": 76
+  },
+  "C9908": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": ".allowOnly(ForgeDirection.UP)",
+    "fait": "Bus et hatch du sommet : tournés vers le haut",
+    "ligne": 190
+  },
+  "C9909": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "return ImmutableList.of(InputHatch, OutputHatch);",
+    "fait": "Eau : Input Hatch et Output Hatch au dos",
+    "ligne": 209
+  },
+  "C9910": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPhAdjustment.java",
+    "extrait": "if (distance <= PH_MAX_DEVIATION) {",
+    "fait": "Grade 4 : 100 % dans la fenêtre, 0 % sinon, sans tenir compte du boost",
+    "ligne": 448
+  },
+  "C9911": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/settings/TickRates.java",
+    "extrait": "ExportBus(5, 60),",
+    "fait": "Export Bus : une opération toutes les 5 ticks au mieux",
+    "ligne": 21
+  },
+  "C9912": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverWirelessController.java",
+    "extrait": "if ((signal > 0) == (state == State.ENABLE_WITH_SIGNAL)) {",
+    "fait": "Wireless Machine Controller : allume ou coupe selon le signal",
+    "ligne": 109
+  },
+  "C9914": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.cover.advanced_redstone_transmitter.name=Advanced Redstone Transmitter",
+    "fait": "Nom exact du cover émetteur",
+    "ligne": 6640
+  },
+  "C9915": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.cover.advanced_redstone_receiver.name=Advanced Redstone Receiver",
+    "fait": "Nom exact du cover récepteur",
+    "ligne": 6644
+  },
+  "C9916": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": "MAX_PLASMA_PER_SEC = 10;",
+    "fait": "10 L de plasma d’hélium par seconde",
+    "ligne": 105
+  },
+  "C9917": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": "MAX_COOLANT_PER_SEC = 100;",
+    "fait": "100 L de Super Coolant par seconde",
+    "ligne": 106
+  },
+  "C9918": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": "PLASMA_TEMP_PER_LITER = 100;",
+    "fait": "+100 K par litre de plasma",
+    "ligne": 108
+  },
+  "C9919": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": "COOLANT_TEMP_PER_LITER = -5;",
+    "fait": "−5 K par litre de coolant",
+    "ligne": 110
+  },
+  "C9920": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": "MAX_TEMP = 12500;",
+    "fait": "Au-dessus de 12 500 K : lot perdu",
+    "ligne": 112
+  },
+  "C9921": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": "HEATING_POINT = 10000;",
+    "fait": "Il faut atteindre 10 000 K",
+    "ligne": 114
+  },
+  "C9922": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": "SUCCESS_PER_CYCLE = 33;",
+    "fait": "+33 points par aller-retour",
+    "ligne": 102
+  },
+  "C9923": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": "if (ruinedCycle) return 0.0f;",
+    "fait": "Lot trop chaud : réussite à 0 %",
+    "ligne": 406
+  },
+  "C9924": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitPlasmaHeater.java",
+    "extrait": "return cyclesCompleted * SUCCESS_PER_CYCLE + currentRecipeChance;",
+    "fait": "Grade 5 : le boost s’ajoute aux allers-retours",
+    "ligne": 408
+  },
+  "C9925": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverFluidRegulator.java",
+    "extrait": "case INVERTED -> Conditional.Inverted;",
+    "fait": "Fluid Regulator : mode inversé",
+    "ligne": 97
+  },
+  "C9926": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitUVTreatment.java",
+    "extrait": "SUCCESS_PER_LENS = 10.0f;",
+    "fait": "+10 points par lentille",
+    "ligne": 81
+  },
+  "C9927": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitUVTreatment.java",
+    "extrait": "MAX_TIME_BETWEEN_SWAPS = MTEPurificationPlant.CYCLE_TIME_TICKS / 8;",
+    "fait": "Attente entre deux lentilles : 15 s au plus",
+    "ligne": 86
+  },
+  "C9928": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitUVTreatment.java",
+    "extrait": "MIN_TIME_BETWEEN_SWAPS = MAX_TIME_BETWEEN_SWAPS / 4;",
+    "fait": "Attente entre deux lentilles : 3,75 s au moins",
+    "ligne": 90
+  },
+  "C9929": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitUVTreatment.java",
+    "extrait": "// If we now have a matching lens, we can accept it and move on to the next swap",
+    "fait": "Pendant l’attente, seule la bonne lentille est prise ; une mauvaise n’est pas punie",
+    "ligne": 336
+  },
+  "C9930": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitUVTreatment.java",
+    "extrait": "timeUntilNextSwap = mMaxProgresstime + 1;",
+    "fait": "Après la neuvième, le décompte dépasse la fin du cycle",
+    "ligne": 326
+  },
+  "C9931": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitUVTreatment.java",
+    "extrait": "if (currentLens == null || !currentLens.isItemEqual(lensCycle.current())) {",
+    "fait": "Lentille absente ou fausse pendant le décompte : échec",
+    "ligne": 316
+  },
+  "C9932": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEHatchLensHousing.java",
+    "extrait": "return OrePrefixes.lens.contains(itemStack)",
+    "fait": "Le Lens Housing n’accepte que des lentilles",
+    "ligne": 63
+  },
+  "C9933": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "GGMaterial.orundum.get(OrePrefixes.lens, 1)",
+    "fait": "Lentille n° 1 : Orundum",
+    "ligne": 222
+  },
+  "C9934": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "Materials.Amber, 1)",
+    "fait": "Lentille n° 2 : Amber",
+    "ligne": 223
+  },
+  "C9935": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "Materials.InfusedAir, 1)",
+    "fait": "Lentille n° 3 : Aer",
+    "ligne": 225
+  },
+  "C9936": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "Materials.Emerald, 1)",
+    "fait": "Lentille n° 4 : Emerald",
+    "ligne": 226
+  },
+  "C9937": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "Materials.ManaDiamond, 1)",
+    "fait": "Lentille n° 5 : Mana Diamond",
+    "ligne": 228
+  },
+  "C9938": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "Materials.BlueTopaz, 1)",
+    "fait": "Lentille n° 6 : Blue Topaz",
+    "ligne": 230
+  },
+  "C9939": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "Materials.Amethyst, 1)",
+    "fait": "Lentille n° 7 : Amethyst",
+    "ligne": 231
+  },
+  "C9940": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "FluorBuergerit.get(OrePrefixes.lens, 1)",
+    "fait": "Lentille n° 8 : Fluor-Buergerite",
+    "ligne": 232
+  },
+  "C9941": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "Materials.Dilithium, 1)",
+    "fait": "Lentille n° 9 : Dilithium",
+    "ligne": 234
+  },
+  "C9942": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitUVTreatment.java",
+    "extrait": "return numSwapsPerformed * SUCCESS_PER_LENS + currentRecipeChance;",
+    "fait": "Grade 6 : le boost s’ajoute aux lentilles",
+    "ligne": 357
+  },
+  "C9943": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "signal = (byte) random.nextInt(0, 8);",
+    "fait": "Signal tiré entre 0 et 7",
+    "ligne": 166
+  },
+  "C9944": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "if (random.nextInt(0, 5) == 0) {",
+    "fait": "Une fois sur cinq, le bit 4 s’ajoute",
+    "ligne": 167
+  },
+  "C9945": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "Materials.Helium.getGas(10_000),",
+    "fait": "Gaz 0 : 10 000 L d’hélium",
+    "ligne": 121
+  },
+  "C9946": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "WerkstoffLoader.Neon.getFluidOrGas(7_500), WerkstoffLoader.Krypton.getFluidOrGas(5_000),",
+    "fait": "Gaz 1 et 2 : 7 500 L de néon, 5 000 L de krypton",
+    "ligne": 122
+  },
+  "C9947": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "WerkstoffLoader.Xenon.getFluidOrGas(2_500) };",
+    "fait": "Gaz 3 : 2 500 L de xénon",
+    "ligne": 123
+  },
+  "C9948": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "SUPERCON_FLUID_AMOUNT = 10 * INGOTS;",
+    "fait": "Supraconducteur : 10 lingots fondus",
+    "ligne": 136
+  },
+  "C9949": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "CATALYST_FLUID = Materials.Neutronium.getMolten(32 * INGOTS);",
+    "fait": "Neutronium : 32 lingots fondus",
+    "ligne": 145
+  },
+  "C9950": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "COOLANT_FLUID = Materials.SuperCoolant.getFluid(10_000);",
+    "fait": "Signal 0 : 10 000 L de Super Coolant",
+    "ligne": 146
+  },
+  "C9951": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "return candidate != null && candidate.amount == toFind.amount;",
+    "fait": "La quantité doit être exacte",
+    "ligne": 346
+  },
+  "C9952": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "// Otherwise it's a nonrequested stack and the recipe should fail.",
+    "fait": "Un fluide non demandé fait échouer le lot",
+    "ligne": 448
+  },
+  "C9953": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "return (signal >> 1) & 0b11;",
+    "fait": "Le gaz se lit sur les bits 2 et 3",
+    "ligne": 189
+  },
+  "C9954": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "new SuperconductorMaterial(Materials.SuperconductorUMVBase.getMolten(SUPERCON_FLUID_AMOUNT), 2.0f), };",
+    "fait": "Base UMV : sortie doublée",
+    "ligne": 143
+  },
+  "C9955": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "new SuperconductorMaterial(Materials.SuperconductorUVBase.getMolten(SUPERCON_FLUID_AMOUNT), 1.0f),",
+    "fait": "Base UV : sortie simple",
+    "ligne": 139
+  },
+  "C9956": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "if (insertedStuffThisCycle.isEmpty()) return new ControlBitStatus(null, true);",
+    "fait": "Bit 4 : rien ne doit entrer",
+    "ligne": 414
+  },
+  "C9957": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "this.controlHatch.updateOutputSignal(this.controlSignal.getSignal());",
+    "fait": "Le signal change au début du cycle",
+    "ligne": 464
+  },
+  "C9958": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "// If machine is running, continuously consume all valid inputs",
+    "fait": "Le Degasser avale en continu tout fluide valide",
+    "ligne": 479
+  },
+  "C9959": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBaryonicPerfection.java",
+    "extrait": "// Generate two unique indices into the list",
+    "fait": "Deux catalyseurs différents tirés à chaque cycle",
+    "ligne": 163
+  },
+  "C9960": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBaryonicPerfection.java",
+    "extrait": "ItemStack second = insertedCatalysts.get(i + 1);",
+    "fait": "Les deux bons catalyseurs doivent se suivre",
+    "ligne": 360
+  },
+  "C9961": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBaryonicPerfection.java",
+    "extrait": "CATALYST_BASE_COST = 1 * INGOTS;",
+    "fait": "Coût de base : 1 lingot d’Infinity fondu",
+    "ligne": 179
+  },
+  "C9962": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBaryonicPerfection.java",
+    "extrait": "return (int) (GTUtility.powInt(2, count) * CATALYST_BASE_COST);",
+    "fait": "Le coût double à chaque répétition",
+    "ligne": 352
+  },
+  "C9963": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBaryonicPerfection.java",
+    "extrait": "BARYONIC_MATTER_OUTPUT = 2000L;",
+    "fait": "2 000 L de Stabilised Baryonic Matter dès la bonne paire",
+    "ligne": 67
+  },
+  "C9964": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "extraBaryonicOutput = 500;",
+    "fait": "500 L de plus par parallèle",
+    "ligne": 48
+  },
+  "C9965": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "ItemList.Quark_Creation_Catalyst_Unaligned.get(2L)",
+    "fait": "Deux catalyseurs ressortent désalignés",
+    "ligne": 333
+  },
+  "C9966": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".fluidInputs(Materials.StableBaryonicMatter.getFluid(1_000))",
+    "fait": "Réalignement : 1 000 L par catalyseur",
+    "ligne": 289
+  },
+  "C9967": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UHV)",
+    "fait": "Réalignement : tension UHV",
+    "ligne": 292
+  },
+  "C9968": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.mbtt.structure.any_quark_exclusion_casing_no_stocking=Any quark exclusion casing (no stocking bus)",
+    "fait": "Pas de Stocking Input Bus au grade 8",
+    "ligne": 2232
+  },
+  "C9969": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBaryonicPerfection.java",
+    "extrait": "stopMachine(ShutDownReasonRegistry.outOfFluid(inputCost));",
+    "fait": "Sans Infinity fondu, l’unité s’arrête",
+    "ligne": 395
+  },
+  "C9970": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitBaryonicPerfection.java",
+    "extrait": "addOutputPartial(insertedCatalysts.get(i));",
+    "fait": "Les mauvais catalyseurs ressortent en fin de cycle",
+    "ligne": 331
+  },
+  "C9971": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "for (int i = tileEntity.getSizeInventory() - 1; i >= 0; i--) {",
+    "fait": "Un Input Bus se lit de la dernière case à la première",
+    "ligne": 2066
+  },
+  "C9972": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "Materials.Grade2PurifiedWater.getFluid(1_000), Materials.NefariousGas.getFluid(16_000)",
+    "fait": "Craquage au grade 2 : 1 000 L au lieu de 4 000",
+    "ligne": 316
+  },
+  "C9973": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidOutputs(Materials.NefariousOil.getFluid(18_000))",
+    "fait": "Craquage au grade 2 : 18 000 L d’huile",
+    "ligne": 317
+  },
+  "C9974": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidOutputs(Materials.NefariousOil.getFluid(12_000))",
+    "fait": "Craquage au grade 1 : 12 000 L d’huile",
+    "ligne": 309
+  },
+  "C9975": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CuttingRecipes.java",
+    "extrait": "ItemList.Circuit_Silicon_Wafer3.get(128),",
+    "fait": "Boule dopée au Naquadah : 128 wafers avec l’eau purifiée",
+    "ligne": 90
+  },
+  "C9976": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CuttingRecipes.java",
+    "extrait": "ItemList.Circuit_Silicon_Wafer3.get(64),",
+    "fait": "Boule dopée au Naquadah : 64 wafers sans eau purifiée",
+    "ligne": 82
+  },
+  "C9977": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "// Require purified water for americium wafers, at least grade 5",
+    "fait": "Wafers d’Americium : grade 5 au moins",
+    "ligne": 487
+  },
+  "C9978": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "// Require purified water for europium wafers, at least grade 3",
+    "fait": "Wafers d’Europium : grade 3 au moins",
+    "ligne": 473
+  },
+  "C9979": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "// T1 masks require grade 1, 2 or 3 purified water",
+    "fait": "Masques T1 : grades 1 à 3",
+    "ligne": 502
+  },
+  "C9980": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "// T2 masks require grade 4 or 5 purified water",
+    "fait": "Masques T2 : grades 4 et 5",
+    "ligne": 521
+  },
+  "C9981": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "// T3 masks require grade 6, 7 or 8 purified water",
+    "fait": "Masques T3 : grades 6 à 8",
+    "ligne": 535
+  },
+  "C9982": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "Materials.Grade1PurifiedWater.getFluid(32000L)",
+    "fait": "Masque : 32 000 L par gravure",
+    "ligne": 506
+  },
+  "C9983": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "int boostedRecipeTime = (int) (recipeTime * 0.5);",
+    "fait": "Meilleur grade : gravure deux fois plus rapide",
+    "ligne": 448
+  },
+  "C9984": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": "Materials.Grade5PurifiedWater.getFluid(16_000))",
+    "fait": "Neutron Accelerator UHV : 16 000 L de grade 5",
+    "ligne": 1246
+  },
+  "C9985": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": "Materials.Grade6PurifiedWater.getFluid(16_000))",
+    "fait": "Neutron Accelerator UEV : 16 000 L de grade 6",
+    "ligne": 1267
+  },
+  "C9986": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".fluidInputs(Materials.Grade7PurifiedWater.getFluid(1000L)).duration(wafer_duration_ticks)",
+    "fait": "Boule optique : 1 000 L de grade 7",
+    "ligne": 209
+  },
+  "C9987": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Silicon_Wafer6.get(24))",
+    "fait": "Boule optique au grade 8 : 24 wafers au lieu de 16",
+    "ligne": 212
+  },
+  "C9988": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ForgeHammerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_Optical.get(12))",
+    "fait": "Puces optiques au grade 8 : 12 au lieu de 8",
+    "ligne": 158
+  },
+  "C9989": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/PlasmaForgeRecipes.java",
+    "extrait": "Materials.Grade8PurifiedWater.getFluid(400),",
+    "fait": "Dimensionally Shifted Superfluid : le grade 8 allège la recette",
+    "ligne": 104
+  },
+  "Q9800": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/IndustrialWaterP--2oHGhi4Q22pvhQHb3IaCA==.json",
+    "extrait": "The Water Purification Plant does not run recipes itself.",
+    "fait": "L’usine ne fait aucune recette elle-même",
+    "ligne": 20
+  },
+  "Q9801": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/pHNeutralization-eon8hLumTS-E7MYJ4TFT3w==.json",
+    "extrait": "This multiblock is very picky about where its hatches for acids and bases go.",
+    "fait": "Unité de pH : place des hatches imposée",
+    "ligne": 24
+  },
+  "Q9802": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/Ozonation-E9atHD5uR9CC0G1qEeFDmQ==.json",
+    "extrait": "This multiblock is very picky about where the ozone input hatch goes.",
+    "fait": "Ozonation : place du hatch d’ozone imposée",
+    "ligne": 20
+  },
+  "C9839": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitFlocculation.java",
+    "extrait": "SUCCESS_PER_LEVEL = 10.0f;",
+    "fait": "Flocculation : +10 points par tranche",
+    "ligne": 83
+  },
+  "C9990": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "Materials.Grade1PurifiedWater.getFluid(4_000), Materials.NefariousGas.getFluid(16_000)",
+    "fait": "Craquage au grade 1 : 4 000 L d’eau",
+    "ligne": 308
+  },
+  "C9991": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "Materials.Grade3PurifiedWater.getFluid(100L)",
+    "fait": "Gravure sur wafer d’Europium : 100 L d’eau",
+    "ligne": 477
+  },
+  "C9994": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".duration(4 * SECONDS)",
+    "fait": "Polyaluminium Chloride : 4 s par recette",
+    "ligne": 164
+  },
+  "C9995": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "Polyaluminium Chloride : tension EV",
+    "ligne": 165
+  },
+  "C9992": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "getOres(\"craftingLensBlue\")",
+    "fait": "Ozone : lentille bleue",
+    "ligne": 98
+  },
+  "C9993": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".itemInputs(GTUtility.copyAmount(0, lens))",
+    "fait": "Ozone : la lentille n’est pas consommée",
+    "ligne": 100
+  },
+  "Q9803": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/BeholdTheNetheri-AlYEP7f4T-KHgH8vicSXdg==.json",
+    "extrait": "Grade 1 Purified Water§r and§5§l Naquadah Coils",
+    "fait": "Netherite : il faut de l’eau de grade 1",
+    "ligne": 20
+  },
+  "W9800": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/Water_Line",
+    "titre": "Water Line - GT New Horizons",
+    "consulte": "2026-12-23",
+    "fait": "Usages de la ligne d’eau : lentille de Dilithium au Mothership, ligne à une unité à la fois"
+  },
+  "W9801": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/PH_Neutralization_Purification_Unit",
+    "titre": "pH Neutralization Purification Unit - GT New Horizons",
+    "consulte": "2026-12-23",
+    "fait": "Montage à deux capteurs, seuils 6,95 et 7,05, Fluid Regulator sur l’acide"
+  },
+  "W9802": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/High_Energy_Laser_Purification_Unit",
+    "titre": "High Energy Laser Purification Unit - GT New Horizons",
+    "consulte": "2026-12-23",
+    "fait": "Montage des lentilles par Item Conduit et Input Bus en mode tri"
+  },
+  "W9803": {
+    "url": "https://github.com/navatusein/gtnh-oc-water-line-control",
+    "titre": "gtnh-oc-water-line-control",
+    "consulte": "2026-12-23",
+    "fait": "Programme OpenComputers pour les grades 3 à 8 ; version 2.9 en bêta ; 6, 18 ou 42 lingots d’Infinity au grade 8"
+  }
+}
