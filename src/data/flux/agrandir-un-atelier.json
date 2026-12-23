@@ -1,0 +1,168 @@
+{
+  "flux-atelier-decision": {
+    "titre": "Une machine est le goulot : que faire ?",
+    "alt": "Si la machine ne tourne pas sans arrêt, le goulot est ailleurs. Sinon, une recette à overclock parfait mérite plus de puissance, un multibloc accessible remplace une longue série, et des machines en parallèle conviennent au reste, sauf si la place manque.",
+    "noeuds": {
+      "d": {
+        "t": "Étape la plus lente",
+        "g": "entree"
+      },
+      "q1": {
+        "t": "Tourne-t-elle sans arrêt ?",
+        "g": "choix"
+      },
+      "v1": {
+        "t": "Goulot ailleurs",
+        "s": "entrées, sortie, CPU",
+        "g": "verrou"
+      },
+      "q2": {
+        "t": "Overclock parfait ?",
+        "s": "Large Chemical Reactor",
+        "g": "choix"
+      },
+      "s2": {
+        "t": "Plus de puissance",
+        "s": "même coût par recette",
+        "g": "sortie"
+      },
+      "q3": {
+        "t": "Longue série et multibloc accessible ?",
+        "g": "choix"
+      },
+      "s3": {
+        "t": "Multibloc",
+        "s": "parallèles et vitesse",
+        "g": "sortie"
+      },
+      "q4": {
+        "t": "Reste-t-il de la place ?",
+        "g": "choix"
+      },
+      "s4": {
+        "t": "Machines en parallèle",
+        "s": "par cellules de 4",
+        "g": "sortie"
+      },
+      "s5": {
+        "t": "Tier supérieur",
+        "s": "énergie doublée par tier",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "d",
+        "q1"
+      ],
+      [
+        "q1",
+        "v1",
+        "non"
+      ],
+      [
+        "q1",
+        "q2",
+        "oui"
+      ],
+      [
+        "q2",
+        "s2",
+        "oui"
+      ],
+      [
+        "q2",
+        "q3",
+        "non"
+      ],
+      [
+        "q3",
+        "s3",
+        "oui"
+      ],
+      [
+        "q3",
+        "q4",
+        "non"
+      ],
+      [
+        "q4",
+        "s4",
+        "oui"
+      ],
+      [
+        "q4",
+        "s5",
+        "non"
+      ]
+    ]
+  },
+  "flux-atelier-croissance": {
+    "titre": "De 1 à 16 machines, puis un multibloc",
+    "alt": "Une machine sert à tester le pattern. Une cellule de quatre machines partage un canal, deux cellules portent le même pattern, quatre cellules forment un atelier séparé. Le multibloc remplace ensuite la rangée.",
+    "noeuds": {
+      "a": {
+        "t": "1 machine",
+        "s": "1 canal, pattern testé",
+        "g": "entree"
+      },
+      "b": {
+        "t": "4 machines",
+        "s": "1 cellule, 1 canal"
+      },
+      "c": {
+        "t": "8 machines",
+        "s": "2 cellules, même pattern"
+      },
+      "e": {
+        "t": "16 machines",
+        "s": "4 cellules, sous-réseau"
+      },
+      "q": {
+        "t": "Même recette, sans arrêt ?",
+        "g": "choix"
+      },
+      "f": {
+        "t": "Multibloc",
+        "s": "2 canaux",
+        "g": "sortie"
+      },
+      "g": {
+        "t": "Garde la rangée",
+        "s": "recettes variées",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "a",
+        "b",
+        "ne s’arrête plus"
+      ],
+      [
+        "b",
+        "c",
+        "file d’attente"
+      ],
+      [
+        "c",
+        "e",
+        "canaux à compter"
+      ],
+      [
+        "e",
+        "q"
+      ],
+      [
+        "q",
+        "f",
+        "oui"
+      ],
+      [
+        "q",
+        "g",
+        "non"
+      ]
+    ]
+  }
+}

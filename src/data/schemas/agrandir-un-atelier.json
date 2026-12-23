@@ -1,0 +1,273 @@
+{
+ "atelier-cellule": {
+  "alt": "Une cellule de quatre Bending Machines HV en croix autour d’une ME Interface en bloc. Le câble ME passe dessous. Un câble HV relie les quatre machines par le dessus, et un Transformer l’alimente depuis le câble EV, tout en haut.",
+  "canaux": 1,
+  "symboles": {
+   "n": "machine:n",
+   "o": "machine:o",
+   "p": "machine:e",
+   "s": "machine:s",
+   "h": "cable-eu",
+   "t": "transformateur:h",
+   "e": "cable-eu"
+  },
+  "noms": {
+   "n": "Bending Machine HV",
+   "o": "Bending Machine HV",
+   "p": "Bending Machine HV",
+   "s": "Bending Machine HV",
+   "h": "Câble HV",
+   "e": "Câble EV",
+   "t": "Transformer EV vers HV",
+   "S": "ME Smart Cable"
+  },
+  "vues": [
+   {
+    "titre": "4 machines, 1 Interface, 1 canal",
+    "etages": [
+     [
+      ".....",
+      "CSSSS",
+      "....."
+     ],
+     [
+      "..n..",
+      ".oIp.",
+      "..s.."
+     ],
+     [
+      "..h..",
+      ".hhh.",
+      "..h.."
+     ],
+     [
+      ".....",
+      "..t..",
+      "....."
+     ],
+     [
+      ".....",
+      "eeeee",
+      "....."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 4.6,
+      "y": 0.9,
+      "z": 1.5,
+      "texte": "Vers la cellule suivante"
+     },
+     {
+      "x": 2.5,
+      "y": 1.7,
+      "z": 3.1,
+      "texte": "Face avant dehors, sortie vers l’Interface"
+     },
+     {
+      "x": 0.4,
+      "y": 2.7,
+      "z": 1.5,
+      "texte": "Câble HV"
+     },
+     {
+      "x": 2.5,
+      "y": 5.2,
+      "z": 1.5,
+      "texte": "Arrivée EV"
+     }
+    ],
+    "angle": [
+     0.6,
+     0.45
+    ]
+   }
+  ]
+ },
+ "atelier-rangee": {
+  "alt": "Trois cellules de quatre machines alignées sur un câble vert : le sous-réseau de l’atelier. Un Crafting CPU, un ME Level Maintainer et un ME Storage Bus sont sur le même câble. Le Storage Bus regarde une ME Interface vierge du réseau principal, en cyan. Une Quartz Fiber relie les deux réseaux.",
+  "canaux": 1,
+  "symboles": {
+   "n": "machine:n",
+   "o": "machine:o",
+   "p": "machine:e",
+   "s": "machine:s",
+   "i": "interface@B",
+   "h": "cable-eu",
+   "t": "transformateur:h",
+   "e": "cable-eu",
+   "P": "cpu-stockage@B",
+   "L": "level-maintainer@B",
+   "x": "smart@B+storage-bus:s+fibre:o",
+   "j": "interface"
+  },
+  "noms": {
+   "n": "Machine HV",
+   "o": "Machine HV",
+   "p": "Machine HV",
+   "s": "Machine HV",
+   "h": "Câble HV",
+   "e": "Câble EV",
+   "t": "Transformer EV vers HV",
+   "i": "ME Interface aux patterns",
+   "P": "Crafting CPU de l’atelier",
+   "j": "ME Interface vierge"
+  },
+  "vues": [
+   {
+    "titre": "12 machines, 1 canal du réseau principal",
+    "etages": [
+     [
+      "...........",
+      ".bbbbbbbbb.",
+      "..PbL......",
+      "...b.......",
+      "..Sx.......",
+      "CSSj......."
+     ],
+     [
+      ".n...n...n.",
+      "oip.oip.oip",
+      ".s...s...s.",
+      "...........",
+      "...........",
+      "..........."
+     ],
+     [
+      ".h...h...h.",
+      "hhh.hhh.hhh",
+      ".h...h...h.",
+      "...........",
+      "...........",
+      "..........."
+     ],
+     [
+      "...........",
+      ".t...t...t.",
+      "...........",
+      "...........",
+      "...........",
+      "..........."
+     ],
+     [
+      "...........",
+      ".eeeeeeeee.",
+      "...........",
+      "...........",
+      "...........",
+      "..........."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 1.2,
+      "y": 1.6,
+      "z": 5.5,
+      "texte": "Réseau principal"
+     },
+     {
+      "x": 4.6,
+      "y": 1.3,
+      "z": 3.3,
+      "texte": "CPU et Level Maintainer"
+     },
+     {
+      "x": 9.5,
+      "y": 1.8,
+      "z": 3.2,
+      "texte": "Une cellule : 4 machines"
+     },
+     {
+      "x": 5.5,
+      "y": 5.3,
+      "z": 1.5,
+      "texte": "Câble EV"
+     }
+    ],
+    "angle": [
+     0.35,
+     0.6
+    ]
+   }
+  ]
+ },
+ "atelier-multibloc": {
+  "alt": "Une Industrial Bending Machine de 6 × 3 × 3, contrôleur à gauche de la face avant. À droite, une ME Interface pousse les lingots dans l’Input Bus et l’Output Bus (ME) rend les plaques au même câble. À gauche, deux Energy Hatches EV sur un câble EU.",
+  "canaux": 2,
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "a": "casing",
+   "g": "casing",
+   "c": "cadre",
+   "n": "hatch-energie:o",
+   "m": "maintenance:s",
+   "u": "muffler:h",
+   "1": "bus-entree:e",
+   "O": "hatch-me-sortie:e",
+   "e": "cable-eu"
+  },
+  "noms": {
+   "K": "Industrial Bending Machine",
+   "#": "Material Press Machine Casing",
+   "a": "Forming Core",
+   "g": "Titanium Gear Box Casing",
+   "c": "Titanium Frame Box",
+   "I": "ME Interface aux patterns",
+   "n": "Energy Hatch EV",
+   "1": "Input Bus, circuit 9",
+   "e": "Câble EV"
+  },
+  "vues": [
+   {
+    "titre": "Le multibloc qui remplace la rangée",
+    "etages": [
+     [
+      ".#gaaa#...",
+      "en####OSSC",
+      ".#gaaa#..."
+     ],
+     [
+      ".##...#...",
+      "en#...1I..",
+      ".#K...m..."
+     ],
+     [
+      ".cc...c...",
+      ".ugaaa#...",
+      ".cc...c..."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 8.2,
+      "y": 2.4,
+      "z": 1.5,
+      "texte": "Aller et retour : 2 canaux"
+     },
+     {
+      "x": 2.5,
+      "y": 1.8,
+      "z": 3.2,
+      "texte": "Contrôleur"
+     },
+     {
+      "x": 1.5,
+      "y": 3.5,
+      "z": 1.5,
+      "texte": "Muffler Hatch, air au-dessus"
+     },
+     {
+      "x": 0.3,
+      "y": 2.4,
+      "z": 1.5,
+      "texte": "2 Energy Hatches"
+     }
+    ],
+    "angle": [
+     0.6,
+     0.5
+    ]
+   }
+  ]
+ }
+}

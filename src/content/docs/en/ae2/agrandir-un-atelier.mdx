@@ -1,0 +1,287 @@
+---
+title: Scaling up a GregTech workshop
+description: Find the bottleneck, work out the number of machines, then go from 1 to 16 GregTech machines on AE2, and finally to a multiblock.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: producing faster without rebuilding everything. You add machines in groups of four, then you move to a multiblock.
+- **Recommended tier**: EV, with AE2.<Ref id="Q17" /> The math itself helps from LV.
+- **Prerequisites**: a machine that already works with its pattern. See [Autocrafting with GregTech](/en/ae2/autocraft-gregtech/).
+- **Remember**: one block ME Interface, four identical machines, one channel, one Transformer. That's the cell you repeat.
+
+## What to automate first
+
+Four criteria, in order of importance: <Conseil />
+
+1. **Frequency.** You remake this part every week.
+2. **Duration.** A long recipe makes you wait, a short one doesn't.
+3. **Number of steps.** Past three, you always forget an intermediate.
+4. **Mode.** A raw material runs on its own up to a cap. A part is ordered, or kept at a minimum stock.
+
+| Tier | First | Mode | Leave manual |
+|---|---|---|---|
+| **LV** | Coke, ores, Rubber<Ref id="Q3437 Q3440 Q3419" /> | Passive | Circuits, hulls |
+| **MV** | Fuel, Polyethylene, basic gases<Ref id="Q17003" /> | Passive | Motors, pistons, pumps |
+| **HV** | Stainless Steel, acids | Passive with a cap | Rocket, tools |
+| **EV** | Titanium, plates, wires, common circuits | Minimum stock with AE2 | One-off hulls and hatches |
+| **IV** | Platinum, Tungstensteel, circuits | One subnet per line | Multiblock controllers |
+
+This table is a player's opinion. <Conseil /> The detailed order is in [What to automate](/en/methode/automatiser/).
+
+**Don't automate** a one-off item, a recipe your next tier makes useless, or a product whose raw materials are already running short. <Conseil />
+
+## Find the bottleneck
+
+Place a big order and watch the machines for a minute. <Conseil />
+
+| What you see | The bottleneck | What to do |
+|---|---|---|
+| One machine runs nonstop, the next ones wait | That machine | The rest of this page |
+| It stops, inputs empty | The step before, or the CPU | Go back one step |
+| It stops, output full | The return | Item Auto-Output, output face<Ref id="C615 C617" /> |
+| It stops mid-recipe | Power | Cable, Transformer, reserve |
+| Everything waits, no machine runs | A busy CPU, or a badly delivered batch | The CPU screen gives the reason<Ref id="C632" /> |
+
+Scaling up a step that's waiting changes nothing. The bottleneck alone sets the flow rate.
+
+## Four ways to go faster
+
+<Flux id="flux-atelier-decision" legende="The first answer that fits is the right one. Large Chemical Reactor: the classic example of perfect overclock." />
+
+| Solution | Flow rate | EU per recipe | For | Against |
+|---|---|---|---|---|
+| **Second machine of the same tier** | × 2 | Unchanged | Simple, nothing to redo | Space, settings to copy |
+| **Machine one tier up** | × 2 | × 2<Ref id="C2052 C2053" /> | Same space, same channel | Power, price of the machine |
+| **Stronger hatches**, on a multiblock | Parallels, then overclock<Ref id="C8204 C8205" /> | Unchanged, then × 2 per step | Nothing to build | The recipe has to be repeated |
+| **Multiblock** | Speed and parallels | Often lower | A single building | Maintenance, pollution |
+
+A singleblock machine computes its overclock from its own voltage.<Ref id="C18716" /> Each tier above the recipe multiplies the EU/t by 4 and divides the duration by 2.<Ref id="C2052 C2053" />
+Only perfect overclock is free: duration divided by 4 for 4 times more EU/t.<Ref id="C12022 C12024" /> The details are in [Understanding power](/en/energie/comprendre/).
+
+**Practical conclusion**: at the same tier, add machines. Go up a tier when you run out of space. <Conseil />
+
+## How many machines? The method
+
+1. **Target flow rate**, in items per second. *Example: 72 in 15 min = 72 ÷ 900 = 0.08.*
+2. **Machines = flow rate × duration ÷ quantity per recipe.** Round up.
+3. **EU/t = machines × EU/t of one machine**, overclock included.
+4. **Amps = EU/t ÷ voltage.** The voltages: 128 in MV, 512 in HV, 2,048 in EV.<Ref id="C2200" />
+5. **Inputs = quantity per recipe × number of recipes.** Check your stock before building.
+
+### Example: 72 dense Lead plates
+
+A Power Sub-Station needs at least 18 cells, with 4 dense Lead plates each.<Ref id="C12234 C10122 C12233" /> *Math: 18 × 4 = 72.* You want them in 15 minutes.
+
+**The recipe**, in the Bending Machine: 9 Lead Ingots, circuit 9, 96 EU/t.<Ref id="C18710 C18711 C18712" /> The duration depends on the metal's mass. *Math: (82 + 125) × 9 = 1,863 ticks, so 93.2 s.*<Ref id="C18713 C18712" />
+
+| Machine | Duration | Math | Machines | Total EU/t | EU per plate |
+|---|---|---|---|---|---|
+| MV | 93.2 s | 0.08 × 93.2 = 7.5 | **8** | 768 | 178,848 |
+| HV | 46.6 s | 0.08 × 46.6 = 3.7 | **4** | 1,536 | 357,504 |
+| EV | 23.3 s | 0.08 × 23.3 = 1.9 | **2** | 3,072 | 714,240 |
+
+*Math, HV: 96 × 4 = 384 EU/t per machine; 384 × 4 = 1,536; 384 × 931 ticks = 357,504.*
+
+- **All three options finish in 14 minutes.** *Math, HV: 72 ÷ 4 = 18 recipes × 46.6 s = 839 s.*
+- **The good compromise is 4 HV machines**: a single cell, so one channel, and 3 A in HV. *Math: 1,536 ÷ 512 = 3.*
+- **To supply**: 648 Lead Ingots. *Math: 72 × 9.*
+
+By contrast, a single Titanium plate takes 48 ticks, so 2.4 s.<Ref id="C18714 C18715" /> A machine with no overclock already makes 1,500 per hour. Always do the math before building a row.
+
+## How AE2 splits the work
+
+This decides whether your added machines actually do anything.
+
+**Across several Interfaces.** Encode the same pattern in each one. The CPU serves them in turn, one batch each, and skips the busy ones.<Ref id="C18700 C6004" />
+The patterns have to be identical, quantities included.<Ref id="C18703" /> A × 8 pattern and a × 1 pattern are two different recipes to AE2.
+
+**Around a single block Interface.** The Interface fills its neighbours one after the other, not in equal shares.<Ref id="C18702" /> The setting changes everything:
+
+| Setting | Four machines around one block |
+|---|---|
+| **Blocking Mode** | One batch per machine with empty inputs. The split is good<Ref id="C606 C626" /> |
+| No blocking | The first machine fills up before the second one gets anything<Ref id="C18702" /> |
+| Smart Blocking Mode | Same flaw: the repeated recipe is no longer blocked<Ref id="C44" /> |
+
+With Blocking Mode, a machine has one batch running and one batch waiting in its inputs. So it doesn't stop between two recipes.
+
+:::caution[A batch cut in two]
+A singleblock machine accepts only one stack of each item by default.<Ref id="C18717 C18718" /> Without blocking, its stack climbs up to 64. With batches of 9 ingots, there's one slot left at 63: the next batch gets cut, 1 ingot here and 8 in the neighbour.<Ref id="C18702" /> At the end, every machine can be short of ingots, and the order waits forever. This outcome is deduced from the code, not from an in-game test.
+:::
+
+**For a recipe with a fluid**, you need an ME Dual Interface.<Ref id="Q609" /> In Blocking Mode, a single busy neighbour stops the send to all the others.<Ref id="C6000" /> So place **one Dual Interface per machine**, and count one channel for each.
+
+### Co-Processing Units
+
+The CPU sends 1 batch, plus 1 per Co-Processing Unit, then waits until its last three ticks are empty.<Ref id="C43 C18701" /> With no unit at all, that's 5 batches per second. *Math: 1 batch every 4 ticks, 20 ÷ 4 = 5.*
+
+Sixteen machines with a 20 s recipe only ask for 0.8 batch per second. *Math: 16 ÷ 20.* So add units for recipes under 2 or 3 seconds, or for a CPU running many steps at once. <Conseil />
+
+The quest book says that without them, a single Interface works until it's full.<Ref id="Q504" /> In the 2.9.3 code, taking turns also happens without them.<Ref id="C18700" />
+
+### Order size
+
+- **Order at least two batches per machine.** An order of 3 plates will never run 16 machines. <Conseil />
+- **Don't multiply the pattern too much.** A × 8 pattern goes entirely into a single machine. Keep it small for a long recipe, big for a very short one. <Conseil />
+
+## The basic cell
+
+<Schema id="atelier-cellule" legende="A block ME Interface surrounded by four identical machines. The ME cable comes in from below, power from above. The Transformer takes 1 A in EV and gives 4 A in HV." />
+
+1. **Place the block ME Interface** on the ME Smart Cable. It delivers through all six faces.<Ref id="C625" />
+2. **Place the four machines** against its sides. Front face outward: nothing goes in or out there.<Ref id="C618" />
+3. **Turn the output face toward the Interface** and turn on Item Auto-Output, off by default.<Ref id="C615 C617" /> The product goes back into the network without another channel.<Ref id="G606" />
+4. **Set the same circuit** in all four Ghost Circuit Slots.<Ref id="C620" /> A mold, a shape or a lens goes into each machine: plan for four.
+5. **Turn on Blocking Mode**, without Smart Blocking.
+6. **Bring power** in from the top, with one Transformer for the cell.
+7. **Order 8 batches.** All four machines should start.
+
+**Why four?** The numbers work out: four machines draw less than one amp of the tier above, and a step-down Transformer turns 1 A into 4 A.<Ref id="C2215 C2216" /> *Math, HV: 4 × 480 = 1,920 EU/t, against 2,048 per EV amp.*
+
+A cell does **a single circuit**. For single plates and dense plates, build two cells: Blocking Mode doesn't count circuits.<Ref id="C602" />
+
+### Copying the cell without redoing everything
+
+- **Memory Card**: Shift + right-click the configured Interface, right-click the new one. The settings follow.<Ref id="Q18701" />
+- **The patterns too**, if you set `memoryCardCopiesPatterns` to `true` in the AE2 config, section `Client`. Each pasted pattern takes a Blank Pattern from your inventory.<Ref id="C18704" /> The option is off by default.<Ref id="C18705" />
+- **P2P Tunnel in ME Interface mode**: the input holds the patterns, every output picks them up.<Ref id="C18706 Q18700" /> You only change a pattern in one place. Each end takes a channel.<Ref id="C27" /> Recipe: check in NEI.
+
+## The row and its subnet
+
+Where do you connect your cells?
+
+| Your need | Build |
+|---|---|
+| Order these parts from your terminal | On the main network, with the cells along a branch |
+| Keep a stock of a few parts without thinking about it | In a subnet that has its own CPU and Level Maintainer |
+| A multi-step line, with intermediates | [Adding a line to your network](/en/lignes/integrer-au-reseau/) |
+
+On the main network, an 8-channel branch carries 8 cells, so 32 machines.<Ref id="C01 C29" /> The subnet isn't mandatory. It serves to isolate patterns, the CPU and failures.
+
+<Schema id="atelier-rangee" legende="Three cells, so twelve machines, on a green subnet with 6 channels. It takes only one channel from the main network, in cyan. The white part is the Quartz Fiber." />
+
+1. **Place a blank ME Interface** on the main network.<Ref id="C901" />
+2. **Target it with an ME Storage Bus** from the green cable. The workshop then sees all your stock: it takes ingots from it and puts plates into it.<Ref id="C900 Q900" />
+3. **Add a Quartz Fiber** between the two cables, for AE2 power.<Ref id="Q24" />
+4. **Give the workshop its own Crafting CPU and ME Level Maintainer.** The main network's CPU doesn't work for it.
+5. **Line up the cells** on the green cable, with an empty space between them to get through.
+6. **Set a threshold and a batch** for each part. See [Minimum stock](/en/ae2/stocks-minimum/).
+
+**The subnet's channels**: 1 Storage Bus, 1 CPU, 1 Level Maintainer, 3 Interfaces.<Ref id="C27 C30 C49 C29" /> *Math: 1 + 1 + 1 + 3 = 6.* Without a controller, the limit is 8, and a ninth device shuts everything down.<Ref id="C07 C08" /> So you can go up to 5 cells, or 20 machines. Beyond that, place an ME Controller in the workshop.
+
+**What this build doesn't do**: your workshop patterns don't show up in the main terminal. The ME Pattern Repeater would show them there, but its recipe is in UV.<Ref id="Q901 C10467" />
+
+## The growth plan
+
+<Flux id="flux-atelier-croissance" legende="The arrow text says when to move to the next step." />
+
+| Step | Interface channels | Power, HV machines | Prepare first |
+|---|---|---|---|
+| **1 machine** | 1 | 480 EU/t, 1 A HV | The pattern, tested on a single unit |
+| **4 machines** | 1 | 1,920 EU/t, 1 A EV | A Transformer, three Interface faces still free |
+| **8 machines** | 2 | 3,840 EU/t, 2 A EV | A spot in the row, the pattern copied |
+| **16 machines** | 4 | 7,680 EU/t, 4 A EV | A dedicated CPU, a reserve of material |
+| **Multiblock** | 2 | Depends on its hatches | Maintenance, Muffler Hatch, chunk loaded |
+
+*Math: 480 EU/t is the maximum for an HV recipe.*<Ref id="C2054" /> *16 × 480 = 7,680, against 4 × 2,048 = 8,192.* With fluids, count 1, 4, 8 and 16 channels.
+
+From the very first machine, reserve room for four cells and run the EV cable at its final size. <Conseil />
+
+## The limits to plan for
+
+| Limit | Threshold | Fix |
+|---|---|---|
+| **Channels** | 8 per normal cable, 32 per dense cable and per face<Ref id="C01 C02" /> | One Interface for 4 machines, then a new branch |
+| **Crafting CPU** | One order at a time<Ref id="G501" /> | A CPU dedicated to the workshop |
+| **Crafting Storage** | An order that's too big gets rejected<Ref id="C58" /> | Smaller batches, or more Crafting Storage |
+| **EU cable** | It burns if the amps stay above its limit<Ref id="C2212" /> | A cable at least as strong as what the source can send |
+| **Amps per machine** | Up to 2 A requested at peak<Ref id="C2226" /> | One Transformer per cell caps the total at 4 A<Ref id="C2215" /> |
+| **Stock** | A faster workshop drains your raw material | Threshold on the material, bounded batches |
+| **Circuits and molds** | One set per machine | One cell per circuit |
+| **Maintenance** | Multiblocks only: one failure every 83 h of running on average<Ref id="C16651 C16652" /> | Free access to the Maintenance Hatch |
+| **Pollution** | 480 per second for the Industrial Bending Machine, 400 for an EBF<Ref id="C18724 C16617" /> | EV Muffler Hatch, away from crops |
+| **Server** | Every bus and every machine counts | ME buses and hatches, multiblocks<Ref id="Q08" /> |
+
+For the cable: 4 A in EV fits through a Black Steel 1x.<Ref id="C2203" /> Behind a Battery Buffer, the output is 1 A per battery.<Ref id="C2220" /> The other sizes are in [Storing and moving power](/en/energie/stocker-et-transporter/).
+
+## Moving to a multiblock
+
+The same example in an **Industrial Bending Machine**, which is crafted in EV from an EV Bending Machine.<Ref id="C8238" /> It's 6 times faster and processes 6 recipes at once per tier.<Ref id="C18720 C18721" />
+
+| Build | Plates per cycle | Duration | EU/t | EU per plate | The 72 plates |
+|---|---|---|---|---|---|
+| 4 HV machines | 4 | 46.6 s | 1,536 | 357,504 | 14 min |
+| Multiblock, 1 EV Energy Hatch | 21 | 15.5 s | 2,016 | 29,760 | 62 s |
+| Multiblock, 2 EV Energy Hatches | 30 | 15.5 s | 2,880 | 29,760 | 47 s |
+
+*Math, duration: 1,863 ÷ 6 = 310 ticks. One hatch: 24 parallels allowed, but 2,048 ÷ 96 = 21. Two hatches: the sum of the voltages counts as IV, so 6 × 5 = 30, at 30 × 96 = 2,880 EU/t. Too little is left for an overclock.*<Ref id="C8201 C8202 C8204" />
+
+Here the multiblock uses 12 times less per plate than the HV row. *Math: 357,504 ÷ 29,760.* It doesn't overclock, it multiplies the recipes. These times assume an Input Bus that's already filled.
+
+<Schema id="atelier-multibloc" legende="The actual shape, 6 × 3 × 3. On the right, the ME Interface fills the Input Bus and the Output Bus (ME) returns the plates to the same cable. On the left, the two Energy Hatches." />
+
+**Replace the row when** all three points are met: <Conseil />
+
+1. One recipe keeps at least 4 to 8 machines busy almost nonstop.
+2. The multiblock exists at your tier. The list is in [The IV factory](/en/avance/multiblocs-iv/).
+3. Your power is stable. A cut mid-recipe loses a multiblock's ingredients,<Ref id="Q16813" /> whereas a singleblock machine resumes.<Ref id="G16819" />
+
+**Keep the row** for small runs, very varied circuits, or a machine type with no multiblock at your tier. That's the case for the Circuit Assembler in EV: see [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/).
+
+### Switching over without stopping production
+
+1. **Build the multiblock next to it**, with the hatches from the diagram. They go on any Material Press Machine Casing.<Ref id="C18722 C18723" />
+2. **Set circuit 9 in the Input Bus.** It has its own slot.<Ref id="C2049" />
+3. **Put a × 8 pattern in its Interface.**<Ref id="C637 C627" /> The CPU makes eight times fewer deliveries.
+4. **Leave Blocking Mode off**: this bus only gets one recipe. Turned on, it would leave only one batch in it, and the multiblock would do a single batch per cycle.<Ref id="C600" />
+5. **Test an order**, then remove the pattern from the row.
+6. **Keep one cell** for the other circuits, and recycle the rest.
+
+For a second recipe, add an Input Bus with its own circuit and its own Interface, and keep Input Separation on.<Ref id="C16810" />
+
+ME hatches and their cabling are in [Multiblocks](/en/ae2/multiblocs/).
+
+## Recommended
+
+<Recommande>
+- **Scale up by whole cells.** One channel, one Transformer and one circuit for four machines. <Conseil />
+- **Machines of the same tier within a cell.** Two different tiers need two voltages. <Conseil />
+- **Blocking Mode everywhere an ME Interface touches several singleblock machines.**<Ref id="C606" />
+- **Do the math before placing.** Many recipes fit on a single machine. <Conseil />
+- **Aim for the multiblock from the second cell** on the same recipe. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Moving everything up a tier.** You double each recipe's power for the same flow rate as two machines.<Ref id="C2052 C2053" />
+- **Smart Blocking around a shared block.** The first machine takes everything.<Ref id="C44 C18702" />
+- **A shared Dual Interface in Blocking Mode.** One busy machine blocks the others.<Ref id="C6000" />
+- **Sixteen machines on a two-second recipe.** They'll be waiting on your materials. <Conseil />
+- **Two voltages on cables that touch.** A cable that gets more than its voltage catches fire.<Ref id="C2211" />
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| Only one machine out of four works | Blocking Mode off, or Smart Blocking on<Ref id="C18702 C44" /> | Blocking Mode alone |
+| The second Interface gets nothing | Its pattern differs from the first<Ref id="C18703" /> | Copy it with the Memory Card |
+| The order stalls on the last batch | A batch split between two machines<Ref id="C18702" /> | Gather the ingredients by hand, turn on Blocking Mode |
+| A machine holds on to its ingredients | Circuit forgotten in one of the four<Ref id="C621" /> | Compare the Ghost Circuit Slots |
+| The whole workshop shuts off after an addition | Ninth channel without a controller<Ref id="C08" /> | Remove the device, then place an ME Controller |
+| The flow rate plateaus despite the additions | The bottleneck moved to another step | Redo the table from the start of the page |
+| The Level Maintainer stays Idling | The workshop's CPU is busy<Ref id="C1008" /> | A second CPU, and one more channel |
+
+## Sources
+
+<Sources />

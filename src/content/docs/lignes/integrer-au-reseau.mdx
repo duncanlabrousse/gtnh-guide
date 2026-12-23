@@ -171,8 +171,8 @@ Une boucle vide se lit dans le ME Level Maintainer : « Can't Craft ».<Ref id="
 ## Plusieurs machines pour la même recette
 
 - **Une ME Dual Interface par machine.** Autour d'une Dual Interface partagée en Blocking Mode, une seule machine occupée arrête l'envoi à toutes les autres.<Ref id="C6000" />
-- **Active le Blocking Mode** sur ces Interfaces. Le CPU les essaie dans l'ordre et saute celles qui sont occupées.<Ref id="C6004 C600" /> Sans lui, la première prend presque tout.
-- **Ou ajoute des Co-Processing Units** : le travail se répartit entre les Interfaces qui ont le même pattern.<Ref id="Q504" />
+- **Active le Blocking Mode** sur ces Interfaces. Le CPU sert les Interfaces à tour de rôle et saute celles qui sont occupées.<Ref id="C18700 C6004 C600" /> Sans lui, le tour de rôle existe aussi, mais les lots s'empilent dans des machines déjà servies.
+- **Ajoute des Co-Processing Units si les machines attendent** : le CPU envoie plus de lots par passage.<Ref id="C43" /> Voir [Agrandir un atelier GregTech](/ae2/agrandir-un-atelier/).
 
 ## Tester avant la mise en service
 

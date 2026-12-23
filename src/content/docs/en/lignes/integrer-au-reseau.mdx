@@ -171,8 +171,8 @@ An empty loop shows up in the ME Level Maintainer as "Can't Craft".<Ref id="C101
 ## Several machines for the same recipe
 
 - **One ME Dual Interface per machine.** Around a shared Dual Interface in Blocking Mode, a single busy machine stops it from sending to all the others.<Ref id="C6000" />
-- **Turn on Blocking Mode** on these Interfaces. The CPU tries them in order and skips the busy ones.<Ref id="C6004 C600" /> Without it, the first one takes almost everything.
-- **Or add Co-Processing Units**: the work gets split across Interfaces that hold the same pattern.<Ref id="Q504" />
+- **Turn on Blocking Mode** on these Interfaces. The CPU serves the Interfaces in turn and skips the busy ones.<Ref id="C18700 C6004 C600" /> Without it, they still take turns, but batches pile up in machines already served.
+- **Add Co-Processing Units if the machines are waiting**: the CPU sends more batches per pass.<Ref id="C43" /> See [Scaling up a GregTech workshop](/en/ae2/agrandir-un-atelier/).
 
 ## Test before going live
 

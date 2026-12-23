@@ -1,0 +1,163 @@
+{
+  "C18700": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/CraftingCPUCluster.java",
+    "extrait": "mediumListCheck = parallelismProvider.getOrDefault(details, new ArrayList<>(mediumsList));",
+    "fait": "Le CPU garde la liste des Interfaces pas encore servies : il les sert à tour de rôle",
+    "ligne": 867
+  },
+  "C18701": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/CraftingCPUCluster.java",
+    "extrait": "protected final int[] usedOps = new int[3];",
+    "fait": "Les envois des 3 derniers ticks comptent dans le budget du CPU",
+    "ligne": 144
+  },
+  "C18702": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "for (VerifiedAcceptors va : verifiedSides) {",
+    "fait": "Une ME Interface en bloc remplit ses voisines l’une après l’autre ; le reste d’un lot passe à la suivante",
+    "ligne": 1316
+  },
+  "C18703": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/PatternHelper.java",
+    "extrait": "return this.pattern.equals(other.pattern);",
+    "fait": "Deux patterns ne sont le même que si leur contenu encodé est identique",
+    "ligne": 325
+  },
+  "C18704": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/AEConfig.java",
+    "extrait": "memoryCardCopiesPatterns.comment = \"Memory cards copy interface patterns, using blank patterns from your inventory on paste.\";",
+    "fait": "Option memoryCardCopiesPatterns : la Memory Card recopie les patterns et consomme des Blank Patterns",
+    "ligne": 408
+  },
+  "C18705": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/AEConfig.java",
+    "extrait": "public boolean memoryCardCopiesPatterns = false;",
+    "fait": "Cette option est coupée par défaut",
+    "ligne": 100
+  },
+  "C18706": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/p2p/PartP2PInterface.java",
+    "extrait": "this.craftingList = p2p.duality.craftingList;",
+    "fait": "P2P Tunnel ME Interface : chaque sortie reprend les patterns de l’entrée",
+    "ligne": 111
+  },
+  "C18710": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingIngot.java",
+    "extrait": ".itemInputs(GTUtility.copyAmount(9, aStack))",
+    "fait": "Plaque dense à la Bending Machine : 9 lingots",
+    "ligne": 175
+  },
+  "C18711": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingIngot.java",
+    "extrait": ".circuit(9)",
+    "fait": "Plaque dense : circuit programmé 9",
+    "ligne": 176
+  },
+  "C18712": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingIngot.java",
+    "extrait": ".duration(Math.max(aMaterialMass * 9L, 1L))",
+    "fait": "Plaque dense : 9 ticks par unité de masse du métal, et 96 EU/t à la ligne suivante",
+    "ligne": 178
+  },
+  "C18713": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/Element.java",
+    "extrait": "Pb(82, 125, 0, \"Lead\", false),",
+    "fait": "Lead : 82 protons et 125 neutrons, soit une masse de 207",
+    "ligne": 99
+  },
+  "C18714": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingIngot.java",
+    "extrait": ".duration(Math.max(aMaterialMass, 1L))",
+    "fait": "Plaque simple : 1 tick par unité de masse",
+    "ligne": 128
+  },
+  "C18715": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/Element.java",
+    "extrait": "Ti(22, 26, 0, \"Titanium\", false),",
+    "fait": "Titanium : masse de 48",
+    "ligne": 39
+  },
+  "C18716": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/overclockdescriber/EUOverclockDescriber.java",
+    "extrait": "return template.setEUt(Ints.saturatedCast(V[tier] * amperage));",
+    "fait": "Machine simple : l’overclock part de la tension de la machine",
+    "ligne": 29
+  },
+  "C18717": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.machines.one_stack_limit.tooltip.extended=§7Up to 1 stack of each item can be inserted",
+    "fait": "Machine simple, réglage Limit insertion : une seule pile de chaque objet",
+    "ligne": 3205
+  },
+  "C18718": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "public boolean mDisableMultiStack = true;",
+    "fait": "La limite d’une pile par objet est active par défaut",
+    "ligne": 135
+  },
+  "C18720": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialBendingMachine.java",
+    "extrait": "return (6 * GTUtility.getTier(this.getMaxInputVoltage()));",
+    "fait": "Industrial Bending Machine : 6 parallèles par tier",
+    "ligne": 186
+  },
+  "C18721": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialBendingMachine.java",
+    "extrait": "return new ProcessingLogic().setSpeedBonus(1.0D / 6.0D)",
+    "fait": "Industrial Bending Machine : 6 fois plus rapide",
+    "ligne": 180
+  },
+  "C18722": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialBendingMachine.java",
+    "extrait": "{ { \"CC   C\", \"D~   D\", \"DBAAAD\" }, { \"DBAAAD\", \"DD   D\", \"DDDDDD\" },",
+    "fait": "Industrial Bending Machine : forme de 6 × 3 × 3",
+    "ligne": 58
+  },
+  "C18723": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialBendingMachine.java",
+    "extrait": ".atLeast(InputBus, OutputBus, Maintenance, Energy, Muffler)",
+    "fait": "Industrial Bending Machine : hatches demandés, sur tout Material Press Machine Casing",
+    "ligne": 66
+  },
+  "C18724": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionPerSecondMultiIndustrialPlatePress_ModeBending=480",
+    "fait": "Industrial Bending Machine : 480 de pollution par seconde",
+    "ligne": 201
+  },
+  "Q18700": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/UltimateParallel-_bEWg1FHSmKu9MNhlbDlwA==.json",
+    "extrait": "have to copy patterns for multiple interfaces anymore",
+    "fait": "P2P Tunnel ME Interface : plus besoin de copier les patterns dans chaque Interface",
+    "ligne": 20
+  },
+  "Q18701": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ToLinkP2PBuses-AAAAAAAAAAAAAAAAAAAFMw==.json",
+    "extrait": "right-click on any other block of the same type to paste the settings",
+    "fait": "Memory Card : copier les réglages d’un bloc vers un autre du même type",
+    "ligne": 20
+  }
+}

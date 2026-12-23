@@ -103,7 +103,11 @@ On a multiblock, the Crafting Input Bus (ME) solves this by isolating each patte
 <Schema id="rangee-machines" legende="First view, eight different machines: one flat ME Interface per machine, on a single branch. Second view, identical machines around one block: they share the batches." />
 
 A flat part takes a channel, like a block.<Ref id="C29" /> So eight machines fill a normal cable branch.<Ref id="C01" />
-With Co-Processing Units, the CPU spreads the same pattern across several Interfaces.<Ref id="Q504" />
+The CPU spreads the same pattern across several Interfaces, in turn.<Ref id="C18700" /> Co-Processing Units speed up the sends.<Ref id="C43" />
+
+**Around a shared block, turn on Blocking Mode, without Smart Blocking.** Otherwise, the first machine fills up before the next one gets a batch.<Ref id="C18702 C44" />
+
+How many machines, when to go up a tier, when to move to a multiblock: see [Scaling up a GregTech workshop](/en/ae2/agrandir-un-atelier/).
 
 ## Multiplied patterns and chance outputs
 
