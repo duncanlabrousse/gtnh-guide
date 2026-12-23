@@ -1,0 +1,917 @@
+{
+  "C5600": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "getModItem(IndustrialCraft2.ID, \"blockReactorChamber\", 1))",
+    "fait": "Reactor Chamber : recette d’Assembler",
+    "ligne": 1093
+  },
+  "C5601": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plateDense, Materials.Titanium, 2L)",
+    "fait": "Reactor Chamber et réacteur : 2 plaques denses de Titanium chacun",
+    "ligne": 1090
+  },
+  "C5602": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "getModItem(IndustrialCraft2.ID, \"blockReactorChamber\", 3)",
+    "fait": "Nuclear Reactor : 3 Reactor Chambers",
+    "ligne": 1100
+  },
+  "C5603": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cableGt08, Materials.Platinum, 1L)",
+    "fait": "Nuclear Reactor : un câble 8x de Platinum",
+    "ligne": 1101
+  },
+  "C5604": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "getModItem(IndustrialCraft2.ID, \"blockGenerator\", 1, 5)).duration(60 * SECONDS)",
+    "fait": "Nuclear Reactor : recette d’Assembler, 60 s",
+    "ligne": 1103
+  },
+  "C5608": {
+    "depot": "pack",
+    "fichier": "config/IC2.ini",
+    "extrait": "reactorExplosionPowerLimit = 100",
+    "fait": "Puissance maximale d’explosion d’un réacteur : 100",
+    "ligne": 25
+  },
+  "C5610": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/FissionFuelLoader.java",
+    "extrait": "ItemList.IC2_Fuel_Rod_Empty.get(1), Materials.Thorium.getDust(3)",
+    "fait": "Fuel Rod (Thorium) : une barre vide et 3 Thorium Dust",
+    "ligne": 82
+  },
+  "C5611": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/FissionFuelLoader.java",
+    "extrait": ".itemOutputs(ItemList.RodThorium4.get(1))",
+    "fait": "Quad Fuel Rod (Thorium) : 4 barres simples et 6 Long Steel Rods, circuit 4",
+    "ligne": 100
+  },
+  "C5612": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/FissionFuelLoader.java",
+    "extrait": "Materials.Lutetium.getDust(2), Materials.Thorium.getDust(4), Materials.Iron.getDust(6)",
+    "fait": "Quad de Thorium épuisée : 2 Lutetium, 4 Thorium, 6 Iron",
+    "ligne": 129
+  },
+  "C5613": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTECable.java",
+    "extrait": "if (tileEntity instanceof IReactorChamber)",
+    "fait": "Un câble GregTech tire l’EU par une Reactor Chamber",
+    "ligne": 745
+  },
+  "C5614": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEHeatExchanger.java",
+    "extrait": "BASE_SH_THRESHOLD = 4000",
+    "fait": "Large Heat Exchanger : seuil de base 4 000 L/s",
+    "ligne": 98
+  },
+  "C5615": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEHeatExchanger.java",
+    "extrait": "dryHeatMaximum = 2000;",
+    "fait": "Large Heat Exchanger : 100 s sans eau distillée avant l’explosion",
+    "ligne": 68
+  },
+  "C5616": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/registries/LHECoolantRegistry.java",
+    "extrait": "1.0 / 5.0 // 10x smaller",
+    "fait": "Hot Coolant : seuil divisé par 5",
+    "ligne": 57
+  },
+  "C5617": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.pipeMedium.get(Materials.Titanium), 'W', ItemList.Electric_Pump_EV });",
+    "fait": "Large Heat Exchanger : tuyaux de Titanium et Electric Pumps EV",
+    "ligne": 3685
+  },
+  "C5619": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/advanced-heat-exchanger.md",
+    "extrait": "Equivalent to 32 Large Heat Exchangers",
+    "fait": "Whakawhiti Wera XL : vaut 32 Large Heat Exchangers",
+    "ligne": 1
+  },
+  "C5620": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": ".itemOutputs(GregtechItemList.XL_HeatExchanger.get(1))",
+    "fait": "Whakawhiti Wera XL : recette d’Assembler LuV",
+    "ligne": 90
+  },
+  "C5621": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/extreme-heat-exchanger.md",
+    "extrait": "{color_hot:Hot Coolant} | SC Threshold",
+    "fait": "Extreme Heat Exchanger : seuil 8 000 L/s, entrée 128 000 L/s",
+    "ligne": 8
+  },
+  "C5622": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/extreme-heat-exchanger.md",
+    "extrait": "Explodes immediately if it runs out of distilled water",
+    "fait": "Extreme Heat Exchanger : explose sans eau distillée",
+    "ligne": 5
+  },
+  "C5623": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/extreme-heat-exchanger.md",
+    "extrait": "always outputs {color_steam:Dense SC Steam}",
+    "fait": "Extreme Heat Exchanger : le plasma donne du Dense SC Steam",
+    "ligne": 11
+  },
+  "C5624": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "ItemList.Hull_IV.get(1), 'S', GGMaterial.marCeM200.get(OrePrefixes.plate, 1)",
+    "fait": "Extreme Heat Exchanger : Hull IV et plaque de MAR-Ce-M200",
+    "ligne": 1026
+  },
+  "C5630": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTENuclearReactor.java",
+    "extrait": "WARMUP_SECONDS = 250",
+    "fait": "LFTR : 250 s de chauffe",
+    "ligne": 79
+  },
+  "C5631": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTENuclearReactor.java",
+    "extrait": "checkHatchExact(errors, Dynamo, 4);",
+    "fait": "LFTR : exactement 4 Dynamo Hatches",
+    "ligne": 268
+  },
+  "C5632": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTENuclearReactor.java",
+    "extrait": "checkHatchExact(errors, Muffler, 4);",
+    "fait": "LFTR : exactement 4 Muffler Hatches",
+    "ligne": 270
+  },
+  "C5633": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTENuclearReactor.java",
+    "extrait": ".addInputHatch(\"1+\"",
+    "fait": "LFTR : Input Hatches IV ou plus",
+    "ligne": 139
+  },
+  "C5634": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTENuclearReactor.java",
+    "extrait": "mOutputHatches.size() < 4 && hasNoMEOutputHatch",
+    "fait": "LFTR : 4 Output Hatches, sauf avec une Output Hatch (ME)",
+    "ligne": 273
+  },
+  "C5635": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTENuclearReactor.java",
+    "extrait": "return 4000;",
+    "fait": "LFTR : le code déclare 4 000 de pollution",
+    "ligne": 332
+  },
+  "C5636": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTENuclearReactor.java",
+    "extrait": "LFTR_OUTPUT_POWER, 0) * 4L",
+    "fait": "LFTR : puissance de la recette multipliée par 4",
+    "ligne": 383
+  },
+  "C5637": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/MTEHatchOutputME.java",
+    "extrait": "return (byte) (GTValues.V.length - 2);",
+    "fait": "Output Hatch (ME) : passe le contrôle de tier des structures",
+    "ligne": 118
+  },
+  "C5638": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/nuclear-reactor.md",
+    "extrait": "Use four 4A dynamo hatches corresponding to the Molten Salt Tier",
+    "fait": "LFTR : quatre Dynamo Hatches 4A au tier du sel fondu",
+    "ligne": 7
+  },
+  "C5639": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/nuclear-reactor.md",
+    "extrait": "{color_key:LFTR Fuel 1} ({var:tier1})",
+    "fait": "LFTR : Fuel 1 en EV, Fuel 2 en IV, Fuel 3 en LuV",
+    "ligne": 8
+  },
+  "C5640": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/nuclear-reactor.md",
+    "extrait": "Shuts down if either input runs out",
+    "fait": "LFTR : s’arrête si une entrée manque, excédent d’EU perdu",
+    "ligne": 10
+  },
+  "C5641": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderLFTR.java",
+    "extrait": "MaterialsNuclides.LiFBeF2ZrF4U235.getFluidStack(100), Li2BeF4",
+    "fait": "Fuel 1 : 100 L par cycle",
+    "ligne": 97
+  },
+  "C5642": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderLFTR.java",
+    "extrait": ".metadata(LFTR_OUTPUT_POWER, 8192)",
+    "fait": "Fuel 1 : 8 192 par dynamo",
+    "ligne": 105
+  },
+  "C5643": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderLFTR.java",
+    "extrait": ".metadata(LFTR_OUTPUT_POWER, 8192 * 4)",
+    "fait": "Fuel 2 : 32 768 par dynamo",
+    "ligne": 92
+  },
+  "C5644": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderLFTR.java",
+    "extrait": ".metadata(LFTR_OUTPUT_POWER, 32768 * 4)",
+    "fait": "Fuel 3 : 131 072 par dynamo",
+    "ligne": 79
+  },
+  "C5645": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderLFTR.java",
+    "extrait": "MaterialsNuclides.Li2BeF4.getFluidStack(200)",
+    "fait": "LFTR : 200 L de LFTB (Li2BeF4) par cycle",
+    "ligne": 67
+  },
+  "C5646": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderLFTR.java",
+    "extrait": ".duration(1 * MINUTES + 40 * SECONDS)",
+    "fait": "LFTR : cycle de 100 s",
+    "ligne": 77
+  },
+  "C5647": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesCustom.java",
+    "extrait": "OrePrefixes.cableGt12.get(Materials.Naquadah)",
+    "fait": "LFTR : câble 12x de Naquadah dans le contrôleur",
+    "ligne": 492
+  },
+  "C5648": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesCustom.java",
+    "extrait": "GregtechItemList.Casing_Reactor_II.get(1)",
+    "fait": "Reactor Shield Casing : un Field Generator LV pièce",
+    "ligne": 498
+  },
+  "C5650": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/tileentities/multis/MTEThoriumHighTempReactor.java",
+    "extrait": "MAX_CAPACITY = 675_000",
+    "fait": "THTR : 675 000 pebbles",
+    "ligne": 81
+  },
+  "C5651": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/tileentities/multis/MTEThoriumHighTempReactor.java",
+    "extrait": "HELIUM_NEEDED = 730_000",
+    "fait": "THTR : 730 000 L d’Helium",
+    "ligne": 79
+  },
+  "C5652": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/tileentities/multis/MTEThoriumHighTempReactor.java",
+    "extrait": "COOLANT_PER_TICK = 4800.0D",
+    "fait": "THTR : 4 800 L de Hot Coolant par tick au plus",
+    "ligne": 84
+  },
+  "C5653": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/tileentities/multis/MTEThoriumHighTempReactor.java",
+    "extrait": "MIN_CAPACITY_TO_START = 100_000;",
+    "fait": "THTR : 100 000 pebbles pour démarrer",
+    "ligne": 82
+  },
+  "C5654": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/tileentities/multis/MTEThoriumHighTempReactor.java",
+    "extrait": "return Math.min(base * base + 1, 100D) / 100D",
+    "fait": "THTR : l’efficacité suit le carré du remplissage",
+    "ligne": 265
+  },
+  "C5655": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "\"blockGenerator\", 1, 5), 'Z', \"circuitUltimate\"",
+    "fait": "HTGR : 4 Machine Casings IV, Nuclear Reactor et 4 circuits « circuitUltimate » (ligne et motif voisins)",
+    "ligne": 208
+  },
+  "C5660": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".itemOutputs(ItemList.LargeNaquadahReactor.get(1))",
+    "fait": "Large Naquadah Reactor : recette d’Assembly Line",
+    "ligne": 111
+  },
+  "C5661": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UV), 4 }",
+    "fait": "Large Naquadah Reactor : 4 circuits UV",
+    "ligne": 102
+  },
+  "C5662": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/main/GGConfigLoader.java",
+    "extrait": "NaquadahFuelVoltage = new int[] { 12960, 2200, 32400",
+    "fait": "Excited Uranium 12 960, Thorium 2 200, Plutonium 32 400 EU/t",
+    "ligne": 15
+  },
+  "C5663": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/main/GGConfigLoader.java",
+    "extrait": "CoolantEfficiency = new int[] { 500, 275, 150, 105 }",
+    "fait": "Réfrigérants : 500, 275, 150 ou 105 %",
+    "ligne": 18
+  },
+  "C5664": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/main/GGConfigLoader.java",
+    "extrait": "ExcitedLiquidCoe = new int[] { 64, 16, 4, 3, 2 }",
+    "fait": "Boosters : x64, x16, x4, x3 ou x2",
+    "ligne": 19
+  },
+  "C5665": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/main/GGConfigLoader.java",
+    "extrait": "LiquidAirConsumptionPerSecond = 2400",
+    "fait": "Large Naquadah Reactor : 2 400 L/s de Liquid Air",
+    "ligne": 14
+  },
+  "C5666": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeNaquadahReactor.java",
+    "extrait": "stopMachine(ShutDownReasonRegistry.INSUFFICIENT_DYNAMO)",
+    "fait": "Large Naquadah Reactor : arrêt si le dynamo est trop petit",
+    "ligne": 323
+  },
+  "C5670": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer1.java",
+    "extrait": "return 160_000_000;",
+    "fait": "Fusion MK I : 160 000 000 EU de réserve de démarrage",
+    "ligne": 44
+  },
+  "C5671": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer2.java",
+    "extrait": "return 320_000_000;",
+    "fait": "Fusion MK II : 320 000 000 EU de réserve de démarrage",
+    "ligne": 44
+  },
+  "C5672": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer3.java",
+    "extrait": "return 640_000_000;",
+    "fait": "Fusion MK III : 640 000 000 EU de réserve de démarrage",
+    "ligne": 44
+  },
+  "C5673": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvFusionMk4.java",
+    "extrait": "return 5_120_000_000L;",
+    "fait": "Fusion MK IV : 5,12 G EU",
+    "ligne": 56
+  },
+  "C5674": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvFusionMk5.java",
+    "extrait": "return 20_480_000_000L;",
+    "fait": "Fusion MK V : 20,48 G EU",
+    "ligne": 56
+  },
+  "C5675": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "GTValues.V[tier()] / MAX_ENERGY_HATCHES;",
+    "fait": "Fusion : chaque Energy Hatch tire la tension du tier divisée par 16",
+    "ligne": 390
+  },
+  "C5676": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/fusion-computer.md",
+    "extrait": "Changing recipes consumes the start cost again",
+    "fait": "Fusion : changer de recette reprend le coût de démarrage",
+    "ligne": 5
+  },
+  "C5677": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": "Materials.Deuterium.getGas(125), Materials.Tritium.getGas(125)",
+    "fait": "Deuterium + Tritium : 125 L de chaque",
+    "ligne": 37
+  },
+  "C5678": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Helium.getPlasma(125))",
+    "fait": "125 L de plasma d’Helium par cycle",
+    "ligne": 38
+  },
+  "C5679": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": "FUSION_THRESHOLD, 40_000_000L",
+    "fait": "Deuterium + Tritium : 40 M EU de démarrage",
+    "ligne": 41
+  },
+  "C5680": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": "Materials.Deuterium.getGas(125), Materials.Helium3.getGas(125)",
+    "fait": "Deuterium + Helium-3 : 125 L de chaque",
+    "ligne": 45
+  },
+  "C5681": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": "FUSION_THRESHOLD, 60_000_000L",
+    "fait": "Deuterium + Helium-3 : 60 M EU de démarrage",
+    "ligne": 49
+  },
+  "C5682": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": "Materials.Silver.getMolten(1 * INGOTS), Materials.Helium3.getGas(375)",
+    "fait": "Plasma de Tin : 144 L de Silver et 375 L d’Helium-3",
+    "ligne": 262
+  },
+  "C5683": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": "Materials.Lutetium.getMolten(1 * NUGGETS), Materials.Chrome.getMolten(1 * NUGGETS)",
+    "fait": "Americium : autant de Lutetium que d’Americium",
+    "ligne": 109
+  },
+  "C5684": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": "case \"Helium\" -> recipeBuilder.metadata(FUEL_VALUE, 81_920)",
+    "fait": "Plasma d’Helium : 81 920 EU/L",
+    "ligne": 278
+  },
+  "C5685": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": "case \"Tin\" -> recipeBuilder.metadata(FUEL_VALUE, 150_000)",
+    "fait": "Plasma de Tin : 150 000 EU/L",
+    "ligne": 401
+  },
+  "C5686": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.FusionComputer_LuV.get(1))",
+    "fait": "Fusion MK I : recette d’Assembly Line",
+    "ligne": 867
+  },
+  "C5687": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plateDense, Materials.Netherite, 1)",
+    "fait": "Fusion MK I : une plaque dense de Netherite",
+    "ligne": 863
+  },
+  "C5688": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Deuterium.getGas(40))",
+    "fait": "160 L d’Hydrogen donnent 40 L de Deuterium en 8 s",
+    "ligne": 506
+  },
+  "C5689": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Tritium.getGas(40))",
+    "fait": "160 L de Deuterium donnent 40 L de Tritium en 8 s",
+    "ligne": 513
+  },
+  "C5690": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Helium3.getGas(5))",
+    "fait": "80 L d’Helium donnent 5 L d’Helium-3 en 8 s",
+    "ligne": 520
+  },
+  "C5691": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbinePlasma.java",
+    "extrait": "if (tEU > getMaximumOutput()) {",
+    "fait": "Turbine à plasma : production plafonnée par le dynamo",
+    "ligne": 179
+  },
+  "C5692": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "ItemList.DysonSwarmController.get(1),",
+    "fait": "Dyson Swarm : contrôleur en recette UIV",
+    "ligne": 550
+  },
+  "C5693": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "ItemRefer.AntimatterGenerator.get(1),",
+    "fait": "Générateur d’antimatière : contrôleur en recette UMV",
+    "ligne": 1673
+  },
+  "C5694": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": "FUSION_THRESHOLD, 280_000_000L",
+    "fait": "Plasma de Tin : 280 M EU de démarrage",
+    "ligne": 266
+  },
+  "C5695": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/fusion-computer.md",
+    "extrait": "must be greater than the recipe start cost to ignite",
+    "fait": "Fusion : la réserve doit dépasser le coût de démarrage",
+    "ligne": 2
+  },
+  "Q5600": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/BasisforAllReact-AAAAAAAAAAAAAAAAAAAMSQ==.json",
+    "extrait": "Nuclear energy is first available in EV",
+    "fait": "Le nucléaire commence en EV",
+    "ligne": 20
+  },
+  "Q5601": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/ThoriumasEarlyPo-AAAAAAAAAAAAAAAAAAAMTw==.json",
+    "extrait": "burn 10 quad Thorium rods and generate 1920 EU/t",
+    "fait": "Réacteur au Thorium : 6 chambres, 10 quads, 1 920 EU/t",
+    "ligne": 20
+  },
+  "Q5602": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/UraniumBasicNuke-AAAAAAAAAAAAAAAAAAAMYQ==.json",
+    "extrait": "For the highest EU/t in this situation, 4200 EU/t",
+    "fait": "Réacteur à l’Uranium : 7 quads, 4 200 EU/t",
+    "ligne": 20
+  },
+  "Q5603": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/NoBoomTomorrow-AAAAAAAAAAAAAAAAAAAHbg==.json",
+    "extrait": "You can either place it 20 chunks away, or surround it with blast proof materials",
+    "fait": "20 chunks de distance ou blindage",
+    "ligne": 20
+  },
+  "Q5604": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/NoBoomTomorrow-AAAAAAAAAAAAAAAAAAAHbg==.json",
+    "extrait": "do right angle turns on the wires",
+    "fait": "Câbles de sortie en angle droit",
+    "ligne": 20
+  },
+  "Q5605": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/BasicNuclearFuel-AAAAAAAAAAAAAAAAAAAAwQ==.json",
+    "extrait": "start stockpiling now",
+    "fait": "Lutetium : à stocker dès maintenant",
+    "ligne": 20
+  },
+  "Q5606": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/FuelInputAutomat-AAAAAAAAAAAAAAAAAAAMVQ==.json",
+    "extrait": "the open slots are the only safe places for the rods",
+    "fait": "Reactor Platings dans tous les emplacements sauf ceux des barres",
+    "ligne": 20
+  },
+  "Q5607": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/FuelInputAutomat-AAAAAAAAAAAAAAAAAAAMVQ==.json",
+    "extrait": "a filter set to the depleted version of the rods",
+    "fait": "Extraction filtrée sur la barre épuisée",
+    "ligne": 20
+  },
+  "Q5608": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/PoweroftheSunfro-AAAAAAAAAAAAAAAAAAAMAg==.json",
+    "extrait": "radiate Glowstone and convert it to Sunnarium",
+    "fait": "Sunnarium en EV : irradier du Glowstone",
+    "ligne": 20
+  },
+  "Q5609": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/LargeHeatExchang-AAAAAAAAAAAAAAAAAAAHcQ==.json",
+    "extrait": "d400 L of Steam for every 1 L of Hot Coolant, up to 800 L/s of input",
+    "fait": "LHE : 800 L/s de Hot Coolant, 8 000 EU/t",
+    "ligne": 24
+  },
+  "Q5610": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/LargeHeatExchang-AAAAAAAAAAAAAAAAAAAHcQ==.json",
+    "extrait": "24000 EU/t§r for Hot Coolant",
+    "fait": "LHE en Superheated Steam : 24 000 EU/t",
+    "ligne": 24
+  },
+  "Q5611": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/StartingFusion-AAAAAAAAAAAAAAAAAAAEvA==.json",
+    "extrait": "16 LuV+ energy hatches",
+    "fait": "Fusion MK I : 16 Energy Hatches LuV, 10 M EU chacune",
+    "ligne": 28
+  },
+  "Q5612": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/HowMuchPowerFrom-AAAAAAAAAAAAAAAAAAAMWw==.json",
+    "extrait": "640,000 EU/t at 100% efficiency or 960,000 EU/t at 150%",
+    "fait": "Fusion MK I : 640 000 EU/t à 100 %, 960 000 à 150 %",
+    "ligne": 20
+  },
+  "Q5613": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/HowMuchPowerFrom-AAAAAAAAAAAAAAAAAAAMWw==.json",
+    "extrait": "each turbine can only output the equivalent of 1 ZPM amp",
+    "fait": "Une turbine à plasma en LuV : un ampère ZPM",
+    "ligne": 20
+  },
+  "Q5614": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/HowMuchPowerFrom-AAAAAAAAAAAAAAAAAAAMWw==.json",
+    "extrait": "requiring Tungstensteel for the body",
+    "fait": "Turbine à plasma : Tungstensteel, Naquadah et Naquadah Alloy",
+    "ligne": 20
+  },
+  "Q5615": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/EVvsIV-AAAAAAAAAAAAAAAAAAAMgA==.json",
+    "extrait": "Your sourcing of Uranium is gonna be very small in EV, unless you use crops",
+    "fait": "Uranium rare en EV",
+    "ligne": 24
+  },
+  "Q5616": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/FluidNukes-AAAAAAAAAAAAAAAAAAAMUg==.json",
+    "extrait": "surrounding it with a 5x5x5 cube of Reactor Pressure Vessels",
+    "fait": "Fluid nuke : cube 5 x 5 x 5, Hot Coolant",
+    "ligne": 20
+  },
+  "Q5617": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/FluidNukes-AAAAAAAAAAAAAAAAAAAMUg==.json",
+    "extrait": "regular nukes actually have a 50% penalty to EU/t",
+    "fait": "Réacteur EU : pénalité de 50 %",
+    "ligne": 20
+  },
+  "Q5618": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/PoweringupFluidN-AAAAAAAAAAAAAAAAAAAMXg==.json",
+    "extrait": "36288 and 38016 EU/t, respectively",
+    "fait": "Fluid nukes à l’Uranium : plans de 1 352 et 1 408 HU ; 36 288 et 38 016 EU/t annoncés à 170 %",
+    "ligne": 20
+  },
+  "Q5619": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/VacuumNukes-AAAAAAAAAAAAAAAAAAAMXw==.json",
+    "extrait": "very risky to do it in servers with no backups",
+    "fait": "Vacuum nuke : risqué sur un serveur sans sauvegarde",
+    "ligne": 20
+  },
+  "Q5620": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/VacuumNukes-AAAAAAAAAAAAAAAAAAAMXw==.json",
+    "extrait": "43600",
+    "fait": "Vacuum nuke : jusqu’à 43 600 EU/t",
+    "ligne": 20
+  },
+  "Q5621": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/UVPowerPerTurbin-AAAAAAAAAAAAAAAAAAAMXQ==.json",
+    "extrait": "with 3 Plasma Turbines, if you choose the right materials",
+    "fait": "3 turbines suffisent avec des dynamos ZPM",
+    "ligne": 20
+  },
+  "Q5622": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/NuclearFuelProce-AAAAAAAAAAAAAAAAAAAMaA==.json",
+    "extrait": "mid-late IV multiblock, like the LFTR",
+    "fait": "LFTR et Fuel Refinery : milieu ou fin d’IV",
+    "ligne": 20
+  },
+  "Q5623": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/FusingAmericiuma-AAAAAAAAAAAAAAAAAAAMdQ==.json",
+    "extrait": "make 141 ingots",
+    "fait": "Premier objectif : 141 lingots d’Americium",
+    "ligne": 20
+  },
+  "Q5624": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/SmallerFusionIsB-AAAAAAAAAAAAAAAAAAAMeg==.json",
+    "extrait": "will need 48 of the regular controllers in the same tier",
+    "fait": "Compact Fusion : 48 contrôleurs ordinaires du même tier",
+    "ligne": 24
+  },
+  "Q5625": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/SmallerFusionIsB-AAAAAAAAAAAAAAAAAAAMeg==.json",
+    "extrait": "starting at 64x with MK1",
+    "fait": "Compact Fusion : 64 recettes en parallèle au MK I",
+    "ligne": 24
+  },
+  "Q5626": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/XLTurboPlasmaTur-dQ1k0UZVR8ObXotgcryKbw==.json",
+    "extrait": "Helium Plasma receives a huge penalty of 86.1%",
+    "fait": "XL Turbo Plasma Turbine : pénalité de 86,1 % sur l’Helium",
+    "ligne": 25
+  },
+  "Q5627": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/LiquidFluorineTh-AAAAAAAAAAAAAAAAAAAMVw==.json",
+    "extrait": "also removes the danger of explosion",
+    "fait": "LFTR : pas d’explosion",
+    "ligne": 20
+  },
+  "Q5628": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/NaquadahReactorF-AAAAAAAAAAAAAAAAAAAMfA==.json",
+    "extrait": "1,425,600 EU/t",
+    "fait": "Excited Plutonium dopé : 1 425 600 EU/t",
+    "ligne": 24
+  },
+  "Q5629": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/NaquadahReactorF-AAAAAAAAAAAAAAAAAAAMfA==.json",
+    "extrait": "The more popular use for this multi is naquadal fuel",
+    "fait": "Usage courant : les carburants au Naquadah",
+    "ligne": 24
+  },
+  "Q5630": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/DysonSwarmGround-AAAAAAAAAAAAAAAAAAAL3w==.json",
+    "extrait": "Up to 10,000 modules can be inserted",
+    "fait": "Dyson Swarm : 10 000 modules au plus",
+    "ligne": 24
+  },
+  "Q5631": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/HarnessingChaos-_O6stWM3RR-qJdcvs0i-Mw==.json",
+    "extrait": "The SLAM creates raw energy by reacting",
+    "fait": "SLAM : énergie par annihilation",
+    "ligne": 20
+  },
+  "Q5632": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/HighTemperatureG-AAAAAAAAAAAAAAAAAAAMbg==.json",
+    "extrait": "This reactor allows the breeding of rare resources",
+    "fait": "HTGR : production de matériaux, Lutetium compris",
+    "ligne": 28
+  },
+  "Q5633": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/MaxedoutLFTR-AAAAAAAAAAAAAAAAAAAMfQ==.json",
+    "extrait": "use the 2-input recipe to make all your fuel from now on",
+    "fait": "Fuel 3 : boucle par la recette à 2 entrées",
+    "ligne": 20
+  },
+  "Q5634": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/MoreAdvancedReac-AAAAAAAAAAAAAAAAAAALDQ==.json",
+    "extrait": "Since Fluid Nukes are",
+    "fait": "Fluid nuke : explosion si le coolant manque",
+    "ligne": 26
+  },
+  "Q5635": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/EVvsIV-AAAAAAAAAAAAAAAAAAAMgA==.json",
+    "extrait": "better in IV, since you can mine Small Titanium Ore directly",
+    "fait": "Fluid nuke : plus simple en IV",
+    "ligne": 24
+  },
+  "Q5636": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/UraniumBasicNuke-AAAAAAAAAAAAAAAAAAAMYQ==.json",
+    "extrait": "50000 seconds for Thorium compared to 20000 seconds for Uranium",
+    "fait": "Durée d’une barre : 50 000 s en Thorium, 20 000 s en Uranium",
+    "ligne": 20
+  },
+  "Q5637": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/EVvsIV-AAAAAAAAAAAAAAAAAAAMgA==.json",
+    "extrait": "Multiblock Miner in either the Nether, for Thorium",
+    "fait": "Thorium : Multiblock Miner dans le Nether",
+    "ligne": 24
+  },
+  "W5600": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/Nuclear_Reactors",
+    "titre": "Nuclear Reactors",
+    "consulte": "2026-12-23",
+    "fait": "Plan Thorium v3 : 10 quads, 26 Overclocked Heat Vents, 4 Component Heat Vents, 8 Component Heat Exchangers"
+  },
+  "C5628": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderNuclearFuelProcessing.java",
+    "extrait": ".fluidOutputs(MaterialsNuclides.LiFBeF2ZrF4U235.getFluidStack(1000))",
+    "fait": "LFTR Fuel 1 : 1 000 L en 30 min, recette EV, 240 L d’Uranium 235 (lignes voisines)",
+    "ligne": 40
+  },
+  "C5629": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTENuclearReactor.java",
+    "extrait": ".addMufflerHatch(\"4\"",
+    "fait": "LFTR : 4 Muffler Hatches IV ou plus",
+    "ligne": 138
+  },
+  "C5649": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/nuclear-reactor.md",
+    "extrait": "Higher tier hatches limit {EU} output to 1 hatch",
+    "fait": "LFTR : des dynamos trop hauts limitent la sortie à un seul hatch",
+    "ligne": 9
+  },
+  "C5656": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEHeatExchanger.java",
+    "extrait": "BASE_STEAM_MULTIPLIER = 20f",
+    "fait": "Large Heat Exchanger : multiplicateur de vapeur de base 20",
+    "ligne": 100
+  },
+  "C5657": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/registries/LHECoolantRegistry.java",
+    "extrait": "1.0 / 2.0, // was boosted x2",
+    "fait": "Hot Coolant : multiplicateur de vapeur 0,5",
+    "ligne": 56
+  },
+  "C5658": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEHeatExchanger.java",
+    "extrait": "if (superheated) tGeneratedEU /= 2;",
+    "fait": "Vapeur produite × 2, puis ÷ 2 en Superheated Steam : 10 L/t par L/s de Hot Coolant",
+    "ligne": 283
+  },
+  "C5659": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbineHPSteam.java",
+    "extrait": "addOutputPartial(Materials.Steam.getGas(totalFlow));",
+    "fait": "Large HP Steam Turbine : 1 EU par litre × rendement, et 1 L de vapeur rendu par litre",
+    "ligne": 141
+  },
+  "C5667": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbineSteam.java",
+    "extrait": "turbine.getSteamEfficiency()) * 0.5f));",
+    "fait": "Large Steam Turbine : 0,5 EU par litre × rendement",
+    "ligne": 150
+  },
+  "C5668": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/recipes/CraftingRecipes.java",
+    "extrait": "\"blockGenerator\", 1, 5), 'Z', \"circuitUltimate\" });",
+    "fait": "THTR : Nuclear Reactor et 2 circuits « circuitUltimate » (motif de la recette juste au-dessus)",
+    "ligne": 363
+  },
+  "C5669": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/util/BWUtil.java",
+    "extrait": "case \"circuitUltimate\" -> 7;",
+    "fait": "« circuitUltimate » : circuit de tier 7, ZPM",
+    "ligne": 232
+  },
+  "Q5638": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/LargeNaquadahRea-AAAAAAAAAAAAAAAAAAALhA==.json",
+    "extrait": "It will consume more fuel to match the output power, unlike coolant",
+    "fait": "Booster : plus de puissance contre plus de carburant",
+    "ligne": 20
+  },
+  "Q5639": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/PoweringupFluidN-AAAAAAAAAAAAAAAAAAAMXg==.json",
+    "extrait": "you will need 3 or more of each turbine type",
+    "fait": "Fluid nuke : 3 turbines ou plus de chaque type",
+    "ligne": 20
+  },
+  "Q5640": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/LargeNaquadahRea-AAAAAAAAAAAAAAAAAAALhA==.json",
+    "extrait": "Without liquid air, it will keep consuming your fuel without outputting power",
+    "fait": "Sans Liquid Air : carburant brûlé pour rien",
+    "ligne": 20
+  },
+  "W5601": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/Fluid_Reactor",
+    "titre": "Fluid Reactor",
+    "consulte": "2026-12-23",
+    "fait": "1 HU/s donne 1 L/s de Hot Coolant"
+  }
+}

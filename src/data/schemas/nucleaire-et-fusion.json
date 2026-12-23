@@ -1,0 +1,76 @@
+{
+  "boucle-thorium": {
+    "alt": "Un réacteur IC2 entouré de Reactor Chambers. Un Export Bus y pousse les barres de Thorium, un Import Bus en sort les barres épuisées. À droite, une Thermal Centrifuge les recycle. En bas, deux machines refont des barres.",
+    "canaux": 9,
+    "symboles": {
+      "N": "machine",
+      "K": "machine",
+      "w": "smart+export-bus:n",
+      "z": "smart+import-bus:n",
+      "H": "machine",
+      "g": "machine",
+      "a": "machine",
+      "L": "level-maintainer",
+      "P": "cpu-stockage",
+      "Y": "batterie"
+    },
+    "noms": {
+      "N": "Nuclear Reactor",
+      "K": "Reactor Chamber",
+      "H": "Thermal Centrifuge",
+      "g": "Canning Machine",
+      "a": "Assembling Machine"
+    },
+    "vues": [
+      {
+        "titre": "Barres neuves, barres épuisées, recyclage",
+        "etages": [
+          [
+            "..Y.K......",
+            "..eKNK..HI.",
+            "....Kz..wS.",
+            "....wS..S.P",
+            "BECDDDDDDDD",
+            "....I.I.L.M",
+            "....g.a...."
+          ],
+          [
+            "...........",
+            "....K......",
+            "...........",
+            "...........",
+            "...........",
+            "...........",
+            "..........."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 4,
+            "y": 2.8,
+            "z": 1,
+            "texte": "Réacteur"
+          },
+          {
+            "x": 8.5,
+            "y": 1.8,
+            "z": 1,
+            "texte": "Recyclage"
+          },
+          {
+            "x": 5,
+            "y": 1.8,
+            "z": 6,
+            "texte": "Fabrication des barres"
+          },
+          {
+            "x": 1,
+            "y": 1.5,
+            "z": 4,
+            "texte": "Alimentation"
+          }
+        ]
+      }
+    ]
+  }
+}
