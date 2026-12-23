@@ -1,0 +1,323 @@
+---
+title: "UV : vers la fin de partie"
+description: "Traverser l'UV en 2.9.3 : Wetware Mainframe, Quantum Computer, eau de grade 5, fusion MK III, fusée T7 et Cosmic Neutronium, jusqu'à la coque UHV."
+---
+
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **Objectif de sortie** : le premier Wetware Mainframe, qui est le premier circuit UHV,<Ref id="Q4802" /> puis du Cosmic Neutronium pour les pièces UHV.<Ref id="Q4801 C4865" />
+- **Tier conseillé** : avoir fini le [ZPM](/progression/zpm/). Les pièces UV se font à l'Assembly Line en ZPM.<Ref id="C4806" />
+- **Prérequis** : fusion MK II, eau de grade 4,<Ref id="C4926" /> Crystal Mainframe, Neutronium et Naquadria en stock.
+- **À retenir** : trois chantiers avancent en parallèle (biologie, calcul, eau). Ils se rejoignent dans la fusion MK III. L'espace donne ensuite le Cosmic Neutronium.
+
+Dans cette page, « circuit UHV » désigne le tier du circuit. Tu en fabriques donc bien avant d'avoir des machines UHV.
+
+## L'ordre conseillé
+
+1. **Coque et pièces UV.** La coque prend un câble 4x de Naquadah Alloy, des plaques d'Osmium et de PBI (Polybenzimidazole).<Ref id="C4801" />
+2. **Assemblage en UV**, avec une Large Scale Auto-Assembler ou une Ultimate Assembly Constructor.<Ref id="Q4803" />
+3. **Coils à 9 900 K**, puis supraconducteur UV.<Ref id="C4930 C4819" />
+4. **UV Energy Hatch.** Elle ouvre la fusion suivante.<Ref id="Q4804" />
+5. **En parallèle** : biologie jusqu'au Wetware Supercomputer, Quantum Computer et Research Station, eau de grade 5.
+6. **Premiers Wetware Mainframe**, à garder pour l'étape suivante.<Ref id="Q4812" />
+7. **UV Field Generator**, puis fusion MK III.<Ref id="C4807 C4812" />
+8. **Fusée T7**, Black Plutonium sur Pluto ou Makemake, puis Cosmic Neutronium.<Ref id="Q4836 C4884 Q4829" />
+9. **Coque et pièces UHV.** Tu sors du tier.
+
+L'étape 8 peut commencer dès l'UV Energy Hatch, sans attendre la fusion MK III.<Conseil />
+
+## Les pièces UV
+
+| Objet | Ce qui coûte | Source |
+|---|---|---|
+| Electric Motor (UV) | 384 fils fins d'Americium, du Neutronium, 9 lingots de Naquadria fondue | <Ref id="C4803 C4804 C4805" /> |
+| UV Energy Hatch | 2 puces PPIC, 2 circuits UV, recette en tension UV | <Ref id="C4808 C4809 C4810" /> |
+| UV Field Generator | **4 circuits UHV** | <Ref id="C4807" /> |
+
+*Calcul : 6 emplacements × 64 fils fins = 384.*
+
+Le wafer PPIC se découpe en tension UV et donne 2 puces.<Ref id="C4915 C4916" />
+
+**Le supraconducteur UV** se fait par lots : 21 fils de base, 14 tiny pipes de Neutronium, une Electric Pump (UV) et 20 000 L d'hélium liquide rendent 21 fils.<Ref id="C4818" /> La pompe est consommée. Il est de tier UV, soit 524 288 EU/t.<Ref id="Q4856" /> Son alliage de base demande 9 900 K.<Ref id="C4819" />
+
+### Une recette au-dessus de ton tier
+
+L'Assembly Line accepte une recette jusqu'à quatre fois la tension moyenne de ses hatches, si elle a assez d'ampères.<Ref id="C4882 C4883" /> Une recette tourne à 30/32 de la tension de son tier.<Ref id="C4889" />
+
+- Des hatches ZPM totalisant 4 A suffisent pour une recette UV, donc pour ta première UV Energy Hatch.
+- Des hatches UV totalisant 4 A suffisent pour une recette UHV, comme les plaques T7.
+
+*Calcul : 4 × 524 288 = 2 097 152 EU/t disponibles ; une recette UHV demande 2 097 152 × 30/32 = 1 966 080 EU/t.*
+
+## Les circuits wetware
+
+Il te faut une Circuit Assembling Machine ZPM, ou une UV Energy Hatch sur ton multibloc d'assemblage de circuits.<Ref id="Q4805" />
+
+### Lancer la biologie
+
+1. Produis du Bacteria à la Brewing Machine. La cuve est plus efficace, mais elle demande déjà une culture.<Ref id="Q4806" />
+2. Monte une Bacterial Vat. Pour le Bacteria : barres de Bismuth dans la Radio Hatch et verre EV au minimum.<Ref id="Q4807" />
+3. Fabrique une culture Ova Evolutionis. Elle ne réussit que 15 fois sur 100.<Ref id="Q4808" />
+4. Passe aux barres d'Uranium et au verre IV pour le Raw Growth Catalyst Medium.<Ref id="Q4809" /> Prévois une source stable de viande, qui sert aussi à l'Agar.<Ref id="Q4811" />
+5. Stérilise le milieu dans un Fluid Heater IV.<Ref id="C4888" />
+6. Fais des Stemcells : 1 000 L de milieu, 4 Mysterious Crystal et 2 Osmiridium Dust en donnent 64.<Ref id="C4886 C4887 C4895" />
+
+Une culture n'est pas consommée dans la cuve.<Ref id="Q4810" /> Une seule réussite suffit donc par cuve.
+
+### Du NeuroCPU au Mainframe
+
+| Étape | Entrées principales | Tier du circuit | Source |
+|---|---|---|---|
+| NeuroCPU | 1 carte wetware gravée, 16 Stemcells, 250 L de milieu stérilisé, 250 L d'UU-Matter | composant | <Ref id="C4901 C4902 C4903 C4904" /> |
+| Wetware Processor | 6 NeuroCPU | LuV | <Ref id="C4905" /> |
+| Wetware Assembly | 2 Processors, 6 cartes | ZPM | <Ref id="C4906 C4907 Q4853" /> |
+| Wetware Supercomputer | 2 Assemblies, 12 cartes | UV | <Ref id="C4908 C4909 Q4854" /> |
+| Wetware Mainframe | 2 Supercomputers, 2 frames de Tritanium | UHV | <Ref id="C4861 C4862" /> |
+
+Les trois étapes du milieu tournent à 38 400 EU/t avec des composants ASMD. Avec des XSMD, elles passent à 153 600 EU/t et vont bien plus vite.<Ref id="C4912 C4913" /> Le Mainframe se fait en Assembly Line à 300 000 EU/t.<Ref id="C4863" />
+
+**Ce que coûte un Mainframe :**
+
+| Ressource | Quantité | Calcul |
+|---|---|---|
+| NeuroCPU | 48 | 2 Supercomputers × 2 Assemblies × 2 Processors × 6 |
+| Cartes wetware gravées | 96 | 48 pour les CPU + 4 × 6 + 2 × 12 |
+| Stemcells | 768 | 48 × 16 |
+| Sterilized Growth Medium | 48 000 L | 12 000 (CPU) + 24 000 (cartes) + 12 000 (Stemcells) |
+| UU-Matter | 12 000 L | 48 × 250 |
+
+Le calcul des cartes part de 4 000 L pour 16 cartes.<Ref id="C4910 C4911" /> Il ne compte ni pertes ni trace size de la PCB Factory.
+
+## Calcul et recherche
+
+Le Quantum Computer (QC) produit du calcul. La Research Station le consomme pour écrire une recette sur un data stick. Sans eux, pas de Mainframe.<Ref id="Q4812" /> Les quêtes des câbles et casings TecTech sont au chapitre ZPM.<Ref id="Q4858" />
+
+| Machine | Points à prévoir | Source |
+|---|---|---|
+| Quantum Computer | 2 circuits UV, supraconducteur UV | <Ref id="C4866 C4869" /> |
+| Research Station | recherche sur un Scanner ZPM, 4 circuits UV | <Ref id="C4867 C4868" /> |
+
+**Montage de départ.** Mets 2 APU (Tier 3) et 2 Cooling Cores dans chacun des deux racks. Tu obtiens 1 920 de calcul par seconde pour 393 215 EU/t.<Ref id="Q4813" /> Le Wetware Mainframe en demande 64 par seconde, pour un total de 24 000, avec 50 000 EU/t à la station.<Ref id="C4858 C4859 C4860" /> Le Crystal Mainframe dépanne à la place de l'APU, avec 120 de calcul de base.<Ref id="C4891" />
+
+Quatre règles évitent la plupart des pannes :
+
+- chaque rack doit contenir ses circuits **et** son refroidissement ;<Ref id="Q4815" />
+- peins toujours les hatches optiques et les fibres ;<Ref id="Q4820" />
+- garde l'overvolt à 1 ou plus, sinon du calcul se perd ;<Ref id="Q4818" />
+- équilibre la matrice de l'Uncertainty Resolver, qui fait partie de la maintenance.<Ref id="Q4817" />
+
+Pour chercher : l'objet va dans l'Object Holder, le data stick dans le contrôleur.<Ref id="Q4819" /> Allume le QC avant la station, et seulement quand tu en as besoin.<Ref id="Q4855" /> Le calcul ne se stocke pas.<Ref id="Q4816" />
+
+## L'eau de grade 5 et 6
+
+| Grade | Unité | Tension | Rendement | Débouché |
+|---|---|---|---|---|
+| 5 | plasma d'hélium et Super Coolant | UV | 1 000 L → 900 L | découpe des boules à l'Americium<Ref id="C4830 C4831 C4836 C4853" /> |
+| 6 | lentilles laser | UV | 1 000 L → 900 L | même découpe, deux fois plus vite<Ref id="C4833 C4854" /> |
+| 7 | après l'UV | UHV | à vérifier dans NEI | <Ref id="C4835" /> |
+
+L'unité plasma se recherche avec une cellule de grade 4 et demande une Energy Hatch UV de 64 A.<Ref id="C4925 C4926" /> Celle du grade 6 demande 4 circuits UHV : elle vient après les premiers Mainframe.<Ref id="C4927" /> Place les unités à 64 blocs au plus de l'usine.<Ref id="C4894" />
+
+### Régler l'unité plasma
+
+La réussite part de 0 %.<Ref id="C4832" /> Chaque aller-retour de 0 à 10 000 K puis 0 K ajoute 33 %.<Ref id="C4837 C4843" /> Au-dessus de 12 500 K, le lot est perdu.<Ref id="C4842 C4892" />
+
+1. Envoie 100 L de plasma d'hélium, puis coupe. L'unité prend 10 L/s et gagne 100 K par litre.<Ref id="C4838 C4840" />
+2. Envoie 2 000 L de Super Coolant, puis coupe. L'unité prend 100 L/s et perd 5 K par litre.<Ref id="C4839 C4841" />
+3. Recommence deux fois. Le cycle de l'usine dure 120 s.<Ref id="C4844" />
+
+*Calcul : 10 000 ÷ (10 × 100) = 10 s de chauffe ; 10 000 ÷ (100 × 5) = 20 s de refroidissement ; trois allers-retours = 90 s, 300 L de plasma, 6 000 L de coolant, 99 %.*
+
+Le boost ajoute 15 % contre 10 % de la sortie.<Ref id="C4846 C4847" /> Le nombre de parallèles ne change pas la dose de plasma et de coolant.<Ref id="C4845" /> Monte donc les parallèles au maximum que ton courant permet.<Conseil />
+
+### Régler l'unité laser
+
+Elle demande neuf lentilles, l'une après l'autre.<Ref id="C4851" /> Un signal redstone indique quand changer.<Ref id="C4850" /> Chaque lentille acceptée ajoute 10 %, à partir de 0 %.<Ref id="C4834 C4848" /> Une lentille retirée trop tôt ramène la réussite à 0 %.<Ref id="C4849" /> Neuf lentilles font 90 % : le boost de 15 % couvre le reste. L'ordre se lit dans NEI ou au Portable Scanner.<Ref id="C4893" /> La quête la présente comme un casse-tête d'automatisation.<Ref id="Q4851" />
+
+### De la boule au QPIC
+
+1. EBF à 9 000 K : une boule dopée, avec 4 lingots d'Americium.<Ref id="C4855 C4856" />
+2. Découpe à l'eau de grade 5 : 128 wafers.<Ref id="C4852" />
+3. Gravure en salle blanche, en tension UV : un wafer QPIC par wafer.<Ref id="C4857" />
+
+Le contrôleur MK III prend des **wafers** QPIC entiers.<Ref id="C4813" /> Les **puces** servent plus tard à l'UHV Energy Hatch.<Ref id="C4864" /> Leur découpe est en tension UHV : prévois une machine UHV ou un multibloc overclocké.<Ref id="C4914 Q4828" />
+
+## La fusion MK III
+
+| Élément | Quantité | Source |
+|---|---|---|
+| Circuits UHV | 4 | <Ref id="C4811" /> |
+| UV Field Generator | 2 | <Ref id="C4812" /> |
+| Wafers QPIC | 64 | <Ref id="C4813" /> |
+| Plaque superdense d'Americium | 1 | <Ref id="C4814" /> |
+| Fusion Machine Casing MK II | 108 | <Ref id="Q4822" /> |
+| Energy Hatches UV ou mieux | 16 | <Ref id="Q4823" /> |
+
+Chaque casing prend 4 plaques d'Americium et 4 de Netherite.<Ref id="C4816 C4817" /> Le Netherite dépend du plasma de Bore.<Ref id="Q4850" /> La recherche du contrôleur se fait sur un bloc d'Americium.<Ref id="C4815" />
+
+*Calcul : 108 × 4 = 432 plaques d'Americium et 432 de Netherite. Contrôleur : 4 circuits UHV + 2 Field Generators × 4 = 12 Wetware Mainframe.*
+
+Avec 16 hatches, le réacteur démarre jusqu'à 640M EU et tire jusqu'à 524 288 EU/t.<Ref id="Q4821" /> Il gagne un overclock 2/2 par tier au-dessus du minimum de la recette.<Ref id="Q4824" />
+
+| Réaction | Réacteur | Sortie | Durée | Source |
+|---|---|---|---|---|
+| Lutetium + Chrome | MK II | 1 pépite d'Americium | 4,8 s | <Ref id="C4820 C4828" /> |
+| 2 Lutetium + Promethium | MK II | 2 pépites d'Americium | 1,2 s | <Ref id="C4821 C4827" /> |
+| Plutonium-241 + 2 000 L d'hydrogène | MK III, 500M EU | 1 lingot d'Americium en plasma | 3,2 s | <Ref id="C4824 C4825 C4826" /> |
+| Americium + Naquadria | MK III, 600M EU | 1 lingot de Neutronium | 12 s | <Ref id="C4822 C4823 C4829" /> |
+
+*Calcul pour 432 lingots, sans overclock : au Promethium, 3 888 pépites ÷ 2 × 1,2 s ≈ 39 min ; au Chrome, 3 888 × 4,8 s ≈ 5 h 11.*
+
+Passe le plasma d'Americium en turbine : tu récupères du courant et de l'Americium liquide.<Ref id="Q4825" /> L'Oganesson, obtenu par le Californium, accélère ensuite les Void Miners et les EBF.<Ref id="Q4826" />
+
+## Les matériaux clés
+
+| Matériau | Comment | À savoir |
+|---|---|---|
+| Neutronium | Dust mélangé à 144 L de plasma d'hélium, puis EBF<Ref id="C4919" /> | 6 min 20 par lingot, 9 000 K, 491 520 EU/t. Prévois plusieurs fours.<Ref id="C4917 Q4830" /> |
+| Tritanium | EBF | Demande plus de 9 000 K, donc les coils à 9 900 K.<Ref id="Q4849" /> |
+| Black Plutonium | Veine sur Pluto et Makemake<Ref id="C4884" /> | Accessible avec la fusée T7. |
+| Cosmic Neutronium | Black Plutonium à la Centrifuge, puis Implosion Compressor<Ref id="Q4829" /> | En poussière, il se refond à 9 900 K.<Ref id="C4918" /> |
+
+La Centrifuge rend trois Pile of Neutrons à 50, 20 et 10 %.<Ref id="C4920" /> Neuf piles font une pépite, neuf pépites un lingot.<Ref id="C4921 C4922" />
+
+*Calcul : 0,5 + 0,2 + 0,1 = 0,8 pile par Black Plutonium Dust ; 81 ÷ 0,8 ≈ 101 Dust par lingot.*
+
+La veine de Neutronium existe aussi sur Triton et Proteus, puis sur Haumea, Pluto, Makemake et dans la Kuiper Belt.<Ref id="C4885" />
+
+## L'espace
+
+1. Avec la fusée T6, prends le schéma T7 dans le donjon de Proteus.<Ref id="Q4838" />
+2. Fabrique les plaques T7. Le lingot se fait en Assembly Line, en tension UHV, puis passe à l'Implosion Compressor.<Ref id="C4923 C4924 C4935" />
+3. Prépare le carburant vert H8N4C2O4.<Ref id="Q4837" />
+4. Va sur Pluto. Mine le Black Plutonium et prends le schéma T8 dans le donjon.<Ref id="Q4839" />
+
+**Le Space Elevator** offre six places de modules au départ.<Ref id="Q4840" /> Il téléporte aussi vers les planètes, mais pas pour le retour.<Ref id="Q4841" /> Son contrôleur demande 16 UV Field Generators, 16 circuits UHV, 32 plaques T7 et 256 000 de calcul.<Ref id="C4879 C4880 C4881" />
+
+*Calcul : 16 + 16 × 4 = 80 circuits UHV.* C'est un gros investissement. Lance-le après la fusion MK III, quand le wetware tourne seul.<Conseil />
+
+## Les multiblocs qui valent le coup
+
+| Multibloc | Pourquoi | Prérequis marquant |
+|---|---|---|
+| PCB Factory | Cartes en masse | 4 Circuit Assembling Machines ZPM, 32 frames de Neutronium<Ref id="C4870" /> |
+| Bio Chamber | Cartes wetware dans la PCB Factory, une seule pour plusieurs usines<Ref id="Q4833" /> | 64 Stemcells, 2 circuits UV<Ref id="C4871" /> |
+| Component Assembly Line | Moteurs, pompes et autres composants en gros<Ref id="Q4835" /> | 16 contrôleurs d'Assembly Line, demi-tension UHV<Ref id="C4877 C4878" /> |
+| Nano Forge | Nanites, sans passer par l'Assembly Line | 16 nanites de carbone, plus un dans le contrôleur<Ref id="C4873 Q4834" /> |
+| MABS | Alliages, jusqu'à 256 parallèles<Ref id="Q4847" /> | UV Energy Hatch |
+| Neutronium Compressor | Singularités | 12 blocs de Cosmic Neutronium, 4 circuits UHV<Ref id="C4928 C4929" /> |
+
+La PCB Factory ne s'overclocke pas sans refroidissement.<Ref id="C4890 Q4832" /> Sa Cooling Tower demande de l'Infinity : c'est pour plus tard.<Ref id="C4872" />
+
+Les premiers nanites sont chers : 16 circuits UV et 16 Robot Arms (UV) pour deux.<Ref id="C4874 C4875 C4876" />
+
+*Calcul : 17 nanites = 9 recettes, soit 144 circuits UV et 144 Robot Arms (UV).*
+
+Commence par la PCB Factory et la Bio Chamber, puis la Component Assembly Line.<Conseil /> La quête conseille de monter tôt les gros multiblocs de traitement, car les coûts montent vite.<Ref id="Q4857" />
+
+## Énergie et lasers
+
+- La fusion MK III demande une réserve pour démarrer : 500M à 600M EU selon la réaction.<Ref id="C4823 C4825" />
+- Une turbine équipée d'une UV Dynamo Hatch peut sortir jusqu'à 2 097 152 EU/t.<Ref id="Q4845" />
+- Le Large Naquadah Reactor consomme 2 400 L/s d'air liquide. S'il en manque, il brûle le combustible sans rien produire.<Ref id="Q4846" />
+
+Le détail est dans [Nucléaire et fusion](/energie/nucleaire-et-fusion/).
+
+Les hatches laser commencent à 256 A. Peu de machines hors TecTech les acceptent.<Ref id="Q4842" /> Les tuyaux ne tournent pas et ne se divisent pas : utilise un Active Transformer.<Ref id="Q4843" /> Chaque hatch perd en permanence 1 EU/s par ampère maximal.<Ref id="Q4844" />
+
+## AE2 en UV
+
+| Ajout | Coût | Usage |
+|---|---|---|
+| 256x Co-Processing Unit | 2 circuits UV<Ref id="C4931" /> | Gros CPU d'autocraft |
+| 1024x Co-Processing Unit | 2 circuits UHV<Ref id="C4932" /> | À garder pour après la fusion MK III<Conseil /> |
+| Pattern Repeater | une 256x Co-Processing Unit, assembleur UV<Ref id="C4933" /> | À vérifier dans NEI |
+| ME Quantum Storage | après le Wetware Mainframe | Un seul type, plus d'un milliard d'objets<Ref id="Q4848" /> |
+
+Les composants 16384k demandent une carte bio.<Ref id="C4934" /> Ne les vise pas tout de suite.<Conseil />
+
+Le Crafting Input Bus reçoit les patterns directement, mais pas ceux qui contiennent des fluides. Le Buffer, qui les accepte, est en UEV.<Ref id="Q26" /> Pour les bus et hatches ME, compte moins de lag et un seul canal.<Ref id="Q08" /> Voir [Multiblocs](/ae2/multiblocs/) et [Sous-réseaux](/ae2/sous-reseaux/).
+
+## Quoi stocker
+
+Ces seuils sont des points de départ, à ajuster à ta production.<Conseil />
+
+| Stock | Seuil | Raison |
+|---|---|---|
+| Sterilized Growth Medium | 100 000 L | Deux Mainframe |
+| Stemcells | 1 536 | Deux Mainframe |
+| Americium | 512 lingots | Le jeu de casings MK II |
+| Neutronium | 1 000 lingots | Pièces UV, puis coques UHV |
+| Plasma d'hélium | 10 000 L | Neutronium et eau de grade 5 |
+| Super Coolant | 100 000 L | Eau de grade 5 |
+
+Mets-les en maintien automatique : voir [Stocks minimum](/ae2/stocks-minimum/).
+
+## Ce qui change en 2.9
+
+- La coque UV demande un câble et non plus un fil nu.<Ref id="W4940" />
+- Le Pattern Repeater est repoussé à la tension UV.<Ref id="W4941" />
+- Le Neutronium Compressor se fait aussi au Space Assembler.<Ref id="W4942" />
+- L'Electrum Flux Coil Block s'appelle maintenant Fluxed Electrum Coil Block.<Ref id="W4943" />
+- Depuis la 2.9.1, les Compact Fusions n'acceptent plus les lasers.<Ref id="W4944" />
+- Depuis la 2.9.3, les hatches sans fil ULV à UV se font à l'assembleur.<Ref id="W4945" /> Leur coût : à vérifier dans NEI.
+
+<Recommande>
+
+- Automatise le milieu de culture et les Stemcells avant le premier NeuroCPU.<Conseil />
+- Réserve les 12 premiers Wetware Mainframe à la fusion MK III.<Conseil />
+- Garde des data sticks de secours pour les recettes d'Assembly Line.<Conseil />
+- Dédie plusieurs EBF au Neutronium.<Ref id="Q4830" />
+
+</Recommande>
+
+<AEviter>
+
+- Découper des wafers QPIC pour le contrôleur MK III : il les veut entiers.<Ref id="C4813" />
+- Mettre tout le refroidissement du QC dans un seul rack.<Ref id="Q4815" />
+- Laisser couler le plasma en continu dans l'unité de grade 5.<Ref id="C4892" />
+- Brancher un Advanced Stocking Input Bus sur le réseau principal.<Ref id="Q10" />
+
+</AEviter>
+
+### Pertes de temps classiques
+
+- Faire tout l'Americium à la recette au Chrome, quand celle au Promethium est huit fois plus rapide.<Ref id="C4827 C4828" />
+- Chercher la fusée T8 en UV : son lingot demande déjà les plaques T7, et sa tension dépasse l'UHV.<Ref id="C4936" />
+- Viser l'eau de grade 6 avant les premiers Mainframe.<Ref id="C4927" />
+
+*Calcul : 4,8 s par pépite contre 1,2 s pour deux, soit 0,6 s ; 4,8 ÷ 0,6 = 8.*
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Quoi faire |
+|---|---|---|
+| L'unité plasma ne se forme pas | Hatches de plasma ou de coolant mal placées | Suis l'hologramme.<Ref id="Q4827" /> |
+| L'eau de grade 5 sort en vapeur | Température au-dessus de 12 500 K | Dose 100 L de plasma par montée.<Ref id="C4896" /> |
+| La Research Station ne reçoit rien | Fibre non peinte, ou deux émetteurs sur la même fibre | Peins, puis sépare les lignes.<Ref id="Q4820 Q4816" /> |
+| Des composants du QC disparaissent | Rack trop chaud | Baisse l'overvolt ou ajoute du refroidissement.<Ref id="Q4814" /> |
+| L'Assembly Line refuse une recette | Moins de 4 A, ou plus d'un tier d'écart | Ajoute une Energy Hatch.<Ref id="C4882 C4883" /> |
+| Le Neutronium Compressor reste vide | Une recette demande d'énormes quantités | Passe par un ME Stocking Input Bus ou un Quantum Bus.<Ref id="Q4831" /> |
+
+## Tu es prêt pour l'UHV si…
+
+- [ ] le Wetware Mainframe sort en autocraft ;
+- [ ] la Research Station et le QC tournent sans surveillance ;
+- [ ] la fusion MK III produit Americium et Neutronium ;
+- [ ] l'eau de grade 5 est stable ;
+- [ ] tu as visité Pluto et tu tiens le schéma T8 ;
+- [ ] le Cosmic Neutronium est en stock ;
+- [ ] tu peux faire la coque UHV : supraconducteur UV 4x, plaques de Neutronium et de PBI ;<Ref id="C4802" />
+- [ ] tu as une solution pour découper les puces QPIC.<Ref id="Q4828" />
+
+La suite : [Après l'UV](/progression/apres-uv/).
+
+## Sources
+
+<Sources />
