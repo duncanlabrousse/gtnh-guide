@@ -1,0 +1,827 @@
+{
+  "C3000": {
+    "depot": "pack",
+    "fichier": "config/IguanaTinkerTweaks/main.cfg",
+    "extrait": "I:gravelPerFlint=3",
+    "fait": "3 Gravel pour 1 Flint à la main",
+    "ligne": 342
+  },
+  "C3001": {
+    "depot": "pack",
+    "fichier": "config/IguanaTinkerTweaks/main.cfg",
+    "extrait": "B:removeFlintDrop=true",
+    "fait": "Le Gravel ne donne plus de Flint en le cassant",
+    "ligne": 354
+  },
+  "C3002": {
+    "depot": "pack",
+    "fichier": "config/IguanaTinkerTweaks/main.cfg",
+    "extrait": "minecraft:iron_pickaxe",
+    "fait": "La pioche en fer vanilla fait partie des outils rendus inutilisables",
+    "ligne": 57
+  },
+  "C3003": {
+    "depot": "pack",
+    "fichier": "config/CodeChickenCore.cfg",
+    "extrait": "finiteWater=true",
+    "fait": "Deux sources voisines n’en créent pas une troisième",
+    "ligne": 37
+  },
+  "C3004": {
+    "depot": "pack",
+    "fichier": "config/HungerOverhaul/HungerOverhaul.cfg",
+    "extrait": "I:cropRegrowthMultiplier=2",
+    "fait": "Les cultures mettent deux fois plus de temps à pousser",
+    "ligne": 44
+  },
+  "C3005": {
+    "depot": "pack",
+    "fichier": "config/HungerOverhaul/HungerOverhaul.cfg",
+    "extrait": "I:minHungerToHeal=8",
+    "fait": "La vie ne remonte qu’à partir de 8 points de faim",
+    "ligne": 278
+  },
+  "C3006": {
+    "depot": "pack",
+    "fichier": "config/HungerOverhaul/HungerOverhaul.cfg",
+    "extrait": "B:addLowStatEffects=true",
+    "fait": "Faim ou vie basse : effets négatifs activés",
+    "ligne": 347
+  },
+  "C3007": {
+    "depot": "pack",
+    "fichier": "config/SpiceOfLife.cfg",
+    "extrait": "I:food.history.length=20",
+    "fait": "L’historique garde les 20 derniers aliments mangés",
+    "ligne": 121
+  },
+  "C3008": {
+    "depot": "pack",
+    "fichier": "config/SpiceOfLife.cfg",
+    "extrait": "I:hearts.milestones.base=50",
+    "fait": "Un cœur de plus tous les 50 points",
+    "ligne": 12
+  },
+  "C3009": {
+    "depot": "pack",
+    "fichier": "config/HungerOverhaul/HungerOverhaul.cfg",
+    "extrait": "B:enableRightClickHarvesting=true",
+    "fait": "Récolte au clic droit activée",
+    "ligne": 221
+  },
+  "C3010": {
+    "depot": "pack",
+    "fichier": "config/HungerOverhaul/HungerOverhaul.cfg",
+    "extrait": "B:removeTallGrassSeeds=true",
+    "fait": "Les hautes herbes ne donnent pas de graines",
+    "ligne": 172
+  },
+  "C3011": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECokeOven.java",
+    "extrait": "{ \"C~C\", \"C-C\", \"CCC\" },",
+    "fait": "Étage du milieu : contrôleur devant, centre vide",
+    "ligne": 112
+  },
+  "C3012": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECokeOven.java",
+    "extrait": "public final static int FLUID_CAPACITY = 64_000;",
+    "fait": "Réserve de Creosote du Coke Oven",
+    "ligne": 72
+  },
+  "C3013": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CokeOvenRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Creosote.getFluid(250))",
+    "fait": "1 bûche : 1 Charcoal et 250 L de Creosote en 1 min 30 (bloc de recette)",
+    "ligne": 84
+  },
+  "C3014": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CokeOvenRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Creosote.getFluid(500))",
+    "fait": "1 Coal : 1 Coal Coke et 500 L de Creosote en 1 min 30 (bloc de recette)",
+    "ligne": 29
+  },
+  "C3015": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "new Object[] { \"CCC\", \"SFS\", \"SSS\", 'C', new ItemStack(Items.clay_ball, 1, 0), 'S',",
+    "fait": "3 Clay et 5 Sand autour du moule",
+    "ligne": 1101
+  },
+  "C3016": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "NHItemList.UnfiredCokeOvenBrick.get(3),",
+    "fait": "La recette donne 3 Unfired Coke Oven Brick",
+    "ligne": 1099
+  },
+  "C3017": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "\"BFB\",",
+    "fait": "Contrôleur du Coke Oven : 8 Coke Oven Brick autour d’un Furnace",
+    "ligne": 951
+  },
+  "C3018": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "ItemList.CokeOvenCasing.get(1),",
+    "fait": "Un bloc de structure : 4 Coke Oven Brick en carré (motif sur les lignes suivantes)",
+    "ligne": 935
+  },
+  "C3019": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptCoreMod.java",
+    "extrait": "GTModHandler.addSmeltingRecipe(NHItemList.UnfiredCokeOvenBrick.get(), NHItemList.CokeOvenBrick.get());",
+    "fait": "La brique crue se cuit au four",
+    "ligne": 574
+  },
+  "C3020": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "// Recycle deprecated Railcraft casings",
+    "fait": "Les blocs de l’ancien Coke Oven Railcraft se recyclent en 4 briques",
+    "ligne": 927
+  },
+  "C3021": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.plate.get(Materials.Bronze), 'B', new ItemStack(Blocks.brick_block, 1) });",
+    "fait": "Small Coal Boiler : 5 plaques de Bronze, 2 blocs de brique, un Blast Furnace, une clé",
+    "ligne": 2790
+  },
+  "C3022": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEFR.java",
+    "extrait": "// Blast Furnace",
+    "fait": "Blast Furnace : 7 plaques de fer, un Furnace, une clé (recette sur les lignes suivantes)",
+    "ligne": 1099
+  },
+  "C3023": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/CraftingRecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Bronze, 3L),",
+    "fait": "À la main : 3 Copper Dust et 1 Tin Dust donnent 3 Bronze Dust",
+    "ligne": 1347
+  },
+  "C3024": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.getDust(Materials.Bronze, 4L * OrePrefixes.dust.getMaterialAmount()))",
+    "fait": "Au Mixer, le même mélange donne 4 Bronze Dust",
+    "ligne": 131
+  },
+  "C3025": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingPlate.java",
+    "extrait": "\"X\", \"X\", 'X', OrePrefixes.ingot.get(aMaterial) });",
+    "fait": "2 lingots et un marteau pour une plaque",
+    "ligne": 149
+  },
+  "C3026": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerBronze.java",
+    "extrait": "return 120;",
+    "fait": "Small Coal Boiler : 120 L de vapeur par seconde",
+    "ligne": 169
+  },
+  "C3027": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoiler.java",
+    "extrait": "tile.doExplosion(2048L);",
+    "fait": "Un boiler chaud à sec qui reçoit de l’eau explose",
+    "ligne": 384
+  },
+  "C3028": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMinecraft.java",
+    "extrait": "addShapedRecipe(getModItem(Minecraft.ID, \"torch\", 3, 0), \"gemCoal\", null, \"stickWood\", null);",
+    "fait": "1 Coal : 3 torches",
+    "ligne": 722
+  },
+  "C3029": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMinecraft.java",
+    "extrait": "addShapedRecipe(getModItem(Minecraft.ID, \"torch\", 2, 0), \"gemCharcoal\", null, \"stickWood\", null);",
+    "fait": "1 Charcoal : 2 torches",
+    "ligne": 723
+  },
+  "C3030": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMinecraft.java",
+    "extrait": "getModItem(IguanaTweaksTinkerConstruct.ID, \"clayBucketCreosote\", 1, 0),",
+    "fait": "Laine, seau de Creosote et bâton : 5 torches",
+    "ligne": 735
+  },
+  "C3031": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptRailcraft.java",
+    "extrait": "new Object[] { \"PPP\", \"IhI\", \"PSP\", 'P', OrePrefixes.plank.get(Materials.Wood), 'I',",
+    "fait": "Un bloc de Water Tank : 5 planches, 2 tiges de fer, 1 Sticky Resin, un marteau",
+    "ligne": 2075
+  },
+  "C3032": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTinkersConstruct.java",
+    "extrait": ".provideTo(MANTLE.manualShapedCraftingRecipeNamed(\"grout\"));",
+    "fait": "4 Grout : 3 Sand, 3 Gravel, 2 Clay Dust, un seau d’eau",
+    "ligne": 414
+  },
+  "C3040": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(80, 210)",
+    "fait": "Veine LigniteCoal : heightRange(80, 210), weight(160) ; minerais sur les lignes suivantes",
+    "ligne": 96
+  },
+  "C3041": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(30, 80)",
+    "fait": "Veine Coal : heightRange(30, 80), weight(80) ; minerais sur les lignes suivantes",
+    "ligne": 108
+  },
+  "C3042": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(60, 180)",
+    "fait": "Veine Magnetite : heightRange(60, 180), weight(160) ; minerais sur les lignes suivantes",
+    "ligne": 120
+  },
+  "C3044": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(10, 40)",
+    "fait": "Veine Iron : heightRange(10, 40), weight(120) ; minerais sur les lignes suivantes",
+    "ligne": 147
+  },
+  "C3045": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(5, 60)",
+    "fait": "Veine Copper : heightRange(5, 60), weight(80) ; minerais sur les lignes suivantes",
+    "ligne": 211
+  },
+  "C3046": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(80, 200)",
+    "fait": "Veine CopperTin : heightRange(80, 200), weight(80) ; minerais sur les lignes suivantes",
+    "ligne": 574
+  },
+  "C3047": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(60, 220)",
+    "fait": "Veine Cassiterite : heightRange(60, 220), weight(50) ; minerais sur les lignes suivantes",
+    "ligne": 161
+  },
+  "C3048": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(50, 60)",
+    "fait": "Veine GarnetTin : heightRange(50, 60), weight(80) ; minerais sur les lignes suivantes",
+    "ligne": 609
+  },
+  "C3049": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(5, 40)",
+    "fait": "Veine Redstone : heightRange(5, 40), weight(60) ; minerais sur les lignes suivantes",
+    "ligne": 262
+  },
+  "C3050": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(20, 50)",
+    "fait": "Veine Lapis : heightRange(20, 50), weight(40) ; minerais sur les lignes suivantes",
+    "ligne": 464
+  },
+  "C3051": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(50, 60)",
+    "fait": "Veine MineralSand : heightRange(50, 60), weight(80) ; minerais sur les lignes suivantes",
+    "ligne": 597
+  },
+  "C3052": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(5, 20)",
+    "fait": "Veine Diamond : heightRange(5, 20), weight(40) ; minerais sur les lignes suivantes",
+    "ligne": 414
+  },
+  "C3053": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTWorldgenerator.java",
+    "extrait": "return Math.floorMod(chunkX, 3) == 1 && Math.floorMod(chunkZ, 3) == 1;",
+    "fait": "Une veine au plus par groupe de 3×3 chunks, dans celui du milieu",
+    "ligne": 218
+  },
+  "C3054": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTWorldgenerator.java",
+    "extrait": "instance.pattern = OregenPattern.EQUAL_SPACING;",
+    "fait": "Un monde neuf utilise l’espacement régulier",
+    "ligne": 262
+  },
+  "C3055": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "world.setBlockMetadataWithNotify(x, y, z, metadata - 1, 3);",
+    "fait": "Un clic sur le Cauldron lave la pile entière et enlève un niveau d’eau",
+    "ligne": 4038
+  },
+  "C3056": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "return GTOreDictUnificator.get(OrePrefixes.crushedPurified, oldMaterial, stackSize);",
+    "fait": "Le Cauldron purifie aussi les minerais concassés",
+    "ligne": 4065
+  },
+  "C3057": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:cokeOvenPollutionAmount=10",
+    "fait": "Pollution d’un Coke Oven",
+    "ligne": 29
+  },
+  "C3058": {
+    "depot": "pack",
+    "fichier": "config/vendingmachine/tradeDatabase.json",
+    "extrait": "\"id:8\": \"IC2:itemHarz\"",
+    "fait": "50 pièces adventure contre 64 Sticky Resin, après la quête Getting Iron (bloc de l’échange)",
+    "ligne": 81
+  },
+  "C3059": {
+    "depot": "pack",
+    "fichier": "config/vendingmachine/tradeDatabase.json",
+    "extrait": "\"id:8\": \"minecraft:clay_ball\"",
+    "fait": "25 pièces adventure contre 64 Clay, après la quête Clay: The Gathering (bloc de l’échange)",
+    "ligne": 6448
+  },
+  "C3061": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/item/WoodenBrickForm.java",
+    "extrait": "private static final int maxDurability = 300;",
+    "fait": "Durabilité du moule à briques",
+    "ligne": 8
+  },
+  "Q3000": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/YourFirstNight-AAAAAAAAAAAAAAAAAAAAAA==.json",
+    "extrait": "plenty of Infernal mobs",
+    "fait": "Nuit noire et monstres Infernal au bout d’une dizaine de minutes",
+    "ligne": 15
+  },
+  "Q3001": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/SticksnStones-AAAAAAAAAAAAAAAAAAAAAg==.json",
+    "extrait": "right-click the gardens with an empty hand",
+    "fait": "Un jardin se ramasse à main nue et s’étend une fois replacé",
+    "ligne": 20
+  },
+  "Q3002": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/YouReap-AAAAAAAAAAAAAAAAAAAABg==.json",
+    "extrait": "you can only make farmland within range of water",
+    "fait": "Labour près de l’eau seulement ; graines à la houe loin de l’eau ; coton prioritaire",
+    "ligne": 20
+  },
+  "Q3003": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CowsAreSupposedt-AAAAAAAAAAAAAAAAAAAFww==.json",
+    "extrait": "proper GregTech Knife or Butchery Knife",
+    "fait": "Le couteau GregTech évite l’explosion des animaux",
+    "ligne": 20
+  },
+  "Q3004": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CollectingSomeBe-AAAAAAAAAAAAAAAAAAAB1Q==.json",
+    "extrait": "you can put these bushes around your house to make a wall",
+    "fait": "Les buissons à baies servent de mur",
+    "ligne": 20
+  },
+  "Q3005": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CreepingDread-AAAAAAAAAAAAAAAAAAAHMg==.json",
+    "extrait": "surrounds you in a ball of cobble filled with water",
+    "fait": "Effet du Drowning Creeper",
+    "ligne": 20
+  },
+  "Q3006": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CaughtintheWeb-AAAAAAAAAAAAAAAAAAAHMw==.json",
+    "extrait": "Witch spiders reflect missile damage",
+    "fait": "Les Witch Spiders renvoient les projectiles",
+    "ligne": 20
+  },
+  "Q3007": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/FireFireGrandpa-AAAAAAAAAAAAAAAAAAAACQ==.json",
+    "extrait": "make charcoal in it",
+    "fait": "Pas de Charcoal au four",
+    "ligne": 20
+  },
+  "Q3008": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/SoftMalletAdvent-AAAAAAAAAAAAAAAAAAABvA==.json",
+    "extrait": "use a mallet to get some seeds",
+    "fait": "Le Soft Mallet tire des graines des récoltes",
+    "ligne": 20
+  },
+  "Q3010": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/TinkerTime-AAAAAAAAAAAAAAAAAAAAIQ==.json",
+    "extrait": "they are not long-lasting and can",
+    "fait": "Les outils en bois ne se réparent pas",
+    "ligne": 20
+  },
+  "Q3011": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/YourFirstTool-AAAAAAAAAAAAAAAAAAAB2A==.json",
+    "extrait": "you can use it to skip the level-up process",
+    "fait": "Une tête de monstre remplace la montée de niveau de la pioche",
+    "ligne": 20
+  },
+  "Q3012": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/Upgrade20-AAAAAAAAAAAAAAAAAAAB2g==.json",
+    "extrait": "I will give you a better tool head in exchange",
+    "fait": "256 Cobblestone contre une meilleure tête de pioche",
+    "ligne": 24
+  },
+  "Q3013": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/ABetterCraftingT-AAAAAAAAAAAAAAAAAAAF5A==.json",
+    "extrait": "it will even show the chest",
+    "fait": "Le Crafting Station montre le coffre voisin et sert à améliorer les outils",
+    "ligne": 20
+  },
+  "Q3014": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/Maceratorv01Alph-AAAAAAAAAAAAAAAAAAAAEw==.json",
+    "extrait": "you only need one gravel instead of three",
+    "fait": "Le mortier : 1 Gravel par Flint",
+    "ligne": 20
+  },
+  "Q3015": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/GettingCharcoal-AAAAAAAAAAAAAAAAAAAAGA==.json",
+    "extrait": "108 bricks to be exact",
+    "fait": "108 briques pour le Coke Oven",
+    "ligne": 24
+  },
+  "Q3016": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/FinallySomePower-AAAAAAAAAAAAAAAAAAAAGw==.json",
+    "extrait": "the Coke Oven will stop when it",
+    "fait": "Le Coke Oven s’arrête quand une sortie est pleine",
+    "ligne": 20
+  },
+  "Q3017": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/AutomatedCokeOve-XABK1llCToa6KKcF5Z69GA==.json",
+    "extrait": "Switching modes voids stored fluid",
+    "fait": "Changer le mode d’une hatch détruit son liquide",
+    "ligne": 20
+  },
+  "Q3018": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/Creosote-AAAAAAAAAAAAAAAAAAAB4Q==.json",
+    "extrait": "you can burn it in a normal Furnace",
+    "fait": "La Creosote brûle au four et se prend au seau, clay compris",
+    "ligne": 20
+  },
+  "Q3019": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/PersonallyIPrefe-AAAAAAAAAAAAAAAAAAAKoQ==.json",
+    "extrait": "save all of your Coke for making Steel",
+    "fait": "Garder le Coke pour l’acier",
+    "ligne": 20
+  },
+  "Q3020": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/GettingIron-AAAAAAAAAAAAAAAAAAAAJQ==.json",
+    "extrait": "many types of ores that will smelt down into iron ingots",
+    "fait": "Minerais qui donnent du fer au four",
+    "ligne": 20
+  },
+  "Q3021": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/Copper-AAAAAAAAAAAAAAAAAAAAHg==.json",
+    "extrait": "chalcopyrite, or malachite ore",
+    "fait": "Minerais qui donnent du cuivre",
+    "ligne": 20
+  },
+  "Q3022": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/Tin-AAAAAAAAAAAAAAAAAAAAHw==.json",
+    "extrait": "Cassiterite Sand ore is plentiful near the surface",
+    "fait": "Le Cassiterite Sand est la source d’étain facile",
+    "ligne": 20
+  },
+  "Q3023": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/OptionsForFindin-AAAAAAAAAAAAAAAAAAAHSg==.json",
+    "extrait": "small chunks of Zinc Gravel Ore",
+    "fait": "Le zinc du début vient du Zinc Gravel Ore en surface",
+    "ligne": 20
+  },
+  "Q3024": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/MakingBetterTool-AAAAAAAAAAAAAAAAAAAAJg==.json",
+    "extrait": "one-time-use clay casts available",
+    "fait": "Moules en laiton, ou en argile à usage unique",
+    "ligne": 28
+  },
+  "Q3025": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/Thepowerofprospe-bMKIeFhNQluRks9YzpqEGQ==.json",
+    "extrait": "right-click a naturally generated ore",
+    "fait": "Clic droit sur un minerai : la veine s’inscrit sur la carte",
+    "ligne": 20
+  },
+  "Q3026": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/DivineRodoftheGo-AAAAAAAAAAAAAAAAAAAF4A==.json",
+    "extrait": "60-block range both up and down",
+    "fait": "Portée verticale de l’Ore Finder Wand",
+    "ligne": 20
+  },
+  "Q3027": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/RareOres-AAAAAAAAAAAAAAAAAAAGCg==.json",
+    "extrait": "use different ores like Coal for Diamond Vein",
+    "fait": "Échantillons de remplacement pour les veines rares",
+    "ligne": 20
+  },
+  "Q3028": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/RedstoneEarlyGam-AAAAAAAAAAAAAAAAAAACFw==.json",
+    "extrait": "fill a cauldron with water",
+    "fait": "Redstone sans macerator : marteau puis Cauldron",
+    "ligne": 24
+  },
+  "Q3029": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/ImportantTools-AAAAAAAAAAAAAAAAAAAAJA==.json",
+    "extrait": "even basic machines, you",
+    "fait": "Les outils GregTech sont nécessaires aux premières machines",
+    "ligne": 20
+  },
+  "Q3030": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/YouShallProceed-AAAAAAAAAAAAAAAAAAAAKA==.json",
+    "extrait": "stock up on all ores in this tier",
+    "fait": "Faire des réserves avant la vapeur",
+    "ligne": 28
+  },
+  "Q3031": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/SleepingOutside-AAAAAAAAAAAAAAAAAAAB6w==.json",
+    "extrait": "changing your spawn point",
+    "fait": "Le sac de couchage ne déplace pas le point d’apparition",
+    "ligne": 20
+  },
+  "Q3032": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/NeedMoreSpace-AAAAAAAAAAAAAAAAAAAB5w==.json",
+    "extrait": "digger",
+    "fait": "Sacs Digger et Miner en cuir tanné",
+    "ligne": 20
+  },
+  "Q3033": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/TannedLeather-AAAAAAAAAAAAAAAAAAAB5g==.json",
+    "extrait": "wait about 10 minutes",
+    "fait": "Séchage du cuir sur un Drying Rack",
+    "ligne": 20
+  },
+  "Q3034": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/MoreFoodMoreHear-AAAAAAAAAAAAAAAAAAAKsQ==.json",
+    "extrait": "after 50 points, you get 1 extra heart",
+    "fait": "Chaque aliment nouveau compte une fois",
+    "ligne": 20
+  },
+  "Q3035": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/PunjiSticks-AAAAAAAAAAAAAAAAAAADsw==.json",
+    "extrait": "slowness II",
+    "fait": "Les Punji Sticks blessent et ralentissent, joueurs compris",
+    "ligne": 20
+  },
+  "Q3036": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/FallenFromtheSky-AAAAAAAAAAAAAAAAAAACtQ==.json",
+    "extrait": "processor press plates",
+    "fait": "Les météorites contiennent des presses à garder pour AE2",
+    "ligne": 20
+  },
+  "Q3038": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/WhenAllYouHaveis-AAAAAAAAAAAAAAAAAAAGyg==.json",
+    "extrait": "Tin Pipes need a Steel Wrench",
+    "fait": "Les tuyaux d’étain demandent une clé en acier",
+    "ligne": 20
+  },
+  "Q3039": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/CoinsCoinsCoins-McmojGJJS3m8fS6c4olJmQ==.json",
+    "extrait": "progressively unlock new trades",
+    "fait": "Les échanges se débloquent avec les quêtes",
+    "ligne": 20
+  },
+  "Q3040": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/YouNeedMOOOOOOOR-AAAAAAAAAAAAAAAAAAAB5Q==.json",
+    "extrait": "planted in a 2x2 grid",
+    "fait": "Spruce et Jungle se plantent en 2×2",
+    "ligne": 20
+  },
+  "Q3041": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/AnotherFuelSourc-AAAAAAAAAAAAAAAAAAAAHQ==.json",
+    "extrait": "Lignite you can toss in a boiler",
+    "fait": "Le Lignite va dans le boiler",
+    "ligne": 20
+  },
+  "Q3042": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/IronOre-AAAAAAAAAAAAAAAAAAADOg==.json",
+    "extrait": "With iron tools, you are able to mine most of the Overworld ores",
+    "fait": "Le fer ouvre la plupart des minerais de l’Overworld",
+    "ligne": 20
+  },
+  "Q3043": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/AlltheFinestCuts-AAAAAAAAAAAAAAAAAAAFxA==.json",
+    "extrait": "kills cows much faster",
+    "fait": "Butchery Knife : pas d’explosion, Looting",
+    "ligne": 20
+  },
+  "Q3045": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/BasicProcessing-AAAAAAAAAAAAAAAAAAAAEg==.json",
+    "extrait": "use wood for that",
+    "fait": "Première cuisson au bois",
+    "ligne": 24
+  },
+  "Q3046": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/FormingPressv01-AAAAAAAAAAAAAAAAAAAAGg==.json",
+    "extrait": "you cannot turn clay into bricks directly",
+    "fait": "Il faut un moule pour faire des briques",
+    "ligne": 20
+  },
+  "Q3050": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TheWaterDilemma-AAAAAAAAAAAAAAAAAAAASw==.json",
+    "extrait": "must see sky for the maximum output",
+    "fait": "Water Tank : ciel visible, biome humide, sortie automatique",
+    "ligne": 20
+  },
+  "Q3051": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TheWaterDilemma-AAAAAAAAAAAAAAAAAAAASw==.json",
+    "extrait": "\"Count:3\": 26",
+    "fait": "26 blocs de Water Tank",
+    "ligne": 142
+  },
+  "Q3052": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/YouAreNotPrepare-AAAAAAAAAAAAAAAAAAAL1w==.json",
+    "extrait": "\"Count:3\": 28",
+    "fait": "28 Seared Bricks dans la liste de la quête",
+    "ligne": 210
+  },
+  "Q3053": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/YouAreNotPrepare-AAAAAAAAAAAAAAAAAAAL1w==.json",
+    "extrait": "\"Count:3\": 162",
+    "fait": "162 Grout dans la liste de la quête",
+    "ligne": 138
+  },
+  "Q3054": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/YouAreNowPrepare-AAAAAAAAAAAAAAAAAAAASg==.json",
+    "extrait": "The smeltery does not double ores in GTNH",
+    "fait": "La Smeltery ne double pas les minerais",
+    "ligne": 24
+  },
+  "Q3055": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/YouAreNotPrepare-AAAAAAAAAAAAAAAAAAALqQ==.json",
+    "extrait": "How about borrowing one from the locals",
+    "fait": "Smeltery récupérable dans un village, sans récompense de quête",
+    "ligne": 24
+  },
+  "Q3056": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TimetoGetSomeSte-AAAAAAAAAAAAAAAAAAAATA==.json",
+    "extrait": "\"Count:3\": 1008",
+    "fait": "1 008 Clay dans la liste de la quête du Bricked Blast Furnace",
+    "ligne": 131
+  },
+  "Q3057": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/GrindingWithWind-AAAAAAAAAAAAAAAAAAAHKA==.json",
+    "extrait": "It uses Macerator recipes",
+    "fait": "Le Windmill broie avec les recettes du Macerator",
+    "ligne": 24
+  },
+  "Q3058": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/WelcometoTier05S-AAAAAAAAAAAAAAAAAAAALA==.json",
+    "extrait": "adding water to a dry hot boiler will cause it to explode",
+    "fait": "Eau par le bas, vapeur par les côtés, jamais à sec",
+    "ligne": 20
+  },
+  "Q3059": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/Gypsum-AAAAAAAAAAAAAAAAAAADZA==.json",
+    "extrait": "you need concrete and gypsum",
+    "fait": "Gypsum pour le Bricked Blast Furnace",
+    "ligne": 20
+  },
+  "Q3060": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/LapisLazuriteSod-AAAAAAAAAAAAAAAAAAADYw==.json",
+    "extrait": "find a lapis vein containing calcite",
+    "fait": "Calcite pour le Bricked Blast Furnace",
+    "ligne": 20
+  },
+  "Q3061": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/OooShinyNotPlati-AAAAAAAAAAAAAAAAAAAB7w==.json",
+    "extrait": "you need two diamonds",
+    "fait": "Deux diamants pour le premier Macerator",
+    "ligne": 20
+  },
+  "Q3062": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/WetDirtArmor-AAAAAAAAAAAAAAAAAAACqw==.json",
+    "extrait": "is better than nothing",
+    "fait": "Armure de boue",
+    "ligne": 20
+  },
+  "Q3063": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/WoodenArmor-AAAAAAAAAAAAAAAAAAACrA==.json",
+    "extrait": "very poor armor out of wood",
+    "fait": "Armure de bois",
+    "ligne": 20
+  },
+  "Q3064": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/IronShields-AAAAAAAAAAAAAAAAAAACkA==.json",
+    "extrait": "make a nice iron shield",
+    "fait": "Bouclier en fer",
+    "ligne": 20
+  },
+  "Q3065": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/FeedingYourself-AAAAAAAAAAAAAAAAAAAACg==/Doh-AAAAAAAAAAAAAAAAAAACfQ==.json",
+    "extrait": "drop a stack of flour into a cauldron",
+    "fait": "Pâte : farine dans un Cauldron plein",
+    "ligne": 20
+  },
+  "Q3066": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/WelcometoTier05S-AAAAAAAAAAAAAAAAAAAALA==.json",
+    "extrait": "It will destroy wooden pipes",
+    "fait": "La vapeur détruit les tuyaux de bois",
+    "ligne": 20
+  },
+  "C3062": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "NHItemList.UnfiredClayBrick.get(8),",
+    "fait": "8 Clay autour du moule : 8 Unfired Clay Brick",
+    "ligne": 1061
+  },
+  "Q3067": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/WelcometoTier05S-AAAAAAAAAAAAAAAAAAAALA==.json",
+    "extrait": "1L of water per 160L of steam",
+    "fait": "Consommation d’eau des boilers",
+    "ligne": 20
+  },
+  "Q3068": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/YouShallProceed-AAAAAAAAAAAAAAAAAAAAKA==.json",
+    "extrait": "\"Damage:2\": 100,",
+    "fait": "La quête finale demande de fabriquer le Small Coal Boiler (gt.blockmachines, 100)",
+    "ligne": 255
+  },
+  "W3000": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
+    "titre": "Changelog du pack, de 2.8.4 à 2.9.0",
+    "consulte": "2026-12-23",
+    "fait": "Coke Oven GregTech, blocs de Coke Oven en 2×2, lavage au Cauldron, Vending Machine, veines inscrites en minant et partagées en équipe"
+  }
+}
