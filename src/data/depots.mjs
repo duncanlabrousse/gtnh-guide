@@ -19,6 +19,12 @@ export const depots = {
     dossier: '2.9.3/GT5-Unofficial',
     url: `${GH}/GT5-Unofficial/blob/5.09.54.279`,
   },
+  coremod: {
+    nom: 'NewHorizonsCoreMod',
+    tag: '2.9.108',
+    dossier: '2.9.3/NewHorizonsCoreMod',
+    url: `${GH}/NewHorizonsCoreMod/blob/2.9.108`,
+  },
   pack: {
     nom: 'Modpack',
     tag: '2.9.3',

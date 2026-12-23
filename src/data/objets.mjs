@@ -51,6 +51,7 @@ export const pieces = {
   'storage-bus-fluide': { nom: 'ME Fluid Storage Bus', noeud: true, canal: true },
   'import-bus': { nom: 'ME Import Bus', noeud: true, canal: true },
   'export-bus': { nom: 'ME Export Bus', noeud: true, canal: true },
+  'export-bus-fluide': { nom: 'ME Fluid Export Bus', noeud: true, canal: true },
   'interface': { nom: 'ME Interface (plaque)', noeud: true, canal: true },
   'terminal': { nom: 'ME Terminal', noeud: true, canal: true },
   'level-emitter': { nom: 'ME Level Emitter', noeud: true, canal: true },
@@ -84,6 +85,6 @@ export const VIDE = '.';
 const faces = {
   drive: 'drive-face', machine: 'machine-face', 'controleur-multibloc': 'multibloc-face',
   'level-maintainer': 'level-maintainer-face', coffre: 'coffre-face' };
-const facesPieces = { 'storage-bus-fluide': 'storage-bus', p2p: 'p2p-face', interface: 'interface-plaque' };
+const facesPieces = { 'storage-bus-fluide': 'storage-bus', 'export-bus-fluide': 'export-bus', p2p: 'p2p-face', interface: 'interface-plaque' };
 export const textureDe = (objet) => faces[objet] ?? objet;
 export const texturePiece = (piece) => facesPieces[piece] ?? piece;

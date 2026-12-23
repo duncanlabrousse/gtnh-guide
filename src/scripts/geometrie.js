@@ -74,6 +74,7 @@ const PIECES = {
   'storage-bus-fluide': [[[3, 3, 15, 13, 13, 16], 'storage-bus', 'bus-cote'], [[2, 2, 14, 14, 14, 15], 'storage-bus', 'bus-cote'], [[5, 5, 11, 11, 11, 14], null, 'bus-cote']],
   'import-bus': [[[4, 4, 14, 12, 12, 16], 'import-bus', 'bus-cote'], [[5, 5, 11, 11, 11, 14], null, 'bus-cote']],
   'export-bus': [[[6, 6, 15, 10, 10, 16], 'export-bus', 'bus-cote'], [[5, 5, 14, 11, 11, 15], 'export-bus', 'bus-cote'], [[4, 4, 11, 12, 12, 14], 'export-bus', 'bus-cote']],
+  'export-bus-fluide': [[[6, 6, 15, 10, 10, 16], 'export-bus', 'bus-cote'], [[5, 5, 14, 11, 11, 15], 'export-bus', 'bus-cote'], [[4, 4, 11, 12, 12, 14], 'export-bus', 'bus-cote']],
   interface: [[[2, 2, 14, 14, 14, 16], 'interface-plaque', 'bus-cote'], [[5, 5, 11, 11, 11, 14], null, 'bus-cote']],
   terminal: [[[2, 2, 14, 14, 14, 16], 'terminal', 'bus-cote'], [[4, 4, 11, 12, 12, 14], null, 'bus-cote']],
   'level-emitter': [[[7, 7, 11, 9, 9, 14], null, 'emetteur-tige'], [[7, 7, 14, 9, 9, 16], 'emetteur-tete', 'emetteur-tete']],
