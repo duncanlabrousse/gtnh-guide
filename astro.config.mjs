@@ -30,6 +30,8 @@ export default defineConfig({
             'ae2/stockage',
             'ae2/autocraft-bases',
             'ae2/autocraft-gregtech',
+            'ae2/fluides',
+            'ae2/multiblocs',
             'ae2/sous-reseaux',
             'ae2/stocks-minimum',
             'ae2/relier-des-bases',

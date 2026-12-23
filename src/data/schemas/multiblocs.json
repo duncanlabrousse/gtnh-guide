@@ -1,0 +1,41 @@
+{
+  "multibloc-hatches-me": {
+    "alt": "Un multibloc générique de 3 blocs de côté. Au niveau du sol, trois hatches ME occupent le centre de trois faces, chacun touché par un câble qui rejoint le ME Controller. La quatrième face porte l'Energy Hatch, le contrôleur du multibloc et la Maintenance Hatch.",
+    "canaux": 3,
+    "symboles": {
+      "K": "controleur-multibloc:s", "i": "hatch-me-entree:o", "k": "hatch-me-craft:o", "o": "hatch-me-sortie:e",
+      "h": "hatch-me-fluide:n", "n": "hatch-energie:s", "m": "maintenance:s"
+    },
+    "vues": [
+      {
+        "titre": "Dès EV : Stocking Input Bus et sorties ME",
+        "angle": [-2.45, 0.75],
+        "etages": [
+          ["CSSSSS.", ".S#h#S.", ".Si#oS.", "..#n#..", "...e..."],
+          [".......", "..###..", "..#.#..", "..#K#..", "......."],
+          [".......", "..###..", "..###..", "..#m#..", "......."]
+        ],
+        "etiquettes": [
+          { "x": 0.5, "y": 1.6, "z": 0.5, "texte": "Ton réseau ME" },
+          { "x": 1.2, "y": 1.5, "z": 3.2, "texte": "Entrée : objets" },
+          { "x": 3.5, "y": 1.5, "z": 0.2, "texte": "Sortie : fluides" },
+          { "x": 5.8, "y": 1.5, "z": 3.2, "texte": "Sortie : objets" }
+        ]
+      },
+      {
+        "titre": "Dès LuV : Crafting Input Bus à la place",
+        "angle": [-2.45, 0.75],
+        "etages": [
+          ["CSSSSS.", ".S#h#S.", ".Sk#oS.", "..#n#..", "...e..."],
+          [".......", "..###..", "..#.#..", "..#K#..", "......."],
+          [".......", "..###..", "..###..", "..#m#..", "......."]
+        ],
+        "etiquettes": [
+          { "x": 0.5, "y": 1.6, "z": 0.5, "texte": "Ton réseau ME" },
+          { "x": 1.2, "y": 1.5, "z": 3.2, "texte": "Patterns ici" },
+          { "x": 5.8, "y": 1.5, "z": 3.2, "texte": "Sortie : objets" }
+        ]
+      }
+    ]
+  }
+}

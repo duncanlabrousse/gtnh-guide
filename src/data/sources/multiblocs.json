@@ -1,0 +1,450 @@
+{
+  "C800": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/MTEHatchOutputBusME.java",
+    "extrait": "super(aID, aName, aNameRegional, 4, null, 1);",
+    "fait": "Output Bus (ME) : hatch de tier 4",
+    "ligne": 84
+  },
+  "C801": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/MTEHatchOutputME.java",
+    "extrait": "super(aID, aName, aNameRegional, 4, null, 1);",
+    "fait": "Output Hatch (ME) : hatch de tier 4",
+    "ligne": 87
+  },
+  "C802": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchInputBusME.java",
+    "extrait": "super(aID, aName, aNameRegional, autoPullAvailable ? 6 : 4, 2, null);",
+    "fait": "Stocking Input Bus (ME) : tier 4 ; version Advanced : tier 6",
+    "ligne": 113
+  },
+  "C803": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchInputME.java",
+    "extrait": "super(aID, 1, aName, aNameRegional, autoPullAvailable ? 9 : 8, null);",
+    "fait": "Stocking Input Hatch (ME) : tier 8 ; version Advanced : tier 9",
+    "ligne": 122
+  },
+  "C804": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchCraftingInputME.java",
+    "extrait": "super(aID, aName, aNameRegional, supportFluids ? 10 : 6, MAX_INV_COUNT, null);",
+    "fait": "Crafting Input Bus (ME) : tier 6 ; Crafting Input Buffer (ME) : tier 10",
+    "ligne": 509
+  },
+  "C805": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchCraftingInputSlave.java",
+    "extrait": "super(aID, aName, aNameRegional, 11, 0, null);",
+    "fait": "Crafting Input Proxy : tier 11",
+    "ligne": 81
+  },
+  "C806": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "\"EV\", // 4",
+    "fait": "Le tier 4 est EV",
+    "ligne": 138
+  },
+  "C807": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "\"LuV\", // 6",
+    "fait": "Le tier 6 est LuV",
+    "ligne": 140
+  },
+  "C808": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "\"UV\", // 8",
+    "fait": "Le tier 8 est UV",
+    "ligne": 142
+  },
+  "C809": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "\"UHV\", // 9",
+    "fait": "Le tier 9 est UHV",
+    "ligne": 143
+  },
+  "C810": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "\"UEV\", // 10",
+    "fait": "Le tier 10 est UEV",
+    "ligne": 144
+  },
+  "C811": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "\"UIV\", // 11",
+    "fait": "Le tier 11 est UIV",
+    "ligne": 145
+  },
+  "C812": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Can cache 1600 items by default",
+    "fait": "Output Bus (ME) : cache de 1 600 objets par défaut",
+    "ligne": 309
+  },
+  "C813": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Can cache up to 128,000 L of fluids by default",
+    "fait": "Output Hatch (ME) : cache de 128 000 L par défaut",
+    "ligne": 290
+  },
+  "C814": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Partition the inserted Storage Cell to filter accepted outputs\\nRight click with screwdriver to toggle Cache Mode\\nShift right click with screwdriver to toggle Check Mode",
+    "fait": "Hatches de sortie ME : filtre par cellule partitionnée, Cache Mode et Check Mode au tournevis",
+    "ligne": 309
+  },
+  "C815": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/base/MTEHatchOutputMEBase.java",
+    "extrait": "cache.updateAll((stack, amount) -> {",
+    "fait": "À chaque vidage, toutes les piles du cache sont proposées au réseau",
+    "ligne": 575
+  },
+  "C816": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/util/AECacheCounter.java",
+    "extrait": "long remaining = filter.apply(key, old);",
+    "fait": "Chaque pile est traitée à part : ce qui est refusé reste en cache, le reste part",
+    "ligne": 55
+  },
+  "C817": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/base/MTEHatchOutputMEBase.java",
+    "extrait": "public static final int MIN_REFRESH_TIME = 40;",
+    "fait": "Le cache est vidé au plus vite toutes les 40 ticks",
+    "ligne": 211
+  },
+  "C818": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/base/MTEHatchOutputMEBase.java",
+    "extrait": "return getCachedAmount() < getCacheCapacity();",
+    "fait": "Le hatch n’accepte une sortie que si son cache n’a pas atteint sa capacité",
+    "ligne": 471
+  },
+  "C819": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/base/MTEHatchOutputMEBase.java",
+    "extrait": "cacheCapacity = cellInv.getRemainingItemCount() + cellInv.getStoredItemCount();",
+    "fait": "Avec une cellule dans le hatch, la capacité du cache devient celle de la cellule",
+    "ligne": 444
+  },
+  "C820": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/base/MTEHatchOutputMEBase.java",
+    "extrait": "IMEInventory<T> sg = (cacheMode && cell != null) ? cell : env.getNetworkInvtory();",
+    "fait": "Cache Mode : le hatch range dans sa cellule au lieu du réseau",
+    "ligne": 573
+  },
+  "C821": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/base/MTEHatchOutputMEBase.java",
+    "extrait": "if (cellRead != null) return Collections.singletonList(cellRead);",
+    "fait": "En Cache Mode, le réseau lit le contenu de la cellule du hatch",
+    "ligne": 172
+  },
+  "C822": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.hatch.outputme.checkMode.desc=NOTE: Check Mode caps parallelism based on available space during recipe checks",
+    "fait": "Check Mode : le nombre de recettes en parallèle est limité à la place disponible",
+    "ligne": 4973
+  },
+  "C823": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchInputBusME.java",
+    "extrait": "getProxy().setValidSides(EnumSet.of(getBaseMetaTileEntity().getFrontFacing()));",
+    "fait": "Par défaut, seule la face avant du hatch se relie au réseau ME",
+    "ligne": 225
+  },
+  "C824": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.hatch.additionalConnection.true=ME channels connect to any side",
+    "fait": "Après un clic droit à la pince coupante, toutes les faces se relient",
+    "ligne": 4962
+  },
+  "C825": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.hatch.additionalConnection.false=ME channels connect to front side only",
+    "fait": "Réglage d’origine : la face avant seulement",
+    "ligne": 4963
+  },
+  "C826": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/base/MTEHatchOutputMEBase.java",
+    "extrait": "proxy.setColor(AEColor.Transparent);",
+    "fait": "Un hatch non peint n’a pas de couleur AE2",
+    "ligne": 744
+  },
+  "C827": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/base/MTEHatchOutputMEBase.java",
+    "extrait": "proxy.setColor(AEColor.values()[Dyes.transformDyeIndex(color)]);",
+    "fait": "Un hatch peint prend la couleur AE2 correspondante",
+    "ligne": 746
+  },
+  "C828": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/outputme/base/MTEHatchOutputMEBase.java",
+    "extrait": "proxy.setFlags(GridFlags.REQUIRE_CHANNEL);",
+    "fait": "Hatches de sortie ME : un canal",
+    "ligne": 152
+  },
+  "C829": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchInputBusME.java",
+    "extrait": "gridProxy.setFlags(GridFlags.REQUIRE_CHANNEL);",
+    "fait": "Stocking Input Bus (ME) : un canal",
+    "ligne": 266
+  },
+  "C830": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockmachines.input_bus_me.desc=Machine Type: §eSIB§r\\nNext-gen item input for Multiblocks\\nHatch Tier: %s\\nRetrieves directly from ME\\nKeeps 16 item types in stock",
+    "fait": "Stocking Input Bus (ME) : 16 types d’objets, pris directement dans le réseau",
+    "ligne": 299
+  },
+  "C831": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "16 items in the ME system, updated every 5 seconds.",
+    "fait": "Version Advanced : prend seule les 16 premiers objets du réseau, toutes les 5 secondes",
+    "ligne": 300
+  },
+  "C832": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Use the GUI to limit the minimum stack size for Auto-Pulling",
+    "fait": "Version Advanced : taille de pile minimale réglable",
+    "ligne": 300
+  },
+  "C833": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockmachines.input_hatch_me.desc=Machine Type: §eSIH§r\\nNext-gen fluid input for Multiblocks\\nHatch Tier: %s\\nRetrieves directly from ME\\nKeeps 16 fluid types in stock",
+    "fait": "Stocking Input Hatch (ME) : 16 types de fluides",
+    "ligne": 284
+  },
+  "C834": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.machines.stocking_bus.manual_slot.tooltip.2=Used for direct item insertion; not part of the ME stocked slots.",
+    "fait": "Le Stocking Input Bus garde une case manuelle, hors réseau",
+    "ligne": 3220
+  },
+  "C835": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.structure_error.stocking_input_bus_not_allowed=Stocking Input Buses are not allowed",
+    "fait": "Certains multiblocs refusent les Stocking Input Bus",
+    "ligne": 3671
+  },
+  "C836": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "This can be caused by attaching multiple storage fluid buses to the same tank.",
+    "fait": "Stocking Input Hatch : erreur si plusieurs Fluid Storage Bus visent le même tank",
+    "ligne": 3532
+  },
+  "C837": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchCraftingInputME.java",
+    "extrait": "public static final int MAX_PATTERN_COUNT = 4 * 9;",
+    "fait": "Crafting Input Bus et Buffer : 36 patterns",
+    "ligne": 479
+  },
+  "C838": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchCraftingInputME.java",
+    "extrait": "private static final int SLOT_MANUAL_SIZE = 9;",
+    "fait": "Crafting Input Bus et Buffer : 9 cases manuelles",
+    "ligne": 480
+  },
+  "C839": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchCraftingInputME.java",
+    "extrait": "|| (supportFluids && stackInSlot instanceof IAEFluidStack)) {",
+    "fait": "Un fluide dans le pattern n’est accepté que par la version qui gère les fluides",
+    "ligne": 1305
+  },
+  "C840": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchCraftingInputME.java",
+    "extrait": "scheduledReason = ScheduledReason.UNSUPPORTED_STACK;",
+    "fait": "Sinon, le pattern est refusé",
+    "ligne": 1309
+  },
+  "C841": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchCraftingInputME.java",
+    "extrait": "if (!getBaseMetaTileEntity().isAllowedToWork()) return false;",
+    "fait": "Un Crafting Input mis à l’arrêt ne reçoit plus aucun pattern",
+    "ligne": 1299
+  },
+  "C842": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Left click on the Crafting Input Buffer/Bus, then right click on this block to link them",
+    "fait": "Crafting Input Proxy : liaison au Data Stick",
+    "ligne": 298
+  },
+  "C843": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Order of the shared patterns can be switched with a screwdriver",
+    "fait": "Crafting Input Proxy : ordre des patterns au tournevis",
+    "ligne": 298
+  },
+  "C844": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.tooltip.hatch.crafting_input_me.export=Return all internally stored items back to AE",
+    "fait": "Un bouton renvoie au réseau tout ce que le Crafting Input contient",
+    "ligne": 4188
+  },
+  "C845": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Configuration data can be copy/pasted using a data stick.",
+    "fait": "La configuration d’un Stocking Input se copie au Data Stick",
+    "ligne": 299
+  },
+  "C847": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "processingLogic.setInputFluids(slot.getFluidInputs());",
+    "fait": "Pour un pattern de Crafting Input, le multibloc ne regarde que les fluides rangés avec ce pattern",
+    "ligne": 1222
+  },
+  "C848": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "processingLogic.setInputItems(ArrayUtils.addAll(sharedItems, slot.getItemInputs()));",
+    "fait": "Les objets partagés du hatch (circuit, cases manuelles) s’ajoutent aux ingrédients de chaque pattern",
+    "ligne": 1221
+  },
+  "C849": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "if (!supportsCraftingMEBuffer()) return false;",
+    "fait": "Un multibloc peut refuser les Crafting Input",
+    "ligne": 2440
+  },
+  "Q800": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AppliedGreg-AAAAAAAAAAAAAAAAAAALPQ==.json",
+    "extrait": "replace both with the new bus and connect a ME cable directly to it",
+    "fait": "Le bus ME remplace le bus GregTech et son bus AE2 ; le câble s’y branche directement",
+    "ligne": 20
+  },
+  "Q801": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AppliedGreg-AAAAAAAAAAAAAAAAAAALPQ==.json",
+    "extrait": "you can upgrade them either by crafting them with storage components or putting a cell inside",
+    "fait": "Agrandir le cache : craft avec des composants de stockage, ou cellule dans le hatch",
+    "ligne": 20
+  },
+  "Q802": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AppliedGreg-AAAAAAAAAAAAAAAAAAALPQ==.json",
+    "extrait": "If voiding is turned off, the multiblock will not void when the ME Outputs are full.",
+    "fait": "Sans voiding, le multibloc ne détruit rien quand les sorties ME sont pleines",
+    "ligne": 20
+  },
+  "Q803": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AppliedGreg-AAAAAAAAAAAAAAAAAAALPQ==.json",
+    "extrait": "the configured item must be in the first slot",
+    "fait": "Sur certains multiblocs, l’objet configuré doit être dans la première case",
+    "ligne": 20
+  },
+  "Q804": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AppliedGreg-AAAAAAAAAAAAAAAAAAALPQ==.json",
+    "extrait": "If it cannot eject the topmost item, it will be stuck and cannot eject any other items.",
+    "fait": "Texte de quête contredit par le code 5.09.54.279 : un objet refusé ne bloque plus les autres",
+    "ligne": 20
+  },
+  "Q805": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Cribs-4pCol8RvR3G0pS2zVqpY1Q==.json",
+    "extrait": "\"questIDLow:4\": 1493",
+    "fait": "La quête du Crafting Input Bus a pour prérequis la quête n° 1493",
+    "ligne": 5
+  },
+  "Q806": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/Tier6LuV-AAAAAAAAAAAAAAAAAAAF1Q==.json",
+    "extrait": "\"questIDLow:4\": 1493,",
+    "fait": "La quête n° 1493 est « Tier 6 (LuV) »",
+    "ligne": 76
+  },
+  "Q807": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AdvStockingBus-qvZq59qRQ2C5Uzm7J7B4UA==.json",
+    "extrait": "\"questIDLow:4\": 1493",
+    "fait": "La quête de l’Advanced Stocking Input Bus a le même prérequis LuV",
+    "ligne": 5
+  },
+  "Q808": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StockingFluids-soyN9ODlQmmjrKEyKBNENA==.json",
+    "extrait": "\"questIDLow:4\": 2613",
+    "fait": "La quête des Stocking Input Hatch a pour prérequis la quête n° 2613",
+    "ligne": 5
+  },
+  "Q809": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/Tier8UV-AAAAAAAAAAAAAAAAAAAKNQ==.json",
+    "extrait": "\"questIDLow:4\": 2613,",
+    "fait": "La quête n° 2613 est « Tier 8 (UV) »",
+    "ligne": 74
+  },
+  "Q810": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Cribs-4pCol8RvR3G0pS2zVqpY1Q==.json",
+    "extrait": "You can even place non-consumable items like lenses and molds inside",
+    "fait": "Crafting Input Bus : les objets non consommés se posent dedans",
+    "ligne": 24
+  },
+  "Q811": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Cribs-4pCol8RvR3G0pS2zVqpY1Q==.json",
+    "extrait": "allowing many multiblocks to share the same patterns. §lUIV-Tier§r",
+    "fait": "Crafting Input Proxy : partage sans fil des patterns, en UIV",
+    "ligne": 24
+  },
+  "Q812": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Cribs-4pCol8RvR3G0pS2zVqpY1Q==.json",
+    "extrait": "so you may have to change your patterns",
+    "fait": "Passer au Crafting Input Bus peut obliger à refaire ses patterns",
+    "ligne": 24
+  },
+  "Q813": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StockingFluids-soyN9ODlQmmjrKEyKBNENA==.json",
+    "extrait": "Works like stocking input bus but for fluids.",
+    "fait": "Stocking Input Hatch : le même principe, pour les fluides",
+    "ligne": 28
+  },
+  "Q814": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AppliedGreg-AAAAAAAAAAAAAAAAAAALPQ==.json",
+    "extrait": "A digital singularity cell will make the cache near infinite.",
+    "fait": "Une Digital Singularity dans le hatch rend le cache presque infini",
+    "ligne": 20
+  }
+}

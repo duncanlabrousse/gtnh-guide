@@ -1,0 +1,129 @@
+---
+title: Multiblocs
+description: Brancher un multibloc GregTech sur AE2 en 2.9 avec les bus et hatches ME, du Stocking Input Bus au Crafting Input Buffer.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : relier un multibloc au réseau par un seul bloc. Le hatch ME remplace le bus GregTech et le bus AE2 posé dessus, avec bien moins de lag.<Ref id="Q800 Q08" />
+- **Tier conseillé** : EV pour les sorties ME et le Stocking Input Bus, LuV pour le Crafting Input Bus.<Ref id="C800 C802 C804 C806 C807" />
+- **Prérequis** : un multibloc qui tourne déjà avec des bus classiques, et l'[autocraft sur machines GregTech](/ae2/autocraft-gregtech/).
+- **À retenir** : le câble ME doit toucher la **face avant** du hatch. Chaque hatch ME prend 1 canal.<Ref id="C823 C828 C829 C34" />
+
+## Les hatches ME, tier par tier
+
+| Bloc | Rôle | Tier du hatch | Source |
+|---|---|---|---|
+| Output Bus (ME) | Sortie des objets | EV | <Ref id="C800 C806" /> |
+| Output Hatch (ME) | Sortie des fluides | EV | <Ref id="C801 C806" /> |
+| Stocking Input Bus (ME) | Entrée : 16 objets choisis | EV | <Ref id="C802 C806 C830" /> |
+| Advanced Stocking Input Bus (ME) | La même, avec remplissage automatique | LuV | <Ref id="C802 C807 Q807 Q806" /> |
+| Crafting Input Bus (ME) | Patterns dans le hatch, objets seulement | LuV | <Ref id="C804 C807 Q805 Q806" /> |
+| Stocking Input Hatch (ME) | Entrée : 16 fluides choisis | UV | <Ref id="C803 C808 Q808 Q809" /> |
+| Advanced Stocking Input Hatch (ME) | La même, avec remplissage automatique | UHV | <Ref id="C803 C809" /> |
+| Crafting Input Buffer (ME) | Patterns avec fluides | UEV | <Ref id="C804 C810 Q26" /> |
+| Crafting Input Proxy | Copie d'un Crafting Input | UIV | <Ref id="C805 C811 Q811" /> |
+
+Le tier est celui du hatch dans le code. Le livre de quêtes concorde pour les blocs qu'il situe. Recettes : à vérifier dans NEI.
+
+## Brancher : la face, puis la couleur
+
+**La face.** Par défaut, seule la face avant du hatch se relie au réseau.<Ref id="C823 C825" />
+C'est la face décorée, tournée vers l'extérieur du multibloc. Un câble qui longe le casing voisin ne suffit pas.
+Un clic droit à la pince coupante ouvre toutes les faces.<Ref id="C824" />
+Deux hatches ME voisins se relient alors entre eux et se passent des canaux, comme tout appareil plein bloc.<Ref id="C56" />
+
+**La couleur.** Un hatch non peint n'a pas de couleur : il accepte tous les câbles.<Ref id="C826 C57" />
+Un hatch peint prend la couleur AE2 correspondante.<Ref id="C827" /> Il refuse alors un câble d'une autre couleur.<Ref id="C36" />
+
+<Schema id="multibloc-hatches-me" legende="Multibloc générique : ce cube de casings ne correspond à aucune machine réelle. Remplace-le par la structure du tien, et place les hatches là où elle les autorise. Chaque hatch ME regarde vers l'extérieur et un câble touche sa face avant." />
+
+1. **Fais tourner le multibloc avec des bus classiques.** Tu sauras que la structure est bonne.
+2. **Remplace un bus par son équivalent ME**, face avant vers l'extérieur.
+3. **Amène un ME Smart Cable contre cette face.** Trois hatches, trois canaux : une branche de 8 suffit pour deux multiblocs.
+4. **Configure le hatch**, puis referme. Sur le Stocking Input Bus, pose les objets fantômes dans les 16 cases.
+5. **Contrôle la structure** dans la fenêtre du contrôleur, puis le canal sur le câble.
+
+## Sortie : Output Bus (ME) et Output Hatch (ME)
+
+Le hatch reçoit les produits dans un cache, puis les verse dans le réseau.
+
+| Réglage | Valeur | Source |
+|---|---|---|
+| Cache de l'Output Bus (ME) | 1 600 objets | <Ref id="C812" /> |
+| Cache de l'Output Hatch (ME) | 128 000 L | <Ref id="C813" /> |
+| Intervalle de vidage le plus court | 40 ticks, soit 2 secondes | <Ref id="C817" /> |
+
+- **Ordre de sortie.** À chaque vidage, le hatch propose au réseau toutes les piles de son cache. Ce que le réseau refuse reste en cache. Le reste part.<Ref id="C815 C816" />
+- **Cache plein.** Le hatch n'accepte plus rien : le multibloc s'arrête. Si le voiding est activé, il détruit le surplus.<Ref id="C818 Q802" />
+- **Agrandir.** Glisse une cellule dans le hatch : le cache prend sa capacité.<Ref id="C819 Q801" /> Avec une Digital Singularity, il devient presque infini.<Ref id="Q814" />
+- **Filtrer.** Partitionne cette cellule : le hatch n'accepte que les produits listés.<Ref id="C814" />
+- **Cache Mode**, au tournevis : le hatch range dans sa cellule au lieu du réseau, qui en lit le contenu.<Ref id="C814 C820 C821" />
+- **Check Mode**, Maj + tournevis : le multibloc limite ses recettes en parallèle à la place libre.<Ref id="C822" />
+
+:::caution[Le livre de quêtes est en retard sur ce point]
+Il annonce qu'un objet refusé en tête de cache bloque tous les suivants.<Ref id="Q804" />
+Le code du tag 5.09.54.279 traite chaque pile à part : les autres partent.<Ref id="C815 C816" />
+Le vrai risque reste le cache qui se remplit d'un produit que le réseau ne peut plus ranger.
+:::
+
+## Entrée : Stocking Input Bus et Hatch (ME)
+
+Le Stocking Input Bus (ME) ne stocke rien d'avance. Tu désignes 16 objets, et le multibloc les prend directement dans le réseau.<Ref id="C830" />
+Il garde une case manuelle, hors réseau, pour un objet à poser à la main.<Ref id="C834" /> Sa configuration se copie au Data Stick.<Ref id="C845" />
+
+La version Advanced sait se remplir seule : elle prend les 16 premiers objets du réseau et rafraîchit la liste toutes les 5 secondes.<Ref id="C831" />
+Tu règles une taille de pile minimale.<Ref id="C832" /> Sur ton réseau principal, c'est une mauvaise idée : garde-la pour un [sous-réseau](/ae2/sous-reseaux/).<Ref id="Q10" />
+
+Le Stocking Input Hatch (ME) fait la même chose pour 16 fluides, à partir d'UV.<Ref id="C833 Q813" /> Avant, les fluides passent par un Input Hatch classique : voir [Fluides](/ae2/fluides/).
+
+## Crafting Input Bus, Buffer et Proxy
+
+Le Crafting Input Bus (ME) reçoit tes patterns à la place d'une ME Interface : 36 patterns, 9 cases manuelles.<Ref id="C837 C838" />
+Les cases manuelles servent aux objets non consommés, comme les lentilles et les moules.<Ref id="Q810" />
+
+- **Chaque pattern est isolé.** Le multibloc ne voit que ses ingrédients, plus les objets partagés du hatch. Il ignore les autres bus et les autres patterns.<Ref id="C46 C848" /> Tes anciens patterns sont peut-être à refaire.<Ref id="Q812" />
+- **Pas de fluide dans le Bus.** Un pattern qui en contient est refusé.<Ref id="C839 C840" /> Le multibloc ne regarde pas non plus tes Input Hatches pour ce pattern.<Ref id="C847" />
+- **Le Buffer accepte les fluides**, en UEV.<Ref id="C804 C810 Q26" />
+- **Le Proxy** partage les patterns d'un Bus ou d'un Buffer avec un autre multibloc. Clic gauche au Data Stick sur le Crafting Input, clic droit sur le Proxy.<Ref id="C842 Q811" /> Un tournevis change l'ordre de lecture des patterns.<Ref id="C843" />
+
+Un bouton renvoie au réseau tout ce que le hatch contient encore.<Ref id="C844" />
+
+## Recommandé
+
+<Recommande>
+- **Des hatches ME dès EV sur les multiblocs qui tournent sans arrêt.** Le livre de quêtes le demande au plus tôt sur un serveur.<Ref id="Q08" />
+- **Une cellule partitionnée dans chaque Output Bus (ME).** Le cache grandit et les produits inattendus sont refusés à la source.<Ref id="C814 C819" />
+- **Un plafond sur ce que le multibloc produit**, sur [Stocks minimum](/ae2/stocks-minimum/). Un cache ne se vide que si le réseau a de la place. <Conseil />
+- **Des hatches non peints**, sauf besoin précis. Ils acceptent tous les câbles.<Ref id="C826 C57" />
+- **Le Crafting Input Bus sur les multiblocs à recettes variées**, dès LuV. Plus besoin de mode bloquant ni de circuits à trier. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Un câble contre un casing ou contre le côté du hatch.** Sans la pince coupante, seule la face avant se relie.<Ref id="C823" />
+- **Ouvrir toutes les faces de deux hatches voisins.** Ils se relient et mélangent leurs canaux.<Ref id="C824 C56" />
+- **Un Advanced Stocking Input Bus (ME) en remplissage automatique sur le réseau principal.** Il se sert parmi tout ton stockage.<Ref id="Q10 C831" />
+- **Plusieurs Storage Bus sur un même inventaire lu par un Stocking Input.** L'extraction peut échouer, pour les objets comme pour les fluides.<Ref id="C45 C836" />
+- **Un pattern à fluide dans un Crafting Input Bus (ME).** Il est refusé jusqu'au Buffer.<Ref id="C839" />
+</AEviter>
+
+## Pièges fréquents
+
+- **Le hatch reste sans canal.** Regarde la face touchée par le câble, puis la couleur du hatch et celle du câble.<Ref id="C823 C827 C36" />
+- **Le multibloc s'arrête, sortie pleine.** Le cache est saturé. Cherche le produit que le réseau refuse, puis agrandis le cache.<Ref id="C818 C819" />
+- **« Stocking Input Buses are not allowed ».** Certains multiblocs les refusent. Certains refusent aussi les Crafting Input.<Ref id="C835 C849" />
+- **Le multibloc ignore l'objet configuré.** Sur quelques machines, il doit être dans la première case du Stocking Input Bus.<Ref id="Q803" />
+- **Les commandes n'arrivent plus au Crafting Input.** Un hatch mis à l'arrêt ne reçoit aucun pattern. Rallume-le.<Ref id="C841" />
+
+## Sources
+
+<Sources />

@@ -1,0 +1,345 @@
+{
+  "C700": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/ae2fcConvertor.java",
+    "extrait": "ae2fcMon = \"ae2fc:part_fluid_storage_monitor\", ae2fcTerm = \"ae2fc:part_fluid_terminal\",",
+    "fait": "AE2 connaît les anciens terminal et moniteur de fluides d’AE2FC, pour les convertir",
+    "ligne": 18
+  },
+  "C701": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/ae2fcConvertor.java",
+    "extrait": "AEApi.instance().definitions().parts().terminal().maybeStack(1).get(),",
+    "fait": "L’ancien Fluid Terminal d’AE2FC est remplacé par le ME Terminal d’AE2",
+    "ligne": 100
+  },
+  "C702": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/ae2fcConvertor.java",
+    "extrait": "AEApi.instance().definitions().parts().patternTerminal().maybeStack(1).get(),",
+    "fait": "L’ancien Fluid Pattern Terminal est remplacé par le ME Pattern Terminal d’AE2",
+    "ligne": 85
+  },
+  "C703": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/ae2fcConvertor.java",
+    "extrait": "AEApi.instance().definitions().parts().levelEmitter().maybeStack(1).get(),",
+    "fait": "L’ancien Fluid Level Emitter est remplacé par le ME Level Emitter d’AE2",
+    "ligne": 75
+  },
+  "C704": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/container/implementations/ContainerMEMonitorable.java",
+    "extrait": "IMEMonitor<?> monitor = monitorable.getMEMonitor(type);",
+    "fait": "Le terminal d’AE2 suit chaque type de contenu enregistré, fluides compris",
+    "ligne": 164
+  },
+  "C705": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/PatternEncodingHelper.java",
+    "extrait": "output = AEApi.instance().definitions().items().encodedUltimatePattern().maybeStack(1).orNull();",
+    "fait": "En mode processing, le terminal d’AE2 encode un Processing Pattern",
+    "ligne": 157
+  },
+  "C706": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/PatternEncodingHelper.java",
+    "extrait": "tagIn.appendTag(i != null ? i.toNBTGeneric() : new NBTTagCompound());",
+    "fait": "Chaque ingrédient du pattern est enregistré avec son type : objet ou fluide",
+    "ligne": 170
+  },
+  "C707": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/item/AEFluidStackType.java",
+    "extrait": "public @Nullable IAEFluidStack getStackFromContainerItem(@NotNull ItemStack container) {",
+    "fait": "AE2 sait lire le fluide contenu dans un récipient",
+    "ligne": 86
+  },
+  "C708": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "isFluidInterface = isAE2FCLoaded && (ih instanceof IDualHost);",
+    "fait": "Seule une interface « Dual » d’AE2FC est traitée comme interface à fluides",
+    "ligne": 210
+  },
+  "C709": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "stacksToPush.add(stackConvertPacket(aes));",
+    "fait": "Une ME Interface ordinaire reçoit le fluide du pattern sous forme de Fluid Packet",
+    "ligne": 1247
+  },
+  "C710": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "you are using an §6Interface§c instead of a §6Dual Interface",
+    "fait": "Infobulle du Fluid Packet : il apparaît quand l’interface n’est pas une Dual Interface",
+    "ligne": 128
+  },
+  "C711": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "The Fluid Decoder can decode Fluid packets/drops. It has to be connected to a ME System and a place to store the liquid in",
+    "fait": "Le ME Fluid Packet Decoder retransforme un Fluid Packet en fluide",
+    "ligne": 81
+  },
+  "C712": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/util/DualityFluidInterface.java",
+    "extrait": "public static final int NUMBER_OF_TANKS = 6;",
+    "fait": "ME Dual Interface : 6 cuves internes",
+    "ligne": 69
+  },
+  "C713": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/util/DualityFluidInterface.java",
+    "extrait": "public static final long TANK_CAPACITY = 16000;",
+    "fait": "ME Dual Interface : 16 000 mB par cuve",
+    "ligne": 70
+  },
+  "C714": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/util/DualityFluidInterface.java",
+    "extrait": "remove = fluidGrid.injectItems(AEFluidStack.create(resource), Actionable.MODULATE, this.mySource);",
+    "fait": "Un fluide poussé dans une Dual Interface est injecté directement dans le réseau",
+    "ligne": 527
+  },
+  "C715": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "&& !(isFluidInterface && ad instanceof AdaptorFluidHandler afh && afh.containsFluid());",
+    "fait": "Mode bloquant d’une Dual Interface : une machine GregTech qui contient encore un fluide n’est pas vide",
+    "ligne": 1046
+  },
+  "C716": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileFluidInterface.java",
+    "extrait": "public class TileFluidInterface extends TileInterface implements IDualHost, ICustomButtonProvider {",
+    "fait": "La ME Dual Interface est une ME Interface d’AE2 à laquelle AE2FC ajoute les fluides",
+    "ligne": 61
+  },
+  "C717": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/parts/PartFluidStorageBus.java",
+    "extrait": "public class PartFluidStorageBus extends PartStorageBus {",
+    "fait": "Le ME Fluid Storage Bus est le Storage Bus d’AE2, réglé sur les fluides",
+    "ligne": 17
+  },
+  "C718": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartStorageBus.java",
+    "extrait": "return ITEM_STACK_TYPE;",
+    "fait": "Le ME Storage Bus d’AE2 ne traite, lui, que les objets",
+    "ligne": 875
+  },
+  "C719": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/parts/PartFluidExportBus.java",
+    "extrait": "double amount = 1000D;",
+    "fait": "ME Fluid Export Bus : 1 000 mB par opération sans carte",
+    "ligne": 44
+  },
+  "C720": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/FluidCraft.java",
+    "extrait": "AEApi.instance().registries().cell().addCellHandler(new FluidCellHandler());",
+    "fait": "Les cellules de fluides d’AE2FC sont déclarées au registre de cellules d’AE2",
+    "ligne": 65
+  },
+  "C721": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/item/AEFluidStackType.java",
+    "extrait": "return 8 * 256;",
+    "fait": "Fluides : 2 048 mB par octet",
+    "ligne": 219
+  },
+  "C722": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "long maxAmount = (this.totalBytes - (long) this.perType * effectiveTypes)",
+    "fait": "Capacité d’une cellule : octets, moins les octets réservés par type, fois la quantité par octet",
+    "ligne": 451
+  },
+  "C723": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/item/ItemBasicFluidStorageCell.java",
+    "extrait": "this.totalBytes = kilobytes * 1024;",
+    "fait": "Fluid Storage Cell : 1 024 octets par « k »",
+    "ligne": 37
+  },
+  "C724": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/item/ItemBasicFluidStorageCell.java",
+    "extrait": "this.perType = 8;",
+    "fait": "Fluid Storage Cell : 8 octets réservés pour son type, quelle que soit la taille",
+    "ligne": 45
+  },
+  "C725": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/item/ItemMultiFluidStorageCell.java",
+    "extrait": "this.totalTypes = 5;",
+    "fait": "Multi-Fluid Storage Cell : 5 types de fluides",
+    "ligne": 40
+  },
+  "C726": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartLevelEmitter.java",
+    "extrait": "this.typeFilters.setOnlyEnabled(AEFluidStackType.FLUID_STACK_TYPE);",
+    "fait": "Le ME Level Emitter d’AE2 peut ne surveiller que les fluides",
+    "ligne": 884
+  },
+  "C727": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "Automatically keeps items and fluids in stock by requesting new crafts when needed.",
+    "fait": "ME Level Maintainer : objets et fluides",
+    "ligne": 87
+  },
+  "C728": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "public boolean mAllowInputFromOutputSide = true, mFluidTransfer = false, mItemTransfer = false, mStuttering = false,",
+    "fait": "Machine GregTech simple : entrée par la face de sortie permise par défaut, sorties automatiques coupées par défaut",
+    "ligne": 131
+  },
+  "C729": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "mAllowInputFromOutputSide = !mAllowInputFromOutputSide;",
+    "fait": "Un clic droit au tournevis sur la face avant bascule l’entrée par la face de sortie",
+    "ligne": 959
+  },
+  "C730": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "for (VerifiedAcceptors va : verifiedSides) {",
+    "fait": "L’interface propose les ingrédients à chacun de ses blocs voisins, l’un après l’autre",
+    "ligne": 1316
+  },
+  "C731": {
+    "depot": "pack",
+    "fichier": "config/ae2fc.cfg",
+    "extrait": "B:\"Disable all recipes\"=true",
+    "fait": "Le pack coupe les recettes d’origine d’AE2FC : elles viennent d’ailleurs",
+    "ligne": 13
+  },
+  "C732": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/CellInventory.java",
+    "extrait": "this.maxTypes = 1;",
+    "fait": "Une cellule qui ne déclare aucun nombre de types en reçoit un seul",
+    "ligne": 90
+  },
+  "C733": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartExportBus.java",
+    "extrait": "return ITEM_STACK_TYPE;",
+    "fait": "Le ME Export Bus d’AE2 ne traite que les objets",
+    "ligne": 126
+  },
+  "Q700": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/1kFluidStorageCe-AAAAAAAAAAAAAAAAAAAJsg==.json",
+    "extrait": "these can only hold one type of fluid each",
+    "fait": "Fluid Storage Cell : un seul type de fluide",
+    "ligne": 20
+  },
+  "Q701": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/1kFluidStorageCe-AAAAAAAAAAAAAAAAAAAJsg==.json",
+    "extrait": "another variant that can hold five different fluids, but it requires tungstensteel",
+    "fait": "La variante à 5 fluides demande du tungstensteel",
+    "ligne": 20
+  },
+  "Q702": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier1FluidStor-AAAAAAAAAAAAAAAAAAAJrQ==.json",
+    "extrait": "used to craft Dual Interfaces, as well as some other useful tools from AE2FC, like the Level Maintainer",
+    "fait": "Premier processeur à fluides : composants 1k à 64k, Dual Interface, Level Maintainer",
+    "ligne": 20
+  },
+  "Q703": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier1FluidStor-AAAAAAAAAAAAAAAAAAAJrQ==.json",
+    "extrait": "Use the Fluid Storage Bus instead of the Fluid Storage Cells",
+    "fait": "On peut garder ses Super Tanks en les lisant avec un Fluid Storage Bus",
+    "ligne": 20
+  },
+  "Q704": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier2FluidStor-0J3hYoBeTpe_OnXMU9zRDA==.json",
+    "extrait": "256k, 1024k, 4096k and 16384k Fluid Storage Components",
+    "fait": "Second processeur à fluides : composants 256k à 16384k",
+    "ligne": 24
+  },
+  "Q705": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier2FluidStor-0J3hYoBeTpe_OnXMU9zRDA==.json",
+    "extrait": "\"questIDLow:4\": 1890",
+    "fait": "La quête du second processeur à fluides a pour prérequis la quête n° 1890",
+    "ligne": 5
+  },
+  "Q706": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/IVAssembler-AAAAAAAAAAAAAAAAAAAHYg==.json",
+    "extrait": "\"questIDLow:4\": 1890,",
+    "fait": "La quête n° 1890 est « IV Assembler », au chapitre Tier 5 (IV)",
+    "ligne": 61
+  },
+  "Q707": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ForFluidRecipes-AAAAAAAAAAAAAAAAAAAFGQ==.json",
+    "extrait": "That will allow AE2 to push the fluids and items both",
+    "fait": "Un pattern avec fluides se place dans une Dual Interface",
+    "ligne": 20
+  },
+  "Q708": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/FluidVoidCell-krGyRorETXqDuJdbU3K5tA==.json",
+    "extrait": "It deletes everything you put on there",
+    "fait": "Fluid Void Cell : détruit tout ce qu’elle reçoit",
+    "ligne": 20
+  },
+  "Q709": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/PatternTerminal-AAAAAAAAAAAAAAAAAAAFMA==.json",
+    "extrait": "Works exactly the same with items, fluids, and essentia.",
+    "fait": "Le Pattern Terminal encode aussi les fluides",
+    "ligne": 20
+  },
+  "Q710": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier2FluidStor-0J3hYoBeTpe_OnXMU9zRDA==.json",
+    "extrait": "paired with Advanced Fluid Storage Housings",
+    "fait": "Les composants 256k et plus demandent le boîtier avancé",
+    "ligne": 24
+  },
+  "G700": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/terminals.md",
+    "extrait": "View items, fluids, or both",
+    "fait": "Le terminal filtre l’affichage : objets, fluides ou les deux",
+    "ligne": 86
+  },
+  "G701": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/terminals.md",
+    "extrait": "Right-click with a fluid container (like a bucket or fluid tank) to set that fluid as an ingredient",
+    "fait": "Clic droit avec un récipient plein : le fluide devient l’ingrédient du pattern",
+    "ligne": 161
+  },
+  "G702": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/terminals.md",
+    "extrait": "Right-clicking with a bucket or other fluid container will deposit the fluid",
+    "fait": "Dépôt et retrait de fluides au terminal avec un récipient",
+    "ligne": 79
+  },
+  "G703": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/fluid_interface.md",
+    "extrait": "It can store up to nine different fluids at once",
+    "fait": "Valeur contredite par le code au tag 1.6.3 : 6 cuves",
+    "ligne": 26
+  }
+}
