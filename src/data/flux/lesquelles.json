@@ -1,0 +1,585 @@
+{
+  "flux-abeilles-oil": {
+    "titre": "L’abeille Oil",
+    "alt": "Clay croisée avec Rural donne Peat, avec Marshy donne SlimeBall. SlimeBall et Peat donnent StickyResin, Industrious et Peat donnent Coal. Coal et StickyResin donnent Oil.",
+    "noeuds": {
+      "ru": {
+        "t": "Rural",
+        "s": "12 %, plaine",
+        "g": "entree"
+      },
+      "cl": {
+        "t": "Clay",
+        "s": "tronc commun",
+        "g": "entree"
+      },
+      "ma": {
+        "t": "Marshy",
+        "s": "ruche de marais",
+        "g": "entree"
+      },
+      "pe": {
+        "t": "Peat",
+        "s": "10 %",
+        "g": "machine"
+      },
+      "sl": {
+        "t": "SlimeBall",
+        "s": "7 %, Congealed Slime",
+        "g": "machine"
+      },
+      "ind": {
+        "t": "Industrious",
+        "s": "tronc commun",
+        "g": "entree"
+      },
+      "st": {
+        "t": "StickyResin",
+        "s": "15 %, Rubber Wood",
+        "g": "machine"
+      },
+      "co": {
+        "t": "Coal",
+        "s": "9 %, bloc de Coal",
+        "g": "machine"
+      },
+      "oi": {
+        "t": "Oil",
+        "s": "4 %, sans bloc",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ru",
+        "pe"
+      ],
+      [
+        "cl",
+        "pe"
+      ],
+      [
+        "cl",
+        "sl"
+      ],
+      [
+        "ma",
+        "sl"
+      ],
+      [
+        "pe",
+        "st"
+      ],
+      [
+        "sl",
+        "st"
+      ],
+      [
+        "pe",
+        "co"
+      ],
+      [
+        "ind",
+        "co"
+      ],
+      [
+        "co",
+        "oi"
+      ],
+      [
+        "st",
+        "oi"
+      ]
+    ]
+  },
+  "flux-abeilles-titane": {
+    "titre": "L’abeille Titanium",
+    "alt": "Majestic, Clay et Diligent donnent Copper et Tin, qui donnent Iron. Iron mène à Nickel et Zinc, puis Aluminium. Aluminium et Redstone donnent Titanium.",
+    "noeuds": {
+      "maj": {
+        "t": "Majestic",
+        "s": "tronc commun",
+        "g": "entree"
+      },
+      "cl": {
+        "t": "Clay",
+        "s": "tronc commun",
+        "g": "entree"
+      },
+      "di": {
+        "t": "Diligent",
+        "s": "tronc commun",
+        "g": "entree"
+      },
+      "cu": {
+        "t": "Copper",
+        "s": "13 %",
+        "g": "machine"
+      },
+      "sn": {
+        "t": "Tin",
+        "s": "13 %",
+        "g": "machine"
+      },
+      "fe": {
+        "t": "Iron",
+        "s": "13 %",
+        "g": "machine"
+      },
+      "ni": {
+        "t": "Nickel",
+        "s": "13 %",
+        "g": "machine"
+      },
+      "zn": {
+        "t": "Zinc",
+        "s": "13 %",
+        "g": "machine"
+      },
+      "al": {
+        "t": "Aluminium",
+        "s": "9 %",
+        "g": "machine"
+      },
+      "re": {
+        "t": "Redstone",
+        "s": "10 %, Demonic",
+        "g": "entree"
+      },
+      "ti": {
+        "t": "Titanium",
+        "s": "5 %",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "maj",
+        "cu"
+      ],
+      [
+        "cl",
+        "cu"
+      ],
+      [
+        "cl",
+        "sn"
+      ],
+      [
+        "di",
+        "sn"
+      ],
+      [
+        "cu",
+        "fe"
+      ],
+      [
+        "sn",
+        "fe"
+      ],
+      [
+        "fe",
+        "ni"
+      ],
+      [
+        "cu",
+        "ni"
+      ],
+      [
+        "fe",
+        "zn"
+      ],
+      [
+        "sn",
+        "zn"
+      ],
+      [
+        "ni",
+        "al"
+      ],
+      [
+        "zn",
+        "al"
+      ],
+      [
+        "al",
+        "ti"
+      ],
+      [
+        "re",
+        "ti"
+      ]
+    ]
+  },
+  "flux-abeilles-platine": {
+    "titre": "Platinum, Iridium et Osmium",
+    "alt": "Diamond et Redstone donnent Ruby. Titanium et Ruby donnent Chrome, qui donne Platinum avec Diamond. Titanium et Aluminium donnent Manganese, puis Tungsten avec Heroic. Tungsten et Platinum donnent Iridium ou Osmium.",
+    "noeuds": {
+      "di": {
+        "t": "Diamond",
+        "s": "3 %",
+        "g": "entree"
+      },
+      "re": {
+        "t": "Redstone",
+        "s": "10 %",
+        "g": "entree"
+      },
+      "ti": {
+        "t": "Titanium",
+        "s": "5 %",
+        "g": "entree"
+      },
+      "al": {
+        "t": "Aluminium",
+        "s": "9 %",
+        "g": "entree"
+      },
+      "ru": {
+        "t": "Ruby",
+        "s": "5 %",
+        "g": "machine"
+      },
+      "mn": {
+        "t": "Manganese",
+        "s": "5 %",
+        "g": "machine"
+      },
+      "he": {
+        "t": "Heroic",
+        "s": "6 %, forêt",
+        "g": "entree"
+      },
+      "cr": {
+        "t": "Chrome",
+        "s": "5 %",
+        "g": "machine"
+      },
+      "w": {
+        "t": "Tungsten",
+        "s": "5 %",
+        "g": "machine"
+      },
+      "pt": {
+        "t": "Platinum",
+        "s": "5 %",
+        "g": "sortie"
+      },
+      "ir": {
+        "t": "Iridium",
+        "s": "5 %, bloc d’Iridium",
+        "g": "sortie"
+      },
+      "os": {
+        "t": "Osmium",
+        "s": "5 %, bloc d’Osmium",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "di",
+        "ru"
+      ],
+      [
+        "re",
+        "ru"
+      ],
+      [
+        "ti",
+        "cr"
+      ],
+      [
+        "ru",
+        "cr"
+      ],
+      [
+        "ti",
+        "mn"
+      ],
+      [
+        "al",
+        "mn"
+      ],
+      [
+        "cr",
+        "pt"
+      ],
+      [
+        "di",
+        "pt"
+      ],
+      [
+        "mn",
+        "w"
+      ],
+      [
+        "he",
+        "w"
+      ],
+      [
+        "pt",
+        "ir"
+      ],
+      [
+        "w",
+        "ir"
+      ],
+      [
+        "pt",
+        "os"
+      ],
+      [
+        "w",
+        "os"
+      ]
+    ]
+  },
+  "flux-abeilles-naquadah": {
+    "titre": "Uranium, Naquadah, Neutronium",
+    "alt": "Avenging et Platinum donnent Uranium, puis Plutonium avec Emerald. Plutonium et Iridium donnent Naquadah ou Naquadria. Uranium et Coal donnent Thorium, puis Lutetium et Americium. Naquadria et Americium donnent Neutronium.",
+    "noeuds": {
+      "av": {
+        "t": "Avenging",
+        "s": "4 %",
+        "g": "entree"
+      },
+      "pt": {
+        "t": "Platinum",
+        "s": "5 %",
+        "g": "entree"
+      },
+      "u": {
+        "t": "Uranium",
+        "s": "3 %",
+        "g": "machine"
+      },
+      "em": {
+        "t": "Emerald",
+        "s": "4 %",
+        "g": "entree"
+      },
+      "co": {
+        "t": "Coal",
+        "s": "9 %",
+        "g": "entree"
+      },
+      "pu": {
+        "t": "Plutonium",
+        "s": "3 %",
+        "g": "machine"
+      },
+      "th": {
+        "t": "Thorium",
+        "s": "3 %",
+        "g": "machine"
+      },
+      "ir": {
+        "t": "Iridium",
+        "s": "5 %",
+        "g": "entree"
+      },
+      "ro": {
+        "t": "Rotten",
+        "s": "ExtraBees",
+        "g": "entree"
+      },
+      "nq": {
+        "t": "Naquadah",
+        "s": "3 %",
+        "g": "sortie"
+      },
+      "na": {
+        "t": "Naquadria",
+        "s": "0,8 %",
+        "g": "machine"
+      },
+      "lu": {
+        "t": "Lutetium",
+        "s": "1 %",
+        "g": "sortie"
+      },
+      "am": {
+        "t": "Americium",
+        "s": "1,25 %, + Chrome",
+        "g": "machine"
+      },
+      "nt": {
+        "t": "Neutronium",
+        "s": "1 %",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "av",
+        "u"
+      ],
+      [
+        "pt",
+        "u"
+      ],
+      [
+        "u",
+        "pu"
+      ],
+      [
+        "em",
+        "pu"
+      ],
+      [
+        "u",
+        "th"
+      ],
+      [
+        "co",
+        "th"
+      ],
+      [
+        "pu",
+        "nq"
+      ],
+      [
+        "ir",
+        "nq"
+      ],
+      [
+        "pu",
+        "na"
+      ],
+      [
+        "ir",
+        "na"
+      ],
+      [
+        "th",
+        "lu"
+      ],
+      [
+        "ro",
+        "lu"
+      ],
+      [
+        "lu",
+        "am"
+      ],
+      [
+        "na",
+        "nt"
+      ],
+      [
+        "am",
+        "nt"
+      ]
+    ]
+  },
+  "flux-abeilles-trinium": {
+    "titre": "La chaîne spatiale jusqu’à Trinium",
+    "alt": "Space mène à Moon, Mars, Desh et Jupiter. Jupiter mène à Callisto, puis Ledox. Jupiter et Ledox donnent Saturn, puis Enceladus et enfin Trinium.",
+    "noeuds": {
+      "sp": {
+        "t": "Space",
+        "s": "10 %, climat Icy",
+        "g": "entree"
+      },
+      "mo": {
+        "t": "Moon",
+        "s": "25 %, Lune",
+        "g": "machine"
+      },
+      "ma": {
+        "t": "Mars",
+        "s": "20 %, Mars",
+        "g": "machine"
+      },
+      "de": {
+        "t": "Desh",
+        "s": "9 %, Mars",
+        "g": "machine"
+      },
+      "ju": {
+        "t": "Jupiter",
+        "s": "15 %, Astéroïdes",
+        "g": "machine"
+      },
+      "ca": {
+        "t": "Callisto",
+        "s": "15 %, Callisto",
+        "g": "machine"
+      },
+      "le": {
+        "t": "Ledox",
+        "s": "7 %, Europa",
+        "g": "machine"
+      },
+      "sa": {
+        "t": "Saturn",
+        "s": "12,5 %, Astéroïdes",
+        "g": "machine"
+      },
+      "en": {
+        "t": "Enceladus",
+        "s": "12,5 %, Enceladus",
+        "g": "machine"
+      },
+      "tr": {
+        "t": "Trinium",
+        "s": "4 %, Enceladus",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "sp",
+        "mo",
+        "Clay"
+      ],
+      [
+        "mo",
+        "ma",
+        "Iron"
+      ],
+      [
+        "ma",
+        "de",
+        "Titanium"
+      ],
+      [
+        "ma",
+        "ju"
+      ],
+      [
+        "de",
+        "ju"
+      ],
+      [
+        "ju",
+        "ca",
+        "Artic"
+      ],
+      [
+        "ca",
+        "le",
+        "Lead"
+      ],
+      [
+        "ju",
+        "sa"
+      ],
+      [
+        "le",
+        "sa"
+      ],
+      [
+        "sa",
+        "en",
+        "Chrome"
+      ],
+      [
+        "en",
+        "tr",
+        "Iridium"
+      ]
+    ]
+  }
+}

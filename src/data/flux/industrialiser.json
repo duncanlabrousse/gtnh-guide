@@ -1,0 +1,197 @@
+{
+  "flux-abeilles-combs": {
+    "titre": "Quelle machine pour quel comb",
+    "alt": "Un comb de métal va au Chemical Reactor avec un acide et donne des minerais purifiés, ou un fluide pour le platine. Un comb Oil, Salt ou Phosphorus va à la Centrifuge. Un comb de gaz va au Fluid Extractor.",
+    "noeuds": {
+      "r": {
+        "t": "Combs",
+        "s": "de la ruche",
+        "g": "entree"
+      },
+      "q": {
+        "t": "Quel type ?",
+        "g": "choix"
+      },
+      "ac": {
+        "t": "Acide",
+        "s": "selon le tier",
+        "g": "entree"
+      },
+      "cr": {
+        "t": "Chemical Reactor",
+        "s": "4 combs par recette",
+        "g": "machine"
+      },
+      "ce": {
+        "t": "Centrifuge",
+        "s": "Oil, Salt, Phosphorus",
+        "g": "machine"
+      },
+      "fx": {
+        "t": "Fluid Extractor",
+        "s": "gaz et Oil Berry",
+        "g": "machine"
+      },
+      "mi": {
+        "t": "Minerais purifiés",
+        "s": "4 pour 4 combs",
+        "g": "sortie"
+      },
+      "pt": {
+        "t": "Solutions de platine",
+        "s": "Platinum, Iridium, Osmium",
+        "g": "sortie"
+      },
+      "po": {
+        "t": "Poudres",
+        "s": "Salt, Phosphorus",
+        "g": "sortie"
+      },
+      "fl": {
+        "t": "Fluides",
+        "s": "Oil, Helium, Oxygen",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "r",
+        "q"
+      ],
+      [
+        "q",
+        "cr",
+        "métal"
+      ],
+      [
+        "q",
+        "ce",
+        "autre"
+      ],
+      [
+        "q",
+        "fx",
+        "gaz"
+      ],
+      [
+        "ac",
+        "cr"
+      ],
+      [
+        "cr",
+        "mi"
+      ],
+      [
+        "cr",
+        "pt"
+      ],
+      [
+        "ce",
+        "po"
+      ],
+      [
+        "ce",
+        "fx",
+        "Oil Berry"
+      ],
+      [
+        "fx",
+        "fl"
+      ]
+    ]
+  },
+  "flux-abeilles-mega": {
+    "titre": "Mettre la Mega Apiary en route",
+    "alt": "On plante les fleurs, on passe en mode Input, on charge les reines, puis on passe en mode Operating. Les combs sortent toutes les 5 secondes. Le mode Output rend les reines.",
+    "noeuds": {
+      "f": {
+        "t": "Planter les fleurs",
+        "s": "une par espèce",
+        "g": "entree"
+      },
+      "i": {
+        "t": "Mode Input",
+        "s": "avale les reines",
+        "g": "machine"
+      },
+      "q": {
+        "t": "Reines",
+        "s": "1 A LuV chacune",
+        "g": "entree"
+      },
+      "c": {
+        "t": "Assez de puissance ?",
+        "s": "1 emplacement par A LuV",
+        "g": "choix"
+      },
+      "v": {
+        "t": "Arrêt",
+        "s": "trop de reines",
+        "g": "verrou"
+      },
+      "o": {
+        "t": "Mode Operating",
+        "s": "cycle de 5 s",
+        "g": "machine"
+      },
+      "j": {
+        "t": "Royal Jelly",
+        "s": "facultative, jusqu’à × 3",
+        "g": "entree"
+      },
+      "s": {
+        "t": "Combs",
+        "s": "produits et spécialités",
+        "g": "sortie"
+      },
+      "x": {
+        "t": "Mode Output",
+        "s": "rend les reines",
+        "g": "machine"
+      }
+    },
+    "liens": [
+      [
+        "f",
+        "i"
+      ],
+      [
+        "q",
+        "i"
+      ],
+      [
+        "i",
+        "c"
+      ],
+      [
+        "c",
+        "v",
+        "non"
+      ],
+      [
+        "c",
+        "o",
+        "oui"
+      ],
+      [
+        "j",
+        "o"
+      ],
+      [
+        "o",
+        "s"
+      ],
+      [
+        "o",
+        "x",
+        "pour changer"
+      ],
+      [
+        "x",
+        "i",
+        "autre espèce",
+        "retour"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1269 @@
+{
+  "C12800": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.PLATINUM, 32),",
+    "fait": "QFT : 32 combs Platinum, avec autant de Palladium, Osmium et Iridium",
+    "ligne": 359
+  },
+  "C12801": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": "Materials.Osmium.getMolten(4 * STACKS),",
+    "fait": "QFT : 4 stacks de chaque métal fondu",
+    "ligne": 364
+  },
+  "C12802": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": ".eut(TierEU.RECIPE_UV)",
+    "fait": "QFT, combs de platine : recette UV",
+    "ligne": 369
+  },
+  "Q12803": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BeeBreeding-AAAAAAAAAAAAAAAAAAAAEw==/Naquadah-AAAAAAAAAAAAAAAAAAABZg==.json",
+    "extrait": "let you avoid the naquadah line",
+    "fait": "L’abeille Naquadah n’évite pas la ligne de naquadah",
+    "ligne": 24
+  },
+  "Q12804": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BeeBreeding-AAAAAAAAAAAAAAAAAAAAEw==/Indium-AAAAAAAAAAAAAAAAAAABhg==.json",
+    "extrait": "This bee multiplies all sources of Indium by 3x.",
+    "fait": "L’abeille Indium triple toutes les sources d’Indium",
+    "ligne": 24
+  },
+  "C12805": {
+    "depot": "pack",
+    "fichier": "config/forestry/apiculture.cfg",
+    "extrait": "S:mode=HARD",
+    "fait": "Le pack joue les abeilles en mode HARD",
+    "ligne": 7
+  },
+  "C12806": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeekeepingMode.java",
+    "extrait": "public static final IBeekeepingMode hard = new BeekeepingMode(\"HARD\", 0.75f, 1.5f, 0.0f, false, true);",
+    "fait": "Mode HARD : chance de mutation × 0,75",
+    "ligne": 32
+  },
+  "C12807": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.OIL), 0.75f);",
+    "fait": "Oil : comb Oil en spécialité, 75 %",
+    "ligne": 211
+  },
+  "C12808": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.GALLIUM), 0.05f);",
+    "fait": "Zinc : comb Gallium en spécialité, 5 %",
+    "ligne": 540
+  },
+  "C12809": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(GTBees.combs.getStackForType(CombType.TITANIUM), 0.15f);",
+    "fait": "Titanium : comb Titanium en produit, 15 %",
+    "ligne": 601
+  },
+  "C12810": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(GTBees.combs.getStackForType(CombType.CHROME), 0.15f);",
+    "fait": "Chrome : comb Chrome en produit, 15 %",
+    "ligne": 630
+  },
+  "C12811": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(GTBees.combs.getStackForType(CombType.TUNGSTEN), 0.15f);",
+    "fait": "Tungsten : comb Tungsten en produit, 15 %",
+    "ligne": 650
+  },
+  "C12812": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(GTBees.combs.getStackForType(CombType.PLATINUM), 0.30f);",
+    "fait": "Platinum : comb Platinum en produit, 30 %",
+    "ligne": 660
+  },
+  "C12813": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(GTBees.combs.getStackForType(CombType.IRIDIUM), 0.30f);",
+    "fait": "Iridium : comb Iridium en produit, 30 %",
+    "ligne": 670
+  },
+  "C12814": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.PALLADIUM), 0.30f);",
+    "fait": "Iridium : comb Palladium en spécialité, 30 %",
+    "ligne": 672
+  },
+  "C12815": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.OSMIUM), 0.30f);",
+    "fait": "Osmium : comb Osmium en spécialité, 30 %",
+    "ligne": 682
+  },
+  "C12816": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.URANIUM), 0.15f);",
+    "fait": "Uranium : comb Uranium en spécialité, 15 %",
+    "ligne": 1311
+  },
+  "C12817": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(GTBees.combs.getStackForType(CombType.INDIUM), 0.05f);",
+    "fait": "Indium : comb Indium en produit, 5 %",
+    "ligne": 734
+  },
+  "C12818": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.NAQUADAH), 0.15f);",
+    "fait": "Naquadah : comb Naquadah en spécialité, 15 %",
+    "ligne": 1340
+  },
+  "C12819": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(GTBees.combs.getStackForType(CombType.LUTETIUM), 0.15f);",
+    "fait": "Lutetium : comb Lutetium en produit, 15 %",
+    "ligne": 1398
+  },
+  "C12820": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(GTBees.combs.getStackForType(CombType.TRINIUM), 0.75f);",
+    "fait": "Trinium : comb Trinium en produit, 75 %",
+    "ligne": 1923
+  },
+  "C12821": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(GTBees.combs.getStackForType(CombType.NEUTRONIUM), 0.02f);",
+    "fait": "Neutronium : comb Neutronium en produit, 2 %",
+    "ligne": 1430
+  },
+  "C12822": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.AMERICIUM), 0.075f);",
+    "fait": "Americium : comb Americium en spécialité, 7,5 %",
+    "ligne": 1413
+  },
+  "C12823": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setJubilanceProvider(JubilanceMegaApiary.instance);",
+    "fait": "Americium : spécialité réservée à la Mega Apiary",
+    "ligne": 1419
+  },
+  "C12824": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.COSMICNEUTRONIUM), 0.375f);",
+    "fait": "CosmicNeutronium : comb Cosmic Neutronium en spécialité, 37,5 %",
+    "ligne": 2397
+  },
+  "C12825": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setJubilanceProvider(JubilanceMegaApiary.instance);",
+    "fait": "CosmicNeutronium : spécialité réservée à la Mega Apiary",
+    "ligne": 2403
+  },
+  "C12826": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.INFINITYCATALYST), 0.015f);",
+    "fait": "InfinityCatalyst : comb Infinity Catalyst en spécialité, 1,5 %",
+    "ligne": 2411
+  },
+  "C12827": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setJubilanceProvider(JubilanceMegaApiary.instance);",
+    "fait": "InfinityCatalyst : spécialité réservée à la Mega Apiary",
+    "ligne": 2417
+  },
+  "C12828": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.KEVLAR), 0.075f);",
+    "fait": "Kevlar : comb Kevlar en spécialité, 7,5 %",
+    "ligne": 2443
+  },
+  "C12829": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setJubilanceProvider(JubilanceMegaApiary.instance);",
+    "fait": "Kevlar : spécialité réservée à la Mega Apiary",
+    "ligne": 2448
+  },
+  "C12830": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.PLUTONIUM),",
+    "fait": "Bee Receptacle : 1 comb Plutonium",
+    "ligne": 116
+  },
+  "C12831": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.NAQUADAH),",
+    "fait": "Power Module : 1 comb Naquadah",
+    "ligne": 127
+  },
+  "C12832": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.NAQUADAH),",
+    "fait": "Mutatron : des combs Naquadah",
+    "ligne": 218
+  },
+  "C12833": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.NEUTRONIUM),",
+    "fait": "Advanced Mutatron : 1 comb Neutronium",
+    "ligne": 259
+  },
+  "C12834": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": ".registerMutation(getSpecies(FORESTRY, \"Industrious\"), getSpecies(FORESTRY, \"Diligent\"), 10);",
+    "fait": "Clay : Industrious + Diligent, 10 %",
+    "ligne": 140
+  },
+  "C12835": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(Blocks.clay, 0);",
+    "fait": "Clay : bloc de Clay sous la ruche",
+    "ligne": 141
+  },
+  "C12836": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(MEADOWS, DILIGENT, 12).restrictBiomeType(BiomeDictionary.Type.PLAINS);",
+    "fait": "Rural : Meadows + Diligent, 12 %, biome de plaine",
+    "ligne": 782
+  },
+  "C12837": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(getSpecies(FORESTRY, \"Marshy\"), CLAY, 7);",
+    "fait": "SlimeBall : Marshy + Clay, 7 %",
+    "ligne": 160
+  },
+  "C12838": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GameRegistry.findBlock(TinkerConstruct.ID, \"slime.gel\"), 1);",
+    "fait": "SlimeBall : Congealed Slime de Tinkers sous la ruche",
+    "ligne": 162
+  },
+  "C12839": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "}, dis -> dis.registerMutation(getSpecies(FORESTRY, \"Rural\"), CLAY, 10)),",
+    "fait": "Peat : Rural + Clay, 10 %",
+    "ligne": 177
+  },
+  "C12840": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(SLIMEBALL, PEAT, 15);",
+    "fait": "StickyResin : SlimeBall + Peat, 15 %",
+    "ligne": 189
+  },
+  "C12841": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"logRubber\");",
+    "fait": "StickyResin : Rubber Wood sous la ruche",
+    "ligne": 190
+  },
+  "C12842": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(getSpecies(FORESTRY, \"Industrious\"), PEAT, 9);",
+    "fait": "Coal : Industrious + Peat, 9 %",
+    "ligne": 206
+  },
+  "C12843": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockCoal\");",
+    "fait": "Coal : bloc de Coal sous la ruche",
+    "ligne": 207
+  },
+  "C12844": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "}, dis -> dis.registerMutation(COAL, STICKYRESIN, 4)),",
+    "fait": "Oil : Coal + StickyResin, 4 %, sans bloc",
+    "ligne": 223
+  },
+  "C12845": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setHumidity(DAMP);",
+    "fait": "Oil : humidité Damp",
+    "ligne": 212
+  },
+  "C12846": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setTemperature(EnumTemperature.NORMAL);",
+    "fait": "Oil : température Normal",
+    "ligne": 213
+  },
+  "C12847": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/genetics/ExtraBeeDefinition.java",
+    "extrait": "registerMutation(BeeDefinition.NOBLE, BeeDefinition.DILIGENT, 10);",
+    "fait": "Ancient : Noble + Diligent, 10 %",
+    "ligne": 595
+  },
+  "C12848": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/genetics/ExtraBeeDefinition.java",
+    "extrait": "registerMutation(BeeDefinition.SECLUDED, ANCIENT, 8);",
+    "fait": "Primeval : Secluded + Ancient, 8 %",
+    "ligne": 612
+  },
+  "C12849": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/genetics/ExtraBeeDefinition.java",
+    "extrait": "registerMutation(BeeDefinition.FRUGAL, PRIMEVAL, 8);",
+    "fait": "Oily : Frugal + Primeval, 8 %",
+    "ligne": 687
+  },
+  "C12850": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/genetics/ExtraBeeDefinition.java",
+    "extrait": "registerMutation(BeeDefinition.INDUSTRIOUS, OIL, 8);",
+    "fait": "Distilled : Industrious + Oily, 8 %",
+    "ligne": 702
+  },
+  "C12851": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/genetics/ExtraBeeDefinition.java",
+    "extrait": "registerMutation(DISTILLED, OIL, 8);",
+    "fait": "Refined : Distilled + Oily, 8 %",
+    "ligne": 715
+  },
+  "C12852": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/genetics/ExtraBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(EnumHoneyComb.OIL.get(1), 0.10f).addSpecialty(EnumHoneyComb.FUEL.get(1), 0.04f)",
+    "fait": "Refined : comb Oil d’ExtraBees en produit, 10 %",
+    "ligne": 709
+  },
+  "C12853": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/products/ItemHoneyComb.java",
+    "extrait": "EnumHoneyComb.OIL.tryAddProduct(EnumPropolis.OIL, 0.60f);",
+    "fait": "Comb Oil d’ExtraBees : 60 % de propolis de pétrole",
+    "ligne": 48
+  },
+  "C12854": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(getSpecies(FORESTRY, \"Majestic\"), CLAY, 13);",
+    "fait": "Copper : Majestic + Clay, 13 %",
+    "ligne": 484
+  },
+  "C12855": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockCopper\");",
+    "fait": "Copper : bloc de Copper sous la ruche",
+    "ligne": 485
+  },
+  "C12856": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(CLAY, getSpecies(FORESTRY, \"Diligent\"), 13);",
+    "fait": "Tin : Clay + Diligent, 13 %",
+    "ligne": 494
+  },
+  "C12857": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockTin\");",
+    "fait": "Tin : bloc de Tin sous la ruche",
+    "ligne": 495
+  },
+  "C12858": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(TIN, COPPER, 13);",
+    "fait": "Iron : Tin + Copper, 13 %",
+    "ligne": 514
+  },
+  "C12859": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockIron\");",
+    "fait": "Iron : bloc d’Iron sous la ruche",
+    "ligne": 515
+  },
+  "C12860": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(IRON, COPPER, 13);",
+    "fait": "Nickel : Iron + Copper, 13 %",
+    "ligne": 534
+  },
+  "C12861": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockNickel\");",
+    "fait": "Nickel : bloc de Nickel sous la ruche",
+    "ligne": 535
+  },
+  "C12862": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(IRON, TIN, 13);",
+    "fait": "Zinc : Iron + Tin, 13 %",
+    "ligne": 544
+  },
+  "C12863": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockZinc\");",
+    "fait": "Zinc : bloc de Zinc sous la ruche",
+    "ligne": 545
+  },
+  "C12864": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(COAL, COPPER, 13);",
+    "fait": "Lead : Coal + Copper, 13 %",
+    "ligne": 504
+  },
+  "C12865": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockLead\");",
+    "fait": "Lead : bloc de Lead sous la ruche",
+    "ligne": 505
+  },
+  "C12866": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(NICKEL, ZINC, 9);",
+    "fait": "Aluminium : Nickel + Zinc, 9 %",
+    "ligne": 596
+  },
+  "C12867": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockAluminium\");",
+    "fait": "Aluminium : bloc d’Aluminium sous la ruche",
+    "ligne": 597
+  },
+  "C12868": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": ".registerMutation(getSpecies(FORESTRY, \"Industrious\"), getSpecies(FORESTRY, \"Demonic\"), 10);",
+    "fait": "Redstone : Industrious + Demonic, 10 %",
+    "ligne": 328
+  },
+  "C12869": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockRedstone\");",
+    "fait": "Redstone : bloc de Redstone sous la ruche",
+    "ligne": 329
+  },
+  "C12870": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(REDSTONE, ALUMINIUM, 5);",
+    "fait": "Titanium : Redstone + Aluminium, 5 %",
+    "ligne": 606
+  },
+  "C12871": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal7, 9);",
+    "fait": "Titanium : bloc de Titanium (sBlockMetal7, 9) sous la ruche",
+    "ligne": 607
+  },
+  "C12872": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(CULTIVATED, parent2, 60).restrictBiomeType(BiomeDictionary.Type.NETHER);",
+    "fait": "Sinister : 60 %, au Nether",
+    "ligne": 325
+  },
+  "C12873": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(SINISTER, parent2, 40).restrictBiomeType(BiomeDictionary.Type.NETHER);",
+    "fait": "Fiendish : 40 %, au Nether",
+    "ligne": 348
+  },
+  "C12874": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(SINISTER, FIENDISH, 25).restrictBiomeType(BiomeDictionary.Type.NETHER);",
+    "fait": "Demonic : Sinister + Fiendish, 25 %, au Nether",
+    "ligne": 370
+  },
+  "C12875": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": ".registerMutation(getSpecies(FORESTRY, \"Demonic\"), getSpecies(FORESTRY, \"Imperial\"), 10);",
+    "fait": "Lapis : Demonic + Imperial, 10 %",
+    "ligne": 338
+  },
+  "C12876": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockLapis\");",
+    "fait": "Lapis : bloc de Lapis sous la ruche",
+    "ligne": 339
+  },
+  "C12877": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(getSpecies(FORESTRY, \"Hermitic\"), LAPIS, 10);",
+    "fait": "CertusQuartz : Hermitic + Lapis, 10 %",
+    "ligne": 347
+  },
+  "C12878": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GameRegistry.findBlock(AppliedEnergistics2.ID, \"tile.BlockQuartz\"), 0);",
+    "fait": "CertusQuartz : bloc de Certus Quartz sous la ruche",
+    "ligne": 348
+  },
+  "C12879": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(CERTUS, COAL, 3);",
+    "fait": "Diamond : Certus + Coal, 3 %",
+    "ligne": 366
+  },
+  "C12880": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockDiamond\");",
+    "fait": "Diamond : bloc de Diamond sous la ruche",
+    "ligne": 367
+  },
+  "C12881": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(REDSTONE, DIAMOND, 5);",
+    "fait": "Ruby : Redstone + Diamond, 5 %",
+    "ligne": 376
+  },
+  "C12882": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockRuby\");",
+    "fait": "Ruby : bloc de Ruby sous la ruche",
+    "ligne": 377
+  },
+  "C12883": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(TITANIUM, RUBY, 5);",
+    "fait": "Chrome : Titanium + Ruby, 5 %",
+    "ligne": 635
+  },
+  "C12884": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal2, 3);",
+    "fait": "Chrome : bloc de Chrome (sBlockMetal2, 3) sous la ruche",
+    "ligne": 636
+  },
+  "C12885": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(DIAMOND, CHROME, 5);",
+    "fait": "Platinum : Diamond + Chrome, 5 %",
+    "ligne": 665
+  },
+  "C12886": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockPlatinum\");",
+    "fait": "Platinum : bloc de Platinum sous la ruche",
+    "ligne": 666
+  },
+  "C12887": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(TITANIUM, ALUMINIUM, 5);",
+    "fait": "Manganese : Titanium + Aluminium, 5 %",
+    "ligne": 645
+  },
+  "C12888": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal4, 6);",
+    "fait": "Manganese : bloc de Manganese (sBlockMetal4, 6) sous la ruche",
+    "ligne": 646
+  },
+  "C12889": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(STEADFAST, VALIANT, 6).restrictBiomeType(BiomeDictionary.Type.FOREST);",
+    "fait": "Heroic : Steadfast + Valiant, 6 %, biome de forêt",
+    "ligne": 302
+  },
+  "C12890": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(getSpecies(FORESTRY, \"Heroic\"), MANGANESE, 5);",
+    "fait": "Tungsten : Heroic + Manganese, 5 %",
+    "ligne": 655
+  },
+  "C12891": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal7, 11);",
+    "fait": "Tungsten : bloc de Tungsten (sBlockMetal7, 11) sous la ruche",
+    "ligne": 656
+  },
+  "C12892": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(TUNGSTEN, PLATINUM, 5);",
+    "fait": "Iridium : Tungsten + Platinum, 5 %",
+    "ligne": 677
+  },
+  "C12893": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal3, 12);",
+    "fait": "Iridium : bloc d’Iridium (sBlockMetal3, 12) sous la ruche",
+    "ligne": 678
+  },
+  "C12894": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(TUNGSTEN, PLATINUM, 5);",
+    "fait": "Osmium : Tungsten + Platinum, 5 %",
+    "ligne": 688
+  },
+  "C12895": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal5, 9);",
+    "fait": "Osmium : bloc d’Osmium (sBlockMetal5, 9) sous la ruche",
+    "ligne": 689
+  },
+  "C12896": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(NOBLE, MAJESTIC, 8);",
+    "fait": "Imperial : Noble + Majestic, 8 %",
+    "ligne": 178
+  },
+  "C12897": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(MONASTIC, SECLUDED, 8);",
+    "fait": "Hermitic : Monastic + Secluded, 8 %",
+    "ligne": 937
+  },
+  "C12898": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(MONASTIC, AUSTERE, 12);",
+    "fait": "Secluded : Monastic + Austere, 12 %",
+    "ligne": 918
+  },
+  "C12899": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(MODEST, FRUGAL, 8).restrictTemperature(EnumTemperature.HOT, EnumTemperature.HELLISH)",
+    "fait": "Austere : Modest + Frugal, 8 %, chaud",
+    "ligne": 435
+  },
+  "C12900": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": ".restrictHumidity(EnumHumidity.ARID);",
+    "fait": "Austere : climat aride",
+    "ligne": 436
+  },
+  "C12901": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(MODEST, SINISTER, 16).restrictTemperature(EnumTemperature.HOT, EnumTemperature.HELLISH)",
+    "fait": "Frugal : Modest + Sinister, 16 %, chaud",
+    "ligne": 410
+  },
+  "C12902": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": ".restrictHumidity(EnumHumidity.ARID);",
+    "fait": "Frugal : climat aride",
+    "ligne": 411
+  },
+  "Q12903": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BeeBreeding-AAAAAAAAAAAAAAAAAAAAEw==/Heroic-AAAAAAAAAAAAAAAAAAAIww==.json",
+    "extrait": "only ever find Steadfast drones in the chests. §nNo princesses.",
+    "fait": "Steadfast : des drones de coffres, jamais de princesse",
+    "ligne": 21
+  },
+  "C12904": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setTemperature(HELLISH);",
+    "fait": "Iridium : température Hellish",
+    "ligne": 674
+  },
+  "C12905": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setHumidity(ARID);",
+    "fait": "Iridium : humidité Arid",
+    "ligne": 673
+  },
+  "C12906": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setTemperature(COLD);",
+    "fait": "Osmium : température Cold",
+    "ligne": 685
+  },
+  "C12907": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setHumidity(ARID);",
+    "fait": "Osmium : humidité Arid",
+    "ligne": 684
+  },
+  "C12908": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "combOutput = Materials.Platinum.getNuggets(1);",
+    "fait": "Comb Platinum : 1 Platinum Nugget",
+    "ligne": 1051
+  },
+  "C12909": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": ".metadata(QFT_CATALYST, GregtechItemList.PlatinumGroupCatalyst.get(0))",
+    "fait": "QFT : Platinum Group Catalyst",
+    "ligne": 370
+  },
+  "C12910": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeBuilder.java",
+    "extrait": "public static final int STACKS = 64 * INGOTS;",
+    "fait": "Un stack fondu : 64 lingots",
+    "ligne": 69
+  },
+  "C12911": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(getSpecies(FORESTRY, \"Avenging\"), PLATINUM, 3);",
+    "fait": "Uranium : Avenging + Platinum, 3 %",
+    "ligne": 1319
+  },
+  "C12912": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal7, 14);",
+    "fait": "Uranium : bloc d’Uranium (sBlockMetal7, 14) sous la ruche",
+    "ligne": 1320
+  },
+  "C12913": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(OLIVINE, DIAMOND, 4);",
+    "fait": "Emerald : Olivine + Diamond, 4 %",
+    "ligne": 404
+  },
+  "C12914": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockEmerald\");",
+    "fait": "Emerald : bloc d’Emerald sous la ruche",
+    "ligne": 405
+  },
+  "C12915": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(URANIUM, EMERALD, 3);",
+    "fait": "Plutonium : Uranium + Emerald, 3 %",
+    "ligne": 1334
+  },
+  "C12916": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal5, 13);",
+    "fait": "Plutonium : bloc de Plutonium (sBlockMetal5, 13) sous la ruche",
+    "ligne": 1335
+  },
+  "C12917": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(PLUTONIUM, IRIDIUM, 3);",
+    "fait": "Naquadah : Plutonium + Iridium, 3 %",
+    "ligne": 1349
+  },
+  "C12918": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal4, 12);",
+    "fait": "Naquadah : bloc de Naquadah (sBlockMetal4, 12) sous la ruche",
+    "ligne": 1350
+  },
+  "C12919": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(PLUTONIUM, IRIDIUM, 8, 10);",
+    "fait": "Naquadria : Plutonium + Iridium, 8 ÷ 10 = 0,8 %",
+    "ligne": 1365
+  },
+  "C12920": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal4, 15);",
+    "fait": "Naquadria : bloc de Naquadria (sBlockMetal4, 15) sous la ruche",
+    "ligne": 1366
+  },
+  "C12921": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IMutationCustom tMutation = dis.registerMutation(COAL, URANIUM, 3)",
+    "fait": "Thorium : Coal + Uranium, 3 %",
+    "ligne": 1392
+  },
+  "C12922": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal7, 5);",
+    "fait": "Thorium : bloc de Thorium (sBlockMetal7, 5) sous la ruche",
+    "ligne": 1394
+  },
+  "C12923": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IMutationCustom tMutation = dis.registerMutation(THORIUM, getSpecies(EXTRABEES, \"rotten\"), 1)",
+    "fait": "Lutetium : Thorium + Rotten, 1 %",
+    "ligne": 1407
+  },
+  "C12924": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal4, 3);",
+    "fait": "Lutetium : bloc de Lutetium (sBlockMetal4, 3) sous la ruche",
+    "ligne": 1409
+  },
+  "C12925": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IMutationCustom tMutation = dis.registerMutation(LUTETIUM, CHROME, 5, 4)",
+    "fait": "Americium : Lutetium + Chrome, 5 ÷ 4 = 1,25 %",
+    "ligne": 1424
+  },
+  "C12926": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal1, 2);",
+    "fait": "Americium : bloc d’Americium (sBlockMetal1, 2) sous la ruche",
+    "ligne": 1426
+  },
+  "C12927": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IMutationCustom tMutation = dis.registerMutation(NAQUADRIA, AMERICIUM, 2, 2)",
+    "fait": "Neutronium : Naquadria + Americium, 2 ÷ 2 = 1 %",
+    "ligne": 1439
+  },
+  "C12928": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal5, 2);",
+    "fait": "Neutronium : bloc de Neutronium (sBlockMetal5, 2) sous la ruche",
+    "ligne": 1441
+  },
+  "C12929": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "dis -> dis.registerMutation(CERTUS, getSpecies(FORESTRY, \"Ended\"), 5)),",
+    "fait": "Olivine : Certus + Ended, 5 %",
+    "ligne": 395
+  },
+  "C12930": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(VENGEFUL, VINDICTIVE, 4);",
+    "fait": "Avenging : Vengeful + Vindictive, 4 %",
+    "ligne": 675
+  },
+  "C12931": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(MONASTIC, VINDICTIVE, 8).setIsSecret();",
+    "fait": "Vengeful : Monastic + Vindictive, 8 %",
+    "ligne": 656
+  },
+  "C12932": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(MONASTIC, DEMONIC, 4).setIsSecret();",
+    "fait": "Vindictive : Monastic + Demonic, 4 %",
+    "ligne": 636
+  },
+  "C12933": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setTemperature(COLD);",
+    "fait": "Uranium : température Cold",
+    "ligne": 1313
+  },
+  "C12934": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setHumidity(EnumHumidity.NORMAL);",
+    "fait": "Uranium : humidité Normal",
+    "ligne": 1312
+  },
+  "C12935": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setTemperature(ICY);",
+    "fait": "Plutonium : température Icy",
+    "ligne": 1328
+  },
+  "C12936": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setHumidity(EnumHumidity.NORMAL);",
+    "fait": "Plutonium : humidité Normal",
+    "ligne": 1327
+  },
+  "C12937": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setTemperature(ICY);",
+    "fait": "Naquadah : température Icy",
+    "ligne": 1342
+  },
+  "C12938": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setHumidity(ARID);",
+    "fait": "Naquadah : humidité Arid",
+    "ligne": 1341
+  },
+  "C12939": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setTemperature(ICY);",
+    "fait": "Naquadria : température Icy",
+    "ligne": 1358
+  },
+  "C12940": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.setHumidity(ARID);",
+    "fait": "Naquadria : humidité Arid",
+    "ligne": 1357
+  },
+  "C12941": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addProduct(GTBees.combs.getStackForType(CombType.THORIUM), 0.75f);",
+    "fait": "Thorium : comb Thorium en produit, 75 %",
+    "ligne": 1384
+  },
+  "C12942": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": ".registerMutation(getSpecies(FORESTRY, \"Industrious\"), getSpecies(FORESTRY, \"Heroic\"), 10);",
+    "fait": "Space : Industrious + Heroic, 10 %",
+    "ligne": 1754
+  },
+  "C12943": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.restrictTemperature(ICY);",
+    "fait": "Space : croisement en climat Icy",
+    "ligne": 1755
+  },
+  "C12944": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(SPACE, CLAY, 25);",
+    "fait": "Moon : Space + Clay, 25 %",
+    "ligne": 1948
+  },
+  "C12945": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(28, \"Moon\"));",
+    "fait": "Moon : croisement sur la Lune",
+    "ligne": 1952
+  },
+  "C12946": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(MOON, IRON, 20);",
+    "fait": "Mars : Moon + Iron, 20 %",
+    "ligne": 1962
+  },
+  "C12947": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(29, \"Mars\"));",
+    "fait": "Mars : croisement sur Mars",
+    "ligne": 1966
+  },
+  "C12948": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(MARS, TITANIUM, 9);",
+    "fait": "Desh : Mars + Titanium, 9 %",
+    "ligne": 1779
+  },
+  "C12949": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(29, \"Mars\"));",
+    "fait": "Desh : croisement sur Mars",
+    "ligne": 1781
+  },
+  "C12950": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal2, 12);",
+    "fait": "Desh : bloc de Desh (sBlockMetal2, 12) sous la ruche",
+    "ligne": 1780
+  },
+  "C12951": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(MARS, DESH, 15);",
+    "fait": "Jupiter : Mars + Desh, 15 %",
+    "ligne": 2018
+  },
+  "C12952": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(30, \"Asteroids\"));",
+    "fait": "Jupiter : croisement sur les Astéroïdes",
+    "ligne": 2021
+  },
+  "C12953": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GameRegistry.findBlock(NewHorizonsCoreMod.ID, \"Ledox\"), 0);",
+    "fait": "Jupiter : bloc de Ledox sous la ruche",
+    "ligne": 2020
+  },
+  "C12954": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(JUPITER, getSpecies(EXTRABEES, \"artic\"), 15);",
+    "fait": "Callisto : Jupiter + Artic, 15 %",
+    "ligne": 2067
+  },
+  "C12955": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(45, \"Callisto\"));",
+    "fait": "Callisto : croisement sur Callisto",
+    "ligne": 2070
+  },
+  "C12956": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(CALLISTO, LEAD, 7);",
+    "fait": "Ledox : Callisto + Lead, 7 %",
+    "ligne": 1794
+  },
+  "C12957": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(35, \"Europa\"));",
+    "fait": "Ledox : croisement sur Europa",
+    "ligne": 1797
+  },
+  "C12958": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GameRegistry.findBlock(NewHorizonsCoreMod.ID, \"Ledox\"), 0);",
+    "fait": "Ledox : bloc de Ledox sous la ruche",
+    "ligne": 1796
+  },
+  "C12959": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(JUPITER, LEDOX, 25, 2);",
+    "fait": "Saturn : Jupiter + Ledox, 25 ÷ 2 = 12,5 %",
+    "ligne": 2081
+  },
+  "C12960": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(30, \"Asteroids\"));",
+    "fait": "Saturn : croisement sur les Astéroïdes",
+    "ligne": 2084
+  },
+  "C12961": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GameRegistry.findBlock(NewHorizonsCoreMod.ID, \"Quantinum\"), 0);",
+    "fait": "Saturn : bloc de Quantium sous la ruche",
+    "ligne": 2083
+  },
+  "C12962": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(SATURN, CHROME, 25, 2);",
+    "fait": "Enceladus : Saturn + Chrome, 25 ÷ 2 = 12,5 %",
+    "ligne": 2094
+  },
+  "C12963": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(41, \"Enceladus\"));",
+    "fait": "Enceladus : croisement sur Enceladus",
+    "ligne": 2097
+  },
+  "C12964": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(ENCELADUS, IRIDIUM, 4);",
+    "fait": "Trinium : Enceladus + Iridium, 4 %",
+    "ligne": 1933
+  },
+  "C12965": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(41, \"Enceladus\"));",
+    "fait": "Trinium : croisement sur Enceladus",
+    "ligne": 1935
+  },
+  "C12966": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(GregTechAPI.sBlockMetal4, 9);",
+    "fait": "Trinium : bloc de Trinium (sBlockMetal4, 9) sous la ruche",
+    "ligne": 1934
+  },
+  "C12967": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(LEAD, OSMIUM, 1);",
+    "fait": "Indium : Lead + Osmium, 1 %",
+    "ligne": 738
+  },
+  "C12968": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(39, \"Venus\"));",
+    "fait": "Indium : croisement sur Vénus",
+    "ligne": 740
+  },
+  "C12969": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(\"blockIndium\");",
+    "fait": "Indium : bloc d’Indium sous la ruche",
+    "ligne": 739
+  },
+  "C12970": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation = dis.registerMutation(SILVER, OSMIUM, 1);",
+    "fait": "Indium : Silver + Osmium, 1 %",
+    "ligne": 742
+  },
+  "C12971": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.addMutationCondition(new GTBees.DimensionMutationCondition(60, \"Bedrock\"));",
+    "fait": "Indium : croisement sur la dimension Bedrock",
+    "ligne": 744
+  },
+  "Q12972": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BeeBreeding-AAAAAAAAAAAAAAAAAAAAEw==/Indium-AAAAAAAAAAAAAAAAAAABhg==.json",
+    "extrait": "The Indium bee is available in LuV, or in IV with the help of magic.",
+    "fait": "Abeille Indium : LuV, ou IV par la magie",
+    "ligne": 24
+  },
+  "C12973": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(getSpecies(FORESTRY, \"Demonic\"), DIAMOND, 3);",
+    "fait": "Netherite : Demonic + Diamond, 3 %",
+    "ligne": 763
+  },
+  "C12974": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "beeSpecies.addSpecialty(GTBees.combs.getStackForType(CombType.NETHERITE), 0.1f);",
+    "fait": "Netherite : comb Netherite en spécialité, 10 %",
+    "ligne": 749
+  },
+  "C12975": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(OIL, INFINITYCATALYST, 4);",
+    "fait": "Kevlar : Oil + InfinityCatalyst, 4 %",
+    "ligne": 2458
+  },
+  "C12976": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "GregTechAPI.sGTCompleteLoad.add(() -> tMutation.requireResource(GregTechAPI.sBlockMachines, 11003));",
+    "fait": "Kevlar : Replicator UHV (machine 11003) sous la ruche",
+    "ligne": 2460
+  },
+  "C12977": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": ".itemInputs(GTBees.combs.getStackForType(CombType.KEVLAR, 24), Materials.Carbon.getDust(64))",
+    "fait": "QFT : 24 combs Kevlar et 64 Carbon Dust",
+    "ligne": 345
+  },
+  "C12978": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": ".eut(TierEU.RECIPE_UIV)",
+    "fait": "QFT, combs Kevlar : recette UIV",
+    "ligne": 352
+  },
+  "C12979": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IBeeMutationCustom tMutation = dis.registerMutation(NEUTRONIUM, BARNARDAF, 7, 10);",
+    "fait": "CosmicNeutronium : Neutronium + BarnardaF, 7 ÷ 10 = 0,7 %",
+    "ligne": 2405
+  },
+  "C12980": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "IMutationCustom tMutation = dis.registerMutation(DOB, COSMICNEUTRONIUM, 3, 10)",
+    "fait": "InfinityCatalyst : DOB + CosmicNeutronium, 3 ÷ 10 = 0,3 %",
+    "ligne": 2422
+  }
+}

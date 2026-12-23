@@ -1,0 +1,1115 @@
+{
+  "C13000": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "private static final int upgradeSlotCount = 4;",
+    "fait": "Industrial Apiary : 4 emplacements d’upgrade",
+    "ligne": 107
+  },
+  "C13001": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_UHV)",
+    "fait": "Recette UHV",
+    "ligne": 182
+  },
+  "C13002": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "new MTEIndustrialApiary(INDUSTRIAL_APIARY.ID, \"basicmachine.industrialapiary\", \"Industrial Apiary\", 8)",
+    "fait": "Industrial Apiary : machine de tier 8, UV",
+    "ligne": 1750
+  },
+  "C13003": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "return 4L;",
+    "fait": "Industrial Apiary : 4 ampères",
+    "ligne": 473
+  },
+  "C13004": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "public static final int baseEUtUsage = 37;",
+    "fait": "Industrial Apiary : 37 EU/t de base",
+    "ligne": 103
+  },
+  "Q13005": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/BeesBytheMillion-AAAAAAAAAAAAAAAAAAAIKQ==.json",
+    "extrait": "The Industrial Apiary is now a GT machine. It takes up to UV voltage and up to 4 amps but the base usage is just 37 EU/t. You can no longer use a World Accelerator",
+    "fait": "Industrial Apiary : jusqu’à l’UV et 4 A, sans World Accelerator",
+    "ligne": 20
+  },
+  "C13006": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "final ItemStack FrameHousing = getModItem(ExtraBees.ID, \"alveary\", 1, 1);",
+    "fait": "Recette : Frame Housing d’ExtraBees",
+    "ligne": 58
+  },
+  "C13007": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "final ItemStack EnhancedCircuitBoard = getModItem(Forestry.ID, \"chipsets\", 1, 1);",
+    "fait": "Recette : Enhanced Circuit Board",
+    "ligne": 61
+  },
+  "C13008": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "ItemList.Robot_Arm_HV.get(1),",
+    "fait": "Recette : Robot Arm HV",
+    "ligne": 107
+  },
+  "C13009": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "ItemList.FR_Casing_Sturdy.get(1),",
+    "fait": "Recette : Sturdy Casing",
+    "ligne": 108
+  },
+  "C13010": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "final ItemStack AlvearyLighting = getModItem(ExtraBees.ID, \"alveary\", 1, 3);",
+    "fait": "Recette : Alveary Lighting",
+    "ligne": 59
+  },
+  "C13011": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "final ItemStack AlvearySieve = getModItem(Forestry.ID, \"alveary\", 1, 7);",
+    "fait": "Recette : Alveary Sieve",
+    "ligne": 60
+  },
+  "C13012": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "setCondition(!checkFlower(bee), EnumErrorCode.NO_FLOWER);",
+    "fait": "Pas de fleur : erreur",
+    "ligne": 1021
+  },
+  "C13013": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/JubilanceDefault.java",
+    "extrait": "return temperature == species.getTemperature() && humidity == species.getHumidity();",
+    "fait": "Spécialités : température et humidité exactes de l’espèce",
+    "ligne": 30
+  },
+  "C13014": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "if (primary.isJubilant(genome, this) && secondary.isJubilant(genome, this))",
+    "fait": "Industrial Apiary : spécialités seulement si les deux espèces sont comblées",
+    "ligne": 344
+  },
+  "C13015": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "GTValues.RA.stdBuilder().itemInputs(ItemList.Circuit_Board_Plastic.get(1), IntegratedCPU)",
+    "fait": "Upgrade Frame : Plastic Circuit Board et Integrated CPU",
+    "ligne": 115
+  },
+  "C13016": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "speed3(UNIQUE_INDEX.SPEED_UPGRADE, 32202, 1, (mods, n) -> mods.maxSpeed = 3),",
+    "fait": "Acceleration de rang 3 : une seule à la fois",
+    "ligne": 24
+  },
+  "C13017": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "AccelerationUpgrades[i].get(6),",
+    "fait": "Acceleration Upgrade : 6 par recette",
+    "ligne": 131
+  },
+  "C13018": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "Accelerators[i],",
+    "fait": "Acceleration Upgrade : 1 World Accelerator du même rang",
+    "ligne": 136
+  },
+  "C13019": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "final ItemStack[] Accelerators = new ItemStack[] { ItemList.AcceleratorLV.get(1), ItemList.AcceleratorMV.get(1),",
+    "fait": "World Accelerators, de LV à UV",
+    "ligne": 124
+  },
+  "C13020": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "production(UNIQUE_INDEX.PRODUCTION_UPGRADE, 32209, 8, (mods, n) -> {",
+    "fait": "Production Upgrade : 8 au plus",
+    "ligne": 35
+  },
+  "C13021": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.production = 4.f * (float) GTUtility.powInt(1.2d, n);",
+    "fait": "Production Upgrade : 4 × 1,2 puissance n",
+    "ligne": 37
+  },
+  "C13022": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.energy *= GTUtility.powInt(1.4f, n);",
+    "fait": "Production Upgrade : énergie × 1,4 chacun",
+    "ligne": 38
+  },
+  "C13023": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "Sugar,",
+    "fait": "Production Upgrade : du Sugar",
+    "ligne": 160
+  },
+  "C13024": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "RoyalJelly,",
+    "fait": "Production Upgrade : de la Royal Jelly",
+    "ligne": 162
+  },
+  "C13025": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "if ((mAutoQueen && isQueen) || (isAutomated && (isQueen || isPrincess))) {",
+    "fait": "Automation : la princesse retourne dans la ruche",
+    "ligne": 624
+  },
+  "C13026": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "} else if (isAutomated && isDrone) {",
+    "fait": "Automation : le drone retourne dans la ruche",
+    "ligne": 628
+  },
+  "C13027": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.energy *= 1.1f;",
+    "fait": "Automation Upgrade : énergie × 1,1",
+    "ligne": 64
+  },
+  "C13028": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.geneticDecay = 0f;",
+    "fait": "Genetic Stabilizer : aucune usure génétique",
+    "ligne": 98
+  },
+  "C13029": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.energy *= 2.50f;",
+    "fait": "Genetic Stabilizer : énergie × 2,5",
+    "ligne": 99
+  },
+  "C13030": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "GeneticsProcessor,",
+    "fait": "Genetic Stabilizer : des Genetics Processors",
+    "ligne": 355
+  },
+  "C13031": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.biomeOverride = BiomeGenBase.hell;",
+    "fait": "HELL Emulation : biome du Nether",
+    "ligne": 72
+  },
+  "C13032": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.biomeOverride = BiomeGenBase.taiga;",
+    "fait": "Winter Emulation : biome Taiga",
+    "ligne": 54
+  },
+  "C13033": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.biomeOverride = BiomeGenBase.desert;",
+    "fait": "Desert Emulation : biome Desert",
+    "ligne": 80
+  },
+  "C13034": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.energy *= 1.5f;",
+    "fait": "HELL Emulation : énergie × 1,5",
+    "ligne": 73
+  },
+  "C13035": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "ClimateControlModule,",
+    "fait": "Upgrade de biome : 1 Climate Control Module",
+    "ligne": 173
+  },
+  "C13036": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.temperature += 0.125f * n;",
+    "fait": "Heater : température + 0,125 chacun",
+    "ligne": 120
+  },
+  "C13037": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.temperature -= 0.125f * n;",
+    "fait": "Cooler : température - 0,125 chacun",
+    "ligne": 85
+  },
+  "C13038": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "cooler(UNIQUE_INDEX.COOLER_UPGRADE, 32220, 16, (mods, n) -> {",
+    "fait": "Cooler : 16 au plus",
+    "ligne": 83
+  },
+  "C13039": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "ClimateControlModule,",
+    "fait": "Heater Upgrade : 1 Climate Control Module",
+    "ligne": 420
+  },
+  "C13040": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.humidity += 0.125f * n;",
+    "fait": "Humidifier : humidité + 0,125 chacun",
+    "ligne": 68
+  },
+  "C13041": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.humidity -= 0.125f * n;",
+    "fait": "Dryer : humidité - 0,125 chacun",
+    "ligne": 59
+  },
+  "C13042": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.IRIDIUM),",
+    "fait": "Climate Control Module : 1 comb Iridium",
+    "ligne": 159
+  },
+  "C13043": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.URANIUM),",
+    "fait": "Climate Control Module : 1 comb Uranium",
+    "ligne": 161
+  },
+  "C13044": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeekeepingMode.java",
+    "extrait": "&& rand.nextFloat() < 0.02f * beeModifier.getGeneticDecay(queen.getGenome(), 1f);",
+    "fait": "Princesse ignoble usée : 2 % de chance de disparaître",
+    "ligne": 97
+  },
+  "C13045": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "if (mode.isOverworked(this, housing)) {",
+    "fait": "Reine surmenée : un contrôle fait par la ruche de Forestry",
+    "ligne": 556
+  },
+  "C13046": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "Bee.getFinalChance(entry.getValue() / 2f, speed, prodMod, 8f) * (float) entry.getKey().stackSize",
+    "fait": "Produits : demi-chance pour l’espèce inactive",
+    "ligne": 339
+  },
+  "Q13047": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/OnlytheBestFerti-AAAAAAAAAAAAAAAAAAACCQ==.json",
+    "extrait": "F1 is what you want to use when producing stuff.",
+    "fait": "Fertilité 1 pour produire",
+    "ligne": 20
+  },
+  "C13048": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "return (float) (2.8 * Math.pow(chance, 0.52)",
+    "fait": "Chance finale : 2,8 × b^0,52 …",
+    "ligne": 606
+  },
+  "C13049": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryModifier.java",
+    "extrait": "public float production = 2f;",
+    "fait": "Production sans upgrade : 2",
+    "ligne": 10
+  },
+  "C13050": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "this.mEUt = (int) ((float) baseEUtUsage * this.energyMod * usedDivider);",
+    "fait": "Consommation : 37 × énergie × accélération",
+    "ligne": 420
+  },
+  "C13051": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "else if (usedDivider > 2) this.mEUt += (32 * (usedDivider << (this.mSpeed - 2)));",
+    "fait": "Accélérations suivantes : + 32 × accélération × 2 puissance (rang - 2)",
+    "ligne": 422
+  },
+  "C13052": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "private boolean mLockedSpeed = true;",
+    "fait": "Accélération verrouillée au maximum par défaut",
+    "ligne": 110
+  },
+  "C13053": {
+    "depot": "magicbees",
+    "fichier": "src/main/java/magicbees/bees/Allele.java",
+    "extrait": "speedBlinding = new AlleleFloat(\"speedBlinding\", 2f, false, EnumBeeChromosome.SPEED);",
+    "fait": "Trait Blinding : vitesse 2",
+    "ligne": 115
+  },
+  "C13054": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "public static final int beeCycleLength = 550;",
+    "fait": "Un cycle d’abeille : 550 ticks",
+    "ligne": 102
+  },
+  "C13055": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "combInput = GTUtility.copyAmount(4, tComb);",
+    "fait": "4 combs par recette",
+    "ligne": 1068
+  },
+  "C13056": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "combOutput = GTOreDictUnificator.get(OrePrefixes.crushedPurified, materials, 4);",
+    "fait": "4 minerais purifiés par recette",
+    "ligne": 1069
+  },
+  "C13057": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.COPPER, new Materials[] { Materials.Copper }, Voltage.LV);",
+    "fait": "Comb Copper : recette LV",
+    "ligne": 519
+  },
+  "C13058": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.ALUMINIUM, new Materials[] { Materials.Aluminium }, Voltage.LV);",
+    "fait": "Comb Aluminium : recette LV",
+    "ligne": 609
+  },
+  "C13059": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "Materials.HydrochloricAcid.getFluid(fluidAmount);",
+    "fait": "Comb LV : Hydrochloric Acid",
+    "ligne": 1251
+  },
+  "C13060": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.LITHIUM, new Materials[] { Materials.Lithium }, Voltage.MV);",
+    "fait": "Comb Lithium : recette MV",
+    "ligne": 621
+  },
+  "C13061": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.THORIUM, new Materials[] { Materials.Thorium }, Voltage.MV);",
+    "fait": "Comb Thorium : recette MV",
+    "ligne": 641
+  },
+  "C13062": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "Materials.PhosphoricAcid.getFluid(fluidAmount);",
+    "fait": "Comb MV : Phosphoric Acid",
+    "ligne": 1254
+  },
+  "C13063": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.PLATINUM, new Materials[] { Materials.Platinum }, Voltage.HV);",
+    "fait": "Comb Platinum : recette HV",
+    "ligne": 615
+  },
+  "C13064": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.CHROME, new Materials[] { Materials.Chrome }, Voltage.HV);",
+    "fait": "Comb Chrome : recette HV",
+    "ligne": 613
+  },
+  "C13065": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "Materials.HydrofluoricAcid.getFluid(this.getFluidAmount());",
+    "fait": "Comb HV : Hydrofluoric Acid",
+    "ligne": 1257
+  },
+  "C13066": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.TITANIUM, new Materials[] { Materials.Titanium }, Voltage.EV);",
+    "fait": "Comb Titanium : recette EV",
+    "ligne": 611
+  },
+  "C13067": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.URANIUM, new Materials[] { Materials.Uranium }, Voltage.EV);",
+    "fait": "Comb Uranium : recette EV",
+    "ligne": 637
+  },
+  "C13068": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "default -> Materials.PhthalicAcid.getFluid(fluidAmount);",
+    "fait": "Comb EV et plus : Phthalic Acid",
+    "ligne": 1258
+  },
+  "C13069": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.TUNGSTEN, new Materials[] { Materials.Tungsten }, Voltage.IV);",
+    "fait": "Comb Tungsten : recette IV",
+    "ligne": 614
+  },
+  "C13070": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.IRIDIUM, new Materials[] { Materials.Iridium }, Voltage.IV);",
+    "fait": "Comb Iridium : recette IV",
+    "ligne": 617
+  },
+  "C13071": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.OSMIUM, new Materials[] { Materials.Osmium }, Voltage.IV);",
+    "fait": "Comb Osmium : recette IV",
+    "ligne": 619
+  },
+  "C13072": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.PALLADIUM, new Materials[] { Materials.Palladium }, Voltage.IV);",
+    "fait": "Comb Palladium : recette IV",
+    "ligne": 618
+  },
+  "C13073": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.NAQUADAH, new Materials[] { Materials.Naquadah }, Voltage.IV);",
+    "fait": "Comb Naquadah : recette IV",
+    "ligne": 639
+  },
+  "C13074": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.LUTETIUM, new Materials[] { Materials.Lutetium }, Voltage.IV);",
+    "fait": "Comb Lutetium : recette IV",
+    "ligne": 642
+  },
+  "C13075": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.NAQUADRIA, new Materials[] { Materials.Naquadria }, Voltage.LuV);",
+    "fait": "Comb Naquadria : recette LuV",
+    "ligne": 640
+  },
+  "C13076": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.TRINIUM, new Materials[] { Materials.Trinium }, Voltage.ZPM);",
+    "fait": "Comb Trinium : recette ZPM",
+    "ligne": 810
+  },
+  "C13077": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.NEUTRONIUM, new Materials[] { Materials.Neutronium }, Voltage.UHV);",
+    "fait": "Comb Neutronium : recette UHV",
+    "ligne": 643
+  },
+  "C13078": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "return 9 * this.getSimpleTime() / 3;",
+    "fait": "Quantité d’acide : 9 × temps simple ÷ 3",
+    "ligne": 1274
+  },
+  "C13079": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "return 128 * (Math.max(1, this.ordinal()));",
+    "fait": "Temps simple : 128 × rang de tension",
+    "ligne": 1281
+  },
+  "C13080": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "return this.getVoltage() * 3 / 4;",
+    "fait": "Énergie : trois quarts de la tension",
+    "ligne": 1212
+  },
+  "C13081": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "return 64 + this.ordinal() * 32;",
+    "fait": "Durée : 64 + 32 × rang, en ticks",
+    "ligne": 1269
+  },
+  "C13082": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "fluidOutput = PTConcentrate.getFluidOrGas(2_000);",
+    "fait": "Comb Platinum : 2 000 L de Platinum Concentrate",
+    "ligne": 1053
+  },
+  "C13083": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "durationTicks = volt.getComplexTime() * 10;",
+    "fait": "Comb Platinum : durée × 10",
+    "ligne": 1054
+  },
+  "C13084": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "fluidOutput = AcidicIridiumSolution.getFluidOrGas(1_000);",
+    "fait": "Comb Iridium : 1 000 L d’Acidic Iridium Solution",
+    "ligne": 1062
+  },
+  "C13085": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "durationTicks = volt.getComplexTime() * 14;",
+    "fait": "Comb Iridium : durée × 14",
+    "ligne": 1063
+  },
+  "C13086": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "fluidOutput = AcidicOsmiumSolution.getFluidOrGas(1_000);",
+    "fait": "Comb Osmium : 1 000 L d’Acidic Osmium Solution",
+    "ligne": 1044
+  },
+  "C13087": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "durationTicks = volt.getComplexTime() * 17;",
+    "fait": "Comb Osmium : durée × 17",
+    "ligne": 1045
+  },
+  "C13088": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "fluidOutput = Materials.Neutronium.getMolten(4 * INGOTS);",
+    "fait": "Comb Neutronium : 4 lingots de Neutronium fondu",
+    "ligne": 1035
+  },
+  "C13089": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "durationTicks = volt.getComplexTime() * 17;",
+    "fait": "Comb Neutronium : durée × 17",
+    "ligne": 1036
+  },
+  "C13090": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "requiresCleanroom = volt.compareTo(Voltage.IV) > 0;",
+    "fait": "Cleanroom au-dessus de l’IV",
+    "ligne": 1074
+  },
+  "C13091": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "requiresCleanroom = volt.compareTo(Voltage.EV) > 0;",
+    "fait": "Comb Iridium : Cleanroom",
+    "ligne": 1065
+  },
+  "C13092": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": ".metadata(CLEANROOM, false)",
+    "fait": "Large Chemical Reactor : jamais de Cleanroom",
+    "ligne": 399
+  },
+  "C13093": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": "new ItemStack[] { CropsNHItemList.oilBerry.get(6), GTBees.drop.getStackForType(DropType.OIL),",
+    "fait": "Comb Oil : 6 Oil Berry, 1 Oil Drop et de la cire",
+    "ligne": 829
+  },
+  "C13094": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": "new int[] { 100 * 100, 100 * 100, 50 * 100 },",
+    "fait": "Comb Oil : 100 % de baies, 100 % de goutte, 50 % de cire",
+    "ligne": 831
+  },
+  "C13095": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Oil.getFluid(100))",
+    "fait": "Oil Berry : 100 L d’Oil au Fluid Extractor",
+    "ligne": 837
+  },
+  "C13096": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemDrop.java",
+    "extrait": "Materials.OilHeavy.getFluid(100L),",
+    "fait": "Oil Drop : 100 L de Heavy Oil",
+    "ligne": 113
+  },
+  "C13097": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "new ItemStack[] { GTOreDictUnificator.get(OrePrefixes.dust, Materials.Salt, 6),",
+    "fait": "Comb Salt : 6 Salt",
+    "ligne": 628
+  },
+  "C13098": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.RockSalt, 6), ItemList.FR_Wax.get(1),",
+    "fait": "Comb Salt : 6 Rock Salt",
+    "ligne": 629
+  },
+  "C13099": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "new ItemStack[] { Materials.Phosphorus.getDust(1), Materials.TricalciumPhosphate.getDust(2),",
+    "fait": "Comb Phosphorus : 1 Phosphorus et 2 Tricalcium Phosphate",
+    "ligne": 223
+  },
+  "C13100": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "new int[] { 100 * 100, 100 * 100, 100 * 100 },",
+    "fait": "Comb Phosphorus : 100 %",
+    "ligne": 225
+  },
+  "C13101": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addFluidExtractorProcess(CombType.HELIUM, Materials.Helium.getGas(250), Voltage.HV);",
+    "fait": "Comb Helium : 250 L",
+    "ligne": 949
+  },
+  "C13102": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addFluidExtractorProcess(CombType.OXYGEN, Materials.Oxygen.getGas(500), Voltage.MV);",
+    "fait": "Comb Oxygen : 500 L",
+    "ligne": 954
+  },
+  "C13103": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "public void addAutoclaveProcess(CombType comb, Materials aMaterial, Voltage volt, int circuitNumber) {",
+    "fait": "Voie Autoclave définie mais jamais appelée",
+    "ligne": 973
+  },
+  "C13104": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "if (!this.mOutputQueue.isEmpty()) return;",
+    "fait": "File de sortie pleine : la machine ne repart pas",
+    "ligne": 566
+  },
+  "C13105": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "if (doesAutoOutput() && !isOutputEmpty() && tileEntity.getFrontFacing() != mMainFacing) {",
+    "fait": "L’éjection part par la face de sortie, différente de la face avant",
+    "ligne": 670
+  },
+  "C13106": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "if (hatchEnergy.mTier < VoltageIndex.LuV) {",
+    "fait": "Energy Hatch LuV au minimum",
+    "ligne": 811
+  },
+  "C13107": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": ".duration(5 * MINUTES)",
+    "fait": "5 min",
+    "ligne": 183
+  },
+  "C13108": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": ".metadata(RESEARCH_ITEM, gregtech.api.enums.ItemList.Machine_IndustrialApiary.get(1))",
+    "fait": "Recherche sur l’Industrial Apiary",
+    "ligne": 170
+  },
+  "C13109": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": ".metadata(SCANNING, new Scanning(2 * MINUTES + 50 * SECONDS, TierEU.RECIPE_ZPM))",
+    "fait": "Scan : 2 min 50 s, ZPM",
+    "ligne": 171
+  },
+  "C13110": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "gregtech.api.enums.ItemList.Machine_IndustrialApiary.get(64L),",
+    "fait": "64 Industrial Apiary",
+    "ligne": 173
+  },
+  "C13111": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "gregtech.api.enums.ItemList.IndustrialApiary_Upgrade_Acceleration_8_Upgraded.get(64L),",
+    "fait": "64 Upgraded Acceleration Upgrade x256",
+    "ligne": 174
+  },
+  "C13112": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "gregtech.api.enums.ItemList.IndustrialApiary_Upgrade_STABILIZER.get(64L),",
+    "fait": "64 Genetic Stabilizer Upgrade",
+    "ligne": 175
+  },
+  "C13113": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "gregtech.api.enums.ItemList.Robot_Arm_UV.get(16L),",
+    "fait": "16 Robot Arm UV",
+    "ligne": 176
+  },
+  "C13114": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UV), 16L })",
+    "fait": "16 circuits UV",
+    "ligne": 177
+  },
+  "C13115": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "MaterialsAlloy.INDALLOY_140.getFluidStack(3 * STACKS + 8 * INGOTS),",
+    "fait": "28 800 L d’Indalloy 140",
+    "ligne": 179
+  },
+  "C13116": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "Materials.Honey.getFluid(20_000))",
+    "fait": "20 000 L de Honey",
+    "ligne": 180
+  },
+  "C13117": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "IndustrialApiaryUpgrade_PRODUCTION,",
+    "fait": "Upgraded Acceleration : 8 Production Upgrades",
+    "ligne": 146
+  },
+  "C13118": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialApiary.java",
+    "extrait": "AccelerationUpgrades[7].get(1),",
+    "fait": "Upgraded Acceleration : 1 Acceleration Upgrade x256",
+    "ligne": 150
+  },
+  "C13119": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".beginStructureBlock(15, 17, 15, true)",
+    "fait": "Mega Apiary : 15 × 17 × 15",
+    "ligne": 438
+  },
+  "C13120": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".addController(StatCollector.translateToLocal(\"gt.mbtt.structure.front_center_9th_layer\"))",
+    "fait": "Contrôleur : devant, au centre, 9e couche",
+    "ligne": 440
+  },
+  "C13121": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "\"455\",",
+    "fait": "455 blocs de terre ou d’herbe",
+    "ligne": 442
+  },
+  "C13122": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".addCasing(\"190-200\", Casings.BronzePlatedBricks.getLocalizedName(), false)",
+    "fait": "190 à 200 Bronze Plated Bricks",
+    "ligne": 445
+  },
+  "C13123": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "checkCasingMin(errors, this.mCasing, 190);",
+    "fait": "190 Bronze Plated Bricks au minimum",
+    "ligne": 809
+  },
+  "C13124": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "\"185\",",
+    "fait": "185 Wood Planks",
+    "ligne": 447
+  },
+  "C13125": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".addCasing(\"121\", StatCollector.translateToLocal(\"gt.mbtt.structure.any_tiered_glass\"), true)",
+    "fait": "121 verres d’un même tier",
+    "ligne": 450
+  },
+  "C13126": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".addCasing(\"34\", StatCollector.translateToLocal(\"kubatech.multiblock.MegaIndustrialApiary.water\"), false)",
+    "fait": "34 blocs d’eau",
+    "ligne": 451
+  },
+  "C13127": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".fillStructureWithWater(aBaseMetaTileEntity, getExtendedFacing(), struct, 7, 8, 0, 'W')) {",
+    "fait": "L’eau se pose seule",
+    "ligne": 580
+  },
+  "C13128": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "\"24\",",
+    "fait": "24 Alveary Fan",
+    "ligne": 453
+  },
+  "C13129": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "\"20\",",
+    "fait": "20 Alveary Heater",
+    "ligne": 457
+  },
+  "C13130": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "\"20\",",
+    "fait": "20 Alveary Hygroregulator",
+    "ligne": 461
+  },
+  "C13131": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".addCasing(\"18\", StatCollector.translateToLocal(\"kubatech.multiblock.MegaIndustrialApiary.alveary\"), false)",
+    "fait": "18 Alveary",
+    "ligne": 464
+  },
+  "C13132": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "\"12\",",
+    "fait": "12 Alveary Stabiliser",
+    "ligne": 466
+  },
+  "C13133": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".addCasing(\"9\", StatCollector.translateToLocal(\"kubatech.multiblock.MegaIndustrialApiary.apiary\"), false)",
+    "fait": "9 Apiary",
+    "ligne": 469
+  },
+  "C13134": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".addCasing(\"9\", StatCollector.translateToLocal(\"kubatech.multiblock.MegaIndustrialApiary.wood_slab\"), false)",
+    "fait": "9 Wood Slab",
+    "ligne": 470
+  },
+  "C13135": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".atLeast(InputBus, OutputBus, Energy, Maintenance)",
+    "fait": "Hatches sur les Bronze Plated Bricks",
+    "ligne": 217
+  },
+  "C13136": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "if (this.glassTier < hatchEnergy.getTierForStructure()) {",
+    "fait": "Verre au moins au tier de l’Energy Hatch",
+    "ligne": 804
+  },
+  "C13137": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "if (missingFlowers) {",
+    "fait": "Fleurs manquantes : arrêt",
+    "ligne": 646
+  },
+  "C13138": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "if (beeRoot.getType(queen) != EnumBeeType.QUEEN) return false;",
+    "fait": "Seules les reines entrent",
+    "ligne": 281
+  },
+  "C13139": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "private static final int SWARMER_JELLY_COST = 100;",
+    "fait": "Swarmer : 100 Royal Jelly",
+    "ligne": 146
+  },
+  "C13140": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "private static final int SWARMER_PROCESSING_TICKS = 1200;",
+    "fait": "Swarmer : 60 s de base",
+    "ligne": 148
+  },
+  "C13141": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "princess.setIsNatural(false);",
+    "fait": "Swarmer : princesse ignoble",
+    "ligne": 998
+  },
+  "C13142": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "if (beeCount != 0) {",
+    "fait": "Changement de mode : machine vide",
+    "ligne": 545
+  },
+  "Q13143": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/IAADDS-AAAAAAAAAAAAAAAAAAAM1A==.json",
+    "extrait": "Uses 1 Amp LuV per queen.",
+    "fait": "Mega Apiary : 1 A LuV par reine",
+    "ligne": 24
+  },
+  "C13144": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "this.lEUt = -(long) ((double) GTValues.V[NORMAL_MODE_VOLTAGE_INDEX] * (double) mMaxSlots * 0.99d);",
+    "fait": "Consommation : 99 % de la tension LuV par emplacement, même vide",
+    "ligne": 675
+  },
+  "C13145": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "else if (mSecondaryMode == 0) mMaxSlots = (int) (v / GTValues.V[NORMAL_MODE_VOLTAGE_INDEX]);",
+    "fait": "Emplacements : puissance d’entrée ÷ tension LuV",
+    "ligne": 565
+  },
+  "C13146": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "if (beeCount > mMaxSlots) return SimpleCheckRecipeResult.ofFailure(\"MegaApiary_slotoverflow\");",
+    "fait": "Trop de reines : arrêt",
+    "ligne": 644
+  },
+  "C13147": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "private static final int NORMAL_PROCESSING_TICKS = 100;",
+    "fait": "Cycle de 100 ticks",
+    "ligne": 147
+  },
+  "C13148": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "private static final int BEE_ACCELERATION = 64;",
+    "fait": "Accélération x64",
+    "ligne": 145
+  },
+  "C13149": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "private static final float MAX_PRODUCTION_MODIFIER_FROM_UPGRADES = 17.19926784f;",
+    "fait": "Production de 8 upgrades",
+    "ligne": 151
+  },
+  "C13150": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": ".forEach((key, value) -> specialDrops.add(new BeeDrop(key, value, beeSpeed)));",
+    "fait": "Les spécialités sortent toujours",
+    "ligne": 916
+  },
+  "C13151": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/api/implementations/KubaTechGTMultiBlockBase.java",
+    "extrait": "return Math.log((double) getMaxInputEu() / 8d) / ln4 + 1e-8d;",
+    "fait": "Tier exact : log4 de la puissance d’entrée ÷ 8",
+    "ligne": 135
+  },
+  "C13152": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "int maxConsume = beeCount * 40;",
+    "fait": "40 Royal Jelly par reine et par cycle",
+    "ligne": 650
+  },
+  "C13153": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEMegaIndustrialApiary.java",
+    "extrait": "boosted += (((double) maxConsume - (double) toConsume) / (double) maxConsume) * 2d;",
+    "fait": "Royal Jelly : jusqu’à + 200 %",
+    "ligne": 663
+  },
+  "C13154": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "if (!drainEnergyForProcess(this.mEUt)) {",
+    "fait": "Pas assez d’énergie : le travail se bloque",
+    "ligne": 593
+  },
+  "C13155": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "speed8upgraded.blacklistedUpgrades.add(production.id);",
+    "fait": "Upgraded Acceleration et Production Upgrade s’excluent",
+    "ligne": 229
+  },
+  "C13156": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.production = 17.19926784f;",
+    "fait": "Upgraded Acceleration : production de 8 Production Upgrades",
+    "ligne": 32
+  },
+  "C13157": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTApiaryUpgrade.java",
+    "extrait": "mods.lifespan /= GTUtility.powInt(1.5f, n);",
+    "fait": "Lifespan Upgrade : durée de vie ÷ 1,5 chacun",
+    "ligne": 90
+  },
+  "C13158": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEIndustrialApiary.java",
+    "extrait": "return getBaseMetaTileEntity().isUniversalEnergyStored(V[mSpeed] * 8L);",
+    "fait": "Démarrage : réserve de 8 fois la tension du rang d’accélération",
+    "ligne": 468
+  }
+}
