@@ -105,7 +105,7 @@ Une grosse cellule ajoute de la place, pas des types.
 - **Plus tard, utilise un Crafting Input Bus (ME) sur les multiblocs à recettes variées.** Il traite chaque pattern à part et ignore les autres bus. Il demande l'Assembly Line et refuse les fluides ; le Crafting Input Buffer (ME), qui les accepte, arrive en UEV.<Ref id="C46 Q26" />
 </Recommande>
 <AEviter>
-- **Laisser saturer un Output Bus (ME).** Il vide son cache dans l'ordre : un seul objet refusé bloque tous les suivants.<Ref id="Q28" />
+- **Laisser saturer un Output Bus (ME).** Un produit que le réseau refuse reste dans son cache. Quand le cache est plein, le multibloc s'arrête.<Ref id="C815 C816 C818" />
 - **Un Advanced Stocking Input Bus (ME) sur le réseau principal.** Il aspire tout seul les 16 premiers types d'objets. Place-le sur un sous-réseau.<Ref id="Q10" />
 </AEviter>
 
