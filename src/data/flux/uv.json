@@ -1,0 +1,245 @@
+{
+  "flux-uv-chantiers": {
+    "titre": "Les verrous de l'UV",
+    "alt": "Les pièces UV et les coils à 9 900 K donnent l'UV Energy Hatch. La biologie et le calcul donnent les Wetware Mainframes, l'eau de grade 5 donne les wafers QPIC, et tout se rejoint dans la fusion MK III. L'espace mène au Cosmic Neutronium.",
+    "noeuds": {
+      "pi": {
+        "t": "Pièces UV",
+        "g": "entree"
+      },
+      "co": {
+        "t": "Coils à 9 900 K",
+        "g": "entree"
+      },
+      "eh": {
+        "t": "UV Energy Hatch"
+      },
+      "bi": {
+        "t": "Biologie",
+        "s": "Stemcells, wetware"
+      },
+      "qc": {
+        "t": "Quantum Computer",
+        "s": "et Research Station"
+      },
+      "ea": {
+        "t": "Eau de grade 5",
+        "s": "wafers QPIC"
+      },
+      "wm": {
+        "t": "12 Wetware Mainframes",
+        "g": "verrou"
+      },
+      "fu": {
+        "t": "Fusion MK III"
+      },
+      "t7": {
+        "t": "Fusée T7"
+      },
+      "bp": {
+        "t": "Black Plutonium",
+        "s": "Pluto, Makemake"
+      },
+      "cn": {
+        "t": "Cosmic Neutronium",
+        "g": "verrou"
+      },
+      "uh": {
+        "t": "Pièces UHV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "pi",
+        "eh"
+      ],
+      [
+        "co",
+        "eh"
+      ],
+      [
+        "eh",
+        "ea"
+      ],
+      [
+        "eh",
+        "t7"
+      ],
+      [
+        "bi",
+        "wm"
+      ],
+      [
+        "qc",
+        "wm"
+      ],
+      [
+        "wm",
+        "fu"
+      ],
+      [
+        "ea",
+        "fu"
+      ],
+      [
+        "t7",
+        "bp"
+      ],
+      [
+        "bp",
+        "cn"
+      ],
+      [
+        "cn",
+        "uh"
+      ],
+      [
+        "fu",
+        "uh"
+      ]
+    ]
+  },
+  "flux-uv-wetware": {
+    "titre": "De la culture au Mainframe",
+    "alt": "Le Bacteria mène à l'Ova Evolutionis, puis au milieu de culture et aux Stemcells. Avec une carte wetware, ils font le NeuroCPU, puis les circuits wetware jusqu'au Mainframe.",
+    "noeuds": {
+      "ba": {
+        "t": "Bacteria",
+        "s": "Brewing Machine",
+        "g": "entree"
+      },
+      "ov": {
+        "t": "Ova Evolutionis",
+        "s": "15 % de réussite",
+        "g": "verrou"
+      },
+      "mi": {
+        "t": "Raw Growth Catalyst Medium",
+        "s": "Bacterial Vat"
+      },
+      "st": {
+        "t": "Milieu stérilisé",
+        "s": "Fluid Heater IV",
+        "g": "produit"
+      },
+      "sc": {
+        "t": "Stemcells",
+        "s": "64 par recette",
+        "g": "produit"
+      },
+      "ca": {
+        "t": "Carte wetware gravée",
+        "g": "entree"
+      },
+      "ne": {
+        "t": "48 NeuroCPU",
+        "g": "produit"
+      },
+      "pr": {
+        "t": "Processors, Assemblies, Supercomputers",
+        "g": "produit"
+      },
+      "wm": {
+        "t": "Wetware Mainframe",
+        "s": "Assembly Line",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ba",
+        "ov"
+      ],
+      [
+        "ov",
+        "mi"
+      ],
+      [
+        "mi",
+        "st"
+      ],
+      [
+        "st",
+        "sc"
+      ],
+      [
+        "sc",
+        "ne"
+      ],
+      [
+        "ca",
+        "ne"
+      ],
+      [
+        "ne",
+        "pr"
+      ],
+      [
+        "pr",
+        "wm"
+      ]
+    ]
+  },
+  "flux-uv-plasma": {
+    "titre": "Le cycle de l'unité plasma",
+    "alt": "L'unité chauffe de 0 à 10 000 K avec 100 L de plasma, puis redescend à 0 K avec 2 000 L de Super Coolant. Chaque aller-retour ajoute 33 % ; au-dessus de 12 500 K, le lot est perdu.",
+    "noeuds": {
+      "z": {
+        "t": "0 K",
+        "g": "entree"
+      },
+      "c": {
+        "t": "Plasma d’hélium",
+        "s": "100 L, 10 s"
+      },
+      "h": {
+        "t": "10 000 K",
+        "g": "produit"
+      },
+      "x": {
+        "t": "Plus de 12 500 K",
+        "s": "lot perdu",
+        "g": "verrou"
+      },
+      "f": {
+        "t": "Super Coolant",
+        "s": "2 000 L, 20 s"
+      },
+      "r": {
+        "t": "+ 33 %",
+        "s": "trois fois : 99 %",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "z",
+        "c"
+      ],
+      [
+        "c",
+        "h"
+      ],
+      [
+        "c",
+        "x",
+        "trop de plasma"
+      ],
+      [
+        "h",
+        "f"
+      ],
+      [
+        "f",
+        "r"
+      ],
+      [
+        "f",
+        "z",
+        "recommence",
+        "retour"
+      ]
+    ]
+  }
+}

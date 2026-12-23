@@ -6,6 +6,7 @@ description: "The EV tier in 2.9.3: checking that you are there, project order, 
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
+import Flux from '../../../../components/Flux.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
 
@@ -44,6 +45,8 @@ The rocket forces you to unlock almost everything:
 ## Suggested project order
 
 The order is a player's opinion <Conseil />. The dependencies come from the recipes and quests.
+
+<Flux id="flux-ev-chantiers" legende="The “lock” boxes are what blocks you the longest." />
 
 | Step | Project | You need first | What it unlocks |
 |---|---|---|---|
@@ -103,7 +106,7 @@ An EV Energy Hatch and an EV Dynamo Hatch each take 2 Extreme Voltage Coils, at 
 | Large Gas Turbine, or Large Combustion Engine | Turbine from step 3, engine at step 7 | EV power. See below. |
 | Chemical Plant in Titanium | Mid-EV | Titanium casings = tier 5.<Ref id="Q4025" /> Used for Nitrobenzene. Not at the very start: it costs several stacks of titanium.<Ref id="Q4034" /> |
 
-Quadruple Input Hatches also arrive in EV: four fluids in a single hatch.<Ref id="Q4016" /> **If you have to choose**, take them in this order: Large Chemical Reactor, Distillation Tower, Ore Drilling Plant, then the ore processing trio. <Conseil />
+Quadruple Input Hatches also arrive in EV: four fluids in a single hatch.<Ref id="Q4016" /> For water, place a Water Reservoir: it gives you as much as you want, and turns into a hatch you put on the Distillation Tower.<Ref id="Q17401" /> **If you have to choose**, take them in this order: Large Chemical Reactor, Distillation Tower, Ore Drilling Plant, then the ore processing trio. <Conseil />
 
 ## Circuits: what they block
 
@@ -122,10 +125,14 @@ All four Nano circuits require a cleanroom.<Ref id="C4021 C4022 C4023 C4024" />
 
 The real lock is the EV Circuit Assembler. Walk back up its chain:
 
+<Flux id="flux-ev-nano" legende="From Radium to the rocket schematic: the line that leads to the 8 Nano Mainframes." />
+
 1. The machine takes an EV Emitter and 2 IV circuits.<Ref id="C4018 C4070 Q4005" /> Mainframes will do.
 2. The Emitter takes a Quantum Eye, 4 Platinum rods and 2 EV circuits.<Ref id="C4019" />
 3. The Quantum Eye takes an Ender Eye and 250 L of Radon.<Ref id="C4020" />
 4. Radon comes from Radium-226, which decays in 75 minutes. Before Mars, sift Nether Thorium.<Ref id="Q4006" />
+
+**After Mars, switch to the Radon loop.** You need Plutonium 239 and Uranium 238.<Ref id="Q17400" /> In the Large Chemical Reactor, 64 Plutonium Ingots, 1 Uranium Dust and 8,000 L of air give 800 L of Radon in 75 s. The Plutonium comes back as dust: smelt it again.<Ref id="C17400" /> Start it before IV, which uses a lot of Radon. <Conseil />
 
 You also need Epoxid for the boards.<Ref id="Q4014" /> See [Plastics](/en/lignes/plastiques/) and [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/).
 
@@ -158,6 +165,8 @@ An EV hatch adds 200 K to the coil heat: 100 K per tier above MV.<Ref id="C2043"
 | TPV-Alloy, 4,501 K<Ref id="C4003" /> | 4,701 K | Tungstensteel, 4,000 K; HSS-G, 4,200 K<Ref id="C4005 C4004" /> |
 
 You cannot skip Nichrome. With its 3,801 K, it does not cook Tungstensteel either.
+
+<Flux id="flux-ev-chaleur" legende="Each coil set cooks the metal of the next one." />
 
 ### The TPV-Alloy coil wall
 
@@ -264,7 +273,7 @@ Leave Nano Mainframes, Indium and HSS-G as manual orders at first. A Level Maint
 
 Titania, Scheelinium and Platina only grow in machines.<Ref id="C4053" /> Start with Titania. <Conseil /> Method: [Seeds](/en/cultures/graines/).
 
-On the bee side, the Titanium one is bred from Aluminium and Redstone. It needs a Titanium block.<Ref id="Q4041" /> Only start breeding if you already have one. <Conseil />
+On the bee side, the Titanium one is bred from Aluminium and Redstone. It needs a Titanium block.<Ref id="Q4041" /> Only start breeding if you already have one. <Conseil /> To get into it: [Getting started with bees](/en/abeilles/debuter/).
 
 ## Stocks to build before IV
 
@@ -275,6 +284,7 @@ On the bee side, the Titanium one is bred from Aluminium and Redstone. It needs 
 | Tungsten Ingot | 64 <Conseil /> | IV motor cables,<Ref id="C4048" /> to be sheathed in Polyphenylene Sulfide<Ref id="Q4013" /> |
 | Platinum Residue | Keep all of it | Rhodium, Ruthenium, Osmium and Iridium in IV<Ref id="Q4010" /> |
 | Indium | A slow, continuous production | Heavy demand later<Ref id="Q4011" /> |
+| Fiber Reinforced Epoxid Sheet | 64 <Conseil /> | Boards for the IV circuit line<Ref id="Q17403" /> |
 | Desh | As much as possible | Next rocket<Ref id="Q4008" /> |
 
 *Math: 64 Tungstensteel Ingots × 125 s<Ref id="C4005" /> = 8,000 s, about 2 h 13 in an EBF without overclock.* Do keep the platinum residue: it contains Iridium, and the IV Emitter takes 4 rods of it.<Ref id="Q4010 C4049" />
@@ -306,6 +316,8 @@ All ticked: [IV](/en/progression/iv/).
 - **Start the long waits early**: Radium, TPV-Alloy coils, platline. <Conseil />
 - **Go through The End before Mars.** Bring back End Stone by the stacks and look for ore asteroids. <Conseil />
 - **Add a second EBF from the Nichrome coils on.** Keep the old one for steel and Aluminium. <Conseil />
+- **Place a Magnum Torch**: no more monsters within 64 blocks around, 32 in height.<Ref id="Q17402" />
+- **Copy your hatches with a Data Orb**: it takes the settings of several hatches of a multiblock and pastes them onto another one.<Ref id="Q17404" />
 </Recommande>
 
 ## Avoid

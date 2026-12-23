@@ -6,6 +6,7 @@ description: "Le tier EV en 2.9.3 : vérifier que tu y es, ordre des chantiers, 
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
+import Flux from '../../../components/Flux.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
 
@@ -44,6 +45,8 @@ La fusée te force à presque tout débloquer :
 ## Ordre conseillé des chantiers
 
 L'ordre est un avis de joueur <Conseil />. Les dépendances, elles, viennent des recettes et des quêtes.
+
+<Flux id="flux-ev-chantiers" legende="Les cadres « verrou » sont ce qui bloque le plus longtemps." />
 
 | Étape | Chantier | Il te faut avant | Ce que ça débloque |
 |---|---|---|---|
@@ -103,7 +106,7 @@ Un Energy Hatch EV et un Dynamo Hatch EV prennent chacun 2 Extreme Voltage Coils
 | Large Gas Turbine, ou Large Combustion Engine | Turbine dès l'étape 3, moteur à l'étape 7 | Le courant EV. Voir plus bas. |
 | Chemical Plant en Titanium | Milieu d'EV | Casings Titanium = tier 5.<Ref id="Q4025" /> Sert au Nitrobenzene. Pas au tout début : elle coûte plusieurs stacks de titane.<Ref id="Q4034" /> |
 
-Les Quadruple Input Hatches arrivent aussi en EV : quatre fluides dans un seul hatch.<Ref id="Q4016" /> **Si tu dois choisir**, prends dans cet ordre : Large Chemical Reactor, Distillation Tower, Ore Drilling Plant, puis le trio de traitement du minerai. <Conseil />
+Les Quadruple Input Hatches arrivent aussi en EV : quatre fluides dans un seul hatch.<Ref id="Q4016" /> Pour l'eau, pose un Water Reservoir : il en donne à volonté, et devient une hatch à poser sur la Distillation Tower.<Ref id="Q17401" /> **Si tu dois choisir**, prends dans cet ordre : Large Chemical Reactor, Distillation Tower, Ore Drilling Plant, puis le trio de traitement du minerai. <Conseil />
 
 ## Circuits : ce qu'ils bloquent
 
@@ -122,10 +125,14 @@ Les quatre circuits Nano demandent une cleanroom.<Ref id="C4021 C4022 C4023 C402
 
 Le vrai verrou est le Circuit Assembler EV. Remonte sa chaîne :
 
+<Flux id="flux-ev-nano" legende="Du Radium au plan de vol : la chaîne qui mène aux 8 Nano Mainframes." />
+
 1. La machine demande un Emitter EV et 2 circuits IV.<Ref id="C4018 C4070 Q4005" /> Des Mainframes conviennent.
 2. L'Emitter demande un Quantum Eye, 4 tiges de Platinum et 2 circuits EV.<Ref id="C4019" />
 3. Le Quantum Eye demande un Ender Eye et 250 L de Radon.<Ref id="C4020" />
 4. Le Radon vient du Radium-226, qui décroît en 75 minutes. Avant Mars, tamise le Thorium du Nether.<Ref id="Q4006" />
+
+**Après Mars, passe à la boucle de Radon.** Il faut du Plutonium 239 et de l'Uranium 238.<Ref id="Q17400" /> Au Large Chemical Reactor, 64 Plutonium Ingots, 1 Uranium Dust et 8 000 L d'air donnent 800 L de Radon en 75 s. Le Plutonium revient en poudre : refonds-le.<Ref id="C17400" /> Lance-la avant l'IV, qui consomme beaucoup de Radon. <Conseil />
 
 Il te faut aussi de l'Epoxid pour les cartes.<Ref id="Q4014" /> Voir [Plastiques](/lignes/plastiques/) et [Circuits et cleanroom](/lignes/circuits-et-cleanroom/).
 
@@ -158,6 +165,8 @@ Un hatch EV ajoute 200 K à la chaleur des coils : 100 K par tier au-dessus de M
 | TPV-Alloy, 4 501 K<Ref id="C4003" /> | 4 701 K | Tungstensteel, 4 000 K ; HSS-G, 4 200 K<Ref id="C4005 C4004" /> |
 
 Tu ne peux pas sauter le Nichrome. Avec ses 3 801 K, il ne cuit pas non plus le Tungstensteel.
+
+<Flux id="flux-ev-chaleur" legende="Chaque jeu de coils cuit le métal du suivant." />
 
 ### Le mur des coils TPV-Alloy
 
@@ -264,7 +273,7 @@ Laisse les Nano Mainframes, l'Indium et le HSS-G en commande à la main au débu
 
 Titania, Scheelinium et Platina ne poussent qu'en machine.<Ref id="C4053" /> Commence par Titania. <Conseil /> Méthode : [Graines](/cultures/graines/).
 
-Côté abeilles, celle du Titanium se croise à partir d'Aluminium et de Redstone. Elle demande un bloc de Titanium.<Ref id="Q4041" /> Ne lance un élevage que si tu en as déjà un. <Conseil />
+Côté abeilles, celle du Titanium se croise à partir d'Aluminium et de Redstone. Elle demande un bloc de Titanium.<Ref id="Q4041" /> Ne lance un élevage que si tu en as déjà un. <Conseil /> Pour t'y mettre : [Débuter avec les abeilles](/abeilles/debuter/).
 
 ## Stocks à constituer avant l'IV
 
@@ -275,6 +284,7 @@ Côté abeilles, celle du Titanium se croise à partir d'Aluminium et de Redston
 | Tungsten Ingot | 64 <Conseil /> | Câbles des moteurs IV,<Ref id="C4048" /> à gainer de Polyphenylene Sulfide<Ref id="Q4013" /> |
 | Platinum Residue | Tout garder | Rhodium, Ruthenium, Osmium et Iridium en IV<Ref id="Q4010" /> |
 | Indium | Une production lente et continue | Grosse demande plus tard<Ref id="Q4011" /> |
+| Fiber Reinforced Epoxid Sheet | 64 <Conseil /> | Cartes de la ligne de circuits IV<Ref id="Q17403" /> |
 | Desh | Autant que possible | Fusée suivante<Ref id="Q4008" /> |
 
 *Calcul : 64 Tungstensteel Ingots × 125 s<Ref id="C4005" /> = 8 000 s, environ 2 h 13 dans un EBF sans overclock.* Garde bien le résidu de platine : il contient l'Iridium, et l'Emitter IV en prend 4 tiges.<Ref id="Q4010 C4049" />
@@ -306,6 +316,8 @@ La 2.9.0 a refait la forme de plusieurs multiblocs, dont la Large Combustion Eng
 - **Lance les longues attentes en avance** : Radium, coils TPV-Alloy, platline. <Conseil />
 - **Passe par The End avant Mars.** Rapporte de l'End Stone par stacks et cherche les astéroïdes à minerai. <Conseil />
 - **Ajoute un deuxième EBF dès les coils Nichrome.** Garde l'ancien pour l'acier et l'Aluminium. <Conseil />
+- **Pose une Magnum Torch** : plus de monstres à 64 blocs autour, 32 en hauteur.<Ref id="Q17402" />
+- **Copie tes hatches avec un Data Orb** : il reprend les réglages de plusieurs hatches d'un multibloc et les colle sur un autre.<Ref id="Q17404" />
 </Recommande>
 
 ## À éviter

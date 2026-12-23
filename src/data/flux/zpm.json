@@ -1,0 +1,197 @@
+{
+  "flux-zpm-chantiers": {
+    "titre": "Les verrous du ZPM",
+    "alt": "L'Europium donne les composants et les wafers, grâce à l'eau de grade 3, puis les Energy Hatches ZPM. L'Enriched Naquadah donne les coils Trinium. Le MK II et le Neutronium mènent ensemble à l'UV.",
+    "noeuds": {
+      "eu": {
+        "t": "Europium",
+        "s": "1 920 lingots",
+        "g": "verrou"
+      },
+      "co": {
+        "t": "Composants ZPM"
+      },
+      "ea": {
+        "t": "Eau de grade 3"
+      },
+      "eh": {
+        "t": "ZPM Energy Hatches"
+      },
+      "en": {
+        "t": "Enriched Naquadah",
+        "g": "entree"
+      },
+      "nf": {
+        "t": "Naquarite Foil"
+      },
+      "ct": {
+        "t": "Coils Trinium"
+      },
+      "hi": {
+        "t": "HIP Unit"
+      },
+      "mk": {
+        "t": "Fusion MK II"
+      },
+      "am": {
+        "t": "Americium et Tritanium"
+      },
+      "nt": {
+        "t": "Neutronium",
+        "s": "9 000 K"
+      },
+      "uv": {
+        "t": "L'UV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "eu",
+        "co"
+      ],
+      [
+        "co",
+        "ea"
+      ],
+      [
+        "ea",
+        "eh"
+      ],
+      [
+        "en",
+        "nf"
+      ],
+      [
+        "nf",
+        "ct"
+      ],
+      [
+        "co",
+        "hi"
+      ],
+      [
+        "eh",
+        "mk"
+      ],
+      [
+        "hi",
+        "mk"
+      ],
+      [
+        "mk",
+        "am"
+      ],
+      [
+        "ct",
+        "nt"
+      ],
+      [
+        "am",
+        "uv"
+      ],
+      [
+        "nt",
+        "uv"
+      ]
+    ]
+  },
+  "flux-zpm-naquarite": {
+    "titre": "De la Prismarine à la Naquarite Foil",
+    "alt": "La Prismarine devient cristal, gaz puis acide. L'acide et l'Enriched Naquadah donnent le Prismatic Naquadah, puis des feuilles composites et enfin la Naquarite Foil, avec du Netherite et du Manyullyn.",
+    "noeuds": {
+      "pr": {
+        "t": "Prismarine",
+        "g": "entree"
+      },
+      "pp": {
+        "t": "Prismarine Precipitate",
+        "s": "Chemical Plant",
+        "g": "produit"
+      },
+      "cr": {
+        "t": "Prismatic Crystal",
+        "s": "Laser Engraver",
+        "g": "produit"
+      },
+      "bo": {
+        "t": "Plasma de Boron",
+        "s": "fusion MK I",
+        "g": "entree"
+      },
+      "ga": {
+        "t": "Prismatic Gas",
+        "s": "Vacuum Furnace",
+        "g": "produit"
+      },
+      "ac": {
+        "t": "Prismatic Acid",
+        "s": "Vacuum Freezer",
+        "g": "produit"
+      },
+      "en": {
+        "t": "Enriched Naquadah",
+        "g": "entree"
+      },
+      "pn": {
+        "t": "Prismatic Naquadah",
+        "g": "produit"
+      },
+      "cs": {
+        "t": "Composite Sheet",
+        "g": "produit"
+      },
+      "ne": {
+        "t": "Netherite et Manyullyn",
+        "g": "entree"
+      },
+      "nf": {
+        "t": "Naquarite Foil",
+        "s": "128 pour 16 coils",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "pr",
+        "pp"
+      ],
+      [
+        "pp",
+        "cr"
+      ],
+      [
+        "cr",
+        "ga"
+      ],
+      [
+        "bo",
+        "ga"
+      ],
+      [
+        "ga",
+        "ac"
+      ],
+      [
+        "ac",
+        "pn"
+      ],
+      [
+        "en",
+        "pn"
+      ],
+      [
+        "pn",
+        "cs"
+      ],
+      [
+        "cs",
+        "nf"
+      ],
+      [
+        "ne",
+        "nf"
+      ]
+    ]
+  }
+}

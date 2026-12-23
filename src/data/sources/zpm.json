@@ -1277,5 +1277,75 @@
     "titre": "Changelog du pack, de 2.9.0 à 2.9.1",
     "consulte": "2026-12-23",
     "fait": "Compact Fusion : hatches laser retirées"
+  },
+  "Q17520": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/FusionReactorMKI-AAAAAAAAAAAAAAAAAAAErQ==.json",
+    "extrait": "granted 2/2 OC",
+    "fait": "Une recette MK I va deux fois plus vite dans un MK II",
+    "ligne": 36
+  },
+  "C17520": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.LuV), 'F', ItemList.Field_Generator_MV, 'T'",
+    "fait": "Fusion Coil Block : 1 Superconducting Coil Block, 4 circuits LuV, 2 Field Generators MV, 2 Neutron Reflectors",
+    "ligne": 3579
+  },
+  "C17521": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Casing_Fusion_Coil.get(1),",
+    "fait": "Controller de fusion : un Fusion Coil Block",
+    "ligne": 880
+  },
+  "C17522": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "addNetheritePartRecipe(OrePrefixes.plate, 1, 1);",
+    "fait": "Une plaque de Netherite : une nanoparticule liée",
+    "ligne": 437
+  },
+  "C17523": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "addNetheritePartRecipe(OrePrefixes.foil, 4, 1);",
+    "fait": "Quatre feuilles de Netherite : une nanoparticule liée",
+    "ligne": 445
+  },
+  "C17524": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "getModItem(EtFuturumRequiem.ID, \"netherite_block\", 1, missing),",
+    "fait": "Un bloc de Netherite : neuf nanoparticules liées",
+    "ligne": 454
+  },
+  "C17525": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "getModItem(EtFuturumRequiem.ID, \"netherite_block\", 4)",
+    "fait": "HIP Unit : quatre blocs de Netherite",
+    "ligne": 1145
+  },
+  "C17526": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "GGMaterial.incoloy903.getMolten(256 * 144)",
+    "fait": "HIP Unit : 256 lingots d’Incoloy-903 fondu",
+    "ligne": 1152
+  },
+  "C17528": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.PRISMATIC, 16),",
+    "fait": "Laser Engraver : avec 16 combs Prismatic, 16 Dim Prismarine donnent 32 Prismarine Shards au lieu de 16",
+    "ligne": 211
+  },
+  "C17527": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "Materials.NaquadahEnriched.getMolten(64 * 144)",
+    "fait": "HIP Unit : 64 lingots d’Enriched Naquadah fondu",
+    "ligne": 1153
   }
 }

@@ -6,6 +6,7 @@ description: "The LuV tier in 2.9.3: project order, Assembly Line, naquadah, Net
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
+import Flux from '../../../../components/Flux.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
 
@@ -21,6 +22,8 @@ The LuV hull is the easy part: 8 Rhodium-Plated Palladium plates for the casing,
 ## Recommended order
 
 Each step unlocks the next, unless noted otherwise.
+
+<Flux id="flux-luv-chantiers" legende="Three lines meet in the Fusion Reactor MK I." />
 
 | Step | What you need first | What it unlocks |
 |---|---|---|
@@ -77,8 +80,8 @@ The first ZPM circuit you can reach is the Quantum Mainframe.<Ref id="Q4406" /> 
 
 A LuV Energy Hatch needs 2 superconducting wires, 2 UHPIC chips and 2 LuV circuits, among other things.<Ref id="C4419 C4418 C4420" />
 
-1. **Superconducting wire**: the base runs in the EBF (Electric Blast Furnace) at 6000 K, in IV, for 3 min 30 per ingot.<Ref id="C4422" /> Start a dedicated furnace at the beginning of the tier. <Conseil />
-2. **Assembly**: 15 wires use up **one LuV Electric Pump** and 12,000 L of Helium.<Ref id="C4423 C4424 C4425" />
+1. **Superconducting wire**: the base runs in the EBF (Electric Blast Furnace) at 6000 K, in IV, for 3 min 30 per ingot.<Ref id="C4422" /> Start a dedicated furnace at the beginning of the tier. <Conseil /> The mix takes 4 Indium for 30 dusts.<Ref id="C17482" />
+2. **Assembly**: 15 wires use up **one LuV Electric Pump**, 10 Enderium tiny pipes and 12,000 L of Helium.<Ref id="C4423 C4424 C4425 C17481" />
 3. **UHPIC wafer**: one HPIC wafer, 8 Indium Gallium Phosphide dust and 576 L of molten Naquadah.<Ref id="C4426 C4427" />
 4. **Cutting**: one wafer gives 2 chips, in a cleanroom.<Ref id="C4428" />
 
@@ -87,6 +90,8 @@ Put two LuV Energy Hatches on a multiblock and it gets ZPM voltage.<Ref id="Q442
 ## Naquadah: the real line
 
 In IV, you smelt the Naquadah Oxide Mixture directly in the EBF. It's inefficient and you lose the byproducts.<Ref id="Q4407" /> In LuV, move to the full line.
+
+<Flux id="flux-luv-naquadah" legende="The P-507 goes back to extraction after the Autoclave." />
 
 1. **Acid attack**: EBF at 3000 K, with 3000 L of Fluoroantimonic Acid for 2 dust.<Ref id="C4430 C4431" />
 2. **Neutralization**, then **extraction**: 36,000 L of solution plus P-507 give 30,000 L of Naquadah Adamantium Solution.<Ref id="C4432" />
@@ -122,11 +127,13 @@ The reactor's Netherite plate needs Grade 1 purified water and Naquadah coils.<R
 
 **Netherite line**, in order:
 
+<Flux id="flux-luv-netherite" legende="The two Nether Wastes meet around the seed." />
+
 1. **Nether Air**: place a Vacuum Freezer with an Air Intake Hatch in the Nether.<Ref id="Q4431" /> 1000 L of air give 100 L of Nether Semifluid.<Ref id="C4452" />
-2. **Distillation**: 100,000 L give 8 Heavy Hellish Mud and 8000 L of Nefarious Gas.<Ref id="C4451 C4450" />
-3. **Poor Nether Waste**: crack 16,000 L of gas with 4000 L of Grade 1 water.<Ref id="C4511" /> The resulting oil is used to float the crushed netherrack. The froth then goes to the Vacuum Furnace, at 7200 K.<Ref id="C4512 C4513" />
+2. **Distillation**: 100,000 L give 8 Heavy Hellish Mud and 8000 L of Nefarious Gas.<Ref id="C4451 C4450" /> The tower also puts out six other fluids, including 380,000 L of Sulfur Dioxide: plan an output for each one.<Ref id="C17487" />
+3. **Poor Nether Waste**: crack 16,000 L of gas with 4000 L of Grade 1 water.<Ref id="C4511" /> With 1000 L of Grade 2 water, you get 18,000 L of oil instead of 12,000.<Ref id="C17488" /> The resulting oil is used to float the crushed netherrack, in a Flotation Cell. The crushing needs an IsaMill Grinding Machine and balls: Alumina ones are twice as effective as Soapstone ones.<Ref id="Q17480" /> The froth then goes to the Vacuum Furnace, at 7200 K.<Ref id="C4512 C4513" />
 4. **Rich Nether Waste**: 32 Heavy Hellish Mud for 16,000 L, in the Mixer, at ZPM voltage.<Ref id="C4508 C4453 C4454" />
-5. **Seed**: heated Netherite Scrap and 2000 L of Rich Nether Waste, 10% chance per try. The scrap is returned.<Ref id="C4509 C4455" />
+5. **Seed**: heated Netherite Scrap, at 100 L of lava each,<Ref id="C17489" /> and 2000 L of Rich Nether Waste, 10% chance per try. The scrap is returned.<Ref id="C4509 C4455" />
 6. **Brittle Netherite Scrap**: the seed and 16,000 L of Poor Nether Waste, 50% chance to get 3, and 50% to keep the seed.<Ref id="C4510 C4456 C4457" />
 7. **Nanoparticles**: macerate, then EBF at 7500 K with Hellish Metal.<Ref id="C4458" />
 8. **Dense Netherite Plate**: 36 bonded nanoparticles, dense Infused Gold plates and 128,000 L of Pyrotheum, at 7600 K, at ZPM voltage.<Ref id="C4459 C4462 C4460 C4461" />
@@ -143,8 +150,13 @@ Two pieces of Netherite Scrap are enough to get started, since they loop.<Ref id
 | Rich Nether Waste | 240,000 L | 120 × 2000 L |
 | Heavy Hellish Mud | 480 | 240,000 ÷ 16,000 × 32 |
 | Nether Semifluid | 6,000,000 L | 480 ÷ 8 × 100,000 L |
+| Poor Nether Waste | 624,000 L | 24 × 16,000 + 240,000 for the Rich Nether Waste |
+| Crushed netherrack | 3,840 | 624,000 ÷ 16,000 × 3000 = 117,000 L of froth, so 15 flotations of 256<Ref id="C17483 C17484" /> |
 
-That's 60 million liters of Nether Air. So the bottleneck is Nether air, not scrap. Start this step as soon as you can and let it run during the rest. <Conseil /> If you have bees, 8 Netherite combs double the bonded nanoparticles.<Ref id="C4464" />
+That's 60 million liters of Nether Air. So the bottleneck is the Vacuum Freezer, not scrap. A single Air Intake Hatch gives 5000 L per second,<Ref id="C17485" /> but one 1000 L run takes 10 s.<Ref id="C17486" />
+*Math: 60,000 runs × 10 s = 167 h without overclock. With an IV Energy Hatch, four overclocks: 10 h 25.*
+
+Start this step as soon as you can and let it run during the rest. <Conseil /> If you have bees, 8 Netherite combs double the bonded nanoparticles.<Ref id="C4464" /> See [Which bees to aim for](/en/abeilles/lesquelles/).
 
 ## Fusion Reactor MK I
 
@@ -164,6 +176,7 @@ Each Energy Hatch draws 2048 EU/t.<Ref id="Q4433" /> So the Europium startup tak
 |---|---|---|
 | Superconducting Coil Block | 33 | 32 in the structure, 1 in the controller's Fusion Coil Block<Ref id="C4468 C4478" /> |
 | UHPIC wafers | 48 | 32 for the controller, 16 for the hatches' 32 chips<Ref id="C4470 C4418" /> |
+| LuV Casings | 79 at least | 8 Rhodium-Plated Palladium plates each<Ref id="C4467 C4400" /> |
 | LuV Field Generators | 2 | controller<Ref id="C4471" /> |
 | Dense Naquadah Alloy plates | 4 | controller<Ref id="C4472" /> |
 | Dense Netherite Plate | 1 | controller<Ref id="C4473" /> |
@@ -173,7 +186,10 @@ A Superconducting Coil Block takes 64 **2x** superconducting wires and 1440 L of
 
 - **Trinium**: *33 × 1440 = 47,520 L, which is 330 ingots.*
 - **1x wires**: *33 × 128 + 32 (controller<Ref id="C4475" />) + 16 × 2 (hatches) = 4288.*
-- **LuV Electric Pumps**: *4288 ÷ 15 = 286.*
+- **EBF time**: *4288 wires = 2144 ingots,<Ref id="C4013" /> at 210 s each: 125 h in one furnace without overclock.* Each overclock halves this time. Put several furnaces on it. <Conseil />
+- **Indium for the wires**: *2144 ÷ 30 × 4 = 286.*
+- **Rhodium-Plated Palladium**: *79 × 8 = 632 plates.*
+- **LuV Electric Pumps**: *4288 ÷ 15 = 286, plus 1 per Energy Hatch,<Ref id="C17480" /> so 302.*
 - **Naquadah for the wafers**: *48 × 576 = 27,648 L, which is 192 ingots.*
 - **Indium Gallium Phosphide**: *48 × 8 = 384 dust*, just for the last wafer step.
 
@@ -275,6 +291,8 @@ To set thresholds and limits: [Minimum stocks](/en/ae2/stocks-minimum/).
 
 Next: [ZPM](/en/progression/zpm/).
 
+## Recommended
+
 <Recommande>
 
 - **Start the Netherite line early.** It only serves one plate at first, but it's the longest step. <Conseil />
@@ -283,6 +301,8 @@ Next: [ZPM](/en/progression/zpm/).
 - **Put an Auto Maintenance Hatch** on cleanroom machines. It repairs instantly, for a few materials.<Ref id="Q4430" />
 
 </Recommande>
+
+## Avoid
 
 <AEviter>
 

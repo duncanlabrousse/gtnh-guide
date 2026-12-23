@@ -6,6 +6,7 @@ description: "Getting through UV in 2.9.3: Wetware Mainframe, Quantum Computer, 
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
+import Flux from '../../../../components/Flux.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
 
@@ -19,6 +20,8 @@ import Sources from '../../../../components/Sources.astro';
 On this page, "UHV circuit" means the circuit's tier. So you make them well before you have UHV machines.
 
 ## Recommended order
+
+<Flux id="flux-uv-chantiers" legende="Biology, computation and water meet in MK III fusion." />
 
 1. **UV hull and parts.** The hull takes a 4x Naquadah Alloy cable, Osmium plates and PBI (Polybenzimidazole) plates.<Ref id="C4801" />
 2. **UV assembling**, with a Large Scale Auto-Assembler or an Ultimate Assembly Constructor.<Ref id="Q4803" />
@@ -38,7 +41,7 @@ Step 8 can start as soon as you have the UV Energy Hatch, without waiting for fu
 |---|---|---|
 | Electric Motor (UV) | 384 Americium fine wires, Neutronium, 9 ingots of molten Naquadria | <Ref id="C4803 C4804 C4805" /> |
 | UV Energy Hatch | 2 PPIC chips, 2 UV circuits, UV voltage recipe | <Ref id="C4808 C4809 C4810" /> |
-| UV Field Generator | **4 UHV circuits** | <Ref id="C4807" /> |
+| UV Field Generator | **4 UHV circuits** and 2 Gravistars. One Gravistar takes a Quantum Star and 2 ingots of molten Neutronium, in the Autoclave | <Ref id="C4807 C17564 C17565" /> |
 
 *Math: 6 slots × 64 fine wires = 384.*
 
@@ -60,6 +63,8 @@ The Assembly Line accepts a recipe up to four times the average voltage of its h
 You need a ZPM Circuit Assembling Machine, or a UV Energy Hatch on your circuit assembling multiblock.<Ref id="Q4805" />
 
 ### Getting biology started
+
+<Flux id="flux-uv-wetware" legende="From the culture to the Wetware Mainframe." />
 
 1. Produce Bacteria in the Brewing Machine. The vat is more efficient, but it already needs a culture.<Ref id="Q4806" />
 2. Build a Bacterial Vat. For Bacteria: Bismuth rods in the Radio Hatch and EV glass at minimum.<Ref id="Q4807" />
@@ -103,7 +108,7 @@ The Quantum Computer (QC) produces computation. The Research Station consumes it
 | Quantum Computer | 2 UV circuits, UV superconductor | <Ref id="C4866 C4869" /> |
 | Research Station | research on a ZPM Scanner, 4 UV circuits | <Ref id="C4867 C4868" /> |
 
-**Starter build.** Put 2 APUs (Tier 3) and 2 Cooling Cores in each of the two racks. The quest announces 1,920 computation per second for 393,215 EU/t.<Ref id="Q4813" /> The code gives 960, which is plenty.<Ref id="C10021 C10015" /> Details and settings: [TecTech](/en/avance/tectech-et-lasers/). The Wetware Mainframe needs 64 per second, for a total of 24,000, with 50,000 EU/t at 4 A to the station, or 200,000 EU/t.<Ref id="C4858 C4859 C4860 C10056" /> The Crystal Mainframe can stand in for the APU, with 120 base computation.<Ref id="C4891" />
+**Starter build.** Put 2 APUs (Tier 3) and 2 Cooling Cores in each of the two racks. The quest announces 1,920 computation per second for 393,215 EU/t.<Ref id="Q4813" /> The code confirms it: *4 × 240 × 2 = 1,920.*<Ref id="C17560 C10015" /> Don't mix them up with APUs (Tier 2), at 120 base: they would only give 960.<Ref id="C17561 C17562" /> An APU (Tier 3) is made in the Extreme Crafting Table, with 2 UV, 4 LuV and 16 IV circuits.<Ref id="C17563" /> Details and settings: [TecTech](/en/avance/tectech-et-lasers/). The Wetware Mainframe needs 64 per second, for a total of 24,000, with 50,000 EU/t at 4 A to the station, or 200,000 EU/t.<Ref id="C4858 C4859 C4860 C10056" /> The Crystal Mainframe can stand in for the APU, with 120 base computation.<Ref id="C4891" />
 
 Four rules avoid most failures:
 
@@ -125,6 +130,8 @@ To research: the item goes in the Object Holder, the data stick in the controlle
 The plasma unit is researched with a grade 4 cell and needs a 64 A UV Energy Hatch.<Ref id="C4925 C4926" /> The grade 6 one needs 4 UHV circuits: it comes after the first Mainframes.<Ref id="C4927" /> Place the units within 64 blocks of the plant.<Ref id="C4894" />
 
 ### Tuning the plasma unit
+
+<Flux id="flux-uv-plasma" legende="One round trip, to do three times per cycle." />
 
 Success starts at 0%.<Ref id="C4832" /> Each round trip from 0 to 10,000 K then 0 K adds 33%.<Ref id="C4837 C4843" /> Above 12,500 K, the batch is lost.<Ref id="C4842 C4892" />
 
@@ -156,10 +163,12 @@ The MK III controller takes whole QPIC **wafers**.<Ref id="C4813" /> The **chips
 | UV Field Generator | 2 | <Ref id="C4812" /> |
 | QPIC wafers | 64 | <Ref id="C4813" /> |
 | Superdense Americium plate | 1 | <Ref id="C4814" /> |
+| 4x UV superconducting wires | 32, so 7 batches of 21 1x wires | <Ref id="C17566 C4818" /> |
 | Fusion Machine Casing MK II | 108 | <Ref id="Q4822" /> |
+| Fusion Coil Block | 33, including 1 in the controller | <Ref id="C4468 C17521" /> |
 | UV or better Energy Hatches | 16 | <Ref id="Q4823" /> |
 
-Each casing takes 4 Americium plates and 4 Netherite ones.<Ref id="C4816 C4817" /> The Netherite depends on Boron plasma.<Ref id="Q4850" /> The controller research is done on a block of Americium.<Ref id="C4815" />
+Each casing takes 4 Americium plates, 4 Netherite ones and one MK II Fusion Machine Casing.<Ref id="C4816 C4817 C17567" /> The Netherite depends on Boron plasma.<Ref id="Q4850" /> The controller research is done on a block of Americium.<Ref id="C4815" />
 
 *Math: 108 × 4 = 432 Americium plates and 432 Netherite ones. Controller: 4 UHV circuits + 2 Field Generators × 4 = 12 Wetware Mainframes.*
 
@@ -270,6 +279,8 @@ Put them on automatic stocking: see [Minimum stocks](/en/ae2/stocks-minimum/).
 - Since 2.9.1, Compact Fusions no longer accept lasers.<Ref id="W4944" />
 - Since 2.9.3, ULV to UV wireless hatches are made in the assembler.<Ref id="W4945" /> The recipe is UIV: you can't make them in UV.<Ref id="C10144" />
 
+## Recommended
+
 <Recommande>
 
 - Automate the growth medium and Stemcells before the first NeuroCPU.<Conseil />
@@ -278,6 +289,8 @@ Put them on automatic stocking: see [Minimum stocks](/en/ae2/stocks-minimum/).
 - Dedicate several EBFs to Neutronium.<Ref id="Q4830" />
 
 </Recommande>
+
+## Avoid
 
 <AEviter>
 

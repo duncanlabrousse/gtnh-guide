@@ -7,6 +7,7 @@ import Schema from '../../../../components/Schema.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
+import Flux from '../../../../components/Flux.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
 
@@ -21,6 +22,8 @@ import Sources from '../../../../components/Sources.astro';
 
 ## Recommended order
 
+<Flux id="flux-iv-chantiers" legende="The platline and the Radon meet in the IV Emitter." />
+
 1. **TPV coils and a Tungstensteel stock.** One IV Machine Casing takes 8 Tungstensteel plates.<Ref id="C4289" />
 2. **First IV machines**, including the Assembler and the Mixer. See the next section.
 3. **Alloy Blast Smelter**, then the GT++ multiblocks it unlocks.
@@ -34,6 +37,8 @@ import Sources from '../../../../components/Sources.astro';
 11. **LuV parts, then the LuV Machine Hull.**
 
 Steps 5 and 6 don't depend on each other: run them together. Step 7 waits for both. The [tier 3 rocket](#space) moves along on the side.
+
+From IV on, superconductors are no longer optional: some recipes consume them.<Ref id="Q17443" />
 
 | To get | You first need | Source |
 |---|---|---|
@@ -114,6 +119,9 @@ All of them need a cleanroom.<Ref id="C4253 C4256 C4258 C4330" />
 - **Your first LuV circuits are Nano Mainframes.** They're made in EV, without waiting for Quantum.<Ref id="C4329 C4330" /> The IV Circuit Assembler uses two.<Ref id="C4334 C4335 C4215" />
 - **The Quantum Processor goes beyond EV** with its 2,400 EU/t: it needs the IV Circuit Assembler.<Ref id="C4254" />
 - **Radon is the bottleneck.** Count 50 L per QBit Wafer, which gives 4 QBit chips.<Ref id="C4263 C4262" /> A Quantum Star takes 1,250 L.<Ref id="C4265" />
+- **SoCs make the small circuits cheaper**: LV circuits in the EV Circuit Assembler,<Ref id="Q17441" /> MV circuits in the IV Circuit Assembler.<Ref id="Q17440" />
+
+<Flux id="flux-iv-quantum" legende="A Quantum Mainframe, layer by layer." />
 
 A Quantum Mainframe represents 8 Quantum Processors. *Math: 2 × 2 × 2.*
 
@@ -188,6 +196,8 @@ So **two EV Energy Hatches are enough**, one is not. *Math: 2 hatches × 2 A × 
 
 ### Scanning a recipe
 
+<Flux id="flux-iv-scan" legende="From the IV part to the LuV part." />
+
 1. Put a Data Stick in the Scanner's special slot.<Ref id="C4233" />
 2. Put the item to study in the input: for the LuV motor, an IV Electric Motor.<Ref id="C4228" /> It gets consumed.<Ref id="C4232" />
 3. Wait one minute. An EV Scanner is enough for LuV parts.<Ref id="C4227 C4229 C4231" /> The LuV Energy Hatch needs an IV Scanner.<Ref id="C4230" />
@@ -202,7 +212,7 @@ Order matters: bus number 1 gets ingredient number 1, and so on.<Ref id="C4211" 
 ## Samarium, Naquadah and PBI
 
 - **Samarium**: you need one magnetized rod per LuV motor.<Ref id="C4234" /> The Monazite vein is found on the Moon, Deimos and Callisto, among others.<Ref id="C4317" /> In IV, the quest goes through Samarium Chloride and salt, then electrolysis.<Ref id="Q4220" /> The Digester that opens the line takes 4 LuV circuits and a Muffler Hatch.<Ref id="C4316 Q4221" />
-- **Naquadah**: in IV, smelt the Naquadah Oxide Mixture straight into nuggets in the EBF. You lose yield and byproducts, but the full line can wait.<Ref id="Q4222" />
+- **Naquadah**: in IV, smelt the Naquadah Oxide Mixture straight into nuggets in the EBF. You lose yield and byproducts, but the full line can wait.<Ref id="Q4222" /> Keep your first ingot for a doped silicon boule: it gives 64 wafers.<Ref id="Q17442" />
 - **PBI** (polybenzimidazole, a plastic): it's used for ZPM Machine Hulls.<Ref id="Q4229" /> Start at the end of IV, see [Plastics](/en/lignes/plastiques/).
 
 ## Power in short
@@ -211,7 +221,7 @@ Order matters: bus number 1 gets ingredient number 1, and so on.<Ref id="C4211" 
 |---|---|---|
 | Extreme Combustion Engine | You already have High Octane Gasoline. Nearly 4 A IV, with liquid oxygen fed continuously. | <Ref id="Q4224" /> |
 | Vacuum reactor (vacuum nuke) | Powerful, but risky on a server without backups | <Ref id="Q4223" /> |
-| Lapotronic Supercapacitor | Central storage: from 5.4 to 81 billion EU with IV capacitors | <Ref id="Q4225" /> |
+| Lapotronic Supercapacitor | Central storage: 5.4 billion EU per layer of 9 IV capacitors | <Ref id="Q4225 C2229" /> |
 | Fusion | Not now: it comes after the Assembly Line | <Ref id="Q4235" /> |
 
 To decide, read [Choosing your power](/en/energie/choisir/), then [Gas and turbines](/en/energie/gaz-et-turbines/) or [Nuclear and fusion](/en/energie/nucleaire-et-fusion/).
@@ -250,6 +260,8 @@ Starting thresholds for your Level Maintainers, to adjust.<Conseil /> The method
 | Radon | 64,000 L |
 | Molten Indalloy 140 | 16,000 L |
 
+## Recommended
+
 <Recommande>
 
 - **Start the platline before anything else.** It blocks the IV Circuit Assembler, the IV Energy Hatch, HSS-S and LuV machines.
@@ -257,8 +269,11 @@ Starting thresholds for your Level Maintainers, to adjust.<Conseil /> The method
 - **Make Nano Mainframes** for your LuV circuits, and keep Quantum circuits for ZPM.
 - **Scan all LuV parts in one go**, as soon as you have an IV copy of each.
 - **Leave room for 16 slices** in front of the Assembly Line, even if you start with 5.
+- **Craft a Vajra**: it breaks blocks instantly, GregTech machines and cables included.<Ref id="Q17444" />
 
 </Recommande>
+
+## Avoid
 
 <AEviter>
 

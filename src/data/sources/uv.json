@@ -1350,5 +1350,61 @@
     "titre": "Changelog 2.9.2 to 2.9.3",
     "consulte": "2026-12-23",
     "fait": "Hatches sans fil ULV à UV : recettes déplacées à l’assembleur"
+  },
+  "C17560": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "new RackComponent(getModItem(OpenComputers.ID, \"item\", 1, 103), 240, 40, -1f, 2000, true)",
+    "fait": "Objet 103, nommé APU (Tier 3) en jeu : 240 de calcul de base",
+    "ligne": 301
+  },
+  "C17561": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "new RackComponent(getModItem(OpenComputers.ID, \"item\", 1, 102), 120, 42, -1f, 2000, true)",
+    "fait": "Objet 102, nommé APU (Tier 2) en jeu : 120 de calcul de base",
+    "ligne": 300
+  },
+  "C17562": {
+    "depot": "pack",
+    "fichier": "config/txloader/load/opencomputers/lang/en_US.lang",
+    "extrait": "item.oc.APU2.name=Accelerated Processing Unit (APU) (Tier 3)",
+    "fait": "Le troisième APU, objet 103, porte le nom Tier 3",
+    "ligne": 2
+  },
+  "C17563": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptOpenComputers.java",
+    "extrait": "getModItem(OpenComputers.ID, \"item\", 1, 103),",
+    "fait": "APU (Tier 3) à l’Extreme Crafting Table : 16 circuits IV, 4 LuV, 2 UV, un APU (Tier 2), un CPU et une carte graphique Tier 3",
+    "ligne": 146
+  },
+  "C17564": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Gravistar.get(2),",
+    "fait": "UV Field Generator : deux Gravistars",
+    "ligne": 548
+  },
+  "C17565": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AutoclaveRecipes.java",
+    "extrait": ".fluidInputs(Materials.Neutronium.getMolten(2 * INGOTS))",
+    "fait": "Gravistar : 1 Quantum Star et 288 L de Neutronium fondu",
+    "ligne": 196
+  },
+  "C17566": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt04, Materials.SuperconductorUV, 32))",
+    "fait": "Contrôleur MK III : 32 fils supraconducteurs UV 4x",
+    "ligne": 910
+  },
+  "C17567": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Casing_Fusion.get(1))",
+    "fait": "Fusion Machine Casing MK II : un Fusion Machine Casing",
+    "ligne": 2780
   }
 }

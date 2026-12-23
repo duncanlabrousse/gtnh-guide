@@ -1,0 +1,202 @@
+{
+  "flux-iv-chantiers": {
+    "titre": "L'ordre des chantiers en IV",
+    "alt": "Le Radon et l'Iridium de la platline mènent à l'Emitter IV, au Circuit Assembler IV, puis aux Quantum Mainframes de l'Assembly Line. Les pièces LuV demandent en plus le HSS-S et le Samarium.",
+    "noeuds": {
+      "as": {
+        "t": "Assembler IV",
+        "g": "entree"
+      },
+      "rn": {
+        "t": "Radon",
+        "s": "Quantum Star",
+        "g": "verrou"
+      },
+      "pl": {
+        "t": "Platline complète",
+        "s": "Iridium, Osmium",
+        "g": "verrou"
+      },
+      "hg": {
+        "t": "Coils HSS-G"
+      },
+      "em": {
+        "t": "Emitter IV"
+      },
+      "ca": {
+        "t": "Circuit Assembler IV"
+      },
+      "qm": {
+        "t": "Quantum Mainframes"
+      },
+      "al": {
+        "t": "Assembly Line",
+        "s": "5 puis 10 tranches"
+      },
+      "hs": {
+        "t": "HSS-S"
+      },
+      "sm": {
+        "t": "Samarium",
+        "g": "verrou"
+      },
+      "lu": {
+        "t": "Pièces LuV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "as",
+        "hg"
+      ],
+      [
+        "hg",
+        "hs"
+      ],
+      [
+        "pl",
+        "hs"
+      ],
+      [
+        "rn",
+        "em"
+      ],
+      [
+        "pl",
+        "em"
+      ],
+      [
+        "em",
+        "ca"
+      ],
+      [
+        "ca",
+        "qm"
+      ],
+      [
+        "qm",
+        "al"
+      ],
+      [
+        "al",
+        "lu"
+      ],
+      [
+        "hs",
+        "lu"
+      ],
+      [
+        "sm",
+        "lu"
+      ]
+    ]
+  },
+  "flux-iv-quantum": {
+    "titre": "Un Quantum Mainframe",
+    "alt": "Le Radon donne des QBit Wafers, puis des Quantum Processors. Deux circuits de chaque étage font le circuit suivant, jusqu'au Quantum Mainframe, qui en représente huit.",
+    "noeuds": {
+      "w": {
+        "t": "QBit Wafer",
+        "s": "50 L de Radon, 4 puces",
+        "g": "entree"
+      },
+      "p": {
+        "t": "8 Quantum Processors",
+        "s": "EV"
+      },
+      "a": {
+        "t": "4 Quantum Assemblies",
+        "s": "IV"
+      },
+      "s": {
+        "t": "2 Quantum Supercomputers",
+        "s": "LuV"
+      },
+      "m": {
+        "t": "Quantum Mainframe",
+        "s": "ZPM",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "w",
+        "p"
+      ],
+      [
+        "p",
+        "a"
+      ],
+      [
+        "a",
+        "s"
+      ],
+      [
+        "s",
+        "m"
+      ]
+    ]
+  },
+  "flux-iv-scan": {
+    "titre": "Lancer une recette d'Assembly Line",
+    "alt": "Le Scanner consomme la pièce IV et écrit la recette sur un Data Stick. Le Data Stick va dans l'Assembly Line, qui fabrique alors la pièce LuV avec les objets rangés dans l'ordre.",
+    "noeuds": {
+      "p": {
+        "t": "Pièce IV",
+        "s": "consommée",
+        "g": "entree"
+      },
+      "d": {
+        "t": "Data Stick vide",
+        "g": "entree"
+      },
+      "s": {
+        "t": "Scanner EV",
+        "s": "1 min"
+      },
+      "r": {
+        "t": "Data Stick écrit",
+        "g": "produit"
+      },
+      "o": {
+        "t": "Objets dans l'ordre",
+        "s": "un par Input Bus",
+        "g": "entree"
+      },
+      "a": {
+        "t": "Assembly Line"
+      },
+      "l": {
+        "t": "Pièce LuV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "p",
+        "s"
+      ],
+      [
+        "d",
+        "s"
+      ],
+      [
+        "s",
+        "r"
+      ],
+      [
+        "r",
+        "a"
+      ],
+      [
+        "o",
+        "a"
+      ],
+      [
+        "a",
+        "l"
+      ]
+    ]
+  }
+}

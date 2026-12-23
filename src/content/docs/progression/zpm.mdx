@@ -6,6 +6,7 @@ description: L'ordre à suivre en ZPM dans GTNH 2.9, des premiers composants à 
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
+import Flux from '../../../components/Flux.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
 
@@ -21,6 +22,8 @@ L'**objectif de sortie** tient en une phrase : un MK II qui tourne, des coils Tr
 ## L'ordre conseillé
 
 Chaque étape débloque la suivante.
+
+<Flux id="flux-zpm-chantiers" legende="L'Europium mène au MK II, l'Enriched Naquadah aux coils Trinium. L'UV demande les deux." />
 
 1. **Composants ZPM.** Leurs recettes d'Assembly Line sont en LuV.<Ref id="C4602" /> Fais d'abord Motors et Pumps.
 2. **ZPM Assembler.** Il sert à l'Energy Hatch et aux coils Trinium.<Ref id="Q4611" />
@@ -101,6 +104,8 @@ La première centrifugation est une recette ZPM : 4 Naquadria Oxide Mixture et 4
 
 La chaîne part de Prismarine et finit en feuille isolante pour les coils :
 
+<Flux id="flux-zpm-naquarite" legende="De la Prismarine aux coils Trinium." />
+
 1. Prismarine → Prismarine Solution (Dissolution Tank) → Prismarine Precipitate (Chemical Plant, avec du Strontium Hydroxide).<Ref id="C4750 C4751" />
 2. Precipitate → Prismatic Crystal (Laser Engraver) → Prismatic Gas (Vacuum Furnace à 7 200 K, avec du plasma de Boron).<Ref id="C4752 C4753 C4754" />
 3. Gas → Prismatic Acid (Vacuum Freezer, avec du Liquid Nitrogen).<Ref id="C4755" />
@@ -108,6 +113,8 @@ La chaîne part de Prismarine et finit en feuille isolante pour les coils :
 5. Slurry → Composite Sheet → Naquarite Foil, avec du Netherite et du Manyullyn.<Ref id="C4759 C4760 C4763 C4762" />
 
 Le plasma de Boron vient de la fusion : plasma d'Helium et Lithium, 50 M EU au démarrage. Un MK I suffit.<Ref id="C4764 C4765" />
+
+Avec 16 combs Prismatic, la gravure donne 32 Prismarine Shards au lieu de 16.<Ref id="C17528" /> Voir [Quelles abeilles élever](/abeilles/lesquelles/).
 
 Pour les 128 feuilles de 16 coils Trinium :
 
@@ -164,11 +171,18 @@ La forme est celle du MK I. Il faut 108 Fusion Machine Casings, 32 Fusion Coil B
 
 Le controller prend 4 circuits UV, 1 plaque superdense d'Europium, 2 ZPM Field Generators, 48 wafers Piko Power IC (PPIC) et 32 supraconducteurs ZPM 2x.<Ref id="C4621 C4622 C4623 C4624 C4625" />
 
+- **Les 33 Fusion Coil Blocks**, dont un dans le controller,<Ref id="C17521" /> prennent chacun 1 Superconducting Coil Block, 4 circuits LuV, 2 Field Generators MV et 2 Neutron Reflectors.<Ref id="C17520" /> Démonter le MK I rend 32 Superconducting Coil Blocks. Si tu le gardes, il faut les refaire : même coût qu'en [LuV](/progression/luv/).
 - **Les wafers PPIC** partent d'un wafer NPIC, de 64 Indium Gallium Phosphide et de 1 440 L de Sunnarium fondu, en Cleanroom.<Ref id="C4683 C4684 C4685" /> Le controller prend les wafers entiers : pas besoin de découpe UV.<Ref id="C4624 Q4617" />
 - **La plaque superdense** compresse 64 plaques dans la HIP Unit.<Ref id="C4656" />
 - **Chaque casing** prend 1 plaque de Netherite, 4 plaques de HSS-S et 1 casing LuV.<Ref id="C4627 C4628" />
 
+*Calcul : 33 × 4 = 132 circuits LuV, 66 Field Generators MV et 66 Neutron Reflectors.*
+
 *Calcul : 48 wafers PPIC = 3 072 Indium Gallium Phosphide et 69 120 L de Sunnarium. À 90 s la gravure NPIC, 48 wafers prennent 72 min sur une machine sans overclock.*<Ref id="C4686" />
+
+**La Netherite devient un goulot.** Une plaque prend une nanoparticule liée, un bloc neuf, et quatre feuilles une seule.<Ref id="C17522 C17524 C17523" /> La HIP Unit prend 4 blocs, avec 64 lingots d'Enriched Naquadah et 256 d'Incoloy-903.<Ref id="C17525 C17527 C17526" />
+
+*Calcul : 108 (casings) + 36 (HIP) + 16 (64 feuilles) = 160 nanoparticules, soit 4,4 fois la Dense Netherite Plate du LuV, qui en prend 36.*<Ref id="C4459" /> Garde la ligne de Netherite en marche pendant tout le tier. <Conseil />
 
 ### Démarrer avec 10 Energy Hatches
 
@@ -186,6 +200,8 @@ La réserve de démarrage dépend du nombre de hatches : 320 M EU avec 16.<Ref i
 | Tritanium | 3 Titanium, 2 Duranium<Ref id="C4642" /> | 200 M EU<Ref id="C4643" /> | MK II |
 | Neutronium | Americium, Naquadria | 600 M EU<Ref id="C4644" /> | MK III |
 
+Le Duranium avale du Radon : 125 L par nugget. *Calcul : 2 nuggets de Duranium par nugget de Tritanium, donc 2 × 9 × 125 = 2 250 L de Radon par lingot de Tritanium.*<Ref id="C4640 C4642" />
+
 Un seul UV Motor demande 48 lingots d'Americium.<Ref id="Q4601" /> La première recette les sort en 35 min environ, et consomme 48 lingots de Lutetium.<Ref id="C4635" />
 
 *Calcul : 48 × 9 nuggets × 4,8 s = 2 074 s.*
@@ -198,7 +214,7 @@ Le réacteur MK III est loin. En ZPM, le Neutronium passe par le minerai :
 2. Mélange chaque poudre avec 144 L de plasma d'Helium.<Ref id="C4724" />
 3. Cuis le Raw Neutronium à 9 000 K et 491 520 EU/t. Un lingot prend 6 min 20 s.<Ref id="C4713 Q4602" />
 
-*Calcul : 491 520 ÷ 131 072 = 3,75 A de ZPM par four.* C'est la première recette qui justifie plusieurs EBF ou un multibloc plus gros.<Ref id="Q4602" />
+*Calcul : 491 520 ÷ 131 072 = 3,75 A de ZPM par four.* Une Energy Hatch prend 2 A :<Ref id="C4210" /> mets-en deux par four. C'est la première recette qui justifie plusieurs EBF ou un multibloc plus gros.<Ref id="Q4602" />
 
 ## Le budget Europium
 
@@ -215,7 +231,7 @@ Le réacteur MK III est loin. En ZPM, le Neutronium passe par le minerai :
 
 Un MK I sort 1 nugget toutes les 1,6 s avec du Neodymium et de l'Hydrogen.<Ref id="C4645 C4646" /> Il lui faut donc 7 h 41 pour ce total.
 
-*Calcul : 1 920 × 9 × 1,6 s = 27 648 s.*
+*Calcul : 1 920 × 9 × 1,6 s = 27 648 s.* Une fois le MK II lancé, il fait cette recette deux fois plus vite.<Ref id="Q17520" />
 
 ## Espace
 
@@ -270,6 +286,8 @@ Le rayon de la purification d'eau a doublé, les Naquadah Fuels sont de retour e
 
 La suite est dans [UV](/progression/uv/).
 
+## Recommandé
+
 <Recommande>
 
 - **L'Europium en continu dès la fin du LuV.** <Conseil />
@@ -279,6 +297,8 @@ La suite est dans [UV](/progression/uv/).
 - **Les boucles de recyclage de la Prismarine** dès le premier montage.<Ref id="Q4618" />
 
 </Recommande>
+
+## À éviter
 
 <AEviter>
 

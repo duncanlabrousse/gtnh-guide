@@ -1039,5 +1039,82 @@
     "extrait": ".metadata(FUSION_THRESHOLD, 200_000_000L)",
     "fait": "Tritanium : démarrage à 200 millions d’EU, hors de portée du MK I",
     "ligne": 218
+  },
+  "C17480": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Electric_Pump_LuV.get(1))",
+    "fait": "Energy Hatch LuV : une Electric Pump LuV",
+    "ligne": 583
+  },
+  "C17481": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.pipeTiny, Materials.Enderium, 10)",
+    "fait": "15 fils supraconducteurs LuV : 10 tiny pipes d’Enderium",
+    "ligne": 1904
+  },
+  "C17482": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": ".circuit(3).itemOutputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.SuperconductorLuVBase, 30L))",
+    "fait": "Base du supraconducteur LuV : 4 Indium, 2 Tin, 2 Barium, 1 Titanium, 7 Copper et 14 000 L d’Oxygen donnent 30 poudres",
+    "ligne": 486
+  },
+  "Q17480": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/NetherrackMillin-XDZFjGB9RlWlrW0mHFoL0g==.json",
+    "extrait": "2x as effective as Soapstone",
+    "fait": "Netherrack broyé à l’IsaMill Grinding Machine ; billes d’Alumina deux fois plus efficaces que celles de Soapstone",
+    "ligne": 24
+  },
+  "C17483": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/item/chemistry/RecipeLoaderMilling.java",
+    "extrait": ".fluidOutputs(new FluidStack(GTPPFluids.NetherrackFlotationFroth, 8_000))",
+    "fait": "Flotation Cell : 256 netherracks broyés et 8 000 L de Nefarious Oil donnent 8 000 L de mousse, en 2 min",
+    "ligne": 398
+  },
+  "C17484": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/item/chemistry/RecipeLoaderMilling.java",
+    "extrait": ".fluidInputs(new FluidStack(GTPPFluids.NetherrackFlotationFroth, 3_000))",
+    "fait": "Vacuum Furnace : 3 000 L de mousse par passage",
+    "ligne": 227
+  },
+  "C17485": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/api/metatileentity/implementations/MTEHatchAirIntake.java",
+    "extrait": "return 5000;",
+    "fait": "Air Intake Hatch : 5 000 L toutes les 20 ticks",
+    "ligne": 59
+  },
+  "C17486": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidInputs(Materials.NetherAir.getFluid(1_000))",
+    "fait": "Nether Semifluid : 1 000 L de Nether Air par passage, 10 s, recette LV",
+    "ligne": 285
+  },
+  "C17487": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "Materials.SulfurDioxide.getGas(380_000)",
+    "fait": "Distillation du Nether Semifluid : six gaz et liquides en plus du Nefarious Gas",
+    "ligne": 299
+  },
+  "C17488": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidInputs(Materials.Grade2PurifiedWater.getFluid(1_000), Materials.NefariousGas.getFluid(16_000))",
+    "fait": "Oil Cracker : 1 000 L d’eau Grade 2 et 16 000 L de gaz donnent 18 000 L d’huile en 6 s",
+    "ligne": 316
+  },
+  "C17489": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidInputs(Materials.Lava.getFluid(100))",
+    "fait": "Hot Netherite Scrap : 100 L de lave par scrap",
+    "ligne": 362
   }
 }

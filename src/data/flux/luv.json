@@ -1,0 +1,274 @@
+{
+  "flux-luv-chantiers": {
+    "titre": "Les verrous du LuV",
+    "alt": "L'Assembly Line donne les pompes et le supraconducteur, donc les Energy Hatches LuV. Naquadah, eau purifiée et Netherite se rejoignent dans le Fusion Reactor MK I, dont l'Europium ouvre le ZPM.",
+    "noeuds": {
+      "al": {
+        "t": "Assembly Line",
+        "g": "entree"
+      },
+      "pu": {
+        "t": "Pumps LuV en série"
+      },
+      "sc": {
+        "t": "Supraconducteur LuV",
+        "s": "le plus long à cuire",
+        "g": "verrou"
+      },
+      "eh": {
+        "t": "Energy Hatches LuV"
+      },
+      "nq": {
+        "t": "Ligne de naquadah"
+      },
+      "tr": {
+        "t": "Trinium et Naquadah Alloy"
+      },
+      "ea": {
+        "t": "Eau Grade 1"
+      },
+      "ne": {
+        "t": "Dense Netherite Plate",
+        "g": "verrou"
+      },
+      "fu": {
+        "t": "Fusion Reactor MK I"
+      },
+      "eu": {
+        "t": "Europium",
+        "s": "ouvre le ZPM",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "al",
+        "pu"
+      ],
+      [
+        "pu",
+        "sc"
+      ],
+      [
+        "sc",
+        "eh"
+      ],
+      [
+        "eh",
+        "tr"
+      ],
+      [
+        "nq",
+        "tr"
+      ],
+      [
+        "eh",
+        "ea"
+      ],
+      [
+        "ea",
+        "ne"
+      ],
+      [
+        "nq",
+        "ne"
+      ],
+      [
+        "tr",
+        "fu"
+      ],
+      [
+        "ne",
+        "fu"
+      ],
+      [
+        "fu",
+        "eu"
+      ]
+    ]
+  },
+  "flux-luv-naquadah": {
+    "titre": "La ligne de naquadah",
+    "alt": "Le Naquadah Oxide Mixture passe par l'acide, l'extraction au P-507, le Neutron Activator, l'Autoclave et l'EBF. L'Autoclave rend le P-507, qui repart à l'extraction.",
+    "noeuds": {
+      "ox": {
+        "t": "Naquadah Oxide Mixture",
+        "s": "2 poudres",
+        "g": "entree"
+      },
+      "ac": {
+        "t": "EBF",
+        "s": "acide, 3000 K"
+      },
+      "ex": {
+        "t": "Extraction",
+        "s": "P-507"
+      },
+      "na": {
+        "t": "Neutron Activator",
+        "s": "200 à 230 MeV",
+        "g": "verrou"
+      },
+      "au": {
+        "t": "Autoclave",
+        "s": "30 Naquadahine"
+      },
+      "eb": {
+        "t": "EBF",
+        "s": "carbone, 5000 K"
+      },
+      "li": {
+        "t": "Naquadah",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ox",
+        "ac"
+      ],
+      [
+        "ac",
+        "ex",
+        "neutralisé"
+      ],
+      [
+        "ex",
+        "na"
+      ],
+      [
+        "na",
+        "au"
+      ],
+      [
+        "au",
+        "ex",
+        "P-507",
+        "retour"
+      ],
+      [
+        "au",
+        "eb"
+      ],
+      [
+        "eb",
+        "li"
+      ]
+    ]
+  },
+  "flux-luv-netherite": {
+    "titre": "La ligne de Netherite",
+    "alt": "L'air du Nether donne de la boue et du gaz. Le gaz sert à traiter le netherrack en Poor Nether Waste, la boue l'enrichit, puis la graine pousse et se change en nanoparticules et en plaque dense.",
+    "noeuds": {
+      "air": {
+        "t": "Nether Air",
+        "g": "entree"
+      },
+      "fr": {
+        "t": "Vacuum Freezer",
+        "s": "10 s par 1000 L",
+        "g": "verrou"
+      },
+      "dt": {
+        "t": "Distillation Tower"
+      },
+      "gz": {
+        "t": "Oil Cracker",
+        "s": "gaz + eau Grade 1"
+      },
+      "nr": {
+        "t": "Netherrack broyé",
+        "s": "IsaMill",
+        "g": "entree"
+      },
+      "fl": {
+        "t": "Flotation Cell"
+      },
+      "pw": {
+        "t": "Poor Nether Waste",
+        "s": "Vacuum Furnace, 7200 K",
+        "g": "produit"
+      },
+      "rw": {
+        "t": "Rich Nether Waste",
+        "s": "+ Heavy Hellish Mud",
+        "g": "produit"
+      },
+      "sc": {
+        "t": "Scrap chauffé",
+        "s": "revient à chaque essai",
+        "g": "entree"
+      },
+      "gr": {
+        "t": "Graine",
+        "s": "Autoclave, 10 %",
+        "g": "verrou"
+      },
+      "br": {
+        "t": "Brittle Netherite Scrap",
+        "s": "50 %",
+        "g": "produit"
+      },
+      "np": {
+        "t": "Nanoparticules liées",
+        "s": "EBF, 7500 K",
+        "g": "produit"
+      },
+      "pl": {
+        "t": "Dense Netherite Plate",
+        "s": "36 nanoparticules",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "air",
+        "fr"
+      ],
+      [
+        "fr",
+        "dt"
+      ],
+      [
+        "dt",
+        "gz"
+      ],
+      [
+        "gz",
+        "fl"
+      ],
+      [
+        "nr",
+        "fl"
+      ],
+      [
+        "fl",
+        "pw"
+      ],
+      [
+        "pw",
+        "rw"
+      ],
+      [
+        "rw",
+        "gr"
+      ],
+      [
+        "sc",
+        "gr"
+      ],
+      [
+        "gr",
+        "br"
+      ],
+      [
+        "br",
+        "np"
+      ],
+      [
+        "np",
+        "pl"
+      ]
+    ]
+  }
+}

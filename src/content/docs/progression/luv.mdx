@@ -6,6 +6,7 @@ description: "Le tier LuV en 2.9.3 : ordre des chantiers, Assembly Line, naquada
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
+import Flux from '../../../components/Flux.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
 
@@ -21,6 +22,8 @@ La coque LuV est la partie facile : 8 plaques de Rhodium-Plated Palladium pour l
 ## L'ordre conseillé
 
 Chaque étape débloque la suivante, sauf mention contraire.
+
+<Flux id="flux-luv-chantiers" legende="Trois lignes se rejoignent dans le Fusion Reactor MK I." />
 
 | Étape | Ce qu'il faut avant | Ce qu'elle débloque |
 |---|---|---|
@@ -77,8 +80,8 @@ Le premier circuit ZPM accessible est le Quantum Mainframe.<Ref id="Q4406" /> Pr
 
 Une Energy Hatch LuV demande 2 fils supraconducteurs, 2 puces UHPIC et 2 circuits LuV, entre autres.<Ref id="C4419 C4418 C4420" />
 
-1. **Fil supraconducteur** : la base passe à l'EBF (Electric Blast Furnace) à 6000 K, en IV, pendant 3 min 30 par lingot.<Ref id="C4422" /> Lance un four dédié dès le début du tier. <Conseil />
-2. **Assemblage** : 15 fils consomment **une Electric Pump LuV** et 12 000 L d'Helium.<Ref id="C4423 C4424 C4425" />
+1. **Fil supraconducteur** : la base passe à l'EBF (Electric Blast Furnace) à 6000 K, en IV, pendant 3 min 30 par lingot.<Ref id="C4422" /> Lance un four dédié dès le début du tier. <Conseil /> Le mélange prend 4 Indium pour 30 poudres.<Ref id="C17482" />
+2. **Assemblage** : 15 fils consomment **une Electric Pump LuV**, 10 tiny pipes d'Enderium et 12 000 L d'Helium.<Ref id="C4423 C4424 C4425 C17481" />
 3. **Wafer UHPIC** : un wafer HPIC, 8 poussières d'Indium Gallium Phosphide et 576 L de Naquadah fondu.<Ref id="C4426 C4427" />
 4. **Découpe** : un wafer donne 2 puces, en cleanroom.<Ref id="C4428" />
 
@@ -87,6 +90,8 @@ Pose deux Energy Hatches LuV sur un multibloc et il accède au voltage ZPM.<Ref 
 ## Naquadah : la vraie ligne
 
 En IV, on fond le Naquadah Oxide Mixture directement à l'EBF. C'est inefficace et tu perds les sous-produits.<Ref id="Q4407" /> En LuV, passe à la ligne complète.
+
+<Flux id="flux-luv-naquadah" legende="Le P-507 revient à l'extraction après l'Autoclave." />
 
 1. **Attaque acide** : EBF à 3000 K, avec 3000 L de Fluoroantimonic Acid pour 2 poussières.<Ref id="C4430 C4431" />
 2. **Neutralisation**, puis **extraction** : 36 000 L de solution et du P-507 donnent 30 000 L de Naquadah Adamantium Solution.<Ref id="C4432" />
@@ -122,11 +127,13 @@ La plaque de Netherite du réacteur demande de l'eau purifiée Grade 1 et des co
 
 **Ligne de Netherite**, dans l'ordre :
 
+<Flux id="flux-luv-netherite" legende="Les deux Nether Waste se rejoignent autour de la graine." />
+
 1. **Nether Air** : pose un Vacuum Freezer avec un Air Intake Hatch dans le Nether.<Ref id="Q4431" /> 1000 L d'air donnent 100 L de Nether Semifluid.<Ref id="C4452" />
-2. **Distillation** : 100 000 L donnent 8 Heavy Hellish Mud et 8000 L de Nefarious Gas.<Ref id="C4451 C4450" />
-3. **Poor Nether Waste** : craque 16 000 L de gaz avec 4000 L d'eau Grade 1.<Ref id="C4511" /> L'huile obtenue sert à la flottation du netherrack broyé. La mousse passe ensuite au Vacuum Furnace, à 7200 K.<Ref id="C4512 C4513" />
+2. **Distillation** : 100 000 L donnent 8 Heavy Hellish Mud et 8000 L de Nefarious Gas.<Ref id="C4451 C4450" /> La tour sort aussi six autres fluides, dont 380 000 L de Sulfur Dioxide : prévois une sortie pour chacun.<Ref id="C17487" />
+3. **Poor Nether Waste** : craque 16 000 L de gaz avec 4000 L d'eau Grade 1.<Ref id="C4511" /> Avec 1000 L d'eau Grade 2, tu obtiens 18 000 L d'huile au lieu de 12 000.<Ref id="C17488" /> L'huile obtenue sert à la flottation du netherrack broyé, dans une Flotation Cell. Le broyage demande une IsaMill Grinding Machine et des billes : celles en Alumina sont deux fois plus efficaces que celles en Soapstone.<Ref id="Q17480" /> La mousse passe ensuite au Vacuum Furnace, à 7200 K.<Ref id="C4512 C4513" />
 4. **Rich Nether Waste** : 32 Heavy Hellish Mud pour 16 000 L, au Mixer, en voltage ZPM.<Ref id="C4508 C4453 C4454" />
-5. **Graine** : du Netherite Scrap chauffé et 2000 L de Rich Nether Waste, 10 % de chance par essai. Le scrap est rendu.<Ref id="C4509 C4455" />
+5. **Graine** : du Netherite Scrap chauffé, à 100 L de lave pièce,<Ref id="C17489" /> et 2000 L de Rich Nether Waste, 10 % de chance par essai. Le scrap est rendu.<Ref id="C4509 C4455" />
 6. **Brittle Netherite Scrap** : la graine et 16 000 L de Poor Nether Waste, 50 % de chance d'en obtenir 3, et 50 % de garder la graine.<Ref id="C4510 C4456 C4457" />
 7. **Nanoparticules** : broyage, puis EBF à 7500 K avec du Hellish Metal.<Ref id="C4458" />
 8. **Dense Netherite Plate** : 36 nanoparticules liées, des plaques denses d'Infused Gold et 128 000 L de Pyrotheum, à 7600 K, en voltage ZPM.<Ref id="C4459 C4462 C4460 C4461" />
@@ -143,8 +150,13 @@ Deux pièces de Netherite Scrap suffisent pour démarrer, car elles tournent en 
 | Rich Nether Waste | 240 000 L | 120 × 2000 L |
 | Heavy Hellish Mud | 480 | 240 000 ÷ 16 000 × 32 |
 | Nether Semifluid | 6 000 000 L | 480 ÷ 8 × 100 000 L |
+| Poor Nether Waste | 624 000 L | 24 × 16 000 + 240 000 pour le Rich Nether Waste |
+| Netherrack broyé | 3 840 | 624 000 ÷ 16 000 × 3000 = 117 000 L de mousse, soit 15 flottations de 256<Ref id="C17483 C17484" /> |
 
-Soit 60 millions de litres de Nether Air. Le goulot est donc l'air du Nether, pas le scrap. Lance cette étape dès que tu peux et laisse-la tourner pendant le reste. <Conseil /> Si tu as des abeilles, 8 combs de Netherite doublent les nanoparticules liées.<Ref id="C4464" />
+Soit 60 millions de litres de Nether Air. Le goulot est donc le Vacuum Freezer, pas le scrap. Un seul Air Intake Hatch donne 5000 L par seconde,<Ref id="C17485" /> mais un passage de 1000 L dure 10 s.<Ref id="C17486" />
+*Calcul : 60 000 passages × 10 s = 167 h sans overclock. Avec une Energy Hatch IV, quatre overclocks : 10 h 25.*
+
+Lance cette étape dès que tu peux et laisse-la tourner pendant le reste. <Conseil /> Si tu as des abeilles, 8 combs de Netherite doublent les nanoparticules liées.<Ref id="C4464" /> Voir [Quelles abeilles élever](/abeilles/lesquelles/).
 
 ## Fusion Reactor MK I
 
@@ -164,6 +176,7 @@ Chaque Energy Hatch tire 2048 EU/t.<Ref id="Q4433" /> Le démarrage de l'Europiu
 |---|---|---|
 | Superconducting Coil Block | 33 | 32 dans la structure, 1 dans le Fusion Coil Block du contrôleur<Ref id="C4468 C4478" /> |
 | Wafers UHPIC | 48 | 32 pour le contrôleur, 16 pour les 32 puces des hatches<Ref id="C4470 C4418" /> |
+| Casings LuV | 79 au moins | 8 plaques de Rhodium-Plated Palladium pièce<Ref id="C4467 C4400" /> |
 | Field Generators LuV | 2 | contrôleur<Ref id="C4471" /> |
 | Plaques denses de Naquadah Alloy | 4 | contrôleur<Ref id="C4472" /> |
 | Dense Netherite Plate | 1 | contrôleur<Ref id="C4473" /> |
@@ -173,7 +186,10 @@ Un Superconducting Coil Block prend 64 fils supraconducteurs **2x** et 1440 L de
 
 - **Trinium** : *33 × 1440 = 47 520 L, soit 330 lingots.*
 - **Fils 1x** : *33 × 128 + 32 (contrôleur<Ref id="C4475" />) + 16 × 2 (hatches) = 4288.*
-- **Electric Pumps LuV** : *4288 ÷ 15 = 286.*
+- **Temps d'EBF** : *4288 fils = 2144 lingots,<Ref id="C4013" /> à 210 s pièce : 125 h dans un four sans overclock.* Chaque overclock divise ce temps par deux. Mets plusieurs fours dessus. <Conseil />
+- **Indium pour les fils** : *2144 ÷ 30 × 4 = 286.*
+- **Rhodium-Plated Palladium** : *79 × 8 = 632 plaques.*
+- **Electric Pumps LuV** : *4288 ÷ 15 = 286, plus 1 par Energy Hatch,<Ref id="C17480" /> soit 302.*
 - **Naquadah pour les wafers** : *48 × 576 = 27 648 L, soit 192 lingots.*
 - **Indium Gallium Phosphide** : *48 × 8 = 384 poussières*, rien que pour la dernière étape des wafers.
 
@@ -275,6 +291,8 @@ Pour régler seuils et limites : [Stocks minimum](/ae2/stocks-minimum/).
 
 La suite : [ZPM](/progression/zpm/).
 
+## Recommandé
+
 <Recommande>
 
 - **Lance la ligne de Netherite tôt.** Elle ne sert qu'une plaque au départ, mais c'est l'étape la plus longue. <Conseil />
@@ -283,6 +301,8 @@ La suite : [ZPM](/progression/zpm/).
 - **Pose un Auto Maintenance Hatch** sur les machines de cleanroom. Il répare aussitôt, contre quelques matériaux.<Ref id="Q4430" />
 
 </Recommande>
+
+## À éviter
 
 <AEviter>
 

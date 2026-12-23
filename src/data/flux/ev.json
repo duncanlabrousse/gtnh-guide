@@ -1,0 +1,229 @@
+{
+  "flux-ev-chantiers": {
+    "titre": "L'ordre des chantiers en EV",
+    "alt": "Le titane ouvre AE2 et l'énergie, puis les coils TPV-Alloy ouvrent le Tungstensteel. Le Radon ouvre la ligne Nano, et les deux branches se rejoignent dans la fusée vers Mars, puis l'IV.",
+    "noeuds": {
+      "ti": {
+        "t": "Titane automatique",
+        "g": "entree"
+      },
+      "ae": {
+        "t": "Réseau AE2"
+      },
+      "en": {
+        "t": "Courant EV",
+        "s": "deux hatches HV par EBF"
+      },
+      "ni": {
+        "t": "Coils Nichrome"
+      },
+      "ra": {
+        "t": "Radium vers Radon",
+        "s": "75 min par charge",
+        "g": "verrou"
+      },
+      "tpv": {
+        "t": "Coils TPV-Alloy",
+        "s": "platine nécessaire",
+        "g": "verrou"
+      },
+      "ts": {
+        "t": "Tungstensteel et HSS-G"
+      },
+      "ca": {
+        "t": "Circuit Assembler EV"
+      },
+      "nm": {
+        "t": "8 Nano Mainframes"
+      },
+      "fu": {
+        "t": "Fusée de tier 2"
+      },
+      "ma": {
+        "t": "Mars",
+        "s": "tungstène et Desh"
+      },
+      "iv": {
+        "t": "L'IV",
+        "s": "64 Tungstensteel",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ti",
+        "ae"
+      ],
+      [
+        "ti",
+        "en"
+      ],
+      [
+        "en",
+        "ni"
+      ],
+      [
+        "ni",
+        "tpv"
+      ],
+      [
+        "tpv",
+        "ts"
+      ],
+      [
+        "ra",
+        "ca"
+      ],
+      [
+        "ca",
+        "nm"
+      ],
+      [
+        "nm",
+        "fu"
+      ],
+      [
+        "ts",
+        "fu"
+      ],
+      [
+        "fu",
+        "ma"
+      ],
+      [
+        "ma",
+        "iv"
+      ]
+    ]
+  },
+  "flux-ev-nano": {
+    "titre": "Du Radium à la fusée",
+    "alt": "Le Radium donne le Radon, qui fait le Quantum Eye, l'Emitter EV puis le Circuit Assembler EV. Cette machine fabrique la ligne Nano, jusqu'aux 8 Nano Mainframes de la fusée.",
+    "noeuds": {
+      "ra": {
+        "t": "Radium-226",
+        "s": "75 min",
+        "g": "verrou"
+      },
+      "rn": {
+        "t": "Radon",
+        "s": "250 L par œil",
+        "g": "produit"
+      },
+      "qe": {
+        "t": "Quantum Eye",
+        "g": "produit"
+      },
+      "pt": {
+        "t": "Platinum",
+        "s": "4 tiges",
+        "g": "entree"
+      },
+      "em": {
+        "t": "Emitter EV",
+        "g": "produit"
+      },
+      "c": {
+        "t": "2 circuits IV",
+        "s": "des Mainframes",
+        "g": "entree"
+      },
+      "ca": {
+        "t": "Circuit Assembler EV",
+        "s": "recettes en cleanroom"
+      },
+      "np": {
+        "t": "64 Nano Processors",
+        "g": "produit"
+      },
+      "nm": {
+        "t": "8 Nano Mainframes",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ra",
+        "rn"
+      ],
+      [
+        "rn",
+        "qe"
+      ],
+      [
+        "qe",
+        "em"
+      ],
+      [
+        "pt",
+        "em"
+      ],
+      [
+        "em",
+        "ca"
+      ],
+      [
+        "c",
+        "ca"
+      ],
+      [
+        "ca",
+        "np"
+      ],
+      [
+        "np",
+        "nm"
+      ]
+    ]
+  },
+  "flux-ev-chaleur": {
+    "titre": "L'échelle de chaleur",
+    "alt": "L'EBF en Kanthal cuit le Nichrome, l'EBF en Nichrome cuit le TPV-Alloy, et l'EBF en TPV-Alloy cuit le Tungstensteel et le HSS-G. Chaque marche demande la précédente.",
+    "noeuds": {
+      "k": {
+        "t": "Coils Kanthal",
+        "s": "2 901 K",
+        "g": "entree"
+      },
+      "n": {
+        "t": "Coils Nichrome",
+        "s": "3 801 K"
+      },
+      "t": {
+        "t": "Coils TPV-Alloy",
+        "s": "4 701 K",
+        "g": "verrou"
+      },
+      "ts": {
+        "t": "Tungstensteel",
+        "s": "4 000 K",
+        "g": "sortie"
+      },
+      "h": {
+        "t": "HSS-G",
+        "s": "4 200 K",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "k",
+        "n",
+        "2 700 K"
+      ],
+      [
+        "n",
+        "t",
+        "3 000 K"
+      ],
+      [
+        "t",
+        "ts"
+      ],
+      [
+        "t",
+        "h"
+      ]
+    ]
+  }
+}
