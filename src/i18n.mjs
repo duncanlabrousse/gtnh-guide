@@ -25,6 +25,15 @@ export function traduireSchema(lang, schema, fichier) {
     vues: schema.vues.map((v) => ({ ...v, titre: t(v.titre), etiquettes: v.etiquettes?.map((e) => ({ ...e, texte: t(e.texte) })) })),
   };
 }
+export function traduireFlux(lang, f, fichier) {
+  if (lang !== 'en') return f;
+  const t = (s) => s && (anglais.textes[`${fichier}|${s}`] || s);
+  return {
+    ...f, titre: t(f.titre), alt: t(f.alt),
+    noeuds: Object.fromEntries(Object.entries(f.noeuds).map(([k, n]) => [k, { ...n, t: t(n.t), s: t(n.s) }])),
+    liens: f.liens.map(([a, b, x, g]) => [a, b, t(x), g]),
+  };
+}
 /** Textes d'un schéma à traduire. */
 export const textesDe = (schema) => [...new Set([
   schema.alt, ...Object.values(schema.noms ?? {}), ...schema.vues.flatMap((v) => [v.titre, ...(v.etiquettes ?? []).map((e) => e.texte)]),

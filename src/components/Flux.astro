@@ -1,0 +1,29 @@
+---
+import { flux, fichierFlux } from '../data/tout.mjs';
+import { traduireFlux } from '../i18n.mjs';
+import { placer } from '../lib/flux.mjs';
+interface Props { id: string; legende?: string }
+const { id, legende } = Astro.props;
+if (!(flux as any)[id]) throw new Error(`Diagramme inconnu : ${id}`);
+const f: any = traduireFlux(Astro.locals.starlightRoute.lang, (flux as any)[id], fichierFlux[id]);
+const p = placer(f);
+const pointe = `pointe-${id}`;
+---
+<figure class="flux not-content">
+  <p class="titre">{f.titre}</p>
+  <div class="cadre" tabindex="0" role="group" aria-label={f.titre}>
+    <svg viewBox={`0 0 ${p.largeur} ${p.hauteur}`} style={`width:${p.largeur}px;min-width:${Math.min(p.largeur, 560)}px`} role="img" aria-label={f.alt}>
+      <defs><marker id={pointe} viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" class="pointe" /></marker></defs>
+      {p.traits.map((t: any) => <path d={t.d} class:list={['lien', { retour: t.retour }]} marker-end={`url(#${pointe})`} />)}
+      {p.boites.map((b: any) => (
+        <g class={`noeud ${b.g}`}>
+          <rect x={b.x} y={b.y} width={b.l} height={b.h} rx={b.g === 'entree' || b.g === 'sortie' ? 12 : 3} />
+          {b.titre.map((l: string, i: number) => <text class="nom" x={b.x + b.l / 2} y={b.y + 21 + i * 17}>{l}</text>)}
+          {b.detail.map((l: string, i: number) => <text class="detail" x={b.x + b.l / 2} y={b.y + 20 + b.titre.length * 17 + i * 15}>{l}</text>)}
+        </g>
+      ))}
+      {p.traits.filter((t: any) => t.texte).map((t: any) => <text class="etiquette" x={t.tx} y={t.ty} style={`text-anchor:${t.ancre}`}>{t.texte}</text>)}
+    </svg>
+  </div>
+  {legende && <figcaption>{legende}</figcaption>}
+</figure>

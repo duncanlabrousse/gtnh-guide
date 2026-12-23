@@ -3,9 +3,10 @@
 //   npm run anglais -- lignes/rutile            contrôle la page anglaise
 //   npm run anglais                             contrôle toutes les pages
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
-import { basename } from 'node:path';
+import { nomDonnees } from './noms.mjs';
 import { compile } from '@mdx-js/mdx';
 import { textesDe } from '../src/i18n.mjs';
+import { textesFlux } from '../src/lib/flux.mjs';
 
 const json = (p) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : {});
 const preparer = process.argv[2] === 'preparer';
@@ -15,7 +16,7 @@ const liste = (s, re) => [...s.matchAll(re)].map((m) => m[1]).sort().join(' ');
 
 function attendu(nom) {
   const faits = Object.fromEntries(Object.entries(json(`src/data/sources/${nom}.json`)).map(([id, s]) => [id, s.fait]));
-  const textes = Object.values(json(`src/data/schemas/${nom}.json`)).flatMap(textesDe);
+  const textes = [...Object.values(json(`src/data/schemas/${nom}.json`)).flatMap(textesDe), ...Object.values(json(`src/data/flux/${nom}.json`)).flatMap(textesFlux)];
   return { faits, textes: Object.fromEntries(textes.map((t) => [t, t])) };
 }
 
@@ -51,7 +52,7 @@ async function page(chemin) {
     const debut = (s) => /^\s*(#+|\||[-*] |\d+\. |:::|<\/?\w+|---)?/.exec(s)[0].trim();
     if (!f.trim() !== !e.trim() || debut(f) !== debut(e)) { decalage = true; return dire('structure différente, la suite n’est pas contrôlée'); }
     if (liste(f, /<Ref id="([^"]+)"/g) !== liste(e, /<Ref id="([^"]+)"/g)) dire('sources différentes');
-    if (liste(f, /<Schema id="([^"]+)"/g) !== liste(e, /<Schema id="([^"]+)"/g)) dire('schéma différent');
+    if (liste(f, /<(?:Schema|Flux) id="([^"]+)"/g) !== liste(e, /<(?:Schema|Flux) id="([^"]+)"/g)) dire('schéma différent');
     if ((f.match(/<Conseil \/>/g) ?? []).length !== (e.match(/<Conseil \/>/g) ?? []).length) dire('<Conseil /> différent');
     if ((f.match(/(?<!\\)\|/g) ?? []).length !== (e.match(/(?<!\\)\|/g) ?? []).length) dire('nombre de colonnes différent');
     const liens = (s) => liste(s, /(?:\]\(|href=")([^)"#]*)/g);
@@ -69,7 +70,7 @@ async function page(chemin) {
 
 const nomsPages = readdirSync('src/content/docs', { recursive: true }).filter((f) => f.endsWith('.mdx') && !f.startsWith('en/')).map((f) => f.slice(0, -4));
 if (preparer) {
-  const nom = basename(choix);
+  const nom = nomDonnees(choix);
   const a = attendu(nom);
   const deja = json(`src/data/en/${nom}.json`);
   const sortie = {};
@@ -78,13 +79,13 @@ if (preparer) {
   console.log(`src/data/en/${nom}.json : ${Object.keys(sortie.faits).length} faits, ${Object.keys(sortie.textes).length} textes`);
 } else {
   let total = 0;
-  const noms = new Set([...nomsPages.map((p) => basename(p)), ...['sources', 'schemas'].flatMap((d) => readdirSync(`src/data/${d}`)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5))]);
+  const noms = new Set([...nomsPages.map((p) => nomDonnees(p)), ...['sources', 'schemas'].flatMap((d) => readdirSync(`src/data/${d}`)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5))]);
   for (const p of choix ? [choix].filter((c) => nomsPages.includes(c)) : nomsPages) {
     const e = await page(p);
     total += e.length;
     if (e.length) console.log(`${p}\n  ${e.join('\n  ')}`);
   }
-  for (const n of choix ? [basename(choix)] : noms) {
+  for (const n of choix ? [nomDonnees(choix)] : noms) {
     const e = donnees(n);
     total += e.length;
     if (e.length) console.log(`src/data/en/${n}.json\n  ${e.join('\n  ')}`);

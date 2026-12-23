@@ -1,13 +1,14 @@
 // Contrôle une seule page, sans compiler le site. Usage : npm run verifier -- lignes/rutile
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
-import { basename } from 'node:path';
+import { nomDonnees } from './noms.mjs';
 import { compile } from '@mdx-js/mdx';
+import { MAX_PAR_RANG, placer } from '../src/lib/flux.mjs';
 
 const page = process.argv[2];
 const lire = (p) => readFileSync(p, 'utf8');
 const mdx = `src/content/docs/${page}.mdx`;
-const nom = basename(page);
+const nom = nomDonnees(page);
 const erreurs = [];
 const texte = lire(mdx);
 try {
@@ -18,6 +19,7 @@ try {
 
 const reunir = (d) => {
   const tout = new Map();
+  if (!existsSync(`src/data/${d}`)) return tout;
   for (const f of readdirSync(`src/data/${d}`).filter((f) => f.endsWith('.json'))) {
     let contenu = {};
     try { contenu = JSON.parse(lire(`src/data/${d}/${f}`)); } catch { if (f === `${nom}.json`) erreurs.push(`${d}/${f} : JSON invalide`); }
@@ -34,6 +36,17 @@ const appels = [...texte.matchAll(/<Ref id="([^"]+)"/g)].flatMap((m) => m[1].spl
 for (const id of appels) if (!sources.has(id)) erreurs.push(`source inconnue : ${id}`);
 for (const [id, f] of sources) if (f === `${nom}.json` && !appels.includes(id)) erreurs.push(`source jamais appelée : ${id}`);
 for (const [, id] of texte.matchAll(/<Schema id="([^"]+)"/g)) if (!schemas.has(id)) erreurs.push(`schéma inconnu : ${id}`);
+const flux = reunir('flux');
+for (const [, id] of texte.matchAll(/<Flux id="([^"]+)"/g)) if (!flux.has(id)) erreurs.push(`diagramme inconnu : ${id}`);
+if (existsSync(`src/data/flux/${nom}.json`)) {
+  for (const [id, f] of Object.entries(JSON.parse(lire(`src/data/flux/${nom}.json`)))) {
+    if (!f.titre || !f.alt) erreurs.push(`diagramme ${id} : titre et alt attendus`);
+    try {
+      const { rangs } = placer(f);
+      if (Math.max(...rangs) > MAX_PAR_RANG) erreurs.push(`diagramme ${id} : ${Math.max(...rangs)} nœuds sur une rangée, ${MAX_PAR_RANG} au plus`);
+    } catch (e) { erreurs.push(`diagramme ${id} : ${e.message}`); }
+  }
+}
 if (appels.length && !texte.includes('<Sources />')) erreurs.push('<Sources /> manquant');
 
 const connues = new Set([...lire('astro.config.mjs').matchAll(/'([a-z0-9-]+\/[a-z0-9-]+)'/g)].map((m) => m[1]));

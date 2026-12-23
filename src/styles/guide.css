@@ -67,3 +67,23 @@
 .calculateur dd { margin: 0; font-weight: 700; color: var(--sl-color-white); font-variant-numeric: tabular-nums; }
 .calculateur .avis-calcul { margin: .5rem 0 0; color: var(--sl-color-accent-high); }
 .calculateur .avis-calcul:empty { display: none; }
+
+/* Diagrammes de flux */
+.flux { margin: 1.5rem 0; padding: .9rem; border: 1px solid var(--sl-color-gray-5); border-radius: .4rem; }
+.flux .titre { margin: 0 0 .6rem; font-weight: 600; color: var(--sl-color-white); }
+.flux .cadre { overflow-x: auto; }
+.flux svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+.flux text { font-family: var(--__sl-font); text-anchor: middle; }
+.flux .nom { font-size: 13.5px; font-weight: 600; fill: var(--sl-color-white); }
+.flux .detail { font-size: 11.5px; fill: var(--sl-color-gray-2); }
+.flux .etiquette { font-size: 11px; fill: var(--sl-color-gray-2); paint-order: stroke; stroke: var(--sl-color-bg); stroke-width: 5px; }
+.flux .lien { fill: none; stroke: var(--sl-color-gray-3); stroke-width: 1.6; }
+.flux .retour { stroke-dasharray: 5 4; }
+.flux .pointe { fill: var(--sl-color-gray-3); }
+.flux rect { fill: var(--sl-color-gray-6); stroke: var(--sl-color-gray-4); stroke-width: 1.4; }
+.flux .entree rect { stroke: #4aa8c0; }
+.flux .produit rect { stroke: #8a8f98; stroke-dasharray: 3 3; }
+.flux .sortie rect { stroke: #5fae5b; stroke-width: 2.2; }
+.flux .choix rect { stroke: #d3a63a; }
+.flux .verrou rect { stroke: #d0605a; stroke-width: 2.2; }
+.flux figcaption { margin-top: .6rem; font-size: .85rem; color: var(--sl-color-gray-2); }
