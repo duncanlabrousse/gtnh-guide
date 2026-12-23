@@ -1,0 +1,200 @@
+---
+title: "Bonnes pratiques générales"
+description: "Les bonnes habitudes dans GTNH 2.9.3, thème par thème : progression, crafts, énergie, stockage, automatisation, sécurité, temps de jeu et multijoueur, avec la raison et l'erreur évitée."
+---
+
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Flux from '../../../components/Flux.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : éviter les erreurs qui coûtent des heures, à tous les tiers.
+- **Tier conseillé** : dès le LV. Les règles de sécurité valent dès la première machine.
+- **Prérequis** : aucun.
+- **À retenir** : un toit sur les machines, de la marge en énergie, un seuil sur chaque stock et des sauvegardes. <Conseil />
+
+Les lignes sans source sont des habitudes de joueur, pas des règles du jeu. <Conseil /> Les sigles : EBF (Electric Blast Furnace), AE2 (Applied Energistics 2), NEI (Not Enough Items), TPS (ticks par seconde).
+
+## Sécurité
+
+<Flux id="flux-explosion" legende="Coupe la chaîne au plus tôt : un toit, des câbles assez gros, la bonne tension." />
+
+| Pratique | Pourquoi | Erreur évitée |
+|---|---|---|
+| Mets chaque machine sous un toit, générateurs compris | La pluie et l'orage peuvent la faire exploser<Ref id="C16200 C16201" /> | Perdre un atelier pendant un orage |
+| Garde les flammes loin des machines | Un feu voisin peut les faire exploser<Ref id="C16202" /> | Une cheminée collée à l'atelier |
+| Vérifie la tension avant de brancher | Une tension au-dessus du tier de la machine la fait exploser<Ref id="Q16200" /> | Brancher une machine LV sur une ligne MV |
+| Démonte à la clé (wrench) | Sans elle, la machine explose<Ref id="C16203" /> | Casser une machine à la pioche |
+| Espace tes ateliers | Une explosion en déclenche d'autres<Ref id="Q16201" /> | Tout perdre d'un coup |
+| Mets Soulbound sur ton sac à dos | Le sac et son contenu restent avec toi à la mort<Ref id="Q16202" /> | Tout laisser dans ta tombe |
+
+Une machine qui explose ne rend pas son contenu.<Ref id="C16204" /> Pour trouver la cause, ouvre `logs/Explosion.log`.<Ref id="C16205" />
+
+### Les sauvegardes
+
+Par défaut, le pack sauvegarde le monde toutes les 30 minutes et garde 12 copies.<Ref id="C16206 C16207" /> *Calcul : 12 × 30 min = 6 h de jeu couvertes.* Il ne sauvegarde pas quand personne n'est connecté.<Ref id="C16208" />
+
+1. **Copie une sauvegarde ailleurs** chaque semaine. Six heures ne protègent pas d'une erreur vue le lendemain. <Conseil />
+2. **Copie-en une avant chaque mise à jour** du pack et avant chaque chantier risqué. <Conseil />
+3. **Si tu changes d'ordinateur**, prends tous les fichiers, pas seulement le monde.<Ref id="Q16203" /> Les sauvegardes du pack contiennent aussi tes cartes et tes veines repérées.<Ref id="Q16204" />
+
+Sur un serveur, demande à l'admin quels réglages sont en place : ils peuvent différer.
+
+## Progression
+
+| Pratique | Pourquoi | Erreur évitée |
+|---|---|---|
+| Fixe-toi de petits objectifs, tier par tier | Le livre de quêtes le conseille<Ref id="Q16205" /> | Commencer dix chantiers, n'en finir aucun |
+| Travaille d'abord sur le verrou du tier | Le reste n'ouvre rien | Une belle base, bloquée au même tier |
+| Lance tôt ce qui est lent | Une cuisson avance pendant que tu fais autre chose | Attendre devant un four |
+| Garde les sous-produits rares | Le Platinum Residue d'EV sert dès l'IV<Ref id="Q16206" /> | Refaire toute une ligne pour l'Iridium |
+| Stocke chaque minerai croisé | Le livre de quêtes le demande dès l'âge de pierre<Ref id="Q16207" /> | Repartir miner à chaque recette |
+
+Le verrou de chaque tier est dans la [feuille de route](/methode/feuille-de-route/).
+
+## Crafts et recettes
+
+| Pratique | Pourquoi | Erreur évitée |
+|---|---|---|
+| Vérifie dans NEI toute recette lue ailleurs | Le pack change d'une version à l'autre | Suivre un vieux guide |
+| Compare toutes les recettes du même objet | Une machine offre souvent une voie moins chère | Payer le prix de la table de craft |
+| Fabrique les pièces par lots | Tu changes moins souvent de réglage | Un moteur à la fois |
+| Vérifie le circuit programmé | Il choisit la recette et n'est pas consommé<Ref id="Q16208" /> | Une machine muette, ou la mauvaise recette |
+| Garde quelques hulls et moteurs d'avance | Ils servent dans la plupart des machines | Une longue série de crafts pour un seul bloc |
+
+Pour bien chercher : [NEI et quêtes](/methode/nei-et-quetes/).
+
+## Énergie
+
+<Flux id="flux-demarrage-auto" legende="Deux seuils éloignés évitent d'allumer et d'éteindre sans arrêt." />
+
+| Pratique | Pourquoi | Erreur évitée |
+|---|---|---|
+| Produis au plus près des grosses machines | Chaque bloc de câble perd de l'énergie<Ref id="C16209 Q16209" /> | Un EBF mal alimenté au bout de la ligne |
+| Choisis le câble selon les ampères | Trop d'ampères le brûlent, mais ne font rien à la machine<Ref id="Q16210 Q16211" /> | Un incendie dans les murs |
+| Garde de la marge sur ta consommation maximale | Un multibloc à court de courant perd les objets de sa recette<Ref id="Q16212 Q16213" /> | Perdre des lingots chers |
+| Évite les longues files de Battery Buffers | Chaque bloc qui émet de l'énergie en perd<Ref id="Q16214" /> | Payer la même perte plusieurs fois |
+| Allume à 30 %, éteins vers 90 % | Les générateurs ont un temps de chauffe<Ref id="Q16215" /> | Brûler du carburant pour rien |
+| Calcule avant d'overclocker | Quatre fois la puissance pour deux fois la vitesse<Ref id="Q16216" /> | Doubler la dépense d'énergie |
+
+*Calcul : 4 × la puissance pendant la moitié du temps, soit 2 × l'énergie par objet.*
+
+Le détail : [Comprendre l'énergie](/energie/comprendre/) et [Stocker et transporter](/energie/stocker-et-transporter/).
+
+:::caution[Le Machine Controller Cover sur un multibloc]
+Un multibloc à court de courant s'éteint. Ce cover peut le rallumer, et il continue alors de perdre des objets.<Ref id="Q16217" /> Son Safe Mode doit l'empêcher, mais le livre de quêtes se demande s'il fonctionne.<Ref id="Q16218" /> Teste-le avec une recette bon marché. <Conseil />
+:::
+
+## Stockage
+
+| Pratique | Pourquoi | Erreur évitée |
+|---|---|---|
+| Un seuil **et** une limite par ressource | Le stock remonte seul, sans déborder | Une ligne qui vide tout le fer |
+| Un cover d'overflow sur les fluides secondaires | Il détruit le surplus au-dessus d'un niveau choisi<Ref id="Q16219" /> | Une Distillation Tower bloquée par un sous-produit |
+| Jamais d'overflow sur un fluide cher | Ce qui est détruit ne revient pas | Jeter son Radon |
+| Un coffre par défaut dans chaque réseau de tuyaux | Le livre de quêtes le recommande fortement<Ref id="Q16220" /> | Une ligne bloquée par un objet sans destination |
+| Des Super Buffers presque vides | Pleins, ils ralentissent le jeu<Ref id="Q16221" /> | Une salle de tri qui fait chuter les TPS |
+
+## Automatisation
+
+<Flux id="flux-accelerer" legende="Cherche d'abord ce qui manque à la machine, puis seulement une machine plus rapide." />
+
+| Pratique | Pourquoi | Erreur évitée |
+|---|---|---|
+| Fais marcher une ligne à la main avant de l'automatiser | Tu vois toutes les sorties et leurs quantités | Une boucle qui se bouche en ton absence |
+| Donne un seul rôle aux machines à gros débit | Pas de mélange ni de changement de circuit | Des ingrédients coincés dans l'entrée |
+| Préfère les parallèles à l'overclock | Ils sont plus efficaces<Ref id="Q16222" /> | Monter en tension pour rien |
+| Répare la maintenance sans attendre | Chaque défaut augmente la consommation<Ref id="Q16223" /> | Un EBF qui coûte deux fois trop cher |
+| Pose un cover Needs Maintenance sur la cleanroom | Mal entretenue, elle fait perdre des matériaux<Ref id="Q16224" /> | Des wafers détruits sans bruit |
+| Passe aux drones quand les multiblocs s'accumulent | Le Drone Centre s'occupe de la maintenance<Ref id="Q16225" /> | Une tournée des machines chaque jour |
+
+*Calcul : avec un défaut, 1 ÷ (1 − 0,1) = 1,11 fois la consommation. Avec cinq, 1 ÷ (1 − 0,5) = 2 fois.*<Ref id="Q16223" />
+
+Les drones de tier 3 et 4 ne tombent jamais en panne.<Ref id="Q16226" /> Les méthodes complètes sont dans [Automatiser](/methode/automatiser/) et [Multiblocs](/methode/multiblocs/).
+
+### AE2
+
+La page [Bonnes pratiques AE2](/ae2/bonnes-pratiques/) couvre le réseau en détail. Un seul principe à garder ici : AE2 range et commande, il ne répare pas une ligne mal équilibrée. <Conseil />
+
+## Base et pollution
+
+| Pratique | Pourquoi | Erreur évitée |
+|---|---|---|
+| Éloigne les EBF des champs, de quelques chunks | Un EBF émet 400 de pollution par seconde,<Ref id="C16210" /> et les cultures y sont sensibles<Ref id="Q16227" /> | Des champs abîmés |
+| Rien de polluant dans la cleanroom | Elle cesse de fonctionner<Ref id="Q16228" /> | Une panne sans cause visible |
+| Laisse de la place autour de chaque multibloc | Tu ajouteras des hatches | Tout démonter pour un bus |
+| Nomme et colore les lignes | Tu les reliras dans un mois | Couper le mauvais câble |
+
+Pour les plans : [Organiser sa base](/methode/organiser-sa-base/).
+
+## Temps de jeu
+
+1. **Ouvre une session par une tournée courte** : énergie, alertes, stocks bas.
+2. **Remplis les machines lentes** avant de construire.
+3. **Fais un seul chantier principal**, et un chantier parallèle pour les attentes.
+4. **Ferme la session par les machines** : lance ce qui peut tourner sans toi.
+5. **Note la prochaine étape** en une ligne. Tu reprendras sans chercher.
+
+Cette routine est un conseil. <Conseil /> Attention : un chunk non chargé est figé. Rien n'y pousse, aucune machine n'y tourne.<Ref id="Q16229" />
+
+| Moyen de charger un chunk | À savoir |
+|---|---|
+| ServerUtilities | Inactif par défaut : le claim est coupé, et le chargement en dépend<Ref id="C16211 C16212" /> |
+| Anchors de Railcraft | Fabricables à partir du LV<Ref id="Q16230" /> |
+| Passive Anchor | Actif après ta visite, jusqu'au redémarrage du serveur<Ref id="Q16231" /> |
+| World Anchor | Toujours actif, mais désactivé sur les serveurs officiels<Ref id="Q16232" /> |
+
+## Multijoueur
+
+| Pratique | Pourquoi | Erreur évitée |
+|---|---|---|
+| Formez une équipe avec `/gtnhteam` | Elle partage le portefeuille et les alertes de coupure<Ref id="Q16233 Q16234" /> | Un seul joueur prévenu |
+| Rejoignez le même groupe de quêtes | Une quête finie compte pour tous, sauf celles qui consomment<Ref id="Q16235" /> | Refaire chaque quête |
+| Synchronisez un joueur arrivé plus tard | Il n'a pas les anciennes quêtes<Ref id="Q16236" /> | Des chapitres fermés pour lui |
+| Répartissez les lignes, pas les tiers | Chacun avance sans attendre l'autre | Deux platlines à moitié finies |
+| Surveillez les TPS avec `/xu_tps` | L'idéal est 20 ; sous 15, le jeu ralentit<Ref id="Q16237" /> | Accuser sa connexion |
+
+### Ménager le serveur
+
+- **Limite les animaux.** En grand nombre, ils ralentissent le serveur.<Ref id="Q16238" />
+- **Jardine sous terre ou sous verre** avec le mod Botany. Sinon, les papillons se propagent et ralentissent le jeu.<Ref id="Q16239" />
+- **Limite l'automatisation Project Red** au strict minimum.<Ref id="Q16240" />
+- **Pour les longues distances, prends un Long Distance Pipeline** : ses blocs ne ralentissent rien. Il faut plus de 64 blocs entre les deux bouts.<Ref id="Q16241" />
+- **Préfère les bus et hatches ME** de GregTech pour relier AE2 aux machines : moins de lag.<Ref id="Q16242" />
+- **Demande avant de poser** un World Anchor ou un réacteur risqué. Un vacuum nuke est dangereux sur un serveur sans sauvegarde.<Ref id="Q16243" />
+
+<Recommande>
+
+- Écris les règles communes du serveur : qui a le droit de charger des chunks, où vont les stocks partagés.
+- Après une mise à jour du pack, recharge les quêtes avec `/bq_admin default load`.<Ref id="Q16244" /> C'est une commande d'admin.
+- Traite chaque alerte de coupure le jour même. Elle s'affiche dans le chat, à l'écran et sur la carte.<Ref id="Q16245" />
+
+</Recommande>
+
+<AEviter>
+
+- Tester une machine inconnue au milieu de la base. Isole-la d'abord.
+- Modifier la ligne d'un autre joueur sans le prévenir.
+- Laisser une ligne neuve tourner seule dès le premier soir. Surveille un cycle complet.
+- Automatiser une ressource dont tu n'as besoin qu'une fois.
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Remède |
+|---|---|---|
+| Un multibloc s'arrête et les objets ont disparu | Coupure de courant pendant la recette<Ref id="Q16213" /> | Ajoute de la marge ou une réserve |
+| Une machine a disparu, il reste un trou | Pluie, feu ou tension trop haute<Ref id="C16200 C16202 Q16200" /> | Lis `logs/Explosion.log` |
+| Un câble a brûlé | Trop d'ampères ou trop de tension<Ref id="Q16210" /> | Câble plus gros, ou transformateur |
+| Rien n'a avancé pendant ton absence | Chunk non chargé<Ref id="Q16229" /> | Pose un Anchor |
+| Le jeu saccade, mais les TPS sont à 20 | Ton ordinateur, pas le serveur | Baisse les réglages d'affichage |
+| L'EBF consomme plus que prévu | Maintenance à faire<Ref id="Q16223" /> | Répare chaque défaut |
+
+## Sources
+
+<Sources />

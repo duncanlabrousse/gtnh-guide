@@ -1,0 +1,520 @@
+{
+  "Q16600": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/PersonalDimensio-AAAAAAAAAAAAAAAAAAAA2Q==.json",
+    "extrait": "it can be a void world, or a superflat world",
+    "fait": "Dimension personnelle : monde vide ou plat, réglages figés à la création",
+    "ligne": 20
+  },
+  "C16600": {
+    "depot": "personalspace",
+    "fichier": "src/main/java/me/eigenraven/personalspace/world/DimensionConfig.java",
+    "extrait": "private boolean weatherEnabled = false;",
+    "fait": "Dimension personnelle : pas de météo par défaut",
+    "ligne": 196
+  },
+  "C16601": {
+    "depot": "personalspace",
+    "fichier": "src/main/java/me/eigenraven/personalspace/world/PersonalChunkProvider.java",
+    "extrait": "return Collections.emptyList();",
+    "fait": "Dimension personnelle : aucune apparition naturelle de créatures",
+    "ligne": 534
+  },
+  "C16602": {
+    "depot": "personalspace",
+    "fichier": "src/main/resources/assets/personalspace/lang/en_US.lang",
+    "extrait": "Personal dimensions can only be created from the overworld",
+    "fait": "Création depuis l’Overworld seulement",
+    "ligne": 5
+  },
+  "C16603": {
+    "depot": "personalspace",
+    "fichier": "README.md",
+    "extrait": "Mined portals retain their link and can be placed back",
+    "fait": "Un portail miné garde son lien",
+    "ligne": 17
+  },
+  "C16604": {
+    "depot": "personalspace",
+    "fichier": "src/main/java/me/eigenraven/personalspace/world/PersonalWorldProvider.java",
+    "extrait": "public boolean canRespawnHere() {",
+    "fait": "On ne réapparaît pas dans une dimension personnelle",
+    "ligne": 110
+  },
+  "C16605": {
+    "depot": "personalspace",
+    "fichier": "src/main/java/me/eigenraven/personalspace/world/PersonalChunkProvider.java",
+    "extrait": "MathHelper.clamp_int(cfg.getBoundaryChunkIntervalX(), 0, 20)",
+    "fait": "Marquage au sol réglable, tous les 0 à 20 chunks",
+    "ligne": 98
+  },
+  "C16606": {
+    "depot": "personalspace",
+    "fichier": "src/main/java/me/eigenraven/personalspace/world/PersonalChunkProvider.java",
+    "extrait": "MathHelper.clamp_int(cfg.getGapWidth(), 0, 5)",
+    "fait": "Allées de 0 à 5 chunks entre les zones",
+    "ligne": 101
+  },
+  "C16607": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/pollution/Pollution.java",
+    "extrait": "GTMod.proxy.dimensionWisePollution.get(aEvent.world.provider.dimensionId)",
+    "fait": "La pollution est suivie dimension par dimension",
+    "ligne": 103
+  },
+  "C16610": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/pollution/Pollution.java",
+    "extrait": "private static final short cycleLen = 1200;",
+    "fait": "Cycle de pollution : 1 200 ticks",
+    "ligne": 81
+  },
+  "C16611": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/pollution/Pollution.java",
+    "extrait": "tPollution = (int) (0.9945f * tPollution);",
+    "fait": "Perte naturelle : 0,55 % par cycle",
+    "ligne": 153
+  },
+  "C16612": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/pollution/Pollution.java",
+    "extrait": "if (tPollution > 400000) { // Spread Pollution",
+    "fait": "Au-dessus de 400 000, la pollution déborde sur 4 chunks voisins",
+    "ligne": 155
+  },
+  "C16613": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionSmogLimit=550000",
+    "fait": "Seuil des premiers effets",
+    "ligne": 307
+  },
+  "C16614": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionPoisonLimit=750000",
+    "fait": "Seuil du poison",
+    "ligne": 252
+  },
+  "C16615": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionVegetationLimit=1000000",
+    "fait": "Seuil de mort des plantes",
+    "ligne": 313
+  },
+  "C16616": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionSourRainLimit=2000000",
+    "fait": "Seuil des pluies acides",
+    "ligne": 310
+  },
+  "C16617": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionEBFPerSecond=400",
+    "fait": "Electric Blast Furnace : 400 par seconde",
+    "ligne": 70
+  },
+  "C16618": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionPyrolyseOvenPerSecond=300",
+    "fait": "Pyrolyse Oven : 300 par seconde",
+    "ligne": 258
+  },
+  "C16619": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionImplosionCompressorPerSecond=10000",
+    "fait": "Implosion Compressor : 10 000 par seconde",
+    "ligne": 96
+  },
+  "C16620": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionLargeSteelBoilerPerSecond=400",
+    "fait": "Large Steel Boiler : 400 par seconde",
+    "ligne": 108
+  },
+  "C16621": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchMuffler.java",
+    "extrait": "((100F - 12.5F * ((float) mTier - 1F)) / 100F)",
+    "fait": "Muffler : 12,5 points de pollution en moins par tier",
+    "ligne": 190
+  },
+  "C16622": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchMuffler.java",
+    "extrait": "if (airCheck()) {",
+    "fait": "Le Muffler doit déboucher sur de l’air",
+    "ligne": 204
+  },
+  "C16623": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchMuffler.java",
+    "extrait": "Pollution.addPollution(getBaseMetaTileEntity()",
+    "fait": "La pollution va dans le chunk du Muffler Hatch",
+    "ligne": 205
+  },
+  "C16624": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "stopMachine(ShutDownReasonRegistry.POLLUTION_FAIL);",
+    "fait": "Muffler bouché : le multibloc s’arrête",
+    "ligne": 841
+  },
+  "C16625": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/scanner/ScannerHelper.java",
+    "extrait": "if (Pollution.hasPollution(currentChunk)) {",
+    "fait": "Le Portable Scanner affiche la pollution du chunk",
+    "ligne": 516
+  },
+  "C16626": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/pollution/Pollution.java",
+    "extrait": "if (neighborPollution * 6 < tPollution * 5) {",
+    "fait": "Condition de débordement vers un voisin",
+    "ligne": 165
+  },
+  "C16627": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/pollution/Pollution.java",
+    "extrait": "tDiff = tDiff / 20;",
+    "fait": "Chaque voisin reçoit un vingtième de l’écart",
+    "ligne": 167
+  },
+  "C16630": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (getRandomNumber(1000) != 0 || !isRainPossible()) {",
+    "fait": "Pluie : un tirage sur 1 000 par tick",
+    "ligne": 523
+  },
+  "C16631": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (getRandomNumber(10) == 0) {",
+    "fait": "Pluie : explosion 1 fois sur 10, feu sinon",
+    "ligne": 531
+  },
+  "C16632": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "return (!hasCoverAtSide(ForgeDirection.UP)",
+    "fait": "Exposition à la pluie : dessus et quatre côtés, sauf sous un cover",
+    "ligne": 258
+  },
+  "C16633": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (block instanceof BlockFire) {",
+    "fait": "Un feu collé à la machine peut la faire exploser",
+    "ligne": 507
+  },
+  "C16634": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:machineNonWrenchExplosions=true",
+    "fait": "Une machine démontée sans clé peut exploser",
+    "ligne": 386
+  },
+  "C16635": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:machineRainExplosions=true",
+    "fait": "La pluie fait exploser les machines dans ce pack",
+    "ligne": 389
+  },
+  "Q16601": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TipsandTricks-AAAAAAAAAAAAAAAAAAAALA==/CoveringUp-AAAAAAAAAAAAAAAAAAALDw==.json",
+    "extrait": "All covers block rain on the side they",
+    "fait": "Tout cover bloque la pluie sur sa face",
+    "ligne": 20
+  },
+  "Q16602": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/NobodyWantsanExp-AAAAAAAAAAAAAAAAAAAF3w==.json",
+    "extrait": "there is logs/Explosion.log that tracks what caused an explosion",
+    "fait": "Une explosion en déclenche d’autres ; logs/Explosion.log en donne la cause",
+    "ligne": 20
+  },
+  "Q16603": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/NoBoomTomorrow-AAAAAAAAAAAAAAAAAAAHbg==.json",
+    "extrait": "You can either place it 20 chunks away",
+    "fait": "Réacteur nucléaire à 20 chunks, ou dans des blocs résistants",
+    "ligne": 20
+  },
+  "Q16604": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessTakingT-AAAAAAAAAAAAAAAAAAAF1g==.json",
+    "extrait": "place the EBFs in the same chunk as farmland",
+    "fait": "Pas d’EBF dans le chunk des cultures ni d’autres machines polluantes",
+    "ligne": 20
+  },
+  "Q16605": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AirFilter-AAAAAAAAAAAAAAAAAAALpQ==.json",
+    "extrait": "T1 for LV, T2 for late HV and T3 for IV",
+    "fait": "Electric Air Filter : trois versions, zone (2 × tier + 1)²",
+    "ligne": 20
+  },
+  "Q16606": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/LoadingtheChunks-AAAAAAAAAAAAAAAAAAALOg==.json",
+    "extrait": "the 16x16 columns of blocks from bedrock to sky",
+    "fait": "Un chunk : 16 × 16 blocs, sur toute la hauteur",
+    "ligne": 20
+  },
+  "Q16607": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/PersonalChunkloa-AAAAAAAAAAAAAAAAAAAF-A==.json",
+    "extrait": "It will load a 3x3 chunk area",
+    "fait": "Personal Anchor : 3 × 3 chunks, tant que tu es connecté",
+    "ligne": 20
+  },
+  "Q16608": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/PassiveChunkload-AAAAAAAAAAAAAAAAAAAEnA==.json",
+    "extrait": "and stay loaded until the server resets",
+    "fait": "Passive Anchor : jusqu’au redémarrage du serveur",
+    "ligne": 20
+  },
+  "Q16609": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Chunkloading-AAAAAAAAAAAAAAAAAAAF-Q==.json",
+    "extrait": "With your HV assembler you can craft a world anchor",
+    "fait": "World Anchor : HV, toujours chargée, coins seulement",
+    "ligne": 20
+  },
+  "Q16610": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/AllThoseChunksAl-AAAAAAAAAAAAAAAAAAAH3g==.json",
+    "extrait": "up to 25x1",
+    "fait": "Anchor Sentinel : une ligne de 25 chunks au plus",
+    "ligne": 20
+  },
+  "C16640": {
+    "depot": "pack",
+    "fichier": "config/railcraft/railcraft.cfg",
+    "extrait": "S:personal.fuel=EnderZoo:enderFragment=1, minecraft:ender_pearl=4, dreamcraft:CoinChunkloaderTierI=48",
+    "fait": "Personal Anchor : heures par carburant",
+    "ligne": 47
+  },
+  "C16641": {
+    "depot": "pack",
+    "fichier": "config/railcraft/railcraft.cfg",
+    "extrait": "S:passive.fuel=minecraft:ender_pearl=1, dreamcraft:CoinChunkloaderTierI=24",
+    "fait": "Passive Anchor : heures par carburant",
+    "ligne": 33
+  },
+  "C16642": {
+    "depot": "pack",
+    "fichier": "config/railcraft/railcraft.cfg",
+    "extrait": "S:world.fuel=dreamcraft:CoinChunkloaderTierI=12",
+    "fait": "World Anchor : heures par carburant",
+    "ligne": 66
+  },
+  "C16643": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "B:chunk_claiming=false",
+    "fait": "ServerUtilities : claims désactivés par défaut, donc chargement aussi",
+    "ligne": 442
+  },
+  "C16650": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "mEfficiency = (10000 - (getIdealStatus() - getRepairStatus()) * 1000);",
+    "fait": "10 % d’efficacité en moins par problème",
+    "ligne": 1139
+  },
+  "C16651": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "if (mRuntime++ > 1000) {",
+    "fait": "Un contrôle tous les 1 000 ticks de marche environ",
+    "ligne": 1526
+  },
+  "C16652": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "getBaseMetaTileEntity().getRandomNumber(6000) == 0",
+    "fait": "Une panne sur 6 000 contrôles",
+    "ligne": 1528
+  },
+  "C16653": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "if (shouldCheckMaintenance() && getRepairStatus() == 0) {",
+    "fait": "Les six outils en défaut : arrêt",
+    "ligne": 1522
+  },
+  "Q16620": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/DronesarenotDron-prKPwVNgSgOE1NGPiEEF-g==.json",
+    "extrait": "with a §lDrone Downlink Module§r will connect them to the drone network",
+    "fait": "Drone Centre : sans courant, plus de panne de maintenance",
+    "ligne": 20
+  },
+  "C16654": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/drone/MTEDroneCentre.java",
+    "extrait": "case 1 -> 128;",
+    "fait": "Drone Centre : portée 128 au premier niveau, 512 au deuxième",
+    "ligne": 507
+  },
+  "C16655": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.DroneCentre.get(1L))",
+    "fait": "Drone Centre : Assembler, recette IV",
+    "ligne": 657
+  },
+  "Q16630": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/NumbersintheCorn-AAAAAAAAAAAAAAAAAAAJZg==.json",
+    "extrait": "The ideal TPS is 20.00",
+    "fait": "/xu_tps : TPS idéal 20, gêne sous 15, difficile à 10",
+    "ligne": 20
+  },
+  "Q16631": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/EnderFluidCondui-Tccv2-B9QaS_8tS8kteSSg==.json",
+    "extrait": "large conduit networks with too many nodes can cause TPS lag",
+    "fait": "Gros réseaux de conduits : lag",
+    "ligne": 20
+  },
+  "Q16632": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MoronsGuidetoBet-AAAAAAAAAAAAAAAAAAAEWw==.json",
+    "extrait": "butterflies cause lag",
+    "fait": "Forestry en intérieur : les papillons font ramer",
+    "ligne": 20
+  },
+  "Q16633": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/HandleTinyPilesL-AAAAAAAAAAAAAAAAAAADRw==.json",
+    "extrait": "Super buffers can be lag sources",
+    "fait": "Super Buffers : à garder presque vides",
+    "ligne": 20
+  },
+  "Q16634": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/LongDistanceItem-AAAAAAAAAAAAAAAAAAALIg==.json",
+    "extrait": "This setup is lag-free in the pipe blocks",
+    "fait": "Long Distance Pipeline : sans lag, plus de 64 blocs",
+    "ligne": 20
+  },
+  "Q16635": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/HiddenDrawers-AAAAAAAAAAAAAAAAAAAJXg==.json",
+    "extrait": "you can craft this key to stop putting the item on the front",
+    "fait": "Mur de Drawers : la clé masque les objets affichés",
+    "ligne": 20
+  },
+  "Q16640": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BuildingBetterBa-AAAAAAAAAAAAAAAAAAAADQ==/BaseTooBigIveGot-AAAAAAAAAAAAAAAAAAADuA==.json",
+    "extrait": "You\\u0027ll move faster on top of these blocks",
+    "fait": "Sol en béton : on marche plus vite, et une base étalée limite les explosions",
+    "ligne": 32
+  },
+  "Q16641": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/SoMuchNicerThanL-AAAAAAAAAAAAAAAAAAAHwQ==.json",
+    "extrait": "Leaving a tinted elevator will stop at the same color elevator",
+    "fait": "Elevators : même couleur, trajet vertical",
+    "ligne": 20
+  },
+  "C16660": {
+    "depot": "pack",
+    "fichier": "config/OpenBlocks.cfg",
+    "extrait": "I:searchDistance=20",
+    "fait": "Elevator : portée de recherche 20",
+    "ligne": 97
+  },
+  "C16661": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:travelAnchorMaxDistance=512",
+    "fait": "Travel Anchor : 512 blocs au plus",
+    "ligne": 30
+  },
+  "Q16642": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/EUpacketsflowing-AAAAAAAAAAAAAAAAAAAFig==.json",
+    "extrait": "Put it away from the well traveled parts of the base",
+    "fait": "Production d’énergie à l’écart, stockée dans une Power Sub-Station",
+    "ligne": 20
+  },
+  "Q16643": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TimetoDrillForOr-AAAAAAAAAAAAAAAAAAAGCQ==.json",
+    "extrait": "They will NOT chunkload themselves however",
+    "fait": "Ore Drilling Plant : charge sa zone, mais pas elle-même",
+    "ligne": 20
+  },
+  "Q16650": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AESpatialStorage-AAAAAAAAAAAAAAAAAAAJyQ==.json",
+    "extrait": "GT blocks DO NOT PLAY WELL with being teleported",
+    "fait": "Spatial Storage et blocs GregTech : corruption du monde",
+    "ligne": 20
+  },
+  "Q16651": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MatterManipulato-D6AFvlXcQbqDncL9y2HXEw==.json",
+    "extrait": "but will physically relocate something already built",
+    "fait": "Matter Manipulator MKII : mode Move, réglages compris",
+    "ligne": 25
+  },
+  "C16670": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "S:backup_timer=30m",
+    "fait": "Une sauvegarde toutes les 30 min",
+    "ligne": 56
+  },
+  "C16671": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "I:backups_to_keep=12",
+    "fait": "12 sauvegardes gardées",
+    "ligne": 59
+  },
+  "C16672": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "B:need_online_players=true",
+    "fait": "Pas de sauvegarde automatique sans joueur",
+    "ligne": 95
+  },
+  "C16673": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "B:delete_custom_name_backups=true",
+    "fait": "Les sauvegardes nommées sont aussi supprimées",
+    "ligne": 65
+  },
+  "C16674": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "S:backup_folder_path=./backups/",
+    "fait": "Dossier des sauvegardes",
+    "ligne": 49
+  },
+  "Q16652": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/BackupYourStuff-AAAAAAAAAAAAAAAAAAAF3Q==.json",
+    "extrait": "The SU backups include several folders outside of the save folder",
+    "fait": "Les sauvegardes comprennent les données de carte",
+    "ligne": 20
+  }
+}

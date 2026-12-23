@@ -1,0 +1,293 @@
+---
+title: Organiser sa base
+description: Choisir la dimension, répartir les zones, charger les chunks, limiter la pollution, éviter la pluie et garder un bon TPS en GTNH 2.9.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : une base qui grandit sans exploser, sans s'empoisonner et sans faire ramer le serveur.
+- **Tier conseillé** : pense aux zones dès le LV. La dimension personnelle arrive au HV.<Ref id="Q1112" />
+- **Prérequis** : aucun. Pour le détail du réseau AE2, voir [Une base complète](/montages/base-complete/).
+- **À retenir** : un toit partout, les fours loin des cultures, et chaque multibloc entier dans des chunks chargés.
+
+## Choisir la dimension
+
+<Flux id="flux-choisir-dimension" legende="L'usine va dans la dimension personnelle, les gisements restent où ils sont." />
+
+| | Overworld | Dimension personnelle |
+|---|---|---|
+| Disponible | Tout de suite | Au HV, avec un portail créé depuis l'Overworld<Ref id="Q1112 C16602" /> |
+| Terrain | À aplanir | Vide ou plat, au choix<Ref id="Q16600" /> |
+| Pluie | Oui | Coupée par défaut<Ref id="C16600" /> |
+| Créatures hostiles | Oui | Aucune apparition naturelle<Ref id="C16601" /> |
+| Minerais et pétrole | Oui | N'y compte pas : le sol est fait des couches choisies<Ref id="Q16600" /> |
+| Réapparaître sur place | Oui | Non<Ref id="C16604" /> |
+| Liaison AE2 avec l'autre côté | | Quantum Bridge, le Wireless Connector reste dans sa dimension<Ref id="Q1100 C20" /> |
+
+La pollution est comptée séparément dans chaque dimension.<Ref id="C16607" /> Celle de l'usine n'atteint donc pas tes cultures de l'Overworld.
+
+**Conseil** : au HV ou en EV, mets l'usine dans la dimension personnelle. Garde dans l'Overworld les forages et ce qui dépend du terrain.<Conseil /> Le pont entre les deux est décrit dans [Relier des bases](/ae2/relier-des-bases/).
+
+### Avant de valider la création
+
+La génération est figée dès que le monde existe. Ensuite, seuls les réglages visuels changent, sauf si un administrateur la déverrouille.<Ref id="Q16600" />
+
+1. **Vide ou plat** : prends le plat si tu veux un sol tout de suite.
+2. **Marquage des chunks** : l'écran sait tracer des limites au sol, tous les 1 à 20 chunks.<Ref id="C16605" /> Un trait à chaque chunk évite bien des erreurs.<Conseil />
+3. **Allées** : tu peux aussi réserver 1 à 5 chunks de large entre les zones.<Ref id="C16606" />
+4. **Météo** : laisse-la coupée.
+
+Recette du portail : à vérifier dans NEI. Un portail miné garde son lien : tu peux le reposer ailleurs.<Ref id="C16603" />
+
+## Un plan par zones
+
+<Schema id="plan-base-zones" quantites={false} legende="Plan de principe, à l'échelle d'un bloc par chunk. Les fours sont séparés par deux chunks vides, les cultures sont à l'opposé." />
+
+| Zone | Ce qu'on y met | Pourquoi là |
+|---|---|---|
+| Cœur | Contrôleur AE2, stockage, terminaux, atelier | Tu y passes tout ton temps |
+| Fours | EBF, Pyrolyse Oven et autres multiblocs polluants | Loin des cultures et les uns des autres<Ref id="Q16604" /> |
+| Énergie | Générateurs, stockage d'énergie | À l'écart du passage<Ref id="Q16642" /> |
+| Cultures | Champs, abeilles, élevage | Loin de toute pollution |
+| Dangereux | Réacteur nucléaire | À 20 chunks, ou dans des blocs résistants à l'explosion<Ref id="Q16603" /> |
+
+Laisse autour de chaque zone la place de la doubler.<Conseil /> Les montages électriques sont dans [Alimentation](/montages/alimentation/).
+
+## Bordures de chunks
+
+Un chunk mesure 16 × 16 blocs, sur toute la hauteur du monde. S'il n'est pas chargé, rien n'y tourne.<Ref id="Q16606 Q1116" />
+
+- **F9** affiche les limites à l'écran. Les touches sont dans [NEI et le livre de quêtes](/methode/nei-et-quetes/).
+- **Garde un multibloc dans un seul chunk** quand sa taille le permet, bus et hatches compris.
+- **S'il déborde**, charge tous les chunks qu'il touche.
+- **Compte aussi le reste de la ligne** : câbles, tanks, coffres et ponts sans fil doivent être chargés avec lui.
+
+## Charger les chunks
+
+ServerUtilities ne charge rien par défaut dans ce pack, car les claims y sont désactivés.<Ref id="C16643" /> Un serveur peut les avoir activés : voir [Survie et nourriture](/mods/survie-et-nourriture/). Sinon, prends les Anchors de Railcraft. Chacune charge 3 × 3 chunks.<Ref id="Q16607" />
+
+| Anchor | Tier | Reste chargée |
+|---|---|---|
+| Personal Anchor | LV<Ref id="Q16607" /> | Tant que tu es connecté, après ton passage<Ref id="Q1115" /> |
+| Passive Anchor | MV<Ref id="Q16608" /> | Jusqu'au redémarrage du serveur, après ton passage<Ref id="Q16608" /> |
+| World Anchor | HV<Ref id="Q16609" /> | Toujours, même après un redémarrage<Ref id="Q1113" /> |
+
+Heures de marche pour une unité de carburant :
+
+| Carburant | Personal | Passive | World |
+|---|---|---|---|
+| Ender Fragment | 1 | non accepté | non accepté |
+| Ender Pearl | 4 | 1 | non accepté |
+| Chunkloader Coin Tier I | 48 | 24 | 12 |
+
+*Valeurs de la configuration du pack.*<Ref id="C16640 C16641 C16642" />
+
+*Calcul : une semaine de World Anchor = 7 × 24 ÷ 12 = 14 Chunkloader Coins Tier I.*
+
+- Une ligne de rails ou de câbles se charge avec une Anchor Sentinel, jusqu'à 25 chunks en ligne droite.<Ref id="Q16610" />
+- Un Ore Drilling Plant charge la zone qu'il creuse, mais pas son propre chunk.<Ref id="Q16643" />
+- Les World Anchors sont coupées sur les serveurs officiels.<Ref id="Q1114" /> Ailleurs, demande à l'administrateur.
+
+**Charge toute la chaîne ou rien.** Un four chargé dont l'énergie ne l'est pas s'arrête en pleine recette.
+
+## Pollution
+
+### Les seuils
+
+La pollution s'accumule chunk par chunk.
+
+| Pollution du chunk | Effet |
+|---|---|
+| 400 000 | Elle déborde sur les quatre chunks voisins<Ref id="C16612" /> |
+| 550 000 | Smog : premiers malus pour le joueur<Ref id="C16613" /> |
+| 750 000 | Poison<Ref id="C16614" /> |
+| 1 000 000 | Les plantes meurent<Ref id="C16615" /> |
+| 2 000 000 | Pluie acide, qui ronge les blocs<Ref id="C16616" /> |
+
+Elle baisse seule de 0,55 % par minute.<Ref id="C16610 C16611" /> Un chunk isolé reste donc sous 400 000 tant qu'il reçoit moins de 36 par seconde environ.
+
+*Calcul : 400 000 × 0,0055 ÷ 60 ≈ 36,7 par seconde.*
+
+| Machine | Pollution par seconde |
+|---|---|
+| Pyrolyse Oven | 300<Ref id="C16618" /> |
+| Electric Blast Furnace | 400<Ref id="C16617" /> |
+| Large Steel Boiler | 400<Ref id="C16620" /> |
+| Implosion Compressor | 10 000<Ref id="C16619" /> |
+
+### Le Muffler Hatch
+
+| Tier du Muffler | LV | MV | HV | EV | IV | LuV |
+|---|---|---|---|---|---|---|
+| Pollution rejetée | 100 % | 87,5 % | 75 % | 62,5 % | 50 % | 37,5 % |
+
+*Calcul : 100 − 12,5 × (tier − 1), avec LV = 1.*<Ref id="C16621" />
+
+- Il lui faut de l'air devant la sortie, sinon le multibloc s'arrête.<Ref id="C16622 C16624" />
+- La pollution va dans le chunk du **Muffler Hatch**, pas dans celui du contrôleur.<Ref id="C16623" />
+
+### Combien de fours au même endroit ?
+
+Ces valeurs sortent d'une simulation des règles du code, pour des EBF qui tournent sans arrêt.<Ref id="C16611 C16612 C16626 C16627 C16617 C16621" /> Prends-les comme des ordres de grandeur.
+
+| Montage | Pollution stabilisée | Résultat |
+|---|---|---|
+| 1 EBF, Muffler LV | environ 490 000 | Pas d'effet |
+| 2 EBF dans un chunk, Mufflers LV | environ 670 000 | Smog |
+| 2 EBF dans un chunk, Mufflers EV | environ 570 000 | Juste au-dessus du smog |
+| 2 EBF dans un chunk, Mufflers IV | environ 490 000 | Pas d'effet |
+| 4 EBF séparés par un chunk vide, Mufflers LV | environ 590 000 | Smog |
+| 4 EBF séparés par deux chunks vides, Mufflers LV | environ 510 000 | Pas d'effet |
+
+Deux leviers, donc : espacer, ou monter le Muffler. En EV, commence par changer les Mufflers : c'est moins de chunks à charger.<Conseil />
+
+### Mesurer et nettoyer
+
+1. **Mesure** avec un Portable Scanner : il affiche la pollution du chunk.<Ref id="C16625" />
+2. **Réduis à la source** : arrête les fours inutiles, change les Mufflers.
+3. **Nettoie** avec un Electric Air Filter. Il existe en trois versions, LV, fin de HV et IV, qui couvrent 3 × 3, 5 × 5 et 7 × 7 chunks.<Ref id="Q16605" />
+
+*Calcul : côté = 2 × version + 1.*
+
+## Pluie et feu
+
+Une machine GregTech exposée à la pluie prend feu ou explose.<Ref id="C16630 C16631 C16635" /> Le jeu regarde le dessus **et les quatre côtés**.<Ref id="C16632" />
+
+*Calcul : un tirage sur 1 000 par tick, soit toutes les 50 s en moyenne. Une fois sur dix, c'est l'explosion : environ 10 000 ticks, ou 8 minutes de pluie.*
+
+- **Mets un toit qui dépasse d'un bloc** de chaque côté.
+- **En dépannage**, pose un cover sur les faces exposées : tout cover bloque la pluie de son côté.<Ref id="Q16601" />
+- **Pas de feu contre une machine** : une flamme voisine peut la faire exploser.<Ref id="C16633" />
+- **Espace les rangées** : une explosion en déclenche d'autres.<Ref id="Q16602" />
+- **Après un accident**, lis `logs/Explosion.log` : il donne la cause, mais il est effacé au chargement du monde.<Ref id="Q16602" />
+
+## Maintenance
+
+Un multibloc perd 10 % d'efficacité par problème, et s'arrête si les six outils sont en défaut.<Ref id="C16650 C16653" />
+Compte une panne toutes les 83 h de marche en moyenne, par multibloc.
+
+*Calcul : 1 contrôle tous les 1 000 ticks, 1 panne sur 6 000 contrôles. 1 000 × 6 000 ÷ 20 ÷ 3 600 ≈ 83 h.*<Ref id="C16651 C16652" />
+
+Avec 20 multiblocs qui tournent sans arrêt, c'est une panne toutes les 4 h environ. *Calcul : 83 ÷ 20 ≈ 4,2 h.*
+
+- **Laisse chaque Maintenance Hatch accessible** depuis une allée.
+- **Une Toolbox** répare tout en un clic.<Ref id="Q3436" />
+- **En IV**, le Drone Centre supprime ces pannes, sans courant. Remplace chaque Maintenance Hatch par un Drone DownLink Module.<Ref id="Q16620 C16655" /> Il porte à 128 blocs au premier niveau de drone.<Ref id="C16654" />
+- **En LuV**, l'Auto Maintenance Hatch répare aussitôt.<Ref id="Q4430" />
+
+## Garder un bon TPS
+
+Le TPS est le nombre de ticks calculés par seconde. `/xu_tps` l'affiche : 20 est parfait, sous 15 la gêne se voit, à 10 le jeu devient pénible.<Ref id="Q16630" />
+
+| Ce qui fait ramer | Quoi faire |
+|---|---|
+| Drawer Controller avec beaucoup d'entrées et de sorties | Passe par AE2 pour les gros débits<Ref id="Q09" /> |
+| Grands réseaux de conduits EnderIO | Coupe-les en petits réseaux<Ref id="Q16631" /> |
+| Longues chaînes de câble dense | Wireless Connectors<Ref id="Q03" /> |
+| Bus AE2 en grand nombre sur les machines | Bus et hatches ME de GregTech<Ref id="Q08" /> |
+| Super Buffers pleins | Garde-les presque vides<Ref id="Q16633" /> |
+| Arbres et papillons de Forestry dehors | Croise-les à l'intérieur<Ref id="Q16632" /> |
+| Longs tuyaux d'objets | Long Distance Pipeline, au-delà de 64 blocs<Ref id="Q16634" /> |
+
+Un mur de Drawers ralentit surtout ton écran : une clé masque les objets affichés, et s'applique à tout le mur depuis le contrôleur.<Ref id="Q16635" />
+
+Fixe aussi un stock maximum pour chaque ligne. Une machine arrêtée ne pollue pas et ne s'use pas. Voir [Stocks minimum](/ae2/stocks-minimum/).
+
+## Circuler
+
+| Moyen | Usage |
+|---|---|
+| Sol en béton | On y marche plus vite<Ref id="Q16640" /> |
+| Elevator (OpenBlocks) | Changer d'étage, entre deux blocs de même couleur, à 20 blocs au plus<Ref id="Q16641 C16660" /> |
+| Travel Anchor (EnderIO) | Se téléporter d'une zone à l'autre, jusqu'à 512 blocs<Ref id="C16661" /> |
+
+Prévois des allées de 3 blocs et une hauteur sous plafond d'au moins 5 blocs.<Conseil /> Pose une Travel Anchor par zone, avec un nom.
+
+## Faire évoluer la base
+
+<Flux id="flux-evolution-base" legende="Chaque tier ajoute un besoin. Prépare la place un tier à l'avance." />
+
+| Tier | Chantier d'organisation |
+|---|---|
+| LV | Un toit, une Personal Anchor, des coffres rangés |
+| MV | Le second EBF, loin des cultures<Ref id="Q16604" /> |
+| HV | La dimension personnelle, les premières zones |
+| EV | Le réseau AE2 comme colonne vertébrale, de meilleurs Mufflers |
+| IV | Le Drone Centre, de la place pour les grands multiblocs |
+| LuV et plus | L'Auto Maintenance Hatch, une salle par grande ligne |
+
+Le contenu de chaque tier est dans la [Feuille de route](/methode/feuille-de-route/).
+
+## Déménager
+
+<Flux id="flux-demenager" legende="Une ligne à la fois : l'ancienne base continue de produire pendant le déménagement." />
+
+1. **Sauvegarde**, puis copie cette sauvegarde hors du dossier du jeu.
+2. **Prépare la nouvelle zone** : chunks chargés, courant, réseau AE2.
+3. **Arrête une ligne** et attends la fin de ses recettes.
+4. **Démonte à la clé.** Une machine GregTech cassée autrement peut exploser.<Ref id="C16634" />
+5. **Remonte, répare, teste**, puis passe à la ligne suivante.
+
+**N'utilise jamais le Spatial Storage d'AE2 sur des blocs GregTech** : le livre de quêtes prévient d'un risque de corruption du monde.<Ref id="Q16650" />
+Le Matter Manipulator MKII a un mode Move prévu pour ça, qui garde les réglages des machines.<Ref id="Q16651" /> Essaie-le d'abord sur une petite ligne.
+
+## Sauvegardes
+
+ServerUtilities sauvegarde toutes les 30 minutes et garde 12 copies, dans le dossier `backups`.<Ref id="C16670 C16671 C16674" />
+
+*Calcul : 12 × 30 min = 6 h de jeu.*
+
+- **Rien n'est sauvegardé sans joueur connecté**, par défaut.<Ref id="C16672" />
+- **Une sauvegarde nommée peut être supprimée** comme les autres.<Ref id="C16673" /> Copie ailleurs celles que tu veux garder.
+- **Les données de carte** (JourneyMap, VisualProspecting) sont comprises.<Ref id="Q16652" />
+- **Avant une mise à jour ou un déménagement**, lance `/backup start avant-demenagement`.
+
+Six heures passent vite : garde aussi une copie par semaine sur un autre disque.<Conseil />
+
+## Recommandé
+
+<Recommande>
+
+- La dimension personnelle dès le HV, avec les limites de chunks tracées au sol.
+- Un Muffler du meilleur tier disponible sur chaque four.
+- Une Anchor par zone, notée avec son carburant.
+- Un multibloc par chunk tant que la place le permet.
+- Une copie de sauvegarde hors du serveur.
+
+</Recommande>
+
+## À éviter
+
+<AEviter>
+
+- Une machine dehors « juste pour un test ».
+- Les fours dans le chunk des cultures.
+- Un multibloc à cheval sur un chunk chargé et un chunk qui ne l'est pas.
+- Des machines collées en bloc compact, sans accès aux hatches.
+- Le Spatial Storage pour déplacer des machines GregTech.
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Quoi faire |
+|---|---|---|
+| Tout s'arrête quand tu pars | Chunks non chargés, ou Anchor vide | Remets du carburant et repasse près d'elle |
+| Un multibloc s'arrête sur une erreur de pollution | Sortie du Muffler bouchée | Libère le bloc devant<Ref id="C16622" /> |
+| Faiblesse et lenteur près des fours | Smog | Espace les fours ou change les Mufflers |
+| Les cultures meurent | Pollution au-dessus de 1 000 000<Ref id="C16615" /> | Déplace les fours, pose un Air Filter |
+| Une machine a explosé sans raison visible | Pluie, feu ou tension trop haute | Lis `logs/Explosion.log`<Ref id="Q16602" /> |
+| Les recettes coûtent plus cher que prévu | Maintenance en retard | Passe avec la Toolbox |
+| Le serveur rame depuis un nouvel ajout | Ce dernier ajout | Éteins-le, compare `/xu_tps` |
+
+## Sources
+
+<Sources />

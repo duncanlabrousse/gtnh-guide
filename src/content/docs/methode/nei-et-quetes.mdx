@@ -1,0 +1,268 @@
+---
+title: NEI et le livre de quêtes
+description: Lire une recette GregTech dans NEI, chercher, marquer et calculer une chaîne, suivre les quêtes et trouver un minerai en GTNH 2.9.
+---
+
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : trouver toi-même une recette, un minerai ou l'étape suivante, sans quitter le jeu.
+- **Tier conseillé** : dès le premier jour. Les chaînes de craft et le transfert vers AE2 deviennent utiles avec l'autocraft.
+- **Prérequis** : aucun. NEI (NotEnoughItems) est le panneau d'objets affiché à droite de l'inventaire.
+- **À retenir** : R montre comment fabriquer, U montre à quoi ça sert.<Ref id="Q16400" /> Dans une recette GregTech, lis d'abord le tier, puis les conditions.
+
+Les touches de cette page sont celles d'origine. Si tu les as changées, le menu Controls et les options de NEI font foi.
+
+## Les touches à connaître
+
+| Action | Touche |
+|---|---|
+| Recettes de l'objet survolé | R ou clic gauche<Ref id="Q16400" /> |
+| Usages de l'objet survolé | U ou clic droit<Ref id="Q16400" /> |
+| Revenir à la recette précédente | Backspace<Ref id="Q16400" /> |
+| Changer de machine | flèches haut et bas<Ref id="W16400" /> |
+| Changer de recette | flèches gauche et droite<Ref id="W16400" /> |
+| Aller dans la barre de recherche | F<Ref id="W16400" /> |
+| Marquer un objet | A<Ref id="W16400" /> |
+| Masquer les marque-pages | B<Ref id="W16400" /> |
+| Masquer NEI | O<Ref id="W16400" /> |
+| Copier le nom de l'objet | Ctrl + C<Ref id="W16400" /> |
+| Afficher les chunks et les veines | F9<Ref id="W16400" /> |
+
+## Lire une recette GregTech
+
+<Flux id="flux-lire-recette" legende="Contrôle les points dans cet ordre avant de remplir la machine." />
+
+| Ce que tu lis | Ce que ça veut dire |
+|---|---|
+| `Total` | Énergie de toute la recette, en EU<Ref id="C16400" /> |
+| `Usage` | EU consommés à chaque tick, avec le tier entre parenthèses<Ref id="C16401" /> |
+| `Amperage` | Nombre d'ampères. La ligne n'apparaît que s'il diffère de 1<Ref id="C16402" /> |
+| `Time` | Durée de la recette, en secondes<Ref id="C16403" /> |
+| `Heat` | Chaleur demandée à l'Electric Blast Furnace, en kelvins<Ref id="C16404" /> |
+| `Coil` | Le coil le plus faible qui convient<Ref id="C16405" /> |
+| `Needs Cleanroom` | La machine doit être dans une Cleanroom<Ref id="C16406" /> |
+| `Needs Low Gravity` | Il faut une dimension à faible gravité<Ref id="C16407" /> |
+| Badge `NC` | L'objet n'est pas consommé<Ref id="W16402" /> |
+| Badge `NC(P)` | Pas consommé, mais compté pour les recettes en parallèle<Ref id="W16402" /> |
+| `Consume Chance` | Chance que l'entrée soit consommée<Ref id="W16402" /> |
+| `Output Chance` | Chance d'obtenir la sortie<Ref id="W16402" /> |
+
+Une seconde compte 20 ticks.
+
+### Un exemple
+
+Prends le Drone DownLink Module, fabriqué en Assembler. La recette demande le circuit 3, 1 000 L de colle, 5 s et la puissance EV.<Ref id="C16412" />
+NEI compte 1 920 EU/t pour l'EV, et non 2 048 : une recette utilise 30/32 de la tension du tier.<Ref id="C16411" />
+
+*Calcul : 2 048 × 30 ÷ 32 = 1 920 EU/t. 5 s × 20 = 100 ticks. 1 920 × 100 = 192 000 EU au total.*
+
+### Le tier et l'overclock
+
+Par défaut, NEI affiche la recette sans overclock.<Ref id="C16408" /> L'overclock, c'est l'accélération d'une machine plus puissante que la recette, contre plus d'énergie.
+
+Pour voir ce que fera ta propre machine :
+
+1. Survole la machine dans NEI, au tier que tu possèdes.
+2. Appuie sur U.
+3. NEI ne garde que les recettes jusqu'à son tier.<Ref id="C16409" /> La mention `(OC)` signale une valeur overclockée.<Ref id="C16410" />
+
+### Le circuit programmé
+
+Beaucoup de recettes ont les mêmes ingrédients. Le numéro du Programmed Circuit dit à la machine laquelle choisir, et il n'est jamais consommé.<Ref id="Q16405" />
+Tu n'as presque jamais besoin de l'objet : sur les machines GregTech d'un seul bloc, clique l'icône en bas à droite, ou fais tourner la molette dessus. Les Input Bus des multiblocs ont le même réglage.<Ref id="Q16406" />
+
+### La chaleur de l'EBF
+
+Les coils donnent la chaleur de base. Chaque tier d'énergie au-dessus du MV ajoute 100 K, chaque tier au-dessous en retire 100.<Ref id="Q16407" />
+
+*Calcul : un EBF alimenté en EV est deux tiers au-dessus du MV, donc coils + 200 K.*
+
+Si ta chaleur reste sous la ligne `Heat`, la recette ne démarre pas. Change les coils avant de chercher une panne ailleurs.
+Le reste du montage est dans [Multiblocs](/methode/multiblocs/).
+
+## Chercher
+
+| Tu tapes | NEI cherche |
+|---|---|
+| `titanium dust` | les deux mots à la fois<Ref id="Q16401" /> |
+| `@gregtech` | un mod<Ref id="Q16401 C16421" /> |
+| `wrench\|hammer` | l'un ou l'autre<Ref id="Q16401" /> |
+| `dust -tiny` | le premier mot, sans le second<Ref id="Q16401" /> |
+| `"stainless steel"` | l'expression exacte<Ref id="Q16401" /> |
+| `%block` | une catégorie d'objets<Ref id="Q16401" /> |
+
+Le texte des infobulles est déjà fouillé sans préfixe.<Ref id="C16422" />
+
+**Double-clique sur la barre** pour surligner les objets trouvés dans les inventaires ouverts.<Ref id="Q16402" />
+**Dans une liste de recettes**, la loupe en haut filtre les recettes affichées. Elle évite de faire défiler tous les matériaux d'un même outil.<Ref id="Q16404" />
+
+**Dans le monde**, survole un objet : T cherche dans les inventaires proches, Y cherche la machine posée.<Ref id="Q16403" /> La recherche porte à 16 blocs.<Ref id="C16424" /> Pour un objet rangé dans AE2, passe par ton terminal.
+
+## Marquer et calculer une chaîne
+
+<Flux id="flux-chaine-nei" legende="Marque d'abord, calcule ensuite, encode seulement ce qui reviendra souvent." />
+
+| Touche | Ce qui est marqué |
+|---|---|
+| A | L'objet<Ref id="Q16401" /> |
+| Shift + A | La recette entière<Ref id="Q16401" /> |
+| Ctrl + A | L'objet et sa quantité<Ref id="Q16401" /> |
+| Ctrl + Shift + A | La recette et ses quantités<Ref id="Q16401" /> |
+
+Sans Ctrl, les quantités ne sont pas enregistrées : c'est le réglage du pack.<Ref id="C16423" />
+
+1. **Ouvre la recette finale** et marque-la avec Ctrl + Shift + A.
+2. **Fais pareil pour chaque pièce intermédiaire**, dans le même groupe. Glisse la barre à gauche des lignes pour les réunir.<Ref id="W16401" />
+3. **Clic droit sur cette barre** : le groupe passe en crafting chain.<Ref id="W16401" />
+4. **Règle la quantité** avec Ctrl + molette sur l'objet final.<Ref id="W16401" />
+5. **Lis les manques** : NEI sépare les ingrédients, les objets manquants et les crafts à faire.<Ref id="W16402" />
+
+Sur un groupe en crafting chain, T ouvre l'arbre de craft.<Ref id="W16400" /> Shift + clic glissé déplace un groupe, Alt + clic le replie.<Ref id="W16401" />
+Un groupe par projet, supprimé quand le projet est fini, garde le panneau lisible.<Conseil />
+
+## Les diagrammes
+
+En plus des recettes, NEI affiche des schémas de synthèse pour GregTech :<Ref id="W16403" />
+
+- **Ore Processing** : tout ce qu'un minerai peut donner, machine par machine. Commence par lui avant de monter une ligne. Voir [Minerais](/lignes/minerais/).
+- **Material Parts** : toutes les pièces d'un matériau.
+- **Circuits** : les familles de circuits et leurs tiers.
+- **Lenses** : les lentilles et leurs couleurs.
+
+Ouvre R ou U sur un minerai, un lingot ou un circuit, puis cherche l'onglet du diagramme. Sa place exacte dans la barre : à vérifier en jeu.
+
+## Envoyer une recette vers un pattern AE2
+
+Le mod NotEnoughEnergistics remplit le Pattern Terminal depuis NEI, même si tu ne possèdes pas les ingrédients.<Ref id="C16416" />
+
+1. **Ouvre le bon terminal.** Le Processing Pattern Terminal n'a pas de mode craft, mais il offre plus de cases.<Ref id="Q16424" />
+2. **Affiche la recette** avec R.
+3. **Shift + clic sur le bouton [?]** de la recette.<Ref id="C16416 C16425" />
+4. **Contrôle les entrées.** Les piles identiques sont regroupées.<Ref id="C16414" /> Les objets non consommés, circuit compris, ne sont pas copiés.<Ref id="C16413" /> Règle le circuit sur la machine.
+5. **Contrôle les sorties.** Pour GregTech, toutes les sorties sont copiées, même celles qui ont une chance.<Ref id="C16415" /> Retire ces dernières.
+6. **Encode.**
+
+Un pattern qui promet une sortie incertaine laisse le craft attendre un objet qui ne viendra peut-être pas. La suite est dans [Autocraft GregTech](/ae2/autocraft-gregtech/).
+
+## Le livre de quêtes
+
+La touche au-dessus de Tab ouvre le livre (GRAVE dans la liste des touches).<Ref id="Q16419" /> Sur un clavier français, règle-la dans Controls si elle ne répond pas.
+
+| Tu vois | Ça veut dire |
+|---|---|
+| Un bord dentelé et des traits épais | Quête principale, nécessaire pour passer au tier suivant<Ref id="Q16413" /> |
+| Un bord simple | Quête facultative. Elle présente souvent un objet ou un procédé utile<Ref id="Q16414" /> |
+| Un trait qui n'apparaît qu'au survol ou avec Shift | Un prérequis caché du dessin par défaut<Ref id="W16408" /> |
+
+**Une quête est bloquée ?** Clic droit dessus : `View Dependencies` liste ce qu'il faut finir avant, `View Dependents` ce qu'elle ouvre. Le même menu permet de la marquer ou de la partager.<Ref id="W16407" />
+
+**Plus rien n'avance ?** Remonte dans les tiers précédents et cherche une quête principale oubliée.<Ref id="Q16413" /> L'ordre des chantiers est dans la [Feuille de route](/methode/feuille-de-route/).
+
+**À plusieurs** : une quête finie compte pour toute l'équipe, sauf celles qui consomment des objets. Un joueur arrivé plus tard doit être mis à niveau avec `/bq_copyquests`.<Ref id="Q16416" />
+
+**Après une mise à jour du pack**, un administrateur lance `/bq_admin default load` pour recharger les quêtes.<Ref id="Q16415" />
+
+### Récompenses et Vending Machine
+
+Les pièces gagnées se dépensent dans la Vending Machine, un multibloc qui les échange contre des ressources. Les échanges se débloquent avec les quêtes.<Ref id="Q16417" />
+
+- La quête annonce ses échanges sous `Associated Vending Machine Exchanges`.<Ref id="Q16417" />
+- U sur la Vending Machine dans NEI les liste tous, avec la quête qui les ouvre.<Ref id="Q16417" />
+- `/gtnhteam` crée une équipe, qui peut partager une bourse de pièces.<Ref id="Q16417" />
+- Certains échanges ont une longue attente entre deux achats.<Ref id="Q16417" />
+- Avec AE2, une Vending Uplink Hatch prend les objets et les pièces dans ton réseau.<Ref id="Q16418" />
+
+Avant un gros craft, regarde si la Vending Machine vend une des pièces.<Conseil />
+
+## Trouver un minerai
+
+<Flux id="flux-trouver-minerai" legende="NEI dit où chercher, la carte retient ce que tu as trouvé." />
+
+R sur un minerai ouvre les onglets de génération :
+
+| Onglet | Contenu |
+|---|---|
+| `Vein Stats` | Les veines : quatre minerais (Primary, Secondary, Between, Sporadic), hauteur, dimensions, chance par chunk à minerai<Ref id="C16417 C16427 C16420" /> |
+| `Small Ore Stats` | Les petits minerais isolés<Ref id="C16418" /> |
+| `Asteroid Stats` | Les astéroïdes<Ref id="C16426" /> |
+| `Underground Fluid Stats` | Les fluides sous la bedrock<Ref id="C16419" /> |
+
+1. **Note la dimension et la hauteur** de la veine.
+2. **Vise un centre.** Il y a un emplacement tous les 3 chunks, aux numéros de la forme 3N + 1. F9 trois fois affiche ces zones.<Ref id="Q16408" />
+3. **Creuse à la bonne hauteur**, ou scanne avec un prospecteur.
+4. **Clic droit sur un minerai naturel** : la veine s'ajoute à l'onglet GT Oreveins de la carte (J).<Ref id="Q16409" /> Un petit minerai isolé ne révèle rien.<Ref id="Q16410" />
+5. **Veine épuisée** : survole-la sur la carte et appuie sur Delete pour la marquer.<Ref id="W16404 W16409" />
+
+*Calcul : le chunk 4, 7 est un centre, car 4 = 3 × 1 + 1 et 7 = 3 × 2 + 1.*
+
+Un double-clic sur la barre de NEI, puis J : la carte surligne les veines connues qui correspondent à ta recherche.<Ref id="Q16409" />
+
+| Prospecteur portable | Matériau proposé par la quête | Zone | Veines avant usure, en moyenne |
+|---|---|---|---|
+| HV | Vibrant Alloy | 5 × 5 | 299 |
+| EV | Shadow Metal | 7 × 7 | 1 080 |
+| IV | Oriharukon | 7 × 7 | 2 649 |
+
+*Valeurs du livre de quêtes.*<Ref id="Q16411" />
+
+Les résultats du prospecteur portable vont sur la carte.<Ref id="Q16411" /> Pour le pétrole et le gaz, prends un Seismic Prospector.<Ref id="Q16412" />
+
+## Les autres outils en jeu
+
+| Outil | Quand t'en servir |
+|---|---|
+| WAILA | Voir le bloc visé. Pavé numérique : 1 masque, 3 montre la recette, 4 les usages<Ref id="Q16419" /> |
+| JourneyMap | J ouvre la carte, B pose un point de passage<Ref id="Q16419" /> |
+| TaskNH | Tenir une liste de tâches d'équipe, avec 5 tâches affichées à l'écran au plus<Ref id="W16405" /> |
+| Field Engineer's Toolbox | Réparer un Maintenance Hatch d'un seul clic, avec tous les outils dedans<Ref id="Q16420" /> |
+| Multiblock Structure Hologram Projector | Voir un multibloc avant de le poser. Le nombre tenu en main choisit le tier affiché<Ref id="Q16422" /> |
+| Conduit Probe | Diagnostiquer des conduits EnderIO et copier leurs réglages<Ref id="Q16423" /> |
+| Alerte de coupure | Retrouver un multibloc arrêté faute de courant : message, écran et carte<Ref id="Q16421" /> |
+
+**TaskNH** n'a pas de touche par défaut : donnes-en une dans Controls.<Ref id="W16406" /> Il crée une tâche depuis le menu d'une quête, ou depuis la page de structure d'un multibloc dans NEI avec le bouton +. Il compte alors les blocs pour toi, sauf les hatches.<Ref id="W16405" />
+
+## Recommandé
+
+<Recommande>
+
+- U sur ta machine, à ton tier, avant de choisir une recette.
+- Une crafting chain pour tout projet de plus de trois étapes.
+- Un marque-page sur la quête principale en cours.
+- Un clic droit sur chaque veine rencontrée, même inutile aujourd'hui.
+- La Vending Machine consultée avant un craft long.
+
+</Recommande>
+
+## À éviter
+
+<AEviter>
+
+- Retenir la première recette affichée : d'autres peuvent être plus simples à ton tier.
+- Encoder un pattern GregTech sans relire ses sorties à chance.
+- Compter sur le nombre d'EU/t affiché par défaut pour une machine overclockée.
+- Ignorer les quêtes facultatives d'un tier : elles présentent souvent la machine qui te manque.
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Quoi faire |
+|---|---|---|
+| La machine ne démarre pas, tout est dedans | Mauvais numéro de circuit | Compare avec l'objet marqué NC |
+| L'EBF reste arrêté | Chaleur trop basse | Compare `Heat`, tes coils et ton tier d'énergie |
+| Un objet « introuvable » dans NEI | Filtre resté dans la barre | Efface la recherche |
+| Le livre ne s'ouvre pas | Touche en conflit ou absente du clavier | Change-la dans Controls |
+| Le prérequis d'une quête est invisible | Lien masqué | Survole la quête, ou maintiens Shift<Ref id="W16408" /> |
+| Le craft AE2 attend sans fin | Sortie à chance dans le pattern | Retire-la et encode de nouveau |
+| La veine n'apparaît pas sur la carte | Petit minerai isolé | Trouve un minerai de la veine<Ref id="Q16410" /> |
+
+## Sources
+
+<Sources />

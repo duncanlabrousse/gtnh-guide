@@ -1,0 +1,291 @@
+---
+title: "Feuille de route : de l'âge de pierre à la Stargate"
+description: "Toute la progression de GTNH 2.9.3 sur une page : le verrou de chaque tier, les chantiers dans l'ordre, le goulot, l'énergie à viser, et une méthode pour situer ta partie."
+---
+
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Flux from '../../../components/Flux.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : savoir où tu en es, ce qui ouvre le tier suivant, et quoi lancer maintenant.
+- **Tier conseillé** : tous. La page est un sommaire : chaque tier a sa page détaillée.
+- **Prérequis** : aucun.
+- **À retenir** : chaque tier a un verrou, c'est-à-dire un matériau ou une machine sans lequel le suivant reste fermé. Trouve ton verrou, remonte sa chaîne, et travaille d'abord dessus. <Conseil />
+
+Le livre de quêtes conseille de petits objectifs, tier par tier.<Ref id="Q16000" /> Pour un grand objectif, il cite la Lune, une Assembly Line automatisée ou la fusée de tier 8.<Ref id="Q16001" /> La Stargate est la fin du jeu, pas un passage obligé.
+
+Les sigles de la page : EBF (Electric Blast Furnace), BBF (Bricked Blast Furnace), AE2 (Applied Energistics 2), PTFE (Polytetrafluoroethylene), DTPF (Dimensionally Transcendent Plasma Forge), BEC (Bose-Einstein Condensate), MHDCSM (Magnetohydrodynamically Constrained Star Matter).
+
+## Les verrous, tier par tier
+
+| Tu es en | Tu en sors avec | Le verrou, prouvé par la recette |
+|---|---|---|
+| [Âge de pierre](/progression/age-de-pierre/) | Un Small Coal Boiler<Ref id="Q16002" /> | 5 plaques de Bronze, 2 blocs de brique et un Blast Furnace<Ref id="C16000" /> |
+| [Steam](/progression/steam/) | Une Basic Steam Turbine<Ref id="Q16003" /> | 1 LV Machine Hull et 2 LV Electric Motors,<Ref id="C16001" /> donc de l'acier<Ref id="C16002 C16003" /> |
+| [LV](/progression/lv/) | Un EBF et de l'aluminium<Ref id="Q16004" /> | MV Machine Casing : 8 plaques d'Aluminium<Ref id="C16004" /> |
+| [MV](/progression/mv/) | Du Stainless Steel en série | HV Machine Casing : 8 plaques de Stainless Steel<Ref id="C16005" /> |
+| [HV](/progression/hv/) | Du Titanium et des Workstations<Ref id="Q16005 Q16006" /> | EV Machine Casing : 8 plaques de Titanium<Ref id="C16006" /> |
+| [EV](/progression/ev/) | Mars et 64 Tungstensteel<Ref id="Q16007 Q16008" /> | IV Machine Casing : 8 plaques de Tungstensteel<Ref id="C16007" /> |
+| [IV](/progression/iv/) | Une Assembly Line<Ref id="Q16009" /> | LuV Machine Casing : 8 plaques de Rhodium-Plated Palladium<Ref id="C16008" /> |
+| [LuV](/progression/luv/) | Un Fusion Reactor MK I<Ref id="Q16010" /> | ZPM Motor : 192 fils fins d'Europium<Ref id="C16009" /> |
+| [ZPM](/progression/zpm/) | Un Fusion Reactor MK II | UV Motor : 384 fils fins d'Americium et du Neutronium<Ref id="C16010 C16011" /> |
+| [UV](/progression/uv/) | Un Wetware Mainframe<Ref id="Q16011" /> | UHV Motor : 8 long rods de Cosmic Neutronium<Ref id="C16012" /> |
+| [UHV](/progression/uhv/) | Un Bioware Mainframe<Ref id="Q16012" /> | UEV Machine Casing : 8 plaques d'Infinity<Ref id="C16013" /> |
+| [UEV](/progression/uev/) | La DTPF et du Transcendent Metal<Ref id="Q16013" /> | UIV Motor : 16 long rods de Transcendent Metal<Ref id="C16014" /> |
+| [UIV](/progression/uiv/) | Du SpaceTime<Ref id="Q16014" /> | UMV Motor : 16 long rods de SpaceTime<Ref id="C16015" /> |
+| [UMV](/progression/umv/) | Du Magmatter<Ref id="Q16015" /> | UXV Motor : 16 long rods de MHDCSM<Ref id="C16016" /> |
+| UXV | Une Stargate<Ref id="Q16016 Q16017" /> | Deux cristaux à deux semaines de cuisson chacun<Ref id="C16017 C16018" /> |
+
+*Calcul : 3 × 64 = 192 fils d'Europium ; 6 × 64 = 384 fils d'Americium.*
+
+### Le piège du circuit d'avance
+
+Dès le LuV, un Field Generator peut demander 4 circuits du tier **au-dessus**. C'est le cas en LuV,<Ref id="C16019" /> en UV,<Ref id="C16020" /> en UHV,<Ref id="C16021" /> en UEV,<Ref id="C16022" /> en UIV<Ref id="C16023" /> et en UMV.<Ref id="C16024" /> Fais donc avancer les circuits avant les machines, et garde cette pièce pour la fin du tier. <Conseil />
+
+## Où en suis-je ?
+
+1. **Trouve ton tier de matériau.** Pars du bas du tableau des verrous et remonte. Arrête-toi au premier verrou que tu produis déjà. Tu es dans le tier de la ligne suivante.
+2. **Trouve ton tier d'énergie.** C'est la tension la plus haute que tes générateurs tiennent en continu, sans vider tes réserves.
+3. **Trouve ton tier de circuits.** C'est le plus haut circuit que tu fabriques à la demande, sans travail à la main.
+4. **Prends le plus bas des trois.** C'est ton vrai tier, et ton prochain chantier.
+5. **Ouvre la page de ce tier** et coche sa liste de sortie.
+
+Cette méthode est un repère, pas une règle du jeu. <Conseil />
+
+| Ce que tu constates | Ce que ça veut dire | Quoi faire |
+|---|---|---|
+| Matériau en avance, énergie en retard | Tes machines attendent du courant | [Choisir son énergie](/energie/choisir/) |
+| Énergie en avance, matériau en retard | Il manque un multibloc ou une veine | Remonte la chaîne du verrou |
+| Circuits en retard | Une ligne n'est pas automatisée | [Circuits et cleanroom](/lignes/circuits-et-cleanroom/) |
+| Tout est au même tier | Tu peux monter | La décision ci-dessous |
+
+La page [EV](/progression/ev/) propose aussi six questions pour savoir si tu y es vraiment.
+
+## Monter ou consolider ?
+
+<Flux id="flux-ou-en-suis-je" legende="Le premier « non » est ton chantier. Trois « oui » : tu peux monter." />
+
+Une machine posée au tier suivant ne prouve rien. Pose-toi ces questions. <Conseil />
+
+| Question | Oui | Non |
+|---|---|---|
+| Le matériau du verrou arrive-t-il sans toi ? | Continue | Automatise-le d'abord |
+| Ta production couvre-t-elle toutes tes machines allumées, avec de la marge ? | Continue | Ajoute un générateur |
+| Le circuit du tier se commande-t-il en un clic ? | Monte | Finis sa ligne |
+
+Si une réponse est « non », consolide : le tier suivant utilise les mêmes lignes, en plus grand. Ne consolide pas sans fin pour autant. Dès que les trois sont à « oui », un tier de plus t'aide plus qu'une machine de plus. <Conseil />
+
+## Du début à l'EV
+
+<Flux id="flux-route-debut" legende="Chaque métal ouvre un tier. Entre deux métaux, la machine ou le voyage qui le rend possible." />
+
+Les étapes et leurs preuves sont sur la page de chaque tier. L'ordre des chantiers est un conseil, sauf quand une recette l'impose. <Conseil />
+
+### Âge de pierre
+
+1. Outils en flint et nourriture.
+2. Coke Oven, allumé sans arrêt.
+3. Repérage des veines : fer, cuivre, étain, charbon.
+4. Fer, puis bronze et boiler.
+
+- **Goulot** : le Coke Oven et le bronze. À la main, 3 Copper Dust et 1 Tin Dust donnent 3 Bronze Dust.<Ref id="C16025" />
+- **Énergie** : aucune.
+- **Stocks** : tous les minerais croisés, surtout cuivre et étain.
+- **En parallèle** : un champ pour manger.
+
+### Steam
+
+1. BBF et premiers lingots d'acier.
+2. Briquet, puis le Nether pour le soufre.<Ref id="Q16018 Q16019" />
+3. Rubber, câbles et moteurs.
+4. LV Machine Hull, puis turbine.
+
+- **Goulot** : l'acier. Le Coal Coke réduit la durée d'un tiers et demande moitié moins de combustible.<Ref id="C16026 C16027" />
+- **Énergie** : assez de vapeur pour une turbine LV à plein régime.
+- **Stocks** : 128 Steel, 64 Rubber Sheets, 128 Coal Coke. <Conseil />
+
+### LV
+
+1. Wiremill et Bending Machine.
+2. Assembler, Lathe, Polarizer, puis de quoi faire du caoutchouc.
+3. Twilight Forest, pour le Nickel et la Cryolite.
+4. Coils Cupronickel, puis EBF avec deux LV Energy Hatches.<Ref id="Q16020" />
+5. Aluminium par la Cryolite : 963 K et 120 EU/t.<Ref id="C16028" />
+
+- **Goulot** : le Nickel des coils, puis le courant de l'EBF.
+- **Énergie** : 4 A de LV au pied de l'EBF.<Ref id="Q16020" />
+- **Stocks** : 4 stacks de Steel, 3 stacks de Nickel, 2 stacks de Cryolite Dust. <Conseil />
+- **En parallèle** : la quête Silverwood, qui ouvre la Twilight Forest avec l'Assembler.<Ref id="Q16021" />
+
+### MV
+
+1. Electrolyzer et Extruder.
+2. Carburant liquide : la vapeur seule devient difficile à tenir.<Ref id="Q16022" />
+3. Deux MV Energy Hatches sur l'EBF.<Ref id="Q16023" />
+4. Coils Kanthal, puis Advanced Circuits.
+5. Stainless Steel en continu : 85 s par recette, 60 s avec de l'Oxygen.<Ref id="C16029 C16030" />
+
+- **Goulot** : le chrome et le temps d'EBF.
+- **Énergie** : un Diesel automatique. Il reste un bon choix jusqu'en EV.<Ref id="Q16024" />
+- **Stocks** : du Stainless Steel, sans arrêt, et du plastique fondu.
+- **En parallèle** : les [bases des cultures](/cultures/bases/), pour les ressources passives.<Ref id="Q16025" />
+
+### HV
+
+1. Courant HV et second EBF.
+2. Cleanroom : la Workstation l'exige.<Ref id="C16031" />
+3. Une dizaine de Workstations, puis Vacuum Freezer et Distillation Tower.<Ref id="C16032 C16033" />
+4. PTFE, puis Large Chemical Reactor.<Ref id="C16034" />
+5. NASA Workbench, Lune, puis Titanium à 2 140 K.<Ref id="C16035 C16036" />
+
+- **Goulot** : les circuits faits en cleanroom.
+- **Énergie** : 4 A de HV, soit 2 048 EU/t. <Conseil /> *Calcul : 4 × 512.*<Ref id="C16037" />
+- **AE2** : cherche déjà les quatre presses dans les météorites.<Ref id="Q16026 Q16027" />
+- **Espace** : la fusée de tier 1 et la Lune.<Ref id="Q16028" />
+- **Stocks** : 512 Stainless Steel, 256 puces RAM, 64 000 L de Polyethylene. <Conseil />
+
+### EV
+
+1. **Titanium automatique**, avec la [ligne de titane](/montages/ligne-titane/).
+2. **AE2** : le mod commence ici<Ref id="Q16029" /> et demande beaucoup de Titanium.<Ref id="Q16030" />
+3. **Énergie multibloc**, avec une Large Gas Turbine ou une Large Combustion Engine.
+4. **Coils TPV-Alloy**, à 4 501 K, pour cuire le Tungstensteel à 4 000 K.<Ref id="C16038 C16039" />
+5. **Fusée de tier 2** : 8 Nano Mainframes,<Ref id="Q16031" /> puis Mars.
+
+- **Goulot** : les coils TPV-Alloy. Voir [Platine](/lignes/platine/) et [Tungstène](/lignes/tungstene/).
+- **Énergie** : de quoi nourrir trois EBF en recette EV. <Conseil /> *Calcul : 3 × 1 920 = 5 760 EU/t.*<Ref id="C16040" /> Une Large Combustion Engine avec Oxygen sort 6 144 EU/t.<Ref id="Q16032" />
+- **AE2** : [premier réseau](/ae2/premier-reseau/), puis autocraft, puis [stocks minimum](/ae2/stocks-minimum/).
+- **Cultures** : Titania multiplie les minerais de titane par 4.<Ref id="Q16033" />
+- **Stocks** : 64 Tungstensteel,<Ref id="Q16008" /> 2 stacks de Graphene <Conseil /> et tout le Platinum Residue.
+
+## De l'IV à l'UV
+
+<Flux id="flux-route-milieu" legende="À partir du LuV, c'est la fusion qui ouvre les tiers." />
+
+### IV
+
+1. Tungstensteel en stock et premières machines IV.
+2. Platline complète et Radon, menés ensemble.
+3. Coils HSS-G.
+4. Circuit Assembler IV, puis circuits Quantum.
+5. Assembly Line, puis Samarium et Ruridit pour les moteurs LuV.<Ref id="C16041 C16042" />
+
+- **Goulot** : la [platline](/lignes/platine/), pour l'Iridium. Le Radon suit : il en faut pour l'Emitter et le Sensor IV.<Ref id="Q16034" />
+- **Circuits** : chaque Assembler Machine Casing de l'[Assembly Line](/avance/assembly-line/) prend 6 circuits ZPM et 1 LuV.<Ref id="C16043 C16044" />
+- **Énergie** : 10 000 à 35 000 EU/t, avec plusieurs turbines. <Conseil />
+- **AE2** : circuits Quantum et hatches en autocraft.
+- **Espace** : fusée de tier 3, avec le schéma du donjon de Mars.<Ref id="Q16035" />
+- **Stocks** : 1 024 Tungstensteel, 256 HSS-G, 64 000 L de Radon. <Conseil />
+
+### LuV
+
+1. Pièces LuV à l'Assembly Line, puis Energy Hatches LuV.
+2. Ligne de [naquadah](/avance/naquadah/), puis Trinium.
+3. [Eau purifiée](/avance/purification-eau/) de grade 1 et ligne de Netherite, qui en dépend.<Ref id="Q16036" />
+4. [Fusion Reactor](/avance/fusion/) MK I : son contrôleur prend une Dense Netherite Plate.<Ref id="C16045" />
+5. Europium, à partir de Neodymium et d'Hydrogen.<Ref id="C16046" />
+
+- **Goulot** : la Netherite et les supraconducteurs du réacteur.
+- **Énergie** : jusqu'à 160 millions d'EU pour démarrer le MK I.<Ref id="C16047" /> Prévois une réserve.
+- **Thaumcraft** : utile ici. Le Hellish Metal coûte bien moins cher par infusion, mais l'Electrolyzer suffit.<Ref id="Q16037" />
+- **Abeilles** : un vrai plus pour la Netherite, avec les combs dédiés.<Ref id="C16048" />
+- **Espace** : Io, Venus et Mercury.<Ref id="Q16038" />
+- **Stocks** : 384 Trinium, 256 Naquadah, 1 000 000 L d'Helium. <Conseil />
+
+### ZPM
+
+1. Europium en continu.
+2. ZPM Energy Hatches. L'Assembly Line accepte une recette un tier au-dessus de ses hatches, si les ampères suivent.<Ref id="C16049 C16050" />
+3. Coils Trinium, puis Naquadria.
+4. Fusion MK II, avec une plaque superdense d'Europium.<Ref id="C16051" />
+5. Americium, Tritanium et Neutronium.
+
+- **Goulot** : l'Europium. Son compte complet est sur la page [ZPM](/progression/zpm/).
+- **Énergie** : l'Helium Plasma d'un MK I vaut 640 000 EU/t à 100 % de rendement.<Ref id="Q16039" />
+- **Espace** : fusée de tier 6, qui demande du Tritanium.<Ref id="Q16040" />
+- **Stocks** : 512 Europium, 512 Trinium, 1 024 Naquadah Alloy. <Conseil />
+
+### UV
+
+1. UV Energy Hatch, qui ouvre la fusion suivante.<Ref id="Q16041" />
+2. Biologie, calcul et eau de grade 5, menés ensemble.
+3. Wetware Mainframe, avec Research Station et Quantum Computer.<Ref id="Q16042" />
+4. Fusion MK III : son contrôleur demande 4 circuits UHV et 2 UV Field Generators.<Ref id="C16052 C16053" />
+5. Fusée de tier 7, Black Plutonium, puis Cosmic Neutronium.<Ref id="C16054 Q16043" />
+
+- **Goulot** : les Wetware Mainframes. Les 12 premiers partent dans la fusion MK III. *Calcul : 4 + 2 × 4 = 12.*<Ref id="C16052 C16053 C16020" />
+- **Énergie** : la fusion MK III tire jusqu'à 524 288 EU/t.<Ref id="Q16044" />
+- **Stocks** : Neutronium et Naquadria d'avance.
+
+## Après l'UV
+
+<Flux id="flux-route-fin" legende="Chaque nouveau métal sort d'une machine construite au tier précédent." />
+
+Ces tiers sont résumés dans [Après UV](/progression/apres-uv/). Voici l'essentiel.
+
+| Tier | Les chantiers, dans l'ordre | Le vrai goulot | Énergie à viser |
+|---|---|---|---|
+| UHV | UHV Energy Hatches, fusée de tier 8,<Ref id="Q16045" /> algues et Infinity Catalyst, Mutated Living Solder, Bioware Mainframe | La culture d'algue : 2,5 % de réussite<Ref id="C16055" /> | Turbines à plasma, dont la sortie maximale quadruple<Ref id="Q16046" /> |
+| UEV | Mothership et Tengam,<Ref id="Q16047 C16056" /> fusion MK-IV, circuits optiques, DTPF | Le Mutated Living Solder et l'Oganesson | Fusion MK-IV |
+| UIV | Catalyseurs, coils Hypogen, premier SpaceTime,<Ref id="C16057" /> coils Eternal, trou noir,<Ref id="C16058" /> BEC, Forge of the Gods | Le SpaceTime | Dyson Swarm : 10 000 000 EU/t par module, avant le facteur de dimension<Ref id="C16059" /> |
+| UMV | Circuits Quantum, Eye of Harmony, Universium, MHDCSM, Magmatter | 64 circuits UXV pour les Field Generators de l'Eye of Harmony<Ref id="C16060 C16024" /> | Eye of Harmony, rentable une fois ses casings au tier 7<Ref id="Q16048" /> |
+| UXV | Circuits MAX, pièces BEC, cristaux, Stargate | Le temps : la durée de base des pièces BEC est de 8 000 000 s<Ref id="C16061" /> | Celle de l'UMV, agrandie <Conseil /> |
+
+*Calcul : 16 Field Generators × 4 circuits = 64.*
+
+Le livre de quêtes prévient que l'UMV n'est pas terminé et peut changer.<Ref id="Q16049" />
+
+## Les chantiers parallèles
+
+<Flux id="flux-chantiers-paralleles" legende="Le tier à partir duquel chaque chantier rapporte." />
+
+| Chantier | Quand commencer | Obligatoire ? |
+|---|---|---|
+| [AE2](/ae2/comprendre/) | Presses en HV, réseau en EV<Ref id="Q16026 Q16029" /> | Compte dessus dès l'EV <Conseil /> |
+| [Espace](/progression/espace/) | Fusée de tier 1 en HV | Oui dans une partie normale. Une partie sans fusée existe, plus longue et répétitive<Ref id="Q16050" /> |
+| [Cultures](/cultures/bases/) | MV pour les bases, EV pour Titania<Ref id="C16062" /> | Non. Rentable tôt <Conseil /> |
+| [Abeilles](/abeilles/debuter/) | Quand une ressource précise te bloque | Non. Elles ne deviennent centrales que sans fusée, avec les cultures et Blood Magic<Ref id="Q16051" /> |
+| [Thaumcraft](/thaumcraft/debuter/) | Avant le LuV, si tu veux l'infusion du Hellish Metal | Non pour les verrous de cette page. Utile par endroits <Conseil /> |
+
+Garde un seul chantier parallèle à la fois. Lance-le quand ta ligne principale attend une cuisson. <Conseil />
+
+<Recommande>
+
+- Écris ton verrou actuel et ses trois derniers ingrédients. Tout le reste passe après.
+- Lance le goulot du tier dès le premier jour, même à petite vitesse.
+- Vise deux Energy Hatches par multibloc : avec une seule, la recette ne dispose que d'un ampère.<Ref id="C16063" />
+- Relis la liste de sortie de la page du tier avant de monter.
+- Fais ton prochain générateur avant ta prochaine machine gourmande.
+
+</Recommande>
+
+<AEviter>
+
+- Monter de tier avec une seule machine et aucun stock. Tu fabriques alors chaque pièce à la main.
+- Lancer trois lignes longues à la fois. Aucune ne finit.
+- Jeter le Platinum Residue en EV. Il sert dès l'IV.
+- Viser un Field Generator en début de tier, à partir du LuV.
+- Suivre une vidéo d'une ancienne version sans vérifier la recette dans NEI (Not Enough Items).
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Remède |
+|---|---|---|
+| Tu n'avances plus depuis plusieurs sessions | Le verrou n'est pas identifié | Refais « Où en suis-je ? » |
+| L'EBF refuse la recette du verrou | Coils trop froids, ou une seule Energy Hatch<Ref id="C16063" /> | Compare la chaleur demandée, ajoute une hatch |
+| Il te faut un circuit d'un tier que tu n'as pas | C'est normal : les circuits devancent les machines | Cherche la recette dans NEI et lis sa tension |
+| Tout s'arrête dès que tu poses une machine | Production trop juste | [Stocker et transporter l'énergie](/energie/stocker-et-transporter/) |
+| Une commande manque toujours du même lingot | Stock sans seuil | [Stocks minimum](/ae2/stocks-minimum/) |
+
+Pour la suite : [Bonnes pratiques](/methode/bonnes-pratiques/), [NEI et quêtes](/methode/nei-et-quetes/), [Organiser sa base](/methode/organiser-sa-base/), [Multiblocs](/methode/multiblocs/) et [Automatiser](/methode/automatiser/).
+
+## Sources
+
+<Sources />

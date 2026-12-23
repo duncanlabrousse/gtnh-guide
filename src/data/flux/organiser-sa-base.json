@@ -1,0 +1,212 @@
+{
+  "flux-choisir-dimension": {
+    "titre": "Où poser la base ?",
+    "alt": "Avant le HV, la base reste dans l’Overworld, sous un toit. À partir du HV, la dimension personnelle accueille l’usine, et l’Overworld garde les minerais et les fluides.",
+    "noeuds": {
+      "d": {
+        "t": "Nouvelle base",
+        "g": "entree"
+      },
+      "hv": {
+        "t": "Portail disponible ?",
+        "s": "quête au HV",
+        "g": "choix"
+      },
+      "ow": {
+        "t": "Overworld",
+        "s": "sous un toit"
+      },
+      "dp": {
+        "t": "Dimension personnelle",
+        "s": "vide ou plate"
+      },
+      "r": {
+        "t": "Besoin du sol ?",
+        "s": "minerais, pétrole",
+        "g": "choix"
+      },
+      "ext": {
+        "t": "Avant-poste",
+        "s": "dimension du gisement"
+      },
+      "q": {
+        "t": "Lien entre dimensions",
+        "s": "Quantum Bridge"
+      },
+      "u": {
+        "t": "Usine et réseau AE2",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "d",
+        "hv"
+      ],
+      [
+        "hv",
+        "ow",
+        "non"
+      ],
+      [
+        "hv",
+        "dp",
+        "oui"
+      ],
+      [
+        "ow",
+        "u"
+      ],
+      [
+        "dp",
+        "r"
+      ],
+      [
+        "r",
+        "u",
+        "non"
+      ],
+      [
+        "r",
+        "ext",
+        "oui"
+      ],
+      [
+        "ext",
+        "q"
+      ],
+      [
+        "q",
+        "u"
+      ]
+    ]
+  },
+  "flux-evolution-base": {
+    "titre": "Ce qui change dans la base, tier par tier",
+    "alt": "En LV, la base tient sous un toit avec une Personal Anchor. En MV et HV, les zones s’écartent puis passent en dimension personnelle. Ensuite viennent le réseau AE2, les drones et la maintenance automatique.",
+    "noeuds": {
+      "lv": {
+        "t": "LV",
+        "s": "toit, Personal Anchor",
+        "g": "entree"
+      },
+      "mv": {
+        "t": "MV",
+        "s": "second EBF à l’écart"
+      },
+      "hv": {
+        "t": "HV",
+        "s": "dimension personnelle"
+      },
+      "ev": {
+        "t": "EV",
+        "s": "zones et réseau AE2"
+      },
+      "iv": {
+        "t": "IV",
+        "s": "Drone Centre"
+      },
+      "luv": {
+        "t": "LuV",
+        "s": "Auto Maintenance Hatch",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "lv",
+        "mv"
+      ],
+      [
+        "mv",
+        "hv"
+      ],
+      [
+        "hv",
+        "ev"
+      ],
+      [
+        "ev",
+        "iv"
+      ],
+      [
+        "iv",
+        "luv"
+      ]
+    ]
+  },
+  "flux-demenager": {
+    "titre": "Déménager sans rien perdre",
+    "alt": "On sauvegarde, on prépare la nouvelle base, puis on déplace une ligne à la fois. Si la ligne ne marche pas sur place, on corrige avant de passer à la suivante.",
+    "noeuds": {
+      "s": {
+        "t": "Sauvegarde nommée",
+        "s": "copiée ailleurs",
+        "g": "entree"
+      },
+      "p": {
+        "t": "Préparer la zone",
+        "s": "chunks, courant, réseau"
+      },
+      "a": {
+        "t": "Arrêter une ligne",
+        "s": "attendre la fin"
+      },
+      "d": {
+        "t": "Démonter à la clé"
+      },
+      "r": {
+        "t": "Remonter et tester"
+      },
+      "ok": {
+        "t": "La ligne tourne ?",
+        "g": "choix"
+      },
+      "c": {
+        "t": "Corriger"
+      },
+      "n": {
+        "t": "Ligne suivante",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "s",
+        "p"
+      ],
+      [
+        "p",
+        "a"
+      ],
+      [
+        "a",
+        "d"
+      ],
+      [
+        "d",
+        "r"
+      ],
+      [
+        "r",
+        "ok"
+      ],
+      [
+        "ok",
+        "c",
+        "non"
+      ],
+      [
+        "c",
+        "r",
+        "nouvel essai",
+        "retour"
+      ],
+      [
+        "ok",
+        "n",
+        "oui"
+      ]
+    ]
+  }
+}

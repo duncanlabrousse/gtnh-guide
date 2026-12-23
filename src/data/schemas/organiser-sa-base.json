@@ -1,0 +1,67 @@
+{
+  "plan-base-zones": {
+    "alt": "Plan vu de haut où un bloc représente un chunk. Au centre, le contrôleur AE2, le stockage et l’atelier. À l’est, quatre multiblocs polluants séparés par deux chunks vides. Au nord-ouest les cultures, au sud-ouest l’énergie.",
+    "symboles": {
+      "F": "casing",
+      "H": "controleur-multibloc",
+      "g": "generateur",
+      "U": "batterie"
+    },
+    "noms": {
+      "F": "Cultures et élevage",
+      "H": "Multibloc polluant",
+      "G": "Atelier",
+      "V": "Stockage",
+      "g": "Générateurs",
+      "U": "Stockage d’énergie"
+    },
+    "vues": [
+      {
+        "titre": "Un bloc = un chunk de 16 × 16",
+        "etages": [
+          [
+            "FF.......H..H",
+            "FF...........",
+            ".............",
+            "....VCG..H..H",
+            "....VGG......",
+            ".............",
+            ".............",
+            "gg...........",
+            "gU..........."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1,
+            "y": 1.8,
+            "z": 1,
+            "texte": "Cultures"
+          },
+          {
+            "x": 5.5,
+            "y": 1.8,
+            "z": 4,
+            "texte": "Cœur de la base"
+          },
+          {
+            "x": 11,
+            "y": 1.8,
+            "z": 2,
+            "texte": "Fours"
+          },
+          {
+            "x": 1,
+            "y": 1.8,
+            "z": 8,
+            "texte": "Énergie"
+          }
+        ],
+        "angle": [
+          0.5,
+          0.95
+        ]
+      }
+    ]
+  }
+}

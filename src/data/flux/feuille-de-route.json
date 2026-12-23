@@ -1,0 +1,97 @@
+{
+  "flux-route-debut": {
+    "titre": "Les verrous, de l'âge de pierre à l'EV",
+    "alt": "Le bronze ouvre la vapeur, l'acier le LV, l'aluminium le MV, l'inox le HV, le titane l'EV et le Tungstensteel l'IV. Entre deux métaux, un multibloc ou un lieu rend le suivant possible.",
+    "noeuds": {
+      "bronze": { "t": "Bronze", "s": "Small Coal Boiler", "g": "entree" },
+      "bbf": { "t": "BBF", "s": "tier Steam" },
+      "acier": { "t": "Steel", "s": "ouvre le LV", "g": "verrou" },
+      "ebf": { "t": "EBF", "s": "Cupronickel, tier LV" },
+      "alu": { "t": "Aluminium", "s": "ouvre le MV", "g": "verrou" },
+      "mvh": { "t": "2 MV Energy Hatches", "s": "sur l'EBF, tier MV" },
+      "inox": { "t": "Stainless Steel", "s": "ouvre le HV", "g": "verrou" },
+      "kanthal": { "t": "Coils Kanthal", "s": "tier MV" },
+      "froid": { "t": "Vacuum Freezer", "s": "via la Cleanroom" },
+      "lune": { "t": "Lune", "s": "fusée de tier 1" },
+      "ti": { "t": "Titanium", "s": "ouvre l'EV et AE2", "g": "verrou" },
+      "tpv": { "t": "Coils TPV-Alloy", "s": "tier EV" },
+      "w": { "t": "Tungstensteel", "s": "ouvre l'IV", "g": "verrou" }
+    },
+    "liens": [["bronze","bbf"],["bbf","acier"],["acier","ebf"],["ebf","alu"],["alu","mvh"],["mvh","inox"],["mvh","kanthal"],["inox","froid"],["inox","lune"],["kanthal","ti"],["froid","ti"],["lune","ti"],["ti","tpv"],["tpv","w"]]
+  },
+  "flux-route-milieu": {
+    "titre": "Les verrous, de l'IV à l'UHV",
+    "alt": "En IV, la platline et le Radon mènent à l'Assembly Line. Trois lignes se rejoignent ensuite dans la fusion, dont chaque version ouvre un tier, puis la fusée de tier 7 donne le Cosmic Neutronium.",
+    "noeuds": {
+      "w": { "t": "Tungstensteel", "g": "entree" },
+      "plat": { "t": "Platline", "s": "Iridium" },
+      "radon": { "t": "Radon", "s": "Quantum Star" },
+      "al": { "t": "Assembly Line", "s": "ouvre le LuV", "g": "verrou" },
+      "naq": { "t": "Ligne de naquadah" },
+      "eau": { "t": "Eau de grade 1" },
+      "neth": { "t": "Netherite" },
+      "mk1": { "t": "Fusion MK I" },
+      "eu": { "t": "Europium", "s": "ouvre le ZPM", "g": "verrou" },
+      "mk2": { "t": "Fusion MK II" },
+      "am": { "t": "Americium, Neutronium", "s": "ouvrent l'UV", "g": "verrou" },
+      "wet": { "t": "Wetware Mainframe", "s": "biologie et calcul" },
+      "t7": { "t": "Fusée de tier 7", "s": "Black Plutonium" },
+      "cn": { "t": "Cosmic Neutronium", "s": "ouvre l'UHV", "g": "verrou" }
+    },
+    "liens": [["w","plat"],["w","radon"],["plat","al"],["radon","al"],["al","naq"],["al","eau"],["naq","neth"],["eau","neth"],["naq","mk1"],["neth","mk1"],["mk1","eu"],["eu","mk2"],["mk2","am"],["am","wet"],["am","t7"],["t7","cn"]]
+  },
+  "flux-route-fin": {
+    "titre": "Les verrous, de l'UHV à la Stargate",
+    "alt": "La fusée de tier 8 mène à l'Infinity et aux algues, donc à l'UEV. La DTPF, le SpaceTime, l'Eye of Harmony et le Magmatter ouvrent ensuite les derniers tiers, jusqu'à la Stargate.",
+    "noeuds": {
+      "hatch": { "t": "UHV Energy Hatches", "g": "entree" },
+      "t8": { "t": "Fusée de tier 8" },
+      "inf": { "t": "Infinity", "s": "ouvre l'UEV", "g": "verrou" },
+      "algue": { "t": "Algues", "s": "soudure vivante" },
+      "bio": { "t": "Bioware Mainframe", "s": "premier circuit UEV" },
+      "dtpf": { "t": "DTPF" },
+      "tm": { "t": "Transcendent Metal", "s": "ouvre l'UIV", "g": "verrou" },
+      "st": { "t": "SpaceTime", "s": "ouvre l'UMV", "g": "verrou" },
+      "bec": { "t": "Chaîne BEC" },
+      "fog": { "t": "Forge of the Gods" },
+      "eoh": { "t": "Eye of Harmony", "s": "Universium" },
+      "mag": { "t": "Magmatter", "s": "ouvre l'UXV", "g": "verrou" },
+      "sg": { "t": "Stargate", "g": "sortie" }
+    },
+    "liens": [["hatch","t8"],["t8","inf"],["t8","algue"],["inf","bio"],["algue","bio"],["bio","dtpf"],["dtpf","tm"],["tm","st"],["st","bec"],["bec","fog"],["fog","eoh"],["eoh","mag"],["mag","sg"]]
+  },
+  "flux-ou-en-suis-je": {
+    "titre": "Où en suis-je ?",
+    "alt": "Trois questions se suivent : le matériau du verrou, l'énergie, puis les circuits. Le premier non désigne le chantier à mener, trois oui autorisent à monter.",
+    "noeuds": {
+      "debut": { "t": "Ton tier actuel", "g": "entree" },
+      "mat": { "t": "Le matériau arrive seul ?", "g": "choix" },
+      "mat2": { "t": "Remonte la chaîne", "s": "du verrou" },
+      "nrj": { "t": "L'énergie suit ?", "g": "choix" },
+      "nrj2": { "t": "Ajoute un générateur" },
+      "circ": { "t": "Circuits à la demande ?", "g": "choix" },
+      "circ2": { "t": "Automatise la ligne", "s": "de circuits" },
+      "monte": { "t": "Monte de tier", "g": "sortie" }
+    },
+    "liens": [["debut","mat"],["mat","mat2","non"],["mat","nrj","oui"],["nrj","nrj2","non"],["nrj","circ","oui"],["circ","circ2","non"],["circ","monte","oui"]]
+  },
+  "flux-chantiers-paralleles": {
+    "titre": "Quand ouvrir chaque chantier parallèle",
+    "alt": "Les cultures commencent en MV, l'espace et la recherche des presses en HV, AE2 et Titania en EV. L'infusion Thaumcraft et les combs de Netherite servent en LuV.",
+    "noeuds": {
+      "mv": { "t": "MV", "g": "entree" },
+      "cult": { "t": "Cultures", "s": "les bases" },
+      "hv": { "t": "HV", "g": "entree" },
+      "presses": { "t": "Presses AE2", "s": "dans les météorites" },
+      "t1": { "t": "Fusée de tier 1", "s": "la Lune" },
+      "ev": { "t": "EV", "g": "entree" },
+      "ae2": { "t": "Réseau AE2" },
+      "titania": { "t": "Titania", "s": "minerais de titane" },
+      "t2": { "t": "Fusée de tier 2", "s": "Mars" },
+      "luv": { "t": "LuV", "g": "entree" },
+      "thaum": { "t": "Infusion Thaumcraft", "s": "Hellish Metal" },
+      "abeille": { "t": "Combs de Netherite", "s": "abeilles" }
+    },
+    "liens": [["mv","cult"],["mv","hv"],["hv","presses"],["hv","t1"],["hv","ev"],["cult","titania"],["presses","ae2"],["t1","t2"],["ev","ae2"],["ev","titania"],["ev","t2"],["ev","luv"],["luv","thaum"],["luv","abeille"]]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "flux-explosion": {
+    "titre": "Comment une base explose",
+    "alt": "La pluie ou un câble surchargé allument un feu, le feu fait exploser une machine, et l'explosion gagne les voisines. Une tension trop haute fait exploser la machine directement.",
+    "noeuds": {
+      "pluie": { "t": "Pluie sur une machine", "g": "entree" },
+      "cable": { "t": "Câble surchargé", "g": "entree" },
+      "tension": { "t": "Tension trop haute", "s": "dans une machine", "g": "entree" },
+      "feu": { "t": "Feu à côté", "g": "produit" },
+      "boum": { "t": "Une machine explose", "s": "son contenu est perdu", "g": "verrou" },
+      "base": { "t": "Les voisines suivent", "s": "réaction en chaîne", "g": "sortie" }
+    },
+    "liens": [["pluie","feu"],["cable","feu"],["feu","boum"],["tension","boum"],["boum","base"]]
+  },
+  "flux-demarrage-auto": {
+    "titre": "Un générateur qui se règle seul",
+    "alt": "La réserve pilote le générateur. À 30 % il s'allume, vers 90 % il s'éteint, et entre les deux il garde son état.",
+    "noeuds": {
+      "reserve": { "t": "Niveau de la réserve", "g": "entree" },
+      "test": { "t": "Quel niveau ?", "g": "choix" },
+      "on": { "t": "Allume", "s": "à 30 % ou moins" },
+      "rien": { "t": "Ne change rien", "s": "entre les deux" },
+      "off": { "t": "Éteins", "s": "vers 90 %" },
+      "gen": { "t": "Générateur", "s": "Machine Controller", "g": "sortie" }
+    },
+    "liens": [["reserve","test"],["test","on"],["test","rien"],["test","off"],["on","gen"],["off","gen"],["gen","reserve","recharge","retour"]]
+  },
+  "flux-accelerer": {
+    "titre": "Une ligne est trop lente : quoi faire ?",
+    "alt": "Vérifie d'abord les entrées, puis le courant. Si les deux suivent, ajoute des parallèles ou une seconde machine avant de monter en tension.",
+    "noeuds": {
+      "lent": { "t": "Ligne trop lente", "g": "entree" },
+      "entrees": { "t": "Entrées pleines ?", "g": "choix" },
+      "amont": { "t": "Agrandis l'amont" },
+      "courant": { "t": "Courant en marge ?", "g": "choix" },
+      "gen": { "t": "Ajoute un générateur" },
+      "par": { "t": "Multibloc à parallèles ?", "g": "choix" },
+      "multi": { "t": "Construis-le", "g": "sortie" },
+      "double": { "t": "Seconde machine", "s": "ou un tier de plus", "g": "sortie" }
+    },
+    "liens": [["lent","entrees"],["entrees","amont","non"],["entrees","courant","oui"],["courant","gen","non"],["courant","par","oui"],["par","multi","oui"],["par","double","non"]]
+  }
+}

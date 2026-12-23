@@ -1,0 +1,269 @@
+{
+  "flux-lire-recette": {
+    "titre": "Lire une recette GregTech dans l’ordre",
+    "alt": "On part de la recette, puis on contrôle le tier, les ampères, le circuit programmé et les mentions spéciales. Si une condition manque, on la règle avant de lancer la recette.",
+    "noeuds": {
+      "r": {
+        "t": "Recette ouverte",
+        "s": "touche R",
+        "g": "entree"
+      },
+      "tier": {
+        "t": "Tier entre parenthèses",
+        "s": "ligne Usage",
+        "g": "choix"
+      },
+      "mach": {
+        "t": "Machine trop faible",
+        "s": "monte de tier",
+        "g": "verrou"
+      },
+      "amp": {
+        "t": "Ligne Amperage",
+        "s": "absente si 1 A",
+        "g": "choix"
+      },
+      "cab": {
+        "t": "Revoir câbles et hatches",
+        "s": "assez d’ampères"
+      },
+      "nc": {
+        "t": "Badge NC",
+        "s": "circuit, moule, lentille",
+        "g": "choix"
+      },
+      "circ": {
+        "t": "Régler le circuit",
+        "s": "icône fantôme"
+      },
+      "men": {
+        "t": "Heat, Cleanroom, gravité",
+        "s": "bas de la recette",
+        "g": "choix"
+      },
+      "cond": {
+        "t": "Condition manquante",
+        "s": "coil, salle, dimension",
+        "g": "verrou"
+      },
+      "ok": {
+        "t": "Lancer",
+        "s": "relire les chances",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "r",
+        "tier"
+      ],
+      [
+        "tier",
+        "mach",
+        "trop haut"
+      ],
+      [
+        "tier",
+        "amp",
+        "atteint"
+      ],
+      [
+        "amp",
+        "cab",
+        "affichée"
+      ],
+      [
+        "amp",
+        "nc",
+        "absente"
+      ],
+      [
+        "cab",
+        "nc"
+      ],
+      [
+        "nc",
+        "circ",
+        "présent"
+      ],
+      [
+        "nc",
+        "men",
+        "absent"
+      ],
+      [
+        "circ",
+        "men"
+      ],
+      [
+        "men",
+        "cond",
+        "non remplie"
+      ],
+      [
+        "men",
+        "ok",
+        "remplie"
+      ]
+    ]
+  },
+  "flux-chaine-nei": {
+    "titre": "De l’objet voulu au pattern AE2",
+    "alt": "La recette choisie est mise en marque-page puis passée en crafting chain pour connaître les manques. Ensuite, on la transfère dans le Pattern Terminal, on corrige les sorties à chance et on encode.",
+    "noeuds": {
+      "o": {
+        "t": "Objet voulu",
+        "s": "touche R",
+        "g": "entree"
+      },
+      "m": {
+        "t": "Marque-page",
+        "s": "Ctrl + Shift + A"
+      },
+      "c": {
+        "t": "Crafting chain",
+        "s": "clic droit sur le groupe"
+      },
+      "l": {
+        "t": "Liste des manques",
+        "s": "Missing Items",
+        "g": "produit"
+      },
+      "u": {
+        "t": "Fréquence du craft ?",
+        "g": "choix"
+      },
+      "main": {
+        "t": "Fabriquer une fois",
+        "s": "à la main",
+        "g": "sortie"
+      },
+      "p": {
+        "t": "Pattern Terminal",
+        "s": "bouton [?] de la recette"
+      },
+      "v": {
+        "t": "Contrôler",
+        "s": "chances et quantités",
+        "g": "choix"
+      },
+      "e": {
+        "t": "Pattern encodé",
+        "s": "vers une ME Interface",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "o",
+        "m"
+      ],
+      [
+        "m",
+        "c"
+      ],
+      [
+        "c",
+        "l"
+      ],
+      [
+        "l",
+        "u"
+      ],
+      [
+        "u",
+        "main",
+        "rare"
+      ],
+      [
+        "u",
+        "p",
+        "répété"
+      ],
+      [
+        "p",
+        "v"
+      ],
+      [
+        "v",
+        "e"
+      ]
+    ]
+  },
+  "flux-trouver-minerai": {
+    "titre": "Trouver une veine",
+    "alt": "NEI donne la dimension et la hauteur de la veine. Sur place, on vise les centres de veine, à la main ou avec un prospecteur, puis on enregistre la veine sur la carte.",
+    "noeuds": {
+      "n": {
+        "t": "Minerai dans NEI",
+        "s": "onglet Vein Stats",
+        "g": "entree"
+      },
+      "d": {
+        "t": "Dimension et hauteur",
+        "g": "produit"
+      },
+      "x": {
+        "t": "Prospecteur disponible ?",
+        "g": "choix"
+      },
+      "f": {
+        "t": "Overlay F9",
+        "s": "centres des veines"
+      },
+      "p": {
+        "t": "Portable Prospector",
+        "s": "scanne une zone"
+      },
+      "cr": {
+        "t": "Creuser au centre",
+        "s": "à la bonne hauteur"
+      },
+      "cl": {
+        "t": "Clic droit",
+        "s": "minerai naturel"
+      },
+      "c": {
+        "t": "Carte",
+        "s": "GT Oreveins",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "n",
+        "d"
+      ],
+      [
+        "d",
+        "x"
+      ],
+      [
+        "x",
+        "f",
+        "non"
+      ],
+      [
+        "x",
+        "p",
+        "oui"
+      ],
+      [
+        "f",
+        "cr"
+      ],
+      [
+        "cr",
+        "cl"
+      ],
+      [
+        "cl",
+        "c"
+      ],
+      [
+        "p",
+        "c"
+      ]
+    ]
+  }
+}

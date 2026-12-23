@@ -1,0 +1,814 @@
+{
+  "Q16000": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/Goals-AAAAAAAAAAAAAAAAAAABjA==.json",
+    "extrait": "We recommend you set yourself small goals from tier to tier",
+    "fait": "Le livre de quêtes conseille de petits objectifs, tier par tier",
+    "ligne": 20
+  },
+  "Q16001": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/Goals-AAAAAAAAAAAAAAAAAAABjA==.json",
+    "extrait": "Or crafting the Tier 8 Rocket which is the last regular rocket and is reached in UHV",
+    "fait": "Grands objectifs proposés : la Lune, l’Assembly Line, la fusée de tier 8",
+    "ligne": 20
+  },
+  "Q16002": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/YouShallProceed-AAAAAAAAAAAAAAAAAAAAKA==.json",
+    "extrait": "\"Damage:2\": 100,",
+    "fait": "La quête finale demande de fabriquer le Small Coal Boiler (gt.blockmachines, 100)",
+    "ligne": 255
+  },
+  "C16000": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.plate.get(Materials.Bronze), 'B', new ItemStack(Blocks.brick_block, 1) });",
+    "fait": "Small Coal Boiler : 5 plaques de Bronze, 2 blocs de brique, un Blast Furnace, une clé",
+    "ligne": 2790
+  },
+  "Q16003": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/Steamalicious-AAAAAAAAAAAAAAAAAAAARg==.json",
+    "extrait": "One last crafting step is required in order to advance to Tier 1",
+    "fait": "La turbine est la dernière étape avant LV",
+    "ligne": 28
+  },
+  "C16001": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"PCP\", \"RMR\", aTextMotorWire, 'M', ItemList.Hull_LV, 'E', ItemList.Electric_Motor_LV, 'R',",
+    "fait": "Basic Steam Turbine : 2 tuyaux, 1 circuit, 2 rotors, 1 hull, 2 moteurs, 1 câble",
+    "ligne": 3514
+  },
+  "C16002": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { aTextPlate, aTextPlateWrench, aTextPlate, 'P', OrePrefixes.plate.get(Materials.Steel) });",
+    "fait": "LV Machine Casing : 8 plaques d’acier",
+    "ligne": 2219
+  },
+  "C16003": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.cableGt01.get(Materials.Tin), 'H', OrePrefixes.plate.get(Materials.Steel), 'P',",
+    "fait": "LV Machine Hull : 1 plaque d’acier, 2 câbles d’étain",
+    "ligne": 2511
+  },
+  "Q16004": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/Tier2MV-AAAAAAAAAAAAAAAAAAAEfA==.json",
+    "extrait": "The MV Machine Hull needs aluminium",
+    "fait": "La MV Machine Hull demande de l’aluminium",
+    "ligne": 32
+  },
+  "C16004": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.Aluminium, 8)",
+    "fait": "MV Machine Casing : 8 plaques d’aluminium",
+    "ligne": 2603
+  },
+  "C16005": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.StainlessSteel, 8)",
+    "fait": "HV Machine Casing : 8 plaques de Stainless Steel",
+    "ligne": 2611
+  },
+  "Q16005": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/TitaniumFinally-AAAAAAAAAAAAAAAAAAADXA==.json",
+    "extrait": "get your first Titanium",
+    "fait": "Premier Titanium, prérequis de la quête « Tier 4 (EV) »",
+    "ligne": 24
+  },
+  "Q16006": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/WorkstationsYour-AAAAAAAAAAAAAAAAAAAD9g==.json",
+    "extrait": "Your first EV circuit is the Workstation",
+    "fait": "La Workstation est le premier circuit EV, prérequis de la quête « Tier 4 (EV) »",
+    "ligne": 20
+  },
+  "C16006": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.plate, Materials.Titanium, 8))",
+    "fait": "EV Machine Casing : 8 plaques de Titanium",
+    "ligne": 2619
+  },
+  "Q16007": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/Tier4EV-AAAAAAAAAAAAAAAAAAAAsA==.json",
+    "extrait": "get a tier 2 rocket and reach Mars",
+    "fait": "But du tier EV : la fusée de tier 2 et Mars",
+    "ligne": 24
+  },
+  "Q16008": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/Tungstensteel-AAAAAAAAAAAAAAAAAAADXQ==.json",
+    "extrait": "\"Count:3\": 64",
+    "fait": "La quête Tungstensteel demande 64 lingots",
+    "ligne": 121
+  },
+  "C16007": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.plate, Materials.TungstenSteel, 8))",
+    "fait": "IV Machine Casing : 8 plaques de Tungstensteel",
+    "ligne": 2627
+  },
+  "Q16009": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/Tier6LuV-AAAAAAAAAAAAAAAAAAAF1Q==.json",
+    "extrait": "Machine parts will now require an Assembly Line",
+    "fait": "LuV : les pièces passent par l’Assembly Line",
+    "ligne": 36
+  },
+  "C16008": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, WerkstoffLoader.RhodiumPlatedPalladium.getGTMaterial(), 8))",
+    "fait": "LuV Machine Casing : 8 plaques de Rhodium-Plated Palladium",
+    "ligne": 2636
+  },
+  "Q16010": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/StartingFusion-AAAAAAAAAAAAAAAAAAAEvA==.json",
+    "extrait": "Europium is what you will need first to make it to ZPM",
+    "fait": "Fusion : l’Europium d’abord, pour le ZPM",
+    "ligne": 28
+  },
+  "C16009": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireFine, Materials.Europium, 64)",
+    "fait": "ZPM Motor : 3 × 64 fils fins d’Europium",
+    "ligne": 85
+  },
+  "C16010": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireFine, Materials.Americium, 64),",
+    "fait": "Moteur UV : six fois 64 fils fins d’Americium",
+    "ligne": 104
+  },
+  "C16011": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stickLong, Materials.Neutronium, 4),",
+    "fait": "Moteur UV : Neutronium en barres, anneaux et billes",
+    "ligne": 101
+  },
+  "Q16011": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/WetwareMainframe-AAAAAAAAAAAAAAAAAAAKYA==.json",
+    "extrait": "it is the first UHV Circuit you can get",
+    "fait": "Wetware Mainframe : premier circuit UHV, fait en Assembly Line",
+    "ligne": 32
+  },
+  "C16012": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stickLong, Materials.CosmicNeutronium, 8L),",
+    "fait": "Moteur UHV : Cosmic Neutronium, après recherche en Research Station",
+    "ligne": 1147
+  },
+  "Q16012": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/MasterofCircuits-AAAAAAAAAAAAAAAAAAAKaQ==.json",
+    "extrait": "first UEV-Tier Circuit in the game",
+    "fait": "Le Bioware Mainframe est le premier circuit UEV",
+    "ligne": 20
+  },
+  "C16013": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTValues.RA.stdBuilder().itemInputs(GTOreDictUnificator.get(OrePrefixes.plate, Materials.Infinity, 8))",
+    "fait": "Casing UEV : 8 plaques d’Infinity",
+    "ligne": 807
+  },
+  "Q16013": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/HahaSpinnyIngot-Jk9jZtb6SXSLNX9SND_J0A==.json",
+    "extrait": "You may proceed to UIV now",
+    "fait": "Le Transcendent Metal ouvre l’UIV",
+    "ligne": 20
+  },
+  "C16014": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stickLong, Materials.TranscendentMetal, 16L),",
+    "fait": "Le moteur UIV est en Transcendent Metal",
+    "ligne": 1567
+  },
+  "Q16014": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/YourFirstSpaceTi-q5Gvvfe5Tm2gxZfi7VIgpg==.json",
+    "extrait": "you can finally move on to the UMV tier",
+    "fait": "Le premier SpaceTime ouvre l'UMV",
+    "ligne": 20
+  },
+  "C16015": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stickLong, Materials.SpaceTime, 16L),",
+    "fait": "Le moteur UMV est en SpaceTime",
+    "ligne": 1778
+  },
+  "Q16015": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/MagneticMonopole-U7Ta5d7PSii76sbIPbltlw==.json",
+    "extrait": "You can now move on to the UXV tier",
+    "fait": "Le Magmatter ouvre l'UXV",
+    "ligne": 28
+  },
+  "C16016": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stickLong, Materials.MHDCSM, 16L),",
+    "fait": "Le moteur UXV est en MHDCSM",
+    "ligne": 1978
+  },
+  "Q16016": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/Tier13UXV-7wI7VuLKRe6lqAJpuYKKJg==.json",
+    "extrait": "Have fun crafting the Stargate",
+    "fait": "L'UXV est le dernier tier et sa finalité est la Stargate",
+    "ligne": 20
+  },
+  "Q16017": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/AnOfferingToTheG-ztV-j35XSXaQ0OQ1TSyKew==.json",
+    "extrait": "This requirement was brought down to one Stargate in 2.8",
+    "fait": "Depuis la 2.8, une seule Stargate suffit pour finir",
+    "ligne": 20
+  },
+  "C16017": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".itemOutputs(getModItem(SGCraft.ID, \"sgCoreCrystal\", 1)).duration(7 * 24 * HOURS * 2)",
+    "fait": "Le Core Crystal de la Stargate cuit deux semaines au Blast Furnace",
+    "ligne": 855
+  },
+  "C16018": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".itemOutputs(getModItem(SGCraft.ID, \"sgControllerCrystal\", 1)).duration(7 * 24 * HOURS * 2)",
+    "fait": "Le Controller Crystal cuit deux semaines au Blast Furnace",
+    "ligne": 860
+  },
+  "C16019": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.ZPM), 4 },",
+    "fait": "Field Generator LuV : 4 circuits ZPM",
+    "ligne": 508
+  },
+  "C16020": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UHV), 4 },",
+    "fait": "UV Field Generator : quatre circuits UHV",
+    "ligne": 550
+  },
+  "C16021": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Emitter_UHV.get(4L), new Object[] { OrePrefixes.circuit.get(Materials.UEV), 4L },",
+    "fait": "Field Generator UHV : 4 circuits UEV",
+    "ligne": 1312
+  },
+  "C16022": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Emitter_UEV.get(4L), new Object[] { OrePrefixes.circuit.get(Materials.UIV), 4L },",
+    "fait": "Field Generator UEV : 4 circuits UIV",
+    "ligne": 1522
+  },
+  "C16023": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.UMV), 4 }",
+    "fait": "Le Field Generator UIV demande 4 circuits UMV",
+    "ligne": 1729
+  },
+  "C16024": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.UXV), 4 }",
+    "fait": "Le Field Generator UMV demande 4 circuits UXV",
+    "ligne": 1934
+  },
+  "C16025": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/CraftingRecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Bronze, 3L),",
+    "fait": "À la main : 3 Copper Dust et 1 Tin Dust donnent 3 Bronze Dust",
+    "ligne": 1347
+  },
+  "Q16018": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/FlintandSteel-AAAAAAAAAAAAAAAAAAAB3g==.json",
+    "extrait": "After you make steel you are able to craft flint and steel",
+    "fait": "L’acier ouvre le briquet, donc le Nether",
+    "ligne": 20
+  },
+  "Q16019": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/HowtoMakeRubber-AAAAAAAAAAAAAAAAAAAB8A==.json",
+    "extrait": "Finding a sulfur vein in the Nether seems like a good idea",
+    "fait": "Le soufre du Nether pour le Rubber",
+    "ligne": 24
+  },
+  "C16026": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/RecipeMaps.java",
+    "extrait": "int aCokeAmount = aCoalAmount / 2;",
+    "fait": "BBF : moitié moins de Coal Coke que de charbon",
+    "ligne": 960
+  },
+  "C16027": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/RecipeMaps.java",
+    "extrait": ".setDuration(aDuration * 2 / 3)",
+    "fait": "BBF : le Coal Coke réduit la durée d’un tiers",
+    "ligne": 971
+  },
+  "Q16020": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/EBFTime-AAAAAAAAAAAAAAAAAAAATQ==.json",
+    "extrait": "2 LV energy input hatches receiving up to 4A of 32V total",
+    "fait": "EBF : 2 LV Energy Hatches, jusqu’à 4 A sous 32 V",
+    "ligne": 25
+  },
+  "C16028": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 20 * SECONDS).eut(TierEU.RECIPE_MV).metadata(COIL_HEAT, 963)",
+    "fait": "Voie Cryolite : 80 s, 120 EU/t, 963 K",
+    "ligne": 467
+  },
+  "Q16021": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/AvengersAssemble-AAAAAAAAAAAAAAAAAAAAYQ==.json",
+    "extrait": "you can go to the Twilight Forest after making your Assembler",
+    "fait": "Twilight Forest accessible après l’Assembler et la quête Silverwood",
+    "ligne": 20
+  },
+  "Q16022": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/OilDrillingRig-AAAAAAAAAAAAAAAAAAALqw==.json",
+    "extrait": "It becomes difficult to use Steam as the only power source",
+    "fait": "En MV, la vapeur seule devient difficile",
+    "ligne": 24
+  },
+  "Q16023": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/MVEnergyHatch-AAAAAAAAAAAAAAAAAAAC8g==.json",
+    "extrait": "Craft a minimum of two MV hatches",
+    "fait": "EBF en HV : au moins deux MV Energy Hatches",
+    "ligne": 33
+  },
+  "C16029": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 25 * SECONDS).eut(TierEU.RECIPE_HV).metadata(COIL_HEAT, 1700)",
+    "fait": "Stainless Steel sans gaz : 85 s, HV, 1 700 K",
+    "ligne": 614
+  },
+  "C16030": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".fluidInputs(Materials.Oxygen.getGas(1000L)).duration(60 * SECONDS).eut(TierEU.RECIPE_HV)",
+    "fait": "Stainless Steel avec 1 000 L d’Oxygen : 60 s, HV",
+    "ligne": 619
+  },
+  "Q16024": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/Diesel-AAAAAAAAAAAAAAAAAAALtw==.json",
+    "extrait": "the optimal choice all the way up to EV",
+    "fait": "Le Diesel tient jusqu’en EV",
+    "ligne": 20
+  },
+  "Q16025": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/AGreenRevolution-AAAAAAAAAAAAAAAAAAACzg==.json",
+    "extrait": "the passive resources needed throughout much of your progression",
+    "fait": "CropsNH fournit des ressources passives pendant une grande partie du jeu",
+    "ligne": 20
+  },
+  "C16031": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".requiresCleanRoom().duration(20 * SECONDS).eut(TierEU.RECIPE_MV).addTo(circuitAssemblerRecipes);",
+    "fait": "Workstation : Cleanroom obligatoire, recette MV",
+    "ligne": 303
+  },
+  "C16032": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.EV, 3),",
+    "fait": "Vacuum Freezer : 3 circuits EV, 3 Electric Pumps HV (lignes voisines du même bloc)",
+    "ligne": 1777
+  },
+  "C16033": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/recipes/Assembler.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.EV, 4),",
+    "fait": "Distillation Tower : 4 circuits EV et 2 Electric Pumps HV (lignes voisines du même bloc)",
+    "ligne": 75
+  },
+  "C16034": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "Materials.Polytetrafluoroethylene, 2L",
+    "fait": "Large Chemical Reactor : tuyaux en PTFE",
+    "ligne": 1787
+  },
+  "C16035": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGalaxySpace.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.IV),",
+    "fait": "NASA Workbench : 2 circuits IV",
+    "ligne": 760
+  },
+  "C16036": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV).metadata(COIL_HEAT, 2140)",
+    "fait": "Titane à l’EBF : 1 000 L de TiCl4, 40 s, HV, 2 140 K (lignes voisines du même bloc)",
+    "ligne": 553
+  },
+  "C16037": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "public static final long[] V = new long[] { 8L, 32L, 128L, 512L, 2048L, 8192L, 32_768L, 131_072L, 524_288L,",
+    "fait": "Tension par tier : HV 512, EV 2 048, IV 8 192 EU par ampère",
+    "ligne": 92
+  },
+  "Q16026": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/FallenFromtheSky-AAAAAAAAAAAAAAAAAAACtQ==.json",
+    "extrait": "Though you can also just make them yourself in EV",
+    "fait": "Presses : dans le Sky Stone Chest des météorites, ou à fabriquer en EV",
+    "ligne": 20
+  },
+  "Q16027": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ItsStorageTime-AAAAAAAAAAAAAAAAAAAAsg==.json",
+    "extrait": "need all 4 patterns",
+    "fait": "Il faut les quatre presses",
+    "ligne": 24
+  },
+  "Q16028": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/DimensionalGoalM-AAAAAAAAAAAAAAAAAAAAog==.json",
+    "extrait": "HV is about getting to the moon so you can get Titanium",
+    "fait": "But du HV : aller sur la Lune pour le Titanium, qui sert à l’EV et à AE2",
+    "ligne": 20
+  },
+  "Q16029": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StartingYourAE2J-BKJ_IdnHR6ideLC6NnyyPg==.json",
+    "extrait": "You will use it starting from EV and onward",
+    "fait": "AE2 commence en EV",
+    "ligne": 28
+  },
+  "Q16030": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ItsStorageTime-AAAAAAAAAAAAAAAAAAAAsg==.json",
+    "extrait": "you need a ton of Titanium to do AE2",
+    "fait": "AE2 demande beaucoup de Titanium",
+    "ligne": 24
+  },
+  "C16038": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "EV, // TPVALLOY 4501",
+    "fait": "Coils TPV-Alloy : 4 501 K",
+    "ligne": 14
+  },
+  "C16039": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".circuit(11).itemOutputs(GTOreDictUnificator.get(OrePrefixes.ingotHot, Materials.TungstenSteel, 1L))",
+    "fait": "Lingot de Tungstensteel à l’EBF : EV, 4 000 K, 125 s (lignes suivantes)",
+    "ligne": 584
+  },
+  "Q16031": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/NanoMainframe-AAAAAAAAAAAAAAAAAAAE7Q==.json",
+    "extrait": "you need to reach this circuit and make 8 of it",
+    "fait": "8 Nano Mainframes pour la fusée de tier 2",
+    "ligne": 20
+  },
+  "C16040": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": ".multiply(BigInteger.valueOf(30))",
+    "fait": "EU/t d’une recette : 30/32 du voltage du tier, soit 30, 120, 480 et 1 920 de LV à EV",
+    "ligne": 105
+  },
+  "Q16032": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/GeneratorPower-AAAAAAAAAAAAAAAAAAALrg==.json",
+    "extrait": "this expensive multi outputs 6144 EU/t at 150% efficiency",
+    "fait": "Large Combustion Engine boostée : 6 144 EU/t à 150 % ; Dynamo Hatch EV 4A ; la turbine à gaz coûte moins cher à construire",
+    "ligne": 24
+  },
+  "Q16033": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/TheQueenofCrops-aso1-CdJS2atlhwWpHJEoQ==.json",
+    "extrait": "Titania leaves will 4x your titanium ores",
+    "fait": "Titania : ses feuilles multiplient par 4 les minerais de titane, Bauxite comprise",
+    "ligne": 34
+  },
+  "C16041": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stick, Materials.SamariumMagnetic, 1),",
+    "fait": "Moteur LuV : 1 Magnetic Samarium Rod",
+    "ligne": 65
+  },
+  "C16042": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireFine, LuVMat, 64),",
+    "fait": "Moteur LuV : 2 × 64 fils fins de Ruridit",
+    "ligne": 67
+  },
+  "Q16034": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/QuantumStar-AAAAAAAAAAAAAAAAAAAGAw==.json",
+    "extrait": "Hope you automated Radon production",
+    "fait": "Emitter et Sensor IV : une Quantum Star, donc du Radon",
+    "ligne": 20
+  },
+  "C16043": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.ZPM, 6),",
+    "fait": "Assembler Machine Casing : 6 circuits ZPM",
+    "ligne": 3392
+  },
+  "C16044": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.LuV, 1))",
+    "fait": "Assembler Machine Casing : 1 circuit LuV",
+    "ligne": 3393
+  },
+  "Q16035": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/MarsDungeon-AAAAAAAAAAAAAAAAAAAFpg==.json",
+    "extrait": "kill another Boss Monster and exchange the schematics",
+    "fait": "Donjon martien : schéma T3, Astro Miner ou Cargo Rocket en échange",
+    "ligne": 20
+  },
+  "Q16036": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/BeholdTheNetheri-AlYEP7f4T-KHgH8vicSXdg==.json",
+    "extrait": "Grade 1 Purified Water§r and§5§l Naquadah Coils",
+    "fait": "Ligne de Netherite : eau Grade 1 et coils de Naquadah",
+    "ligne": 20
+  },
+  "C16045": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plateDense, Materials.Netherite, 1),",
+    "fait": "Contrôleur MK I : une plaque dense de Netherite",
+    "ligne": 863
+  },
+  "C16046": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Neodymium.getMolten(1 * NUGGETS), Materials.Hydrogen.getGas(3 * NUGGETS))",
+    "fait": "Europium : 16 L de Neodymium et 48 L d’Hydrogen",
+    "ligne": 93
+  },
+  "C16047": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer1.java",
+    "extrait": "return 160_000_000;",
+    "fait": "Fusion Reactor MK I : 160 millions d’EU de démarrage au plus",
+    "ligne": 44
+  },
+  "Q16037": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/HellishMetal-JVZjTR4hRSaeaoXPvBcG9w==.json",
+    "extrait": "The Infusion recipe is much cheaper",
+    "fait": "Hellish Metal : infusion moins chère que l’Electrolyzer",
+    "ligne": 21
+  },
+  "C16048": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.NETHERITE, 8))",
+    "fait": "Avec 8 combs de Netherite, 2 nanoparticules liées au lieu d’une",
+    "ligne": 421
+  },
+  "Q16038": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/Tier6LuV-AAAAAAAAAAAAAAAAAAAF1Q==.json",
+    "extrait": "Venus and Mercury",
+    "fait": "Entrée en LuV : Io, Venus et Mercury conseillés, pièces à l’Assembly Line",
+    "ligne": 36
+  },
+  "C16049": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (tRecipe.mEUt > averageVoltage * 4) {",
+    "fait": "Assembly Line : recette refusée au-delà de quatre fois la tension moyenne",
+    "ligne": 327
+  },
+  "C16050": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (tRecipe.mEUt > maxAmp * averageVoltage) {",
+    "fait": "Assembly Line : il faut assez d’ampères",
+    "ligne": 333
+  },
+  "C16051": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plateSuperdense, Materials.Europium, 1)",
+    "fait": "Controller MK II : 1 plaque superdense d’Europium",
+    "ligne": 885
+  },
+  "Q16039": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/HowMuchPowerFrom-AAAAAAAAAAAAAAAAAAAMWw==.json",
+    "extrait": "that equates to 640,000 EU/t at 100% efficiency",
+    "fait": "Helium Plasma d’un réacteur Mark I : 640 000 EU/t à 100 %",
+    "ligne": 20
+  },
+  "Q16040": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/MakingTritanium-AAAAAAAAAAAAAAAAAAAKYg==.json",
+    "extrait": "T6 rocket",
+    "fait": "Tritanium : fusée T6 et circuits UHV",
+    "ligne": 20
+  },
+  "Q16041": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/UVEnergyHatch-AAAAAAAAAAAAAAAAAAAKRA==.json",
+    "extrait": "next tier of fusion",
+    "fait": "UV Energy Hatch : nécessaire à la fusion suivante",
+    "ligne": 28
+  },
+  "Q16042": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/Supercomputersan-AAAAAAAAAAAAAAAAAAAKXw==.json",
+    "extrait": "need a TecTech Research Station and Quantum Computer",
+    "fait": "Wetware Mainframe : Research Station et Quantum Computer requis",
+    "ligne": 20
+  },
+  "C16052": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UHV), 1 },",
+    "fait": "Contrôleur MK III : quatre circuits UHV",
+    "ligne": 903
+  },
+  "C16053": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Field_Generator_UV.get(2),",
+    "fait": "Contrôleur MK III : deux UV Field Generators",
+    "ligne": 908
+  },
+  "C16054": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(Horus, BarnardC, CentauriBb, MakeMake, Pluto, TcetiE)",
+    "fait": "Veine de Black Plutonium : Makemake et Pluto à portée de fusée T7",
+    "ligne": 789
+  },
+  "Q16043": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/NeutronsFromSpac-AAAAAAAAAAAAAAAAAAAKcQ==.json",
+    "extrait": "Centrifuge Black Plutonium to get a Pile of Neutrons",
+    "fait": "Cosmic Neutronium : Black Plutonium à la Centrifuge, puis Implosion Compressor",
+    "ligne": 20
+  },
+  "Q16044": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/UpgradingtheReac-AAAAAAAAAAAAAAAAAAAErg==.json",
+    "extrait": "start costs up to 640M EU",
+    "fait": "MK III : hatches UV+, 40M EU et 32 768 EU/t chacune, 640M EU et 524 288 EU/t au total",
+    "ligne": 28
+  },
+  "Q16045": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/UHVEnergyHatch-AAAAAAAAAAAAAAAAAAAKRQ==.json",
+    "extrait": "If you want to make the T8 Rocket",
+    "fait": "Fusée T8 : UHV Energy Hatch nécessaire",
+    "ligne": 28
+  },
+  "C16055": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/bartworksHandler/BacteriaRegistry.java",
+    "extrait": ".outputChances(2_50).fluidInputs(FluidRegistry.getFluidStack(\"unknowwater\", 8000))",
+    "fait": "Culture d’algue : 2,5 % de réussite",
+    "ligne": 390
+  },
+  "Q16046": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/InfiniteTurbines-AAAAAAAAAAAAAAAAAAAMeA==.json",
+    "extrait": "you can once again quadruple the max output of each turbine",
+    "fait": "En UHV, la sortie maximale des turbines à plasma quadruple",
+    "ligne": 20
+  },
+  "Q16047": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/CanIBuildAMother-1R8whL35Qnm93uBUpchI0A==.json",
+    "extrait": "It is the only way to get to the outermost system, the Amun-Ra system",
+    "fait": "Seul le Mothership mène à Amun-Ra",
+    "ligne": 24
+  },
+  "C16056": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(Seth)",
+    "fait": "Veine de Raw Tengam : Seth seulement",
+    "ligne": 1065
+  },
+  "C16057": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, hypogen_heat).addTo(plasmaForgeRecipes);",
+    "fait": "La première recette de SpaceTime demande des bobines Hypogen",
+    "ligne": 422
+  },
+  "C16058": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "Materials.SpaceTime.getMolten(1440),",
+    "fait": "Le Pseudostable Black Hole Containment Field demande 1 440 L de SpaceTime",
+    "ligne": 1185
+  },
+  "C16059": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/config/IGConfig.java",
+    "extrait": "@Config.DefaultInt(10000000)",
+    "fait": "Un module de Dyson Swarm donne 10 000 000 EU/t avant le facteur de dimension",
+    "ligne": 65
+  },
+  "C16060": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Field_Generator_UMV.get(16), ItemList.Robot_Arm_UMV.get(16)",
+    "fait": "Le contrôleur de l'EoH demande 16 Field Generators et 16 Robot Arms UMV",
+    "ligne": 173
+  },
+  "Q16048": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/BlackDwarfMatter-bPYTUdlkSCiRi0eDHHw7tw==.json",
+    "extrait": "The EOH becomes power positive once all the casings are Tier 7",
+    "fait": "L'Eye of Harmony devient rentable en énergie quand tout est au T7",
+    "ligne": 28
+  },
+  "C16061": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BECRecipes.java",
+    "extrait": "baseStargateTime = 8_000_000 * SECONDS;",
+    "fait": "Durée de base des pièces de Stargate dans la chaîne BEC : 8 000 000 secondes",
+    "ligne": 232
+  },
+  "Q16049": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/Tier12UMV-jlXvqqgIQ_Crha2tW0gEQg==.json",
+    "extrait": "This tier is not fully complete",
+    "fait": "L'UMV n'est pas un tier terminé",
+    "ligne": 20
+  },
+  "Q16050": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/Evenmorechalleng-AAAAAAAAAAAAAAAAAAABjQ==.json",
+    "extrait": "such a challenge is grindy and slow",
+    "fait": "La partie sans fusée est longue et répétitive",
+    "ligne": 20
+  },
+  "C16062": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/material/CropTitania.java",
+    "extrait": "return VoltageIndex.EV;",
+    "fait": "Titania : croisement en machine et seed bed EV, tier 9",
+    "ligne": 47
+  },
+  "Q16051": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/Evenmorechalleng-AAAAAAAAAAAAAAAAAAABjQ==.json",
+    "extrait": "Use bees, crops, and blood magic meteors as your main resource production",
+    "fait": "Une partie sans fusée s’appuie sur les abeilles, les cultures et les météores de Blood Magic",
+    "ligne": 20
+  },
+  "C16063": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "boolean useSingleAmp = !debugEnergyPresent && mEnergyHatches.size() == 1 && mExoticEnergyHatches.isEmpty();",
+    "fait": "Avec une seule Energy Hatch, un multibloc ne compte qu’un ampère",
+    "ligne": 1176
+  }
+}
