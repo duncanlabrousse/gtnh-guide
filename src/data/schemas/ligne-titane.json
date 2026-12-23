@@ -1,0 +1,588 @@
+{
+  "titane-ensemble": {
+    "alt": "La ligne de titane vue de dessus sur trois étages : deux Electric Blast Furnaces avec chacun son sous-réseau, un Vacuum Freezer, deux Chemical Reactors, un Electrolyzer et un Super Tank de chlore, tous reliés à une branche du réseau principal et à un câble EU.",
+    "canaux": 11,
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "u": "muffler",
+      "n": "hatch-energie:n",
+      "w": "maintenance:o",
+      "m": "maintenance:e",
+      "1": "hatch-entree-fluide:e",
+      "2": "bus-entree:e",
+      "3": "hatch-entree-fluide:o",
+      "4": "bus-entree:o",
+      "O": "hatch-me-sortie:s",
+      "x": "smart@B+storage-bus-fluide:o",
+      "y": "smart@B+storage-bus:o+fibre:e",
+      "z": "smart@B+interface:s",
+      "X": "smart@R+storage-bus-fluide:e",
+      "Y": "smart@R+storage-bus:e+fibre:o",
+      "Z": "smart@R+interface:s",
+      "G": "machine:s",
+      "H": "machine:s",
+      "J": "machine:s",
+      "s": "smart+storage-bus-fluide:n",
+      "a": "batterie",
+      "L": "level-maintainer",
+      "i": "interface",
+      "c": "casing",
+      "k": "controleur-multibloc:o",
+      "Q": "hatch-me-sortie:n",
+      "F": "bus-entree:n",
+      "q": "hatch-energie:e",
+      "W": "maintenance:o"
+    },
+    "noms": {
+      "G": "Chemical Reactor HV : TiCl4",
+      "H": "Chemical Reactor HV : recyclage du magnésium",
+      "J": "Electrolyzer HV : sel",
+      "T": "Super Tank de Chlorine",
+      "I": "ME Dual Interface",
+      "K": "Electric Blast Furnace",
+      "k": "Vacuum Freezer",
+      "#": "Heat Proof Machine Casing",
+      "c": "Frost Proof Machine Casing",
+      "o": "Kanthal Coil Block",
+      "a": "Battery Buffer HV"
+    },
+    "vues": [
+      {
+        "titre": "La ligne complète : 11 canaux sur le réseau principal",
+        "etages": [
+          [
+            "eeeeeeeeeee.........",
+            "n#1x.X3#n.e........a",
+            "w#2ySY4#m.eeeeeeeeee",
+            "OK#zSZ#KO...G.H.J.Te",
+            "S..ISI..S...I.I.I.se",
+            "SSSSSSSSSSCSSSSSSSSe",
+            ".Si...L...EB.......e",
+            ".QFc......e........e",
+            ".Wcqeeeeeeeeeeeeeeee",
+            ".ccc................"
+          ]
+        ],
+        "ajouts": [
+          {
+            "x": 0,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "z": 2,
+            "s": "u"
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 8,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "z": 2,
+            "s": "u"
+          },
+          {
+            "x": 8,
+            "y": 3,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 8,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 7,
+            "s": "c"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 7,
+            "s": "c"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 7,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 8,
+            "s": "k"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 8,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 9,
+            "s": "c"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 9,
+            "s": "c"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "z": 9,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 7,
+            "s": "c"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 7,
+            "s": "c"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 7,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 8,
+            "s": "c"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 8,
+            "s": "c"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 8,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 9,
+            "s": "c"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 9,
+            "s": "c"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "z": 9,
+            "s": "c"
+          }
+        ],
+        "etiquettes": [
+          {
+            "x": 4.5,
+            "y": 4.6,
+            "z": 2.5,
+            "texte": "Deux EBF, un sous-réseau chacun"
+          },
+          {
+            "x": 2.5,
+            "y": 3.5,
+            "z": 8.5,
+            "texte": "Vacuum Freezer"
+          },
+          {
+            "x": 14.5,
+            "y": 1.8,
+            "z": 3.5,
+            "texte": "TiCl4, recyclage, sel"
+          },
+          {
+            "x": 18.5,
+            "y": 1.8,
+            "z": 2.6,
+            "texte": "Réserve de chlore"
+          }
+        ]
+      }
+    ]
+  },
+  "titane-ebf": {
+    "alt": "Un Electric Blast Furnace de 3 × 3 × 4 : base avec contrôleur, Energy Hatch, Maintenance Hatch, Input Hatch, Input Bus et Output Bus (ME), deux anneaux de coils, un toit avec le Muffler Hatch. À droite, le sous-réseau vert et la ME Dual Interface du réseau principal.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "u": "muffler",
+      "n": "hatch-energie:n",
+      "w": "maintenance:o",
+      "m": "maintenance:e",
+      "1": "hatch-entree-fluide:e",
+      "2": "bus-entree:e",
+      "3": "hatch-entree-fluide:o",
+      "4": "bus-entree:o",
+      "O": "hatch-me-sortie:s",
+      "x": "smart@B+storage-bus-fluide:o",
+      "y": "smart@B+storage-bus:o+fibre:e",
+      "z": "smart@B+interface:s"
+    },
+    "noms": {
+      "I": "ME Dual Interface",
+      "K": "Electric Blast Furnace",
+      "#": "Heat Proof Machine Casing",
+      "o": "Kanthal Coil Block"
+    },
+    "vues": [
+      {
+        "titre": "Un EBF câblé, forme réelle",
+        "etages": [
+          [
+            "e.....",
+            "n#1x..",
+            "w#2yS.",
+            "OK#zS.",
+            "S..IS.",
+            "SSSSS."
+          ],
+          [
+            "......",
+            "ooo...",
+            "o.o...",
+            "ooo...",
+            "......",
+            "......"
+          ],
+          [
+            "......",
+            "ooo...",
+            "o.o...",
+            "ooo...",
+            "......",
+            "......"
+          ],
+          [
+            "......",
+            "###...",
+            "#u#...",
+            "###...",
+            "......",
+            "......"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3.5,
+            "y": 1.7,
+            "z": 1.5,
+            "texte": "Sous-réseau : 3 canaux"
+          },
+          {
+            "x": 1.5,
+            "y": 4.5,
+            "z": 2.5,
+            "texte": "Muffler Hatch"
+          },
+          {
+            "x": 0.5,
+            "y": 1.6,
+            "z": 5.5,
+            "texte": "Vers le réseau principal"
+          }
+        ],
+        "angle": [
+          1.0,
+          0.6
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "C2000": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "// TiO2 + 2C + 4Cl = TiCl4 + 2CO",
+    "fait": "Équation de la recette du TiCl4",
+    "ligne": 435
+  },
+  "C2001": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Rutile, 3),",
+    "fait": "TiCl4 au Chemical Reactor : 3 Rutile Dust",
+    "ligne": 450
+  },
+  "C2002": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Carbon, 2))",
+    "fait": "TiCl4 au Chemical Reactor : 2 Carbon Dust",
+    "ligne": 451
+  },
+  "C2003": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Chlorine.getGas(4_000))",
+    "fait": "TiCl4 au Chemical Reactor : 4 000 L de Chlorine",
+    "ligne": 452
+  },
+  "C2004": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Titaniumtetrachloride.getFluid(1_000))",
+    "fait": "Machine simple : 1 000 L de TiCl4 et rien d’autre, le CO est perdu",
+    "ligne": 453
+  },
+  "C2005": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(20 * SECONDS)",
+    "fait": "TiCl4 : 20 secondes",
+    "ligne": 454
+  },
+  "C2006": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "TiCl4 : recette HV",
+    "ligne": 455
+  },
+  "C2007": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.CarbonMonoxide.getGas(2_000), Materials.Titaniumtetrachloride.getFluid(1_000))",
+    "fait": "Large Chemical Reactor : la même recette rend aussi 2 000 L de Carbon Monoxide",
+    "ligne": 463
+  },
+  "C2008": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".addTo(multiblockChemicalReactorRecipes);",
+    "fait": "La recette avec CO est réservée au Large Chemical Reactor",
+    "ligne": 466
+  },
+  "C2009": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cell, Materials.Carbon, 2))",
+    "fait": "Variante à cellules de la machine simple : le carbone entre en cellules",
+    "ligne": 440
+  },
+  "C2010": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.cell, Materials.CarbonMonoxide, 2))",
+    "fait": "Variante à cellules : le CO ressort en 2 cellules",
+    "ligne": 441
+  },
+  "C2011": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Titanium, 1))",
+    "fait": "1 Titanium Dust + 4 000 L de Chlorine donnent aussi 1 000 L de TiCl4",
+    "ligne": 469
+  },
+  "C2012": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "Titanium Dust vers TiCl4 : recette EV, 60 secondes",
+    "ligne": 473
+  },
+  "C2013": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "// 4Na + 2MgCl2 = 2Mg + 4NaCl",
+    "fait": "Recyclage du Magnesiumchloride au sodium",
+    "ligne": 476
+  },
+  "C2014": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Sodium, 4),",
+    "fait": "Recyclage : 4 Sodium Dust",
+    "ligne": 480
+  },
+  "C2015": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Magnesiumchloride, 6))",
+    "fait": "Recyclage : 6 Magnesiumchloride Dust",
+    "ligne": 481
+  },
+  "C2016": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Magnesium, 2),",
+    "fait": "Recyclage : rend 2 Magnesium Dust",
+    "ligne": 483
+  },
+  "C2017": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Salt, 8))",
+    "fait": "Recyclage : rend 8 Salt",
+    "ligne": 484
+  },
+  "C2018": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(20 * SECONDS)",
+    "fait": "Recyclage : 20 secondes",
+    "ligne": 485
+  },
+  "C2019": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "Recyclage : recette HV",
+    "ligne": 486
+  },
+  "C2020": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".addTo(UniversalChemical);",
+    "fait": "Recyclage : Chemical Reactor simple ou Large Chemical Reactor",
+    "ligne": 487
+  },
+  "C2021": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": "// NaCl = Na +Cl",
+    "fait": "Électrolyse du sel",
+    "ligne": 728
+  },
+  "C2022": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".itemInputs(Materials.Salt.getDust(2))",
+    "fait": "Électrolyse : 2 Salt",
+    "ligne": 731
+  },
+  "C2023": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".itemOutputs(Materials.Sodium.getDust(1))",
+    "fait": "Électrolyse : 1 Sodium Dust",
+    "ligne": 732
+  },
+  "C2024": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Chlorine.getGas(1_000))",
+    "fait": "Électrolyse : 1 000 L de Chlorine",
+    "ligne": 733
+  },
+  "C2025": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".duration(16 * SECONDS)",
+    "fait": "Électrolyse du sel : 16 secondes",
+    "ligne": 734
+  },
+  "C2026": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LV)",
+    "fait": "Électrolyse du sel : recette LV",
+    "ligne": 735
+  },
+  "C2027": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": "// CO = C + O",
+    "fait": "Électrolyse du Carbon Monoxide",
+    "ligne": 155
+  },
+  "C2028": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".itemOutputs(Materials.Carbon.getDust(1))",
+    "fait": "CO : rend 1 Carbon Dust, avec le circuit 1",
+    "ligne": 159
+  },
+  "C2029": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidInputs(Materials.CarbonMonoxide.getGas(1_000))",
+    "fait": "CO : 1 000 L par recette",
+    "ligne": 160
+  },
+  "C2030": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".duration(15 * SECONDS)",
+    "fait": "CO : 15 secondes",
+    "ligne": 162
+  },
+  "C2031": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_MV)",
+    "fait": "CO : recette MV",
+    "ligne": 163
+  },
+  "C2032": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Oxygen.getGas(1_000))",
+    "fait": "CO : rend 1 000 L d’Oxygen",
+    "ligne": 161
+  },
+  "C2033": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setBlastFurnaceTemp(1_940)",
+    "fait": "Titanium : température de four 1 940 K",
+    "ligne": 1839
+  },
+  "C2034": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setAutoGenerateBlastFurnaceRecipes(false)",
+    "fait": "Titanium : GregTech ne crée pas seul sa recette d’EBF",
+    "ligne": 1841
+  },
+  "C2035": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setAutoGeneratedVacuumFreezerRecipe(false)",
+    "fait": "Titanium : GregTech ne crée pas seul sa recette de Vacuum Freezer",
+    "ligne": 1842
+  },
+  "C2036": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "new String[][] { { \"fff\", \"fmf\", \"fff\" }, { \"CCC\", \"C-C\", \"CCC\" }, { \"CCC\", \"C-C\", \"CCC\" },",
+    "fait": "EBF : un toit, puis deux anneaux de coils autour d’une case vide",
+    "ligne": 88
+  },
+  "C2037": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "{ \"b~b\", \"bbb\", \"bbb\" } }))",
+    "fait": "EBF : base de 3 × 3, contrôleur au milieu de la face avant",
+    "ligne": 89
+  },
+  "C2038": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": ".atLeast(InputHatch, OutputHatch, InputBus, OutputBus, Maintenance, Energy)",
+    "fait": "EBF : tous les hatches vont dans la couche du bas",
+    "ligne": 104
+  },
+  "C2039": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "buildHatchAdder(MTEElectricBlastFurnace.class).atLeast(OutputHatch)",
+    "fait": "EBF : le toit n’accepte que des Output Hatch",
+    "ligne": 92
+  },
+  "C2040": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": ".addElement('m', Muffler.newAny(CASING_INDEX, 2))",
+    "fait": "EBF : Muffler Hatch au centre du toit",
+    "ligne": 96
+  },
+  "C2041": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "public static final int HEAT_PER_VOLTAGE_TIER = 100;",
+    "fait": "EBF : 100 K de plus par tier de voltage",
+    "ligne": 75
+  },
+  "C2042": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "public static final int BASE_TIER_FOR_HEAT_INCREASE = VoltageIndex.MV;",
+    "fait": "EBF : le bonus de chaleur se compte au-dessus de MV",
+    "ligne": 77
+  },
+  "C2043": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "+ HEAT_PER_VOLTAGE_TIER * (GTUtility.getTier(getMaxInputVoltage()) - BASE_TIER_FOR_HEAT_INCREASE);",
+    "fait": "EBF : chaleur = coils + 100 K × (tier de l’Energy Hatch − MV)",
+    "ligne": 228
+  },
+  "C2044": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "return recipe.mSpecialValue <= mHeatingCapacity ? CheckRecipeResultRegistry.SUCCESSFUL",
+    "fait": "EBF : la recette ne part que si la chaleur du four atteint celle de la recette",
+    "ligne": 204
+  },
+  "C2045": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "MV, // KANTHAL 2701",
+    "fait": "Coils Kanthal : 2 701 K",
+    "ligne": 12
+  },
+  "C2046": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "LV, // Cupronickel 1801",
+    "fait": "Coils Cupronickel : 1 801 K",
+    "ligne": 11
+  },
+  "C2047": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": ".addCasing(\"0-12\", Casings.HeatProofMachineCasing.getLocalizedName(), false)",
+    "fait": "EBF : Heat Proof Machine Casing",
+    "ligne": 141
+  },
+  "C2048": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": ".addCasing(\"16\", StatCollector.translateToLocal(\"GT5U.structure.heating_coil\"), true)",
+    "fait": "EBF : 16 coils",
+    "ligne": 140
+  },
+  "C2049": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInputBus.java",
+    "extrait": "public boolean allowSelectCircuit() {",
+    "fait": "L’Input Bus a sa propre case de circuit",
+    "ligne": 267
+  },
+  "C2050": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEVacuumFreezer.java",
+    "extrait": "new String[][] { { \"CCC\", \"CCC\", \"CCC\" }, { \"C~C\", \"C-C\", \"CCC\" }, { \"CCC\", \"CCC\", \"CCC\" }, }))",
+    "fait": "Vacuum Freezer : cube de 3 × 3 × 3 creux, contrôleur au milieu d’une face",
+    "ligne": 93
+  },
+  "C2051": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEVacuumFreezer.java",
+    "extrait": ".addCasing(\"16-21\", Casings.FrostProofMachineCasing.getLocalizedName(), false)",
+    "fait": "Vacuum Freezer : Frost Proof Machine Casing",
+    "ligne": 113
+  },
+  "C2052": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "protected double eutIncreasePerOC = 4;",
+    "fait": "Overclock : 4 fois plus d’EU/t par tier",
+    "ligne": 33
+  },
+  "C2053": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "protected double durationDecreasePerOC = 2;",
+    "fait": "Overclock : durée divisée par 2 par tier",
+    "ligne": 35
+  },
+  "C2054": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": ".multiply(BigInteger.valueOf(30))",
+    "fait": "EU/t d’une recette : 30/32 du voltage du tier, soit 30, 120, 480 et 1 920 de LV à EV",
+    "ligne": 105
+  },
+  "C2055": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(Anubis, Titan, Venus)",
+    "fait": "Veine de Rutile : Anubis, Titan et Vénus seulement",
+    "ligne": 959
+  },
+  "C2056": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".primary(Materials.Rutile)",
+    "fait": "Veine dont le minerai principal est le Rutile",
+    "ligne": 960
+  },
+  "C2057": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.Rutile, 2)",
+    "fait": "La Bauxite contient du Rutile",
+    "ligne": 10036
+  },
+  "C2058": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalBathRecipes.java",
+    "extrait": "Materials.Rutile.getDust(1),",
+    "fait": "Crushed Bauxite au Chemical Bath : Rutile Dust en sous-produit",
+    "ligne": 397
+  },
+  "C2059": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalBathRecipes.java",
+    "extrait": ".outputChances(10000, 5000, 4000)",
+    "fait": "Ce Rutile Dust sort une fois sur deux",
+    "ligne": 399
+  },
+  "C2060": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".itemInputs(Materials.BauxiteSlag.getDust(1))",
+    "fait": "Bauxite Slag à la Centrifuge : 1 Rutile Dust garanti",
+    "ligne": 70
+  },
+  "C2061": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.crushed, Materials.Ilmenite, 1))",
+    "fait": "Crushed Ilmenite au Chemical Bath",
+    "ligne": 93
+  },
+  "C2062": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".itemOutputs(Materials.Rutile.getDust(2), Materials.IlmeniteSlag.getDust(1))",
+    "fait": "Ilmenite au bain : 2 Rutile Dust par minerai broyé",
+    "ligne": 94
+  },
+  "C2063": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidInputs(Materials.SulfuricAcid.getFluid(1_000))",
+    "fait": "Ilmenite au bain : 1 000 L de Sulfuric Acid",
+    "ligne": 96
+  },
+  "C2064": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".eut(1000)",
+    "fait": "Ilmenite au bain : 1 000 EU/t, donc une machine EV",
+    "ligne": 99
+  },
+  "C2065": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".duration(21 * SECONDS)",
+    "fait": "Ilmenite au bain : 21 secondes",
+    "ligne": 98
+  },
+  "C2066": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".primary(Materials.Ilmenite)",
+    "fait": "Il existe une veine dont le minerai principal est l’Ilmenite",
+    "ligne": 591
+  },
+  "C2067": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.Chlorine, 2)",
+    "fait": "Magnesiumchloride : 1 magnésium pour 2 chlores, sans recette d’électrolyse déclarée",
+    "ligne": 6771
+  },
+  "C2068": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/CraftingGridCache.java",
+    "extrait": "for (IAEStack<?> out : details.getCondensedAEOutputs()) {",
+    "fait": "Chaque sortie d’un pattern devient commandable, pas seulement la première",
+    "ligne": 351
+  },
+  "C2069": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".outputChances(10000, 3000, 2000, 9000, 8000)",
+    "fait": "Bauxite Slag : le Rutile Dust est la sortie à 100 %",
+    "ligne": 77
+  },
+  "Q2000": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Rutile-AAAAAAAAAAAAAAAAAAAD9A==.json",
+    "extrait": "Rutile, Chlorine and Carbon makes Titaniumtetrachloride",
+    "fait": "Quête Rutile : rutile, chlore et carbone donnent le TiCl4",
+    "ligne": 24
+  },
+  "Q2001": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Rutile-AAAAAAAAAAAAAAAAAAAD9A==.json",
+    "extrait": "Best use a Large Chemical Reactor in that case to get the full recipe",
+    "fait": "Pour récupérer le CO, la quête conseille le Large Chemical Reactor",
+    "ligne": 24
+  },
+  "Q2002": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Rutile-AAAAAAAAAAAAAAAAAAAD9A==.json",
+    "extrait": "in an HV EBF will give you a Hot Titanium ingot, and Magnesiumchloride",
+    "fait": "TiCl4 et magnésium dans un EBF HV : Hot Titanium Ingot et Magnesiumchloride",
+    "ligne": 24
+  },
+  "Q2003": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Rutile-AAAAAAAAAAAAAAAAAAAD9A==.json",
+    "extrait": "get all the Magnesium and Chlorine back using some Sodium",
+    "fait": "Tout le magnésium et le chlore se récupèrent avec du sodium",
+    "ligne": 24
+  },
+  "Q2004": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/TitaniumFinally-AAAAAAAAAAAAAAAAAAADXA==.json",
+    "extrait": "cool down those ingots in your Vacuum Freezer",
+    "fait": "Le lingot chaud se refroidit au Vacuum Freezer",
+    "ligne": 24
+  },
+  "Q2005": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/AdvancedIlmenite-AAAAAAAAAAAAAAAAAAAKAg==.json",
+    "extrait": "into an EV Chemical Bath with Sulfuric Acid",
+    "fait": "Ilmenite : minerai broyé au Chemical Bath EV, avec du Sulfuric Acid",
+    "ligne": 20
+  },
+  "Q2006": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/AdvancedIlmenite-AAAAAAAAAAAAAAAAAAAKAg==.json",
+    "extrait": "The acid can even be fully recycled",
+    "fait": "D’après la quête, l’acide se recycle entièrement",
+    "ligne": 20
+  },
+  "Q2007": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Rutile-AAAAAAAAAAAAAAAAAAAD9A==.json",
+    "extrait": "Or EBF",
+    "fait": "La quête cite aussi l’Ilmenite passée à l’EBF",
+    "ligne": 24
+  },
+  "W2003": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/Automation",
+    "titre": "Automation - GT New Horizons (wiki)",
+    "consulte": "2026-12-23",
+    "fait": "Le wiki prend la ligne de titane comme exemple : une version passive et une version tenue par des Level Maintainers"
+  },
+  "C2070": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "// 2Mg + TiCl4 = Ti + 2MgCl2",
+    "fait": "Titane à l’EBF : 2 Magnesium Dust, circuit 12 (lignes voisines du même bloc)",
+    "ligne": 545
+  },
+  "C2071": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV).metadata(COIL_HEAT, 2140)",
+    "fait": "Titane à l’EBF : 1 000 L de TiCl4, 40 s, HV, 2 140 K (lignes voisines du même bloc)",
+    "ligne": 553
+  },
+  "C2072": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Magnesiumchloride, 6L))",
+    "fait": "Titane à l’EBF : rend 1 Hot Titanium Ingot et 6 Magnesiumchloride Dust",
+    "ligne": 551
+  },
+  "C2073": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Ilmenite, 5L),",
+    "fait": "Ilmenite à l’EBF : 3 Rutile Dust, 160 s, HV, 1 700 K (lignes voisines du même bloc)",
+    "ligne": 538
+  },
+  "C2074": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/VacuumFreezerRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.ingot, Materials.Titanium, 1L))",
+    "fait": "Hot Titanium Ingot vers Titanium Ingot : 7,2 s, HV (lignes voisines du même bloc)",
+    "ligne": 219
+  },
+  "C2075": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "case 3 -> 64000;",
+    "fait": "Cuve d’une machine simple HV : 64 000 L",
+    "ligne": 1784
+  }
+}

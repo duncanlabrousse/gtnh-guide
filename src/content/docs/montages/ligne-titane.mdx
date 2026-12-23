@@ -1,0 +1,241 @@
+---
+title: Ligne de titane
+description: Du Rutile au Titanium Ingot en 2.9.3, avec une boucle de chlore et de magnésium fermée, commandée par AE2 et tenue en stock par un Level Maintainer.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : transformer du Rutile en Titanium Ingot sans y toucher. AE2 en demande beaucoup.<Ref id="Q203" />
+- **Tier conseillé** : la chaîne est HV.<Ref id="Q2002" /> Le montage automatisé demande l'EV, pour AE2 et les hatches ME.<Ref id="Q17 C800 C806" />
+- **Prérequis** : un réseau avec contrôleur et un Crafting CPU. Voir [Base complète](/montages/base-complete/) et [Autocraft avec GregTech](/ae2/autocraft-gregtech/).
+- **À retenir** : le chlore, le magnésium et le sodium tournent en boucle. Tu ne consommes que du Rutile et du carbone.
+
+GregTech ne crée pas lui-même les recettes d'EBF et de Vacuum Freezer du Titanium.<Ref id="C2034 C2035" /> Elles viennent du module du pack, NewHorizonsCoreMod.<Ref id="C2071 C2074" />
+
+## Trouver le Rutile
+
+| Voie | Machine | Ce que tu obtiens | Source |
+|---|---|---|---|
+| Veine de Rutile | Minage sur Anubis, Titan ou Vénus | Minerai de Rutile | <Ref id="C2055 C2056" /> |
+| Crushed Ilmenite + 1 000 L de Sulfuric Acid | Chemical Bath EV, 21 s à 1 000 EU/t | 2 Rutile Dust | <Ref id="C2061 C2062 C2063 C2064 C2065 Q2005" /> |
+| 5 Ilmenite Dust + 1 Carbon Dust | EBF, 160 s, HV, 1 700 K | 3 Rutile Dust, un lingot de fer, 1 000 L de CO | <Ref id="C2073 Q2007" /> |
+| Crushed Bauxite + Sodium Persulfate | Chemical Bath | 1 Rutile Dust, une fois sur deux | <Ref id="C2058 C2059" /> |
+| Bauxite Slag | Centrifuge | 1 Rutile Dust à chaque fois | <Ref id="C2060 C2069" /> |
+| Titanium Dust + 4 000 L de Chlorine | Chemical Reactor EV, 60 s | 1 000 L de TiCl4, sans passer par le Rutile | <Ref id="C2011 C2012" /> |
+
+La Bauxite contient du Rutile : son électrolyse en rend aussi. Quantités : à vérifier dans NEI.<Ref id="C2057" />
+D'après la quête, l'acide du bain d'Ilmenite se recycle entièrement. La méthode n'est pas décrite : à vérifier dans NEI.<Ref id="Q2006" />
+
+## Les recettes de la ligne
+
+| Étape | Machine | Entrées | Sorties | Durée | EU/t | Source |
+|---|---|---|---|---|---|---|
+| 1. TiCl4 | Chemical Reactor | 3 Rutile Dust, 2 Carbon Dust, 4 000 L de Chlorine | 1 000 L de TiCl4 | 20 s | 480 (HV) | <Ref id="C2001 C2002 C2003 C2004 C2005 C2006 C2054" /> |
+| 1 bis. TiCl4 | Large Chemical Reactor | les mêmes | 1 000 L de TiCl4, 2 000 L de CO | 20 s | 480 (HV) | <Ref id="C2007 C2008" /> |
+| 2. Réduction | EBF, 2 140 K, circuit 12 | 2 Magnesium Dust, 1 000 L de TiCl4 | 1 Hot Titanium Ingot, 6 Magnesiumchloride Dust | 40 s | 480 | <Ref id="C2070 C2071 C2072 Q2002" /> |
+| 3. Refroidissement | Vacuum Freezer | 1 Hot Titanium Ingot | 1 Titanium Ingot | 7,2 s | 480 | <Ref id="C2074 Q2004" /> |
+| 4. Magnésium | Chemical Reactor | 6 Magnesiumchloride Dust, 4 Sodium Dust | 2 Magnesium Dust, 8 Salt | 20 s | 480 (HV) | <Ref id="C2014 C2015 C2016 C2017 C2018 C2019 C2020" /> |
+| 5. Chlore | Electrolyzer | 2 Salt | 1 Sodium Dust, 1 000 L de Chlorine | 16 s | 30 (LV) | <Ref id="C2022 C2023 C2024 C2025 C2026" /> |
+| 6. Carbone (option) | Electrolyzer, circuit 1 | 1 000 L de CO | 1 Carbon Dust, 1 000 L d'Oxygen | 15 s | 120 (MV) | <Ref id="C2028 C2029 C2030 C2031 C2032" /> |
+
+La machine simple existe aussi en version à cellules : le carbone entre en 2 cellules, le CO ressort en 2 cellules.<Ref id="C2009 C2010" /> Elle complique l'automatisation pour rien.
+
+**Pas d'électrolyse du Magnesiumchloride.** Aucune n'est déclarée, ni dans GT5-Unofficial ni dans NewHorizonsCoreMod.<Ref id="C2067" /> Le recyclage passe par le sodium, comme le dit la quête.<Ref id="C2013 Q2003" />
+
+### La chaleur de l'EBF
+
+La chaleur du four vaut celle des coils, plus 100 K par tier de l'Energy Hatch au-dessus de MV.<Ref id="C2041 C2042 C2043" /> Une recette ne part que si le four atteint sa température.<Ref id="C2044" />
+
+| Coils | Energy Hatch HV | Recette à 2 140 K |
+|---|---|---|
+| Cupronickel, 1 801 K | 1 901 K | refusée |
+| Kanthal, 2 701 K | 2 801 K | acceptée |
+
+*Calcul : chaleur des coils + 100 × 1.*<Ref id="C2045 C2046" /> Il te faut donc du Kanthal.
+
+## Bilan matière pour un lingot
+
+Suis les quantités des recettes 1 à 5 :
+
+1. La recette 1 prend 4 000 L de Chlorine. La recette 2 les rend sous forme de 6 Magnesiumchloride Dust.
+2. La recette 4 consomme ces 6 poudres avec 4 Sodium Dust. Elle rend les **2 Magnesium Dust** de la recette 2, et 8 Salt.
+3. La recette 5, lancée 4 fois, change les 8 Salt en **4 Sodium Dust** et **4 000 L de Chlorine**.
+
+| Matière | Entre | Revient | Perdu |
+|---|---|---|---|
+| Rutile Dust | 3 | 0 | 3, devenus 1 Titanium Ingot |
+| Carbon Dust | 2 | 0 en machine simple, 2 avec les recettes 1 bis et 6 | 2 ou 0 |
+| Chlorine | 4 000 L | 4 000 L | 0 |
+| Magnesium Dust | 2 | 2 | 0 |
+| Sodium Dust | 4 | 4 | 0 |
+
+La boucle est donc fermée : tu ne l'amorces qu'une fois. Avec le Large Chemical Reactor, il ne sort plus que 2 000 L d'Oxygen par lingot.
+
+## Combien de machines
+
+L'EBF est l'étape lente : 40 s par lingot. Avec **deux EBF**, la ligne sort un lingot toutes les 20 s, soit 180 par heure.
+Une machine HV accélère une recette d'un tier inférieur : durée divisée par 2 et EU/t multipliés par 4, à chaque tier.<Ref id="C2052 C2053" />
+
+| Machine | Temps par lingot | Charge pour un lingot toutes les 20 s | Nombre |
+|---|---|---|---|
+| EBF | 40 s | 200 % | 2 |
+| Chemical Reactor HV, TiCl4 | 20 s | 100 % | 1 |
+| Chemical Reactor HV, magnésium | 20 s | 100 % | 1 |
+| Electrolyzer HV, sel | 4 × 16 s ÷ 4 = 16 s | 80 % | 1 |
+| Vacuum Freezer | 7,2 s | 36 % | 1 |
+
+*Calcul : temps par lingot ÷ 20 s. L'Electrolyzer HV a deux tiers d'avance sur sa recette LV : 16 s deviennent 4 s, et 30 EU/t deviennent 480.*
+
+Six recettes tournent au plus en même temps, chacune à 480 EU/t : **2 880 EU/t**, soit un peu moins de 6 A en HV. Pour la production, voir [Alimentation](/montages/alimentation/).
+
+## Ce qu'il te faut
+
+| Bloc | Quantité | Remarque |
+|---|---|---|
+| Electric Blast Furnace | 2 | contrôleurs |
+| Kanthal Coil Block | 32 | 16 par four<Ref id="C2048" /> |
+| Heat Proof Machine Casing | 22 | 3 en bas et 8 en haut par four<Ref id="C2047" /> |
+| Muffler Hatch | 2 | centre du toit<Ref id="C2040" /> |
+| Vacuum Freezer et Frost Proof Machine Casing | 1 et 21 | cube creux de 3 × 3 × 3<Ref id="C2050 C2051" /> |
+| Energy Hatch HV, Maintenance Hatch | 3 et 3 | un par multibloc |
+| Input Bus, Input Hatch | 3 et 2 | le Freezer n'a pas besoin d'Input Hatch |
+| Output Bus (ME) | 3 | un par multibloc<Ref id="C800" /> |
+| Chemical Reactor HV, Electrolyzer HV | 2 et 1 | machines simples |
+| ME Dual Interface | 5 en bloc, 2 en plaque | les plaques sont celles des sous-réseaux |
+| ME Interface | 1 | Vacuum Freezer |
+| ME Storage Bus, ME Fluid Storage Bus | 2 et 3 | dont un pour le tank de chlore<Ref id="C918" /> |
+| Quartz Fiber | 2 | courant des sous-réseaux<Ref id="Q907" /> |
+| ME Level Maintainer | 1 | 5 lignes, 1 canal<Ref id="C35 C49" /> |
+| Super Tank | 1 | réserve de Chlorine |
+| Programmed Circuit | 2 | circuit 12, un par EBF |
+
+Recettes de ces blocs : à vérifier dans NEI. Ajoute les câbles, à compter sur le plan.
+
+## Plan d'ensemble
+
+<Schema id="titane-ensemble" legende="À l'ouest, les deux EBF en forme réelle, avec leur sous-réseau vert et magenta. Au sud, le Vacuum Freezer. À l'est, les trois machines simples et le tank. En orange, le câble EU. Aucun tuyau : tous les fluides passent par AE2. Le contrôleur dessiné est celui de ton réseau principal." />
+
+La ligne occupe **11 canaux** du réseau principal, sur deux branches de câble normal : 7 à l'ouest, 4 à l'est.<Ref id="C01" />
+
+Pourquoi un sous-réseau par EBF ? Ses hatches vont tous dans la couche du bas.<Ref id="C2038" /> Aucun bloc posé dehors ne touche deux blocs de cette base à la fois. Une seule Dual Interface ne peut donc pas servir l'Input Bus et l'Input Hatch. Le sous-réseau règle ça pour un canal : c'est le montage de [Sous-réseaux](/ae2/sous-reseaux/).<Ref id="G905 Q905" />
+
+<Schema id="titane-ebf" legende="Forme tirée du code : base de 3 × 3 avec le contrôleur au milieu de la face avant, deux anneaux de 8 coils, toit avec le Muffler Hatch au centre. En vert, le sous-réseau : un Fluid Storage Bus sur l'Input Hatch, un Storage Bus sur l'Input Bus, une Dual Interface en plaque. La pièce blanche est la Quartz Fiber." />
+
+## Montage
+
+### Phase 1 : les deux fours
+
+1. **Pose la base** : contrôleur au milieu de la face avant, puis les 8 autres blocs.<Ref id="C2037" /> Mets l'Input Hatch et l'Input Bus côte à côte sur un même flanc. Mets l'Output Bus (ME) sur la face avant et l'Energy Hatch à l'arrière.
+2. **Monte deux anneaux de 8 Kanthal Coil Blocks.** Le centre reste vide.<Ref id="C2036" />
+3. **Ferme le toit** avec 8 casings et le Muffler Hatch au centre. Le toit n'accepte aucun autre hatch, sauf un Output Hatch.<Ref id="C2039 C2040" />
+4. **Règle le circuit 12** dans la case de circuit de l'Input Bus.<Ref id="C2049 C2070" /> Il n'est pas consommé.<Ref id="C635" />
+5. **Branche le câble EU** sur l'Energy Hatch et répare le Maintenance Hatch.
+
+**Tu dois voir** : le contrôleur annonce une structure complète, et une chaleur de 2 801 K dans son infobulle.
+
+### Phase 2 : un sous-réseau par four
+
+1. **Tire trois cases de câble** d'une couleur à part, le long du flanc des entrées.
+2. **Pose un ME Fluid Storage Bus** contre l'Input Hatch et un **ME Storage Bus** contre l'Input Bus. Ils sont le seul stockage de ce petit réseau.<Ref id="G902" />
+3. **Pose une ME Dual Interface en plaque** sur la troisième case, tournée vers l'extérieur.
+4. **Pose en face une ME Dual Interface en bloc**, reliée au réseau principal. Ce qu'elle pousse entre directement dans le sous-réseau, donc dans le four.<Ref id="C904 C714" />
+5. **Alimente** le sous-réseau par une Quartz Fiber posée contre un câble du réseau principal.<Ref id="Q24" />
+
+**Tu dois voir** : 3 canaux sur le câble du sous-réseau. Glisse du Magnesium Dust dans la Dual Interface en plaque : il arrive dans l'Input Bus.
+
+### Phase 3 : freezer et machines simples
+
+1. **Vacuum Freezer** : une ME Interface en bloc contre son Input Bus, un Output Bus (ME) sur un autre casing.
+2. **Chaque machine simple** reçoit une ME Dual Interface en bloc contre sa face de sortie. La machine accepte les entrées par cette face.<Ref id="C617" />
+3. **Active l'éjection automatique** des objets et des fluides dans les trois machines.<Ref id="C615 C616" /> Les produits entrent dans la Dual Interface, donc dans le réseau.<Ref id="G606 C714" />
+   La cuve d'une machine HV contient 64 000 L, bien plus que les 4 000 L d'un lot.<Ref id="C2075" />
+4. **Pose le Super Tank** et un ME Fluid Storage Bus contre lui.<Ref id="Q703" />
+
+**Tu dois voir** : 11 canaux allumés. Un seau de Chlorine versé au terminal se retrouve dans le Super Tank.
+
+### Phase 4 : patterns et stocks
+
+Encode cinq Processing Patterns.<Ref id="Q600 Q709" /> Les fluides imposent la Dual Interface.<Ref id="Q609" />
+
+| Pattern | Entrées | Sorties, dans cet ordre | Où le ranger |
+|---|---|---|---|
+| TiCl4 | 3 Rutile Dust, 2 Carbon Dust, 4 000 L de Chlorine | 1 000 L de TiCl4 | Dual Interface du Chemical Reactor TiCl4 |
+| Hot Titanium | 2 Magnesium Dust, 1 000 L de TiCl4 | 1 Hot Titanium Ingot, 6 Magnesiumchloride Dust | Dual Interface de chaque EBF : deux copies |
+| Titanium | 1 Hot Titanium Ingot | 1 Titanium Ingot | ME Interface du Vacuum Freezer |
+| Magnésium | 6 Magnesiumchloride Dust, 4 Sodium Dust | 2 Magnesium Dust, 8 Salt | Dual Interface du Chemical Reactor de recyclage |
+| Chlore | 2 Salt | 1 000 L de Chlorine, 1 Sodium Dust | Dual Interface de l'Electrolyzer |
+
+Toutes les sorties d'un pattern sont commandables, pas seulement la première.<Ref id="C2068" /> Le circuit 12 ne figure dans aucun pattern.
+
+Règle ensuite le ME Level Maintainer. Il gère les objets et les fluides.<Ref id="C727 Q23" />
+
+| Ligne | Seuil | Lot | Pourquoi |
+|---|---|---|---|
+| Titanium Ingot | 256 <Conseil /> | 16 | ton stock de sécurité |
+| Magnesium Dust | 32 | 16 | 2 par lingot × 16 |
+| Chlorine | 64 000 L | 16 000 L | 4 000 L par lingot × 16 |
+
+*Calcul : une commande de 16 lingots réserve d'un coup 32 Magnesium Dust et 64 000 L de Chlorine.*
+
+**Amorce la boucle** : dépose 32 Magnesium Dust et 128 Salt. Le Level Maintainer en tire 64 000 L de Chlorine et 64 Sodium Dust. Garde ce sodium : recycler les 16 lingots en demande 64.
+
+| Réglage | Valeur | Source |
+|---|---|---|
+| Blocking Mode des Interfaces | coupé : chaque machine n'a qu'une recette | <Conseil /> |
+| ME Fluid Storage Bus du tank | partition sur Chlorine, priorité au-dessus du stockage général | <Ref id="C37" /> <Conseil /> |
+| Crafting CPU | 3, dont un avec Co-Processing Units | <Ref id="C1003 Q504" /> |
+
+Les trois lignes du Level Maintainer peuvent commander en même temps, et un CPU ne traite qu'une commande.<Ref id="G501" /> Sans Co-Processing Unit, AE2 remplit une seule des deux Interfaces d'EBF.<Ref id="Q504" />
+
+**Tu dois voir** : la ligne Titanium Ingot passe en « Crafting », puis les deux fours démarrent. À la fin du lot, le magnésium et le chlore remontent seuls à leur seuil.
+
+## Agrandir ensuite
+
+- **Récupérer le carbone** : remplace le Chemical Reactor TiCl4 par un Large Chemical Reactor, monté sur son propre sous-réseau comme un EBF.<Ref id="Q2001" /> Ajoute un Electrolyzer avec le circuit 1 et un pattern « 1 000 L de CO vers 1 Carbon Dust et 1 000 L d'Oxygen ». Il occupe 30 s par lingot en MV, 15 s dans une machine HV.
+- **Doubler le débit** : deux EBF de plus, et une seconde machine pour chaque étape chargée à 100 %.
+- **Passer aux Crafting Input Buffers** : ils remplacent les sous-réseaux, mais en UEV seulement.<Ref id="Q26 C804 C810" />
+- **Version sans CPU** : le wiki décrit aussi une boucle passive, sans commande.<Ref id="W2003" /> Elle n'est pas testée ici.
+
+## Recommandé
+
+<Recommande>
+- **Une machine par recette.** Pas de circuit à changer, pas de mélange, pas besoin de Blocking Mode. <Conseil />
+- **Des Output Bus (ME) sur les multiblocs.** Le câble s'y branche directement, pour un canal.<Ref id="Q800 C828" />
+- **Le retour par la Dual Interface** sur les machines simples : un seul canal pour l'aller et le retour.<Ref id="G603" />
+- **Une réserve égale à un lot complet** de chlore, de magnésium et de sodium. En dessous, la commande échoue avant de commencer.
+- **Du Kanthal dès le départ.** Le Cupronickel suffit à l'Ilmenite, à 1 700 K, pas au titane.<Ref id="C2046 C2073" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Chercher une électrolyse du Magnesiumchloride.** Elle n'existe pas dans le code lu.<Ref id="C2067" />
+- **Un seul sous-réseau pour les deux fours.** Le premier Storage Bus prend tout : le second four attend. <Conseil />
+- **Un Level Maintainer sur le Sodium.** Il revient déjà avec le chlore, par le même pattern.
+- **Une sortie à chance dans un pattern.** AE2 attend un produit qui ne vient pas toujours.<Ref id="Q603" /> Garde les voies Bauxite hors de la ligne.
+- **Une ME Interface ordinaire pour un pattern à fluide.** Le fluide arrive en Fluid Packet.<Ref id="C709" />
+</AEviter>
+
+## Pièges et pannes
+
+- **Le four refuse la recette.** Chaleur trop basse : vérifie les 16 coils et le tier de l'Energy Hatch.<Ref id="C2044" /> Ou le circuit 12 manque dans l'Input Bus.
+- **La commande de titane échoue au calcul.** Il manque du chlore ou du magnésium pour le lot entier. Baisse le lot, ou amorce davantage.
+- **La ligne Magnesium Dust reste en « Can't Craft ».** Normal tant qu'aucun Magnesiumchloride n'est revenu.<Ref id="C1011" />
+- **Rien n'entre dans le four.** Les deux Dual Interfaces sont peut-être sur le même réseau : une Interface ne pousse pas dans la sienne.<Ref id="C903" />
+- **L'Output Bus (ME) reste noir.** Par défaut, seule sa face avant se relie au câble.<Ref id="C823" />
+- **Le sel de ta cuisine disparaît.** Le pattern Chlore prend tout Salt du réseau tant que le seuil n'est pas atteint. C'est voulu.
+
+:::caution[Texte de quête à nuancer]
+La quête parle d'un « HV EBF » sans donner la température.<Ref id="Q2002" /> Le fichier du pack demande 2 140 K : un four HV en Cupronickel ne suffit pas.<Ref id="C2071 C2046" />
+:::
+
+## Sources
+
+<Sources />
