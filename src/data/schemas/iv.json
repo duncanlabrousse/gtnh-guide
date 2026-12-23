@@ -1,0 +1,41 @@
+{
+  "iv-assembly-line": {
+    "alt": "Assembly Line de cinq tranches sur quatre étages : les Input Bus au centre du rez-de-chaussée, le contrôleur au troisième étage de la première tranche, les Energy Hatches au sommet et l'Output Bus sur un côté de la dernière tranche.",
+    "symboles": {
+      "s": "casing",
+      "b": "bus-entree:b",
+      "h": "hatch-entree-fluide:b",
+      "m": "maintenance:b",
+      "o": "bus-sortie:b",
+      "v": "casing",
+      "a": "casing",
+      "K": "controleur-multibloc:s",
+      "g": "casing",
+      "l": "casing",
+      "d": "machine:n",
+      "n": "hatch-energie:h"
+    },
+    "noms": {
+      "s": "Solid Steel Machine Casing",
+      "v": "Verre au choix",
+      "a": "Assembly Line Casing",
+      "K": "Contrôleur de l'Assembly Line",
+      "g": "Grate Machine Casing",
+      "l": "Assembler Machine Casing",
+      "d": "Data Access Hatch"
+    },
+    "vues": [
+      {
+        "titre": "5 tranches : la première à l'ouest, la dernière à l'est",
+        "etages": [
+          ["shhss", "bbbbb", "mssso"],
+          ["vvvvv", "aaaaa", "vvvvv"],
+          ["gdggg", "lllll", "Kgggg"],
+          [".....", "nnsss", "....."]
+        ],
+        "ajouts": [],
+        "etiquettes": []
+      }
+    ]
+  }
+}

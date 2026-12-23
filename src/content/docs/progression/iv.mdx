@@ -1,0 +1,297 @@
+---
+title: "IV : Assembly Line et platine"
+description: Que faire en IV en 2.9.3, dans quel ordre, de la première IV Machine Hull à une Assembly Line de dix tranches prête pour le LuV.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : l'IV te mène à l'Assembly Line. En LuV, les pièces de machine (moteurs, pompes, bras) passent toutes par elle.<Ref id="Q4202" />
+- **Tier conseillé** : tu entres avec du Tungstensteel, des coils TPV et de quoi monter un Alloy Blast Smelter.<Ref id="Q4200" /> Si ce n'est pas fait, reste sur la page [EV](/progression/ev/).
+- **Prérequis** : une cleanroom, la ligne de [tungstène](/lignes/tungstene/), un début de [platine](/lignes/platine/) et un réseau AE2 avec autocraft.
+- **À retenir** : trois chantiers longs, la platline, les circuits Quantum et le Samarium. Commence par la platline : les circuits Quantum attendent son Iridium. L'Assembly Line attend les circuits, ses pièces LuV attendent le Samarium.
+
+**Objectif de sortie** : une Assembly Line qui fabrique toutes les pièces LuV, et du Rhodium-Plated Palladium en stock. Les machines LuV se font avec cet alliage.<Ref id="Q4201 C4290" />
+
+## L'ordre conseillé
+
+1. **Coils TPV et stock de Tungstensteel.** Une IV Machine Casing prend 8 plaques de Tungstensteel.<Ref id="C4289" />
+2. **Premières machines IV**, dont l'Assembler et le Mixer. Voir la section suivante.
+3. **Alloy Blast Smelter**, puis les multiblocs GT++ qu'il débloque.
+4. **Coils HSS-G**. Elles atteignent la chaleur du HSS-S, du supraconducteur IV et du Naquadah.
+5. **Radon, puis Quantum Star.** Il en faut une pour l'Emitter IV et une pour le Sensor IV.<Ref id="Q4206" />
+6. **Platline complète** : Palladium, Rhodium, Ruthenium, Iridium et Osmium. Elle tourne avec des hatches EV, sans circuit Quantum.
+7. **Emitter IV, puis Circuit Assembler IV**, puis les circuits Quantum jusqu'au Quantum Mainframe. L'Emitter prend 4 tiges d'Iridium, le Sensor une.<Ref id="C4342 C4343" />
+8. **Energy Hatch IV**, une fois l'Iridium disponible.
+9. **HSS-S, Samarium et Indalloy 140**, pour les pièces LuV.
+10. **Assembly Line de 5 tranches**, puis de 10.
+11. **Pièces LuV, puis LuV Machine Hull.**
+
+Les étapes 5 et 6 ne dépendent pas l'une de l'autre : mène-les ensemble. L'étape 7 attend les deux. La [fusée de tier 3](#espace) avance à côté.
+
+| Pour obtenir | Il te faut d'abord | Source |
+|---|---|---|
+| HSS-G Coil Block | Assembler IV, HSS-G, TPV fondu | <Ref id="C4282 C4283" /> |
+| HSS-S | Coils HSS-G, Mixer IV, Iridium et Osmium | <Ref id="C4272 C4267 C4340 C4341" /> |
+| Supraconducteur IV | Coils HSS-G, Indium et Vanadium | <Ref id="C4273 C4267 C4346" /> |
+| Circuit Assembler IV | Emitter IV, donc du Radon et de l'Iridium, et 2 circuits LuV | <Ref id="C4334 C4335 C4215 C4342 Q4206" /> |
+| Energy Hatch IV | Iridium, supraconducteur IV, puces HPIC | <Ref id="C4284 C4285 C4286 C4287" /> |
+| Assembly Line | Circuits ZPM et LuV, Robot Arms IV | <Ref id="C4218 C4219 C4222" /> |
+| Moteur LuV | Samarium aimanté, HSS-S, Ruridit, Indalloy 140 | <Ref id="C4234 C4235 C4236 C4238 C4240" /> |
+
+### La chaleur, étape par étape
+
+Compare la chaleur des coils à celle de la recette. L'Energy Hatch ajoute 100 K par tier au-dessus de MV.<Ref id="C2041 C2042 C2043" />
+
+| Coils | Chaleur | Ce qu'elles ouvrent | Source |
+|---|---|---|---|
+| TPV | 4 501 K | Tungstensteel (4 000 K), HSS-G (4 200 K), Iridium, Rhodium-Plated Palladium et Ruridit (4 500 K) | <Ref id="C4266 C4270 C4271 C4274 C4276 C4277" /> |
+| HSS-G | 5 401 K | HSS-S et Naquadah (5 000 K), base du supraconducteur IV (5 200 K) | <Ref id="C4267 C4272 C4275 C4273" /> |
+| HSS-S | 6 301 K | La base du supraconducteur LuV (6 000 K). Rien d'indispensable en IV : ce tier de coils peut se sauter | <Ref id="C4268 C4345 Q4239" /> |
+
+Les coils TPV ne suffisent pas pour le HSS-S, même avec un Energy Hatch IV. *Calcul : 4 501 + 100 × 3 = 4 801 K, pour 5 000 K demandés.*
+
+Un Electric Blast Furnace (EBF) prend 16 coils.<Ref id="C2048" /> Équipe-en un seul en HSS-G pour commencer.<Conseil />
+
+## Premiers achats en arrivant
+
+| Priorité | Machine | Pourquoi |
+|---|---|---|
+| 1 | Assembler IV | HSS-G Coil Block et Energy Hatch IV. Il conditionne aussi les composants fluides de 256k et plus.<Ref id="C4283 Q704 Q706" /> |
+| 2 | Alloy Smelter IV | Il entre dans l'Alloy Blast Smelter.<Ref id="C4291" /> |
+| 3 | Mixer IV | Il entre dans l'Industrial Mixer.<Ref id="C4301" /> |
+| 4 | Electrolyzer et Wiremill IV | Ils deviennent deux multiblocs rentables.<Ref id="C4298 C4296" /> |
+| 5 | Polarizer IV | Il aimante le Samarium.<Ref id="C4248" /> |
+| 6 | Circuit Assembler IV | Circuits EV en une seule étape, et circuits Quantum.<Ref id="Q4204 C4254" /> |
+
+Pour les réactions chimiques IV, un Large Chemical Reactor suffit : deux Energy Hatches EV, ou un seul IV.<Ref id="Q4203" />
+
+Ne construis pas toute la gamme IV en blocs simples. Garde les autres pour les multiblocs qui en consomment un.<Conseil />
+
+Un matériau de tier IV ou plus ne se travaille plus à la main : tige longue, vis ou rotor demandent une machine.<Ref id="C4315" />
+
+## Les multiblocs qui changent la vie
+
+L'Alloy Blast Smelter (ABS) fond directement les ingrédients d'un alliage en liquide.<Ref id="Q4240" /> Il lui faut un Alloy Smelter IV, 2 circuits IV et 2 plaques de Zirconium Carbide.<Ref id="C4291 C4292 C4293" /> Sa structure demande 16 Heat Containment Coils, en Staballoy.<Ref id="C4294 C4295" /> La plupart des multiblocs qu'il débloque comptent aussi comme une cleanroom.<Ref id="Q4207" />
+
+| Multibloc | Prérequis marquants | Gain | Source |
+|---|---|---|---|
+| Industrial Electrolyzer | Electrolyzer IV, Stellite | 4 en parallèle par tier, 2,8 fois plus rapide | <Ref id="C4298 C4299 C4300" /> |
+| Industrial Wire Factory | Wiremill IV, 2 circuits IV | 4 en parallèle par tier | <Ref id="C4296 C4297" /> |
+| Industrial Mixer | Mixer IV, Maraging | 8 en parallèle par tier | <Ref id="C4301 C4302" /> |
+| Hyper-Intensity Laser Engraver | Laser Engraver IV, 3 Emitters IV, 1 circuit LuV, Nitinol 60 | 3,5 fois plus rapide, parallèles fixés par la Laser Source Hatch | <Ref id="C4303 C4304 C4344 C4305 Q4231" /> |
+| Mass Solidifier | Solidifier IV, circuits LuV | Plusieurs moules dans une seule machine | <Ref id="C4306 Q4232" /> |
+| Volcanus | 1 circuit LuV, 1 Computer Cube | EBF à 8 en parallèle, 2,2 fois plus rapide | <Ref id="C4307 C4308 C4310 C4311" /> |
+| Cryogenic Freezer | 1 Computer Cube | Vacuum Freezer à 16 en parallèle, 3 fois plus rapide | <Ref id="C4314 C4312 C4313" /> |
+
+Le Computer Cube contient 2 circuits ZPM.<Ref id="C4309" /> Le Volcanus et le Cryogenic Freezer viennent donc après le Quantum Mainframe. Ils consomment aussi un fluide en continu : Pyrotheum pour l'un, Cryotheum pour l'autre.<Ref id="Q4227 Q4226" />
+
+Ordre conseillé : ABS, Electrolyzer, Mixer, Wire Factory, Laser Engraver, puis Volcanus et Freezer.<Conseil /> Le Laser Engraver attend la platline : ses 3 Emitters IV prennent 12 tiges d'Iridium et 3 Quantum Stars.<Ref id="C4344 C4342" />
+
+**Ce que la 2.9 a changé** : plusieurs de ces multiblocs ont une nouvelle structure, dont le Cryogenic Freezer. Les vieux plans ne sont plus valables, suis l'hologramme en jeu. Les derniers crafts à la main IV et plus ont été retirés.<Ref id="W4200" />
+
+## Les circuits
+
+Deux familles se croisent en IV. Le détail est sur [Circuits et cleanroom](/lignes/circuits-et-cleanroom/).
+
+| Circuit | Tier | Fabriqué avec | EU/t | Source |
+|---|---|---|---|---|
+| Nano Supercomputer | IV | 2 Nano Assemblies | 600 | <Ref id="C4325 C4326 C4327" /> |
+| Nano Mainframe | LuV | 2 Nano Supercomputers | EV | <Ref id="C4328 C4329 C4330" /> |
+| Quantum Processor | EV | 1 QBit Processing Unit | 2 400 | <Ref id="C4249 C4254 C4261" /> |
+| Quantum Assembly | IV | 2 Quantum Processors | 2 400 | <Ref id="C4250 C4255 C4336" /> |
+| Quantum Supercomputer | LuV | 2 Quantum Assemblies | 2 400 | <Ref id="C4251 C4257 C4337" /> |
+| Quantum Mainframe | ZPM | 2 Quantum Supercomputers | IV | <Ref id="C4252 C4259 C4260" /> |
+
+Tous demandent une cleanroom.<Ref id="C4253 C4256 C4258 C4330" />
+
+- **Tes premiers circuits LuV sont des Nano Mainframes.** Ils se font en EV, sans attendre le Quantum.<Ref id="C4329 C4330" /> Le Circuit Assembler IV en consomme deux.<Ref id="C4334 C4335 C4215" />
+- **Le Quantum Processor dépasse l'EV** avec ses 2 400 EU/t : il lui faut le Circuit Assembler IV.<Ref id="C4254" />
+- **Le Radon est le goulot.** Compte 50 L par QBit Wafer, qui donne 4 puces QBit.<Ref id="C4263 C4262" /> Une Quantum Star en prend 1 250 L.<Ref id="C4265" />
+
+Un Quantum Mainframe représente 8 Quantum Processors. *Calcul : 2 × 2 × 2.*
+
+## La platline
+
+Une ligne de platine doit tourner en permanence.<Ref id="Q4209" /> Le montage est décrit sur [Platine](/lignes/platine/). Voici ce que l'IV en attend :
+
+| Métal | Usage en IV et LuV | Source |
+|---|---|---|
+| Palladium | 3 parts du Rhodium-Plated Palladium, nécessaire à toutes les machines LuV | <Ref id="C4278 Q4210" /> |
+| Rhodium | 1 part du même alliage | <Ref id="C4279" /> |
+| Ruthenium | 2 parts du Ruridit | <Ref id="C4280" /> |
+| Iridium | 1 part du Ruridit, 2 parts sur 9 du HSS-S, 4 tiges par Emitter IV et 16 fils fins par Insane Voltage Coil | <Ref id="C4281 C4340 C4342 C4287" /> |
+| Osmium | 1 part sur 9 du HSS-S | <Ref id="C4341" /> |
+
+Un Energy Hatch IV prend 2 Insane Voltage Coils, soit 32 fils fins d'Iridium.<Ref id="C4286 C4287" /> *Calcul : 2 × 16.* Il demande aussi 2 puces HPIC, dont le wafer utilise du Vanadium-Gallium fondu et se découpe à la Cutting Machine IV.<Ref id="C4284 C4288 Q4241" />
+
+Un moteur LuV consomme 128 fils fins de Ruridit.<Ref id="C4236 C4240" /> *Calcul : 2 × 64.* Prévois large.
+
+## L'Assembly Line
+
+### La forme
+
+La machine se compose de 5 à 16 tranches, chacune large de 3 blocs et haute de 4.<Ref id="C4200 C4201" />
+
+<Schema id="iv-assembly-line" legende="Assembly Line de 5 tranches. Les hatches et les bus peuvent changer de place dans les limites du tableau." />
+
+| Étage | Centre | Côtés | Source |
+|---|---|---|---|
+| 4 | Solid Steel Machine Casing ou Energy Hatch | rien | <Ref id="C4201 C4332" /> |
+| 3 | Assembler Machine Casing | Grate Machine Casing. Le contrôleur en remplace un sur la première tranche. | <Ref id="C4202 C4203" /> |
+| 2 | Assembly Line Casing | verre au choix | <Ref id="C4204 C4214" /> |
+| 1 | Input Bus tourné vers le bas | Solid Steel, Input Hatches, Maintenance Hatch. L'Output Bus va sur un côté de la dernière tranche. | <Ref id="C4213 C4331" /> |
+
+La ligne peut partir à gauche ou à droite du contrôleur.<Ref id="C4333" />
+
+### Combien de tranches
+
+Il faut au moins un Input Bus par objet de la recette.<Ref id="C4205" /> Le nombre de tranches fixe donc ce que tu peux fabriquer.
+
+| Pièce LuV | Objets différents, donc tranches | Source |
+|---|---|---|
+| Electric Motor | 5 | <Ref id="C4234 C4235 C4236 C4237" /> |
+| Conveyor Module | 6 | <Ref id="C4245" /> |
+| Electric Pump | 7 | <Ref id="C4246" /> |
+| Electric Piston | 8 | <Ref id="C4244" /> |
+| Robot Arm, Emitter, Sensor | 9 | <Ref id="C4243 C4247" /> |
+| Field Generator | 10 | <Ref id="C4242" /> |
+
+Dix tranches couvrent donc toutes les pièces LuV. La quête en conseille 11, pour 80 % des recettes.<Ref id="Q4208" />
+
+### Le coût
+
+| Pièce | 5 tranches | 10 tranches | Source |
+|---|---|---|---|
+| Assembler Machine Casing, contrôleur compris | 9 | 14 | <Ref id="C4203 C4216" /> |
+| Circuits ZPM | 54 | 84 | <Ref id="C4218 C4220" /> |
+| Circuits LuV | 9 | 14 | <Ref id="C4219" /> |
+| Assembly Line Casing | 5 | 10 | <Ref id="C4204 C4223" /> |
+| Robot Arm IV, contrôleur compris | 12 | 22 | <Ref id="C4222 C4217 C4215" /> |
+| Quantum Processors pour les circuits ZPM | 432 | 672 | <Ref id="C4255 C4257 C4259" /> |
+
+*Calculs : le contrôleur contient 4 Assembler Machine Casing et 2 Robot Arm IV. Avec n tranches : n + 4 casings, 6 × (n + 4) circuits ZPM, 2n + 2 bras, 8 processeurs par circuit ZPM.*
+
+Commence à 5 tranches pour sortir les moteurs, puis allonge. Les cinq tranches suivantes coûtent 30 circuits ZPM.<Conseil /> *Calcul : 5 × 6.*
+
+### L'alimenter sans Energy Hatch IV
+
+Les pièces LuV sont des recettes IV.<Ref id="C4239" /> La machine accepte une recette d'un tier au-dessus de ses hatches, si la puissance totale suffit.<Ref id="C4208 C4209" /> Un Energy Hatch ordinaire prend 2 A.<Ref id="C4210" />
+
+**Deux Energy Hatches EV suffisent** donc, un seul non. *Calcul : 2 hatches × 2 A × 2 048 = 8 192 EU/t, pour 7 680 demandés.* Passe à deux hatches IV dès que tu en as.
+
+### Scanner une recette
+
+1. Pose un Data Stick dans l'emplacement spécial du Scanner.<Ref id="C4233" />
+2. Mets l'objet à étudier en entrée : pour le moteur LuV, un Electric Motor IV.<Ref id="C4228" /> Il est consommé.<Ref id="C4232" />
+3. Attends une minute. Un Scanner EV suffit pour les pièces LuV.<Ref id="C4227 C4229 C4231" /> L'Energy Hatch LuV demande un Scanner IV.<Ref id="C4230" />
+4. Place le Data Stick dans le contrôleur, ou dans un Data Access Hatch.<Ref id="C4207" />
+
+Le Data Access Hatch de base contient 4 Data Sticks et coûte 4 circuits IV.<Ref id="C4224 C4225" /> La machine n'en accepte qu'un.<Ref id="C4206" /> Il remplace un Grate Machine Casing, mais pas sur la première tranche.<Ref id="C4201 C4202" />
+
+### Remplir les bus
+
+L'ordre compte : le bus numéro 1 reçoit l'ingrédient numéro 1, et ainsi de suite.<Ref id="C4211" /> Seule la première pile de chaque bus est lue.<Ref id="C4212" /> Pour l'automatiser avec AE2, suis [Autocraft avec GregTech](/ae2/autocraft-gregtech/). Le Crafting Input Bus (ME), lui, est LuV.<Ref id="C804 C807" />
+
+## Samarium, Naquadah et PBI
+
+- **Samarium** : il en faut une tige aimantée par moteur LuV.<Ref id="C4234" /> La veine de Monazite se trouve notamment sur la Lune, Deimos et Callisto.<Ref id="C4317" /> En IV, la quête passe par le Samarium Chloride et du sel, puis une électrolyse.<Ref id="Q4220" /> Le Digester qui ouvre la ligne prend 4 circuits LuV et un Muffler Hatch.<Ref id="C4316 Q4221" />
+- **Naquadah** : en IV, fonds directement la Naquadah Oxide Mixture en nuggets à l'EBF. Tu perds du rendement et les sous-produits, mais la ligne complète attendra.<Ref id="Q4222" />
+- **PBI** (polybenzimidazole, un plastique) : il sert aux ZPM Machine Hulls.<Ref id="Q4229" /> Commence en fin d'IV, voir [Plastiques](/lignes/plastiques/).
+
+## L'énergie en bref
+
+| Option | Quand la choisir | Source |
+|---|---|---|
+| Extreme Combustion Engine | Tu as déjà de la High Octane Gasoline. Près de 4 A IV, avec de l'oxygène liquide en continu. | <Ref id="Q4224" /> |
+| Réacteur sous vide (vacuum nuke) | Puissant, mais risqué sur un serveur sans sauvegardes | <Ref id="Q4223" /> |
+| Lapotronic Supercapacitor | Réserve centrale : de 5,4 à 81 milliards d'EU avec les condensateurs IV | <Ref id="Q4225" /> |
+| Fusion | Pas maintenant : elle vient après l'Assembly Line | <Ref id="Q4235" /> |
+
+Pour décider, lis [Choisir son énergie](/energie/choisir/), puis [Gaz et turbines](/energie/gaz-et-turbines/) ou [Nucléaire et fusion](/energie/nucleaire-et-fusion/).
+
+## Ce qui s'ouvre dans AE2
+
+- **Composants 256k et 1024k** : ils arrivent en IV.<Ref id="Q105 C4322" /> Les versions fluides de 256k et plus aussi.<Ref id="Q704 Q706" />
+- **Co-Processing Unit x4** : 2 circuits IV. La **x16** : 2 circuits LuV, à l'Assembler IV.<Ref id="C4323 C4319 C4320" />
+- **Dense Energy Cell** : 2 circuits LuV, donc deux Nano Mainframes.<Ref id="C4321 C4329" />
+
+Voir [Stockage](/ae2/stockage/) et [Fluides](/ae2/fluides/) pour choisir les cellules.
+
+## Espace
+
+1. **Donjon de Mars.** Finis-y les quêtes de l'onglet EV avant de rentrer.<Ref id="Q4238" />
+2. **Fusée de tier 3** : 38 plaques Heavy Duty de tier 3, et de la Dense Hydrazine.<Ref id="Q4218 Q4216" /> Ce carburant demande un Chemical Plant en titane.<Ref id="Q4217" />
+3. **Asteroids**, pour la veine de Naquadah.<Ref id="Q4236 C4318" /> La même veine existe dans les astéroïdes de The End, sans fusée.<Ref id="C4318 C4040 C4041" /> Passe-y d'abord si tu n'as pas la fusée. <Conseil />
+4. **Callisto et Europa**, pour le Callisto Ice et le Ledox de la fusée de tier 4.<Ref id="Q4212 Q4213" />
+5. **Ceres** : son donjon donne les plans de tier 4.<Ref id="Q4214 Q4215" />
+
+La fusée de tier 4 mène à Io, Venus et Mercury.<Ref id="Q4219" /> Aucune n'est nécessaire pour la LuV Machine Casing.<Conseil />
+
+## Stocks à tenir
+
+Seuils de départ pour tes Level Maintainers, à ajuster.<Conseil /> La méthode est sur [Stocks minimum](/ae2/stocks-minimum/).
+
+| Objet | Seuil |
+|---|---|
+| Tungstensteel Ingot | 1 024 |
+| HSS-G et HSS-S Ingot | 256 chacun |
+| Palladium et Rhodium | 512 et 192 |
+| Ruridit Ingot | 256 |
+| Circuits IV, LuV | 64 et 16 |
+| Radon | 64 000 L |
+| Indalloy 140 fondu | 16 000 L |
+
+<Recommande>
+
+- **Lance la platline avant tout le reste.** Elle bloque le Circuit Assembler IV, l'Energy Hatch IV, le HSS-S et les machines LuV.
+- **Automatise le Radon dès l'arrivée**, avant d'en avoir besoin.
+- **Fais des Nano Mainframes** pour tes circuits LuV, et garde les circuits Quantum pour les ZPM.
+- **Scanne toutes les pièces LuV d'un coup**, dès que tu as un exemplaire IV de chacune.
+- **Prévois la place de 16 tranches** devant l'Assembly Line, même si tu commences à 5.
+
+</Recommande>
+
+<AEviter>
+
+- **Attendre l'Energy Hatch IV pour lancer l'Assembly Line.** Deux hatches EV suffisent.
+- **Viser le Volcanus en premier.** Il demande des circuits ZPM, que l'Assembly Line réclame aussi.
+- **Monter la ligne complète de Naquadah en IV.** La fonte directe suffit pour commencer.
+- **Équiper tous tes EBF en HSS-S.** Ce tier de coils est facultatif.
+- **Suivre une vidéo antérieure à la 2.9** pour la forme d'un multibloc GT++.
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Que faire |
+|---|---|---|
+| L'Assembly Line reste à l'arrêt, objets présents | Un ingrédient n'est pas dans le bon bus, ou une autre pile passe devant | Vide les bus et remets les objets dans l'ordre de NEI<Ref id="C4211 C4212" /> |
+| Elle refuse une recette longue | Moins d'Input Bus que d'objets | Ajoute des tranches<Ref id="C4205" /> |
+| Elle refuse une recette IV | Un seul Energy Hatch EV | Pose le second<Ref id="C4209 C4210" /> |
+| La structure ne se forme plus | Deux Data Access Hatches | Gardes-en un<Ref id="C4206" /> |
+| Le Scanner ne démarre pas | Tier trop bas pour ce scan | Prends un Scanner IV<Ref id="C4231" /> |
+| Le HSS-S ne part pas à l'EBF | Coils TPV | Passe aux coils HSS-G<Ref id="C4266 C4272" /> |
+| D'anciens Data Sticks semblent périmés | Recette modifiée par une mise à jour | Remets-les dans la machine, ils se mettent à jour seuls<Ref id="Q4230" /> |
+
+## Prêt pour le LuV ?
+
+- [ ] Assembly Line de 10 tranches, avec un Data Access Hatch
+- [ ] Data Sticks des huit pièces LuV
+- [ ] Platline qui tourne sans toi, avec Palladium, Rhodium, Ruthenium, Iridium et Osmium en stock
+- [ ] Rhodium-Plated Palladium pour plusieurs casings, à 8 plaques l'une<Ref id="C4290" />
+- [ ] Circuits LuV et ZPM demandés depuis un terminal
+- [ ] Samarium aimanté, HSS-S, Ruridit et Indalloy 140 disponibles
+- [ ] Au moins un Energy Hatch IV, et une production d'énergie qui suit
+
+Tout est coché ? Passe à la page [LuV](/progression/luv/).
+
+## Sources
+
+<Sources />

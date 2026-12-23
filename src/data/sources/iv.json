@@ -1,0 +1,1233 @@
+{
+  "C4200": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": ".addChannel(GTStructureChannels.STRUCTURE_LENGTH.get(), 5, 16)",
+    "fait": "Assembly Line : de 5 à 16 tranches",
+    "ligne": 93
+  },
+  "C4201": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "transpose(new String[][] { { \" \", \"e\", \" \" }, { \"d\", \"l\", \"d\" }, { \"g\", \"m\", \"g\" }, { \"b\", \"I\", \"b\" }, }))",
+    "fait": "Assembly Line : forme d’une tranche, 3 de large et 4 de haut",
+    "ligne": 89
+  },
+  "C4202": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "transpose(new String[][] { { \" \", \"e\", \" \" }, { \"~\", \"l\", \"G\" }, { \"g\", \"m\", \"g\" }, { \"b\", \"i\", \"b\" }, }))",
+    "fait": "Première tranche : le contrôleur est au 3e étage, sur un long côté",
+    "ligne": 86
+  },
+  "C4203": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "'l', ofBlock(GregTechAPI.sBlockCasings2, 9)) // assembler machine casing",
+    "fait": "Centre du 3e étage : Assembler Machine Casing",
+    "ligne": 95
+  },
+  "C4204": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "'m', ofBlock(GregTechAPI.sBlockCasings2, 5)) // assembling line casing",
+    "fait": "Centre du 2e étage : Assembly Line Casing",
+    "ligne": 96
+  },
+  "C4205": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "mInputBusses.size() < tRecipe.mInputs.length",
+    "fait": "Il faut un Input Bus par objet de la recette, et un Input Hatch par fluide",
+    "ligne": 249
+  },
+  "C4206": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (mDataAccessHatches.size() > 1) {",
+    "fait": "Un seul Data Access Hatch accepté",
+    "ligne": 444
+  },
+  "C4207": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (AssemblyLineUtils.isItemDataStick(mInventory[1])) {",
+    "fait": "Un Data Stick peut aller directement dans le contrôleur",
+    "ligne": 220
+  },
+  "C4208": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (tRecipe.mEUt > averageVoltage * 4) {",
+    "fait": "La recette peut dépasser d’un tier celui des Energy Hatches",
+    "ligne": 327
+  },
+  "C4209": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (tRecipe.mEUt > maxAmp * averageVoltage) {",
+    "fait": "La puissance totale des hatches doit couvrir la recette",
+    "ligne": 333
+  },
+  "C4210": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchEnergy.java",
+    "extrait": "return 2;",
+    "fait": "Un Energy Hatch ordinaire accepte 2 A",
+    "ligne": 87
+  },
+  "C4211": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipe.java",
+    "extrait": "int amount = getMatchedIngredientAmount(slotStack, recipe.mInputs[i], recipe.mOreDictAlt[i]);",
+    "fait": "Le bus n° i doit contenir l’ingrédient n° i",
+    "ligne": 1254
+  },
+  "C4212": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipe.java",
+    "extrait": "slotStack = inputBus.getFirstStack();",
+    "fait": "Seule la première pile de chaque bus est lue",
+    "ligne": 1250
+  },
+  "C4213": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "InputBus.newAny(16, 2, ForgeDirection.DOWN),",
+    "fait": "Les Input Bus se posent tournés vers le bas",
+    "ligne": 128
+  },
+  "C4214": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "chainAllGlasses())",
+    "fait": "Le verre est au choix",
+    "ligne": 97
+  },
+  "C4215": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "aTextWireCoil = \"WCW\"",
+    "fait": "Contrôleur : lignes du haut et du bas « casing, Robot Arm, casing »",
+    "ligne": 51
+  },
+  "C4216": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { aTextWireCoil, \"EME\", aTextWireCoil, 'M', ItemList.Hull_IV, 'W', ItemList.Casing_Assembler,",
+    "fait": "Contrôleur de l’Assembly Line : 4 Assembler Machine Casing, 1 IV Machine Hull",
+    "ligne": 3784
+  },
+  "C4217": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "'E', OrePrefixes.circuit.get(Materials.IV), 'C', ItemList.Robot_Arm_IV });",
+    "fait": "Contrôleur : 2 circuits IV et 2 Robot Arm IV",
+    "ligne": 3785
+  },
+  "C4218": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.ZPM, 6),",
+    "fait": "Assembler Machine Casing : 6 circuits ZPM",
+    "ligne": 3392
+  },
+  "C4219": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.LuV, 1))",
+    "fait": "Assembler Machine Casing : 1 circuit LuV",
+    "ligne": 3393
+  },
+  "C4220": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Casing_Assembler.get(1)).duration(10 * SECONDS).eut(TierEU.RECIPE_LV)",
+    "fait": "La recette rend 1 Assembler Machine Casing",
+    "ligne": 3394
+  },
+  "C4222": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Robot_Arm_IV.get(2L))",
+    "fait": "Assembly Line Casing : 2 Robot Arm IV",
+    "ligne": 1290
+  },
+  "C4223": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Casing_Gearbox_TungstenSteel.get(1L))",
+    "fait": "La recette rend 1 Assembly Line Casing",
+    "ligne": 1292
+  },
+  "C4224": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"COC\", \"OMO\", \"COC\", 'M', ItemList.Hull_EV, 'O', ItemList.Tool_DataStick, 'C',",
+    "fait": "Data Access Hatch : 4 circuits IV, 4 Data Sticks, 1 EV Machine Hull",
+    "ligne": 2712
+  },
+  "C4225": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchDataAccess.java",
+    "extrait": "super(aName, aTier, aTier == 4 ? 4 : 16, aDescription, aTextures);",
+    "fait": "Data Access Hatch : 4 emplacements, 16 pour les versions suivantes",
+    "ligne": 55
+  },
+  "C4227": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".metadata(SCANNING, new Scanning(1 * MINUTES, TierEU.RECIPE_EV))",
+    "fait": "Moteur LuV : scan d’une minute, en EV",
+    "ligne": 63
+  },
+  "C4228": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Electric_Motor_IV.get(1))",
+    "fait": "Moteur LuV : l’objet à scanner est l’Electric Motor IV",
+    "ligne": 62
+  },
+  "C4229": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".metadata(SCANNING, new Scanning(1 * MINUTES, TierEU.RECIPE_EV))",
+    "fait": "Field Generator LuV : scan d’une minute, en EV",
+    "ligne": 502
+  },
+  "C4230": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".metadata(SCANNING, new Scanning(1 * MINUTES, TierEU.RECIPE_IV))",
+    "fait": "Energy Hatch LuV : scan d’une minute, en IV",
+    "ligne": 572
+  },
+  "C4231": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEScanner.java",
+    "extrait": "if (alScannerResult.eut > V[mTier]) {",
+    "fait": "Le Scanner doit avoir au moins le tier du scan",
+    "ligne": 156
+  },
+  "C4232": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEScanner.java",
+    "extrait": "input.stackSize -= result.inputConsume;",
+    "fait": "Le scan consomme l’objet",
+    "ligne": 165
+  },
+  "C4233": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/ScannerHandlerLoader.java",
+    "extrait": "if (!ItemList.Tool_DataStick.isStackEqual(aSpecialSlot, false, true)) return null;",
+    "fait": "Le Data Stick va dans l’emplacement spécial du Scanner",
+    "ligne": 278
+  },
+  "C4234": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stick, Materials.SamariumMagnetic, 1),",
+    "fait": "Moteur LuV : 1 Magnetic Samarium Rod",
+    "ligne": 65
+  },
+  "C4235": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stickLong, Materials.HSSS, 2),",
+    "fait": "Moteur LuV : 2 Long HSS-S Rods",
+    "ligne": 66
+  },
+  "C4236": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireFine, LuVMat, 64),",
+    "fait": "Moteur LuV : 2 × 64 fils fins de Ruridit",
+    "ligne": 67
+  },
+  "C4237": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cableGt01, Materials.YttriumBariumCuprate, 2))",
+    "fait": "Moteur LuV : 2 câbles de Yttrium Barium Cuprate",
+    "ligne": 69
+  },
+  "C4238": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".fluidInputs(MaterialsAlloy.INDALLOY_140.getFluidStack(1 * INGOTS), Materials.Lubricant.getFluid(250))",
+    "fait": "Moteur LuV : Indalloy 140 et 250 L de Lubricant",
+    "ligne": 70
+  },
+  "C4239": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "Moteur LuV : recette IV",
+    "ligne": 72
+  },
+  "C4240": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "LuVMat = WerkstoffLoader.Ruridit.getGTMaterial();",
+    "fait": "Le métal des pièces LuV est le Ruridit",
+    "ligne": 41
+  },
+  "C4242": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cableGt01, Materials.YttriumBariumCuprate, 8))",
+    "fait": "Field Generator LuV : dixième et dernier ingrédient",
+    "ligne": 513
+  },
+  "C4243": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cableGt01, Materials.YttriumBariumCuprate, 6))",
+    "fait": "Robot Arm LuV : neuvième et dernier ingrédient",
+    "ligne": 316
+  },
+  "C4244": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cableGt01, Materials.YttriumBariumCuprate, 4))",
+    "fait": "Piston LuV : huitième et dernier ingrédient",
+    "ligne": 252
+  },
+  "C4245": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.plate.get(Materials.AnySyntheticRubber), 10 })",
+    "fait": "Conveyor LuV : sixième et dernier ingrédient",
+    "ligne": 193
+  },
+  "C4246": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cableGt01, Materials.YttriumBariumCuprate, 2))",
+    "fait": "Pompe LuV : septième et dernier ingrédient",
+    "ligne": 134
+  },
+  "C4247": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cableGt01, Materials.YttriumBariumCuprate, 7))",
+    "fait": "Emitter LuV : neuvième et dernier ingrédient",
+    "ligne": 382
+  },
+  "C4248": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingTransforming.java",
+    "extrait": ".eut((int) TierEU.RECIPE_IV / 2)",
+    "fait": "Aimanter le Samarium demande un Polarizer IV",
+    "ligne": 155
+  },
+  "C4249": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem03.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.EV),",
+    "fait": "Quantum Processor : circuit EV",
+    "ligne": 1021
+  },
+  "C4250": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem03.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.IV),",
+    "fait": "Quantum Assembly : circuit IV",
+    "ligne": 1029
+  },
+  "C4251": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem03.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.LuV),",
+    "fait": "Quantum Supercomputer : circuit LuV",
+    "ligne": 1037
+  },
+  "C4252": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem03.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.ZPM),",
+    "fait": "Quantum Mainframe : circuit ZPM",
+    "ligne": 1045
+  },
+  "C4253": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".fluidInputs(SubstituteFluidStack.soldering(1 * HALF_INGOTS)).requiresCleanRoom().duration(10 * SECONDS)",
+    "fait": "Quantum Processor : cleanroom, 10 s",
+    "ligne": 457
+  },
+  "C4254": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".eut(2400).addTo(circuitAssemblerRecipes);",
+    "fait": "Quantum Processor : 2 400 EU/t",
+    "ligne": 458
+  },
+  "C4255": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Quantumprocessor.get(2L),",
+    "fait": "Quantum Assembly : 2 Quantum Processors",
+    "ligne": 475
+  },
+  "C4256": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".fluidInputs(SubstituteFluidStack.soldering(1 * INGOTS)).requiresCleanRoom().duration(20 * SECONDS)",
+    "fait": "Quantum Assembly : cleanroom, 20 s",
+    "ligne": 481
+  },
+  "C4257": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Quantumcomputer.get(2L),",
+    "fait": "Quantum Supercomputer : 2 Quantum Assemblies",
+    "ligne": 499
+  },
+  "C4258": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".fluidInputs(SubstituteFluidStack.soldering(1 * INGOTS)).requiresCleanRoom().duration(20 * SECONDS)",
+    "fait": "Quantum Supercomputer : cleanroom, 20 s",
+    "ligne": 505
+  },
+  "C4259": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Masterquantumcomputer.get(2L),",
+    "fait": "Quantum Mainframe : 2 Quantum Supercomputers",
+    "ligne": 523
+  },
+  "C4260": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 20 * SECONDS).eut(TierEU.RECIPE_IV).addTo(circuitAssemblerRecipes);",
+    "fait": "Quantum Mainframe : 80 s, recette IV",
+    "ligne": 530
+  },
+  "C4261": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_QuantumCPU.get(1L),",
+    "fait": "Quantum Processor : 1 puce QuantumCPU",
+    "ligne": 451
+  },
+  "C4262": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_QuantumCPU.get(4L)).requiresCleanRoom().duration(45 * SECONDS)",
+    "fait": "Un wafer QuantumCPU donne 4 puces",
+    "ligne": 97
+  },
+  "C4263": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Wafer_QuantumCPU.get(1L)).fluidInputs(Materials.Radon.getGas(50L))",
+    "fait": "Wafer QuantumCPU : 50 L de Radon",
+    "ligne": 274
+  },
+  "C4265": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalBathRecipes.java",
+    "extrait": ".fluidInputs(Materials.Radon.getGas(1250))",
+    "fait": "Quantum Star : 1 250 L de Radon et une Nether Star",
+    "ligne": 316
+  },
+  "C4266": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "EV, // TPVALLOY 4501",
+    "fait": "Coils TPV : 4 501 K",
+    "ligne": 14
+  },
+  "C4267": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "IV, // HSSG 5401",
+    "fait": "Coils HSS-G : 5 401 K",
+    "ligne": 15
+  },
+  "C4268": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "LuV, // HSSS 6301",
+    "fait": "Coils HSS-S : 6 301 K",
+    "ligne": 16
+  },
+  "C4270": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "eut(TierEU.RECIPE_EV).metadata(COIL_HEAT, 4000)",
+    "fait": "Tungstensteel : 4 000 K",
+    "ligne": 585
+  },
+  "C4271": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "eut(TierEU.RECIPE_EV).metadata(COIL_HEAT, 4200)",
+    "fait": "HSS-G : 4 200 K",
+    "ligne": 266
+  },
+  "C4272": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "eut(TierEU.RECIPE_EV).metadata(COIL_HEAT, 5000)",
+    "fait": "HSS-S : 5 000 K",
+    "ligne": 278
+  },
+  "C4273": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "eut(TierEU.RECIPE_EV).metadata(COIL_HEAT, 5200)",
+    "fait": "Base du supraconducteur IV : 5 200 K",
+    "ligne": 646
+  },
+  "C4274": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "eut(TierEU.RECIPE_IV).metadata(COIL_HEAT, 4500)",
+    "fait": "Iridium : 4 500 K, recette IV",
+    "ligne": 314
+  },
+  "C4275": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "eut(TierEU.RECIPE_IV).metadata(COIL_HEAT, 5000)",
+    "fait": "Naquadah : 5 000 K, recette IV",
+    "ligne": 284
+  },
+  "C4276": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": ".setMeltingPoint(4500)",
+    "fait": "Rhodium-Plated Palladium : 4 500 K",
+    "ligne": 1317
+  },
+  "C4277": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": ".setMeltingPoint(4500)",
+    "fait": "Ruridit : 4 500 K",
+    "ligne": 1356
+  },
+  "C4278": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": "Pair.of(Materials.Palladium, 3),",
+    "fait": "Rhodium-Plated Palladium : 3 Palladium",
+    "ligne": 1333
+  },
+  "C4279": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": "Pair.of(WerkstoffLoader.Rhodium, 1));",
+    "fait": "Rhodium-Plated Palladium : 1 Rhodium",
+    "ligne": 1334
+  },
+  "C4280": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": "Pair.of(WerkstoffLoader.Ruthenium, 2),",
+    "fait": "Ruridit : 2 Ruthenium",
+    "ligne": 1372
+  },
+  "C4281": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": "Pair.of(Materials.Iridium, 1));",
+    "fait": "Ruridit : 1 Iridium",
+    "ligne": 1373
+  },
+  "C4282": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".circuit(3).itemOutputs(ItemList.Casing_Coil_HSSG.get(1L)).fluidInputs(Materials.TPV.getMolten(144L))",
+    "fait": "HSS-G Coil Block : à l’Assembler, avec du TPV fondu",
+    "ligne": 8321
+  },
+  "C4283": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".duration(30 * SECONDS).eut(TierEU.RECIPE_IV).addTo(assemblerRecipes);",
+    "fait": "HSS-G Coil Block : recette IV",
+    "ligne": 8322
+  },
+  "C4284": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_HPIC.get(2L),",
+    "fait": "Energy Hatch IV : 2 puces HPIC",
+    "ligne": 1048
+  },
+  "C4285": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt01, Materials.SuperconductorIV, 1L),",
+    "fait": "Energy Hatch IV : 1 supraconducteur IV",
+    "ligne": 1047
+  },
+  "C4286": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.IV_Coil.get(2L),",
+    "fait": "Energy Hatch IV : 2 IV Voltage Coils",
+    "ligne": 1049
+  },
+  "C4287": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireFine, Materials.Iridium, 16))",
+    "fait": "IV Voltage Coil : 16 fils fins d’Iridium",
+    "ligne": 2242
+  },
+  "C4288": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Wafer_HPIC.get(1L)).fluidInputs(Materials.VanadiumGallium.getMolten(288L))",
+    "fait": "Wafer HPIC : Vanadium-Gallium fondu",
+    "ligne": 243
+  },
+  "C4289": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.plate, Materials.TungstenSteel, 8))",
+    "fait": "IV Machine Casing : 8 plaques de Tungstensteel",
+    "ligne": 2627
+  },
+  "C4290": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, WerkstoffLoader.RhodiumPlatedPalladium.getGTMaterial(), 8))",
+    "fait": "LuV Machine Casing : 8 plaques de Rhodium-Plated Palladium",
+    "ligne": 2636
+  },
+  "C4291": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Machine_IV_AlloySmelter.get(1),",
+    "fait": "Alloy Blast Smelter : 1 Alloy Smelter IV",
+    "ligne": 3358
+  },
+  "C4292": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.IV, 2))",
+    "fait": "Alloy Blast Smelter : 2 circuits IV",
+    "ligne": 3361
+  },
+  "C4293": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "MaterialsAlloy.ZIRCONIUM_CARBIDE.getPlate(2),",
+    "fait": "Alloy Blast Smelter : 2 plaques de Zirconium Carbide",
+    "ligne": 3359
+  },
+  "C4294": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesCustom.java",
+    "extrait": "MaterialsAlloy.STABALLOY.getPlate(6),",
+    "fait": "Coil de l’Alloy Blast Smelter : Staballoy",
+    "ligne": 418
+  },
+  "C4295": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTEAlloyBlastSmelter.java",
+    "extrait": ".addCasing(\"16\", Casings.BlastSmelterHeatContainmentCoil.getLocalizedName(), false)",
+    "fait": "Alloy Blast Smelter : 16 Heat Containment Coils",
+    "ligne": 89
+  },
+  "C4296": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.Casing_IV, 'C', \"circuitElite\", 'M', ItemList.Machine_IV_Wiremill });",
+    "fait": "Industrial Wire Factory : 2 circuits IV et 1 Wiremill IV",
+    "ligne": 1574
+  },
+  "C4297": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialWireMill.java",
+    "extrait": "PARALLEL_PER_TIER = 4;",
+    "fait": "Industrial Wire Factory : 4 en parallèle par tier",
+    "ligne": 56
+  },
+  "C4298": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.Casing_IV, 'M', ItemList.Machine_IV_Electrolyzer, 'R', MaterialsAlloy.STELLITE.getRotor(1) });",
+    "fait": "Industrial Electrolyzer : Electrolyzer IV et Stellite",
+    "ligne": 1581
+  },
+  "C4299": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialElectrolyzer.java",
+    "extrait": "SPEED = 2.8D;",
+    "fait": "Industrial Electrolyzer : 2,8 fois plus rapide",
+    "ligne": 55
+  },
+  "C4300": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialElectrolyzer.java",
+    "extrait": "PARALLEL_PER_TIER = 4;",
+    "fait": "Industrial Electrolyzer : 4 en parallèle par tier",
+    "ligne": 54
+  },
+  "C4301": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "MaterialsAlloy.MARAGING250.getPlate(1), 'M', ItemList.Machine_IV_Mixer });",
+    "fait": "Industrial Mixer : Mixer IV et Maraging",
+    "ligne": 1588
+  },
+  "C4302": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMixer.java",
+    "extrait": "PARALLEL_PER_TIER = 8;",
+    "fait": "Industrial Mixer : 8 en parallèle par tier",
+    "ligne": 67
+  },
+  "C4303": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "new Object[] { \"CFC\", \"EAE\", \"CEC\", 'A', ItemList.Machine_IV_LaserEngraver, 'F',",
+    "fait": "Hyper-Intensity Laser Engraver : Laser Engraver IV",
+    "ligne": 704
+  },
+  "C4304": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.LuV), 'C', NITINOL_60.getPlate(1), 'E',",
+    "fait": "Hyper-Intensity Laser Engraver : 1 circuit LuV, Nitinol 60",
+    "ligne": 705
+  },
+  "C4305": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialLaserEngraver.java",
+    "extrait": "SPEED_BONUS = 3.5D;",
+    "fait": "Hyper-Intensity Laser Engraver : 3,5 fois plus rapide",
+    "ligne": 75
+  },
+  "C4306": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "ItemList.Electric_Pump_IV, 'F', OrePrefixes.circuit.get(Materials.LuV), 'C',",
+    "fait": "Mass Solidifier : 1 circuit LuV",
+    "ligne": 735
+  },
+  "C4307": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.LuV, 1),",
+    "fait": "Volcanus : 1 circuit LuV",
+    "ligne": 1827
+  },
+  "C4308": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GregtechItemList.Gregtech_Computer_Cube.get(1))",
+    "fait": "Volcanus : 1 Computer Cube",
+    "ligne": 1828
+  },
+  "C4309": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachines.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.ZPM, 2))",
+    "fait": "Computer Cube : 2 circuits ZPM",
+    "ligne": 41
+  },
+  "C4310": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvEBF.java",
+    "extrait": "}.setSpeedBonus(1.0D / 2.2D)",
+    "fait": "Volcanus : 2,2 fois plus rapide",
+    "ligne": 259
+  },
+  "C4311": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvEBF.java",
+    "extrait": "return 8;",
+    "fait": "Volcanus : 8 en parallèle",
+    "ligne": 304
+  },
+  "C4312": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECryogenicFreezer.java",
+    "extrait": "PARALLELS = 16;",
+    "fait": "Cryogenic Freezer : 16 en parallèle",
+    "ligne": 64
+  },
+  "C4313": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECryogenicFreezer.java",
+    "extrait": "SPEED_BONUS = 3.0D;",
+    "fait": "Cryogenic Freezer : 3 fois plus rapide",
+    "ligne": 65
+  },
+  "C4314": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GregtechItemList.Gregtech_Computer_Cube.get(1))",
+    "fait": "Cryogenic Freezer : 1 Computer Cube",
+    "ligne": 1840
+  },
+  "C4315": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingStickLong.java",
+    "extrait": "if (aMaterial.getProcessingMaterialTierEU() < TierEU.IV) {",
+    "fait": "Craft à la main réservé aux matériaux sous le tier IV",
+    "ligne": 29
+  },
+  "C4316": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.LuV, 4L))",
+    "fait": "Digester : 4 circuits LuV",
+    "ligne": 3267
+  },
+  "C4317": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(Seth, Moon, BarnardF, Callisto, Deimos, Enceladus, Haumea, Io, MakeMake, Titan, Triton, Venus)",
+    "fait": "Veine de Monazite : Moon, Deimos, Callisto, Io, Venus…",
+    "ligne": 328
+  },
+  "C4318": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "Asteroids,",
+    "fait": "Veine de Naquadah : End Asteroids et Asteroids",
+    "ligne": 77
+  },
+  "C4319": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAppliedEnergistics2.java",
+    "extrait": ".itemInputs(CraftingUnit, GTOreDictUnificator.get(OrePrefixes.circuit.get(Materials.LuV), 2))",
+    "fait": "Co-Processing Unit x16 : 2 circuits LuV",
+    "ligne": 220
+  },
+  "C4320": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAppliedEnergistics2.java",
+    "extrait": ".itemOutputs(CoCraftingUnit16x).duration(5 * SECONDS).eut(TierEU.RECIPE_IV).addTo(assemblerRecipes);",
+    "fait": "Co-Processing Unit x16 : recette IV",
+    "ligne": 221
+  },
+  "C4321": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAppliedEnergistics2.java",
+    "extrait": "\"circuitMaster\",",
+    "fait": "Dense Energy Cell : 2 circuits LuV, de part et d’autre du centre",
+    "ligne": 713
+  },
+  "C4322": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptCoreMod.java",
+    "extrait": ".eut(TierEU.RECIPE_IV).addTo(assemblerRecipes);",
+    "fait": "Processeur des cellules 256k et 1024k : recette IV",
+    "ligne": 854
+  },
+  "C4323": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAppliedEnergistics2.java",
+    "extrait": ".itemInputs(CraftingUnit, GTOreDictUnificator.get(OrePrefixes.circuit.get(Materials.IV), 2))",
+    "fait": "Co-Processing Unit x4 : 2 circuits IV",
+    "ligne": 213
+  },
+  "Q4200": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/Tier5IV-AAAAAAAAAAAAAAAAAAAA1Q==.json",
+    "extrait": "You will need Tungstensteel for machines",
+    "fait": "IV : machines en Tungstensteel, coils TPV, Alloy Blast Smelter",
+    "ligne": 32
+  },
+  "Q4201": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/Tier6LuV-AAAAAAAAAAAAAAAAAAAF1Q==.json",
+    "extrait": "You will need Rhodium-Plated Palladium for machines",
+    "fait": "LuV : machines en Rhodium-Plated Palladium",
+    "ligne": 36
+  },
+  "Q4202": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/Tier6LuV-AAAAAAAAAAAAAAAAAAAF1Q==.json",
+    "extrait": "Machine parts will now require an Assembly Line",
+    "fait": "LuV : les pièces passent par l’Assembly Line",
+    "ligne": 36
+  },
+  "Q4203": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/ChemicalReaction-AAAAAAAAAAAAAAAAAAAGoA==.json",
+    "extrait": "either two EV energy hatches or one IV energy hatch",
+    "fait": "Recettes IV : deux Energy Hatches EV ou une IV",
+    "ligne": 20
+  },
+  "Q4204": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/IVCircuitAssembl-AAAAAAAAAAAAAAAAAAAGhQ==.json",
+    "extrait": "single step EV circuits",
+    "fait": "Circuit Assembler IV : circuits EV en une étape",
+    "ligne": 20
+  },
+  "Q4206": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/QuantumStar-AAAAAAAAAAAAAAAAAAAGAw==.json",
+    "extrait": "Hope you automated Radon production",
+    "fait": "Emitter et Sensor IV : une Quantum Star, donc du Radon",
+    "ligne": 20
+  },
+  "Q4207": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MallardRustSmell-AAAAAAAAAAAAAAAAAAAFiA==.json",
+    "extrait": "They also act as cleanrooms where needed",
+    "fait": "Les multiblocs GT++ comptent comme une cleanroom",
+    "ligne": 24
+  },
+  "Q4208": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AssemblyLine-AAAAAAAAAAAAAAAAAAAFhA==.json",
+    "extrait": "A length of 11 blocks will fit 80 percent of all recipes",
+    "fait": "Assembly Line : 11 de long conseillé",
+    "ligne": 24
+  },
+  "Q4209": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/FirstSeparationR-AAAAAAAAAAAAAAAAAAAJAQ==.json",
+    "extrait": "you should have a processing line running all the time",
+    "fait": "Platline : à laisser tourner en permanence",
+    "ligne": 20
+  },
+  "Q4210": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/PalladiumProcess-AAAAAAAAAAAAAAAAAAAI_w==.json",
+    "extrait": "necessary to make all machines in LuV",
+    "fait": "Palladium : nécessaire à toutes les machines LuV",
+    "ligne": 20
+  },
+  "Q4212": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/CallistoTrip-AAAAAAAAAAAAAAAAAAAF_Q==.json",
+    "extrait": "Callisto Ice is a material you need for Tier 4 Rockets",
+    "fait": "Callisto : Callisto Ice, minerais de platine",
+    "ligne": 20
+  },
+  "Q4213": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/EuropaTrip-AAAAAAAAAAAAAAAAAAAF_g==.json",
+    "extrait": "Ledox is a material you need for Tier 4 Rockets",
+    "fait": "Europa : Ledox, chrome, molybdène, tungstate",
+    "ligne": 20
+  },
+  "Q4214": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/CeresTrip-AAAAAAAAAAAAAAAAAAAGAg==.json",
+    "extrait": "the real goal is the dungeon and the small ores: Naquadah and Quantium",
+    "fait": "Ceres : donjon, Naquadah et Quantium",
+    "ligne": 20
+  },
+  "Q4215": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/CeresDungeon-AAAAAAAAAAAAAAAAAAAF-g==.json",
+    "extrait": "Go get the schematics for tier 4 rockets",
+    "fait": "Donjon de Ceres : plans de la fusée de tier 4",
+    "ligne": 20
+  },
+  "Q4216": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier3-AAAAAAAAAAAAAAAAAAAFrg==.json",
+    "extrait": "You need to use Dense Hydrazine Rocket Fuel or better",
+    "fait": "Fusée de tier 3 : Dense Hydrazine",
+    "ligne": 40
+  },
+  "Q4217": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/DenseHydrazine-AAAAAAAAAAAAAAAAAAAKfg==.json",
+    "extrait": "in a Titanium Chemical Plant",
+    "fait": "Dense Hydrazine : Chemical Plant en titane",
+    "ligne": 20
+  },
+  "Q4218": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/Tier3HeavyDutyPl-AAAAAAAAAAAAAAAAAAAFrQ==.json",
+    "extrait": "38 tier 3 heavy duty plates",
+    "fait": "Fusée de tier 3 : 38 plaques de tier 3",
+    "ligne": 20
+  },
+  "Q4219": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/OnYourWaytoTier4-AAAAAAAAAAAAAAAAAAAGsw==.json",
+    "extrait": "Tier 4 Planets are Jupiter",
+    "fait": "Fusée de tier 4 : Io, Venus, Mercury",
+    "ligne": 24
+  },
+  "Q4220": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/GettingSamariumi-CW9oIeA0ShWo7euZXUx72A==.json",
+    "extrait": "Mix Samarium chloride dust with Salt",
+    "fait": "Samarium en IV : méthode au sel, puis électrolyse",
+    "ligne": 20
+  },
+  "Q4221": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/GettingMuddyWith-AAAAAAAAAAAAAAAAAAAL4Q==.json",
+    "extrait": "This multiblock will not function correctly without a muffler hatch",
+    "fait": "Digester : Muffler Hatch obligatoire",
+    "ligne": 20
+  },
+  "Q4222": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/YourFirstNaquada-AAAAAAAAAAAAAAAAAAAGgw==.json",
+    "extrait": "you can directly smelt the NOM dust into naquadah nuggets in EBF",
+    "fait": "Naquadah en IV : fonte directe, au rendement faible",
+    "ligne": 20
+  },
+  "Q4223": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/VacuumNukes-AAAAAAAAAAAAAAAAAAAMXw==.json",
+    "extrait": "risky to do it in servers with no backups",
+    "fait": "Vacuum nuke : risqué sur un serveur sans sauvegardes",
+    "ligne": 20
+  },
+  "Q4224": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/WhatWasThatICant-AAAAAAAAAAAAAAAAAAAFyQ==.json",
+    "extrait": "you can burn it here alongside some Liquid Oxygen for almost",
+    "fait": "Extreme Combustion Engine : presque 4 A IV",
+    "ligne": 28
+  },
+  "Q4225": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/LapotronicCapaci-AAAAAAAAAAAAAAAAAAALTg==.json",
+    "extrait": "Your LSC can hold between 5.4B and 81B EU with these",
+    "fait": "Lapotronic Supercapacitor, condensateurs IV : 5,4 à 81 milliards d’EU",
+    "ligne": 24
+  },
+  "Q4226": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/FrozenStiff-AAAAAAAAAAAAAAAAAAAH8w==.json",
+    "extrait": "of Cryotheum per second while in operation",
+    "fait": "Cryogenic Freezer : 10 L/s de Cryotheum",
+    "ligne": 24
+  },
+  "Q4227": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/HephaestusEBF-AAAAAAAAAAAAAAAAAAAH9A==.json",
+    "extrait": "a constant supply of Pyrotheum",
+    "fait": "Volcanus : Pyrotheum en continu",
+    "ligne": 24
+  },
+  "Q4229": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/Polybenzimidazol-AAAAAAAAAAAAAAAAAAAGmw==.json",
+    "extrait": "needed in ZPM Hulls and in high tier solar panels",
+    "fait": "PBI : coques ZPM et panneaux solaires avancés",
+    "ligne": 20
+  },
+  "Q4230": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/AsslineQuestUpda-AAAAAAAAAAAAAAAAAAAH6A==.json",
+    "extrait": "they will update automatically if placed in the assembly line",
+    "fait": "Les Data Sticks se mettent à jour seuls dans la machine",
+    "ligne": 20
+  },
+  "Q4231": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/EngravingWithSty-uP_FwHb_QTyAPaoZ80u74A==.json",
+    "extrait": "you can gain more parallels and run higher tier recipes",
+    "fait": "Laser Engraver multibloc : la Laser Source Hatch fixe les parallèles",
+    "ligne": 20
+  },
+  "Q4232": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/FitsTheMold-6glle46JSyuwR6O4x7mLYA==.json",
+    "extrait": "can handle any number of molds by using",
+    "fait": "Mass Solidifier : plusieurs moules",
+    "ligne": 20
+  },
+  "Q4235": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/BuildtheAssembly-AAAAAAAAAAAAAAAAAAAMTQ==.json",
+    "extrait": "you will need the Assembly Line before even starting to think about fusion",
+    "fait": "La fusion vient après l’Assembly Line",
+    "ligne": 24
+  },
+  "Q4236": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/OnYourWaytoAster-AAAAAAAAAAAAAAAAAAAA1w==.json",
+    "extrait": "Especially for the naquadah",
+    "fait": "Asteroids : fusée de tier 3, Naquadah",
+    "ligne": 20
+  },
+  "Q4238": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/MarsDungeon-AAAAAAAAAAAAAAAAAAAFpg==.json",
+    "extrait": "make sure you fulfill the quest requirements in the EV tab",
+    "fait": "Donjon de Mars",
+    "ligne": 20
+  },
+  "W4200": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
+    "titre": "Journal des changements de 2.8.4 à 2.9.0 (DreamAssemblerXXL)",
+    "consulte": "2026-12-23",
+    "fait": "Structures revues de nombreux multiblocs, derniers crafts à la main IV et plus retirés, recettes d’Assembler pour le Volcanus et le Cryogenic Freezer"
+  },
+  "C4325": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Nanocomputer.get(2L),",
+    "fait": "Nano Supercomputer : 2 Nano Assemblies",
+    "ligne": 403
+  },
+  "C4326": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".eut(600).addTo(circuitAssemblerRecipes);",
+    "fait": "Nano Supercomputer : 600 EU/t, donc un Circuit Assembler EV",
+    "ligne": 410
+  },
+  "C4327": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem03.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.IV),",
+    "fait": "Nano Supercomputer : circuit IV",
+    "ligne": 1012
+  },
+  "C4328": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Elitenanocomputer.get(2L),",
+    "fait": "Nano Mainframe : 2 Nano Supercomputers",
+    "ligne": 427
+  },
+  "C4329": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Master.get(1L)).fluidInputs(SubstituteFluidStack.soldering(2 * INGOTS))",
+    "fait": "Nano Mainframe : circuit LuV",
+    "ligne": 432
+  },
+  "C4330": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".requiresCleanRoom().duration(1 * MINUTES + 20 * SECONDS).eut(TierEU.RECIPE_EV)",
+    "fait": "Nano Mainframe : cleanroom, 80 s, recette EV",
+    "ligne": 433
+  },
+  "C4331": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "{ { \" \", \"e\", \" \" }, { \"d\", \"l\", \"d\" }, { \"g\", \"m\", \"g\" }, { \"o\", \"i\", \"b\" }, }",
+    "fait": "Dernière tranche : Output Bus sur un côté du rez-de-chaussée",
+    "ligne": 92
+  },
+  "C4332": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": ".allowOnly(ForgeDirection.UP, ForgeDirection.NORTH, ForgeDirection.SOUTH)",
+    "fait": "Energy Hatch : au dernier étage, vers le haut ou un long côté",
+    "ligne": 104
+  },
+  "C4333": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "leftToRight ? -i : i",
+    "fait": "La ligne se construit vers la gauche ou vers la droite",
+    "ligne": 441
+  },
+  "Q4239": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/HSSSCoilUpgrade-AAAAAAAAAAAAAAAAAAALTA==.json",
+    "extrait": "this coil tier can be skipped",
+    "fait": "Coils HSS-S : tier facultatif",
+    "ligne": 20
+  },
+  "Q4240": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MallardRustSmell-AAAAAAAAAAAAAAAAAAAFiA==.json",
+    "extrait": "It directly smelts ingredients into liquids",
+    "fait": "Alloy Blast Smelter : fond les ingrédients directement en liquide",
+    "ligne": 24
+  },
+  "C4334": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"ACE\", \"VMV\", aTextWireCoil, 'M', MTEBasicMachineWithRecipe.X.HULL, 'V',",
+    "fait": "Circuit Assembler IV : un Emitter et un circuit de tier supérieur",
+    "ligne": 485
+  },
+  "C4335": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "MTEBasicMachineWithRecipe.X.BETTER_CIRCUIT, 'W', MTEBasicMachineWithRecipe.X.WIRE, 'E',",
+    "fait": "Circuit Assembler IV : les 2 circuits sont du tier au-dessus",
+    "ligne": 487
+  },
+  "C4336": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".eut(2400).addTo(circuitAssemblerRecipes);",
+    "fait": "Quantum Assembly : 2 400 EU/t",
+    "ligne": 482
+  },
+  "C4337": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".eut(2400).addTo(circuitAssemblerRecipes);",
+    "fait": "Quantum Supercomputer : 2 400 EU/t",
+    "ligne": 506
+  },
+  "Q4241": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/IVEnergyHatch-AAAAAAAAAAAAAAAAAAALDg==.json",
+    "extrait": "and an IV Cutting Machine if you haven",
+    "fait": "Puces HPIC : Cutting Machine IV",
+    "ligne": 28
+  },
+  "C4340": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Iridium, 2),",
+    "fait": "HSS-S : 6 HSS-G, 2 Iridium et 1 Osmium donnent 9 poudres, recette IV (lignes voisines)",
+    "ligne": 437
+  },
+  "C4341": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Osmium, 1))",
+    "fait": "HSS-S : 1 Osmium",
+    "ligne": 438
+  },
+  "C4342": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stick, Materials.Iridium, 4),",
+    "fait": "Emitter IV : 4 tiges d’Iridium",
+    "ligne": 3757
+  },
+  "C4343": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stick, Materials.Iridium, 1),",
+    "fait": "Sensor IV : 1 tige d’Iridium",
+    "ligne": 3804
+  },
+  "C4344": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "ItemList.Emitter_IV });",
+    "fait": "Hyper-Intensity Laser Engraver : 3 Emitters IV",
+    "ligne": 706
+  },
+  "C4345": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "eut(TierEU.RECIPE_IV).metadata(COIL_HEAT, 6000)",
+    "fait": "Base du supraconducteur LuV : 6 000 K",
+    "ligne": 653
+  },
+  "C4346": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.Indium, 3)",
+    "fait": "Base du supraconducteur IV : 1 Vanadium et 3 Indium",
+    "ligne": 13652
+  }
+}
