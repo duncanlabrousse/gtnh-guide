@@ -60,3 +60,10 @@
 .schema .cable.sous-reseau circle { fill: var(--g-sous); }
 .schema .pastille { flex: none; width: 24px; height: 24px; border-radius: 3px; image-rendering: pixelated; }
 .schema svg image { image-rendering: pixelated; }
+.calculateur { margin: 1.5rem 0; padding: 1rem; border: 1px solid var(--sl-color-gray-5); border-radius: 6px; }
+.calculateur label, .calculateur dl div { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .4rem 0; }
+.calculateur input { width: 6.5rem; padding: .4rem .5rem; border: 1px solid var(--sl-color-gray-4); border-radius: 4px; background: var(--sl-color-bg); color: var(--sl-color-white); font: inherit; text-align: right; }
+.calculateur dl { margin: .75rem 0 0; border-top: 1px solid var(--sl-color-gray-5); }
+.calculateur dd { margin: 0; font-weight: 700; color: var(--sl-color-white); font-variant-numeric: tabular-nums; }
+.calculateur .avis-calcul { margin: .5rem 0 0; color: var(--sl-color-accent-high); }
+.calculateur .avis-calcul:empty { display: none; }

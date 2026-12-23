@@ -84,9 +84,11 @@ const BLOCS = {
   machine: (d) => (f) => (f === d ? 'machine-face' : 'machine-cote'),
   'controleur-multibloc': (d) => (f) => (f === d ? 'multibloc-face' : 'casing'),
   'level-maintainer': (d) => (f) => (f === d ? 'level-maintainer-face' : 'level-maintainer'),
+  tank: (d) => (f) => (f === 'h' || f === 'b' ? 'coffre-cote' : 'tank'),
   coffre: (d) => (f) => (f === d ? 'coffre-face' : 'coffre-cote'),
 };
-for (const h of ['hatch-me-sortie', 'hatch-me-fluide', 'hatch-me-entree', 'hatch-me-craft']) BLOCS[h] = (d) => (f) => (f === d ? h : 'casing');
+for (const h of ['batterie', 'transformateur', 'generateur']) BLOCS[h] = (d) => (f) => (f === d ? h : 'machine-cote');
+for (const h of ['hatch-me-sortie', 'hatch-me-fluide', 'hatch-me-entree', 'hatch-me-craft', 'muffler', 'maintenance', 'hatch-energie', 'hatch-entree-fluide', 'hatch-sortie-fluide', 'bus-entree', 'bus-sortie']) BLOCS[h] = (d) => (f) => (f === d ? h : 'casing');
 
 const pleins = (c) => c && !c.cable && c.objet !== 'assembleur';
 

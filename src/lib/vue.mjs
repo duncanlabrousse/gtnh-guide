@@ -10,7 +10,7 @@ export function lireSymbole(code) {
   if (!m || !objets[m[1]] || (m[3] && !reseaux[m[3]])) throw new Error(`objet inconnu « ${tete} »`);
   const def = objets[m[1]];
   return {
-    objet: m[1], dir: m[2] ?? 's', reseau: def.noeud ? (m[3] ?? 'A') : null,
+    objet: m[1], dir: m[2] ?? 's', reseau: def.conduit ?? (def.noeud ? (m[3] ?? 'A') : null),
     pieces: suite.map((p) => {
       const [nom, dir] = p.split(':');
       if (!pieces[nom] || !directions[dir]) throw new Error(`pièce inconnue « ${p} »`);
@@ -28,7 +28,8 @@ export function lireVue(schema, vue) {
     if (s === VIDE) return;
     if (!table[s]) throw new Error(`symbole inconnu « ${s} »`);
     const c = { x, y, z, ...lireSymbole(table[s]) };
-    cases.set(cle(x, y, z), { ...c, def: objets[c.objet], charge: 0, servis: 0 });
+    const def = objets[c.objet];
+    cases.set(cle(x, y, z), { ...c, def: { ...def, nom: schema.noms?.[s] ?? def.nom }, charge: 0, servis: 0 });
   };
   vue.etages.forEach((grille, y) => grille.forEach((l, z) => [...l].forEach((s, x) => poser(x, y, z, s))));
   for (const a of vue.ajouts ?? []) poser(a.x, a.y, a.z, a.s);
@@ -56,6 +57,8 @@ function relie(cases, c, d) {
   if (c.def.genre !== 'cable') return false;
   if (connecte(cases, c, d)) return !(c.def.controleur);
   const v = voisin(cases, c, d);
+  // Un câble EU ou un tuyau rejoint les machines qui l'acceptent.
+  if (c.def.conduit) return Boolean(v?.def[c.def.conduit]);
   const p = v && pieceVers(v, oppose[d]);
   return Boolean(p && pieces[p.piece].joint && !pieceVers(c, d));
 }
@@ -139,7 +142,7 @@ export function bilan(cases) {
   const groupes = grouperAmas(cases);
   const comptes = new Set();
   for (const c of cases.values()) {
-    if (!c.reseau) continue;
+    if (!c.reseau || c.def.conduit) continue;
     const r = (parReseau[c.reseau] ??= { demandes: 0, servis: 0, controleur: false });
     r.servis += c.servis;
     r.controleur ||= Boolean(c.def.controleur);

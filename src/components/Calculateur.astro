@@ -1,0 +1,46 @@
+---
+import { calculer } from '../lib/calcul.mjs';
+const nombre = (n: number) => n.toLocaleString('fr-FR', { maximumFractionDigits: 1 });
+const d = calculer({ appareils: 60, reservees: 2, distance: 20 });
+const lignes = [
+  ['branches', 'Branches de câble normal (8 appareils chacune)', d.branches],
+  ['dorsales', 'Dorsales denses, une par face de contrôleur', d.dorsales],
+  ['hauteur', 'Hauteur de la colonne de contrôleurs', d.hauteur],
+  ['facesLibres', 'Faces encore libres sur cette colonne', d.facesLibres],
+  ['extremitesP2P', 'P2P Tunnels, si tu remplaces les dorsales', d.extremitesP2P],
+  ['porteurs', 'Câbles porteurs normaux pour ces P2P', d.porteurs],
+  ['controleur', 'Consommation des contrôleurs (AE/t)', d.controleur],
+  ['transit', 'Consommation des canaux dans les dorsales (AE/t)', d.transit],
+] as const;
+---
+<form class="calculateur not-content">
+  <label>Appareils qui prennent un canal <input name="appareils" type="number" inputmode="numeric" min="0" max="5000" value="60" /></label>
+  <label>Faces réservées (énergie, extension) <input name="reservees" type="number" inputmode="numeric" min="0" max="30" value="2" /></label>
+  <label>Longueur de chaque dorsale, en blocs <input name="distance" type="number" inputmode="numeric" min="0" max="1000" value="20" /></label>
+  <dl aria-live="polite">
+    {lignes.map(([cle, texte, v]) => <div><dt>{texte}</dt><dd data-cle={cle}>{nombre(v)}</dd></div>)}
+  </dl>
+  <p class="avis-calcul" aria-live="polite"></p>
+</form>
+<script>
+  import { calculer } from '../lib/calcul.mjs';
+  document.querySelectorAll<HTMLFormElement>('.calculateur').forEach((f) => {
+    const maj = () => {
+      const v = (n: string) => (f.elements.namedItem(n) as HTMLInputElement).valueAsNumber;
+      const r: Record<string, any> = calculer({ appareils: v('appareils'), reservees: v('reservees'), distance: v('distance') });
+      f.querySelectorAll<HTMLElement>('[data-cle]').forEach((e) => {
+        const k = e.dataset.cle!;
+        const horsColonne = !r.possible && ['hauteur', 'facesLibres', 'controleur'].includes(k);
+        e.textContent = horsColonne ? '—' : r[k].toLocaleString('fr-FR', { maximumFractionDigits: 1 });
+      });
+      f.querySelector('.avis-calcul')!.textContent = !r.possible
+        ? 'Une colonne de 7 blocs ne suffit plus : passe à un cadre de cube, ou sépare en sous-réseaux.'
+        : r.sansControleur
+          ? 'Jusqu’à 8 canaux, tu peux encore te passer de contrôleur.'
+          : '';
+    };
+    f.addEventListener('input', maj);
+    f.addEventListener('submit', (e) => e.preventDefault());
+    maj();
+  });
+</script>

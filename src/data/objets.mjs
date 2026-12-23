@@ -5,7 +5,7 @@ export const objets = {
   'controleur-coupe': { nom: 'ME Controller désactivé', genre: 'erreur', noeud: true, controleur: true },
   dense: { nom: 'ME Dense Smart Cable', genre: 'cable', dense: true, noeud: true },
   smart: { nom: 'ME Smart Cable', genre: 'cable', noeud: true },
-  'energy-acceptor': { nom: 'Energy Acceptor', genre: 'energie', noeud: true },
+  'energy-acceptor': { nom: 'Energy Acceptor', genre: 'energie', eu: true, noeud: true },
   'energy-cell': { nom: 'Energy Cell', genre: 'energie', noeud: true },
   'dense-energy-cell': { nom: 'Dense Energy Cell', genre: 'energie', noeud: true },
   drive: { nom: 'ME Drive', genre: 'appareil', noeud: true, canal: true },
@@ -18,13 +18,28 @@ export const objets = {
   'wireless-connector': { nom: 'Wireless Connector', genre: 'appareil', noeud: true, dense: true },
   'quantum-ring': { nom: 'ME Quantum Ring', genre: 'cpu', noeud: true, dense: true },
   'quantum-link': { nom: 'ME Quantum Link Chamber', genre: 'cpu', noeud: true, dense: true },
-  machine: { nom: 'Machine GregTech', genre: 'machine' },
+  machine: { nom: 'Machine GregTech', genre: 'machine', eu: true, fluide: true },
   casing: { nom: 'Casing du multibloc', genre: 'machine' },
   'controleur-multibloc': { nom: 'Contrôleur du multibloc', genre: 'machine' },
   'hatch-me-sortie': { nom: 'Output Bus (ME)', genre: 'hatch', noeud: true, canal: true },
   'hatch-me-fluide': { nom: 'Output Hatch (ME)', genre: 'hatch', noeud: true, canal: true },
   'hatch-me-entree': { nom: 'Stocking Input Bus (ME)', genre: 'hatch', noeud: true, canal: true },
   'hatch-me-craft': { nom: 'Crafting Input Bus (ME)', genre: 'hatch', noeud: true, canal: true },
+  // Hors réseau ME. eu / fluide : ce que le bloc accepte d'un câble EU ou d'un tuyau.
+  'cable-eu': { nom: 'Câble EU', genre: 'cable', conduit: 'eu' },
+  tuyau: { nom: 'Fluid Pipe', genre: 'cable', conduit: 'fluide' },
+  tank: { nom: 'Super Tank', genre: 'coffre', fluide: true },
+  batterie: { nom: 'Battery Buffer', genre: 'machine', eu: true },
+  transformateur: { nom: 'Transformer', genre: 'machine', eu: true },
+  generateur: { nom: 'Générateur', genre: 'machine', eu: true, fluide: true },
+  coil: { nom: 'Coil Block', genre: 'machine' },
+  muffler: { nom: 'Muffler Hatch', genre: 'hatch' },
+  maintenance: { nom: 'Maintenance Hatch', genre: 'hatch' },
+  'hatch-energie': { nom: 'Energy Hatch', genre: 'hatch', eu: true },
+  'hatch-entree-fluide': { nom: 'Input Hatch', genre: 'hatch', fluide: true },
+  'hatch-sortie-fluide': { nom: 'Output Hatch', genre: 'hatch', fluide: true },
+  'bus-entree': { nom: 'Input Bus', genre: 'hatch' },
+  'bus-sortie': { nom: 'Output Bus', genre: 'hatch' },
   coffre: { nom: 'Super Chest', genre: 'coffre' },
 };
 
@@ -45,6 +60,10 @@ export const reseaux = {
   A: { nom: '', couleur: 'Cyan', css: 'principal' },
   P: { nom: ' du réseau porteur', couleur: 'Yellow', css: 'porteur' },
   B: { nom: ' du sous-réseau', couleur: 'Lime', css: 'sous-reseau' },
+  // Second sous-réseau, puis conduits : câble EU et tuyau, sans lien avec AE2.
+  R: { nom: ' du second sous-réseau', couleur: 'Magenta', css: 'second' },
+  eu: { nom: '', couleur: 'Eu', css: 'eu', conduit: true },
+  fluide: { nom: '', couleur: 'Fluide', css: 'fluide', conduit: true },
 };
 
 // Directions : o/e = colonnes, n/s = lignes, h/b = étages.
@@ -57,7 +76,7 @@ export const directions = {
 export const symboles = {
   C: 'controleur', X: 'controleur-coupe', D: 'dense', S: 'smart',
   E: 'energy-acceptor', B: 'energy-cell', M: 'drive', I: 'interface', A: 'assembleur',
-  p: 'smart@P', b: 'smart@B', V: 'coffre', G: 'machine', '#': 'casing' };
+  p: 'smart@P', b: 'smart@B', r: 'smart@R', e: 'cable-eu', f: 'tuyau', T: 'tank', V: 'coffre', G: 'machine', '#': 'casing' };
 export const VIDE = '.';
 
 // Texture de face, pour la légende et le plan.

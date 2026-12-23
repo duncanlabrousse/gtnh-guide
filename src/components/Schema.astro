@@ -33,7 +33,7 @@ const vues = schema.vues.map((v: any) => {
   const cases = lireVue(schema, v);
   const controle = bilan(cases);
   const liste = [...cases.values()].map((c: any) => {
-    ajouter(nomCase(c), c.def.genre === 'cable' ? `${c.def.dense ? 'dense' : 'smart'}-${(reseaux as any)[c.reseau].couleur}-8` : textureDe(c.objet));
+    ajouter(nomCase(c), c.def.genre === 'cable' ? `${c.def.dense ? 'dense' : 'smart'}-${(reseaux as any)[c.reseau].couleur}-${c.def.conduit ? 0 : 8}` : textureDe(c.objet));
     for (const p of c.pieces) ajouter((pieces as any)[p.piece].nom, texturePiece(p.piece));
     const cable = c.def.genre === 'cable';
     const calcule = cable && controle[c.reseau]?.controleur && c.parent !== undefined;

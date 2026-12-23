@@ -13,6 +13,7 @@ const N = 64;
 const couleurs = {
   Cyan: { noir: '#2f9ba5', blanc: '#e6fbff', bord: '#2f9ba5', eteint: '#1f5560' },
   Yellow: { noir: '#fff7aa', blanc: '#ffffe8', bord: '#d9a400', eteint: '#7a5a00' },
+  Magenta: { noir: '#ff78ff', blanc: '#ffe8ff', bord: '#a03cb0', eteint: '#5c1f66' },
   Lime: { noir: '#7cff4a', blanc: '#e7f7d7', bord: '#3b9c2c', eteint: '#24591c' },
 };
 
@@ -106,6 +107,24 @@ t['hatch-me-entree'] = await dessin(hatch('#58c26a'));
 t['hatch-me-craft'] = await dessin(hatch('#e0b341'));
 t['coffre-cote'] = await dessin(r(0, 0, 16, 16, '#5b6b78') + r(1, 1, 14, 14, '#74889a') + r(1, 7, 14, 1, '#465460'));
 t['coffre-face'] = await dessin(r(0, 0, 16, 16, '#5b6b78') + r(1, 1, 14, 14, '#74889a') + r(3, 3, 10, 10, '#1d2a30') + r(5, 5, 6, 5, '#c79a5b') + r(5, 11, 6, 1, '#6fbf73'));
+
+t.tank = await dessin(r(0, 0, 16, 16, '#5b6b78') + r(1, 1, 14, 14, '#74889a') + r(3, 2, 10, 12, '#1d2a30') + r(4, 6, 8, 7, '#3f8fd6') + r(4, 6, 8, 1, '#8cc4f2'));
+t.coil = await dessin(r(0, 0, 16, 16, '#6b4a35') + [1, 5, 9, 13].map((y) => r(0, y, 16, 2, '#d98a4e') + r(0, y + 2, 16, 1, '#a8602f')).join(''));
+const eclair = r(8, 3, 2, 3, '#ffe14d') + r(6, 6, 4, 2, '#ffe14d') + r(6, 8, 2, 4, '#ffe14d');
+t.batterie = await dessin(acier + vis + r(4, 3, 8, 10, '#1d2a30') + [4, 6, 8, 10].map((y) => r(5, y, 6, 1, '#6fbf73')).join(''));
+t.transformateur = await dessin(acier + vis + r(3, 3, 4, 10, '#b5603a') + r(9, 5, 4, 6, '#e0b341') + r(7, 7, 2, 2, '#4d5358'));
+t.generateur = await dessin(acier + vis + r(4, 2, 8, 11, '#1d2a30') + eclair);
+t.muffler = await dessin(plaque + r(3, 3, 10, 10, '#14191d') + [4, 7, 10].map((y) => r(4, y, 8, 1, '#8b9299')).join(''));
+t.maintenance = await dessin(plaque + r(3, 3, 10, 10, '#23292e') + r(7, 4, 2, 8, '#e5786d') + r(5, 4, 6, 2, '#e5786d'));
+t['hatch-energie'] = await dessin(plaque + r(3, 2, 10, 11, '#23292e') + eclair);
+t['hatch-entree-fluide'] = await dessin(hatch('#3f8fd6') + r(7, 5, 2, 6, '#23292e'));
+t['hatch-sortie-fluide'] = await dessin(hatch('#3f8fd6') + r(5, 7, 6, 2, '#23292e'));
+t['bus-entree'] = await dessin(hatch('#c79a5b') + r(7, 5, 2, 6, '#23292e'));
+t['bus-sortie'] = await dessin(hatch('#c79a5b') + r(5, 7, 6, 2, '#23292e'));
+for (const [n, a, b, c] of [['Eu', '#1c1c20', '#3a3a42', '#c8452f'], ['Fluide', '#8a5a2b', '#c08a4a', '#e6b878']]) {
+  t[`smart-${n}-0`] = await dessin(r(0, 0, 16, 16, a) + r(0, 6, 16, 4, b) + r(0, 7, 16, 1, c));
+  t[`coeur-smart-${n}`] = await dessin(r(0, 0, 16, 16, a) + r(6, 6, 4, 4, c));
+}
 
 const noms = Object.keys(t);
 const cote = Math.ceil(Math.sqrt(noms.length));
