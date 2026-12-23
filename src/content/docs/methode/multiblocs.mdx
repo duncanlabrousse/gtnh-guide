@@ -1,0 +1,268 @@
+---
+title: Construire et exploiter un multibloc
+description: Lire l'infobulle, construire avec l'hologramme, placer les hatches, choisir les réglages, entretenir la machine et trouver pourquoi elle s'arrête.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : une seule méthode pour tous les multiblocs GregTech, de l'Electric Blast Furnace (EBF) aux machines IV.
+- **Tier conseillé** : LV, dès ton premier EBF.
+- **Prérequis** : un Multiblock Structure Hologram Projector et les six outils d'entretien.
+- **À retenir** : pose deux Energy Hatches, répare avant d'allumer, et garde de l'énergie en réserve. Une coupure en pleine recette détruit les ingrédients.<Ref id="Q16813 C16802" />
+
+## Avant de construire : lire l'infobulle
+
+Survole le contrôleur dans NEI et garde **Maj gauche** enfoncé. La structure s'affiche.<Ref id="C16821" /> Lis ces lignes dans l'ordre :
+
+| Ligne | Ce qu'elle décide |
+|---|---|
+| Dimensions | La place à prévoir, avec les câbles et les accès autour |
+| Casings, avec un nombre | Le minimum à poser. Un hatch prend la place d'un casing : trop de hatches font passer sous le minimum.<Ref id="C16822" /> |
+| Position de chaque hatch | « Any casing » ou une couche précise |
+| « matching its average energy hatch tier » | Aucune recette au-dessus du tier de tes hatches<Ref id="C16819" /> |
+| « Energy Hatch limited by Glass Tier » | Le verre plafonne le tier des hatches<Ref id="C16820" /> |
+
+## Construire, étape par étape
+
+Le projecteur montre un hologramme et peut poser les blocs pour toi.
+
+1. **Pose le contrôleur**, puis tourne la structure. Un clic droit avec le Wrench au centre de sa face avant la fait tourner. Accroupi, il la retourne.<Ref id="Q16800" /> Certains multiblocs ne tournent pas.<Ref id="Q16803" />
+2. **Affiche l'hologramme** avec le projecteur. Les détails sont en bas à gauche de l'écran.<Ref id="Q16801" />
+3. **Choisis la variante.** Le nombre de projecteurs dans ta main fixe le tier ou la taille montrée.<Ref id="Q16802" />
+4. **Construis à la main, ou accroupi avec un clic droit sur le contrôleur.** Le projecteur prend alors les blocs de ton inventaire.<Ref id="Q16804" /> La zone doit être vide.<Ref id="Q16805" />
+5. **Vérifie les hatches.** Posés ainsi, ils regardent vers toi, pas forcément vers tes câbles.<Ref id="Q16806" /> S'il n'en pose pas, règle le sous-canal `gt_hatch` du projecteur.<Ref id="C16852" />
+6. **Ouvre le contrôleur** et clique sur **Update Structure**.<Ref id="C16828" />
+
+Le projecteur puise aussi dans ton réseau ME si tu portes un terminal sans fil AE2.<Ref id="Q16807" /> Mets-y les casings, les coils et les hatches avant de commencer.
+
+### Le Matter Manipulator
+
+| Version | Débloqué | Utile pour | Source |
+|---|---|---|---|
+| Prototype | Fin de HV | Formes simples, 32 blocs de portée, sans retirer de bloc | <Ref id="C16849 C16850" /> |
+| MKI | IV | Câbles, échange de blocs, lien avec AE2 | <Ref id="C16851 Q16821" /> |
+| MKII | LuV | Copier un multibloc avec ses réglages, ou le déplacer | <Ref id="C16853 Q16822" /> |
+
+Jusqu'à l'IV, le projecteur suffit pour un multibloc. Le Manipulator sert aux salles et aux rangées de machines. <Conseil />
+
+## Placer les hatches
+
+<Schema id="methode-ebf" legende="L'Energy Hatch, les bus et la maintenance vont dans la couche du bas. Le toit ne prend que des Output Hatches et le Muffler Hatch au centre." />
+
+L'EBF montre bien la règle générale : chaque type de hatch a ses emplacements.<Ref id="C2038 C2039 C2040" /> Il lui faut aussi 16 coils et un centre vide.<Ref id="C2048 Q16817" />
+
+| Tier | Cases d'un bus | Contenance d'un Input ou Output Hatch |
+|---|---|---|
+| LV | 4 | 16 000 L |
+| MV | 9 | 32 000 L |
+| HV | 16 | 64 000 L |
+| EV | 25 | 128 000 L |
+| IV | 36 | 256 000 L |
+
+<Ref id="C16814 C16815 C16816" /> *Calcul : cases = (tier + 1)², contenance = 8 000 × 2 puissance tier, avec LV = 1.*
+
+- **Le tier du bus ou du hatch de fluide fixe sa taille.** Il ne change pas la vitesse.
+- **Un bus d'entrée ne tire rien** du coffre voisin. Un bus de sortie, lui, pousse dedans.<Ref id="G16805" />
+- **Une recette qui rejette un gaz** demande un Output Hatch, ou la destruction des fluides. Sinon l'EBF ne démarre pas.<Ref id="Q16816" />
+- **Les hatches ME** ont leur propre page : [Multiblocs et AE2](/ae2/multiblocs/).
+
+### Deux Energy Hatches
+
+Un Energy Hatch ordinaire accepte 2 A.<Ref id="C2227" /> Mais s'il est seul, la machine ne compte qu'un ampère.<Ref id="C8200 C8201" /> Avec deux, elle les compte tous.
+
+| Hatches | Puissance comptée | Équivaut à |
+|---|---|---|
+| 1 LV | 32 EU/t | 1 A LV |
+| 2 LV | 128 EU/t | 1 A MV |
+| 2 MV | 512 EU/t | 1 A HV |
+| 2 HV | 2 048 EU/t | 1 A EV |
+
+<Ref id="C2200 C2227 C8201" /> *Calcul : 2 hatches × 2 A × 512 = 2 048.*
+
+C'est pourquoi il faut deux hatches MV pour l'inox, à 480 EU/t.<Ref id="Q16808" /> Certaines structures limitent leur nombre : deux ordinaires, ou un seul multi-ampères.<Ref id="C16846" /> Mets le même tier partout.<Conseil />
+
+Un hatch garde très peu d'énergie : 16 896 EU en EV, soit 4 ticks à 2 A.<Ref id="C16817" /> *Calcul : 512 + 8 × 2 048 = 16 896, divisé par 4 096.* Il ne remplace pas un Battery Buffer.
+
+## Ce que la machine fait de ta puissance
+
+<Flux id="flux-multibloc-puissance" legende="La tension décide si la recette passe. La puissance décide combien de fois et à quelle vitesse." />
+
+1. **La recette est-elle permise ?** Le contrôleur compare sa tension à la moyenne des hatches. Beaucoup de machines tolèrent un tier de plus.<Ref id="C8203 C8207" />
+2. **Combien à la fois ?** Un parallèle répète la même recette dans le même cycle.<Ref id="Q16827" /> La puissance disponible en limite le nombre.<Ref id="C8204" />
+3. **À quelle vitesse ?** L'overclock prend ce qui reste.<Ref id="C8205 C8206" /> Chaque cran demande 4 fois plus d'EU/t et divise la durée par 2.<Ref id="C2052 C2053" />
+
+Un cran d'overclock double donc l'énergie par recette. *Calcul : 4 ÷ 2 = 2.* Un second multibloc au même tier double le débit sans ce surcoût.<Ref id="G16814" /> Le détail est dans [Comprendre l'énergie](/energie/comprendre/), et les exemples IV dans [L'usine IV](/avance/multiblocs-iv/).
+
+## Les réglages du contrôleur
+
+| Réglage | Au départ | Quand le changer | Source |
+|---|---|---|---|
+| **Input Separation** | Activé si la machine l'accepte | Garde-le si chaque bus porte sa propre recette. Coupe-le si les ingrédients d'une recette sont répartis sur plusieurs bus. | <Ref id="C16810 Q16814" /> |
+| **Batch Mode** | Activé si la machine l'accepte | Coupe-le pour tester une petite série | <Ref id="C16808" /> |
+| **Lock Recipe** | Coupé | Active-le pour une machine à recette unique | <Ref id="G16803" /> |
+| **Voiding Mode** | Void Nothing | Seulement pour un sous-produit que tu acceptes de perdre | <Ref id="C16811 C16812" /> |
+
+- **Input Separation** sépare les objets, pas les fluides. Chaque bus doit alors avoir son circuit programmé.<Ref id="G16802" />
+- **Les couleurs** séparent aussi les fluides. Deux entrées peintes de couleurs différentes ne se mélangent jamais. Une entrée sans couleur va avec toutes.<Ref id="Q16819 Q16820" />
+- **Batch Mode** ne produit pas plus vite : il allège le serveur.<Ref id="G16801" /> Il regroupe jusqu'à 128 recettes, si une recette dure moins de 128 ticks, soit 6,4 s.<Ref id="C16806 C16807" />
+- **Lock Recipe** retient la prochaine recette lancée.<Ref id="C16841" /> Lance donc la bonne en premier.
+- **Power Switch** éteint la machine, mais laisse finir la recette en cours.<Ref id="G16804" />
+- **Au Wire Cutter**, accroupi, tu changes le Batch Mode sans ouvrir la fenêtre.<Ref id="C16809" /> Le Screwdriver dépend de la machine : sur l'EBF, il change l'Input Separation.<Ref id="C16842" />
+- **Un Data Orb** copie les réglages des hatches d'un multibloc vers un autre.<Ref id="C16844 C16845" />
+
+## L'entretien
+
+Un multibloc neuf a **les six problèmes à la fois** : il refuse de démarrer.<Ref id="C16800 C8353" /> Répare-le avant tout.
+
+| Message | Outil |
+|---|---|
+| Pipe is loose | Wrench |
+| Screws are loose | Screwdriver |
+| Something is stuck | Soft Mallet |
+| Platings are dented | Hammer |
+| Circuitry burned out | Soldering Iron |
+| That doesn't belong there | Crowbar |
+
+<Ref id="G16806" />
+
+La machine marche avec un problème, mais elle consomme plus. Sa vitesse ne change pas.
+
+| Problèmes | Consommation |
+|---|---|
+| 1 | + 11 % |
+| 2 | + 25 % |
+| 3 | + 43 % |
+| 5 | + 100 % |
+| 6 | Arrêt |
+
+<Ref id="C16801 Q16815 C8353" /> *Calcul : 1 ÷ (1 - 0,1 × nombre). Pour 3 : 1 ÷ 0,7 = 1,43.*
+
+Ce surcoût peut dépasser ce que tes hatches reçoivent, et couper la machine. Un tirage a lieu toutes les 50 s de marche environ, avec 1 chance sur 6 000.<Ref id="C8351 C8352" /> *Calcul : 6 000 × 50 s = 83 h de marche en moyenne.* Une machine arrêtée ne s'use pas.<Ref id="G16807" />
+
+### Automatiser l'entretien
+
+| Solution | Quand | Ce qu'elle demande | Source |
+|---|---|---|---|
+| Tool Box | LV | Un clic droit, tous les outils dedans | <Ref id="G16809" /> |
+| Duct Tape | MV | Un rouleau, tout est réparé | <Ref id="Q16825" /> |
+| Wand Focus: Maintenance | HV | Une baguette Thaumcraft et du vis | <Ref id="G16810" /> |
+| Drone Centre | IV | Un drone, et un Drone Downlink Module par machine | <Ref id="C8358 Q8202 Q16823" /> |
+| Auto Maintenance Hatch | LuV | Des consommables à chaque réparation, dont 4 Duct Tape | <Ref id="C8354 C16843" /> |
+| Auto-Taping Maintenance Hatch | UV | Rien | <Ref id="G16820" /> |
+
+Un drone T1 couvre 128 blocs et casse vers 8 h en moyenne. Le T2 couvre 512 blocs et tient environ 48 h.<Ref id="Q16824" /> Garde des drones d'avance dans le bus du Drone Centre.<Conseil />
+
+Avant l'IV, pose un **Needs Maintenance cover** : il émet un signal redstone quand il faut réparer.<Ref id="Q16812" /> Relie-le à une lampe. Un panneau Nuclear Control affiche aussi l'état d'un contrôleur.<Ref id="Q16826" />
+
+## Partager des murs
+
+<Schema id="methode-murs" legende="Deux EBF côte à côte partagent une paroi : une seule Maintenance Hatch, un seul Output Bus et 26 coils au lieu de 32." />
+
+Deux multiblocs peuvent utiliser les mêmes blocs.<Ref id="Q16809" /> *Calcul : 2 × 16 coils, moins 2 couches × 3 coils communes = 26.*
+
+| Élément | Partager ? |
+|---|---|
+| Casings et coils | Oui |
+| Output Bus et Output Hatch | Oui, s'ils se vident assez vite <Conseil /> |
+| Maintenance Hatch | Oui, mais il faut une réparation par machine<Ref id="G16808" /> |
+| Input Bus | Oui, si les deux font la même chose <Conseil /> |
+| Energy Hatch | Déconseillé : les deux machines se partagent ses ampères<Ref id="Q16810 Q16818" /> |
+| Muffler Hatch | Selon la forme. Deux EBF côte à côte ne le peuvent pas : chacun le veut au centre de son toit.<Ref id="C2040" /> |
+
+## Muffler et pollution
+
+- **Laisse un bloc d'air devant le Muffler Hatch.** Un tuyau ou un câble suffit à le boucher, et la machine s'arrête.<Ref id="C8361 C8362" />
+- **Monte son tier** pour polluer moins : 12,5 % de moins par tier au-dessus de LV.<Ref id="C8360" />
+- **Éloigne tes cultures.** Jamais d'EBF dans leur chunk.<Ref id="Q16811" />
+- **Répartis les grosses machines** sur plusieurs chunks. Le smog commence à 550 000 de pollution, le poison à 750 000.<Ref id="C8369 C8370" />
+
+## Le multibloc est arrêté : diagnostic
+
+<Flux id="flux-multibloc-panne" legende="Regarde d'abord le message du contrôleur, puis suis les questions dans l'ordre." />
+
+Depuis la 2.9, le contrôleur nomme ce qui manque et donne sa position.<Ref id="G16816" />
+
+### La structure est incomplète
+
+1. **Lis l'erreur.** « Missing » nomme un hatch absent. « Not enough casings » donne le minimum et le compte actuel. « Expects » donne le bloc attendu et ses coordonnées.<Ref id="C16822 C16823 C16824" />
+2. **Clique sur Highlight block in world.** Le bloc fautif reste entouré 10 s.<Ref id="C16826 C16827" />
+3. **Compare le nom exact du bloc.** Certains casings se ressemblent beaucoup.<Ref id="G16817" />
+4. **Cherche un intrus** dans les parties creuses, même une lumière de Thaumcraft.<Ref id="Q16817" />
+5. **« Not chunk loaded »** : une partie du multibloc est dans un chunk non chargé.<Ref id="C16825" /> Charge toute la structure.<Ref id="G16813" />
+6. **Clique sur Update Structure**, ou attends 2,5 s après ta correction.<Ref id="C16804" />
+
+### Les autres messages
+
+| Message | Cause | Remède | Source |
+|---|---|---|---|
+| Shut down due to power loss | Énergie insuffisante en pleine recette | Réserve, câbles, second hatch, puis rallume à la main | <Ref id="C16829 C16803" /> |
+| Shut down due to machine damage | Six problèmes d'entretien | Répare, puis rallume | <Ref id="C16831" /> |
+| Shut down due to incomplete structure | Un bloc retiré ou un chunk déchargé | Voir plus haut | <Ref id="C16830" /> |
+| Failed to output the pollution | Muffler Hatch absent ou bouché | Libère le bloc devant lui | <Ref id="C16832" /> |
+| Not enough item output space | Bus de sortie plein, souvent d'un sous-produit | Vide-le, puis règle son surplus | <Ref id="C16834" /> |
+| Not enough fluid output space | Output Hatch plein ou absent | Ajoute-le, ou détruis ce fluide | <Ref id="C16835" /> |
+| No valid recipe found | Ingrédients, circuit ou séparation | Voir la liste plus bas | <Ref id="C16833" /> |
+| Recipe needs a higher voltage | Hatches d'un tier trop bas | Monte leur tier | <Ref id="C16837" /> |
+| Recipe needs more power to start | Pas assez d'ampères | Ajoute un Energy Hatch | <Ref id="C16836" /> |
+| Recipe needs more heat to start | Coils trop faibles | Monte leur tier | <Ref id="C16838" /> |
+| Machine doesn't match to locked recipe | Lock Recipe garde une autre recette | Déverrouille | <Ref id="C16839" /> |
+| Machine turned off due to crash | Erreur du jeu | Préviens l'administrateur du serveur | <Ref id="C16840" /> |
+
+### « No valid recipe found »
+
+1. Compare les quantités avec NEI, circuit programmé compris.
+2. Regroupe les objets dans **un seul bus**, ou coupe Input Separation.<Ref id="Q16814" />
+3. Vérifie la **couleur** des hatches.<Ref id="Q16819" />
+4. Retire un reste d'une autre recette, puis essaie une seule recette à la main. <Conseil />
+
+Après une panne générale, `/powerfails clear` efface les alertes.<Ref id="G16815" /> Les machines restent éteintes : rallume-les une par une, avec leurs ingrédients recomptés.
+
+## Quand un multibloc bat les machines simples
+
+Le guide en jeu affirme qu'un multibloc est toujours meilleur que sa version simple.<Ref id="G16812" /> C'est vrai pour la vitesse, pas toujours pour ton temps.
+
+| Situation | Choix conseillé |
+|---|---|
+| Une recette répétée des centaines de fois | Multibloc |
+| Une recette réservée aux multiblocs | Multibloc, pas le choix |
+| Quelques pièces de temps en temps | Machine simple |
+| Une alimentation encore instable | Machine simple : elle reprend sa recette, un multibloc la perd<Ref id="G16819" /> |
+
+Ce tri est un avis.<Conseil /> En IV, suis l'ordre d'achat de [L'usine IV](/avance/multiblocs-iv/).
+
+## Recommandé
+
+<Recommande>
+- **Un Battery Buffer entre le réseau électrique et chaque gros multibloc.** Une coupure en pleine recette coûte les ingrédients.<Ref id="Q16813" /> <Conseil />
+- **Un premier essai avec une seule recette**, avant de brancher l'automatisation. <Conseil />
+- **Lock Recipe** sur une machine qui ne fait qu'un produit. <Conseil />
+- **Un accès libre** au contrôleur et au Maintenance Hatch. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Un seul Energy Hatch.** Il accepte 2 A, mais la machine n'en compte qu'un.<Ref id="C8201" />
+- **Allumer sans réparer.** Le contrôleur s'arrête aussitôt.<Ref id="C16800 C8353" />
+- **Tout détruire par défaut.** Le mode complet peut aussi jeter ton produit principal.<Ref id="C16812" />
+- **Un multibloc à cheval sur un chunk non chargé.**<Ref id="G16813" />
+</AEviter>
+
+## Pièges et pannes
+
+- **Il a redémarré, mais la recette est perdue.** C'est normal après une coupure : l'arrêt efface le cycle.<Ref id="C16802 Q16813" />
+- **Il tourne trop lentement.** Compte tes Energy Hatches, puis vérifie qu'ils reçoivent tous leurs ampères.
+- **Il consomme plus que prévu.** Regarde les problèmes d'entretien.<Ref id="Q16815" />
+- **Il bloque après des heures de marche.** Un sous-produit a rempli sa sortie. Voir [Automatiser](/methode/automatiser/).
+
+## Sources
+
+<Sources />

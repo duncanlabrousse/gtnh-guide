@@ -1,0 +1,231 @@
+{
+  "flux-automatiser-choix": {
+    "titre": "Quel mode pour cette ligne ?",
+    "alt": "Un produit utilisé tous les jours et consommé en vrac se fait en passif avec un plafond. Un produit courant mais varié se tient en stock minimum. Un produit rare se fabrique à la demande.",
+    "noeuds": {
+      "d": {
+        "t": "Un produit à fabriquer",
+        "g": "entree"
+      },
+      "q1": {
+        "t": "Utilisé chaque semaine ?",
+        "g": "choix"
+      },
+      "dem": {
+        "t": "À la demande",
+        "s": "un pattern",
+        "g": "sortie"
+      },
+      "q2": {
+        "t": "Matière de base ?",
+        "s": "fluide, minerai, carburant",
+        "g": "choix"
+      },
+      "st": {
+        "t": "Stock minimum",
+        "s": "un seuil, un lot",
+        "g": "sortie"
+      },
+      "pa": {
+        "t": "Passif",
+        "s": "elle coule seule"
+      },
+      "pl": {
+        "t": "Plafond",
+        "s": "arrêt ou trop-plein",
+        "g": "verrou"
+      }
+    },
+    "liens": [
+      [
+        "d",
+        "q1"
+      ],
+      [
+        "q1",
+        "dem",
+        "non"
+      ],
+      [
+        "q1",
+        "q2",
+        "oui"
+      ],
+      [
+        "q2",
+        "st",
+        "non"
+      ],
+      [
+        "q2",
+        "pa",
+        "oui"
+      ],
+      [
+        "pa",
+        "pl"
+      ]
+    ]
+  },
+  "flux-automatiser-indium": {
+    "titre": "Une ligne dimensionnée : l'Indium",
+    "alt": "Galena, Sphalerite et acide donnent l'Indium Concentrate, que l'aluminium change en Indium Dust. La Lead-Zinc Solution passe à l'Electrolyzer, l'étape la plus lente, et son soufre refait l'acide.",
+    "noeuds": {
+      "min": {
+        "t": "Minerais purifiés",
+        "s": "27 Galena, 9 Sphalerite",
+        "g": "entree"
+      },
+      "ac": {
+        "t": "Sulfuric Acid",
+        "s": "36 000 L, en boucle",
+        "g": "produit"
+      },
+      "a": {
+        "t": "LCR, circuit 8",
+        "s": "8 s"
+      },
+      "al": {
+        "t": "Aluminium Dust",
+        "s": "36",
+        "g": "entree"
+      },
+      "b": {
+        "t": "LCR, circuit 9",
+        "s": "22,5 s"
+      },
+      "in": {
+        "t": "Indium Dust",
+        "s": "1",
+        "g": "sortie"
+      },
+      "lz": {
+        "t": "Lead-Zinc Solution",
+        "s": "72 000 L",
+        "g": "produit"
+      },
+      "c": {
+        "t": "Electrolyzer",
+        "s": "135 s : le goulot",
+        "g": "verrou"
+      },
+      "sp": {
+        "t": "Lead, Silver, Zinc",
+        "s": "27, 9 et 9",
+        "g": "sortie"
+      },
+      "so": {
+        "t": "Sulfur Dust",
+        "s": "36",
+        "g": "produit"
+      },
+      "d": {
+        "t": "LCR, circuit 7",
+        "s": "52 s, avec Oxygen et Water"
+      }
+    },
+    "liens": [
+      [
+        "min",
+        "a"
+      ],
+      [
+        "ac",
+        "a"
+      ],
+      [
+        "a",
+        "b",
+        "concentrate"
+      ],
+      [
+        "al",
+        "b"
+      ],
+      [
+        "b",
+        "in"
+      ],
+      [
+        "b",
+        "lz"
+      ],
+      [
+        "lz",
+        "c"
+      ],
+      [
+        "c",
+        "sp"
+      ],
+      [
+        "c",
+        "so"
+      ],
+      [
+        "so",
+        "d"
+      ],
+      [
+        "d",
+        "ac",
+        "acide",
+        "retour"
+      ]
+    ]
+  },
+  "flux-automatiser-ordre": {
+    "titre": "La ligne à finir à chaque tier",
+    "alt": "De Steam à IV, une priorité par tier : le Coke, puis les Coke Ovens en rangée, le carburant et les gaz, l'inox, le titane avec AE2, enfin le platine.",
+    "noeuds": {
+      "s": {
+        "t": "Steam : Coal Coke",
+        "s": "Coke Oven Hatches",
+        "g": "entree"
+      },
+      "l": {
+        "t": "LV : Coke en rangée",
+        "s": "puis minerais et Rubber"
+      },
+      "m": {
+        "t": "MV : carburant",
+        "s": "puis Polyethylene et gaz"
+      },
+      "h": {
+        "t": "HV : Stainless Steel",
+        "s": "puis titane et PTFE"
+      },
+      "e": {
+        "t": "EV : titane, stocks AE2",
+        "s": "puis tungstène et Indium"
+      },
+      "i": {
+        "t": "IV : platine",
+        "s": "puis Rhodium et Radon",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "s",
+        "l"
+      ],
+      [
+        "l",
+        "m"
+      ],
+      [
+        "m",
+        "h"
+      ],
+      [
+        "h",
+        "e"
+      ],
+      [
+        "e",
+        "i"
+      ]
+    ]
+  }
+}

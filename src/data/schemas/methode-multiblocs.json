@@ -1,0 +1,197 @@
+{
+  "methode-ebf": {
+    "alt": "Un Electric Blast Furnace de 3 × 3 × 4. En bas, le contrôleur au sud, la Maintenance Hatch à côté, deux Energy Hatches au nord, un Input Bus et un Input Hatch à l'ouest, un Output Bus à l'est. Au-dessus, deux anneaux de coils autour d'un centre vide, puis un toit avec le Muffler Hatch au centre et un Output Hatch.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "u": "muffler:h",
+      "n": "hatch-energie:n",
+      "m": "maintenance:s",
+      "2": "bus-entree:o",
+      "1": "hatch-entree-fluide:o",
+      "O": "bus-sortie:e",
+      "g": "hatch-sortie-fluide:h"
+    },
+    "noms": {
+      "K": "Electric Blast Furnace",
+      "#": "Heat Proof Machine Casing",
+      "o": "Coil Block"
+    },
+    "vues": [
+      {
+        "titre": "Four complet",
+        "etages": [
+          [
+            "n#n",
+            "2#O",
+            "1Km"
+          ],
+          [
+            "ooo",
+            "o.o",
+            "ooo"
+          ],
+          [
+            "ooo",
+            "o.o",
+            "ooo"
+          ],
+          [
+            "g##",
+            "#u#",
+            "###"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 4.6,
+            "z": 1.5,
+            "texte": "Muffler Hatch, air au-dessus"
+          },
+          {
+            "x": 1.5,
+            "y": 1.2,
+            "z": 3.5,
+            "texte": "Contrôleur"
+          },
+          {
+            "x": 3.5,
+            "y": 2.5,
+            "z": 1.5,
+            "texte": "16 coils"
+          }
+        ],
+        "angle": [
+          1.0,
+          0.6
+        ]
+      },
+      {
+        "titre": "Couche du bas seule",
+        "etages": [
+          [
+            "n#n",
+            "2#O",
+            "1Km"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 1.5,
+            "z": -0.3,
+            "texte": "2 Energy Hatches"
+          },
+          {
+            "x": -0.4,
+            "y": 1.5,
+            "z": 2,
+            "texte": "Entrées"
+          },
+          {
+            "x": 3.5,
+            "y": 1.5,
+            "z": 1.5,
+            "texte": "Output Bus"
+          }
+        ],
+        "angle": [
+          1.0,
+          0.8
+        ]
+      }
+    ]
+  },
+  "methode-murs": {
+    "alt": "Deux Electric Blast Furnaces collés, 5 blocs de large au lieu de 6. La paroi commune porte la Maintenance Hatch à l'avant et l'Output Bus à l'arrière. Chaque four garde ses deux Energy Hatches, son Input Bus et son Muffler Hatch.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "u": "muffler:h",
+      "n": "hatch-energie:n",
+      "m": "maintenance:s",
+      "2": "bus-entree:o",
+      "3": "bus-entree:e",
+      "O": "bus-sortie:n"
+    },
+    "noms": {
+      "K": "Electric Blast Furnace",
+      "#": "Heat Proof Machine Casing",
+      "o": "Coil Block"
+    },
+    "vues": [
+      {
+        "titre": "Deux fours, une paroi commune",
+        "etages": [
+          [
+            "nnOnn",
+            "2###3",
+            "#KmK#"
+          ],
+          [
+            "ooooo",
+            "o.o.o",
+            "ooooo"
+          ],
+          [
+            "ooooo",
+            "o.o.o",
+            "ooooo"
+          ],
+          [
+            "#####",
+            "#u#u#",
+            "#####"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 4.6,
+            "z": 1.5,
+            "texte": "Un Muffler Hatch par four"
+          },
+          {
+            "x": 2.5,
+            "y": 1.2,
+            "z": 3.6,
+            "texte": "Maintenance commune"
+          }
+        ],
+        "angle": [
+          0.7,
+          0.6
+        ]
+      },
+      {
+        "titre": "Couche du bas",
+        "etages": [
+          [
+            "nnOnn",
+            "2###3",
+            "#KmK#"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 1.5,
+            "z": -0.3,
+            "texte": "Output Bus commun"
+          },
+          {
+            "x": 2.5,
+            "y": 1.4,
+            "z": 3.4,
+            "texte": "Maintenance commune"
+          }
+        ],
+        "angle": [
+          0.7,
+          0.8
+        ]
+      }
+    ]
+  }
+}

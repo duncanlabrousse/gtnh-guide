@@ -1,0 +1,219 @@
+---
+title: Quoi automatiser, quand et comment
+description: Choisir ce qui mérite une ligne, la dimensionner avec un exemple chiffré, prévoir tampons et surplus, et suivre un ordre de priorité de Steam à IV.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : décider quelle ligne construire, et à quelle taille, avant de poser la première machine.
+- **Tier conseillé** : dès Steam pour le charbon et le Coke. AE2 change la méthode en EV.<Ref id="Q17" />
+- **Prérequis** : savoir lire une recette dans NEI, et une alimentation qui tient la charge.
+- **À retenir** : trouve l'étape la plus lente, calcule le nombre de machines, puis donne une sortie à chaque sous-produit.
+
+## Est-ce que ça vaut une ligne ?
+
+Réponds aux quatre questions. Deux « oui » suffisent. <Conseil />
+
+| Question | Exemple de « oui » |
+|---|---|
+| En as-tu besoin toutes les semaines ? | Acier, plastique, acide |
+| La recette a-t-elle plus de trois étapes ? | Titane, Indium |
+| Ton prochain tier en demande-t-il des centaines ? | L'alliage de la prochaine coque |
+| Est-ce qu'une autre ligne s'arrête sans lui ? | Oxygen, carburant |
+
+À l'inverse, ne construis rien pour un objet unique ou pour une machine que tu fabriqueras deux fois. Un simple pattern suffit : voir [Autocraft avec GregTech](/ae2/autocraft-gregtech/).
+
+## Passif, à la demande ou stock minimum
+
+<Flux id="flux-automatiser-choix" legende="Trois façons de démarrer une ligne. Le bon choix dépend de la fréquence et du surplus." />
+
+| Mode | La ligne tourne… | Bon pour | Risque |
+|---|---|---|---|
+| **Passif** | Tant qu'il reste de la matière | Fluides de base, minerais, carburant | Elle finit par tout remplir sans plafond<Ref id="G1004" /> |
+| **À la demande** | Quand tu lances un craft | Pièces variées, petites séries | Tu attends à chaque fois |
+| **Stock minimum** | Quand le stock passe sous un seuil | Circuits, plaques, lingots courants | Il faut un CPU libre<Ref id="C1003" /> |
+
+Avant AE2, le passif avec un plafond est presque ton seul choix. Ensuite, passe les pièces en stock minimum et garde le passif pour les matières de base. <Conseil />
+
+Le montage de chaque mode est ailleurs : [Intégrer une ligne au réseau](/lignes/integrer-au-reseau/) et [Stocks minimum](/ae2/stocks-minimum/).
+
+## Dimensionner une ligne
+
+La méthode tient en cinq étapes :
+
+1. **Fixe un débit**, par exemple 30 unités par heure.
+2. **Ramène chaque étape à une unité finie.** Note la durée totale que cette étape y passe.
+3. **Trouve le goulot** : l'étape la plus longue. Elle seule fixe le débit.
+4. **Compte les machines** : durée par unité, divisée par le temps disponible par unité. Arrondis au-dessus.
+5. **Multiplie les entrées et les sorties** par le débit. Vérifie que tu peux les fournir et les vider.
+
+### Exemple : 30 Indium Dust par heure
+
+L'Indium sert en grande quantité plus tard, et la quête EV conseille de l'automatiser vite.<Ref id="Q4011" />
+
+<Flux id="flux-automatiser-indium" legende="Quantités pour 1 Indium Dust. L'étape la plus lente est la dernière, celle qui ne produit que des sous-produits." />
+
+**Pour 1 Indium Dust :**
+
+| Étape | Entrées | Sorties | Temps par Indium | Source |
+|---|---|---|---|---|
+| 1. Large Chemical Reactor (LCR), circuit 8 | 27 Purified Galena Ore, 9 Purified Sphalerite Ore, 36 000 L de Sulfuric Acid | 72 000 L d'Indium Concentrate | 8 s | <Ref id="C17000 C17001 C17002 C17003" /> |
+| 2. LCR, circuit 9 | 36 Aluminium Dust, 72 000 L d'Indium Concentrate | 1 Indium Dust, 72 000 L de Lead-Zinc Solution | 22,5 s | <Ref id="C17004 C17005 C17006 C17007" /> |
+| 3. Electrolyzer | 72 000 L de Lead-Zinc Solution, en 9 cycles | 27 Lead, 9 Silver, 9 Zinc, 36 Sulfur Dust, 18 000 L de Water | 135 s | <Ref id="C17008 C17009 C17010 Q17010" /> |
+
+*Calcul, étape 3 : 72 000 ÷ 8 000 = 9 cycles, × 15 s = 135 s. Un cycle rend 3 Lead, 1 Silver, 1 Zinc, 4 Sulfur Dust et 2 000 L d'eau.*
+
+**Le nombre de machines.** 30 par heure, c'est une unité toutes les 120 s. *Calcul : 3 600 ÷ 30.*
+
+| Étape | Calcul | Occupation | Machines |
+|---|---|---|---|
+| 1. LCR en HV | 8 ÷ 120 | 7 % | 1, peu occupé |
+| 2. LCR en HV | 22,5 ÷ 120 | 19 % | Le même peut suffire |
+| 3. Electrolyzer HV | 135 ÷ 120 | 113 % | **2** |
+| 3. Electrolyzer EV | 67,5 ÷ 120 | 56 % | 1 |
+
+Le goulot est donc l'Electrolyzer. Ajouter un LCR ne changerait rien. Le passage en EV divise la durée par 2 mais multiplie les EU/t par 4.<Ref id="C2052 C2053" /> Deux machines HV coûtent deux fois moins d'énergie qu'une EV.
+
+**Les entrées et sorties par heure**, en multipliant par 30 :
+
+| À fournir | Par heure | À vider | Par heure |
+|---|---|---|---|
+| Purified Galena Ore | 810 | Lead Dust | 810 |
+| Purified Sphalerite Ore | 270 | Silver Dust | 270 |
+| Aluminium Dust | 1 080 | Zinc Dust | 270 |
+| Sulfuric Acid | 1 080 000 L | Sulfur Dust | 1 080 |
+| | | Water | 540 000 L |
+
+Ce tableau répond à la vraie question : as-tu 1 080 Aluminium Dust par heure à dépenser ? Aucune étape ne les rend. Sinon, vise 5 ou 10 Indium par heure. <Conseil />
+
+**L'énergie moyenne.** Pour 1 Indium : 811 200 EU sans compter l'acide, soit 338 EU/t à ce débit. *Calcul : 8 × 20 × 480 + 22,5 × 20 × 480 + 135 × 20 × 192 = 811 200, divisé par 2 400 ticks.* Une recette HV prend 480 EU/t.<Ref id="C2054" /> Prévois le pic, pas la moyenne : tout peut tourner en même temps.
+
+**La taille des hatches.** Un cycle demande 72 000 L d'un coup. Un Input Hatch HV en tient 64 000, un EV 128 000.<Ref id="C16815" /> Il faut donc des hatches EV en entrée et en sortie.<Ref id="C16816" />
+
+**La boucle utile.** Au LCR avec le circuit 7, 9 Sulfur Dust donnent 9 000 L d'acide en 13 s, avec 27 000 L d'Oxygen et 9 000 L de Water.<Ref id="C17011 C17012" /> Les 36 Sulfur Dust rendus refont donc exactement les 36 000 L d'acide. *Calcul : 4 cycles de 13 s, soit 52 s par Indium et 43 % d'un LCR.* Il reste à fournir 108 000 L d'Oxygen par Indium, et à amorcer la première charge.
+
+## Tampons, débordement et destruction
+
+### La taille d'un tampon
+
+Un tampon absorbe un arrêt ou un à-coup. Il ne corrige pas un goulot.
+
+**Taille = débit × durée à couvrir.** Un Super Tank I tient 4 000 000 L.<Ref id="Q17002" /> Pour l'acide de l'exemple, il couvre 3,7 h. *Calcul : 4 000 000 ÷ 1 080 000.*
+
+- **Avant une machine rapide** : assez pour un cycle complet, au minimum.
+- **Avant un multibloc gourmand** : une heure de consommation. <Conseil />
+- **Après la dernière machine** : assez pour ton absence habituelle, puis un plafond. <Conseil />
+
+### Le débordement sans AE2
+
+<Schema id="methode-trop-plein" legende="Le petit tank reçoit le fluide et le passe au grand. Quand le grand est plein, le petit se remplit, et son cover détruit le surplus." />
+
+Une machine dont la sortie est pleine ne lance plus rien, même si le produit bloqué ne t'intéresse pas.<Ref id="C17013" /> Quelques parades :
+
+| Outil | Effet | Source |
+|---|---|---|
+| Cover Overflow Valve sur un petit tank | Détruit le fluide au-dessus du niveau réglé | <Ref id="Q17000" /> |
+| Super Tank, Overflow Voiding Mode | Détruit ce qui dépasse quand il est plein | <Ref id="C17014" /> |
+| Super Chest, Overflow Voiding Mode | La même chose pour un objet | <Ref id="C424" /> |
+| Void Upgrade sur un Drawer | Détruit le surplus d'objets | <Ref id="Q3629" /> |
+| Restrictive Item Pipe | Envoie le trop-plein ailleurs, en dernier choix | <Ref id="Q17004" /> |
+| Voiding Mode d'un multibloc | Détruit ce qui ne rentre pas en sortie | <Ref id="C16812" /> |
+
+L'exemple classique est la Centrifuge à air : l'excès de Nitrogen arrête l'Oxygen.<Ref id="Q17001" /> Un trop-plein sur le Nitrogen règle le problème.
+
+Avec AE2, utilise une cellule partitionnée et une Overflow Void Card.<Ref id="C408" />
+
+## Les sous-produits
+
+Avant de construire, donne une place à **chaque** sortie. Suis cet ordre :
+
+1. **Le réutiliser dans la ligne.** Le Sulfur de l'exemple refait l'acide.
+2. **Le stocker avec un plafond**, s'il sert ailleurs. Le Lead et le Silver vont dans ton stock.
+3. **Le détruire au-delà du plafond.** Fais-le au dernier moment, jamais à la sortie de la machine. <Conseil />
+
+Deux cas demandent un montage à part :
+
+- **Les Tiny Piles** : un Type Filter, un Chest Buffer réglé sur 9 et un Packager les réunissent.<Ref id="Q17005" /> Garde les Super Buffers presque vides : pleins, ils ralentissent le serveur.<Ref id="Q17006" />
+- **Les sorties à chance** : ne les écris jamais dans un pattern.<Ref id="Q603" />
+
+## L'ordre de priorité, de Steam à IV
+
+<Flux id="flux-automatiser-ordre" legende="Une ligne par tier à finir avant de monter. Le reste peut attendre." />
+
+L'ordre est un avis de joueur ; les liens donnent le détail de chaque tier. <Conseil />
+
+| Tier | D'abord | Ensuite | Laisse à la main | Page |
+|---|---|---|---|---|
+| **Steam** | Coke Oven avec ses Coke Oven Hatches<Ref id="Q3248" /> | Eau et combustible des boilers | Circuits, bronze | [Steam](/progression/steam/) |
+| **LV** | Une rangée de Coke Ovens, murs partagés<Ref id="Q3437" /> | Minerais au Steam Purifier<Ref id="Q3440" />, Rubber vers l'Assembler<Ref id="Q3419" /> | Aluminium, circuits | [LV](/progression/lv/) |
+| **MV** | Le carburant | Polyethylene, Oxygen, Nitrogen, Hydrogen, Rubber<Ref id="Q17003" /> | Pièces de machines | [MV](/progression/mv/) |
+| **HV** | Stainless Steel et acides | Première série de titane, puis PTFE | Fusée, circuits rares | [HV](/progression/hv/) |
+| **EV** | Titane, puis stocks minimum avec AE2 | Tungstène, Indium<Ref id="Q4011" /> | Pièces d'espace | [EV](/progression/ev/) |
+| **IV** | [Platine](/lignes/platine/) et ses métaux | Rhodium-Plated Palladium<Ref id="Q17009" />, Radon<Ref id="Q4206" /> | Contrôleurs de multiblocs | [IV](/progression/iv/) |
+
+Deux règles valent à tous les tiers :
+
+- **L'énergie passe avant tout.** Une ligne sans courant perd ses ingrédients si elle passe par un multibloc.<Ref id="Q16813" />
+- **Ne refais pas tout à chaque tier.** Une ligne qui suffit reste en place. Améliore seulement le goulot. <Conseil />
+
+## Mettre en service
+
+1. **Lance un seul cycle à la main**, machine par machine. Compare les sorties avec NEI.
+2. **Lance dix cycles** avec l'automatisation. Rien ne doit rester dans une machine à la fin.
+3. **Remplis exprès un sous-produit.** La ligne doit continuer, ou s'arrêter proprement.
+4. **Coupe l'entrée, puis remets-la.** La ligne doit repartir seule.
+5. **Mesure une heure réelle.** Compare avec ton calcul. Un écart de plus de 20 % cache un goulot oublié. <Conseil />
+
+Le contrôle propre à une ligne AE2 est dans [Intégrer une ligne au réseau](/lignes/integrer-au-reseau/).
+
+## Surveiller
+
+| Outil | Ce qu'il dit | Source |
+|---|---|---|
+| Fenêtre d'un multibloc | Le débit de la recette en cours, jusqu'au débit par heure | <Ref id="C17015" /> |
+| Portable Scanner sur un contrôleur | Le nombre de recettes terminées depuis la pose | <Ref id="G17000" /> |
+| Needs Maintenance cover | Un signal redstone quand il faut réparer | <Ref id="Q16812" /> |
+| Panneau Nuclear Control | L'état d'une machine GregTech à distance | <Ref id="Q16826" /> |
+| Drone Centre, en IV | L'énergie, les objets et les fluides de toutes les machines reliées | <Ref id="Q17011" /> |
+
+Pour mesurer un débit réel, relève le compteur du Portable Scanner à une heure d'intervalle. La différence donne le nombre de recettes par heure.
+
+## Recommandé
+
+<Recommande>
+- **Une ligne à la fois.** Finis ses surplus et ses tests avant d'ouvrir la suivante. <Conseil />
+- **Une marge de 20 %** sur le goulot, pas sur le reste. <Conseil />
+- **Un nom sur chaque machine et chaque tank**, avec le circuit programmé attendu. <Conseil />
+- **Le chunk chargé** pour une ligne passive. Un chunk non chargé ne fait rien tourner.<Ref id="Q1116" /> Seul un World Anchor tient après un redémarrage du serveur.<Ref id="Q17008" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Automatiser le produit avant ses matières.** La ligne s'arrête au bout d'une heure. <Conseil />
+- **Doubler toutes les machines.** Seul le goulot compte.
+- **Monter une machine d'un tier pour gagner en débit** quand une seconde suffit. L'overclock double l'énergie par recette.<Ref id="C2052 C2053" />
+- **Mélanger plusieurs recettes sans filtre.** Un Regulator envoie des lots fixes et évite de boucher la machine.<Ref id="Q17007" />
+- **Un gros réseau de tuyaux ProjectRed.** Il ralentit le serveur, et AE2 le remplacera.<Ref id="Q3438" />
+</AEviter>
+
+## Pièges et pannes
+
+- **La ligne s'arrête, les entrées sont pleines.** Cherche une sortie pleine. C'est souvent un sous-produit oublié.<Ref id="C17013" />
+- **Le débit réel est la moitié du calcul.** Vérifie les EU reçus, le nombre d'Energy Hatches et le tier de chaque machine. Voir [Construire et exploiter un multibloc](/methode/multiblocs/).
+- **Une boucle s'arrête un jour.** Une petite perte a vidé la réserve. Garde un appoint et surveille son niveau.
+- **La machine simple ne reçoit rien.** Rien n'entre par sa face avant.<Ref id="C618" />
+- **Le produit reste dans la machine.** L'éjection automatique est coupée par défaut.<Ref id="C617" />
+- **Le stock déborde pendant ton absence.** Un passif sans plafond finit toujours ainsi.<Ref id="G1004" />
+
+## Sources
+
+<Sources />

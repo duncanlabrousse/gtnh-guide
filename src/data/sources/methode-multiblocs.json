@@ -1,0 +1,667 @@
+{
+  "C16800": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "mMachine = false, mWrench = false, mScrewdriver = false",
+    "fait": "Multibloc neuf : aucun des outils de maintenance n’est validé",
+    "ligne": 183
+  },
+  "C16801": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "return ((long) -mEUt * 10_000) / Math.max(1000, mEfficiency);",
+    "fait": "Consommation réelle : EU/t divisés par l’efficacité",
+    "ligne": 1094
+  },
+  "C16802": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "stopMachine(ShutDownReasonRegistry.POWER_LOSS);",
+    "fait": "Énergie insuffisante en cours de recette : arrêt",
+    "ligne": 1086
+  },
+  "C16803": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "igte.disableWorking();",
+    "fait": "Un arrêt coupe la machine : il faut la rallumer",
+    "ligne": 1486
+  },
+  "C16804": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "if (mUpdate <= 0) mUpdate = 50;",
+    "fait": "Structure modifiée : nouveau contrôle après 50 ticks",
+    "ligne": 642
+  },
+  "C16806": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "return 128;",
+    "fait": "Batch Mode : 128 recettes par lot au plus",
+    "ligne": 1370
+  },
+  "C16807": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/ParallelHelper.java",
+    "extrait": "MAX_BATCH_MODE_TICK_TIME = 128;",
+    "fait": "Batch Mode : seulement si la recette dure moins de 128 ticks",
+    "ligne": 25
+  },
+  "C16808": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/config/Gregtech.java",
+    "extrait": "if true, batch mode will initially be enabled when multiblocks are placed in the world.",
+    "fait": "Batch Mode : réglage de départ des multiblocs posés, activé par défaut",
+    "ligne": 153
+  },
+  "C16809": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "if (aPlayer.isSneaking()) {",
+    "fait": "Wire Cutter en position accroupie : change le Batch Mode",
+    "ligne": 3416
+  },
+  "C16810": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/interfaces/modularui/IControllerWithOptionalFeatures.java",
+    "extrait": "return supportsInputSeparation();",
+    "fait": "Input Separation : activée dès le départ si la machine la connaît",
+    "ligne": 253
+  },
+  "C16811": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/interfaces/tileentity/IVoidable.java",
+    "extrait": "return supportsVoidProtection() ? VoidingMode.VOID_NONE : VoidingMode.VOID_ALL;",
+    "fait": "Voiding Mode : rien n’est détruit par défaut si la machine gère ce réglage",
+    "ligne": 46
+  },
+  "C16812": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.button.voiding_mode_all=",
+    "fait": "Voiding Mode : quatre positions, dont objets et fluides",
+    "ligne": 3378
+  },
+  "C16814": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatch.java",
+    "extrait": "return (aTier + 1) * (aTier + 1);",
+    "fait": "Bus : (tier + 1) au carré cases",
+    "ligne": 65
+  },
+  "C16815": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInput.java",
+    "extrait": "return 8000 * (1 << mTier);",
+    "fait": "Input Hatch : 8 000 L doublés à chaque tier",
+    "ligne": 211
+  },
+  "C16816": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchOutput.java",
+    "extrait": "return 8000 * (1 << mTier);",
+    "fait": "Output Hatch : 8 000 L doublés à chaque tier",
+    "ligne": 313
+  },
+  "C16817": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchEnergy.java",
+    "extrait": "return 512L + V[mTier] * 8L;",
+    "fait": "Réserve d’un Energy Hatch : 512 EU + 8 fois la tension",
+    "ligne": 82
+  },
+  "C16819": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.MBTT.Structure.NoTierSkips=",
+    "fait": "Infobulle : recettes limitées au tier moyen des hatches",
+    "ligne": 2062
+  },
+  "C16820": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.MBTT.Structure.EnergyHatchGlassTier=",
+    "fait": "Infobulle : Energy Hatch limité par le tier du verre",
+    "ligne": 2056
+  },
+  "C16821": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTETooltipMultiBlockBase.java",
+    "extrait": "return Keyboard.isKeyDown(Keyboard.KEY_LSHIFT);",
+    "fait": "Maj gauche affiche la structure dans l’infobulle",
+    "ligne": 87
+  },
+  "C16822": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.structure_error.missing_casings=",
+    "fait": "Erreur : pas assez de casings, minimum et nombre trouvé",
+    "ligne": 3704
+  },
+  "C16823": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.structure_error.missing_hatch=",
+    "fait": "Erreur : hatch manquant, avec son nom",
+    "ligne": 3706
+  },
+  "C16824": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.structure_error.wrong_block_expected_single=",
+    "fait": "Erreur : bloc attendu et ses coordonnées",
+    "ligne": 3702
+  },
+  "C16825": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.structure_error.block_not_loaded=",
+    "fait": "Erreur : un bloc n’est pas chargé",
+    "ligne": 3699
+  },
+  "C16826": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.button.highlight_block=",
+    "fait": "Bouton Highlight block in world",
+    "ligne": 3385
+  },
+  "C16827": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/client/StructureErrorHighlightRenderer.java",
+    "extrait": "DURATION_TICKS = 200",
+    "fait": "Surlignage du bloc fautif : 200 ticks",
+    "ligne": 19
+  },
+  "C16828": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.button.structure_update=",
+    "fait": "Bouton Update Structure",
+    "ligne": 3384
+  },
+  "C16829": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.shutdown_reason.power_loss=",
+    "fait": "Message : arrêt par manque d’énergie",
+    "ligne": 3592
+  },
+  "C16830": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.shutdown_reason.structure_incomplete=",
+    "fait": "Message : arrêt par structure incomplète",
+    "ligne": 3597
+  },
+  "C16831": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.shutdown_reason.no_repair=",
+    "fait": "Message : arrêt par défaut d’entretien",
+    "ligne": 3598
+  },
+  "C16832": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.shutdown_reason.pollution_fail=",
+    "fait": "Message : la pollution ne sort pas",
+    "ligne": 3594
+  },
+  "C16833": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.recipe_result.no_recipe=",
+    "fait": "Message : aucune recette valide",
+    "ligne": 3464
+  },
+  "C16834": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.recipe_result.item_output_full=",
+    "fait": "Message : pas de place pour les objets",
+    "ligne": 3465
+  },
+  "C16835": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.recipe_result.fluid_output_full=",
+    "fait": "Message : pas de place pour les fluides",
+    "ligne": 3466
+  },
+  "C16836": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.recipe_result.insufficient_power=",
+    "fait": "Message : pas assez de puissance",
+    "ligne": 3514
+  },
+  "C16837": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.recipe_result.insufficient_voltage=",
+    "fait": "Message : tension trop basse",
+    "ligne": 3515
+  },
+  "C16838": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.recipe_result.insufficient_heat=",
+    "fait": "Message : chaleur trop basse",
+    "ligne": 3516
+  },
+  "C16839": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.machine_mismatch=",
+    "fait": "Message : la recette verrouillée n’est pas celle demandée",
+    "ligne": 3488
+  },
+  "C16840": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.recipe_result.crash=",
+    "fait": "Message : arrêt après un plantage, voir le journal",
+    "ligne": 3468
+  },
+  "C16841": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.interact.desc.mb.locking_on=",
+    "fait": "Verrouillage : la prochaine recette lancée sera la seule permise",
+    "ligne": 1331
+  },
+  "C16842": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "inputSeparation ? \"GT5U.machines.separatebus.true\"",
+    "fait": "EBF : le Screwdriver change l’Input Separation",
+    "ligne": 253
+  },
+  "C16843": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchMaintenance.java",
+    "extrait": "\"Consumes 4 Duct Tape, 2 Lubricant Cells,\"",
+    "fait": "Auto Maintenance Hatch : consommables par réparation",
+    "ligne": 105
+  },
+  "C16844": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtil.java",
+    "extrait": "ItemList.Tool_DataOrb.isStackEqual(dataOrb, false, true)",
+    "fait": "La copie des réglages de hatches demande un Data Orb",
+    "ligne": 191
+  },
+  "C16845": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.MULTI_MACHINE_CONFIG.SAVE=",
+    "fait": "Les réglages des hatches d’un multibloc se copient",
+    "ligne": 3130
+  },
+  "C16846": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.structure_error.one_tt_or_two_energy=",
+    "fait": "Certaines structures : 1 hatch exotique ou 2 ordinaires",
+    "ligne": 3636
+  },
+  "C16852": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "channels.gregtech.gt_hatch=",
+    "fait": "Sous-canal gt_hatch : pose automatique des hatches",
+    "ligne": 3320
+  },
+  "C16849": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "It can only use the geometry mode and cannot remove blocks. It has a range of 32 blocks",
+    "fait": "Prototype : formes seulement, 32 blocs de portée",
+    "ligne": 148
+  },
+  "C16850": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "unlocked in late HV",
+    "fait": "Prototype : débloqué en fin de HV",
+    "ligne": 148
+  },
+  "C16851": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "is unlocked in IV",
+    "fait": "Matter Manipulator MKI : débloqué en IV",
+    "ligne": 150
+  },
+  "C16853": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "The MKII is unlocked in LuV",
+    "fait": "Matter Manipulator MKII : débloqué en LuV",
+    "ligne": 152
+  },
+  "Q16800": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AdvancedMBConstr-AAAAAAAAAAAAAAAAAAALKA==.json",
+    "extrait": "The first rotates it clockwise, the latter flips it.",
+    "fait": "Wrench sur l’avant du contrôleur : tourne ; accroupi : retourne",
+    "ligne": 20
+  },
+  "Q16801": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AdvancedMBConstr-AAAAAAAAAAAAAAAAAAALKA==.json",
+    "extrait": "pay attention to the bottom left for structure details",
+    "fait": "Hologramme : les détails s’affichent en bas à gauche",
+    "ligne": 20
+  },
+  "Q16802": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AdvancedMBConstr-AAAAAAAAAAAAAAAAAAALKA==.json",
+    "extrait": "the number of MSHPs you hold in your hand will decide which tier is shown",
+    "fait": "Le nombre de projecteurs en main choisit le tier montré",
+    "ligne": 20
+  },
+  "Q16803": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AdvancedMBConstr-AAAAAAAAAAAAAAAAAAALKA==.json",
+    "extrait": "not everything can be rotated",
+    "fait": "Tous les multiblocs ne tournent pas",
+    "ligne": 20
+  },
+  "Q16804": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/ExpertMBConstruc-AAAAAAAAAAAAAAAAAAAL1g==.json",
+    "extrait": "Right-click the controller while sneaking",
+    "fait": "Clic droit accroupi : construction automatique depuis l’inventaire",
+    "ligne": 20
+  },
+  "Q16805": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/ExpertMBConstruc-AAAAAAAAAAAAAAAAAAAL1g==.json",
+    "extrait": "is clear of obstacles",
+    "fait": "La construction automatique demande une zone libre",
+    "ligne": 20
+  },
+  "Q16806": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/ExpertMBConstruc-AAAAAAAAAAAAAAAAAAAL1g==.json",
+    "extrait": "will usually orient the hatches towards you",
+    "fait": "Les hatches posés automatiquement regardent le joueur",
+    "ligne": 20
+  },
+  "Q16807": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/ExpertMBConstruc-AAAAAAAAAAAAAAAAAAAL1g==.json",
+    "extrait": "ME networks connected via any AE2 wireless terminal",
+    "fait": "La construction automatique peut puiser dans le réseau ME",
+    "ligne": 20
+  },
+  "Q16808": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/MVEnergyHatch-AAAAAAAAAAAAAAAAAAAC8g==.json",
+    "extrait": "you must use a second energy hatch for it to use 2A or more",
+    "fait": "Recette au-dessus de 1 A : second Energy Hatch obligatoire",
+    "ligne": 33
+  },
+  "Q16809": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessTakingT-AAAAAAAAAAAAAAAAAAAF1g==.json",
+    "extrait": "can share casings, mufflers, input/output hatches/buses, and maintenance hatches",
+    "fait": "Partage de murs : casings, mufflers, bus, hatches et maintenance",
+    "ligne": 20
+  },
+  "Q16810": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessTakingT-AAAAAAAAAAAAAAAAAAAF1g==.json",
+    "extrait": "only if you can supply enough power to all machines",
+    "fait": "Energy Hatch partagé : seulement si la puissance suffit aux deux",
+    "ligne": 20
+  },
+  "Q16811": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessTakingT-AAAAAAAAAAAAAAAAAAAF1g==.json",
+    "extrait": "place the EBFs in the same chunk as farmland",
+    "fait": "Pas d’EBF dans le chunk des cultures",
+    "ligne": 20
+  },
+  "Q16812": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/WheresThatHandym-AAAAAAAAAAAAAAAAAAAHfA==.json",
+    "extrait": "will send out a redstone signal when the controller",
+    "fait": "Needs Maintenance cover : signal quand il faut réparer",
+    "ligne": 20
+  },
+  "Q16813": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MultiblockRevolu-hEsmeH74S4aOOrROI1AHxQ==.json",
+    "extrait": "if power is interrupted during operation, your inputs will be lost forever",
+    "fait": "Coupure en pleine recette : ingrédients perdus",
+    "ligne": 20
+  },
+  "Q16814": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MultiblockRevolu-hEsmeH74S4aOOrROI1AHxQ==.json",
+    "extrait": "you must have all required items for a recipe in one bus",
+    "fait": "Input Separation : tous les objets de la recette dans un même bus",
+    "ligne": 20
+  },
+  "Q16815": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/EBFTime-AAAAAAAAAAAAAAAAAAAATQ==.json",
+    "extrait": "1/(1-0.1x)",
+    "fait": "Formule de surconsommation selon le nombre de problèmes",
+    "ligne": 25
+  },
+  "Q16816": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/EBFTime-AAAAAAAAAAAAAAAAAAAATQ==.json",
+    "extrait": "Otherwise the EBF will not start",
+    "fait": "Recette à sortie fluide : Output Hatch ou destruction du fluide",
+    "ligne": 25
+  },
+  "Q16817": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MoronsManualforE-AAAAAAAAAAAAAAAAAAAHPQ==.json",
+    "extrait": "make sure the center of the EBF is hollow",
+    "fait": "Le centre de l’EBF doit rester vide",
+    "ligne": 20
+  },
+  "Q16818": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MoronsManualforE-AAAAAAAAAAAAAAAAAAAHPQ==.json",
+    "extrait": "Not recommended for energy hatches!",
+    "fait": "Partage de murs déconseillé pour les Energy Hatches",
+    "ligne": 20
+  },
+  "Q16819": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/PlayingwithColor-Z_jn8qzFQr6FWHzmt2i3Aw==.json",
+    "extrait": "will only interact if they share the same color",
+    "fait": "Entrées de couleurs différentes : jamais mélangées",
+    "ligne": 24
+  },
+  "Q16820": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/PlayingwithColor-Z_jn8qzFQr6FWHzmt2i3Aw==.json",
+    "extrait": "act as wildcards",
+    "fait": "Une entrée sans couleur va avec toutes",
+    "ligne": 24
+  },
+  "Q16821": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MatterManipulato-Y4bRCOWFTgyxdTJXWXjFfA==.json",
+    "extrait": "automatically transfer items and liquids",
+    "fait": "MKI : relié au réseau AE2",
+    "ligne": 25
+  },
+  "Q16822": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MatterManipulato-D6AFvlXcQbqDncL9y2HXEw==.json",
+    "extrait": "Multi machine settings",
+    "fait": "MKII : la copie emporte les réglages des multiblocs",
+    "ligne": 25
+  },
+  "Q16823": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/DronesarenotDron-prKPwVNgSgOE1NGPiEEF-g==.json",
+    "extrait": "Drone Downlink Module",
+    "fait": "Drone Downlink Module : remplace le Maintenance Hatch",
+    "ligne": 20
+  },
+  "Q16824": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/DronesarenotDron-prKPwVNgSgOE1NGPiEEF-g==.json",
+    "extrait": "Average ~8 hours",
+    "fait": "Drone T1 : portée 128 blocs, casse vers 8 h ; T2 : 512 blocs, vers 48 h",
+    "ligne": 20
+  },
+  "Q16825": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/LessPowerLoss-AAAAAAAAAAAAAAAAAAAC9A==.json",
+    "extrait": "Duct tape will fix all maintenance problems",
+    "fait": "Duct Tape, dès le MV : répare tout",
+    "ligne": 24
+  },
+  "Q16826": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/EBFInfo-AAAAAAAAAAAAAAAAAAAEmw==.json",
+    "extrait": "make an information panel from nuclear control",
+    "fait": "Panneau Nuclear Control relié à un contrôleur",
+    "ligne": 24
+  },
+  "Q16827": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MultiblockRevolu-hEsmeH74S4aOOrROI1AHxQ==.json",
+    "extrait": "they are able to perform multiple of the same recipe at the same time",
+    "fait": "Parallèles : plusieurs fois la même recette à la fois",
+    "ligne": 20
+  },
+  "G16801": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "This does NOT provide any sort of time discount",
+    "fait": "Batch Mode : aucun gain de débit, moins de charge serveur",
+    "ligne": 30
+  },
+  "G16802": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "Prevents SOLID ingredients in different input buses",
+    "fait": "Input Separation : objets seulement, circuits compris",
+    "ligne": 29
+  },
+  "G16803": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "Prevent the multiblock from running other recipes",
+    "fait": "Lock Recipe : bloque les autres recettes",
+    "ligne": 31
+  },
+  "G16804": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "This does NOT interrupt active recipes",
+    "fait": "Power Switch : ne coupe pas la recette en cours",
+    "ligne": 33
+  },
+  "G16805": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "Input buses do not automatically pull from adjacent inventories",
+    "fait": "Les bus d’entrée ne tirent pas ; ceux de sortie poussent",
+    "ligne": 55
+  },
+  "G16806": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "| \"Pipe is loose\" | Wrench |",
+    "fait": "Table des six problèmes et de leurs outils",
+    "ligne": 105
+  },
+  "G16807": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "Disabled or idle multiblocks do not increase runtime",
+    "fait": "Une machine arrêtée ne s’use pas",
+    "ligne": 112
+  },
+  "G16808": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "although repairs must still be made for each one individually",
+    "fait": "Maintenance Hatch partagé : une réparation par machine",
+    "ligne": 114
+  },
+  "G16809": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "applies all of them simultaneously",
+    "fait": "Tool Box : applique tous les outils d’un clic droit",
+    "ligne": 116
+  },
+  "G16810": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "at the cost of 25 ignis, 25 terra, and 25 ordo",
+    "fait": "Wand Focus: Maintenance : répare tout pour du vis",
+    "ligne": 120
+  },
+  "G16812": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "always better than their singleblock equivalent",
+    "fait": "Multibloc : plus rapide, meilleures recettes que la machine simple",
+    "ligne": 13
+  },
+  "G16813": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "ensure that the entire multiblock is chunkloaded",
+    "fait": "Tout le multibloc doit être chargé",
+    "ligne": 150
+  },
+  "G16814": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "Alternatively, build more of the same multiblock at the same voltage tier",
+    "fait": "Overclock : énergie doublée ; un second multibloc évite ce surcoût",
+    "ligne": 156
+  },
+  "G16815": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "/powerfails clear",
+    "fait": "Commande qui efface les alertes de coupure",
+    "ligne": 39
+  },
+  "G16816": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/changelog/guidenh/_fr_fr/misc/multi-diagnostics.md",
+    "extrait": "now tells you exactly what hatches, buses, casings and more are missing",
+    "fait": "2.9 : le contrôleur dit ce qui manque et où",
+    "ligne": 13
+  },
+  "G16817": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "some blocks are visually similar",
+    "fait": "Structure incomplète : casings qui se ressemblent",
+    "ligne": 196
+  },
+  "G16819": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "restarting the recipe like in singleblocks",
+    "fait": "Une machine simple reprend sa recette, un multibloc la perd",
+    "ligne": 150
+  },
+  "G16820": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/gregtech/guidenh/_fr_fr/gtnh-basics/multiblocks.md",
+    "extrait": "Auto-Taping Maintenance Hatch (UV)",
+    "fait": "Auto-Taping Maintenance Hatch : UV, sans coût",
+    "ligne": 126
+  }
+}

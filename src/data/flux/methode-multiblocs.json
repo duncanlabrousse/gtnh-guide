@@ -1,0 +1,189 @@
+{
+  "flux-multibloc-puissance": {
+    "titre": "De l'Energy Hatch à la vitesse",
+    "alt": "Les Energy Hatches donnent une tension moyenne et une puissance totale. La tension décide si la recette est permise, la puissance limite les parallèles, et le reste sert à l'overclock.",
+    "noeuds": {
+      "h": {
+        "t": "Energy Hatches",
+        "s": "tier et nombre",
+        "g": "entree"
+      },
+      "t": {
+        "t": "Tension moyenne",
+        "g": "produit"
+      },
+      "p": {
+        "t": "Puissance totale",
+        "s": "seul : 1 A, sinon tous",
+        "g": "produit"
+      },
+      "r": {
+        "t": "Recette permise ?",
+        "s": "un tier de plus au mieux",
+        "g": "choix"
+      },
+      "x": {
+        "t": "Refus",
+        "s": "higher voltage",
+        "g": "verrou"
+      },
+      "par": {
+        "t": "Parallèles",
+        "s": "limités par la puissance"
+      },
+      "oc": {
+        "t": "Overclock",
+        "s": "EU/t × 4, durée ÷ 2"
+      },
+      "v": {
+        "t": "Débit final",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "h",
+        "t"
+      ],
+      [
+        "h",
+        "p"
+      ],
+      [
+        "t",
+        "r"
+      ],
+      [
+        "r",
+        "x",
+        "non"
+      ],
+      [
+        "r",
+        "par",
+        "oui"
+      ],
+      [
+        "p",
+        "par"
+      ],
+      [
+        "par",
+        "oc",
+        "puissance restante"
+      ],
+      [
+        "oc",
+        "v"
+      ]
+    ]
+  },
+  "flux-multibloc-panne": {
+    "titre": "Un multibloc s'arrête : cinq questions",
+    "alt": "Cinq questions se suivent : structure, entretien, énergie, sorties, recette. À chaque oui correspond un remède ; à chaque non, passe à la question suivante.",
+    "noeuds": {
+      "d": {
+        "t": "Ouvre le contrôleur",
+        "s": "lis le message",
+        "g": "entree"
+      },
+      "q1": {
+        "t": "Structure fausse ?",
+        "g": "choix"
+      },
+      "r1": {
+        "t": "Highlight block",
+        "s": "puis Update Structure",
+        "g": "sortie"
+      },
+      "q2": {
+        "t": "Machine damage ?",
+        "g": "choix"
+      },
+      "r2": {
+        "t": "Répare",
+        "s": "outils ou Duct Tape",
+        "g": "sortie"
+      },
+      "q3": {
+        "t": "Power loss ?",
+        "g": "choix"
+      },
+      "r3": {
+        "t": "Alimente et rallume",
+        "s": "ingrédients à remettre",
+        "g": "sortie"
+      },
+      "q4": {
+        "t": "Sortie bloquée ?",
+        "s": "objet, fluide, pollution",
+        "g": "choix"
+      },
+      "r4": {
+        "t": "Vide la sortie",
+        "s": "ou dégage le Muffler",
+        "g": "sortie"
+      },
+      "q5": {
+        "t": "Recette refusée ?",
+        "g": "choix"
+      },
+      "r5": {
+        "t": "Circuit, bus, couleur",
+        "s": "puis tier et coils",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "d",
+        "q1"
+      ],
+      [
+        "q1",
+        "r1",
+        "oui"
+      ],
+      [
+        "q1",
+        "q2",
+        "non"
+      ],
+      [
+        "q2",
+        "r2",
+        "oui"
+      ],
+      [
+        "q2",
+        "q3",
+        "non"
+      ],
+      [
+        "q3",
+        "r3",
+        "oui"
+      ],
+      [
+        "q3",
+        "q4",
+        "non"
+      ],
+      [
+        "q4",
+        "r4",
+        "oui"
+      ],
+      [
+        "q4",
+        "q5",
+        "non"
+      ],
+      [
+        "q5",
+        "r5",
+        "oui"
+      ]
+    ]
+  }
+}
