@@ -5,7 +5,7 @@ import atlas from '../data/atlas.json';
 import { lireVue, nomCase, pieces, reseaux, directions, bilan, textureDe, texturePiece } from '../lib/vue.mjs';
 
 interface Props { id: string; legende?: string; quantites?: boolean }
-const { id, legende, quantites = true } = Astro.props;
+const { id, legende } = Astro.props;
 if (!(schemas as any)[id]) throw new Error(`Schéma inconnu : ${id}`);
 const { lang } = Astro.locals.starlightRoute;
 const t = textes(lang);
@@ -26,6 +26,8 @@ const fondTexture = (nom: string) => {
 };
 // Beaucoup de petites vues : on garde seulement le glisser, sans boutons.
 const petites = schema.vues.length > 2;
+// Avec plusieurs vues, un total mélangerait deux montages : on ne compte que s'il n'y en a qu'une.
+const quantites = schema.vues.length === 1 && Astro.props.quantites !== false;
 
 const compte = new Map<string, { n: number; texture: string }>();
 const ajouter = (nom: string, texture: string) => {
