@@ -1,0 +1,63 @@
+{
+  "flux-apres-uv-tiers": {
+    "titre": "Le verrou de chaque tier",
+    "alt": "En UHV, la fusée T8 et les circuits bio mènent au premier Infinity. En UEV, la DTPF donne le Transcendent Metal. En UIV, les bobines Eternal donnent le SpaceTime. En UMV, l'Eye of Harmony mène au Magmatter, puis à la Stargate.",
+    "noeuds": {
+      "a": {
+        "t": "UHV",
+        "s": "Fusée T8, circuits bio",
+        "g": "verrou"
+      },
+      "b": {
+        "t": "UEV",
+        "s": "DTPF, circuits optiques",
+        "g": "verrou"
+      },
+      "c": {
+        "t": "UIV",
+        "s": "Catalyseurs, bobines Eternal",
+        "g": "verrou"
+      },
+      "d": {
+        "t": "UMV",
+        "s": "Circuits Quantum, Eye of Harmony",
+        "g": "verrou"
+      },
+      "e": {
+        "t": "UXV",
+        "s": "Universium, circuits MAX",
+        "g": "verrou"
+      },
+      "f": {
+        "t": "Stargate",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "a",
+        "b",
+        "premier Infinity"
+      ],
+      [
+        "b",
+        "c",
+        "Transcendent Metal"
+      ],
+      [
+        "c",
+        "d",
+        "SpaceTime"
+      ],
+      [
+        "d",
+        "e",
+        "Magmatter"
+      ],
+      [
+        "e",
+        "f"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "flux-espace-fusees": {
+    "titre": "De la Lune à Pluto",
+    "alt": "La fusée T1 mène à la Lune, dont le donjon donne le schéma T2. Chaque fusée ouvre ensuite le donjon du schéma suivant : Mars, Ceres, Io, Enceladus, Proteus, puis Pluto pour la T8.",
+    "noeuds": {
+      "a": {
+        "t": "Fusée T1",
+        "s": "Lune : schéma T2",
+        "g": "entree"
+      },
+      "b": {
+        "t": "Fusée T2",
+        "s": "Mars : schéma T3"
+      },
+      "c": {
+        "t": "Fusée T3",
+        "s": "Ceres : schéma T4"
+      },
+      "d": {
+        "t": "Fusée T4",
+        "s": "Io : schéma T5"
+      },
+      "x": {
+        "t": "Europium",
+        "s": "fusion",
+        "g": "verrou"
+      },
+      "e": {
+        "t": "Fusée T5",
+        "s": "Enceladus : schéma T6"
+      },
+      "f": {
+        "t": "Fusée T6",
+        "s": "Proteus : schéma T7"
+      },
+      "g": {
+        "t": "Fusée T7",
+        "s": "Pluto : schéma T8"
+      },
+      "y": {
+        "t": "UHV Energy Hatch",
+        "g": "verrou"
+      },
+      "h": {
+        "t": "Fusée T8",
+        "s": "Vega B, T Ceti E",
+        "g": "sortie"
+      },
+      "n": {
+        "t": "Nano Mainframe",
+        "s": "8",
+        "g": "verrou"
+      }
+    },
+    "liens": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "n",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "d",
+        "e"
+      ],
+      [
+        "x",
+        "e"
+      ],
+      [
+        "e",
+        "f"
+      ],
+      [
+        "f",
+        "g"
+      ],
+      [
+        "g",
+        "h"
+      ],
+      [
+        "y",
+        "h"
+      ]
+    ]
+  },
+  "flux-espace-module": {
+    "titre": "Un module minier",
+    "alt": "Le drone, les têtes de foret et les tiges, le plasma et le calcul entrent dans le module. La distance réglée décide des astéroïdes possibles, puis le minerai sort. Le drone n'est pas consommé.",
+    "noeuds": {
+      "d": {
+        "t": "Drone",
+        "s": "bus normal, non consommé",
+        "g": "entree"
+      },
+      "t": {
+        "t": "Têtes et tiges",
+        "s": "matériau dans NEI",
+        "g": "entree"
+      },
+      "p": {
+        "t": "Plasma d'Helium",
+        "s": "825 L par opération",
+        "g": "entree"
+      },
+      "c": {
+        "t": "Calcul",
+        "g": "entree"
+      },
+      "r": {
+        "t": "Distance",
+        "s": "de 0 à 300",
+        "g": "choix"
+      },
+      "m": {
+        "t": "Module minier"
+      },
+      "o": {
+        "t": "Minerais",
+        "s": "selon l'astéroïde",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "d",
+        "m"
+      ],
+      [
+        "t",
+        "m"
+      ],
+      [
+        "p",
+        "m"
+      ],
+      [
+        "c",
+        "m"
+      ],
+      [
+        "m",
+        "r"
+      ],
+      [
+        "r",
+        "o"
+      ]
+    ]
+  }
+}

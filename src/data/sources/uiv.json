@@ -1620,5 +1620,208 @@
     "titre": "Changelog 2.8.4 vers 2.9.0",
     "consulte": "2026-12-23",
     "fait": "La 2.9.0 ajoute le Nanochip Assembly Complex et les multiblocs à condensat, et passe l'antimatière de l'UMV à l'UIV"
+  },
+  "C17670": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/recipe/MachineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.screw, Materials.TranscendentMetal, 16),",
+    "fait": "Moteur MK-III : 16 vis de Transcendent Metal",
+    "ligne": 215
+  },
+  "C17671": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/recipe/MachineRecipes.java",
+    "extrait": "Materials.DimensionallyShiftedSuperfluid.getFluid(24_000) },",
+    "fait": "Moteur MK-III : 24 000 L de DSS",
+    "ligne": 219
+  },
+  "C17672": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/LaserEngraverRecipes.java",
+    "extrait": ".itemOutputs(ItemList.EnergisedTesseract.get(1)).fluidOutputs(Materials.ExcitedDTEC.getFluid(100))",
+    "fait": "Energised Tesseract : 100 L d’Excited Exotic en plus",
+    "ligne": 38
+  },
+  "C17673": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack[] { new FluidStack(FluidRegistry.getFluid(\"molten.hypogen\"), 576), },",
+    "fait": "Bobine Eternal : 576 L d’Hypogen fondu",
+    "ligne": 148
+  },
+  "C17674": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": ".fluidInputs(Materials.Americium.getPlasma(100), Materials.Boron.getPlasma(100))",
+    "fait": "Plasma de Fermium : plasmas d’americium et de bore",
+    "ligne": 418
+  },
+  "C17675": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": ".metadata(FUSION_THRESHOLD, 1_000_000_000L)",
+    "fait": "Plasma de Fermium : 1 milliard d’EU au démarrage, fusion MK-IV",
+    "ligne": 422
+  },
+  "C17676": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".metadata(CentrifugeRecipeKey.INSTANCE, true)",
+    "fait": "Space et Time : mode Heavy du Spinmatron",
+    "ligne": 928
+  },
+  "C17677": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/spinmatron.md",
+    "extrait": "{dark_green:Heavy Mode}: Requires {color_key:Biocatalyzed Propulsion Fluid}",
+    "fait": "Le mode Heavy du Spinmatron demande du Biocatalyzed Propulsion Fluid",
+    "ligne": 18
+  },
+  "C17678": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "Materials.Tritanium.getDust(11),",
+    "fait": "Mellion : 11 Tritanium",
+    "ligne": 1758
+  },
+  "C17679": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "GGMaterial.orundum.get(OrePrefixes.dust, 8),",
+    "fait": "Mellion : 8 Orundum",
+    "ligne": 1759
+  },
+  "C17680": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "Materials.Rubidium.getDust(11),",
+    "fait": "Mellion : 11 Rubidium",
+    "ligne": 1760
+  },
+  "C17681": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "Materials.FierySteel.getDust(7),",
+    "fait": "Mellion : 7 Fiery Steel",
+    "ligne": 1761
+  },
+  "C17682": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "Materials.Firestone.getDust(13),",
+    "fait": "Mellion : 13 Firestone",
+    "ligne": 1762
+  },
+  "C17683": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "GGMaterial.atomicSeparationCatalyst.get(OrePrefixes.dust, 13))",
+    "fait": "Mellion : 13 Atomic Separation Catalyst",
+    "ligne": 1763
+  },
+  "C17684": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".itemOutputs(Materials.Mellion.getDust(63))",
+    "fait": "Le mélange donne 63 poussières de Mellion",
+    "ligne": 1765
+  },
+  "C17685": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".eut((int) TierEU.RECIPE_UMV)",
+    "fait": "Mellion : mélange en tension UMV",
+    "ligne": 1768
+  },
+  "C17686": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "MAX, // ETERNAL 13501",
+    "fait": "Les bobines Eternal donnent 13 501 K",
+    "ligne": 24
+  },
+  "C17687": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "+ HEAT_PER_VOLTAGE_TIER * (GTUtility.getTier(getMaxInputVoltage()) - BASE_TIER_FOR_HEAT_INCREASE);",
+    "fait": "L’EBF gagne de la chaleur avec le tier de tension",
+    "ligne": 228
+  },
+  "C17688": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "HEAT_PER_VOLTAGE_TIER = 100",
+    "fait": "EBF : 100 K par tier de tension",
+    "ligne": 75
+  },
+  "Q17689": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/SistersInArms-cmR_3Et6RMyXYfHzRf3Qjg==.json",
+    "extrait": "It can be produced by fusing Fluorine and Selenium",
+    "fait": "Le Technetium vient de la fusion Fluorine et Selenium",
+    "ligne": 20
+  },
+  "Q17690": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/YourFirstSpaceTi-q5Gvvfe5Tm2gxZfi7VIgpg==.json",
+    "extrait": "Spacetime can be used as a substitute in all superconductor crafts",
+    "fait": "Le SpaceTime sert de substitut dans tous les crafts de supraconducteurs",
+    "ligne": 20
+  },
+  "Q17691": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/TheDarknessofCho-AAAAAAAAAAAAAAAAAAAJbQ==.json",
+    "extrait": "make a Raw Portal",
+    "fait": "Le Deep Dark demande un portail",
+    "ligne": 25
+  },
+  "C17692": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new FluidStack(FluidRegistry.getFluid(\"oganesson\"), 256000),",
+    "fait": "BHC : 256 000 L d’Oganesson",
+    "ligne": 1186
+  },
+  "C17693": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "Materials.SuperconductorUIVBase.getMolten(144 * 300),",
+    "fait": "BHC : 43 200 L de base supraconductrice UIV",
+    "ligne": 1187
+  },
+  "C17694": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "Materials.Infinity.getMolten(144 * 100))",
+    "fait": "BHC : 14 400 L d’Infinity",
+    "ligne": 1188
+  },
+  "Q17695": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/NoitsnotaTypo-U12vBo4fQjOyzJ67qH7gUA==.json",
+    "extrait": "now you can move forward with the second module of the Godforge",
+    "fait": "Le Phonon Transfer Medium ouvre le second module de la Forge",
+    "ligne": 25
+  },
+  "Q17696": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/NoitsnotaTypo-U12vBo4fQjOyzJ67qH7gUA==.json",
+    "extrait": "using the newly discovered Mellion with a Transcendent Metal Nanite",
+    "fait": "Le cristal de phonons part de Mellion et d’une nanite de Transcendent Metal",
+    "ligne": 25
+  },
+  "Q17697": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/TheRealPlanetEat-GHobGJFEQzK1q96l6oC8wQ==.json",
+    "extrait": "You can obtain Tengam and Americium ores with this",
+    "fait": "Le module minier MK-III donne Tengam et Americium",
+    "ligne": 24
+  },
+  "C17698": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.SpaceTime.getMolten(68))",
+    "fait": "30 fils supraconducteurs UIV avec 68 L de SpaceTime",
+    "ligne": 2172
   }
 }

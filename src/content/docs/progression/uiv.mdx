@@ -8,6 +8,7 @@ import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
+import Flux from '../../../components/Flux.astro';
 
 ## En bref
 
@@ -19,6 +20,8 @@ import Sources from '../../../components/Sources.astro';
 Les sigles de la page : DTPF (Dimensionally Transcendent Plasma Forge), TPM (Transcendent Plasma Mixer), NAC (Nanochip Assembly Complex), BHC (Pseudostable Black Hole Containment Field, le compresseur à trou noir), BEC (Bose-Einstein Condensate, la chaîne à condensat) et CoAL (Component Assembly Line). 1 GEU vaut un milliard d'EU. Dans cette page, « circuit UIV » désigne le tier du circuit : c'est l'Optical Mainframe, que tu fabriques dès l'UEV.
 
 ## L'ordre conseillé
+
+<Flux id="flux-uiv-ordre" legende="Du premier catalyseur aux trois voies. La voie BEC passe en premier." />
 
 1. **Dimensionally Shifted Superfluid** (DSS), le lubrifiant des pièces UIV.<Ref id="Q11003" />
 2. **Proto-Halkonite**, puis moteurs, pompes et bras UIV.
@@ -32,7 +35,7 @@ Les sigles de la page : DTPF (Dimensionally Transcendent Plasma Forge), TPM (Tra
 10. **Creon, Mellion, Six-Phased Copper**, puis chaîne BEC.
 11. **Forge of the Gods**, après la BEC : ses casings de blindage n'ont été trouvés que dans une recette BEC.<Ref id="C11002" />
 
-L'antimatière et le Dyson Swarm se placent quand l'énergie te bloque.<Conseil /> Le moteur MK-III du Space Elevator peut passer dès le début : il demande 4 moteurs UEV et une ligne d'assemblage en tension UEV.<Ref id="C11003 C11004" /> Il donne les planètes T9 et 15 emplacements de modules.<Ref id="Q11006 C11005" />
+L'antimatière et le Dyson Swarm se placent quand l'énergie te bloque.<Conseil /> Le moteur MK-III du Space Elevator passe dès que le DSS coule : il demande 4 moteurs UEV, 16 vis de Transcendent Metal, 24 000 L de DSS et une ligne d'assemblage en tension UEV.<Ref id="C11003 C17670 C17671 C11004" /> Il donne les planètes T9 et 15 emplacements de modules.<Ref id="Q11006 C11005" />
 
 ## Les pièces UIV
 
@@ -70,7 +73,7 @@ Il demande 4 circuits **UMV**.<Ref id="C11016" /> Ne le mets pas dans ta premiè
 
 ### Le Transcendent Plasma Mixer
 - Contrôleur : 32 circuits UIV, 32 Energised Tesseracts, 16 pompes UEV et 2 048 000 L de chacun des quatre premiers catalyseurs.<Ref id="C11042 C11043 C11044" /> Il se fabrique sous tension UIV.<Ref id="C11045" />
-- Un Energised Tesseract se fait au laser en tension UIV, en salle blanche.<Ref id="C11046 C11047" /> La lentille n'est pas consommée.<Ref id="C11046" />
+- Un Energised Tesseract se fait au laser en tension UIV, en salle blanche.<Ref id="C11046 C11047" /> La lentille n'est pas consommée.<Ref id="C11046" /> La recette rend aussi 100 L d'Excited Exotic : branche une Output Hatch.<Ref id="C17672" />
 - Chaque recette dure 5 s, quel que soit le nombre de parallèles.<Ref id="Q11010" />
 - Il ne s'alimente **que** par le réseau d'énergie sans fil.<Ref id="C11048" /> Il lui faut donc une Lapotronic Super Capacitor en mode sans fil, avec au moins un condensateur UHV.<Ref id="C11049" />
 
@@ -108,30 +111,35 @@ Les trois consomment aussi 5 760 L de Neutronium, 5 760 L de Quantum et 1 440 L 
 
 La seconde recette demande aussi un Compressed Fusion Reactor dans l'entrée. Il n'est pas consommé.<Ref id="C11077" />
 
-Une bobine Eternal prend 1 circuit UIV, 1 Eternal Singularity, 8 fils 2x et 8 vis de SpaceTime, sous tension **UMV**.<Ref id="C11078 C11079 C11080 C11081 C11082" />
-*Calcul : la DTPF compte 2 112 bobines,<Ref id="Q11013" /> donc 2 112 circuits UIV et 2 112 Eternal Singularities pour un jeu complet.* Une commande de cette taille se lance en fond, pas en urgence.<Conseil />
+Une bobine Eternal prend 1 circuit UIV, 1 Eternal Singularity, 8 fils 2x et 8 vis de SpaceTime, 576 L d'Hypogen fondu, sous tension **UMV**.<Ref id="C11078 C11079 C11080 C11081 C17673 C11082" />
+*Calcul : la DTPF compte 2 112 bobines,<Ref id="Q11013" /> donc 2 112 circuits UIV, 2 112 Eternal Singularities et 2 112 × 576 = 1 216 512 L d'Hypogen pour un jeu complet.* Une commande de cette taille se lance en fond, pas en urgence.<Conseil />
 
 ## Les matériaux clés
+
+<Flux id="flux-uiv-materiaux" legende="Le chemin des circuits Pico et de la chaîne BEC. Le Propulsion Fluid se prépare dès l'UEV." />
 
 | Matériau | Recette principale | Piège | Source |
 |---|---|---|---|
 | DSS | DTPF, UIV : 1 lingot de Metastable Oganesson, 800 L d'eau de grade 7, plasma de Celestial Tungsten, Super Heavy Radox, Prosaic → 7 500 L | Avec des bobines Hypogen et du Resplendent, le même lingot donne 30 000 L, sous tension UMV | <Ref id="C11083 C11084 C11085 C11086 C11087" /> |
 | Proto-Halkonite | Base fondue : 2 Transcendent, 2 Tairitsu, 2 Tartarite, 1 Titansteel, 1 Infinity, 1 000 L de résidu → 1 152 L. Tu la coules sur des pièces en Infinity, puis tu refroidis au Vacuum Freezer | Le refroidissement demande du DSS et du Super Coolant | <Ref id="C11088 C11089 C11090 C11091 C11092 C11093 C11094 Q11014 C11095 C11096" /> |
-| Creon | TPM, circuit 24, tension UMV : plasmas de Fermium, Thorium, Celestial Tungsten et Calcium, plus du résidu → 5 000 L de plasma | Il faut le Fermium en plasma | <Ref id="C11097 C11098 C11099" /> |
+| Creon | TPM, circuit 24, tension UMV : plasmas de Fermium, Thorium, Celestial Tungsten et Calcium, plus du résidu → 5 000 L de plasma | Il faut le Fermium en plasma : 100 L de plasma d'americium et 100 L de plasma de bore en fusion MK-IV | <Ref id="C11097 C11098 C11099 C17674 C17675" /> |
 | Mellion | Poussière de Mellion et 144 L de plasma de Creon à 14 000 K, puis Vacuum Freezer | Deux sorties au refroidissement : 1 lingot de Mellion **et** 144 L de Creon fondu | <Ref id="C11100 C11101 C11102 C11103 C11104" /> |
 | Six-Phased Copper | DTPF, UMV : 8 singularités de cuivre, Mellion, Hypogen, Rhugnor, Chromatic Glass → 10 368 L | Vient après le Mellion | <Ref id="C11105 C11106 C11107 C11108" /> |
-| Space et Time | Spinmatron : 1 Tesseract, 1 lentille et 2 880 L de SpaceTime → 1 440 L de chaque | Recette en tension UXV | <Ref id="C11109 C11110 C11111 C11112" /> |
+| Space et Time | Spinmatron : 1 Tesseract, 1 lentille et 2 880 L de SpaceTime → 1 440 L de chaque | Recette en tension UXV, en mode Heavy : il faut du Biocatalyzed Propulsion Fluid | <Ref id="C11109 C11110 C11111 C11112 C17676 C17677" /> |
 | Shijima, Tairitsu, Churitsu | Trois métaux liés, pour la BEC | Le Shijima demande du Technetium | <Ref id="Q11015" /> |
 
 *Calculs : 8 lingots × 144 = 1 152 L ; 72 lingots × 144 = 10 368 L ; 20 lingots × 144 = 2 880 L ; 10 × 144 = 1 440 L.*
 
-- Le mélange qui donne la poussière de Mellion : à vérifier dans NEI.
+- **La poussière de Mellion** se fait au Mixer, en tension UMV, circuit 6 : 11 Tritanium, 8 Orundum, 11 Rubidium, 7 Fiery Steel, 13 Firestone, 13 Atomic Separation Catalyst et 5 000 L de résidu donnent 63 poussières.<Ref id="C17678 C17679 C17680 C17681 C17682 C17683 C17684 C17685" />
+- La cuisson du Mellion à 14 000 K dépasse les bobines Eternal seules (13 501 K).<Ref id="C17686" /> L'EBF gagne 100 K par tier de tension au-dessus du MV.<Ref id="C17687 C17688" /> *Calcul : en UMV, 10 tiers, donc 13 501 + 1 000 = 14 501 K.*
+- Le Technetium du Shijima vient de la fusion du Fluorine et du Selenium.<Ref id="Q17689" />
+- Le SpaceTime peut remplacer l'hélium liquide dans l'assemblage de tous les fils supraconducteurs, et raccourcit beaucoup la recette : 68 L pour 30 fils UIV.<Ref id="Q17690 C17698" /> Les Tiny Pipes et la pompe restent nécessaires.
 - Pour Space et Time avant les hatches UMV, le livre de quêtes conseille un laser UIV de forte puissance sur le Spinmatron.<Ref id="Q11016" />
-- Le Deep Dark contient tous les minerais, mais il faut un Void Miner.<Ref id="Q11017" /> Il règle le manque de Tartarite.<Ref id="Q11018" />
+- Le Deep Dark contient tous les minerais, mais il faut un portail et un Void Miner.<Ref id="Q17691 Q11017" /> Il règle le manque de Tartarite.<Ref id="Q11018" />
 
 ## Le trou noir (BHC)
 
-Contrôleur, sous tension UIV : 4 Field Generators UEV, 4 circuits UIV, 8 Compressors UIV, du Proto-Halkonite et 1 440 L de SpaceTime.<Ref id="C11113 C11114 C11115 C11116 C11001 C11117" />
+Contrôleur, sous tension UIV : 4 Field Generators UEV, 4 circuits UIV, 8 Compressors UIV, du Proto-Halkonite et 1 440 L de SpaceTime.<Ref id="C11113 C11114 C11115 C11116 C11001 C11117" /> Ajoute 256 000 L d'Oganesson, 43 200 L de base supraconductrice UIV et 14 400 L d'Infinity.<Ref id="C17692 C17693 C17694" />
 
 1. Mets le circuit 20 pour le mode Compressor, 21 pour le mode Neutronium Compressor.<Ref id="C11118" />
 2. Insère la graine : la stabilité part de 100 et perd 1 par seconde.<Ref id="C11119 C11120" />
@@ -199,6 +207,7 @@ Les améliorations se paient en Graviton Shards.<Ref id="Q11027" /> Quatre jalon
 
 - Le mode four ne compte pas pour le jalon des recettes.<Ref id="Q11028" />
 - START consomme aussi des objets : 64 Robot Arms UIV, 64 Field Generators UEV et 8 Eternal Singularities, entre autres.<Ref id="C11166 C11167 C11168" />
+- Le Melting Core demande du Phonon Transfer Medium : il part d'un cristal fait de Mellion et d'une nanite de Transcendent Metal.<Ref id="Q17695 Q17696" />
 - La base donne 8 emplacements de modules.<Ref id="C11162" /> Commence par un seul Power Forge et un seul Melting Core.<Conseil />
 
 ## Énergie
@@ -218,7 +227,7 @@ Les améliorations se paient en Graviton Shards.<Ref id="Q11027" /> Quatre jalon
 
 ## AE2
 
-- **Crafting Input Proxy** : il recopie les patterns d'un Crafting Input Bus ou Buffer sur d'autres machines. Tu le lies avec un Data Stick.<Ref id="Q11035" /> Recette au Space Assembler MK-II : 1 Buffer, 1 Sensor UEV, 1 Energised Tesseract.<Ref id="C11179 C11180" />
+- **Crafting Input Proxy** : il recopie les patterns d'un Crafting Input Bus ou Buffer sur d'autres machines. Tu le lies avec un Data Stick.<Ref id="Q11035" /> Recette au Space Assembler MK-II, à construire d'abord : 1 Buffer, 1 Sensor UEV, 1 Energised Tesseract.<Ref id="C11179 C11180" />
 - **Nodes BEC** : utilise un Crafting Input Buffer par groupe de Nodes, pour que les objets d'une recette arrivent ensemble.<Conseil /> Les condensats ne passent pas par l'AE2 : ils circulent dans leurs propres conduits.<Ref id="C11181" />
 - **Catalyseurs, résidu, DSS et SpaceTime** : stocke-les en fluide, avec un [stock minimum](/ae2/stocks-minimum/) sur chacun.<Conseil />
 - **Uncertainty Resolution** : elle supprime le puzzle des Quantum Computers.<Ref id="Q11036" /> Fabrique-la avant d'agrandir ton calcul.<Conseil />
@@ -242,6 +251,7 @@ Les seuils suivants sont des repères de départ.<Conseil /> Ajuste-les à ta pr
 - Passe l'Exo-Foundry en T2 dès le BHC et le Mellion : 260 Eternal Magnetic Chassis, pour trois modules.<Ref id="Q11038 Q11039" />
 - Fabrique au moins 20 casings de CoAL UIV : le NAC en demandera pour les circuits Quantum.<Ref id="Q11040" />
 - Remplace le lubrifiant de ta Cutting Machine par du DSS, plus rapide.<Ref id="Q11041" />
+- Monte le module minier MK-III : il rapporte les minerais de Tengam et d'Americium.<Ref id="Q17697" />
 </Recommande>
 
 ## À éviter

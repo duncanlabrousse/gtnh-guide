@@ -8,6 +8,7 @@ import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
+import Flux from '../../../components/Flux.astro';
 
 ## En bref
 
@@ -21,6 +22,8 @@ Les sigles de l'UIV (DTPF, TPM, NAC, BHC, BEC, CoAL) sont expliqués sur [sa pag
 Le livre de quêtes prévient que ce tier n'est pas terminé et peut changer.<Ref id="Q11202" /> Il annonce aussi des recettes très lentes.<Ref id="Q11203" />
 
 ## L'ordre conseillé
+
+<Flux id="flux-umv-ordre" legende="L'Eye of Harmony se nourrit de sa propre sortie : chaque matière paie les générateurs du palier suivant." />
 
 1. **Pièces UMV**, en SpaceTime, puis Energy Hatch UMV.
 2. **CoAL en casings UMV**, pour économiser le SpaceTime.<Ref id="Q11204" />
@@ -72,12 +75,13 @@ Un Field Generator UMV demande 4 circuits **UXV**.<Ref id="C11200" /> Le contrô
 | Shirabon | DTPF, 13 500 K : 1 152 L de Metastable Oganesson, 2 304 L de Precious Metal Alloy, 288 L de SpaceTime, 5 000 L de résidu → 144 L | Bobines Eternal obligatoires, 1,5 GEU/t | <Ref id="C11240 C11241 C11242 C11243 C11244 C11245 C11246" /> |
 | Hexanite | Fusion MK-V : 576 L de plasma de redstone et 576 L d'Ichorium fondu → 576 L d'Unformed Hexanite | Le plasma de redstone demande la Forge of the Gods | <Ref id="C11247 C11248 C11249 Q11210" /> |
 | Boundless Cosmic Solder | Beam Crafter, UMV : 160 000 L d'Inactive Cosmic Solder, 2 304 L de SpaceTime, 64 Pseudo Stars, 2 nanites de Transcendent Metal → 160 000 L | Les nanites ne reviennent que dans 80 % des cas | <Ref id="C11250 C11251 C11252 C11253 C11254" /> |
-| Eternity | Quantum Force Transformer (QFT) | 25 % de réussite par essai, 20 736 L d'Universium pour les cinq premiers | <Ref id="Q11211 Q11212" /> |
+| Eternity | Quantum Force Transformer (QFT) | 25 % de réussite par essai, 20 736 L d'Universium pour les cinq premiers. Il faut aussi un Temporal Harmony Catalyst | <Ref id="Q11211 Q11212 C17700" /> |
 | MHDCSM | Electric Implosion Compressor, UXV : nanites de White Dwarf, Black Dwarf et Universium, 9 216 L de Raw Stellar Plasma → 2 304 L | Tu en recouvres des pièces en Eternity | <Ref id="C11255 C11256 C11257 C11258 Q11213" /> |
 | Magmatter | Forge of the Gods, module Heliofusion Exoticizer | Amélioration EE et un second module | <Ref id="Q11214 Q11215" /> |
 
 *Calculs : 8 lingots × 144 = 1 152 L ; 16 × 144 = 2 304 L ; 2 × 144 = 288 L ; 4 × 144 = 576 L ; 64 × 144 = 9 216 L.*
 
+- Le Temporal Harmony Catalyst se fabrique en tension UXV : 16 blocs de Shirabon, 1 nanite d'Universium, 1 Timepiece et 92 160 L de Dark Iron fondu.<Ref id="C17701 C17702 C17703 C17704" /> *Calcul : 10 × 64 × 144 = 92 160 L.* Compte cet Universium en plus des 20 736 L.<Conseil />
 - L'Inactive Cosmic Solder sort du TPM et demande 25 L de Raw Stellar Plasma pour 4 000 L.<Ref id="C11259 C11260" /> Il faut donc un premier passage de l'EoH.
 - Coule l'Hexanite à l'Exo-Foundry : le livre juge la Mass Solidifier trop lente.<Ref id="Q11216" />
 - La base du supraconducteur UMV sort de la DTPF avec des bobines Eternal : SpaceTime, Orundum, Hypogen, Titansteel, Dragonblood et plasma d'oxygène.<Ref id="C11261 C11262 C11263 C11264 C11265 C11266 C11267" />
@@ -123,9 +127,13 @@ Un excès de fluide baisse la réussite **et** le rendement.<Ref id="C11308" /> 
 *Calcul : 5 % de trop donnent 1 − exp(−2,25), soit 89 % de pénalité.* Coupe l'arrivée à la quantité exacte.<Conseil />
 :::
 
+**D'où viennent les gaz.** Le module Space Pump MK-II du Space Elevator demande un moteur MK-III et mène 4 recettes à la fois, à 4 parallèles chacune.<Ref id="C17705 C17706 C17707" /> Une recette pompe 1 568 000 L/s d'hydrogène ou 1 400 000 L/s d'hélium par parallèle.<Ref id="C17708 C17709" /> *Calcul : 4 × 1 400 000 = 5 600 000 L/s. Un milliard de litres d'hélium demande 179 s.* Le MK-III monte à 64 parallèles, mais il coûte de l'Eternity.<Ref id="C17710 Q17711" />
+
 Ces hatches refusent le stocking : sors les gaz de l'AE2 avec un Fluid Export Bus ou un Fluid Interface, et compte la dose avant de l'envoyer.<Conseil />
 
 ### Monter les tiers
+
+<Flux id="flux-umv-eoh" legende="Un palier de l'Eye of Harmony, de la dose de gaz aux générateurs suivants." />
 
 | Compression | Ce que sort l'EoH | À quoi ça sert | Source |
 |---|---|---|---|
@@ -135,7 +143,10 @@ Ces hatches refusent le stocking : sors les gaz de l'AE2 avec un Fluid Export Bu
 
 - La réussite de base vaut 100 % moins 5 points par tier de fusée.<Ref id="C11319" /> *Calcul pour une planète de tier 7 avec tout au T7 : 65 % − 55,5 + 30 = 39,5 %.*<Ref id="Q11219 Q11220" />
 - Un compteur garantit une réussite après plusieurs échecs. Il repart à zéro si tu changes de recette.<Ref id="C11320" /> Reste sur la même planète.<Conseil />
+- Un excès de gaz annule même la réussite garantie.<Ref id="Q17712" />
 - Un échec rend du SpaceTime.<Ref id="C11321" />
+- Les générateurs Stabilisation bas réduisent aussi l'énergie rendue : 40 % de moins au T1, puis 5 points de mieux par tier.<Ref id="C17713 C17714" />
+- Les générateurs T2 à T4 demandent des composants Reinforced, à base de White Dwarf Matter. Du T5 au T7, il faut des Refined, à base de Black Dwarf Matter.<Ref id="C11322 Q17715 Q17716" />
 - L'EoH devient rentable en énergie quand tout est au T7.<Ref id="Q11221" /> Avant, il consomme l'essentiel de ta production.<Ref id="Q11222" />
 - Les générateurs T8 et T9 demandent des composants Resplendent, donc du MHDCSM.<Ref id="C11322 Q11223" />
 - Chaque passage donne aussi du Raw Stellar Plasma, la base du Stellar Catalyst.<Ref id="C11323 Q11224" /> Garde toujours une réserve.<Ref id="Q11225" />
@@ -151,6 +162,8 @@ La durée de base chute au T5 : 100 000 s pour un générateur T1, 250 000 s pou
 | CD | 41 | Second anneau, 4 modules | 32 Field Generators UMV, 8 Boundary Casings de l'EoH | <Ref id="C11330 C11331 C11332" /> |
 | EE | 68 | Magmatter | 2 cadres d'Universium, 48 Stabilisation T7, 32 Exoticizers, 64 Field Generators UMV | <Ref id="C11333 C11334 C11335 C11336 C11337" /> |
 | END | 80 | Troisième anneau, 4 modules | 64 Field Generators UXV, 4 Astral Arrays | <Ref id="C11338 C11339 C11340" /> |
+
+<Flux id="flux-umv-forge" legende="Les améliorations de la Forge qui mènent au Magmatter, et ce qui bloque chacune." />
 
 *Les shards sont des cumuls calculés sur le chemin le moins cher de l'arbre.*<Ref id="C11341" />
 

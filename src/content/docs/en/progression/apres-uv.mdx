@@ -7,6 +7,7 @@ import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
+import Flux from '../../../../components/Flux.astro';
 
 ## In short
 - **What it's for.** See at a glance what blocks each tier after UV, and in what order to clear those gates.
@@ -17,6 +18,8 @@ import Sources from '../../../../components/Sources.astro';
 If you're still in EV or IV, a quick read is enough: nothing here changes your current choices.<Conseil />
 
 ## The tier map
+
+<Flux id="flux-apres-uv-tiers" legende="In each box, the tier's gate. On the arrow, what opens the next one." />
 
 | Tier | Component metal | Main gate | What opens the next |
 |---|---|---|---|
@@ -44,8 +47,9 @@ Details: [UHV page](/en/progression/uhv/).
 1. Move the Component Assembly Line (CoAL) to UEV casings.<Ref id="Q5026" />
 2. Automate Attuned Tengam, which replaces magnetized Samarium.<Ref id="Q5020" />
 3. Build the Nanochip Assembly Complex (NAC) before optical circuits.<Ref id="Q5027" />
-4. Make the Optical Mainframe, the first UIV circuit,<Ref id="Q5099" /> then the DTPF.<Ref id="Q5016" />
+4. Make the Optical Mainframe, the first UIV circuit,<Ref id="C17600" /> then the DTPF.<Ref id="Q5016" />
 5. Go straight to Infinity coils: Tesseracts need at least those.<Ref id="Q5018" />
+6. Prepare Biocatalyzed Propulsion Fluid: in UIV, the Spinmatron needs it for Space and Time, so for UMV circuits.<Ref id="C17601 C17602" />
 
 The DTPF discount reaches 50% after 8 hours of running.<Ref id="C5030 Q5019" /> It fades 100 times faster than it builds up.<Ref id="C5031" />
 Details: [UEV page](/en/progression/uev/).

@@ -1375,5 +1375,222 @@
     "titre": "Changelog 2.9.0 to 2.9.1",
     "consulte": "2026-12-23",
     "fait": "La 2.9.1 ajoute un mode aléatoire au Crafting Input Proxy"
+  },
+  "C17630": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "if (bit0.satisfied && bit1.satisfied && bit2.satisfied && bit3.satisfied) {",
+    "fait": "Grade 7 : tous les bits allumés doivent être satisfaits en même temps",
+    "ligne": 439
+  },
+  "C17631": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "return (signal >> 1) & 0b11;",
+    "fait": "Grade 7 : les bits 2 et 3 donnent le numéro du gaz, de 0 à 3",
+    "ligne": 189
+  },
+  "C17632": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": ".metadata(DEFC_CASING_TIER, 2)",
+    "fait": "Dragonblood à la Fusion Crafter : casings de tier 2",
+    "ligne": 285
+  },
+  "C17633": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": ".fluidInputs(Materials.Radon.getPlasma(1 * INGOTS))",
+    "fait": "Dragonblood : 144 L de plasma de radon",
+    "ligne": 281
+  },
+  "C17634": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": "GTModHandler.getModItem(DraconicEvolution.ID, \"draconicCore\", 1, 0))",
+    "fait": "Un casing T2 de la Fusion Crafter contient un Draconic Core",
+    "ligne": 90
+  },
+  "C17635": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": "new ItemStack(Blocks.dragon_egg, 1),",
+    "fait": "Dragonblood au Mixer : l’œuf est consommé",
+    "ligne": 56
+  },
+  "C17636": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.DraconiumAwakened, 64L),",
+    "fait": "Dragonblood au Mixer : deux fois 64 poussières d’Awakened Draconium",
+    "ligne": 57
+  },
+  "C17637": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": ".duration(2100 * SECONDS)",
+    "fait": "Dragonblood au Mixer : 2 100 s",
+    "ligne": 63
+  },
+  "Q17638": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/Dragonblood-AAAAAAAAAAAAAAAAAAAMsA==.json",
+    "extrait": "Bees and the DE Fusion Crafter",
+    "fait": "Le Dragonblood vient des abeilles ou de la Fusion Crafter",
+    "ligne": 20
+  },
+  "C17639": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "Materials.Radon.getPlasma(10 * INGOTS), Materials.SuperCoolant.getFluid(10_000L),",
+    "fait": "Optical Assembly : 1 440 L de plasma de radon",
+    "ligne": 525
+  },
+  "C17640": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "Materials.Radon.getPlasma(20 * INGOTS), Materials.SuperCoolant.getFluid(20_000),",
+    "fait": "Optical Computer : 2 880 L de plasma de radon",
+    "ligne": 548
+  },
+  "C17641": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "Materials.Radon.getPlasma(40 * INGOTS), Materials.SuperCoolant.getFluid(40_000),",
+    "fait": "Optical Mainframe : 5 760 L de plasma de radon",
+    "ligne": 574
+  },
+  "C17642": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.screw, Materials.Infinity, 8),",
+    "fait": "Bobine Infinity : 8 vis d’Infinity, soit un lingot",
+    "ligne": 114
+  },
+  "C17643": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack[] { Materials.DraconiumAwakened.getMolten(576), },",
+    "fait": "Bobine Infinity : 576 L d’Awakened Draconium fondu",
+    "ligne": 116
+  },
+  "C17644": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/processingLoaders/AdditionalRecipes.java",
+    "extrait": "WerkstoffLoader.Californium.getMolten(2 * NUGGETS),",
+    "fait": "Oganesson : 32 L de Californium",
+    "ligne": 402
+  },
+  "C17645": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/processingLoaders/AdditionalRecipes.java",
+    "extrait": ".fluidOutputs(WerkstoffLoader.Oganesson.getFluidOrGas(720))",
+    "fait": "La fusion donne 720 L d’Oganesson",
+    "ligne": 404
+  },
+  "C17646": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".fluidOutputs(WerkstoffLoader.Oganesson.getFluidOrGas(720))",
+    "fait": "Combustible MkIII brûlé : 720 L d’Oganesson",
+    "ligne": 1496
+  },
+  "C17647": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".fluidOutputs(WerkstoffLoader.Oganesson.getFluidOrGas(6 * INGOTS))",
+    "fait": "Combustible MkIV brûlé : 864 L d’Oganesson",
+    "ligne": 1480
+  },
+  "C17648": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "32_000_000,",
+    "fait": "Contrôleur de la DTPF : 32 millions de calcul",
+    "ligne": 625
+  },
+  "C17649": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "4096,",
+    "fait": "Contrôleur de la DTPF : 4 096 de calcul par seconde",
+    "ligne": 626
+  },
+  "C17650": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "16_777_216,",
+    "fait": "Bobine Infinity : 16 777 216 de calcul",
+    "ligne": 108
+  },
+  "C17651": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "2048,",
+    "fait": "Bobine Infinity : 2 048 de calcul par seconde",
+    "ligne": 109
+  },
+  "C17652": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "(int) TierEU.RECIPE_UIV);",
+    "fait": "Pièces de la DTPF : recettes en tension UIV",
+    "ligne": 646
+  },
+  "C17653": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/VacuumFreezerRecipes.java",
+    "extrait": "new FluidStack(FluidRegistry.getFluid(\"molten.titansteel\"), 1 * INGOTS),",
+    "fait": "Transcendent Metal : 144 L de Titansteel au refroidissement",
+    "ligne": 338
+  },
+  "C17654": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/VacuumFreezerRecipes.java",
+    "extrait": "Materials.SuperCoolant.getFluid(1_000))",
+    "fait": "Transcendent Metal : 1 000 L de Super Coolant",
+    "ligne": 339
+  },
+  "C17655": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/VacuumFreezerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UIV)",
+    "fait": "Transcendent Metal : refroidissement en tension UIV",
+    "ligne": 341
+  },
+  "C17656": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/spinmatron.md",
+    "extrait": "{dark_green:Heavy Mode}: Requires {color_key:Biocatalyzed Propulsion Fluid}",
+    "fait": "Le mode Heavy du Spinmatron demande du Biocatalyzed Propulsion Fluid",
+    "ligne": 18
+  },
+  "C17657": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "itemInputs(Materials.CosmicNeutronium.getDust(4), Materials.Glowstone.getNanite(2))",
+    "fait": "Propulsion Fluid : 4 Cosmic Neutronium et 2 nanites de Glowstone",
+    "ligne": 893
+  },
+  "C17658": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": ".fluidInputs(new FluidStack(GTPPFluids.Kerosene, 4000), Materials.LumipodExtract.getFluid(1000))",
+    "fait": "Propulsion Fluid : Kerosene et Lumipod Extract",
+    "ligne": 894
+  },
+  "C17659": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.BiocatalyzedPropulsionFluid.getFluid(5000)).duration(15 * SECONDS)",
+    "fait": "La recette donne 5 000 L de Propulsion Fluid",
+    "ligne": 895
+  },
+  "Q17660": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/BiocatalyzedProp-omilMDAFTVWzvZwo0SmnMw==.json",
+    "extrait": "Now that you have access to Sekhmet, the moon orbiting Maahes",
+    "fait": "Le Propulsion Fluid demande l’accès à Sekhmet, lune de Maahes",
+    "ligne": 24
   }
 }

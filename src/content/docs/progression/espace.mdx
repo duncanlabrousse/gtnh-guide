@@ -8,6 +8,7 @@ import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
+import Flux from '../../../components/Flux.astro';
 
 ## En bref
 
@@ -19,6 +20,8 @@ import Sources from '../../../components/Sources.astro';
 **Où lire selon ton tier.** En EV, lis la survie, les fusées T1 à T3 et les bases. Garde les Void Miners pour le LuV et l'ascenseur pour la fin de l'UV.
 
 ## Le fil conducteur
+
+<Flux id="flux-espace-fusees" legende="Chaque fusée ouvre les planètes et le schéma de la suivante." />
 
 Le tier de la fusée n'est pas ton tier GregTech. La colonne « Alliage » donne la tension de la recette du lingot, qui devient ensuite une plaque dans l'Implosion Compressor.<Ref id="C10209" />
 
@@ -51,6 +54,8 @@ Chaque lingot contient une plaque du tier précédent.<Ref id="C10201 C10202 C10
 | Plaques compressées de Mysterious Crystal | 12<Ref id="C10206" /> | 948 |
 
 *Calcul : quantité par plaque × 79. Les autres pièces de la fusée s'ajoutent.*
+**La T8 rallonge la liste.** Ses 19 plaques prennent chacune une plaque T7, 14 plaques compressées et 12 boulons de Black Plutonium.<Ref id="C17740 C17741 C17742" /> *Calcul : 19 plaques T7 de plus, donc 98 au total, et 19 × 14 = 266 plaques compressées de Black Plutonium.* Le Space Elevator en demande encore 32.<Ref id="C10271" />
+
 Rapporte donc bien plus de Desh et de Meteoric Iron que la fusée T3 n'en demande.<Conseil />
 
 ## Le carburant
@@ -90,7 +95,7 @@ Cette table vient du livre de quêtes.<Ref id="Q10200" /> La quête du Thermal C
 
 ### Les dangers
 
-- **Venus tue à l'arrivée** sans une armure complète qui porte la capacité Spacesuit.<Ref id="Q10238" /> Certaines armures l'ont, leur infobulle le dit.<Ref id="Q10237" />
+- **Venus tue à l'arrivée** sans une armure complète qui porte la capacité Spacesuit.<Ref id="Q10238" /> Certaines armures l'ont, leur infobulle le dit.<Ref id="Q10237" /> Voir [outils et armures](/mods/outils-et-armures/).
 - **La nuit lunaire** laisse apparaître des monstres. Le jour dure 1 h 20 et commence à la pleine lune.<Ref id="Q10241" />
 - **Les donjons** : tue le boss, prends la clé, ouvre le coffre de la salle suivante.<Ref id="Q10222" /> Si la salle du boss ou du coffre manque, cherche un autre donjon.<Ref id="Q10223" /> Celui d'Io baigne dans la lave.<Ref id="Q10226" />
 - **La fusée laissée seule** peut être renversée par une tempête.<Ref id="Q10230" /> Range-la dans ton inventaire.<Conseil />
@@ -177,6 +182,8 @@ Enceladus, Oberon et Titan donnent du Neutronium en petits minerais.<Ref id="Q10
 - **Barnarda C et α Centauri Bb** : Samarium, Neodymium et Tartarite, Y 10-40, poids 10.<Ref id="C10244" />
 - **Vega B** : Infinity Catalyst en petits minerais, Y 40-80.<Ref id="C10252" />
 - **T Ceti E** : le Seaweed des circuits UEV.<Ref id="Q10266" />
+- **Barnarda E, Barnarda F, T Ceti E, Vega B** : Awakened Draconium en petits minerais, Y 5-15.<Ref id="C17743" />
+- **Barnarda F** : Bedrockium en petits minerais, Y 5-25.<Ref id="C17744" />
 
 **Vaut un voyage** : T Ceti E et Vega B.<Conseil /> Le Space Elevator y mène aussi.<Ref id="C10286" />
 
@@ -275,6 +282,8 @@ Les recettes de Pump MK-I et d'Assembler MK-I sont en tension UEV.<Ref id="C1032
 
 ### Faire tourner un module minier
 
+<Flux id="flux-espace-module" legende="Ce qui entre dans un module minier. Le drone reste, le reste part." />
+
 1. **Fabrique un drone.** Le LV se fait à l'assembleur LV, avec 8 têtes de foret en titane.<Ref id="C10297" /> Dès l'EV, il passe par l'Assembly Line et la recherche.<Ref id="C10298" />
 2. **Pose-le dans un Input Bus normal** ou dans le contrôleur du module. Un bus ME est ignoré pour le drone.<Ref id="C10309" /> Il n'est pas consommé.<Ref id="Q10281" />
 3. **Fournis les têtes de foret et les tiges** du matériau demandé dans NEI.
@@ -288,6 +297,8 @@ Les recettes de Pump MK-I et d'Assembler MK-I sont en tension UEV.<Ref id="C1032
 | Niobium | 30-160 | IV à UHV | niobium, quantium, ytterbium, yttrium<Ref id="C10301" /> |
 | Naquadah | 50-150 | IV à UV | terres de Naquadah, enrichie et Naquadria<Ref id="C10300" /> |
 
+## Recommandé
+
 <Recommande>
 
 - Une liste de courses par planète, qui couvre aussi les plaques des fusées suivantes.
@@ -296,6 +307,8 @@ Les recettes de Pump MK-I et d'Assembler MK-I sont en tension UEV.<Ref id="C1032
 - L'ascenseur dès la fusion MK III, avant la fusée T8.<Conseil />
 
 </Recommande>
+
+## À éviter
 
 <AEviter>
 

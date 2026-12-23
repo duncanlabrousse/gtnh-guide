@@ -8,6 +8,7 @@ import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
+import Flux from '../../../../components/Flux.astro';
 
 ## In short
 
@@ -19,6 +20,8 @@ import Sources from '../../../../components/Sources.astro';
 **Where to read for your tier.** In EV, read survival, the T1 to T3 rockets and bases. Keep Void Miners for LuV and the elevator for the end of UV.
 
 ## The common thread
+
+<Flux id="flux-espace-fusees" legende="Each rocket opens the planets and the schematic of the next one." />
 
 The rocket tier isn't your GregTech tier. The "Alloy" column gives the voltage of the ingot recipe, which then becomes a plate in the Implosion Compressor.<Ref id="C10209" />
 
@@ -51,6 +54,8 @@ Each ingot contains a plate of the previous tier.<Ref id="C10201 C10202 C10203 C
 | Compressed Mysterious Crystal plates | 12<Ref id="C10206" /> | 948 |
 
 *Math: amount per plate × 79. The rocket's other parts come on top.*
+**The T8 makes the list longer.** Each of its 19 plates takes one T7 plate, 14 compressed plates and 12 bolts of Black Plutonium.<Ref id="C17740 C17741 C17742" /> *Math: 19 more T7 plates, so 98 in total, and 19 × 14 = 266 compressed Black Plutonium plates.* The Space Elevator asks for 32 more.<Ref id="C10271" />
+
 So bring back far more Desh and Meteoric Iron than the T3 rocket asks for.<Conseil />
 
 ## Fuel
@@ -90,7 +95,7 @@ This table comes from the quest book.<Ref id="Q10200" /> The Thermal Cloth quest
 
 ### The dangers
 
-- **Venus kills on arrival** without a full armor set that has the Spacesuit ability.<Ref id="Q10238" /> Some armors have it, their tooltip says so.<Ref id="Q10237" />
+- **Venus kills on arrival** without a full armor set that has the Spacesuit ability.<Ref id="Q10238" /> Some armors have it, their tooltip says so.<Ref id="Q10237" /> See [tools and armor](/en/mods/outils-et-armures/).
 - **The lunar night** lets monsters spawn. The day lasts 1 h 20 and starts at full moon.<Ref id="Q10241" />
 - **Dungeons**: kill the boss, take the key, open the chest in the next room.<Ref id="Q10222" /> If the boss room or chest room is missing, look for another dungeon.<Ref id="Q10223" /> Io's sits in lava.<Ref id="Q10226" />
 - **A rocket left alone** can be knocked over by a storm.<Ref id="Q10230" /> Put it away in your inventory.<Conseil />
@@ -177,6 +182,8 @@ Enceladus, Oberon and Titan give Neutronium as small ores.<Ref id="Q10263" /> **
 - **Barnarda C and α Centauri Bb**: Samarium, Neodymium and Tartarite, Y 10-40, weight 10.<Ref id="C10244" />
 - **Vega B**: Infinity Catalyst as small ores, Y 40-80.<Ref id="C10252" />
 - **T Ceti E**: the Seaweed for UEV circuits.<Ref id="Q10266" />
+- **Barnarda E, Barnarda F, T Ceti E, Vega B**: Awakened Draconium small ores, Y 5-15.<Ref id="C17743" />
+- **Barnarda F**: Bedrockium small ores, Y 5-25.<Ref id="C17744" />
 
 **Worth a trip**: T Ceti E and Vega B.<Conseil /> The Space Elevator goes there too.<Ref id="C10286" />
 
@@ -275,6 +282,8 @@ The Pump MK-I and Assembler MK-I recipes are at UEV voltage.<Ref id="C10321 C103
 
 ### Running a mining module
 
+<Flux id="flux-espace-module" legende="What goes into a mining module. The drone stays, the rest is used." />
+
 1. **Make a drone.** The LV one is made in the LV assembler, with 8 titanium drill heads.<Ref id="C10297" /> From EV on, it goes through the Assembly Line and research.<Ref id="C10298" />
 2. **Put it in a normal Input Bus** or in the module's controller. An ME bus is ignored for the drone.<Ref id="C10309" /> It isn't consumed.<Ref id="Q10281" />
 3. **Supply the drill heads and rods** of the material asked for in NEI.
@@ -288,6 +297,8 @@ The Pump MK-I and Assembler MK-I recipes are at UEV voltage.<Ref id="C10321 C103
 | Niobium | 30-160 | IV to UHV | niobium, quantium, ytterbium, yttrium<Ref id="C10301" /> |
 | Naquadah | 50-150 | IV to UV | Naquadah, enriched and Naquadria earths<Ref id="C10300" /> |
 
+## Recommended
+
 <Recommande>
 
 - A shopping list per planet, which also covers the plates of the next rockets.
@@ -296,6 +307,8 @@ The Pump MK-I and Assembler MK-I recipes are at UEV voltage.<Ref id="C10321 C103
 - The elevator from fusion MK III, before the T8 rocket.<Conseil />
 
 </Recommande>
+
+## Avoid
 
 <AEviter>
 

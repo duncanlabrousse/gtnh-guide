@@ -1,0 +1,101 @@
+{
+  "flux-uhv-ordre": {
+    "titre": "Les chantiers de l'UHV",
+    "alt": "L'UHV Energy Hatch permet la fusée T8. Le voyage rapporte les algues, qui donnent les circuits bio, et l'Infinity Catalyst, qui donne la soudure. Les deux se rejoignent dans le Bioware Mainframe, qui débloque les Field Generators UHV.",
+    "noeuds": {
+      "p": {
+        "t": "Pompe UHV",
+        "s": "Cosmic Neutronium",
+        "g": "entree"
+      },
+      "h": {
+        "t": "UHV Energy Hatch",
+        "s": "deux par multibloc",
+        "g": "verrou"
+      },
+      "f": {
+        "t": "Fusée T8"
+      },
+      "a": {
+        "t": "Algues",
+        "s": "T Ceti E",
+        "g": "produit"
+      },
+      "i": {
+        "t": "Infinity Catalyst",
+        "s": "Vega B",
+        "g": "produit"
+      },
+      "b": {
+        "t": "Milieu bio, Biocells",
+        "s": "Bacterial Vat"
+      },
+      "c": {
+        "t": "Chemical Plant",
+        "s": "casings Botmium"
+      },
+      "s": {
+        "t": "Mutated Living Solder",
+        "s": "40 320 L par lot",
+        "g": "produit"
+      },
+      "m": {
+        "t": "Bioware Mainframe",
+        "s": "circuit UEV",
+        "g": "sortie"
+      },
+      "g": {
+        "t": "Field Generators UHV",
+        "s": "4 Mainframe par pièce",
+        "g": "verrou"
+      }
+    },
+    "liens": [
+      [
+        "p",
+        "h"
+      ],
+      [
+        "h",
+        "f"
+      ],
+      [
+        "f",
+        "a"
+      ],
+      [
+        "f",
+        "i"
+      ],
+      [
+        "a",
+        "b"
+      ],
+      [
+        "i",
+        "c"
+      ],
+      [
+        "b",
+        "s",
+        "Biocells"
+      ],
+      [
+        "c",
+        "s"
+      ],
+      [
+        "b",
+        "m"
+      ],
+      [
+        "s",
+        "m"
+      ],
+      [
+        "m",
+        "g"
+      ]
+    ]
+  }
+}

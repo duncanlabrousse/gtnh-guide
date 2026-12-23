@@ -8,6 +8,7 @@ import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
+import Flux from '../../../components/Flux.astro';
 
 ## En bref
 
@@ -20,6 +21,8 @@ Dans cette page, « circuit UEV » désigne le tier du circuit. Tu en fabriques 
 Pour situer l'UHV dans la suite du jeu, lis [Après UV](/progression/apres-uv/).
 
 ## L'ordre conseillé
+
+<Flux id="flux-uhv-ordre" legende="Les deux lignes qui partent de la fusée T8 se rejoignent dans le Bioware Mainframe." />
 
 | Étape | Chantier | Il te faut d'abord |
 |---|---|---|
@@ -53,7 +56,9 @@ Chaque pièce demande 24 000 de calcul en Research Station avant sa première fa
 
 1. Mélange 7 Cosmic Neutronium, 5 Tritanium, 6 Draconium et 6 Americium : tu obtiens 24 poussières.<Ref id="C10615 C10616" />
 2. Cuis le lingot : 9 minutes à 10 500 K.<Ref id="C10617" /> Des bobines Fluxed Electrum suffisent si l'EBF (Electric Blast Furnace) reçoit de l'énergie UV : la tension ajoute de la chaleur.<Ref id="Q10602" />
-3. Assemble 24 fils avec une Electric Pump (UHV) et 24 000 L d'hélium liquide. La pompe est consommée.<Ref id="C10618 C10619" />
+3. Assemble 24 fils avec une Electric Pump (UHV) et 24 000 L d'hélium liquide. La pompe est consommée.<Ref id="C10618 C10619" /> Ajoute 16 Tiny Pipes en Bedrockium par lot.<Ref id="C17610" />
+
+Cet assemblage est en tension UHV.<Ref id="C17611" /> Avant ta première UHV Energy Hatch, passe par un assembleur multibloc avec **deux** UV Energy Hatches.<Ref id="C10612 C10613 C10614" />
 
 N'essaie pas le Volcanus : il ne convient pas.<Ref id="Q10603" /> Le reste de la famille est dans [Supraconducteurs](/avance/supraconducteurs/).
 
@@ -79,6 +84,9 @@ Le lingot T8 part d'une plaque T7 et se fait à l'Assembly Line.<Ref id="C10620 
 Prépare ta liste pour ne pas devoir repartir. Rapporte :
 
 - [ ] sur **Vega B**, les petits minerais d'Infinity Catalyst ;<Ref id="Q10604" />
+- [ ] sur **Vega B**, **Barnarda E et F** ou **T Ceti E**, l'Awakened Draconium en petits minerais, pour les bobines ;<Ref id="Q17612" />
+- [ ] sur **Barnarda F**, le Bedrockium en petits minerais ;<Ref id="Q17613" />
+- [ ] des Unknown Crystal Shards, tirés des Rainbow Crystals : le milieu bio en consomme ;<Ref id="Q17614 C17615" />
 - [ ] sur **T Ceti E**, des algues. Tu peux en cultiver ensuite, mais il en faut pour démarrer ;<Ref id="Q10605" />
 - [ ] sur **Barnarda C**, des pousses et de la terre, pour le Radox ;<Ref id="Q10606" />
 - [ ] sur **Barnarda C** aussi, le liquide inconnu, qui nourrit les cultures d'algues.<Ref id="Q10607" />
@@ -99,6 +107,7 @@ La Bacterial Vat propose trois recettes de Raw Bio Medium.
 | 2 | 16 Stemcells et de l'Infinity Catalyst | 5 L → 5 L<Ref id="C10643" /> | ZPM, verre 7<Ref id="C10644" /> |
 | 3 | 8 Biocells et de l'Infinity Catalyst | 5 L → 10 L<Ref id="C10645 C10647" /> | UV, verre 8<Ref id="C10646" /> |
 
+- **Entrées faciles à oublier.** Les recettes 1 et 2 prennent aussi 16 Unknown Crystal Shards par lot.<Ref id="C17615" /> Les trois prennent du T Ceti E Seaweed Extract : 4, 8 puis 16.<Ref id="C17616 C17617 C17618" /> La recette 1 demande 4 poussières de Tritanium, la recette 3 se fait en salle blanche.<Ref id="C17619 C17620" />
 - Démarre avec la recette 1, juste assez pour tes premières Biocells. Passe ensuite à la recette 3.<Conseil />
 - Les recettes 2 et 3 demandent une autre culture que la première.<Ref id="Q10631" />
 - **La cuve multiplie les fluides, pas les objets.**<Ref id="C10648 C10649" /> Un lot plein coûte donc les mêmes 64 Stemcells qu'un lot de 2 L. Garde l'entrée bien remplie.
@@ -257,6 +266,8 @@ Règle-les en maintien automatique : [Stocks minimum](/ae2/stocks-minimum/).
 - La 2.9.1 corrige un mauvais fil dans la recette du Bioware Assembly.<Ref id="W10600" /> Refais ce pattern s'il date d'avant.
 - La 2.9.0 corrige les objets rendus par le recyclage des circuits UEV.<Ref id="W10601" />
 
+## Recommandé
+
 <Recommande>
 
 - Réserve les 16 premiers Bioware Mainframe aux Field Generators du module minier MK-II.<Ref id="C10632" /><Conseil />
@@ -265,6 +276,8 @@ Règle-les en maintien automatique : [Stocks minimum](/ae2/stocks-minimum/).
 - Mets un Bioware Mainframe dans le Quantum Computer : il vaut 260 de calcul de base.<Ref id="C10758" /><Conseil />
 
 </Recommande>
+
+## À éviter
 
 <AEviter>
 

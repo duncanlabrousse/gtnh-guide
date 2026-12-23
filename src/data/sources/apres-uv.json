@@ -391,13 +391,6 @@
     "fait": "Les cellules univers servent à des recettes ultérieures",
     "ligne": 25
   },
-  "Q5099": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/UEVEnergyHatch-_hHt1iRERrywJiRVFpOnxw==.json",
-    "extrait": "overclock your assembly lines to UIV voltage",
-    "fait": "Les hatches UEV portent une ligne d'assemblage à la tension UIV",
-    "ligne": 25
-  },
   "W5001": {
     "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
     "titre": "Changelog 2.8.4 vers 2.9.0",
@@ -409,5 +402,26 @@
     "titre": "Changelog 2.9.0 vers 2.9.1",
     "consulte": "2026-12-23",
     "fait": "La 2.9.1 corrige les quantités de l'Eye of Harmony et ajoute un mode aléatoire au Crafting Input Proxy"
+  },
+  "C17600": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "new RackComponent(ItemList.Circuit_OpticalMainframe.get(1), 260, 20, -1f, 8000, true); // UIV",
+    "fait": "L'Optical Mainframe est un circuit de tier UIV",
+    "ligne": 290
+  },
+  "C17601": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/spinmatron.md",
+    "extrait": "{dark_green:Heavy Mode}: Requires {color_key:Biocatalyzed Propulsion Fluid}",
+    "fait": "Le mode Heavy du Spinmatron demande du Biocatalyzed Propulsion Fluid",
+    "ligne": 18
+  },
+  "C17602": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".metadata(CentrifugeRecipeKey.INSTANCE, true)",
+    "fait": "La recette de Space et Time demande le mode Heavy du Spinmatron",
+    "ligne": 928
   }
 }

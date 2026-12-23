@@ -8,6 +8,7 @@ import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
+import Flux from '../../../../components/Flux.astro';
 
 ## In short
 
@@ -19,6 +20,8 @@ import Sources from '../../../../components/Sources.astro';
 "UEV circuit" means the Bioware Mainframe, "UIV circuit" the Optical Mainframe. For the big picture, read [After UV](/en/progression/apres-uv/).
 
 ## Recommended order
+
+<Flux id="flux-uev-ordre" legende="The Optical Mainframe is the hub of the tier: everything above leads to it, the DTPF depends on it." />
 
 | Step | Project | You need first |
 |---|---|---|
@@ -101,23 +104,29 @@ Prepare it now, to prime the DTPF loop:
 2. **Rhugnor**: fuse 144 L of Infinity and 288 L of Quantum.<Ref id="C10909" />
 3. **Hypogen**: fuse 144 L of Dragonblood and 288 L of Rhugnor. You get 36 L in 6 min 49 s.<Ref id="C10905 C10906 C10907 C10908" />
 
+The egg recipe is done in the Draconic Evolution Fusion Crafter, with tier 2 casings and 144 L of radon plasma.<Ref id="C17632 C17633" /> Each T2 casing contains a Draconic Core.<Ref id="C17634" /> For a single Hypogen ingot, the Mixer skips that project: 1 egg, **consumed**, 128 Awakened Draconium dust and 144 L of radon plasma give 288 L in 35 minutes, at UHV voltage.<Ref id="C17635 C17636 C17637" /> Then plan on two eggs. Bees also give Dragonblood:<Ref id="Q17638" /> see [which bees to breed](/en/abeilles/lesquelles/).
+
 *Math: one ingot takes 4 recipes, that is 576 L of Dragonblood and 1,152 L of Rhugnor.* One is enough: the DTPF multiplies it afterwards.<Conseil /> You'll only be able to work it in UIV.<Ref id="Q10829" />
 
 ## Grade 7 water
 
 The recipe runs at UHV voltage.<Ref id="C10835" /> But the degasser unit contains a 64 A UEV Energy Hatch and 4 UEV circuits:<Ref id="C10836 C10837" /> so it's a UEV purchase.
 
-The unit sends a redstone signal from 0 to 15, to be read as four bits:
+The unit sends a redstone signal from 0 to 15, to be read as four bits. **The bits add up**: each bit that is on needs its own fluid, and you must supply all of them.<Ref id="C17630" />
+
+<Flux id="flux-uev-grade7" legende="What you insert depending on the signal. The first three bits stack." />
 
 | Signal | What to insert | Source |
 |---|---|---|
-| Bit 1 | An inert gas, chosen by bits 2 and 3: 10,000 L of helium, 7,500 L of neon, 5,000 L of krypton or 2,500 L of xenon | <Ref id="C10838 C10839 C10840" /> |
-| Bit 2 | 1,440 L of molten superconductor base, UV or better | <Ref id="C10843" /> |
-| Bit 3 | 4,608 L of molten Neutronium | <Ref id="C10841" /> |
+| Bit 1 | An inert gas. Bits 2 and 3 choose which one: neither, 10,000 L of helium; bit 2 alone, 7,500 L of neon; bit 3 alone, 5,000 L of krypton; both, 2,500 L of xenon | <Ref id="C10838 C10839 C10840 C17631" /> |
+| Bit 2 | 1,440 L of molten superconductor base, UV or better, **on top of** the gas if bit 1 is on | <Ref id="C10843" /> |
+| Bit 3 | 4,608 L of molten Neutronium, **on top of** the fluids of bits 1 and 2 that are on | <Ref id="C10841" /> |
 | Bit 4 | Nothing, whatever the other bits are | <Ref id="C10845" /> |
 | No bit | 10,000 L of Super Coolant | <Ref id="C10842" /> |
 
 *Math: 10 × 144 = 1,440 L; 32 × 144 = 4,608 L.*
+
+*Example: signal 3 turns on bits 1 and 2. Insert 7,500 L of neon and 1,440 L of superconductor base. Signal 7 needs 2,500 L of xenon, 1,440 L of base and 4,608 L of Neutronium.*
 
 A fluid that wasn't asked for makes the recipe fail.<Ref id="C10844" /> Test your automation on all sixteen values before connecting the stock.<Conseil />
 Grade 8 waits for the Optical Mainframe: each catalyst housing contains a UEV Field Generator.<Ref id="C10846" /> See [Water purification](/en/avance/purification-eau/).
@@ -169,6 +178,7 @@ CPUs and memories are made in the Space Assembler MK-I. The Mainframe research d
 | Grade 7 water | 1,200 L | 12 × 100 |
 | Living solder | 54,144 L, that is 1.34 batches | 9,216 + 5,760 × 3 + 13,824 × 2 |
 | Oganesson | 54,000 L | 12 × 4,000 + 4 × 500 + 2 × 1,000 + 2,000 |
+| Radon plasma | 17,280 L | 4 × 1,440 + 2 × 2,880 + 5,760<Ref id="C17639 C17640 C17641" /> |
 
 ## The DTPF
 
@@ -190,11 +200,16 @@ The DTPF makes the most expensive materials in the game, in exchange for liquid 
 | UHV Field Generators | 124 | 120 + 4 |
 | Bioware Mainframe | 496 | 124 × 4, on the Assembly Line |
 | FPIC wafers | 2,996 | 124 × 4 + 1,250 × 2 |
-| Infinity | 16,896 ingots | 2,112 × 8, wires only |
+| Infinity | 19,008 ingots | 2,112 × 9: 8 as wires, 1 as screws<Ref id="C17642" /> |
+| Awakened Draconium | 8,448 ingots | 2,112 × 576 L for the coils, that is 1,216,512 L<Ref id="C17643" /> |
 | Living solder | 2,583,072 L, that is a bit over 64 batches | 2,245 × 288 + 1,250 × 576 + 124 × 9,216 + 73,728<Ref id="C10940" /> |
 | Oganesson | 3,492,500 L | 2,245 × 500 + 1,250 × 1,000 + 124 × 8,000 + 128,000<Ref id="C10941" /> |
 
-Add the 36 Optical Mainframes: 1,949,184 L of solder and 1,944,000 L of Oganesson.
+Add the 36 Optical Mainframes: 1,949,184 L of solder, 1,944,000 L of Oganesson and 622,080 L of radon plasma.
+
+**Where Oganesson comes from.** Fusing 32 L of Californium and 720 L of Calcium gives 720 L in 24 s.<Ref id="C17644 C17645" /> *Math: 3,492,500 + 1,944,000 = 5,436,500 L, that is 7,551 recipes and 50 hours on a single reactor without overclock.* The recipes are in [Fusion](/en/avance/fusion/). Spent MkIII and MkIV naquadah fuels also give some back in the centrifuge: 720 and 864 L per 1,000 L.<Ref id="C17646 C17647" />
+
+**Research.** The controller needs 32 million computation at 4,096 per second, an Infinity coil 16.8 million at 2,048 per second.<Ref id="C17648 C17649 C17650 C17651" /> *Math: 32,000,000 ÷ 4,096 = 7,813 s, that is 2 h 10.* Grow your Quantum Computer first.<Conseil /> The casings, Bridges and controller are made at UIV voltage: at least two UEV Energy Hatches on the Assembly Line.<Ref id="C17652" />
 
 ### What lowers the bill
 
@@ -224,9 +239,13 @@ Keep the DTPF running: after 8 hours without stopping, it consumes half as much 
 ### Your first recipes
 
 1. **Tesseracts**: 4 per 1,000 L of Excited Resplendent, in 80 seconds at 32,000,000 EU/t.<Ref id="C10956 C10957" />
-2. **Transcendent Metal**: macerate the Tesseracts,<Ref id="Q10827" /> then cook the dust with 144 L of molten tungsten at 11,701 K, at UIV voltage.<Ref id="C10966 C10968 C10969" /> Pull out the 72 L of Celestial Tungsten.<Ref id="C10967" /> Cooling needs Titansteel.<Ref id="Q10828" />
+2. **Transcendent Metal**: macerate the Tesseracts,<Ref id="Q10827" /> then cook the dust with 144 L of molten tungsten at 11,701 K, at UIV voltage.<Ref id="C10966 C10968 C10969" /> Pull out the 72 L of Celestial Tungsten.<Ref id="C10967" /> Cooling needs 144 L of molten Titansteel and 1,000 L of Super Coolant, at UIV voltage.<Ref id="Q10828 C17653 C17654 C17655" />
 3. **Hypogen**: 144 L give back 1,584 L, at 800,000,000 EU/t.<Ref id="C10959 C10960 C10961" /> *Math: 1,440 L net, that is 10 ingots.*
 4. **Infinity**: 1 ingot per Infinity Catalyst only needs Awakened Draconium coils.<Ref id="C10962 C10963" /> The 64 ingots per catalyst require Hypogen coils.<Ref id="C10964 C10965" />
+
+### Get UIV ready now: Biocatalyzed Propulsion Fluid
+
+The Spinmatron's Heavy mode only runs with this fluid,<Ref id="C17656" /> and the UIV Space and Time recipe requires it. In the Mixer, at UHV voltage: 4 Cosmic Neutronium dust, 2 Glowstone nanites, 4,000 L of Kerosene and 1,000 L of Lumipod Extract give 5,000 L.<Ref id="C17657 C17658 C17659" /> The Lumipod comes from Sekhmet, a moon of Maahes: use the trip for Tengam too.<Ref id="Q17660" />
 
 ## Power
 
@@ -256,7 +275,7 @@ These thresholds are starting points.<Conseil />
 |---|---|---|
 | Mutated Living Solder | 200,000 L | Five batches ahead |
 | Oganesson | 500,000 L | Optical and DTPF structure |
-| Infinity | 4,000 ingots | A quarter of the coils |
+| Infinity | 4,000 ingots | A fifth of the coils |
 | Attuned Tengam | 1,000 ingots | Motors |
 | Grade 7 water | 50,000 L | Chips and Crafting Input Buffer |
 | Bioware Mainframe | 64 | UHV Field Generators |
@@ -268,6 +287,8 @@ These thresholds are starting points.<Conseil />
 - 2.9.3 reverts the price increase on optical circuits.<Ref id="W10800" /> The quest texts that call the classic method overpriced are still there.<Conseil />
 - 2.9.1 adds a random mode to the Crafting Input Proxy.<Ref id="W10801" />
 
+## Recommended
+
 <Recommande>
 
 - Run Oganesson and solder nonstop as soon as you enter the tier.<Conseil />
@@ -276,6 +297,8 @@ These thresholds are starting points.<Conseil />
 - Install the MK-II motor before the Space Elevator's pumping module.<Ref id="Q10826" />
 
 </Recommande>
+
+## Avoid
 
 <AEviter>
 

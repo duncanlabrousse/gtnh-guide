@@ -8,6 +8,7 @@ import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
+import Flux from '../../../../components/Flux.astro';
 
 ## In short
 
@@ -21,6 +22,8 @@ The UIV acronyms (DTPF, TPM, NAC, BHC, BEC, CoAL) are explained on [its page](/e
 The quest book warns that this tier isn't finished and may change.<Ref id="Q11202" /> It also announces very slow recipes.<Ref id="Q11203" />
 
 ## Recommended order
+
+<Flux id="flux-umv-ordre" legende="The Eye of Harmony feeds on its own output: each matter pays for the next step's generators." />
 
 1. **UMV components**, in SpaceTime, then UMV Energy Hatch.
 2. **CoAL with UMV casings**, to save SpaceTime.<Ref id="Q11204" />
@@ -72,12 +75,13 @@ A UMV Field Generator needs 4 **UXV** circuits.<Ref id="C11200" /> The EoH contr
 | Shirabon | DTPF, 13,500 K: 1,152 L of Metastable Oganesson, 2,304 L of Precious Metal Alloy, 288 L of SpaceTime, 5,000 L of residue → 144 L | Eternal coils required, 1.5 GEU/t | <Ref id="C11240 C11241 C11242 C11243 C11244 C11245 C11246" /> |
 | Hexanite | MK-V fusion: 576 L of redstone plasma and 576 L of molten Ichorium → 576 L of Unformed Hexanite | Redstone plasma needs the Forge of the Gods | <Ref id="C11247 C11248 C11249 Q11210" /> |
 | Boundless Cosmic Solder | Beam Crafter, UMV: 160,000 L of Inactive Cosmic Solder, 2,304 L of SpaceTime, 64 Pseudo Stars, 2 Transcendent Metal nanites → 160,000 L | The nanites only come back 80% of the time | <Ref id="C11250 C11251 C11252 C11253 C11254" /> |
-| Eternity | Quantum Force Transformer (QFT) | 25% success per attempt, 20,736 L of Universium for the first five | <Ref id="Q11211 Q11212" /> |
+| Eternity | Quantum Force Transformer (QFT) | 25% success per attempt, 20,736 L of Universium for the first five. You also need a Temporal Harmony Catalyst | <Ref id="Q11211 Q11212 C17700" /> |
 | MHDCSM | Electric Implosion Compressor, UXV: White Dwarf, Black Dwarf and Universium nanites, 9,216 L of Raw Stellar Plasma → 2,304 L | You use it to coat Eternity parts | <Ref id="C11255 C11256 C11257 C11258 Q11213" /> |
 | Magmatter | Forge of the Gods, Heliofusion Exoticizer module | EE upgrade and a second module | <Ref id="Q11214 Q11215" /> |
 
 *Math: 8 ingots × 144 = 1,152 L; 16 × 144 = 2,304 L; 2 × 144 = 288 L; 4 × 144 = 576 L; 64 × 144 = 9,216 L.*
 
+- The Temporal Harmony Catalyst is made at UXV voltage: 16 blocks of Shirabon, 1 Universium nanite, 1 Timepiece and 92,160 L of molten Dark Iron.<Ref id="C17701 C17702 C17703 C17704" /> *Math: 10 × 64 × 144 = 92,160 L.* Count that Universium on top of the 20,736 L.<Conseil />
 - Inactive Cosmic Solder comes out of the TPM and needs 25 L of Raw Stellar Plasma per 4,000 L.<Ref id="C11259 C11260" /> So you need a first EoH run.
 - Cast Hexanite in the Exo-Foundry: the quest book considers the Mass Solidifier too slow.<Ref id="Q11216" />
 - The UMV superconductor base comes out of the DTPF with Eternal coils: SpaceTime, Orundum, Hypogen, Titansteel, Dragonblood and oxygen plasma.<Ref id="C11261 C11262 C11263 C11264 C11265 C11266 C11267" />
@@ -123,9 +127,13 @@ Excess fluid lowers success **and** yield.<Ref id="C11308" /> The penalty is 1 �
 *Math: 5% too much gives 1 − exp(−2.25), that is an 89% penalty.* Cut the supply at the exact amount.<Conseil />
 :::
 
+**Where the gases come from.** The Space Elevator's MK-II Space Pump module needs an MK-III motor and runs 4 recipes at once, at 4 parallels each.<Ref id="C17705 C17706 C17707" /> One recipe pumps 1,568,000 L/s of hydrogen or 1,400,000 L/s of helium per parallel.<Ref id="C17708 C17709" /> *Math: 4 × 1,400,000 = 5,600,000 L/s. A billion liters of helium takes 179 s.* The MK-III goes up to 64 parallels, but it costs Eternity.<Ref id="C17710 Q17711" />
+
 These hatches refuse stocking: pull the gases out of AE2 with a Fluid Export Bus or a Fluid Interface, and count the dose before sending it.<Conseil />
 
 ### Raising the tiers
+
+<Flux id="flux-umv-eoh" legende="One step of the Eye of Harmony, from the gas dose to the next generators." />
 
 | Compression | What the EoH outputs | What it's for | Source |
 |---|---|---|---|
@@ -135,7 +143,10 @@ These hatches refuse stocking: pull the gases out of AE2 with a Fluid Export Bus
 
 - Base success is 100% minus 5 points per rocket tier.<Ref id="C11319" /> *Math for a tier 7 planet with everything at T7: 65% − 55.5 + 30 = 39.5%.*<Ref id="Q11219 Q11220" />
 - A counter guarantees a success after several failures. It resets to zero if you change recipe.<Ref id="C11320" /> Stay on the same planet.<Conseil />
+- Excess gas even cancels the guaranteed success.<Ref id="Q17712" />
 - A failure returns SpaceTime.<Ref id="C11321" />
+- Low Stabilisation generators also reduce the energy returned: 40% less at T1, then 5 points better per tier.<Ref id="C17713 C17714" />
+- T2 to T4 generators need Reinforced components, based on White Dwarf Matter. From T5 to T7, you need Refined ones, based on Black Dwarf Matter.<Ref id="C11322 Q17715 Q17716" />
 - The EoH becomes power positive when everything is at T7.<Ref id="Q11221" /> Before that, it eats most of your production.<Ref id="Q11222" />
 - T8 and T9 generators need Resplendent components, so MHDCSM.<Ref id="C11322 Q11223" />
 - Each run also gives Raw Stellar Plasma, the base of Stellar Catalyst.<Ref id="C11323 Q11224" /> Always keep a reserve.<Ref id="Q11225" />
@@ -151,6 +162,8 @@ Base duration drops at T5: 100,000 s for a T1 generator, 250,000 s for a T4, 5,0
 | CD | 41 | Second ring, 4 modules | 32 UMV Field Generators, 8 EoH Boundary Casings | <Ref id="C11330 C11331 C11332" /> |
 | EE | 68 | Magmatter | 2 Universium frames, 48 T7 Stabilisation, 32 Exoticizers, 64 UMV Field Generators | <Ref id="C11333 C11334 C11335 C11336 C11337" /> |
 | END | 80 | Third ring, 4 modules | 64 UXV Field Generators, 4 Astral Arrays | <Ref id="C11338 C11339 C11340" /> |
+
+<Flux id="flux-umv-forge" legende="The Forge upgrades that lead to Magmatter, and what blocks each one." />
 
 *Shards are running totals calculated along the cheapest path of the tree.*<Ref id="C11341" />
 

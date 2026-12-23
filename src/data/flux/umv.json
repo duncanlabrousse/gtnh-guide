@@ -1,0 +1,278 @@
+{
+  "flux-umv-ordre": {
+    "titre": "Les chantiers de l'UMV",
+    "alt": "Les circuits Quantum bloquent les Field Generators UMV, puis le contrôleur de l'Eye of Harmony. L'Eye donne White Dwarf, Black Dwarf puis Universium. L'Universium et le second anneau de la Forge mènent au MHDCSM et au Magmatter.",
+    "noeuds": {
+      "c": {
+        "t": "CoAL UMV",
+        "s": "43 casings"
+      },
+      "q": {
+        "t": "Circuits Quantum",
+        "s": "64 pour le contrôleur",
+        "g": "verrou"
+      },
+      "s": {
+        "t": "Shirabon",
+        "s": "147 456 L",
+        "g": "entree"
+      },
+      "f": {
+        "t": "Field Generators UMV",
+        "s": "16"
+      },
+      "e": {
+        "t": "Eye of Harmony T1",
+        "s": "450 circuits UXV",
+        "g": "verrou"
+      },
+      "w": {
+        "t": "White Dwarf Matter",
+        "s": "générateurs jusqu'au T4",
+        "g": "produit"
+      },
+      "b": {
+        "t": "Black Dwarf Matter",
+        "s": "générateurs jusqu'au T7",
+        "g": "produit"
+      },
+      "u": {
+        "t": "Universium",
+        "s": "EoH au T7",
+        "g": "produit"
+      },
+      "m": {
+        "t": "MHDCSM",
+        "g": "sortie"
+      },
+      "t": {
+        "t": "Eternity",
+        "g": "produit"
+      },
+      "x": {
+        "t": "Magmatter",
+        "s": "ouvre l'UXV",
+        "g": "sortie"
+      },
+      "g": {
+        "t": "Amélioration EE",
+        "s": "Forge of the Gods",
+        "g": "verrou"
+      }
+    },
+    "liens": [
+      [
+        "c",
+        "f"
+      ],
+      [
+        "q",
+        "f"
+      ],
+      [
+        "f",
+        "e"
+      ],
+      [
+        "s",
+        "e"
+      ],
+      [
+        "e",
+        "w"
+      ],
+      [
+        "w",
+        "b"
+      ],
+      [
+        "b",
+        "u"
+      ],
+      [
+        "u",
+        "t"
+      ],
+      [
+        "u",
+        "m"
+      ],
+      [
+        "u",
+        "g"
+      ],
+      [
+        "g",
+        "x"
+      ]
+    ]
+  },
+  "flux-umv-eoh": {
+    "titre": "Un cycle de l'Eye of Harmony",
+    "alt": "L'hydrogène, l'hélium et le réseau sans fil alimentent l'Eye of Harmony. Une réussite donne la matière d'étoile et du Raw Stellar Plasma, un échec rend du SpaceTime. La matière d'étoile sert aux générateurs du palier suivant.",
+    "noeuds": {
+      "g": {
+        "t": "Hydrogène et hélium",
+        "s": "dose exacte",
+        "g": "entree"
+      },
+      "p": {
+        "t": "Bloc de planète",
+        "s": "choisit la recette",
+        "g": "entree"
+      },
+      "n": {
+        "t": "Réseau sans fil",
+        "s": "énergie",
+        "g": "entree"
+      },
+      "e": {
+        "t": "Eye of Harmony"
+      },
+      "r": {
+        "t": "Réussite ?",
+        "g": "choix"
+      },
+      "m": {
+        "t": "Matière d'étoile",
+        "s": "selon la Compression",
+        "g": "produit"
+      },
+      "w": {
+        "t": "Raw Stellar Plasma",
+        "s": "Stellar Catalyst",
+        "g": "sortie"
+      },
+      "s": {
+        "t": "SpaceTime",
+        "g": "sortie"
+      },
+      "t": {
+        "t": "Générateurs suivants",
+        "s": "Dilation, Compression, Stabilisation"
+      }
+    },
+    "liens": [
+      [
+        "g",
+        "e"
+      ],
+      [
+        "p",
+        "e"
+      ],
+      [
+        "n",
+        "e"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "r",
+        "m",
+        "oui"
+      ],
+      [
+        "r",
+        "w",
+        "oui"
+      ],
+      [
+        "r",
+        "s",
+        "non"
+      ],
+      [
+        "m",
+        "t"
+      ],
+      [
+        "t",
+        "e",
+        "tier suivant",
+        "retour"
+      ]
+    ]
+  },
+  "flux-umv-forge": {
+    "titre": "Vers le Magmatter",
+    "alt": "GPCI ouvre les plasmas, dont celui de redstone. QGPIU ouvre le Quark Gluon Plasma. CD ouvre le second anneau. EE demande de l'Universium et des Stabilisation T7, puis ouvre le Magmatter.",
+    "noeuds": {
+      "g": {
+        "t": "GPCI",
+        "s": "5 shards"
+      },
+      "h": {
+        "t": "Plasma de redstone",
+        "s": "pour l'Hexanite",
+        "g": "sortie"
+      },
+      "q": {
+        "t": "QGPIU",
+        "s": "10 shards"
+      },
+      "c": {
+        "t": "CD",
+        "s": "41 shards"
+      },
+      "f": {
+        "t": "32 Field Generators UMV",
+        "g": "verrou"
+      },
+      "e": {
+        "t": "EE",
+        "s": "68 shards"
+      },
+      "u": {
+        "t": "Universium",
+        "s": "EoH au T7",
+        "g": "verrou"
+      },
+      "s": {
+        "t": "48 Stabilisation T7",
+        "g": "verrou"
+      },
+      "m": {
+        "t": "Magmatter",
+        "s": "576 L par parallèle",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "g",
+        "h"
+      ],
+      [
+        "g",
+        "q"
+      ],
+      [
+        "q",
+        "c"
+      ],
+      [
+        "f",
+        "c"
+      ],
+      [
+        "c",
+        "e"
+      ],
+      [
+        "u",
+        "e"
+      ],
+      [
+        "s",
+        "e"
+      ],
+      [
+        "e",
+        "m"
+      ]
+    ]
+  }
+}

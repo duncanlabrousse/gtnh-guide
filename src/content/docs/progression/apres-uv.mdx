@@ -7,6 +7,7 @@ import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
+import Flux from '../../../components/Flux.astro';
 
 ## En bref
 - **À quoi ça sert.** Voir d'un coup ce qui bloque chaque tier après l'UV, et dans quel ordre lever ces verrous.
@@ -17,6 +18,8 @@ import Sources from '../../../components/Sources.astro';
 Si tu es encore en EV ou en IV, une lecture rapide suffit : rien ici ne change tes choix du moment.<Conseil />
 
 ## La carte des tiers
+
+<Flux id="flux-apres-uv-tiers" legende="Dans chaque case, le verrou du tier. Sur la flèche, ce qui ouvre le suivant." />
 
 | Tier | Métal des composants | Verrou principal | Ce qui ouvre la suite |
 |---|---|---|---|
@@ -44,8 +47,9 @@ Le détail : [page UHV](/progression/uhv/).
 1. Passe la Component Assembly Line (CoAL) en casings UEV.<Ref id="Q5026" />
 2. Automatise l'Attuned Tengam, qui remplace le Samarium aimanté.<Ref id="Q5020" />
 3. Construis le Nanochip Assembly Complex (NAC) avant les circuits optiques.<Ref id="Q5027" />
-4. Fabrique l'Optical Mainframe, premier circuit UIV,<Ref id="Q5099" /> puis la DTPF.<Ref id="Q5016" />
+4. Fabrique l'Optical Mainframe, premier circuit UIV,<Ref id="C17600" /> puis la DTPF.<Ref id="Q5016" />
 5. Prends directement les bobines Infinity : les Tesseracts en demandent au moins.<Ref id="Q5018" />
+6. Prépare du Biocatalyzed Propulsion Fluid : en UIV, le Spinmatron en a besoin pour le Space et le Time, donc pour les circuits UMV.<Ref id="C17601 C17602" />
 
 La remise de la DTPF atteint 50 % après 8 heures de marche.<Ref id="C5030 Q5019" /> Elle s'efface 100 fois plus vite qu'elle ne se gagne.<Ref id="C5031" />
 Le détail : [page UEV](/progression/uev/).

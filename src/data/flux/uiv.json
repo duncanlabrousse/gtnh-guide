@@ -1,0 +1,186 @@
+{
+  "flux-uiv-ordre": {
+    "titre": "Les chantiers de l'UIV",
+    "alt": "Le DSS et le TPM lancent les catalyseurs. Les bobines Hypogen donnent le premier SpaceTime, qui paie les bobines Eternal. Le trou noir ouvre ensuite la chaîne BEC, qui rend possibles la Forge of the Gods et l'antimatière à moindre prix.",
+    "noeuds": {
+      "d": {
+        "t": "DSS",
+        "s": "lubrifiant des pièces UIV",
+        "g": "entree"
+      },
+      "p": {
+        "t": "Pièces UIV",
+        "s": "Transcendent Metal"
+      },
+      "t": {
+        "t": "TPM",
+        "s": "réseau sans fil seulement"
+      },
+      "h": {
+        "t": "Bobines Hypogen"
+      },
+      "s": {
+        "t": "Premier SpaceTime",
+        "s": "144 L par recette",
+        "g": "produit"
+      },
+      "e": {
+        "t": "Bobines Eternal",
+        "s": "2 112 par DTPF",
+        "g": "verrou"
+      },
+      "b": {
+        "t": "BHC",
+        "s": "1 440 L de SpaceTime",
+        "g": "verrou"
+      },
+      "c": {
+        "t": "Chaîne BEC",
+        "s": "en premier"
+      },
+      "a": {
+        "t": "Antimatière",
+        "g": "sortie"
+      },
+      "g": {
+        "t": "Forge of the Gods",
+        "s": "blindage par la BEC",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "d",
+        "p"
+      ],
+      [
+        "p",
+        "t"
+      ],
+      [
+        "t",
+        "h"
+      ],
+      [
+        "h",
+        "s"
+      ],
+      [
+        "s",
+        "e"
+      ],
+      [
+        "e",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "c",
+        "g"
+      ],
+      [
+        "b",
+        "a"
+      ]
+    ]
+  },
+  "flux-uiv-materiaux": {
+    "titre": "SpaceTime, Pico et BEC",
+    "alt": "Le SpaceTime et le Biocatalyzed Propulsion Fluid passent au Spinmatron et donnent Space et Time, dont le Space sert aux circuits Pico. Le Creon sert au Mellion, qui sert au Six-Phased Copper de la chaîne BEC.",
+    "noeuds": {
+      "st": {
+        "t": "SpaceTime",
+        "s": "2 880 L",
+        "g": "entree"
+      },
+      "bp": {
+        "t": "Biocatalyzed Propulsion Fluid",
+        "s": "dès l'UEV",
+        "g": "entree"
+      },
+      "sp": {
+        "t": "Spinmatron",
+        "s": "mode Heavy, UXV"
+      },
+      "sl": {
+        "t": "Space",
+        "s": "1 440 L",
+        "g": "produit"
+      },
+      "ti": {
+        "t": "Time",
+        "s": "1 440 L",
+        "g": "produit"
+      },
+      "pi": {
+        "t": "Circuit Pico",
+        "s": "NAC, 250 L de Space",
+        "g": "sortie"
+      },
+      "fe": {
+        "t": "Plasma de Fermium",
+        "g": "entree"
+      },
+      "cr": {
+        "t": "Creon",
+        "s": "TPM",
+        "g": "produit"
+      },
+      "me": {
+        "t": "Mellion",
+        "s": "EBF, 14 000 K",
+        "g": "produit"
+      },
+      "sx": {
+        "t": "Six-Phased Copper",
+        "s": "DTPF, UMV",
+        "g": "produit"
+      },
+      "be": {
+        "t": "Chaîne BEC",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "st",
+        "sp"
+      ],
+      [
+        "bp",
+        "sp"
+      ],
+      [
+        "sp",
+        "sl"
+      ],
+      [
+        "sp",
+        "ti"
+      ],
+      [
+        "sl",
+        "pi"
+      ],
+      [
+        "fe",
+        "cr"
+      ],
+      [
+        "cr",
+        "me"
+      ],
+      [
+        "me",
+        "sx"
+      ],
+      [
+        "sx",
+        "be"
+      ]
+    ]
+  }
+}

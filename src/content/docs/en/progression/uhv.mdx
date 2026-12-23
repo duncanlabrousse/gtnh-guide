@@ -8,6 +8,7 @@ import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
+import Flux from '../../../../components/Flux.astro';
 
 ## In short
 
@@ -20,6 +21,8 @@ On this page, "UEV circuit" means the circuit's tier. So you make them before yo
 To see where UHV sits in the rest of the game, read [After UV](/en/progression/apres-uv/).
 
 ## Recommended order
+
+<Flux id="flux-uhv-ordre" legende="The two lines that start from the T8 rocket meet in the Bioware Mainframe." />
 
 | Step | Project | You need first |
 |---|---|---|
@@ -53,7 +56,9 @@ Each component needs 24,000 computation in the Research Station before its first
 
 1. Mix 7 Cosmic Neutronium, 5 Tritanium, 6 Draconium and 6 Americium: you get 24 dusts.<Ref id="C10615 C10616" />
 2. Cook the ingot: 9 minutes at 10,500 K.<Ref id="C10617" /> Fluxed Electrum coils are enough if the EBF (Electric Blast Furnace) gets UV power: voltage adds heat.<Ref id="Q10602" />
-3. Assemble 24 wires with one Electric Pump (UHV) and 24,000 L of liquid helium. The pump is consumed.<Ref id="C10618 C10619" />
+3. Assemble 24 wires with one Electric Pump (UHV) and 24,000 L of liquid helium. The pump is consumed.<Ref id="C10618 C10619" /> Add 16 Bedrockium Tiny Pipes per batch.<Ref id="C17610" />
+
+This assembly is at UHV voltage.<Ref id="C17611" /> Before your first UHV Energy Hatch, use a multiblock assembler with **two** UV Energy Hatches.<Ref id="C10612 C10613 C10614" />
 
 Don't try the Volcanus: it doesn't work for this.<Ref id="Q10603" /> The rest of the family is in [Superconductors](/en/avance/supraconducteurs/).
 
@@ -79,6 +84,9 @@ The T8 ingot starts from a T7 plate and is made on the Assembly Line.<Ref id="C1
 Prepare your list so you don't have to go back. Bring home:
 
 - [ ] from **Vega B**, Infinity Catalyst small ores;<Ref id="Q10604" />
+- [ ] from **Vega B**, **Barnarda E and F** or **T Ceti E**, Awakened Draconium small ores, for the coils;<Ref id="Q17612" />
+- [ ] from **Barnarda F**, Bedrockium small ores;<Ref id="Q17613" />
+- [ ] Unknown Crystal Shards, from Rainbow Crystals: the bio medium consumes them;<Ref id="Q17614 C17615" />
 - [ ] from **T Ceti E**, algae. You can farm it afterwards, but you need some to get started;<Ref id="Q10605" />
 - [ ] from **Barnarda C**, saplings and dirt, for Radox;<Ref id="Q10606" />
 - [ ] from **Barnarda C** as well, the unknown liquid, which feeds the algae cultures.<Ref id="Q10607" />
@@ -99,6 +107,7 @@ The Bacterial Vat has three Raw Bio Medium recipes.
 | 2 | 16 Stemcells and Infinity Catalyst | 5 L → 5 L<Ref id="C10643" /> | ZPM, glass 7<Ref id="C10644" /> |
 | 3 | 8 Biocells and Infinity Catalyst | 5 L → 10 L<Ref id="C10645 C10647" /> | UV, glass 8<Ref id="C10646" /> |
 
+- **Inputs easy to forget.** Recipes 1 and 2 also take 16 Unknown Crystal Shards per batch.<Ref id="C17615" /> All three take T Ceti E Seaweed Extract: 4, 8 then 16.<Ref id="C17616 C17617 C17618" /> Recipe 1 needs 4 Tritanium dust, recipe 3 is done in a cleanroom.<Ref id="C17619 C17620" />
 - Start with recipe 1, just enough for your first Biocells. Then switch to recipe 3.<Conseil />
 - Recipes 2 and 3 need a different culture from the first one.<Ref id="Q10631" />
 - **The vat multiplies fluids, not items.**<Ref id="C10648 C10649" /> A full batch therefore costs the same 64 Stemcells as a 2 L batch. Keep the input well filled.
@@ -257,6 +266,8 @@ Set them to be maintained automatically: [Minimum stocks](/en/ae2/stocks-minimum
 - 2.9.1 fixes a wrong wire in the Bioware Assembly recipe.<Ref id="W10600" /> Redo that pattern if it predates the fix.
 - 2.9.0 fixes the items returned by recycling UEV circuits.<Ref id="W10601" />
 
+## Recommended
+
 <Recommande>
 
 - Reserve your first 16 Bioware Mainframes for the Field Generators of the MK-II mining module.<Ref id="C10632" /><Conseil />
@@ -265,6 +276,8 @@ Set them to be maintained automatically: [Minimum stocks](/en/ae2/stocks-minimum
 - Put a Bioware Mainframe in the Quantum Computer: it's worth 260 base computation.<Ref id="C10758" /><Conseil />
 
 </Recommande>
+
+## Avoid
 
 <AEviter>
 

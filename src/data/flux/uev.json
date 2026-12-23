@@ -1,0 +1,179 @@
+{
+  "flux-uev-ordre": {
+    "titre": "Les chantiers de l'UEV",
+    "alt": "Le Tengam permet les moteurs et l'UEV Energy Hatch. La hatch ouvre l'eau de grade 7, qui mène avec l'Oganesson à l'Optical Mainframe. Le Mainframe débloque la DTPF, qui donne le Transcendent Metal.",
+    "noeuds": {
+      "t": {
+        "t": "Attuned Tengam",
+        "s": "Seth, par le Mothership",
+        "g": "entree"
+      },
+      "m": {
+        "t": "Moteurs et pompes UEV"
+      },
+      "h": {
+        "t": "UEV Energy Hatch",
+        "s": "2 puces FPIC"
+      },
+      "w": {
+        "t": "Eau de grade 7",
+        "s": "UEV Energy Hatch de 64 A"
+      },
+      "og": {
+        "t": "Oganesson",
+        "s": "54 000 L par Mainframe",
+        "g": "entree"
+      },
+      "o": {
+        "t": "Optical Mainframe",
+        "s": "circuit UIV",
+        "g": "verrou"
+      },
+      "f": {
+        "t": "Field Generators UEV",
+        "s": "4 Mainframe par pièce"
+      },
+      "b": {
+        "t": "Bobines Infinity",
+        "s": "2 112",
+        "g": "entree"
+      },
+      "d": {
+        "t": "DTPF",
+        "s": "36 Mainframe en tout",
+        "g": "verrou"
+      },
+      "x": {
+        "t": "Transcendent Metal",
+        "s": "ouvre l'UIV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "t",
+        "m"
+      ],
+      [
+        "m",
+        "h"
+      ],
+      [
+        "h",
+        "w"
+      ],
+      [
+        "w",
+        "o"
+      ],
+      [
+        "og",
+        "o"
+      ],
+      [
+        "o",
+        "f"
+      ],
+      [
+        "f",
+        "d"
+      ],
+      [
+        "o",
+        "d"
+      ],
+      [
+        "b",
+        "d"
+      ],
+      [
+        "d",
+        "x"
+      ]
+    ]
+  },
+  "flux-uev-grade7": {
+    "titre": "Lire le signal du grade 7",
+    "alt": "Si le bit 4 est allumé, tu n'insères rien. Si le signal vaut 0, tu insères du Super Coolant. Sinon, chaque bit allumé ajoute son fluide : gaz inerte, base supraconductrice, Neutronium.",
+    "noeuds": {
+      "s": {
+        "t": "Signal de 0 à 15",
+        "g": "entree"
+      },
+      "q": {
+        "t": "Bit 4 allumé ?",
+        "g": "choix"
+      },
+      "r": {
+        "t": "Rien",
+        "g": "sortie"
+      },
+      "z": {
+        "t": "Signal à 0 ?",
+        "g": "choix"
+      },
+      "c": {
+        "t": "Super Coolant",
+        "s": "10 000 L",
+        "g": "sortie"
+      },
+      "a": {
+        "t": "Tous les bits allumés",
+        "s": "leurs fluides s'ajoutent"
+      },
+      "g": {
+        "t": "Bit 1 : gaz inerte",
+        "s": "selon les bits 2 et 3",
+        "g": "produit"
+      },
+      "k": {
+        "t": "Bit 2 : base supraconductrice",
+        "s": "1 440 L",
+        "g": "produit"
+      },
+      "n": {
+        "t": "Bit 3 : Neutronium",
+        "s": "4 608 L",
+        "g": "produit"
+      }
+    },
+    "liens": [
+      [
+        "s",
+        "q"
+      ],
+      [
+        "q",
+        "r",
+        "oui"
+      ],
+      [
+        "q",
+        "z",
+        "non"
+      ],
+      [
+        "z",
+        "c",
+        "oui"
+      ],
+      [
+        "z",
+        "a",
+        "non"
+      ],
+      [
+        "a",
+        "g"
+      ],
+      [
+        "a",
+        "k"
+      ],
+      [
+        "a",
+        "n"
+      ]
+    ]
+  }
+}
