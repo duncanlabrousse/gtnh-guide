@@ -1,0 +1,298 @@
+---
+title: "Platline: platinum, palladium and the platinum group metals"
+description: The platline in 2.9.3, in stages. First the platinum loop in EV, then palladium, then rhodium, ruthenium, iridium and osmium, with recipes, balance and AE2 subnets.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it does**: pulls six metals out of a single dust: Platinum, Palladium, Rhodium, Ruthenium, Iridium and Osmium.
+- **Recommended tier**: the platinum loop in EV, the rest in IV.<Ref id="Q6801" /> You need Platinum for IV,<Ref id="Q6802" /> then Palladium for every LuV machine.<Ref id="Q6807" />
+- **Requirements**: the Large Chemical Reactor (LCR), available from HV,<Ref id="Q6816" /> an EBF, and a network with a controller. See [Subnets](/en/ae2/sous-reseaux/).
+- **Remember**: it is a loop, not a chain. The same dust goes through the acid more than six times on average. Any recycled product that overflows stops everything.
+
+The line is built in three stages. Each one runs on its own, and the next one eats what the previous one stored:
+
+1. **EV: Platinum.** You store the Platinum Residue and the Palladium Enriched Ammonia, as the quest book advises.<Ref id="Q6803 Q6804" />
+2. **Late EV or early IV: Palladium.** All its recipes are LV, so nothing forces you to wait for IV.<Ref id="C6861 C6864 C6872" />
+3. **IV: Rhodium, Ruthenium, Iridium, Osmium.** Only one recipe is really IV: the osmium distillation.<Ref id="C6906" />
+
+## Where Platinum Metallic Powder comes from
+
+The pack replaces the Platinum Dust that ores would give with **Platinum Metallic Powder**, two for one.<Ref id="C6976 C6975" /> Palladium, Iridium and Osmium each have their own intermediate powder.
+
+| Source | Machine | Yield | Ref. |
+|---|---|---|---|
+| Nickel ore (Twilight Forest) | Chemical Bath, 1,000 L of Mercury | 2 dusts, 70% chance, per Crushed Ore | <Ref id="Q6800 C6972 C6973 C6974 C6975" /> |
+| 9 Purified Chalcopyrite | LCR, 9,000 L of Sulfuric Acid, circuit 9, HV | 1 Platinum Group Sludge Dust | <Ref id="C6951 C6952 C6953 C6954" /> |
+| 3 Platinum Group Sludge Dust | LV Centrifuge, 135 s | 6 Platinum Metallic Powder, and 2 of each: Palladium Metallic Powder (95%), Iridium Metal Residue (90%), Rarest Metal Residue (85%) | <Ref id="C6944 C6945 C6946 C6947 C6948" /> |
+| 36 Endstone Dust | Centrifuge | 2 dusts, one time in four | <Ref id="C6949 C6950" /> |
+| Sheldonite vein | Mining: End asteroids, asteroid belt, Maahes | Sheldonite, Palladium, Platinum, Iridium | <Ref id="C6978 C6979" /> |
+| Platinum and Chrome vein | Mining: Callisto, Ceres, Ganymede, Io, Mercury | Platinum, Sheldonite | <Ref id="C6980" /> |
+
+**In EV, start with Chalcopyrite.** Its vein exists in the Overworld, the Nether and the End,<Ref id="C6981" /> and the sludge already contains all four branches. <Conseil /> For ore processing, see [Ores](/en/lignes/minerais/).
+
+Platina crops multiply platinum ores, but leave you a surplus of Aqua Regia to get rid of.<Ref id="Q6817" /> See [Seeds](/en/cultures/graines/).
+
+:::note[Dissolving the ore without going through the sludge]
+9 Purified Chalcopyrite in 2,700 L of Aqua Regia give 2,700 L of Platinum Concentrate.<Ref id="C6820 C6817 C6819 C6818" /> It is shorter, but less profitable: 27 ores give about 2.9 Platinum, against 4.3 through the sludge, which also returns the Palladium and the Iridium.
+*Math: 8,100 L of concentrate = 3.6 Platinum Salt, or 3.42 dusts, and 0.9 Reprecipitated Platinum, or 0.45 Platinum; 0.45 + 3.42 ÷ 1.4 = 2.9. Through the sludge: 6 dusts ÷ 1.4 = 4.3. The 1.4 factor is worked out below.*
+:::
+
+## Stage 1: the platinum loop
+
+Unless stated otherwise, the recipes are LV. Circuits matter: take the big recipes, the small ones output Tiny Dust.<Ref id="C6831 C6841" />
+
+| Step | Machine | Inputs | Outputs | Time | Ref. |
+|---|---|---|---|---|---|
+| A. Dissolution | LCR, circuit 9 | 9 Platinum Metallic Powder, 18,000 L of Aqua Regia | 18,000 L of Platinum Concentrate, 1 Platinum Residue Dust | 112.5 s | <Ref id="C6825 C6826 C6828 C6829 C6827 C6830" /> |
+| B. Precipitation | LCR, circuit 3, **HV** | 36,000 L of Platinum Concentrate, 3,600 L of Ammonium Chloride | 16 Platinum Salt, 4 Reprecipitated Platinum, 3,600 L of Palladium Enriched Ammonia, 9,000 L of Nitrogen Dioxide, 27,000 L of Hydrochloric Acid | 35 s | <Ref id="C6832 C6840 C6834 C6833 C6835 C6836 C6837 C6838 C6839" /> |
+| C. Sifting | Sifting Machine | 1 Platinum Salt | 0.95 Refined Platinum Salt on average | 30 s | <Ref id="C6842 C6843 Q6805 C6844" /> |
+| D. Smelting | EBF, 900 K, circuit 1, **MV** | 1 Refined Platinum Salt | 1 Platinum Metallic Powder, 87 L of Chlorine | 10 s | <Ref id="C6845 C6846 C6847 C6848 C6849 C6850" /> |
+| E. Reduction | Chemical Reactor | 4 Reprecipitated Platinum, 1 Calcium Dust | 2 Platinum Dust, 3 Calcium Chloride Dust | 1.5 s | <Ref id="C6851 C6852 C6853" /> |
+
+The dust from step D goes back to step A. The final Platinum Dust smelts into an ingot in a plain furnace.<Ref id="C6977 C6971" />
+
+### The reagents and what comes back
+
+| Reagent | How to make it | What comes back | Ref. |
+|---|---|---|---|
+| Aqua Regia | Mixer, circuit 3: 1 cell of Nitric Acid, 3,000 L of Hydrochloric Acid for 4,000 L, 1.5 s | All the Hydrochloric Acid at step B, and the nitrogen as Nitrogen Dioxide | <Ref id="C6800 C6801 C6802 C6803 C6804 C6837 C6836" /> |
+| Nitric Acid | LCR, circuit 9, HV: 27,000 L of Nitrogen Dioxide, 9,000 L of water for 18,000 L | 9,000 L of Nitric Oxide, which turns back into Nitrogen Dioxide with as much Oxygen | <Ref id="C6956 C6957 C6958" /> |
+| Ammonium Chloride | LCR, circuit 9, HV: 64,000 L of Ammonia and as much Hydrochloric Acid for 64,000 L, 3 s | Nothing here: it leaves in the Palladium Enriched Ammonia | <Ref id="C6805 C6806 C6807 C6835" /> |
+| Calcium | Fluid Extractor, then Electrolyzer: 3 Calcium Chloride Dust for 1 Calcium Dust | 2,000 L of Chlorine | <Ref id="C6962 C6959 C6960 C6961" /> |
+
+### Balance for one Platinum
+
+1. One Platinum takes 2 Reprecipitated Platinum, so 18,000 L of concentrate, so **9 dusts dissolved**.
+2. Those 18,000 L also give 8 Platinum Salt, which give back 8 × 0.95 = **7.6 dusts**.
+3. The real consumption is **1.4 dusts per Platinum**. *Math: 9 ÷ 1.4 = 6.4 passes per dust on average.*
+
+| Material | Goes in | Comes back | Consumed |
+|---|---|---|---|
+| Platinum Metallic Powder | 9 | 7.6 | 1.4 |
+| Aqua Regia | 18,000 L | 13,500 L of Hydrochloric Acid, 4,500 L of Nitrogen Dioxide | 2,250 L of Oxygen and 2,250 L of water to remake the acid |
+| Ammonium Chloride | 1,800 L | 0 | 1,800 L |
+| Calcium | 0.5 | 0.5 | 0 |
+
+Along the way you gain **1 Platinum Residue**, **1,800 L of Palladium Enriched Ammonia** and about 1,660 L of Chlorine (661 L from the furnace, 1,000 L with the Calcium), enough to remake as much Hydrochloric Acid with Hydrogen.<Ref id="C6848 C6961 C6955" /> The Ammonium Chloride needs 1,800 L of it.
+
+Direct smelting takes 3 dusts for 2 nuggets, so **13.5 dusts per ingot**.<Ref id="C6821 C6822" /> The loop therefore yields nearly ten times more. Smelting keeps a single use: your very first ingots, in 30 s, MV and 2,041 K.<Ref id="C6823 C6824 C6971" />
+
+### How many machines
+
+For **60 Platinum per hour**, one HV machine per step is enough. The LCR divides the time by 4 at each tier,<Ref id="C6985" /> the other machines by 2.<Ref id="C2053" />
+
+| Machine in HV | Work per Platinum | Time | Load |
+|---|---|---|---|
+| LCR, dissolution | 1 recipe A | 112.5 ÷ 16 = 7 s | 12% |
+| LCR, precipitation | half a recipe B | 17.5 s | 29% |
+| Sifting Machine | 8 recipes C | 8 × 7.5 = 60 s | 100% |
+| EBF | 7.6 recipes D | 7.6 × 5 = 38 s | 63% |
+| Chemical Reactor | half a recipe E | less than 1 s | 1% |
+
+*Math: time per Platinum ÷ 60 s.* **The sifter is the bottleneck.** An EV Sifting Machine drops to 50%. To double output, add a sifter first, then an EBF.
+
+## Stage 2: palladium
+
+| Step | Machine | Inputs | Outputs | Time | Ref. |
+|---|---|---|---|---|---|
+| Priming | LCR, circuit 2 | 1,000 L of Palladium Enriched Ammonia | 1 Palladium Salt | 12.5 s | <Ref id="C6854 C6856 C6855" /> |
+| F. Precipitation | LCR, circuit 9 | 9 Palladium Metallic Powder, 9,000 L of Palladium Enriched Ammonia | 16 Palladium Salt, 2 Reprecipitated Palladium | 112.5 s | <Ref id="C6857 C6858 C6860 C6859 C6861" /> |
+| G. Sifting | Sifting Machine | 1 Palladium Salt | 0.95 Palladium Metallic Powder on average | 30 s | <Ref id="C6862 C6863 C6864" /> |
+| H. Top-up | LCR, circuit 1 | 1 Palladium Metallic Powder, 1,000 L of Ammonia | 1,000 L of Palladium Enriched Ammonia | 12.5 s | <Ref id="C6866 C6865 C6867" /> |
+| I. Final | LCR | 4 Reprecipitated Palladium, 4,000 L of Formic Acid | 2 Palladium Dust, 4,000 L of Ammonia, 1,000 L of Ethylene, 1,000 L of water | 12.5 s | <Ref id="C6868 C6870 C6869 C6871 C6872" /> |
+
+**The dust multiplies.** Each recipe F takes 9 dusts and gives back 16 × 0.95 = 15.2. So priming only happens once. After that, the surplus goes to H to remake the liquid.
+
+| For 1 Palladium | Quantity |
+|---|---|
+| Palladium Enriched Ammonia consumed in F | 9,000 L |
+| of which remade in H with 6.2 surplus dusts | 6,200 L |
+| of which taken from the platinum loop | 2,800 L, or 1.56 Platinum |
+| Net Ammonia | 6,200 − 2,000 = 4,200 L |
+| Formic Acid | 2,000 L |
+
+So you get about **0.64 Palladium per Platinum**, not counting the Palladium Metallic Powder from ores and sludge.
+
+**Formic Acid** is made in two steps. 1,000 L of Carbon Monoxide and 3 Sodium Hydroxide Dust give 1,000 L of Sodium Formate.<Ref id="C6808 C6809" /> Then 2,000 L of Sodium Formate and 1,000 L of Sulfuric Acid give 2,000 L of Formic Acid and 7 Sodium Sulfate Dust.<Ref id="C6810 C6811 C6812 C6813" /> With 2,000 L of Hydrogen, that salt gives back the sulfuric acid and 2 Sodium Dust.<Ref id="C6814 C6816 C6815" />
+
+The Palladium ingot needs an EBF at 1,828 K.<Ref id="C6984" /> But the biggest demand is the Rhodium-Plated Palladium for LuV casings,<Ref id="Q6808" /> a mix of 3 Palladium to 1 Rhodium.<Ref id="C6967" /> Keep your stock as dust. <Conseil />
+
+## Stage 3: rhodium, ruthenium, osmium, iridium
+
+Everything starts from the Platinum Residue. A single EBF recipe opens two paths: Rhodium leaves as a fluid, the other three stay as dust.
+
+| Branch | Machine | Inputs | Outputs | Time and tier | Ref. |
+|---|---|---|---|---|---|
+| **Trunk** | EBF, 775 K, circuit 11 | 1 Platinum Residue, 360 L of molten Potassium Disulfate | 1 Leach Residue, 360 L of Rhodium Sulfate | 10 s, MV | <Ref id="C6873 C6874 C6876 C6875 C6877 C6878 C6879" /> |
+| **Rhodium** | LCR, circuit 3 | 39,600 L of Rhodium Sulfate, 36,000 L of water | 39,600 L of Rhodium Sulfate Solution, 4 Leach Residue, 50 ingots of molten Potassium | 60 s, LV | <Ref id="C6923 C6922 C6924 C6925" /> |
+| | LCR | 1,000 L of the solution, 1 Zinc Dust | 1 Crude Rhodium Metal, 6 Zinc Sulfate | 15 s, LV | <Ref id="C6926 C6928 C6927" /> |
+| | EBF, 600 K | 1 Crude Rhodium Metal, 1 Salt, 1,000 L of Chlorine | 3 Rhodium Salt | 15 s, MV | <Ref id="C6929 C6931 C6930 C6932" /> |
+| | Mixer | 1 Rhodium Salt, 200 L of water | 200 L of Rhodium Salt Solution | 1.5 s, LV | <Ref id="C6933" /> |
+| | LCR, circuit 1 | 1,000 L of the solution, 5 Sodium Nitrate | 1 Rhodium Nitrate, 2 Salt | 15 s, LV | <Ref id="C6934 C6936 C6935" /> |
+| | Sifting Machine | 1 Rhodium Nitrate | 0.95 Rhodium Filter Cake | 30 s, LV | <Ref id="C6938" /> |
+| | Mixer, then LCR | 1 Rhodium Filter Cake, 1,000 L of water | 1 Reprecipitated Rhodium | 15 s each, LV | <Ref id="C6939 C6940" /> |
+| | LCR | 1 Reprecipitated Rhodium, 1,000 L of Hydrochloric Acid | **1 Rhodium Dust**, 1,000 L of Ammonia, 1,000 L of Chlorine | 15 s, LV | <Ref id="C6941 C6942 C6943" /> |
+| **Ruthenium** | EBF, 775 K | 10 Leach Residue, 10 Saltpeter, 1,000 L of Salt Water | 3 Sodium Ruthenate, 6 Rarest Metal Residue, 1,000 L of Steam to void | 10 s, MV | <Ref id="C6880 C6882 C6881 C6883 Q6813" /> |
+| | LCR | 6 Sodium Ruthenate, 3,000 L of Chlorine | 9,000 L of Ruthenium Tetroxide Solution | 15 s, LV | <Ref id="C6884 C6885 C6886" /> |
+| | Fluid Heater | 1,000 L of the solution | 2,000 L of Hot Ruthenium Tetroxide Solution | 15 s, HV | <Ref id="C6887 C6888 C6889" /> |
+| | Distillation Tower | 9,000 L of the hot solution | 7,200 L of Ruthenium Tetroxide, 1,800 L of water, 6 Salt | 75 s, HV | <Ref id="C6890 C6891 C6892 C6893" /> |
+| | Fluid Solidifier, circuit 1 | 1,000 L of Ruthenium Tetroxide | 1 Ruthenium Tetroxide Dust | check in NEI | <Ref id="C6963" /> |
+| | LCR | 1 Ruthenium Tetroxide Dust, 6,000 L of Hydrochloric Acid | **1 Ruthenium Dust**, 6,000 L of Chlorine, 2,000 L of water | 15 s, LV | <Ref id="C6894 C6895 C6896" /> |
+| **Osmium** | EBF, 775 K, circuit 11 | 2 Rarest Metal Residue, 500 L of Hydrochloric Acid | 1 Iridium Metal Residue, 1,000 L of Acidic Osmium Solution | 5 s, MV | <Ref id="C6897 C6898 C6900 C6899 C6901 C6902" /> |
+| | Distillation Tower | 1,000 L of Acidic Osmium Solution | 100 L of Osmium Solution, 900 L of water | 7.5 s, **IV** | <Ref id="C6903 C6904 C6905 C6906" /> |
+| | LCR | 1,000 L of Osmium Solution, 6,000 L of Hydrochloric Acid | **1 Osmium Dust**, 7,000 L of Chlorine | 15 s, LV | <Ref id="C6907 C6908 C6909" /> |
+| **Iridium** | EBF, 775 K, circuit 1 | 1 Iridium Metal Residue | 1 Iridium Dioxide, 1 Sludge Dust Residue | 10 s, MV | <Ref id="C6910 C6911 C6912" /> |
+| | LCR | 1 Iridium Dioxide, 1,000 L of Hydrochloric Acid | 1,000 L of Acidic Iridium Solution | 15 s, LV | <Ref id="C6913 C6914" /> |
+| | LCR | the solution, 3,000 L of Ammonium Chloride | 1 Iridium Chloride, 3,000 L of Ammonia | 15 s, LV | <Ref id="C6915 C6916 C6917" /> |
+| | LCR | 1 Iridium Chloride, 1 Calcium Dust | **1 Iridium Dust**, 1 Metallic Sludge Dust Residue, 3,000 L of Calcium Chloride | 15 s, **EV** | <Ref id="C6918 C6919 C6920 C6921" /> |
+
+Many of these recipes are written with cells. In the LCR, they take the fluids directly.<Ref id="C6988" />
+
+### The stage 3 reagents
+
+- **Potassium Disulfate**: 2 Potassium, 2 Sulfur and 7,000 L of Oxygen give 11 dusts in the Chemical Reactor.<Ref id="C6965 C6966" /> A Fluid Extractor gets 144 L out of each dust.<Ref id="C6964" /> The Potassium comes back molten: solidify it, macerate it, send it back.<Ref id="Q6811" />
+- **Zinc**: a plain catalyst. Electrolysing the Zinc Sulfate gives it back, along with the Sulfur and the Oxygen.<Ref id="Q6812" />
+- **Saltpeter**: 1 per Leach Residue, lost every time. Automate it.<Ref id="C6880 Q6813" />
+- **Sodium Nitrate**: 3 Sodium Hydroxide Dust and 1,000 L of Nitric Acid for 5 dusts.<Ref id="C6937" />
+- **Hydrochloric Acid**: 6,000 L per Ruthenium, returned as Chlorine.<Ref id="C6894 C6895" /> Without a setup to remake the acid, ruthenium stops.
+- **Sludge Dust Residue**: in the Centrifuge, it gives gold.<Ref id="Q6814" />
+
+### What 110 Platinum Residue give
+
+110 residues exactly fill one big Rhodium recipe. It is also what 110 Platinum leave behind.
+
+| Metal | Quantity | Math |
+|---|---|---|
+| Ruthenium | 82 | 114 Leach Residue → 34.2 Sodium Ruthenate, then 2.4 Ruthenium per Ruthenate |
+| Iridium | 34 | 68.4 Rarest Metal Residue ÷ 2 |
+| Rhodium | 22.6 | 39.6 Crude Rhodium × 3 × 0.2 × 0.95 |
+| Osmium | 3.4 | 34,200 L of Acidic Osmium Solution ÷ 10,000 L |
+
+*2.4 = 9,000 L × 2 × 7,200 ÷ 9,000 ÷ 6 dusts ÷ 1,000 L.* You need 275 Potassium Disulfate Dust, so 50 Potassium: the Rhodium recipe returns exactly 50.
+
+The Ruridit in LuV components<Ref id="Q6809" /> takes 2 Ruthenium to 1 Iridium:<Ref id="C6968" /> the two come out in almost that ratio. Osmium is rare: keep all the Rarest Metal Residue from your ores.
+
+**Dust or ingot?** Both LuV alloys start from the dusts, at 4,500 K in the EBF.<Ref id="C6970 C6969" /> The pure ingots also need 4,500 K, at IV for Iridium and at LuV for Osmium.<Ref id="C6983 C6982" />
+
+## Integrating the line into AE2
+
+**No patterns inside the loop.** Sifting is random, and AE2 would wait for a product that does not always show up.<Ref id="Q603 C6843" /> So the loop runs continuously in a subnet. The reagents are fixed: those are ordered through patterns on the main network. The general method is in [Integrating a line into the network](/en/lignes/integrer-au-reseau/).
+
+| Network | What it holds | What comes out |
+|---|---|---|
+| Main | Aqua Regia, Nitric Acid, Ammonium Chloride, Formic Acid, Calcium: patterns and Level Maintainer | The reagents |
+| Subnet 1, Platinum | 2 LCR, 1 EBF, 1 sifter, 1 Chemical Reactor | Platinum Dust, Platinum Residue, Palladium Enriched Ammonia |
+| Subnet 2, Palladium | 1 LCR each for recipes F, H and I, 1 sifter | Palladium Dust |
+| Subnet 3, trunk and Rhodium | 2 EBF, 5 LCR, 2 Mixers, 1 sifter | Rhodium Dust, Leach Residue, Potassium |
+| Subnet 4, Ruthenium, Osmium, Iridium | 3 EBF, 6 LCR, 2 Distillation Towers, 1 Fluid Heater, 1 Fluid Solidifier | The three dusts |
+
+This split follows the build stages. <Conseil /> A failure stays inside its subnet, and you can cut one branch without stopping the others.
+
+<Schema id="platine-boucle" legende="Real shapes. In green, the subnet and its controller. In cyan, the main network. To the north, from left to right: dissolution, precipitation, EBF. To the south: Super Tank, sifter, Chemical Reactor and ME Drive. The EU cables and the southern energy hatches are not drawn." />
+
+### How things move
+
+1. **Dusts enter the multiblocks through a Stocking Input Bus (ME)**, which pulls them from the subnet.<Ref id="C830 C802" /> It has its own circuit slot.<Ref id="C6990" />
+2. **Fluids enter through an ME Fluid Export Bus facing an Input Hatch.** The Stocking Input Hatch (ME) only arrives in UV.<Ref id="C803 C808" />
+3. **Products leave through an Output Bus (ME) and an Output Hatch (ME).**<Ref id="C800 C801" /> A single Output Hatch (ME) takes all three fluids from precipitation.
+4. **Single block machines** get an ME Export Bus, and auto-output into an ME Dual Interface on the subnet.<Ref id="C615 C714" />
+5. **Local storage** is an ME Drive: one item cell, and one fluid cell per liquid.<Ref id="Q700" /> The Palladium Enriched Ammonia has its own Super Tank.
+
+### The two doors
+
+- **Products out, dust in.** A blank ME Dual Interface on the subnet, read by two Storage Buses from the main network.<Ref id="C900 C2124" />
+  - The item bus is filtered to Platinum Metallic Powder, Platinum Dust, Platinum Residue and Calcium Chloride, at high priority. Any powder that reaches the main network then goes straight into the loop.<Ref id="C37" />
+  - The fluid bus is filtered to Hydrochloric Acid, Nitrogen Dioxide, Chlorine and Palladium Enriched Ammonia, on "Extract Only" and at low priority: the network empties that stock first.<Ref id="C6993 C38" />
+- **Reagents in.** An ME Dual Interface on the main network keeps Aqua Regia, Ammonium Chloride and Calcium in stock. Two Storage Buses from the subnet read it, on "Extract Only". Set up this way, it only shows its own slots, not your whole storage.<Ref id="C901 C6991 C6992" />
+
+All of it costs **3 channels** on the main network. The subnet needs 20: it needs its own controller.<Ref id="C07" />
+
+### Fluid buffers
+
+| Fluid | Where | Size | Why |
+|---|---|---|---|
+| Palladium Enriched Ammonia | Super Tank | 32,000,000 L, Super Tank IV (EV tier)<Ref id="C2101" /> | 1,800 L per Platinum: room for more than 17,000 Platinum before stage 2 |
+| Hydrochloric Acid | Tank wall on the main network | one tank | 27,000 L per batch, then 6,000 L per Ruthenium |
+| Aqua Regia | Tank wall on the main network | threshold of 72,000 L | 4 dissolutions ahead <Conseil /> |
+| Platinum Concentrate, Nitrogen Dioxide | Subnet cells | one cell each | just passing through |
+
+Use HV Input Hatches at least: 64,000 L, enough for the 36,000 L of precipitation.<Ref id="C6989 C6834" /> The tank build is in [Liquid storage](/en/montages/reserves-de-liquides/).
+
+## Build order
+
+### Phase 1: prepare (EV)
+
+1. **Stockpile the dust.** Aim for 128 Platinum Metallic Powder before you start. <Conseil />
+2. **Set up the reagents on the main network**, one by one: Nitric Acid, Aqua Regia, Ammonium Chloride. Each gets its own pattern and Level Maintainer line.<Ref id="C727 Q23" /> The Mixer returns the empty cell: the pattern must count it as an output.
+
+**You should see**: 72,000 L of Aqua Regia in stock, and the level climbing back on its own when you take some out.
+
+### Phase 2: the loop by hand (EV)
+
+3. **Build both LCRs**: a 3 × 3 × 3 cube, controller in the middle of the front face, PTFE Pipe Casing at the core, and exactly one coil against it.<Ref id="C6986 C6987" />
+4. **Add an Output Hatch in the bottom layer of the EBF** for the Chlorine.<Ref id="Q6806" />
+5. **Do one full cycle by hand**: 36 dusts and 72,000 L of Aqua Regia.
+
+**You should see**: 4 Platinum Dust, 4 Platinum Residue, and about 30 dusts returned.
+
+### Phase 3: the loop in its subnet (EV)
+
+6. **Place the green controller, the Drive, then the ME hatches** following the schematic.
+7. **Open the reagent door, then the product door.** Power the subnet through a Quartz Fiber.<Ref id="Q24" />
+8. **Close the returns**: Nitrogen Dioxide to Nitric Acid, Calcium Chloride to Calcium, Chlorine to Hydrochloric Acid.
+
+**You should see**: 20 channels in use, and Platinum Dust climbing without Hydrochloric Acid dropping fast. Let it run for an hour before going on.
+
+### Phase 4: palladium
+
+9. **Prime it**: 10,000 L of Palladium Enriched Ammonia on circuit 2 give 10 salts, so about 9 dusts.
+10. **Start F and G, then I.** Add H last, with a Level Emitter: H only starts above 64 Palladium Metallic Powder. Otherwise it eats F's dust. <Conseil /> See [Minimum stock](/en/ae2/stocks-minimum/).
+
+### Phase 5: the residue (IV)
+
+11. **Trunk and Rhodium first**: they return the Potassium and all the Leach Residue.
+12. **Then Ruthenium**, with the setup that turns Chlorine into Hydrochloric Acid.
+13. **Then Iridium**, in an LCR with an EV Energy Hatch.
+14. **Osmium last**: its distillation needs two EV Energy Hatches or one IV.<Ref id="Q6815" /> The quest book gives this rule for the LCR; check in NEI for your Distillation Tower.
+
+## Recommended
+
+<Recommande>
+- **Run it all the time.** The quest book advises it too: you will use a lot of it.<Ref id="Q6810" />
+- **One LCR per recipe.** It never changes circuit, and never mixes anything. <Conseil />
+- **The big recipes, circuits 9 and 3.** Only whole dusts, so no Packager to add.<Ref id="C6827 C6833" />
+- **Store all the residue from day one.** 110 are enough to start stage 3 with a full batch of Rhodium.<Ref id="Q6803 C6923" />
+- **A cap on every metal**, with a Level Emitter and a Machine Controller Cover.<Ref id="C1015 C1036" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Smelting the dust in the EBF out of habit.** 13.5 dusts per ingot instead of 1.4.<Ref id="C6821 C6822" />
+- **Throwing away the Platinum Salt.** It holds almost all your dust: 7.6 out of 9.<Ref id="C6833 C6843" />
+- **Voiding the Hydrochloric Acid or the Nitrogen Dioxide.** You would have to remake 18,000 L of Aqua Regia per Platinum.<Ref id="C6828" />
+- **Building all six branches at once.** You will not know which one is stuck. <Conseil />
+- **Sharing a sifter between Platinum and Palladium.** It is already the busiest machine. <Conseil />
+</AEviter>
+
+## Pitfalls and failures
+
+- **Precipitation stops.** One of the three fluids no longer comes out: often the Palladium Enriched Ammonia, as long as stage 2 does not exist. A full Output Hatch (ME) blocks the multiblock.<Ref id="C6835 C818" />
+- **Dissolution is waiting.** It needs 9 dusts and 18,000 L at once.<Ref id="C6825 C6828" /> The loop has run dry: add dust.
+- **Tiny Dust everywhere.** An LCR is running on circuit 1 instead of 9 or 3.<Ref id="C6831 C6841" />
+- **Palladium dies out.** The H top-up used all the dust. Restart with circuit 2.<Ref id="C6854 C6855" />
+- **The subnet sees your whole storage.** The reagent Dual Interface lost its settings: when empty, it shows the entire network.<Ref id="C901" />
+- **The EBF keeps its Chlorine.** The Output Hatch is not in the bottom layer.<Ref id="Q6806 C2038" />
+- **Out of Hydrochloric Acid in IV.** Each Ruthenium takes 6,000 L: increase the reserve and the return setup.<Ref id="C6894" />
+
+## Sources
+
+<Sources />

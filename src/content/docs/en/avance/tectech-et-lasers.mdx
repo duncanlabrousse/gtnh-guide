@@ -1,0 +1,258 @@
+---
+title: "TecTech: computation, research and lasers"
+description: "Quantum Computer, Research Station, Data Bank, lasers, giant storage and wireless power in GTNH 2.9.3: exact rules, sizing and pitfalls."
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: writing the Assembly Line recipes that need computation, then moving and storing late game power.
+- **Recommended tier**: storage from EV, Active Transformer in LuV, computation and lasers in UV, wireless in UIV.
+- **Prerequisites**: an [Assembly Line](/en/avance/assembly-line/), a Cleanroom, [ZPM and UV circuits](/en/avance/circuits-avances/).
+- **Remember**: paint all the optical and laser parts of the same line the same color.<Ref id="C10036 C10095" />
+
+EU/t: energy per tick. A: amp. One amp is 8,192 EU/t in IV, 32,768 in LuV, 131,072 in ZPM and 524,288 in UV.
+
+## When to build what
+
+| You're in | Build | Why now |
+|---|---|---|
+| EV, IV | Lapotronic Supercapacitor or Power Sub-Station | [Storage](/en/montages/alimentation/) then grows cell by cell |
+| LuV | Active Transformer | Its recipe is LuV<Ref id="C10110" /> |
+| ZPM | Casings, fibers, connectors, racks | Their recipes are LuV or ZPM<Ref id="C10071 C10072 C10073 C10077" /> |
+| ZPM | Data Bank | LuV recipe, but its Network Switch is a ZPM recipe<Ref id="C10065 C10081" /> |
+| UV | Quantum Computer, Research Station, first lasers | Their controllers take UV circuits<Ref id="C10079 C10080" /> |
+| UIV | Wireless hatches | Their recipe is UIV<Ref id="C10144" /> |
+
+In EV, only the [storage](#storing-at-scale) part concerns you. Keep the rest for the [ZPM](/en/progression/zpm/) and [UV](/en/progression/uv/) pages.
+
+## The Quantum Computer
+
+The Quantum Computer (QC) produces computation, sent every second. Computation can't be stored.<Ref id="Q10003" />
+
+### Shape
+
+The machine is 2 wide, 4 high and 5 to 16 long.<Ref id="C10000" /> It holds 1 to 12 slices of 2 Computer Racks.<Ref id="C10004 C10005" />
+
+The smallest model takes 6 to 17 Computer Casing, 10 Advanced Computer Casing, 6 Computer Heat Vent and 2 racks.<Ref id="C10001 C10002 C10003 C10004" />
+
+Place exactly one Uncertainty Resolver and at least one Optical Transmission Connector. All hatches go on the first or the last slice.<Ref id="C10006 C10007" /> Leave air in front of the Computer Heat Vents.<Ref id="Q10002" />
+
+### Computation and heat
+
+Each rack has four slots and stays independent from the others. Where the components sit changes nothing.<Ref id="Q4815" /> Two settings apply to the whole machine: overclock (OC) and overvolt (OV), 1 by default.
+
+- **A component's computation**: base × (1 + OC²) ÷ (1 + (OC − OV)²).<Ref id="C10015" /> At 1 and 1, it's therefore twice the base.
+- **A circuit's heat**: constant × OC × OV² per second.<Ref id="C10017" />
+- **Cooling**: each cooler removes 10, plus its constant × heat ÷ 10,000.<Ref id="C10014 C10017" /> The rack also loses 20 per second.<Ref id="C10018" />
+- **Destruction**: a component hotter than its limit disappears.<Ref id="C10019" />
+- **Overvolt below 1**: part of the computation is lost at random.<Ref id="C10016" />
+
+| Component | Base | Heat | Limit |
+|---|---|---|---|
+| Crystal Mainframe<Ref id="C10022" /> | 120 | 50 | 2,000 |
+| APU (Tier 3)<Ref id="C10021" /> | 120 | 42 | 2,000 |
+| Wetware Mainframe<Ref id="C10025" /> | 220 | 40 | 4,000 |
+| Advanced Heat Vent<Ref id="C10027" /> | 0 | cools, constant 160 | 8,000 |
+| Cooling Core<Ref id="C10026" /> | 0 | cools, constant 200 | 10,000 |
+
+The APU comes from OpenComputers. The Cooling Core is an HV recipe, but needs a Callisto Ice plate.<Ref id="C10028" />
+
+### Recommended racks
+
+Two circuits and two Cooling Cores per rack, OC and OV at 1:
+
+| Rack circuits | Computation per rack | Stable heat | Limit |
+|---|---|---|---|
+| 2 APU (Tier 3) | 480/s | about 1,080 | 2,000 |
+| 2 Crystal Mainframe | 480/s | about 1,460 | 2,000 |
+| 2 Wetware Mainframe | 880/s | about 980 | 4,000 |
+
+*Math: 2 APU give 2 × 120 × 2 = 480/s. Stable heat: (2 × 42 − 2 × 10 − 20) ÷ (2 × 0.02 + 84 ÷ 100,000) ≈ 1,080.*
+
+With three APU or three Crystal Mainframes and a single Cooling Core, the rack passes 2,000 in under 30 seconds.
+
+:::caution[Two quest numbers not to follow]
+The quest announces 1,920/s with two racks of APUs.<Ref id="Q10000" /> The code gives 960: the APU's base is 120, not 240.<Ref id="C10021 C10015" />
+It also recommends OC 1.44 and OV 1.03.<Ref id="Q10001" /> With 2 APU and 2 Cooling Cores, stable heat would pass 2,100, above the limit of 2,000: you lose the APUs.
+*Math: (84 × 1.44 × 1.03² − 40) ÷ (0.04 + 0.0013) ≈ 2,140.*
+:::
+
+To push an APU rack, raise OC alone to 1.2: 563/s and a heat of about 1,480. <Conseil />
+
+### Power draw
+
+The QC takes 131,072 EU/t × OC × OV per amp.<Ref id="C10009" /> It counts 1 A, plus 1 A per group of 4 active units. A computing rack is worth 4 units, an optical connector is worth 1.<Ref id="C10010 C10011" />
+
+*Math, 2 racks and 1 output: 1 + (8 + 1) ÷ 4, rounded down = 3 A, so 393,216 EU/t.*
+
+On a TecTech machine, a normal Energy Hatch counts as 1 A.<Ref id="C10112" /> So a UV hatch (524,288 EU/t) is enough for the minimal QC; a ZPM hatch isn't.
+
+### The Uncertainty Resolver
+
+Without a solved puzzle, the QC doesn't compute.<Ref id="C10012" /> In the Uncertainty Resolver X interface, click one button, then another: the two cells swap. Repeat until all lights are green.<Ref id="Q10010" />
+
+The grid slowly fades: each cell loses 1 every 16 seconds.<Ref id="C10032 C10033" /> Starting below 1,000, it ends at zero, so balanced.<Ref id="C10031 C10030" />
+*Math: 999 × 16 s ≈ 4 h 26 at worst, without touching anything.*
+
+The puzzle changes when the length crosses a step: 5 to 7 blocks, 8 to 10, 11 to 13, 14 to 16.<Ref id="C10008 C10034" /> Choose your length before solving it.
+
+## The Research Station
+
+It's 3 × 7 × 7.<Ref id="C10041" /> It needs 52 to 59 Computer Casing, 21 to 23 Advanced Computer Casing, 14 Computer Heat Vent and an Object Holder.<Ref id="C10042 C10043 C10044 C10078" /> Fiber and power come in at the center of the back face.<Ref id="C10045 C10103" />
+
+1. Put a blank data stick in the controller's slot.<Ref id="C10057" /> It's consumed at launch.<Ref id="C10047" />
+2. Put the item to study in the Object Holder. It's only consumed at the end.<Ref id="C10053" />
+3. Turn on the QC, then the station.
+4. Collect the written data stick in the **Output Bus**.<Ref id="C10048" />
+
+The Output Bus is mandatory.<Ref id="C10046" /> The quest still mentions the controller's interface.<Ref id="Q10005" />
+
+- **Duration.** Total computation ÷ computation received per second. The recipe's minimum rate must be met.<Ref id="C10051" /> Above it, every extra point speeds up the research. *With 960/s, the Mainframe takes 24,000 ÷ 960 = 25 seconds.*<Ref id="C4858" />
+- **Power.** The research amperage multiplies its voltage.<Ref id="C10052" /> The Wetware Mainframe shows 50,000 EU/t at 4 A: plan for 200,000 EU/t.<Ref id="C4860 C10056" />
+- **Cut.** Without computation, the station holds for 20 ticks. Its progress then melts away over 80 ticks, then it stops.<Ref id="C10049 C10050" />
+- **Scanner mode.** A screwdriver click makes the station write the recipes of a regular Scanner. Computation equals the duration in ticks × 2^(tier − 1), with at least UV power.<Ref id="C10054 C10055" />
+
+## Optical cables
+
+- An unpainted fiber doesn't connect.<Ref id="C10039 Q10006" />
+- A fiber has exactly two connections: it turns, but can't cross or split.<Ref id="C10037" />
+- A line carries up to 1,000 blocks.<Ref id="C10038" />
+- A line links a transmitter to a receiver. With several outputs, the QC shares equally.<Ref id="C10013" />
+
+Two neighboring lines? Give them two colors. The Static Network Switch With QoS distributes computation, but costs 524,288 EU/t per middle slice.<Ref id="C10082" />
+
+<Schema id="tectech-calcul-recherche" legende="Minimal setup. The fiber runs behind the machines. Everything optical has the same color." />
+
+## The Data Bank
+
+It shares the same data sticks between several Assembly Lines.<Ref id="C10064" /> It's 5 × 3 × 3.<Ref id="C10060" /> Build it once two lines need the same data sticks. <Conseil /> Place Data Access Hatches (4 data sticks in EV, 16 above)<Ref id="C10063" /> and one Data Bank Transmission Connector per Assembly Line. Link each by fiber to an Assembly Line Reception Connector.<Ref id="C10066" />
+
+It uses 2,048 EU/t × (1 + outputs × data hatches). If it receives from another bank, count 32,768 instead of 2,048.<Ref id="C10061 C10062" /> *Math: 3 lines and 2 hatches give 7 A, so 14,336 EU/t.*
+
+## Lasers
+
+Source = output. Target = input. The hatches start at 256 A and exist from IV.<Ref id="Q4842 C10099 C10100" />
+
+| 256 A hatch | IV | LuV | ZPM | UV |
+|---|---|---|---|---|
+| Flow rate, EU/t | 2,097,152 | 8,388,608 | 33,554,432 | 134,217,728 |
+| Loss per hatch, EU/s | 256 | 256 | 256 | 256 |
+
+*Math: 256 A × tier voltage; loss of 1 EU per set amp, every second.*<Ref id="C10096" /> The amperage is set in the interface, and the loss follows that setting.<Ref id="Q10008 C10096" /> Power passes once per second, in packets of 20 ticks.<Ref id="C10097" />
+
+### Rules of a line
+
+1. The two hatches face each other, in a straight line, less than 1,000 blocks apart.<Ref id="C10093" />
+2. Hatches and Laser Vacuum Pipes have the same color.<Ref id="C10095" />
+3. Every pipe touches a laser part at both ends.<Ref id="C10094" />
+4. **Both hatches have the same tier.** Higher source: the target explodes. Lower source: nothing passes.<Ref id="C10090 C10091 C10092" />
+5. To turn or split, go through an Active Transformer.<Ref id="Q10009" /> Later, the Laser Vacuum Mirror turns, without splitting.<Ref id="C10101" />
+
+The pipe is a UV recipe, while the small hatches are made from IV.<Ref id="C10098 C10099" /> The pipe sets when you move to lasers.
+
+### The Active Transformer
+
+A 3 × 3 × 3 cube: a Superconducting Coil Block in the center, at least 5 High Power Casing around it, hatches on the rest.<Ref id="C10105 C10106 C10107" /> It converts any voltage to any voltage.<Ref id="C10108" /> Its loss is 1/24,576 of the current, and at least 1 EU per amp of the output hatch.<Ref id="C10109" />
+
+<Schema id="tectech-ligne-laser" legende="The first cube sends, the second receives, serves a normal line and sets off again at a right angle." />
+
+**Compatible machines.** Read the controller's tooltip: it must say "Supports Multi-Amp and Laser Hatches!".<Ref id="C10102" /> The quest lists few machines outside TecTech, including the Supercapacitor and the Power Sub-Station.<Ref id="Q10007" /> [Compact Fusion Reactors](/en/avance/fusion/) refuse them since 2.9.1.<Ref id="W4944" />
+
+## Storing at scale
+
+| | Lapotronic Supercapacitor (LSC) | Power Sub-Station (PSS) |
+|---|---|---|
+| Size | 5 × 5, 4 to 50 high<Ref id="C2233" /> | 5 × 5, 4 to 18 high<Ref id="C10121 C10122" /> |
+| EV block | 60 million<Ref id="C2228" /> | 100 million<Ref id="C2235" /> |
+| IV block | 600 million<Ref id="C2229" /> | 400 million<Ref id="C10120" /> |
+| LuV block | 6 billion<Ref id="C10130" /> | 1.6 billion<Ref id="C10120" /> |
+| ZPM block | 60 billion<Ref id="C10131" /> | 6.4 billion<Ref id="C10120" /> |
+| UV block | 600 billion<Ref id="C10132" /> | 25.6 billion<Ref id="C10120" /> |
+| Mixing tiers | Yes, at least half not empty<Ref id="C2234" /> | No<Ref id="C10123" /> |
+| Loss | 1% of capacity per day<Ref id="C2232" /> | 5% of the average hatch voltage<Ref id="C2236 C2237" /> |
+| Maintenance | Yes, each failure raises the loss<Ref id="C10135" /> | None<Ref id="C10125" /> |
+| Conditions | Glass at most 3 tiers below the best capacitor, UV glass for lasers<Ref id="C10133 C10134" /> | Hatches from HV to the cell tier<Ref id="C10124" /> |
+
+*Math, in LuV and 6 high: LSC with 27 capacitors = 162 billion; PSS with 36 cells = 57.6 billion. Losses: the LSC loses 162 billion × 1% ÷ 1,728,000 ticks ≈ 940 EU/t; the PSS with LuV hatches loses 32,768 × 5% ≈ 1,640 EU/t.*
+
+In EV, the PSS stores more per block and needs no maintenance. From IV, the LSC takes the lead, then widens the gap. <Conseil /> PSS cells upgrade one at a time: the LuV cell is made from an IV cell.<Ref id="C10126" /> The LuV capacitor needs an orb and Osmiridium.<Ref id="C10137" />
+
+## Wireless power
+
+There's one network per team.<Ref id="C10143" /> The rest is in [After UV](/en/progression/apres-uv/).
+
+- **Receiving.** A simple hatch fills every 100 seconds, for the equivalent of 2 A continuous.<Ref id="C10140 C10141" /> If the network doesn't have the full amount requested, it receives nothing.<Ref id="C10142" />
+- **Sending.** Switch an LSC to wireless mode with a screwdriver. It takes a UHV capacitor or better, whose recipe is UV and needs Cosmic Neutronium.<Ref id="C10149 C10148" /> The Energized Wireless Dynamo Hatch comes much later, check its recipe in NEI.<Ref id="C10147" />
+- **Cost.** Even the ULV hatch is a UIV recipe: normal hatch, 2 SpaceTime wires, 1 dense Infinity plate, 1 Energised Tesseract and 4 circuits of the tier above.<Ref id="C10144" />
+
+:::danger[The LSC threshold]
+Every 5 minutes, the LSC keeps 60,000 billion EU per UHV capacitor. It pours all the surplus into the network, or draws what it's missing from it.<Ref id="C10145 C10146" /> Each UHV capacitor also loses 1,000,000 EU/t.<Ref id="C10136" />
+:::
+
+## Sizing the first setup
+
+Goal: research the Wetware Mainframe with the build from the optical diagram.
+
+| Item | Amount |
+|---|---|
+| ZPM circuits | 148 |
+| LuV circuits | 127 |
+| UV circuits | 7 |
+| Optical Fiber Cable | 67, 5 of them for the line |
+| Active Transformer | 2, consumed by the controllers |
+| Racks | 4 circuits and 4 Cooling Cores |
+| Power | 593,216 EU/t, so 1.13 A UV |
+
+*Casings: 76 Computer Casing placed, 31 Advanced placed, plus 3 Advanced and 3 Computer Casing in the racks, the Object Holder, the connectors and the Resolver. Total: 113 Computer Casing.*<Ref id="C10073 C10074 C10075 C10076 C10078" /> *ZPM circuits: 113 + 34 + 1 = 148. LuV circuits: 113 + 4 + 2 + 8 = 127. UV circuits: 2 + 4 + 1 = 7.*<Ref id="C10070 C10071 C10072 C10079 C10080 C10081" /> *Fibers: 8 + 16 + 4 + 2 + 8 + 16 + 8 + 5 = 67. Power: 393,216 + 200,000.*
+
+This total counts neither Energy Hatches nor buses. Put the casings on [autocraft](/en/avance/ae2-fin-de-partie/) from ZPM: they take almost all the circuits. <Conseil />
+
+**Placement order**
+
+1. Fibers and casings, then two Active Transformers and two Static Network Switches.<Ref id="C10081" />
+2. Quantum Computer, racks and Resolver. Solve the puzzle, check the displayed computation.
+3. Object Holder, Research Station, fiber and paint. One UV hatch per machine.
+
+## Recommended
+
+<Recommande>
+- **A 5 long QC to start.** Its 960/s covers fifteen times the rate of the Wetware Mainframe, which asks for 64.<Ref id="C4859" />
+- **Racks with two circuits and two Cooling Cores**, OC and OV at 1. <Conseil />
+- **Turning the QC off between researches.** It draws power without storing anything.<Ref id="Q10003" />
+- **Laser amperage set to the real need.** The loss drops accordingly.<Ref id="C10096" />
+- **UV glass on the LSC**, if you plan on lasers.<Ref id="C10134" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **A rack of circuits and a rack of coolers.** Each rack is isolated.<Ref id="Q4815" />
+- **A laser source one tier above the target.** The target explodes.<Ref id="C10090 C10092" />
+- **A Data Bank covered in hatches and outputs.** The two numbers multiply.<Ref id="C10062" />
+- **The LSC wireless mode with a small reserve.** It can drain the network to reach its threshold.<Ref id="C10145" />
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | What to do |
+|---|---|---|
+| The QC runs, computation at 0 | Puzzle not solved<Ref id="C10012" /> | Balance the grid |
+| The rack's circuits disappeared | Heat limit exceeded<Ref id="C10019" /> | Lower OC, add cooling |
+| Rack locked, or contents lost when broken | QC active or rack above 2,000<Ref id="C10020" /> | Turn off, wait, empty it before breaking it |
+| The station loses its progress | Computation cut for more than 20 ticks<Ref id="C10049" /> | Check the fiber and the QC's power |
+| The station won't start | Data stick missing<Ref id="C10057" /> or rate too low<Ref id="C10051" /> | Compare with NEI |
+| The laser doesn't pass | Different color, bend or tiers<Ref id="C10091 C10094 C10095" /> | Go over the line block by block |
+| The puzzle has to be redone | QC length changed<Ref id="C10034" /> | Plan the length beforehand |
+
+The quest announces that a QC explodes above 10,000 heat.<Ref id="Q10004" /> In the 2.9.3 code, the TecTech multiblock explosion is empty.<Ref id="C10111" /> Laser hatches still explode.<Ref id="C10092" />
+
+## Sources
+
+<Sources />

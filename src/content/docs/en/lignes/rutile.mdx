@@ -1,0 +1,270 @@
+---
+title: Rutile line
+description: From Ilmenite to Rutile Dust in 2.9.3, with sulfuric acid recycled in a closed loop, in a subnet that feeds the titanium line.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: a continuous supply of Rutile Dust for the [Titanium line](/en/montages/ligne-titane/), which takes 3 per ingot.<Ref id="C2001" />
+- **Suggested tier**: EV. The Ilmenite bath needs an EV Chemical Bath.<Ref id="Q2005 Q6200" />
+- **Prerequisites**: AE2, a Macerator, and you've read [Adding a line to your network](/en/lignes/integrer-au-reseau/).
+- **Remember**: the acid gets recycled **in full**. The bath turns it into Green Vitriol Water Solution, and an Electrolyzer gives it back, with an Iron Dust on top.
+
+## Where to find the ore
+
+| Vein | Height | Weight | Where, among others | Source |
+|---|---|---|---|---|
+| Bauxite, with Ilmenite as secondary and sporadic ore | 10 to 80 | 80 | Moon, Asteroids, Mercury, Phobos | <Ref id="C6219 C6220" /> |
+| Ilmenite and Chromite | 10 to 70 | 16 | Moon, Asteroids, Callisto, Mercury | <Ref id="C6218 C6217 C2066" /> |
+| Rutile | 5 to 20 | 8 | Anubis, Titan, Venus | <Ref id="C2055 C2056" /> |
+
+The weight sets the frequency: the higher it is, the more common the vein. None of the three exists in the Overworld.
+
+**Go for the Bauxite vein on the Moon.** It gives more Ilmenite than the Ilmenite vein, and its Bauxite holds titanium too.<Ref id="Q6201" /> Keep the second vein for Chromite: see [Chrome and stainless steel](/en/lignes/chrome-et-inox/).
+
+An ore run through the Macerator gives **2 Crushed Ilmenite**, whether it's an ore block or a Raw Ore.<Ref id="C6215 C6216" /> Use an HV Macerator or better: it has a second output slot, for the byproduct.<Ref id="C6233" />
+
+## Which route to pick
+
+| Route | Rutile Dust | For 540 Rutile Dust per hour | Verdict |
+|---|---|---|---|
+| **Crushed Ilmenite in the EV Chemical Bath** | 2 per Crushed Ilmenite | 270 Crushed Ilmenite, 2 baths | **Take this at EV** |
+| Ilmenite Dust in the EBF | 3 for 5 Ilmenite Dust | 900 Ilmenite Dust, 8 HV furnaces | Stopgap at HV |
+| Bauxite Slag in the Centrifuge | 1 per slag | 540 slags, or 1,080 Purified Bauxite | As an extra, if you make aluminium |
+
+*EBF math: 540 ÷ 3 = 180 recipes of 160 s, so 28,800 s of furnace time per hour, so 8 furnaces. The bath gets 3.3 times more Rutile out of the same ore (2 against 0.6).*
+Recipes: bath<Ref id="C2061 C2062" />, EBF<Ref id="C2073" />, slag<Ref id="C2060 C2069" />.
+
+The EBF is still worth it before EV: 1,700 K, carbon instead of acid, and a Cast Iron Ingot on top. Plan an outlet for its 1,000 L of Carbon Monoxide.<Ref id="C2073 C6230" />
+
+## The line's recipes
+
+| Step | Machine | Inputs | Outputs | Duration | EU/t | Source |
+|---|---|---|---|---|---|---|
+| 1. Bath | EV Chemical Bath | 1 Crushed Ilmenite, 1,000 L of Sulfuric Acid | 2 Rutile Dust, 2,000 L of Green Vitriol Water Solution, 1 Ilmenite Slag (60%) | 21 s | 1,000 | <Ref id="C2061 C2062 C2063 C2064 C2065 C6200 C6202 C6203" /> |
+| 2. Recycling | Electrolyzer | 2,000 L of Green Vitriol Water Solution, 1 Empty Cell | 1,000 L of Sulfuric Acid, 1 Iron Dust, 1 Oxygen Cell | 45 s | 30 (LV) | <Ref id="C6204 C6205 C6206 C6207 C6208" /> |
+| 3. Cells | Canning Machine | 1 Oxygen Cell | 1 Empty Cell, 1,000 L of Oxygen | 0.8 s | 1 | <Ref id="C6209 C6210 C6211" /> |
+| 4. Slag (optional) | Centrifuge | 1 Ilmenite Slag | see below | 2 s | 120 (MV) | <Ref id="C6213" /> |
+
+*Math for step 3: 1,000 ÷ 62 = 16 ticks.*
+
+Three choices to know about:
+
+- **Don't wash the Ilmenite.** Purified Ilmenite goes through the same bath and returns as much Rutile, but the slag drops to 30%.<Ref id="C6201" />
+- **Use the Canning Machine**, not the Fluid Canner: the latter is marked obsolete, and both read the same recipes.<Ref id="C6211 C6212" />
+- **No water to add, no distillation**: the solution goes straight into the Electrolyzer.
+
+## Material balance
+
+For one bath:
+
+1. The bath takes 1,000 L of Sulfuric Acid and returns 2,000 L of Green Vitriol.
+2. The Electrolyzer takes those 2,000 L and returns **1,000 L of Sulfuric Acid**.
+3. The Empty Cell leaves as an Oxygen Cell and comes back through the Canning Machine.
+
+| Per hour, for 180 titanium ingots | In | Out |
+|---|---|---|
+| Crushed Ilmenite | 270 (135 ores) | |
+| Rutile Dust | | **540** |
+| Iron Dust | | 270 |
+| Ilmenite Slag | | 162 on average |
+| Oxygen | | 270,000 L |
+| Sulfuric Acid | 270,000 L | 270,000 L: **zero loss** |
+| Empty Cell | 270 | 270 |
+
+*Math: 180 × 3 = 540 Rutile Dust, 540 ÷ 2 = 270 baths, 270 × 60% = 162 slags.*
+
+So the acid isn't an expense. You only make it once, to prime the loop.
+
+### Ilmenite Slag
+
+In the Centrifuge, one slag gives: Iron 80%, Magnesium 60%, Manganese 50%, Tantalum 20%, Niobium 5%.<Ref id="C6213 C6214" />
+For 162 slags per hour, expect on average 130 Iron Dust, 97 Magnesium Dust, 81 Manganese Dust, 32 Tantalum Dust and 8 Niobium Dust.
+The Tantalum and Niobium make it worthwhile. A single MV Centrifuge is enough: 162 × 2 s = 324 s of work per hour.
+
+## How many machines
+
+The titanium line puts out one ingot every 20 s. So it needs 3 Rutile Dust, or 1.5 baths, every 20 s.
+In an HV machine, the Electrolyzer's LV recipe runs 4 times faster: 45 s becomes 11.25 s, at 480 EU/t.<Ref id="C2052 C2053" />
+
+| Machine | Time for 1.5 baths | Load | Count |
+|---|---|---|---|
+| EV Chemical Bath | 1.5 × 21 s = 31.5 s | 158% | **2** |
+| HV Electrolyzer | 1.5 × 11.25 s = 16.9 s | 84% | **1** |
+| HV Canning Machine | 1.5 × 0.8 s = 1.2 s | 6% | **1** |
+
+There's a 19% margin on the Electrolyzer, the slowest step: at best 640 Rutile Dust per hour.
+*Math: 3,600 ÷ 11.25 = 320 recycles, so 320 baths.*
+
+On the power side: 2,000 EU/t at EV for the baths, and about 480 EU/t at HV for the Electrolyzer. **Two voltages, two cables.** An HV machine doesn't go on the EV line.
+
+## What you need
+
+| Block | Amount | Note |
+|---|---|---|
+| EV Chemical Bath | 2 | |
+| HV Electrolyzer, HV Canning Machine | 1 and 1 | on the titanium build's HV line |
+| Block ME Dual Interface | 4 | one per machine |
+| Block ME Interface | 1 | the link |
+| ME Controller | 1 | 9 devices: too many for a subnet without a controller<Ref id="C07 C08" /> |
+| ME Drive | 1 | 8 cells out of 10 |
+| 1k cell | 5 | one per product |
+| Fluid Storage Cell 1k | 3 | one fluid per cell<Ref id="Q700" /> |
+| Overflow Void Card | 3 | Iron, slag, Oxygen<Ref id="C408 C6231" /> |
+| ME Level Maintainer | 1 | |
+| Crafting CPU | 1 | a 4k Crafting Storage is enough to start <Conseil /> |
+| ME Terminal | 1 | priming and troubleshooting |
+| Quartz Fiber | 1 | |
+| ME Export Bus, ME Storage Bus | 1 and 1 | main network side |
+| Empty Cell | 64 | <Conseil /> |
+| Sulfuric Acid | 32,000 L | the starting charge |
+
+Recipes for these blocks: check in NEI.
+
+## Overall layout
+
+<Schema id="rutile-atelier" legende="Green is the subnet: four Dual Interfaces behind the machines, then, from left to right, the link Interface, the Level Maintainer, the Crafting CPU, the ME Drive and the terminal. Cyan is the main network: an Export Bus, a Storage Bus and the Quartz Fiber. Orange shows the EV line above the baths and the HV line above the other two machines, kept separate. No pipes." />
+
+The main network only has to provide **2 channels**. It sees the Rutile, the Iron and the slag, but neither the acid nor the cells.
+
+## Build
+
+### Phase 1: the machines
+
+1. **Line up the four machines**, front face clear. Leave two blocks between the baths and the Electrolyzer.
+2. **Place an ME Dual Interface against the back of each machine**, and set the output face toward it. The machine accepts its inputs through that face too.<Ref id="C617" />
+3. **Turn on auto-output** for items and fluids in all four machines.<Ref id="C615 C616" /> It's off by default.<Ref id="C617" />
+4. **Run the EV line** to the baths and the **HV line** to the other two. They must not touch.
+
+**You should see**: all four machines powered and idle.
+
+### Phase 2: the subnet
+
+5. **Run the green cable** behind the Dual Interfaces, with the ME Controller in the middle: 4 devices on one side, 5 on the other. A normal cable carries 8.<Ref id="C01" />
+6. **Place the ME Drive, the Crafting CPU, the ME Level Maintainer and the terminal** on this cable.
+7. **Place the Quartz Fiber** between a green cable and a main network cable.<Ref id="Q24" />
+8. **Partition the cells** in the Cell Workbench:
+
+| Cell | Partition | Card |
+|---|---|---|
+| 1k | Crushed Ilmenite | |
+| 1k | Rutile Dust | |
+| 1k | Iron Dust | Overflow Void Card |
+| 1k | Ilmenite Slag | Overflow Void Card |
+| 1k | Empty Cell and Oxygen Cell | |
+| Fluid 1k | Sulfuric Acid | |
+| Fluid 1k | Green Vitriol Water Solution | |
+| Fluid 1k | Oxygen | Overflow Void Card |
+
+A 1k cell holds 8,128 items of a single type, a Fluid Storage Cell 1k about 2,080,000 L.<Ref id="C400 C404 C721 C723" /> That's plenty for this line.
+
+**You should see**: 9 channels in total, and no main network block in the Network Visualization Tool.<Ref id="Q903" />
+
+### Phase 3: the patterns
+
+Encode three Processing Patterns, fluids included, and put them in the **subnet's** Dual Interfaces.<Ref id="Q709 Q609" />
+
+| Pattern | Inputs | Outputs, in this order | Where |
+|---|---|---|---|
+| Rutile | 1 Crushed Ilmenite, 1,000 L of Sulfuric Acid | 2 Rutile Dust, 2,000 L of Green Vitriol | each bath: two copies |
+| Acid | 2,000 L of Green Vitriol, 1 Empty Cell | 1,000 L of Sulfuric Acid, 1 Iron Dust, 1 Oxygen Cell | Electrolyzer |
+| Empty cell | 1 Oxygen Cell | 1 Empty Cell, 1,000 L of Oxygen | Canning Machine |
+
+- **Remove the Ilmenite Slag from the Rutile pattern.** NEI offers it, but it only comes out 6 times out of 10 and the order would get stuck.<Ref id="C6200 Q603" /> It still enters the network through the Dual Interface.
+- **Set the Oxygen Cell as an item**, not as a fluid. A right-click with a filled container writes the fluid in its place.<Ref id="G701" />
+- **Turn on Blocking Mode on both baths.** The acid trickles in: without this mode, the first bath would take it all.<Ref id="C600 C6004" />
+
+### Phase 4: priming
+
+9. **Put 32,000 L of Sulfuric Acid** in through the subnet terminal, using filled cells.<Ref id="G702" />
+10. **Add Empty Cells** until you have 64 in stock.
+11. **Drop in 1 Crushed Ilmenite** and order 2 Rutile Dust.
+
+**You should see**: a bath starts, then 2,000 L of Green Vitriol appear. Next, order 1,000 L of Sulfuric Acid: the acid climbs back to exactly 32,000 L. The loop works.
+
+*Charge math: a batch of 64 Rutile Dust takes 32 baths, so 32 × 1,000 L.*
+
+### Phase 5: the Level Maintainer
+
+**A single row is enough** in the subnet's ME Level Maintainer:
+
+| Row | Threshold | Batch | Why |
+|---|---|---|---|
+| Rutile Dust | 1,024 <Conseil /> | 64 | nearly 2 hours of titanium ahead |
+
+Don't add a row for the acid or the cells: the Rutile order crafts them itself from the Green Vitriol and Oxygen Cells in stock. So one CPU is enough, and it only handles one order at a time.<Ref id="G501" />
+
+**The real rate**: a batch of 64 takes about 380 s, or **600 Rutile Dust per hour**, against 540 needed.
+*Math: 32 recycles × 11.25 s = 360 s, plus the last 21 s bath. The Level Maintainer adds up to 6 s between two batches.*<Ref id="C1013" />
+
+### Phase 6: connect to the main network
+
+12. **Leave the link Interface blank**, with no stock set.<Ref id="C901" />
+13. **Place the main network Export Bus** against it, filtered to Crushed Ilmenite. It fills the green cell, then waits.<Ref id="C6001" />
+14. **Place the main network Storage Bus** against the same Interface. Filter: Rutile Dust, Iron Dust, Ilmenite Slag. Settings: **Strict** and **Extract Only**.<Ref id="C2305 C6002" />
+15. **Send your ores** to the Macerator from the main network: see [Ores](/en/lignes/minerais/). Exclude Ilmenite from your automatic washing.
+
+**You should see**: Rutile Dust in your main terminal, and the titanium TiCl4 line using it with no other setup.
+
+## Optional: Rutile from Bauxite
+
+Worth doing if you process Bauxite for aluminium or gallium.
+
+| Step | Machine | Inputs | Outputs | Source |
+|---|---|---|---|---|
+| 1 | Chemical Bath | 1 Crushed Bauxite, 100 L of Sodium Persulfate | 1 Purified Bauxite, 1 Rutile Dust (50%) | <Ref id="C2058 C2059" /> |
+| 2 | Mixer, circuit 8 | 32 Purified Bauxite, 9 Sodium Hydroxide Dust, 4 Quicklime Dust, 5,000 L of water | 8,000 L of Bauxite Slurry | <Ref id="C6221 C6222" /> |
+| 3 | HV Fluid Heater | 2,000 L of Bauxite Slurry | 2,000 L of heated slurry | <Ref id="C6223" /> |
+| 4 | Large Chemical Reactor | 8,000 L of heated slurry, 5,000 L of Carbon Dioxide, 1 Aluminium Hydroxide Dust | 16 Bauxite Slag, 80 Alumina Dust, and others | <Ref id="C6224 C6225 C6234 C6235" /> |
+| 5 | MV Centrifuge | 1 Bauxite Slag | 1 Rutile Dust, plus Gallium at 30%, Iron at 80%… | <Ref id="C2060 C2069" /> |
+
+In total, 32 Crushed Bauxite give 32 Rutile Dust on average: 16 from the first bath, 16 from the slag. That's half of what Ilmenite gives, but you gain 80 Alumina Dust.
+The Aluminium Hydroxide comes from Sodium Aluminate or from Ruby and Sapphire slurries.<Ref id="Q6202" />
+
+Keep these steps out of the Ilmenite build. Send their Rutile into the main network: the titanium line will take it like the rest. <Conseil />
+
+## Scaling up later
+
+- **Double it**: two baths and a second HV Electrolyzer. Add a second CPU and double the acid charge.
+- **Industrial Chemical Bath**: 4 parallel recipes per tier, 5 times faster.<Ref id="C6226" /> Its controller needs an EV Chemical Bath.<Ref id="C6229" />
+- **Industrial Electrolyzer**: it uses cell-free recipes, 2.8 times faster.<Ref id="C6227 C6228 C6232" /> The Canning Machine and the Empty Cells become useless. Reread the exact recipe in NEI before redoing the pattern.
+
+## Recommended
+
+<Recommande>
+- **Macerate, then bathe.** No washing in between: you keep twice the slag.<Ref id="C6200 C6201" />
+- **Acid in the subnet, out of sight.** No other line will drain your loop. <Conseil />
+- **Overflow Void Cards on all three surpluses.** A full Iron cell would stop the Electrolyzer, then the whole line.<Ref id="C408" />
+- **Build this line before the second titanium EBF.** Without it, Rutile limits you, not the furnaces. <Conseil />
+- **Centrifuge the slag on the main network**, when you need Tantalum or Niobium. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **An output Storage Bus set to Bidirectional.** Iron Dust from the main network would go into the green cell and get destroyed once it's full.<Ref id="C37 C408" />
+- **A single Dual Interface for both baths.** In Blocking Mode, a busy bath blocks the other one too.<Ref id="C6000" />
+- **One EU cable for everything.** The baths are EV, the Electrolyzer HV.
+- **Buying more acid for every batch.** If some is missing, find the leak: Green Vitriol is sitting in a machine or a cell.
+- **Keeping the Ilmenite EBF at EV.** It needs 3.3 times more ore for the same Rutile.<Ref id="C2073 C2062" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The line shows "Can't Craft".** You're missing Crushed Ilmenite, acid along with its Green Vitriol, or cells.<Ref id="C1011" />
+- **A CPU stays stuck on Rutile.** The slag was left in the pattern.<Ref id="Q603" />
+- **Only one bath is working.** Blocking Mode is off, or one of the baths doesn't have its copy of the pattern.
+- **The Electrolyzer stops, full.** Fluid auto-output is off: the acid stays in the machine.<Ref id="C616" />
+- **Everything stops after a few hours.** An Oxygen, Iron or slag cell is full, without its card. At this rate, Oxygen fills its cell in under 8 hours, Iron in 30 hours.
+- **The main network doesn't see the Rutile.** The link Interface is keeping stock, or the Storage Bus filter is empty in Strict mode.<Ref id="C901 C2305" />
+
+## Sources
+
+<Sources />

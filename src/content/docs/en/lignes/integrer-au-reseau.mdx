@@ -1,0 +1,235 @@
+---
+title: Adding a line to your network
+description: How to plug any production line into your main network through a subnet, on demand or running nonstop, with two sample builds and a sheet to fill in.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: adding a line without filling your main network with intermediates, and without taking more than a few channels from it.
+- **Suggested tier**: EV, as soon as you have AE2.<Ref id="Q17" />
+- **Prerequisites**: you've read [Subnets](/en/ae2/sous-reseaux/) and [Autocrafting with GregTech](/en/ae2/autocraft-gregtech/).
+- **Remember**: you build a line on its own, test it on its own, then connect it at **two points**: one input and one output.
+
+This page gives the method. For two lines already worked out, see [Rutile line](/en/lignes/rutile/) and [Titanium line](/en/montages/ligne-titane/).
+
+## Step 1: pick the line type
+
+| Type | What starts it | Good for | Limit |
+|---|---|---|---|
+| **On demand** | A pattern on the main network | A product you order now and then, in a known amount | Ties up a Crafting CPU until the product comes back<Ref id="G12 G501" /> |
+| **Passive** | The stock: it runs while the stock is low | A product you use every day: dusts, plastics, acids | It needs a cap<Ref id="G1004" /> |
+| **Continuous, piped** | Nothing: it just flows | One fluid, one recipe, machines side by side | No recipe choice, no tracking in the terminal |
+
+Ask yourself these questions, in order: <Conseil />
+
+1. **Does the line only handle fluids, always the same ones?** Pipe it. Only show AE2 the final tank.
+2. **Is one output chance-based?** Don't make a pattern for it: AE2 would wait for a product that doesn't always show up.<Ref id="Q603" /> Go passive.
+3. **Do you use this product all the time?** Passive line.
+4. **Otherwise**, on-demand line.
+
+A multi-step line can mix both: passive as seen from the main network, but with its own CPU and patterns inside. That's how [rutile](/en/lignes/rutile/) works.
+
+### The continuous line in short
+
+Put the machines against each other or connect them with pipes, turn on auto-output,<Ref id="C615 C616" /> and end in a Super Tank locked to its fluid.<Ref id="C2117" />
+One ME Fluid Storage Bus on that tank is enough to make it visible, for one channel.<Ref id="Q703 C27" /> Once the tank is full, the machine can't empty its output and waits. Tank details are in [Fluid storage](/en/montages/reserves-de-liquides/).
+
+## Step 2: count the channels
+
+One channel per device: Interface, bus, ME Drive, Level Emitter, Level Maintainer, terminal, whole Crafting CPU.<Ref id="C27 C28 C29 C30 C31 C49" />
+Quartz Fiber doesn't carry any.<Ref id="Q907" />
+
+| Subnet | Limit | Source |
+|---|---|---|
+| Without a controller | 8 devices in total. At the 9th, everything stops working. | <Ref id="C07 C08" /> |
+| With an ME Controller | 32 channels per face, 8 per normal cable | <Ref id="C02 C01" /> |
+
+Count before you place anything. At 7 or 8, plan for the controller right away: you'll want a terminal for troubleshooting. <Conseil />
+On the main side, set aside 2 channels per line: input and output.
+
+## Step 3: power
+
+There are two kinds of power. Don't mix them up.
+
+- **AE2 power for the subnet**: a Quartz Fiber between a cable of each network. It draws energy from the network on the other side, at no cost.<Ref id="Q24 C905 C906" />
+- **EU power for the machines**: AE2 doesn't provide it. Run one EU cable per voltage. See [Power supply](/en/montages/alimentation/).
+
+If the main network goes down, the subnet goes down with it. That's normal, and often what you want. <Conseil />
+
+## Build A: the on-demand line
+
+Example: machine 1 turns A into B, machine 2 turns B into C. The main network only knows one pattern: "A to C".
+
+<Schema id="ligne-commande" legende="Cyan is the main network; green is the subnet, with 4 channels and no ME Drive. A leaves the Dual Interface on the left and C comes back through the one on the right. B never leaves the subnet. Orange is the EU cable." />
+
+1. **Place both machines**, front face clear. Nothing goes in through the front face.<Ref id="C618" />
+2. **Run the green cable** and place an **ME Storage Bus** against each machine. Filter the first to A, the second to B. Set them to **Insert Only**.<Ref id="C6003" /> They're the only storage on this network.<Ref id="G902" />
+3. **Place a green ME Dual Interface** against the output face of machine 1, and turn on auto-output. B goes into the subnet, so into machine 2.<Ref id="G606 C615" />
+4. **Place a green ME Dual Interface panel** at the end of the cable, facing outward.
+5. **On the main side, place a block ME Dual Interface** facing that panel. Put the "A to C" pattern in it. Whatever it pushes goes straight into the subnet's storage.<Ref id="C904" />
+6. **Place another main network ME Dual Interface** against the output face of machine 2, auto-output on. C has to go back into the network that ordered it.<Ref id="G12" />
+7. **Add the Quartz Fiber**, then the EU cable.
+
+**You should see**: ordering C sends A down, machine 1 then machine 2 start up, and the CPU frees up when C arrives.
+
+Good to know when adapting it:
+
+- **A fluid input** needs one more ME Fluid Storage Bus on the machine: the ME Storage Bus only handles items.<Ref id="C717 C718" />
+- **A multiblock** connects the same way: a Storage Bus on the Input Bus, a Fluid Storage Bus on the Input Hatch, and an Output Bus (ME) cabled to the main network instead of the return Interface.<Ref id="G905 Q800" />
+- **The cap comes for free.** With the machines full, the Interface holds the rest and refuses any new pattern.<Ref id="C623" /> Nothing is lost.
+- **Two different recipes in the same line**: add an Advanced Blocking Card to the subnet's panel, and turn on Blocking Mode in the pattern Interface.<Ref id="Q905 C917" /> The card only blocks on what the buses **show**. So put the ME Storage Buses back to **Bidirectional**, and set **Report Inaccessible Items** to **Yes**: otherwise a single-block machine's inputs stay invisible and nothing gets blocked.<Ref id="C6005 C6006 C6007 C6008" />
+
+To keep C in stock, add a row to an ME Level Maintainer on the main network.<Ref id="C1000 C1001" />
+
+## Build B: the passive line
+
+The line has its own stock. It takes the raw material from the main network, produces up to its cap, then stops.
+
+<Schema id="ligne-passive" legende="On the left, the two contact points: the cyan Export Bus brings in the raw material, the cyan Storage Bus reads the product. Both face the same green ME Interface. The Level Emitter, to the right of the machine, cuts production at the threshold." />
+
+1. **Place the green ME Drive** with one partitioned cell per product. A partitioned cell only accepts the items on its list.<Ref id="C412" />
+2. **Place a green ME Export Bus** against the machine, filtered to the raw material. It feeds the machine as long as there's room. For a fluid: an ME Fluid Export Bus.<Ref id="C733 C719" />
+3. **Place a green ME Interface** against the output face, auto-output on.<Ref id="C615 G606" />
+4. **Place an ME Level Emitter** facing the machine, set to the product and to **Emit when levels are below the limit**.<Ref id="C1017 C1038" /> On that face, add a Machine Controller Cover set to **Enable with Redstone**.<Ref id="C1036 C1037" /> That's the cap.
+5. **Place the link Interface** at the end of the green cable. Leave it blank: once set to keep stock, it would only show its own slots.<Ref id="C901" />
+6. **Main side, input**: an ME Export Bus against that Interface, filtered to the raw material. A bus placed against an Interface targets the whole network behind it.<Ref id="C6001 C904" />
+7. **Main side, output**: an ME Storage Bus against the same Interface, filtered to the products, set to **Strict** and **Extract Only**.<Ref id="C2305 C6002" />
+8. **Add the Quartz Fiber** and the EU cable.
+
+**You should see**: the raw material goes down into the green stock until its cell is full, no more. The product shows up in your main terminal. At the threshold, the machine stops.
+
+### Why an Export Bus on the input
+
+A high priority Storage Bus could also send the raw material into the subnet. But priorities only sort what **goes in**: they don't move what's already stored.<Ref id="G402" /> Once the green cell is full, the overflow goes to general storage and stays there.
+The Export Bus, on the other hand, pulls from that stock again as soon as there's room. <Conseil />
+
+### Why Extract Only on the output
+
+If this bus accepts insertion at a high priority, every filtered item entering the main network goes into the subnet.<Ref id="C37" /> With an Overflow Void Card at the end, your iron would get destroyed.<Ref id="C408" />
+
+## Byproducts
+
+A line stops as soon as **just one** of its outputs runs out of room. Decide for each one before you build:
+
+| Byproduct | What to do |
+|---|---|
+| Useful elsewhere | Add it to the output Storage Bus filter |
+| Useful inside the line | Keep it in the subnet, with its own cell |
+| Worthless, or surplus | Partitioned cell with an Overflow Void Card: the excess is destroyed<Ref id="C408 Q402" /> |
+| Chance-based | A cell of its own, but never in a pattern<Ref id="Q603" /> |
+
+The Overflow Void Card also goes into a Fluid Storage Cell 1k.<Ref id="C6231" />
+Give each product a cell. In a shared cell, the most plentiful one takes all the space. The Equal Distribution Card also prevents that jam.<Ref id="G15" />
+
+## Caps and stock levels
+
+| You want to… | Tool | Where |
+|---|---|---|
+| Keep a minimum of a craftable item | ME Level Maintainer: a threshold, a batch, 5 rows for one channel<Ref id="C35 C49" /> | The network that owns the pattern and a free CPU<Ref id="C1003" /> |
+| Stop a passive machine | Level Emitter and Machine Controller Cover | The subnet |
+| Limit a surplus | Overflow Void Card | The product's cell |
+| Limit a raw material | The size of its cell | The subnet |
+
+**The threshold**: at least one full batch for the line that consumes it, plus what that line eats while you restock.
+**The batch**: a few minutes of production. A big batch needs more Crafting Storage and ties up the CPU longer.<Ref id="C1012" /> <Conseil />
+
+*Example: you use 540 per hour and want one hour ahead. Threshold: at least 540. Take 1,024 to be safe.*
+
+All the settings are in [Minimum stock](/en/ae2/stocks-minimum/).
+
+## Priorities
+
+- **On insertion, the highest priority goes first.**<Ref id="C37" />
+- **In a subnet without an ME Drive**, keep the same priority everywhere and filter every Storage Bus. A filter prevents more mistakes than a priority. <Conseil />
+- **An output Storage Bus set to Extract Only** receives nothing: its insertion priority no longer matters.
+
+## Closed loops: priming
+
+Some lines give back their reagent: chlorine for titanium, acid for rutile. AE2 can't create the first charge.
+
+1. **Work out the charge**: amount per recipe × recipes per batch.
+2. **Drop it into the subnet**, not the main network, where another line would grab it.
+3. **Check the balance over one batch**: the charge should come back in full. If not, there's a leak, and you need a top-up.
+4. **Don't show this fluid to the main network**: leave it out of the output filter, in Strict mode.<Ref id="C2305" />
+
+An empty loop shows up in the ME Level Maintainer as "Can't Craft".<Ref id="C1011" />
+
+## Several machines for the same recipe
+
+- **One ME Dual Interface per machine.** Around a shared Dual Interface in Blocking Mode, a single busy machine stops it from sending to all the others.<Ref id="C6000" />
+- **Turn on Blocking Mode** on these Interfaces. The CPU tries them in order and skips the busy ones.<Ref id="C6004 C600" /> Without it, the first one takes almost everything.
+- **Or add Co-Processing Units**: the work gets split across Interfaces that hold the same pattern.<Ref id="Q504" />
+
+## Test before going live
+
+Run these tests in order, **before** you place the input on the main side.
+
+1. **Isolation**: open the Network Visualization Tool on the subnet. The main network must not show up.<Ref id="Q903" />
+2. **Channels**: every ME Smart Cable shows one stripe per device.<Ref id="Q22" />
+3. **One recipe by hand**: drop the ingredients for a single recipe into the subnet. Compare what comes out with NEI.
+4. **A full batch**: no machine keeps leftovers, no CPU is left waiting.
+5. **Full output**: lower the cap. The line should stop, then restart on its own.
+6. **Power cut**: remove the Quartz Fiber, then put it back. The line resumes without your help.
+7. **Connect it**, then watch it for an hour. No intermediate should show up in the main terminal.
+
+## The sheet to fill in
+
+Copy it for each line, onto a sign or into a book. The right column uses the [rutile line](/en/lignes/rutile/) as an example.
+
+| Question | Your line | Example: rutile |
+|---|---|---|
+| Product and target rate | | 540 Rutile Dust per hour |
+| Type | | passive for the main network, patterns inside |
+| Slowest step | | HV Electrolyzer |
+| Inputs taken from the main network | | Crushed Ilmenite |
+| Outputs shown to the main network | | Rutile Dust, Iron Dust, Ilmenite Slag |
+| Intermediates kept | | Sulfuric Acid, Green Vitriol, cells |
+| Loop to prime, charge | | 32,000 L of acid |
+| Chance-based outputs | | Ilmenite Slag, outside the pattern |
+| Surplus destroyed | | Oxygen, Iron, Ilmenite Slag |
+| Cap: tool, threshold, batch | | Level Maintainer, 1,024, 64 |
+| Subnet channels, controller? | | 9, yes |
+| Channels taken from the main network | | 2 |
+| Voltages and power | | 2,000 EU/t in EV, 480 EU/t in HV |
+| Cable color | | Lime |
+
+## Recommended
+
+<Recommande>
+- **One line, one subnet, one color.** You can tell at a glance where a failure comes from. <Conseil />
+- **Only two contact points**: one filtered input, one filtered output. <Conseil />
+- **An ME Terminal in every subnet with patterns.** Yours doesn't show the intermediates. <Conseil />
+- **Work out the machines before placing them**: recipe time ÷ target time between two products.
+- **A line name on every Interface**, so you can find your way in the Interface Terminal. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **A main network block ME Interface placed against an AE2 block of the subnet.** The two networks merge.<Ref id="G904 G10" />
+- **An output Storage Bus with no filter and no Strict.** The main network would see the loop's acid and use it.<Ref id="C2305 Q408" />
+- **A passive line with no cap.** It ends up clogging the network.<Ref id="G1004" />
+- **The same pattern on both sides**, in the subnet and in the main network. You lose track of who makes what. <Conseil />
+- **Connecting before testing.** One filter mistake spreads to your whole storage. <Conseil />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The CPU waits forever.** The product came back into the subnet, not into the network that ordered it.<Ref id="G12" />
+- **The Interface pushes nothing.** Both Interfaces are on the same network.<Ref id="C903" />
+- **The passive line stops below its cap.** Check the byproducts: one of their cells is full.
+- **The whole subnet is dark.** A 9th device without a controller, or the Quartz Fiber is missing.<Ref id="C08 Q24" />
+- **No channels left, anywhere.** The subnet has its own controller and touches the main network: controller conflict.<Ref id="C06" />
+- **The main network sees an empty line.** The link Interface is keeping stock, or an ME Security Terminal is denying it access.<Ref id="C901 C914" />
+- **The line sleeps when you leave.** An unloaded chunk runs nothing.<Ref id="Q1116 C1112" />
+
+## Sources
+
+<Sources />

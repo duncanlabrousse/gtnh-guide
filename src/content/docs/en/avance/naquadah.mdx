@@ -1,0 +1,299 @@
+---
+title: "Naquadah line: enriched and naquadria"
+description: The naquadah line in 2.9.3, from ore to the three metals and Trinium. Recipes, acid, recycled reagents, balance, machine count, Neutron Activator tuning and AE2 subnets.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: getting Naquadah, Enriched Naquadah and Naquadria out of the oxides your ores give.
+- **Recommended tier**: Naquadah in LuV, Enriched Naquadah in early ZPM, Naquadria in mid ZPM.
+- **Prerequisites**: LuV voltage to craft the Neutron Activator, a Large Chemical Reactor (LCR), a 5,000 K EBF, an AE2 network with a controller.
+- **In EV**: nothing to build. Keep any Naquadah ore you come across.
+- **Remember**: the line yields 36 times more than direct smelting. Almost everything recycles. The only real risk is the Neutron Activator leaving its energy window.
+
+| When | What you do | What it unlocks |
+|---|---|---|
+| IV | Direct smelting, a few ingots | Your first wafers and your first LuV parts |
+| LuV | Naquadah line | Naquadah coils, Naquadah Alloy, fusion MK I: see [LuV](/en/progression/luv/) |
+| Early ZPM | Enriched Naquadah line | Prismatic Naquadah, so Trinium coils<Ref id="Q9003" />: see [ZPM](/en/progression/zpm/) |
+| ZPM, Trinium coils placed | Naquadria line | UV motors: 9 molten ingots each<Ref id="C9165" /> |
+
+## Where the oxides come from
+
+Your ores give none of the three metals. The pack gives an oxide instead, **two per dust**.<Ref id="C9000" />
+
+| Oxide | Main source | Other sources |
+|---|---|---|
+| Naquadah Oxide Mixture<Ref id="C9001" /> | Naquadah vein, Y 10 to 90: End Asteroids, Asteroids, Mercury, Venus and others<Ref id="C9004 C9005 C9006 C9007 C9008" /> | Small ores on Ceres, Io, Mercury, Venus<Ref id="C9011" /> |
+| Enriched-Naquadah Oxide Mixture<Ref id="C9002" /> | Byproduct of Naquadah ore,<Ref id="C9012" /> and scattered ore in the same vein<Ref id="C9009" /> | Returned by the Naquadria line |
+| Naquadria Oxide Mixture<Ref id="C9003" /> | Byproduct of Enriched Naquadah ore<Ref id="C9013" /> | Naquadria vein, on Maahes only<Ref id="C9010" /> |
+
+**Push your ore processing all the way to the byproducts.** That's what fills your Enriched and Naquadria stocks. <Conseil /> See [Ores](/en/lignes/minerais/).
+
+As a fallback, 9 Naquadah dust in the Centrifuge give 2 Enriched-Naquadah Oxide Mixture half the time, and 2 Naquadria Oxide Mixture one time in ten, in 24 minutes at base tier.<Ref id="C9166 C9167 C9168" />
+
+### In IV: direct smelting
+
+2 Naquadah Oxide Mixture give 1 nugget, in 2 minutes, IV and 5,000 K.<Ref id="C9015 C9016 C9017 C9018" /> So you need 18 oxides per ingot, versus half an oxide net with the line. The quest still advises against the full line in IV.<Ref id="Q9000" /> Smelt the bare minimum and keep the rest.
+
+## Step 1: the Naquadah line
+
+| Step | Machine | Inputs | Outputs | Time, tier | Ref. |
+|---|---|---|---|---|---|
+| 1. Attack | EBF, 3,000 K, circuit 1 | 2 Naquadah Oxide Mixture, 3,000 L of Fluoroantimonic Acid | 2,000 L of Low Quality Naquadah Emulsion, 4 Titanium Trifluoride | 5 s, HV | <Ref id="C9020 C9021 C9022 C9023 C9024" /> |
+| 2. Neutralization | Centrifuge, circuit 1 | 10,000 L of emulsion, 27 Sodium Hydroxide | 9,000 L of Low Quality Naquadah Solution, 15 Antimony, 70 Gallium Hydroxide on average | 50 s, EV | <Ref id="C9025 C9026 C9027 C9028 C9029 C9030 C9031" /> |
+| 3. Extraction | LCR | 36,000 L of solution, 4,000 L of P-507 | 30,000 L of Naquadah Adamantium Solution, 10,000 L of Fluorine-Rich Waste Liquid | 200 s, EV | <Ref id="C9032 C9033 C9034 C9035 C9036" /> |
+| 4. Neutrons | **Neutron Activator, 200 to 230 MeV** | 3,000 L of Naquadah Adamantium Solution | 2,000 L of Naquadah-Rich Solution, 4 Adamantine, 2 Naquadah Oxide Mixture, 1 Concentrated Enriched-Naquadah Sludge | 5 s | <Ref id="C9037 C9038 C9039 C9040 C9041 C9042 C9043" /> |
+| 5. Crystallization | Autoclave | 5,000 L of Naquadah-Rich Solution, 27 Sodium Hydroxide | 30 Naquadahine, 1,000 L of P-507 | 50 s, MV | <Ref id="C9044 C9045 C9046 C9047 C9048" /> |
+
+*70 Gallium Hydroxide: (64 + 48) × 62.5%.* **Naquadahine** can end up in three ways:
+
+| You want | Recipe | Note |
+|---|---|---|
+| An ingot | EBF: 3 Naquadahine, 1 Carbon, 2 s, IV, 5,000 K<Ref id="C9049 C9050" /> | Hot ingot: 16 s of IV Vacuum Freezer<Ref id="C9051" /> |
+| A dust | LCR: 3 Naquadahine, 4 Sodium, 5 s, EV. Also returns 6 Sodium Oxide<Ref id="C9052 C9053 C9054" /> | No furnace, no freezing: take this one for Naquadah Alloy <Conseil /> |
+| A silicon boule | EBF: 3 Naquadahine directly<Ref id="C9055" /> | Faster than with ingots<Ref id="Q9008" /> |
+
+### Fluoroantimonic Acid
+
+Each Naquadah ingot needs 1,500 L of it. It's made in three recipes:
+
+| Step | Machine | Inputs | Outputs | Time, tier | Ref. |
+|---|---|---|---|---|---|
+| a | LCR, circuit 24 | 8 Antimony, 1,000 L of Ether, 40,000 L of Fluorine, 8,000 L of molten Ice | 8,000 L of Antimony Pentafluoride Solution | 40 s, IV | <Ref id="C9080 C9081 C9082 C9083 C9084 C9085" /> |
+| b | Distillation Tower | 4,000 L of that solution | 4,000 L of Antimony Pentafluoride, 500 L of Ether | 5 s, MV | <Ref id="C9086 C9087 C9088 C9089" /> |
+| c | LCR, circuit 1 | 1,000 L of Antimony Pentafluoride, 1,000 L of Hydrofluoric Acid | 1,000 L of Fluoroantimonic Acid | 42 s, EV | <Ref id="C9090 C9091 C9092" /> |
+
+- **Molten Ice**: 1 Ice Dust in the Fluid Extractor gives 1,000 L.<Ref id="C9099" />
+- **Ether**: 1,000 L of Ethanol and 1,000 L of Sulfuric Acid give 500 L, plus 1,500 L of Diluted Sulfuric Acid.<Ref id="C9093 C9094" /> It all comes back in step b: make 8,000 L just once.
+
+NEI also shows a Chlorine route, with two more reactions. **Take the Fluorine one**, it recycles better. <Conseil />
+
+### P-507
+
+It's a solvent: it goes round in circles without getting lost.<Ref id="Q9001" /> Make 8,000 L once, by hand: no need for a line.
+
+1. **2-Ethyl-1-Hexanol**: 8 Hydrogen cells and 3,000 L of Seed Oil give 1,000 L. The copper plate isn't consumed.<Ref id="C9100 C9101 C9105" />
+2. **P-507**, in the LCR: 2 Sodium, 2,000 L of 2-Ethyl-1-Hexanol, 1,000 L of Phosphoric Acid and 2,000 L of Ethanol give 1,000 L, in 1 minute, EV.<Ref id="C9102 C9103 C9104 C9106" />
+   *For 8,000 L: 16 Sodium, 48,000 L of Seed Oil, 128 Hydrogen cells, 8,000 L of Phosphoric Acid, 16,000 L of Ethanol.*
+
+## Closing the loops
+
+| Output | Machine | What comes back | Ref. |
+|---|---|---|---|
+| 4 Titanium Trifluoride | EBF, 2,000 K, circuit 1, 6 s, EV, with 3,000 L of Hydrogen | 3,000 L of Hydrofluoric Acid, 1 hot Titanium ingot | <Ref id="C9060 C9061 C9062 C9063 C9064" /> |
+| Antimony | None | Goes straight back to step a | <Ref id="C9028" /> |
+| 1,500 L of Fluorine-Rich Waste Liquid | LCR or Chemical Reactor, with 40 Quicklime, 50 s, MV | 60 Fluorspar, 1,000 L of Waste Liquid | <Ref id="C9065 C9066 C9067 C9068 C9069" /> |
+| Fluorspar | Electrolyzer | Fluorine, plus Calcium to remake the Quicklime | <Ref id="C9070" /> |
+| Waste Liquid | Distillation Tower | Salt Water, Phenol, Hydrochloric Acid, a little Chrome | <Ref id="C9071 C9072" /> |
+| 7 Gallium Hydroxide | LV Chemical Reactor, with 3 Sodium | 1 Gallium, 9 Sodium Hydroxide | <Ref id="C9073 C9074 C9075 C9076" /> |
+
+Gallium Hydroxide is also used for the Indium Gallium Phosphide of wafers: 7 with 6 Indium Phosphate give 3.<Ref id="C9077" />
+
+### Balance of one cycle: 40 Naquadah
+
+One cycle fills exactly one extraction of 36,000 L. *Math: 40 oxides = 40,000 L of emulsion = 36,000 L of solution = 30,000 L to activate = 20,000 L of rich solution = 120 Naquadahine.*
+
+| Material | Goes in | Comes back | Net |
+|---|---|---|---|
+| Naquadah Oxide Mixture | 40 | 20 | **20, so half per Naquadah** |
+| Antimony | 60 | 60 | 0 |
+| Ether | 7,500 L | 7,500 L | 0 |
+| P-507 | 4,000 L | 4,000 L | 0 |
+| Hydrofluoric Acid | 60,000 L | 60,000 L | 0 |
+| Fluorine | 300,000 L | 266,700 L | 33,300 L |
+| Sodium Hydroxide | 216 | 360 | a surplus of 144 |
+| Sodium | 120 | 0 | 120, plus 160 to finish as dust |
+| Hydrogen | 60,000 L | 0 | 60,000 L |
+| Molten Ice | 60,000 L | 0 | 60,000 L |
+
+On top of that you get **40 Adamantine**, **40 Gallium**, **20 Titanium ingots**, 6,700 L of Waste Liquid and **10 Concentrated Enriched-Naquadah Sludge**. That sludge gives 9 Enriched Naquadah in step 2: keep it from LuV on. *Fluorine math: 10,000 L of Fluorine-Rich Waste Liquid ÷ 1,500 × 60 = 400 Fluorspar, at 3 dusts per 2,000 L.* The Calcium that comes out is enough to remake all the Quicklime. Check in NEI the Fluorspar electrolysis recipe, which is generated automatically. **On the first cycle**, you front everything: 60 Antimony, 60,000 L of Hydrofluoric Acid and 300,000 L of Fluorine.
+
+### How many machines
+
+Busy time for one cycle of 40, with IV machines:
+
+| Machine | Work | Time in IV |
+|---|---|---|
+| Acid LCR | 7.5 recipes a, 60 recipes c | 300 + 630 = **930 s** |
+| Vacuum Freezer, if you want ingots | 40 ingots | 640 s |
+| Centrifuge | 4 recipes | 100 s |
+| EBF, attack and Titanium Trifluoride | 20 + 20 recipes | 25 + 60 = 85 s |
+| Extraction LCR | 1 recipe | 50 s |
+| Final LCR, as dust | 40 recipes | 50 s |
+| Neutron Activator | 10 recipes | 50 s |
+| Autoclave | 4 recipes | 25 s |
+
+*Math: time divided by 4 per tier in the LCR,<Ref id="C9056" /> by 2 elsewhere.*<Ref id="C2053" /> **One of each machine gives about 155 Naquadah per hour, and the acid is the bottleneck.** At LuV voltage, recipe c only takes 157 s per cycle. The stock of 256 ingots recommended in [LuV](/en/progression/luv/) therefore needs 7 cycles and under two hours.
+
+## The Neutron Activator
+
+### Crafting it
+
+- **Controller**: 2 Hi-Computation Station Mk-II, 2 EV Emitters and 1 Neutron Source, in the **Precise Assembler**.<Ref id="C9196 C9197" /> The Mk-II station is a LuV recipe,<Ref id="C9198" /> and this machine takes no recipe above its tier.<Ref id="C9199" /> So you first need a LuV Energy Hatch.
+- **No vicious circle**: the wafers for those hatches are made with Naquadah from direct smelting.
+- **Structure**: 5 × 5 footprint, at least 6 blocks tall.<Ref id="C9170" /> You need 32 glass blocks, 18 Processor Machine Casings, 16 Steel Frame Boxes, 4 Speeding Pipe Casings and 7 to 27 Clean Stainless Steel Machine Casings.<Ref id="C9171 C9172 C9173 C9174 C9175" />
+- **Bottom edge**: outputs, maintenance, accelerators and sensors.<Ref id="C9177" /> **Top edge**: inputs.<Ref id="C9178" />
+
+It has no Energy Hatch and doesn't overclock.<Ref id="C9181" /> Beyond 4 layers of Speeding Pipe, each layer cuts the time by 10%, and the energy gained by 5%.<Ref id="C9179 C9180" /> Four layers are enough.
+
+### Choosing the accelerator
+
+The Neutron Accelerator draws 80% of its tier's voltage, and each EU gives 10 to 20 eV.<Ref id="C9192 C9193" /> It accepts 2 A.<Ref id="C9194" />
+
+| One accelerator | Power draw | Rise | Up to 215 MeV | Up to 470 MeV | Up to 1,075 MeV |
+|---|---|---|---|---|---|
+| EV | 1,638 EU/t | 0.49 MeV/s | 7 min | 16 min | 36 min |
+| **IV** | 6,553 EU/t | 1.97 MeV/s | 1 min 49 | 4 min | 9 min |
+| LuV | 26,214 EU/t | 7.9 MeV/s | 27 s | 1 min | 2 min 17 |
+
+*Math: EU/t × 15 eV on average × 20 ticks.* **A single IV accelerator is enough for all three windows.** <Conseil /> You only pay for the climb once: after that, it only makes up 72 keV per second.<Ref id="C9184" />
+
+### Tuning it: two sensors
+
+Once a recipe is running, **a single moment** outside the window replaces the whole output with 4 Radioactive Waste.<Ref id="C9182 C9183 Q9007" /> Two Neutron Sensors make the machine self-sufficient:
+
+1. **The energy sensor**: threshold in the middle of the window, **inverted** signal. So it emits while the energy is too low.<Ref id="C9195" />
+2. **Run that signal** to a Machine Controller Cover on the Neutron Accelerator, set to **Enable with Redstone**.<Ref id="Q9005 C1036 C1037" /> The accelerator stops at the threshold and restarts just below it.
+3. **The start sensor**: threshold a bit lower, **normal** signal.
+4. **Run this second signal** to a Machine Controller Cover on the Neutron Activator controller, on any face except the front.<Ref id="C9057 C1037" /> Keep the two redstone wires well apart. The machine takes no recipe before it's hot.
+
+The threshold is typed in **eV**:<Ref id="Q9006" />
+
+| Metal | Window | Energy sensor, inverted | Start sensor |
+|---|---|---|---|
+| Naquadah | 200 to 230 MeV<Ref id="C9043" /> | 215000000 | 205000000 |
+| Enriched Naquadah | 460 to 480 MeV<Ref id="C9126" /> | 470000000 | 465000000 |
+| Naquadria | 1,050 to 1,100 MeV<Ref id="C9152" /> | 1075000000 | 1060000000 |
+
+:::danger[What makes you lose everything]
+- **A power cut.** The energy drops by 72 keV per second.<Ref id="C9184" /> From 215 MeV, you have 3 min 28 before you leave the window; from 470 MeV, 2 min 19. *Math: 15 ÷ 0.072 and 10 ÷ 0.072.*
+- **Late maintenance.** At the slightest problem, accelerators stop counting.<Ref id="C9187" />
+- **Batch Mode.** It's on by default and merges several recipes into a single longer one.<Ref id="C9190" /> One incident then loses the whole batch. Turn it off with wire cutters until your tuning is proven.<Ref id="C9191" /> <Conseil />
+- **An accelerator without a sensor.** Above 1,200 MeV, the machine explodes.<Ref id="C9185 C9186" />
+:::
+
+Graphite and Beryllium dust bring the energy down by 10 MeV apiece. The machine swallows the whole stack.<Ref id="C9188 C9189" /> To go down from 470 to 215 MeV, put in **exactly 25**, never more.
+
+## Step 2: Enriched Naquadah
+
+A clearly shorter line.<Ref id="Q9002" /> It reuses the P-507.
+
+| Step | Machine | Inputs | Outputs | Time, tier | Ref. |
+|---|---|---|---|---|---|
+| 1 | LCR | 4 Enriched-Naquadah Oxide Mixture, 1,000 L of P-507, 18,000 L of Sulfuric Acid | 4,000 L of Enriched-Naquadah-Rich Solution, 1,000 L of Waste Liquid, 1 Naquadah Oxide Mixture, 1 Trinium Sulphate | 20 s, EV | <Ref id="C9110 C9111 C9112 C9113 C9114 C9115 C9116" /> |
+| 2 | Autoclave | 10,000 L of the solution, 60 Sodium Hydroxide | 8 Concentrated Enriched-Naquadah Sludge, 2,500 L of P-507 | 50 s, HV | <Ref id="C9117 C9118 C9119 C9120 C9121" /> |
+| 3 | **Neutron Activator, 460 to 480 MeV** | 16 sludge | 165 Enriched-Naquadah Sulphate, 140 Sodium Sulfate, 2 Low Quality Naquadria Sulphate | 6 s | <Ref id="C9122 C9123 C9124 C9125 C9126 C9127" /> |
+| 4 | EBF, **7,500 K** | 11 sulfates, 2 Zinc | 1 hot Enriched Naquadah ingot, 12 Zinc Sulfate | 5 s, IV | <Ref id="C9128 C9129 C9130" /> |
+| 5 | Chemical Reactor | 6 Zinc Sulfate, 2,000 L of Hydrogen | 1 Zinc, 1,000 L of Sulfuric Acid | 1.5 s | <Ref id="C9131 C9132" /> |
+
+The 7,500 K need Naquadah coils and a LuV Energy Hatch: 7,201 + 400 = 7,601 K.<Ref id="C9059 C2043" /> That's why this line comes after the first one.
+
+**Balance for 20 oxides: 15 Enriched Naquadah**, 5 Naquadah Oxide Mixture and 5 Trinium Sulphate. The Zinc and the P-507 come back entirely.<Ref id="Q9004" /> You need about 3,900 L of Sulfuric Acid net per ingot.
+*Math: 90,000 L in step 1, minus 30,000 L in step 5, minus 830 L from the Trinium Sulphate, over 15 ingots.*
+
+The 512 dust recommended in [ZPM](/en/progression/zpm/) need 683 oxides and 2 million litres of acid. Build the sulfuric acid line first. <Conseil />
+
+## Step 3: Naquadria
+
+The only one of the three with a real loop back into itself.<Ref id="Q9011" />
+
+| Step | Machine | Inputs | Outputs | Time, tier | Ref. |
+|---|---|---|---|---|---|
+| 1 | Centrifuge | 4 Naquadria Oxide Mixture, 4,000 L of Phosphoric Acid | 4 Low Quality Naquadria Phosphate, plus 6 Indium Phosphate one time in five | 20 s, **ZPM** | <Ref id="C9140 C9141 C9142 C9143 C9144" /> |
+| 2 | LCR or Chemical Reactor | 10 phosphates, 30 Sulfuric Acid cells | 9,000 L of Naquadria-Rich Solution, 1 Barite, 30 empty cells | 50 s, IV | <Ref id="C9145 C9146 C9147 C9148 C9149" /> |
+| 3 | **Neutron Activator, 1,050 to 1,100 MeV** | 9,000 L of the solution | 44 Naquadria Sulphate, 6 Low Quality Naquadria Sulphate | 5 s | <Ref id="C9150 C9151 C9152" /> |
+| 4 | LCR or Chemical Reactor | 3 Low Quality Naquadria Sulphate, 3 water cells, 500 L of P-507 | 3,500 L of Low Quality Naquadria Solution, 3 empty cells | 25 s, EV | <Ref id="C9153 C9154 C9155 C9156" /> |
+| 5 | Distillation Tower | 7,000 L of that solution | 5,400 L of Naquadria-Rich Solution, 1,000 L of P-507, 12,000 L of Diluted Sulfuric Acid, 2 Enriched-Naquadah Oxide Mixture | 25 s, IV | <Ref id="C9157 C9158 C9159 C9160 C9161" /> |
+| 6 | EBF, **9,100 K** | 11 Naquadria Sulphate, 2 Magnesium | 1 hot Naquadria ingot, 12 Magnesium Sulphate | 5 s, ZPM | <Ref id="C9162 C9163 C9164" /> |
+
+The solution from step 5 goes back to step 3.<Ref id="Q9010" /> You get the Magnesium back by electrolyzing its sulfate.<Ref id="C9058" />
+
+**Balance for 10 oxides: 10 Naquadria** and 5 Enriched-Naquadah Oxide Mixture. *Math: 9,000 L give 6 low quality sulfates, which give back 5,400 L, or 60%. Looped: 9,000 ÷ 0.4 = 22,500 L, so 110 sulfates.* Count 1,000 L of Phosphoric Acid and 3,000 L of Sulfuric Acid per ingot. Without step 5, you only get 4. Feed the Low Quality Naquadria Sulphate from Enriched Naquadah into the same loop.
+
+## Trinium
+
+| Source | Recipe | Yield |
+|---|---|---|
+| **Deep Iron**, small ores on Mercury<Ref id="C9014 Q9009" /> | LuV Centrifuge, 40 s: 4 Deep Iron<Ref id="C9135 C9137" /> | 1 Trinium, 3 Iron<Ref id="C9136" /> |
+| Trinium Sulphate | HV LCR, 6 s: 6 sulfates, 2,000 L of Hydrogen | 1 Trinium, 1,000 L of Sulfuric Acid<Ref id="C9133 C9134" /> |
+
+The Enriched Naquadah line only gives one Trinium per 24 oxides. The 683 oxides of ZPM give 28. **It's a bonus: Deep Iron remains your source.** You need 1,536 dust of it for the 384 Trinium recommended in LuV.
+
+Trinium smelts at 7,200 K in LuV, 70 s per ingot.<Ref id="C9138" /> For Naquadah Alloy, keep it as dust: 1 Trinium, 2 Naquadah and 1 Carbon.<Ref id="C9139" />
+
+## Integrating with AE2
+
+Several outputs are random, and part of the oxide comes back to the start. **Build passive lines, not end-to-end patterns.**<Ref id="Q603" /> The method is in [Integrating a line into the network](/en/lignes/integrer-au-reseau/).
+
+| Network | Contents | Exchanges with the main network |
+|---|---|---|
+| Main | Ether, P-507, molten Ice, Sulfuric Acid, Phosphoric Acid, Fluorine | Supplies the reagents |
+| Subnet 1, acid | 2 LCR, 1 Distillation Tower, 1 EBF for the Titanium Trifluoride | Keeps Antimony, Ether and Hydrofluoric Acid. Delivers the acid to subnet 2 |
+| Subnet 2, Naquadah | EBF, Centrifuge, 2 LCR, Neutron Activator, Autoclave | Takes the oxide and the soda. Returns Naquadah, Adamantine, Gallium Hydroxide, sludge, Fluorine-Rich Waste Liquid |
+| Subnet 3, Enriched | LCR, Autoclave, Neutron Activator, EBF, Chemical Reactor | Takes the oxide and the sludge. Returns Enriched Naquadah, Trinium Sulphate, Naquadah Oxide Mixture, Low Quality Naquadria Sulphate |
+| Subnet 4, Naquadria | Centrifuge, 2 LCR, Neutron Activator, Distillation Tower, EBF | Takes the oxide. Returns Naquadria, Indium Phosphate, Enriched-Naquadah Oxide Mixture |
+
+Each one goes over 8 devices and has its own ME Controller.<Ref id="C07" /> One Neutron Activator per metal: changing windows takes time and risks a batch. <Conseil />
+
+<Schema id="naquadah-activateur" legende="Real shape, minimum height. In green, the Naquadah subnet: the cable carries on to the other machines and their ME Controller, not drawn. In cyan, the main network. The Input Hatch is on the top layer, the outputs at the bottom. To the east, the two Neutron Sensors, then the Neutron Accelerator and its EU cable. Redstone and Machine Controller Covers are not drawn." />
+
+1. **The solution goes in at the top**, through an ME Fluid Export Bus facing the Input Hatch.<Ref id="C719" /> For Enriched Naquadah, take an Input Bus and an ME Export Bus: the sludge is a dust.
+2. **Outputs leave at the bottom**, through an Output Bus (ME) and an Output Hatch (ME).<Ref id="C800 C801" />
+3. **The other multiblocks** connect the same way. A Stocking Input Bus (ME) serves the dusts.<Ref id="C830" />
+4. **Single block machines**: item and fluid export buses on one face, ME Dual Interface on the output face. Never on the front face.<Ref id="C618 C615 C714" />
+5. **The hookup**: a blank green ME Dual Interface, read by an ME Storage Bus of the main network, filtered to the metals and byproducts.<Ref id="C900" />
+
+### Buffers
+
+- **One cycle of reserves**: 64,000 L of Fluoroantimonic Acid, 64,000 L of Hydrofluoric Acid, 320,000 L of Fluorine, 120 Antimony.
+- **P-507**: 8,000 L per line, in its own partitioned cell. See [Fluid storage](/en/montages/reserves-de-liquides/).
+- **Naquadah Adamantium Solution**: one fluid cell, to feed the Neutron Activator without gaps.
+
+## Build order
+
+1. **IV**: direct smelting for your first wafers. Stock up the three oxides and the Deep Iron.
+2. **LuV, first LuV Energy Hatch**: Precise Assembler in LuV, then Neutron Activator, one IV accelerator and two sensors.
+3. **Tune it empty.** **You should see**: the energy settles around 215 MeV, and the controller only activates above 205.
+4. **One-off reagents**: 8,000 L of P-507, 8,000 L of Ether, 120 Antimony.
+5. **One cycle by hand** with 40 oxides. **You should see**: 40 Naquadah, 20 oxides returned, 60 Antimony, 4,000 L of P-507.
+6. **Close the loops**: Titanium Trifluoride first, Antimony, then Fluorspar.
+7. **Move to a subnet**, with a cap on Naquadah.
+8. **ZPM**: second Neutron Activator, then the Enriched Naquadah line.
+9. **After Trinium coils**: Naquadria. The EBF then reaches 9,001 + 500 = 9,501 K with a ZPM Energy Hatch.<Ref id="C9078 C2043" />
+
+Much later, the Quantum Force Transformer will have its own naquadah recipes.<Ref id="C9079" />
+
+## Recommended
+
+<Recommande>
+- **Processing the LuV sludge as soon as Enriched starts.** 256 Naquadah leave you 64, or 60 Enriched Naquadah without a single oxide.<Ref id="C9040 C9122" />
+- **The dust finish** for everything going into alloy: no EBF, no Vacuum Freezer.<Ref id="C9053" />
+- **Battery or priority power** for the Neutron Accelerators. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Smelting the oxide after LuV.** You lose 35 ingots out of 36.<Ref id="C9016" />
+- **Leaving a stack of Graphite in its Input Bus.** It drains the energy in one go.<Ref id="C9189" />
+- **Waiting on Enriched Naquadah for your Trinium.**<Ref id="C9133" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **Radioactive Waste in the output.** The energy left the window during the recipe. Check the threshold, in eV and not MeV.<Ref id="C9182 Q9006" />
+- **The energy won't rise.** Imperfect maintenance, cable too weak or cover without a signal.<Ref id="C9187" />
+- **The extraction is waiting.** It needs 36,000 L and 4,000 L at once: the Input Hatch must be able to hold them.<Ref id="C9032 C9033" />
+- **P-507 is dropping.** It's sitting in transit, in the solution: the Autoclave gives it back at the end.<Ref id="C9047" />
+
+## Sources
+
+<Sources />

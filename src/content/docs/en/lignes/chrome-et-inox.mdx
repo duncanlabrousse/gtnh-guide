@@ -1,0 +1,226 @@
+---
+title: Chrome and stainless steel
+description: Find Chrome, produce Stainless Steel nonstop with AE2, and prepare the EV and IV alloys in 2.9.3.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: Stainless Steel is the metal of HV machines.<Ref id="C6600" /> Chrome also goes into Kanthal, Nichrome and HSS-G, so into your coils.<Ref id="C6653 C6660 C6670" />
+- **Suggested tier**: MV for the first dusts, HV for the furnace. At EV, you automate.<Ref id="C6639 C6646" />
+- **Prerequisites**: an Electric Blast Furnace (EBF), an Electrolyzer, a Mixer, and oxygen.
+- **Remember**: 1 Chrome Dust gives 9 Stainless Steel Ingots. The ingot comes out cold: no Vacuum Freezer.<Ref id="C6638 C6645" />
+
+## Finding Chrome
+
+| Source | Where | Source |
+|---|---|---|
+| **Chromite**, in a vein with Ilmenite | Moon, Asteroids, Y 10 to 70 | <Ref id="C6601 C6602 C6604" /> |
+| Uvarovite, between the layers of the same vein | same | <Ref id="C6603" /> |
+| Chromite, small ores | Mars, among others, Y 20 to 40 | <Ref id="C6611 C6612" /> |
+| Ruby, in the Redstone vein | Overworld, Nether, Y 5 to 40 | <Ref id="C6605 C6606 C6607" /> |
+| Redstone in the Centrifuge | your stock | <Ref id="C6624 C6625" /> |
+| Native Chrome, in a vein with Platinum | Asteroids, Y 5 to 30 | <Ref id="C6608 C6609 C6610" /> |
+| Rubyne crop | your greenhouse, see [Seeds](/en/cultures/graines/) | <Ref id="Q6604" /> |
+
+**At EV, take Chromite.** You already mine this vein for the [titanium](/en/montages/ligne-titane/) Ilmenite: the Chrome comes with it.<Ref id="Q6603" /> <Conseil />
+
+### Extracting Chrome
+
+Everything happens in the Electrolyzer, except Redstone.
+
+| Input | Outputs | Duration | EU/t | Dust per 1 Chrome | Source |
+|---|---|---|---|---|---|
+| 7 Chromite Dust | 2 Chrome Dust, 1 Iron Dust, 4,000 L of Oxygen | 10.5 s | 60 (MV) | **3.5** | <Ref id="C6613 C6614 C6615 C6619 C6620" /> |
+| 6 Ruby Dust | 1 Chrome Dust, 5 Alumina Dust | 7.2 s | 60 (MV) | 6 | <Ref id="C6621 C6622 C6623" /> |
+| 20 Uvarovite Dust | 2 Chrome Dust, 3 Calcium Dust, 3 Silicon Dust, 12,000 L of Oxygen | 24 s | 90 (MV) | 10 | <Ref id="C6616 C6617 C6618 C6619 C6620" /> |
+| 21 Red Fuchsite Dust, 2 Empty Cells | 3 Chrome Dust, and other products | 23 s | 120 (MV) | 7 | <Ref id="C6626 C6705" /> |
+| 10 Redstone Dust, in the Centrifuge | 1 Ruby Dust, 5 Pyrite Dust, 1 Silicon Dust, 3 Mercury | see NEI | see NEI | 60 | <Ref id="C6624 C6625" /> |
+
+The Chromite and Uvarovite durations come from the general electrolysis formula. *Math for Chromite: 15 protons × 2 × 7 = 210 ticks.* Check them in NEI.
+
+## Stainless Steel
+
+### The mix
+
+Two recipes give **9 Stainless Steel Dust** in 45 s, at MV:
+
+| Recipe | Inputs | Circuit | Source |
+|---|---|---|---|
+| **With Nickel** | 6 Iron Dust, 1 Nickel Dust, 1 Manganese Dust, 1 Chrome Dust | 2 | <Ref id="C6637 C6638 C6639" /> |
+| With Invar | 4 Iron Dust, 3 Invar Dust, 1 Manganese Dust, 1 Chrome Dust | 1 | <Ref id="C6640 C6641 C6642" /> |
+
+The balance is the same: 3 Invar Dust are worth 2 Iron and 1 Nickel.<Ref id="C6643" /> Take the Nickel recipe: one step less. <Conseil />
+
+- **Nickel**: vein in the End, Y 10 to 40, and in the Twilight Forest, Y 5 to 20.<Ref id="C6635 C6636 C6706" />
+- **Manganese**: vein in the Overworld and the Nether, Y 20 to 30.<Ref id="C6629 C6630 C6631" /> 20 Spessartine Dust give 3 Manganese Dust in the Electrolyzer, in 22 s at 90 EU/t.<Ref id="C6632 C6633 C6634" />
+
+### Smelting
+
+| Recipe | Input | Duration | EU/t | Heat | Source |
+|---|---|---|---|---|---|
+| **With oxygen**, circuit 11 | 1 dust, 1,000 L of Oxygen | 60 s | 480 (HV) | 1,700 K | <Ref id="C6645 C6646" /> |
+| No gas, circuit 1 | 1 dust | 85 s | 480 (HV) | 1,700 K | <Ref id="C6644 C6647" /> |
+
+Always add oxygen: you save 25 seconds of power per ingot.<Ref id="Q6601" />
+
+**Coils matter more than the number of furnaces.** Every 1,800 K above the recipe gives a perfect overclock: the duration is divided by 4 instead of 2. Every 900 K takes 5% off the energy.<Ref id="C6648 C6649 C6650 C6651 C2053" />
+
+| Furnace | Heat | Surplus | Time per ingot | Ingots per hour |
+|---|---|---|---|---|
+| Kanthal, one HV Energy Hatch | 2,801 K | 1,101 K | 60 s | 60 |
+| Kanthal, two HV Energy Hatches or one EV | 2,901 K | 1,201 K | 30 s | 120 |
+| **Nichrome, two HV Energy Hatches or one EV** | 3,801 K | 2,101 K | **15 s** | **240** |
+
+*Math: coils, plus 100 K per tier above MV, minus 1,700.*<Ref id="C2041 C2042 C2045 C6457" />
+
+**Start with two HV Energy Hatches.** The EV Energy Hatch needs 4 Tungstensteel ingots, so TPV coils: it comes later.<Ref id="C4054 C4060 C4061" /> Two HV give the same power and the same heat, because the furnace adds up their voltages and counts all their amps.<Ref id="C6498 C4066 C2227" /> *Math: 2 × 2 A × 512 = 2,048 EU/t.*
+
+## Material balance
+
+For **9 Stainless Steel Ingots**:
+
+| Material | Amount | Where it comes from |
+|---|---|---|
+| Iron Dust | 6 | Chromite gives back 0.5 |
+| Nickel Dust | 1 | Nickel vein |
+| Manganese Dust | 1 | 6.7 Spessartine Dust |
+| Chrome Dust | 1 | 3.5 Chromite Dust, or 6 Ruby Dust |
+| Oxygen | 9,000 L | Chromite gives back 2,000 L |
+
+A stack of Chromite ore gives at least 128 dusts, so 36 Chrome Dust and **324 Stainless Steel Ingots**.<Ref id="C6475" /> *Math: 64 × 2 = 128, then 128 × 2 ÷ 7 = 36, then × 9.*
+
+**Oxygen is free if you make tungsten.** That line electrolyzes water for its hydrogen. The same recipe returns 1 Oxygen Cell per 2,000 L of Hydrogen.<Ref id="C6652 C6495" /> Four Tungstensteel furnaces thus leave 230,000 L of Oxygen per hour, enough to feed almost a whole Stainless Steel furnace. *Math: 460,000 ÷ 2, against a need of 240 × 1,000 L.* See [Tungsten](/en/lignes/tungstene/).
+
+## How many machines
+
+Target rate: **240 ingots per hour**, or a stack every 16 minutes. A 9-ingot cycle then lasts 135 s.
+
+| Machine | Time per cycle | Load | Count |
+|---|---|---|---|
+| Nichrome EBF, two HV hatches or one EV | 9 × 15 s | 100% | **1** |
+| HV Mixer | 22.5 s | 17% | 1 |
+| HV Electrolyzer, Chromite | 2.6 s | 2% | 1 |
+| HV Electrolyzer, Spessartine | 3.7 s | 3% | the same one |
+
+*Math: 45 ÷ 2 for the Mixer; 10.5 ÷ 2 ÷ 2 for Chromite, one recipe serves two cycles; 22 ÷ 2 ÷ 3 for Spessartine.*<Ref id="C2053" />
+
+With two Kanthal furnaces and the same hatches, you get the same rate. A single HV Mixer would be enough for five furnaces.
+
+## The AE2 build
+
+<Schema id="poste-inox" legende="Green is the furnace's subnet. The white part is the Quartz Fiber. Orange is the HV cable of the two single-block machines and, behind the furnace, the start of its cable: HV with two HV Energy Hatches, EV with one EV hatch. Only one hatch is drawn. The controller drawn is your main network's." />
+
+It's the EBF from the [Titanium line](/en/montages/ligne-titane/), with two single-block machines across from it. The general method is in [Adding a line to your network](/en/lignes/integrer-au-reseau/).
+
+1. **Build the EBF and its subnet**: ME Storage Bus on the Input Bus, ME Fluid Storage Bus on the Input Hatch, ME Dual Interface panel, Quartz Fiber.<Ref id="C918 Q24" />
+2. **Put circuit 11** in the Input Bus circuit slot.<Ref id="C6645 C2049" />
+3. **Take the ingots out** through an Output Bus (ME). No Vacuum Freezer.<Ref id="Q800 C6645" />
+4. **Place the Electrolyzer and the Mixer**, with an ME Dual Interface against the output face of each. Turn the front face elsewhere: nothing goes in through it.<Ref id="C618" /> Turn on auto-output for items and fluids.<Ref id="C615 C616 C617" />
+   **Watch your voltages**: with two HV Energy Hatches on the EBF, everything is HV. With an EV Energy Hatch, give it its own EV cable: these two machines would explode on it.<Ref id="C2214" />
+5. **Put circuit 2** in the Mixer's ghost slot.<Ref id="C620 C6638" />
+6. **Turn on Blocking Mode** on the Electrolyzer's ME Dual Interface: it serves several ores. <Conseil />
+
+**You should see**: 5 channels used on the branch, Level Maintainer included.
+
+### Patterns
+
+| Pattern | Inputs | Outputs, in this order | Where to put it |
+|---|---|---|---|
+| Chrome | 7 Chromite Dust | 2 Chrome Dust, 1 Iron Dust, 4,000 L of Oxygen | Electrolyzer |
+| Manganese | 20 Spessartine Dust | 3 Manganese Dust, 5 Alumina Dust, 9 Silicon Dioxide Dust, 3,000 L of Oxygen | Electrolyzer |
+| Mix | 6 Iron Dust, 1 Nickel Dust, 1 Manganese Dust, 1 Chrome Dust | 9 Stainless Steel Dust | Mixer |
+| Smelting | 1 Stainless Steel Dust, 1,000 L of Oxygen | 1 Stainless Steel Ingot | EBF |
+
+The circuits stay in the machines: don't encode them.
+**Encode smelting in batches**: 8 dusts and 8,000 L give 8 ingots.<Ref id="G601" /> The furnace stays fed between two deliveries.
+
+### Stock to keep
+
+| ME Level Maintainer row | Threshold | Batch |
+|---|---|---|
+| Stainless Steel Ingot | 512 <Conseil /> | 72 |
+| Chrome Dust | 64 <Conseil /> | 16 |
+| Manganese Dust | 64 <Conseil /> | 15 |
+
+*Math: 72 ingots = 8 mixes, so 8 Chrome Dust.* Always keep some Chrome ahead: your next coils need it. See [Minimum stock](/en/ae2/stocks-minimum/).
+
+## The alloys to prepare
+
+### The coils, in order
+
+Each coil needs the molten metal of the previous coil. You can't skip a step.
+
+| Coil | Assembler recipe | Tier | What it unlocks | Source |
+|---|---|---|---|---|
+| Nichrome Coil Block | 8 2x Nichrome wires, 16 Mica Insulator Foils, 144 L of molten Kanthal | HV | TPV, Tungsten | <Ref id="C6687 C6688 C6702" /> |
+| TPV-Alloy Coil Block | 8 2x TPV wires, 20 Mica Insulator Foils, 144 L of molten Nichrome | EV | Tungstensteel, HSS-G | <Ref id="C6689 C6690 C6703" /> |
+| HSS-G Coil Block | 8 2x HSS-G wires, 24 Mica Insulator Foils, 144 L of molten TPV | IV | HSS-E, HSS-S | <Ref id="C6691 C6692 C6704 Q6606" /> |
+
+A furnace takes 16 coils, so **128 ingots of the alloy** and 16 of the previous one.<Ref id="C2048 C6693" /> *Math: 16 × 8 wires, a 2x wire being worth one ingot.*
+
+- **16 Nichrome coils**: 103 Nickel Dust and 26 Chrome Dust.
+- **16 TPV coils**: 55 Titanium Dust, 55 Platinum Dust and 19 Vanadium Dust.
+
+*Math: 128 × 4 ÷ 5 and 128 ÷ 5; then 128 × 3 ÷ 7 and 128 ÷ 7, rounded up.*
+The furnace takes 125 s per TPV ingot at EV: expect **4 h 27** for a full set. Start it early.<Ref id="C6668" />
+
+### The recipes
+
+| Alloy | Mixer | EBF, circuit 11 | Coils, with two HV hatches or one EV | Cooling |
+|---|---|---|---|---|
+| Kanthal | 1 Iron, 1 Aluminium, 1 Chrome → 3, 15 s, MV<Ref id="C6653 C6654 C6655" /> | 1,800 K, 45 s, HV, 1,000 L of Oxygen<Ref id="C6656 C6657" /> | Cupronickel | Chemical Bath, 250 L of IC2 Coolant, 40 s<Ref id="C6658 C6659" /> |
+| **Nichrome** | 4 Nickel, 1 Chrome → 5, 25 s, HV<Ref id="C6660 C6661 C6662" /> | 2,700 K, 60 s, EV<Ref id="C6663" /> | Kanthal | Freezer, 8.4 s, HV<Ref id="C6664" /> |
+| **TPV** | 3 Titanium, 3 Platinum, 1 Vanadium → 7, 8.75 s, EV<Ref id="C6665 C6666 C6667" /> | 3,000 K, 125 s, EV<Ref id="C6668" /> | Nichrome | Freezer, 16.65 s, EV<Ref id="C6669" /> |
+| **HSS-G** | 5 Tungstensteel, 1 Chrome, 2 Molybdenum, 1 Vanadium → 9, 30 s, EV<Ref id="C6670 C6671 C6672" /> | 4,200 K, 90 s, EV<Ref id="C6673" /> | TPV | Freezer, 14.7 s, HV<Ref id="C6674" /> |
+| HSS-E | 6 HSS-G, 1 Cobalt, 1 Manganese, 1 Silicon → 9, 35 s, IV<Ref id="C6675 C6676" /> | 5,000 K, 125 s, EV<Ref id="C6677" /> | HSS-G | Freezer, 12.15 s, HV<Ref id="C6678" /> |
+| HSS-S | 6 HSS-G, 2 Iridium, 1 Osmium → 9, 40 s, IV<Ref id="C6679 C6680" /> | 5,000 K, 150 s, EV<Ref id="C6681" /> | HSS-G | Freezer, 19.35 s, EV<Ref id="C6682" /> |
+| Vanadiumsteel | 1 Vanadium, 1 Chrome, 7 Steel → 9, 5 s, LV<Ref id="C6683 C6684" /> | 1,453 K, 60 s, MV, 1,000 L of Oxygen<Ref id="C6685 C6686" /> | Cupronickel | none |
+
+- All Mixer inputs are dusts. The circuit is 1, except for HSS-S and Vanadiumsteel: 2.
+- From Nichrome to HSS-S, the furnace takes 1,000 L of Nitrogen per ingot. Other gases go faster: see [Tungsten](/en/lignes/tungstene/).
+- **HSS-G**: the material tooltip says 4,500 K, the recipe only asks for 4,200.<Ref id="C6700 C6673" /> TPV coils work either way.
+- **HSS-G coils**: 5,401 K, the level you need for HSS-E and HSS-S.<Ref id="C6699" />
+
+**The metals you often run short of:**
+- **Vanadium**: the Vanadium Magnetite from the Gold vein, Overworld and End. In the Centrifuge, 2 dusts give 1 Vanadium Dust.<Ref id="C6694 C6695 C6696 C6701" />
+- **Molybdenum**: vein in the Nether and the End, Y 20 to 50, and in the Twilight Forest, Y 10 to 25.<Ref id="C6697 C6698 C6707" />
+- **Platinum**: see [Platinum](/en/lignes/platine/).
+
+## Recommended
+
+<Recommande>
+- **One EBF reserved for oxygen**: Stainless Steel, plus a batch of Kanthal or Vanadiumsteel now and then. Circuit 11 and the gas don't change. <Conseil />
+- **A second EBF for alloys**, on circuit 11 with nitrogen, with your best coils. <Conseil />
+- **Nichrome as soon as possible**: the Stainless Steel furnace doubles its rate.<Ref id="C6648 C6649" />
+- **Only a little HSS-G at EV**, for the next rocket.<Ref id="Q6605" />
+- **Ruby and Redstone** as a stopgap, until you have the Moon.<Ref id="Q6600" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Smelting Ruby in the EBF.** You only get Alumina out of it: the Chrome is lost.<Ref id="C6627 C6628" />
+- **Making Stainless Steel without gas.** 85 s instead of 60, at the same EU/t.<Ref id="C6644 C6646" />
+- **Counting on Redstone for high throughput.** It takes 60 for a single Chrome.<Ref id="C6625 C6621" />
+- **Adding furnaces before changing coils.** The quest mentions both, but coils take no space and no channel.<Ref id="Q6602" /> <Conseil />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The Mixer stays full without running.** Wrong circuit: 2 goes with Nickel, 1 with Invar.<Ref id="C6638 C6642" />
+- **The EBF doesn't start.** Circuit 11 requires oxygen. Without gas, it's circuit 1.<Ref id="C6645 C6647" />
+- **The Electrolyzer jams.** Its output tank is full of oxygen. Check fluid auto-output and the room in the network.<Ref id="C617" />
+- **Out of Manganese.** It's the forgotten metal: one per 9 ingots, like Chrome.<Ref id="C6637 Q6607" />
+- **The Nichrome ingot comes out hot.** That's normal: it goes through the Vacuum Freezer, unlike Stainless Steel.<Ref id="C6664" />
+- **Your TPV coils aren't moving.** You're missing molten Nichrome, one ingot per coil.<Ref id="C6690" />
+
+## Sources
+
+<Sources />

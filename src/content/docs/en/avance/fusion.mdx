@@ -1,0 +1,408 @@
+---
+title: "Fusion Reactor: building and automating"
+description: "The Fusion Reactor in GTNH 2.9.3: shape and blocks from MK I to MK V, startup cost, overclock, recipes per mark, gases, plasmas and AE2 subnet."
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: fusing two fluids into a metal you can't get any other way, or into plasma to burn in a turbine.
+- **Recommended tier**: LuV for the MK I. In EV, just read this section and the gas one: Hydrogen and Helium can be stocked right now. <Conseil />
+- **Prerequisites**: an Assembly Line, 16 LuV Energy Hatches, an EU reserve and AE2 with fluids. The MK I shopping list is in [LuV](/en/progression/luv/).
+- **Remember**: you pay the startup **every time it starts from a stop**. A reactor that runs without a break only pays it once. The whole build aims at avoiding stops.
+
+| When | What to build |
+|---|---|
+| EV, IV | Nothing. Stock Hydrogen, Helium and Neodymium. <Conseil /> |
+| LuV | One MK I for Europium, then a second for Helium plasma if your turbines keep up. <Conseil /> |
+| ZPM | One MK II: Americium and Tritanium. See [ZPM](/en/progression/zpm/). |
+| UV | One MK III: Americium plasma and Neutronium. See [UV](/en/progression/uv/). |
+| UHV and up | MK IV, MK V and Compact Fusion. See [After UV](/en/progression/apres-uv/). |
+
+## The shape
+
+<Schema id="fusion-forme" legende="The complete MK I, every hatch spot filled. The ring is 15 × 15 × 3. The controller sits on the inner edge, in the middle of the centre layer, and faces the centre. The blocks change with the mark, the shape doesn't." />
+
+| Part | Amount | Where | Source |
+|---|---|---|---|
+| Coil | 32 | Middle layer, at the core of the ring | <Ref id="C9600 C9604" /> |
+| Casing | 79 to 123 | Everywhere else, and in empty hatch spots | <Ref id="C9603" /> |
+| Energy Hatch | 1 to 16 | The four bends, middle layer | <Ref id="C9605" /> |
+| Input Hatch | 1 to 16 | Top and bottom layers | <Ref id="C9601" /> |
+| Output Hatch | 1 to 16 | Middle layer, outer and inner edges | <Ref id="C9600" /> |
+| Controller | 1 | Inner edge | <Ref id="C9602" /> |
+
+*Math: 127 casing or hatch spots, minus 16 Energy, 2 Input and 1 Output Hatch, leaves 108 casings.* Each extra hatch replaces a casing.<Ref id="Q9600" />
+
+Good to know before you place it:
+
+- **You need two Input Hatches**, one per fluid. Any tier works.<Ref id="C9691" />
+- **Eight Energy Hatches face the inside of the ring.**<Ref id="C9600" /> Plan an EU cable inside, or come in from above: their top face is clear.
+- **Energy Hatches must be at least the reactor's tier.**<Ref id="C9606" /> Only the ordinary model is accepted: no multi-amp, no laser.<Ref id="C9607" />
+- **No Maintenance Hatch.**<Ref id="C9608" />
+- **Keep a way to the centre**, or you can't reach the controller anymore. <Conseil />
+
+### Blocks per mark
+
+| Mark | Hatches | Casing | Coil | Maximum startup |
+|---|---|---|---|---|
+| MK I | LuV | LuV Machine Casing<Ref id="C9632" /> | Superconducting Coil Block<Ref id="C9631" /> | 160 M EU<Ref id="C9621" /> |
+| MK II | ZPM | Fusion Machine Casing<Ref id="C9633" /> | Fusion Coil Block<Ref id="C9634" /> | 320 M EU<Ref id="C9622" /> |
+| MK III | UV | Fusion Machine Casing Mk-II<Ref id="C9635" /> | Fusion Coil Block<Ref id="C9634" /> | 640 M EU<Ref id="C9623" /> |
+| MK IV | UHV | Fusion Machine Casing Mk-III<Ref id="C9636" /> | Advanced Fusion Coil<Ref id="C9637" /> | 5.12 G EU<Ref id="C9624" /> |
+| MK V | UEV | Fusion Machine Casing Mk-IV<Ref id="C9638" /> | Advanced Fusion Coil II<Ref id="C9639" /> | 20.48 G EU<Ref id="C9625" /> |
+
+From MK II to MK III, the 32 coils get reused.
+
+## Power
+
+### What each Energy Hatch brings
+
+The reactor's reserve grows with the number of hatches.<Ref id="C9609" /> Each one feeds it a sixteenth of the tier voltage per tick.<Ref id="C9610" />
+
+| Mark | Reserve per hatch | Rate per hatch | Filling a full reserve, 16 hatches | Source |
+|---|---|---|---|---|
+| MK I | 10 M EU | 2,048 EU/t | 244 s | <Ref id="Q9601" /> |
+| MK II | 20 M EU | 8,192 EU/t | 122 s | <Ref id="Q9602" /> |
+| MK III | 40 M EU | 32,768 EU/t | 61 s | <Ref id="Q9603" /> |
+| MK IV | 320 M EU | 131,072 EU/t | 122 s | <Ref id="C9624 C9610" /> |
+| MK V | 1.28 G EU | 524,288 EU/t | 122 s | <Ref id="C9625 C9610" /> |
+
+*Math at MK I: 160 M ÷ (16 × 2,048) = 4,883 ticks, or 244 s.*
+
+A recipe whose startup exceeds the maximum reserve is refused.<Ref id="C9611" /> So count two things: **startup ÷ reserve per hatch**, and **EU/t ÷ rate per hatch**. Keep the larger one.
+*Math for Europium at MK I: 150 ÷ 10 = 15 hatches; 24,576 ÷ 2,048 = 12. You need 15.* Place all 16 and forget about it. <Conseil />
+
+### When the startup is charged
+
+The tooltip says switching recipes charges the cost again.<Ref id="C9620" /> The code is more precise:
+
+| Situation | Startup cost |
+|---|---|
+| End of cycle, the inputs are there | None: the next recipe chains on<Ref id="C9612" /> |
+| Inputs missing, output full or reactor turned off, then restart | **Paid in full**, even for the same recipe<Ref id="C9613 C9614" /> |
+| Restart with a reserve that's too low | Cycle inputs lost, reserve emptied, reactor disabled<Ref id="C9615 C9616 C9617" /> |
+| Reserve empty mid-cycle | Stops, cycle lost<Ref id="C9618 C9616" /> |
+
+The reserve also fills while the reactor is off. Hence the rule: **let it fill before you enable**.
+
+### Overclock
+
+Each reactor mark above the recipe's mark gives one overclock.<Ref id="C9626" />
+
+- **MK I to III**: EU/t × 2, time ÷ 2.<Ref id="C9627" />
+- **MK IV and V**: EU/t × 4, time ÷ 4, for each mark of difference.<Ref id="C9628" />
+
+The energy per recipe doesn't change. You only gain time. A recipe's mark is the higher of two criteria: its startup and its voltage.<Ref id="C9629 C9630" />
+
+*Example, Americium (Lutetium + Chrome):*
+
+| Reactor | Time | EU/t |
+|---|---|---|
+| MK II | 4.8 s | 49,152 |
+| MK III | 2.4 s | 98,304 |
+| MK IV | 0.3 s | 786,432 |
+
+## Recipes
+
+Times and EU/t at the recipe's own mark, without overclock. One ingot is 144 L, one nugget 16 L.
+
+### MK I
+
+| Inputs | Output | EU/t | Time | Startup | Use | Source |
+|---|---|---|---|---|---|---|
+| 16 L of Neodymium + 48 L of Hydrogen | 16 L of Europium | 24,576 | 1.6 s | 150 M | **The first one to run**: opens ZPM. See [LuV](/en/progression/luv/) | <Ref id="C9711" /> |
+| 32 L of Neodymium + 16 L of Promethium | 32 L of Europium | 24,576 | 0.4 s | 150 M | Same one, 8 times faster per litre, at the cost of Promethium | <Ref id="C9712" /> |
+| 125 L of Deuterium + 125 L of Tritium | 125 L of Helium plasma | 3,840 | 0.8 s | 40 M | **Power**, and the base of the other plasmas | <Ref id="C9700" /> |
+| 125 L of Deuterium + 125 L of Helium-3 | 125 L of Helium plasma | 1,920 | 0.8 s | 60 M | Power, if you have Helium-3 | <Ref id="C9703" /> |
+| 144 L of Helium plasma + 144 L of Lithium | 144 L of Boron plasma | 10,240 | 12 s | 50 M | Netherite, Force chain. See [ZPM](/en/progression/zpm/) | <Ref id="C9702" /> |
+| 128 L of Magnesium + 128 L of Oxygen | 16 L of Calcium plasma | 7,680 | 6.4 s | 120 M | Force chain | <Ref id="C9707" /> |
+| 144 L of Boron plasma + 16 L of Calcium plasma | 1,000 L of Neon plasma | 30,720 | 3.2 s | 100 M | Force chain | <Ref id="C9704" /> |
+| 144 L of Neon plasma + 2 L of Arcanite | 1,000 L of Force plasma | 30,720 | 1.6 s | 100 M | End of the MK I chain | <Ref id="C9705" /> |
+| 16 L of Gallium + 125 L of Radon | 16 L of Duranium | 15,360 | 3.2 s | 140 M | Tritanium | <Ref id="C9709" /> |
+| 16 L of Tungsten + 16 L of Helium | 16 L of Osmium | 24,578 | 12.8 s | 150 M | Tops up the [platinum line](/en/lignes/platine/)<Ref id="Q9604" /> | <Ref id="C9713" /> |
+| 16 L of Glowstone + 4 L of Helium plasma | 16 L of Sunnarium | 7,680 | 1.6 s | 40 M | Solar Panels<Ref id="Q9620" /> | <Ref id="C9701" /> |
+
+### MK II
+
+| Inputs | Output | EU/t | Time | Startup | Use | Source |
+|---|---|---|---|---|---|---|
+| 16 L of Lutetium + 16 L of Chrome | 16 L of Americium | 49,152 | 4.8 s | 200 M | **Mandatory** for UV | <Ref id="C9718" /> |
+| 32 L of Lutetium + 16 L of Promethium | 32 L of Americium | 38,764 | 1.2 s | 200 M | Same one, 8 times faster per litre | <Ref id="C9719" /> |
+| 48 L of Titanium + 32 L of Duranium | 16 L of Tritanium | 30,720 | 3.2 s | 200 M | **Mandatory** for UV | <Ref id="C9720" /> |
+| 16 L of Lithium + 16 L of Tungsten | 16 L of Iridium | 30,720 | 3.2 s | 300 M | Tops up the [platinum line](/en/lignes/platine/) | <Ref id="C9729" /> |
+| 144 L of Silver + 375 L of Helium-3 | 288 L of Tin plasma | 49,152 | 0.8 s | 280 M | **Power** at MK II<Ref id="Q9618" /> | <Ref id="C9728" /> |
+| 72 L of Copper + 250 L of Tritium | 72 L of Zinc plasma | 49,152 | 0.8 s | 180 M | Bismuth, Krypton | <Ref id="C9715" /> |
+| 144 L of Cobalt + 144 L of Silicon | 144 L of Niobium plasma | 49,152 | 0.8 s | 200 M | Krypton | <Ref id="C9722" /> |
+| 144 L of Niobium plasma + 144 L of Zinc plasma | 144 L of Krypton plasma | 122,880 | 1.6 s | 300 M | MK II chain | <Ref id="C9731" /> |
+| 144 L of Krypton plasma + 1,000 L of Force plasma | 1,000 L of Astral Titanium plasma | 122,880 | 1.6 s | 300 M | MK II chain | <Ref id="C9732" /> |
+| 144 L of Astral Titanium plasma + 2 L of Titansteel | 1,000 L of Runite plasma | 122,880 | 1.6 s | 300 M | End of the MK II chain | <Ref id="C9733" /> |
+| 144 L of Aluminium + 144 L of Fluorine | 144 L of Titanium plasma | 49,152 | 8 s | 180 M | Naquadah activation<Ref id="C9683" /> | <Ref id="C9716" /> |
+| 16 L of Beryllium + 375 L of Deuterium | 125 L of Nitrogen plasma | 15,360 | 0.8 s | 180 M | Neptunium, at MK IV | <Ref id="C9714" /> |
+| 144 L of Boron plasma + 144 L of Lithium | 144 L of Oxygen plasma | 49,152 | 12 s | 180 M | Transcendent Plasma Mixer<Ref id="C9690" /> | <Ref id="C9717" /> |
+| 16 L of Aluminium + 16 L of Lithium | 144 L of Sulfur plasma | 10,240 | 1.6 s | 240 M | Transcendent Plasma Mixer<Ref id="C9690" /> | <Ref id="C9725" /> |
+| 780 L of Light Naquadah Fuel + 360 L of Heavy Naquadah Fuel | 100 L of Naquadah Based Liquid Fuel Mk-I | 30,720 | 25 s | 320 M | Naquadah Reactor. You need all 16 hatches | <Ref id="C9734" /> |
+| 10 L of Uranium Based Liquid Fuel + 100 L of Hydrogen | 10 L of Uranium Based Liquid Fuel (Excited State) | 7,680 | 2 s | 200 M | Naquadah Reactor | <Ref id="C9723" /> |
+| 16 L of Lutetium + 20 L of Plutonium Based Liquid Fuel | 20 L of Plutonium Based Liquid Fuel (Excited State) | 15,360 | 1 s | 220 M | Naquadah Reactor | <Ref id="C9724" /> |
+
+### MK III
+
+| Inputs | Output | EU/t | Time | Startup | Use | Source |
+|---|---|---|---|---|---|---|
+| 144 L of Plutonium 241 + 2,000 L of Hydrogen | 144 L of Americium plasma | 98,304 | 3.2 s | 500 M | **Americium without Lutetium**, and power<Ref id="Q9611" /> | <Ref id="C9743" /> |
+| 144 L of Americium + 144 L of Naquadria | 144 L of Neutronium | 122,880 | 12 s | 600 M | **Neutronium** | <Ref id="C9749" /> |
+| 32 L of Californium + 720 L of Calcium | 720 L of Oganesson | 49,152 | 24 s | 600 M | Gas for the EBF and Void Miners<Ref id="Q9606" /> | <Ref id="C9750" /> |
+| 48 L of Plutonium + 48 L of Beryllium | 48 L of Californium | 49,152 | 12 s | 480 M | For Oganesson | <Ref id="C9742" /> |
+| 16 L of Silver + 16 L of Lithium | 16 L of Indium | 24,576 | 1.6 s | 380 M | Optional, but handy<Ref id="Q9605" /> | <Ref id="C9738" /> |
+| 144 L of Tantalum + 72 L of Zinc plasma | 144 L of Bismuth plasma | 98,304 | 0.8 s | 350 M | Mutated Living Solder<Ref id="C9684" /> | <Ref id="C9736" /> |
+| 144 L of Iridium + 500 L of Fluorine | 144 L of Radon plasma | 98,304 | 1.6 s | 450 M | Optical circuits<Ref id="C9686" /> | <Ref id="C9739" /> |
+| 16 L of Potassium + 144 L of Fluorine | 144 L of Nickel plasma | 30,720 | 0.8 s | 480 M | Naquadah activation<Ref id="C9683" /> | <Ref id="C9740" /> |
+| 16 L of Silicon + 16 L of Magnesium | 144 L of Iron plasma | 7,680 | 1.6 s | 360 M | Transcendent Plasma Mixer<Ref id="C9690" /> | <Ref id="C9737" /> |
+| 144 L of Gold + 144 L of Arsenic | 144 L of Silver plasma | 49,152 | 0.8 s | 350 M | Transcendent Plasma Mixer<Ref id="C9690" /> | <Ref id="C9735" /> |
+| 144 L of Plutonium 241 + 1,000 L of Helium | 144 L of Curium | 98,304 | 4.8 s | 500 M | MK III chain | <Ref id="C9745" /> |
+| 144 L of Curium + 144 L of Americium plasma | 144 L of Xenon plasma | 491,520 | 0.8 s | 500 M | MK III chain | <Ref id="C9746" /> |
+| 144 L of Xenon plasma + 1,000 L of Runite plasma | 1,000 L of Advanced Nitinol plasma | 491,520 | 0.8 s | 500 M | MK III chain | <Ref id="C9747" /> |
+| 72 L of Advanced Nitinol plasma + 2 L of Tartarite | 1,000 L of Celestial Tungsten plasma | 491,520 | 0.4 s | 500 M | End of the MK III chain | <Ref id="C9748" /> |
+| 144 L of Cobalt + 144 L of Neon | 144 L of Rubidium | 98,304 | 1.2 s | 500 M | For Fermium | <Ref id="C9744" /> |
+
+### MK IV and MK V
+
+Startups of at least 6 G and UEV voltages need the MK V. The rest is MK IV.
+
+| Inputs | Output | EU/t | Time | Startup | Use | Source |
+|---|---|---|---|---|---|---|
+| 144 L of Dragonblood + 288 L of Rhugnor | 36 L of Hypogen | 1,966,080 | 6 min 49.6 s | 1.2 G | Hypogen. Take a compact reactor | <Ref id="C9758" /> |
+| 144 L of Infinity + 288 L of Quantum | 144 L of Rhugnor | 491,520 | 25.6 s | 2 G | For Hypogen | <Ref id="C9759" /> |
+| 144 L of Enriched Naquadah Alloy + 250 L of Oganesson | 36 L of Metastable Oganesson | 491,520 | 30 s | 1 G | Metastable Oganesson, slow | <Ref id="C9753" /> |
+| 1,000 L of Fluorine + 144 L of Selenium | 288 L of Technetium plasma | 196,608 | 3.2 s | 800 M | Space Elevator mining module<Ref id="C9685" /> | <Ref id="C9752" /> |
+| 100 L of Radon plasma + 100 L of Nitrogen plasma | 100 L of Neptunium plasma | 1,966,080 | 30 s | 1 G | Quantum Force Transformer<Ref id="C9692" /> | <Ref id="C9754" /> |
+| 100 L of Americium plasma + 100 L of Boron plasma | 100 L of Fermium plasma | 1,966,080 | 30 s | 1 G | Quantum Force Transformer<Ref id="C9692" /> | <Ref id="C9755" /> |
+| 72 L of Quark Gluon Plasma + 576 L of Quantum | 576 L of Rhugnor | 7,864,320 | 2.5 s | 2 G | MK V. Rhugnor, 40 times faster | <Ref id="C9760" /> |
+| 576 L of Copper plasma + 1,000 L of Oganesson | 576 L of Metastable Oganesson | 7,864,320 | 5 s | 6 G | MK V: Metastable Oganesson, fast | <Ref id="C9765" /> |
+| 576 L of Lutetium + 576 L of Vanadium | 576 L of Plutonium 241 plasma | 3,932,160 | 0.2 s | 6 G | MK V. Space Elevator mining module<Ref id="C9685" /> | <Ref id="C9761" /> |
+| 576 L of Tellurium + 576 L of Zinc | 576 L of Lead plasma | 3,932,160 | 0.2 s | 6 G | MK V. Transcendent Plasma Mixer<Ref id="C9690" /> | <Ref id="C9762" /> |
+| 576 L of Osmium + 576 L of Silicon | 576 L of Thorium plasma | 3,932,160 | 0.2 s | 6 G | MK V. Transcendent Plasma Mixer<Ref id="C9690" /> | <Ref id="C9763" /> |
+| 576 L of Redstone plasma + 576 L of Ichorium | 576 L of Unformed Hexanite | 3,932,160 | 1.6 s | 6 G | MK V. Hexanite | <Ref id="C9764" /> |
+| 576 L of Xenon plasma + 576 L of Yttrium | 576 L of Neptunium plasma | 7,864,320 | 1.6 s | 6 G | MK V. Neptunium, much faster | <Ref id="C9766" /> |
+| 576 L of Force plasma + 576 L of Rubidium | 576 L of Fermium plasma | 7,864,320 | 1.6 s | 6 G | MK V. Fermium, much faster | <Ref id="C9767" /> |
+
+Other recipes exist in NEI: Platinum, Chrome, Iron, Tungsten, Uranium, Plutonium and Naquadah in early fusion, Flerovium, Bromine and Californium at MK IV. The early ones are only useful in a pinch. <Conseil />
+
+## Producing the gases
+
+| Gas | Centrifuge recipe | Yield per recipe | Source |
+|---|---|---|---|
+| Deuterium | 160 L of Hydrogen give 40 L, 8 s, 20 EU/t | 5 L/s | <Ref id="C9655" /> |
+| Tritium | 160 L of Deuterium give 40 L, 8 s, 80 EU/t | 5 L/s | <Ref id="C9656" /> |
+| Helium-3 | 80 L of Helium give 5 L, 8 s, 80 EU/t | 0.625 L/s | <Ref id="C9657" /> |
+
+For a MK I on Deuterium and Tritium, without a break:
+
+| Gas | Flow rate | Parallel recipes, without overclock |
+|---|---|---|
+| Tritium | 156 L/s | 32 |
+| Deuterium | 781 L/s, of which 625 for Tritium | 157 |
+| Hydrogen | 3,125 L/s | none |
+
+*Math: 125 L ÷ 0.8 s = 156.25 L/s. Tritium: 156.25 × 4 = 625 L/s of Deuterium. (156.25 + 625) × 4 = 3,125 L/s of Hydrogen.* So you need a multiblock centrifuge, not single block machines. <Conseil />
+
+Helium-3 from centrifuging isn't enough for power. *Math: Tin plasma burns 375 L ÷ 0.8 s = 469 L/s of it, or 7,500 L/s of Helium.* There are other ways:
+
+- **Mercury Stone Dust** in the Centrifuge: 1,800 L per recipe.<Ref id="C9658" />
+- **Planetary Gas Siphon**: Deuterium on Uranus, Tritium and Helium-3 on Neptune.<Ref id="C9659 C9660 C9661" />
+- **Space Elevator pumps**: all three gases.<Ref id="C9662 C9663 C9664" /> That's the lasting solution from UV on. <Conseil />
+
+Store each gas in its own tank: see [Fluid storage](/en/montages/reserves-de-liquides/).
+
+## Plasmas
+
+### Burning them
+
+The reactor produces no EU. A Large Plasma Turbine does, and returns the same volume of cooled fluid.<Ref id="C9677" />
+
+| Plasma | EU per litre | Source |
+|---|---|---|
+| Helium | 81,920 | <Ref id="C9666" /> |
+| Boron | 112,640 | <Ref id="C9667" /> |
+| Tin | 150,000 | <Ref id="C9669" /> |
+| Force | 180,000 | <Ref id="C9670" /> |
+| Bismuth | 425,984 | <Ref id="C9674" /> |
+| Radon | 450,560 | <Ref id="C9673" /> |
+| Americium | 501,760 | <Ref id="C9672" /> |
+
+Before turbines, a Helium MK I gives 640,000 EU/t<Ref id="Q9617" /> and a Tin MK II 2,700,000.<Ref id="Q9618" /> The number of turbines and their rotors are in [Nuclear and fusion](/en/energie/nucleaire-et-fusion/).
+
+The XL Turbo Plasma Turbine heavily penalizes light plasmas.<Ref id="Q9619" /> As a single recipe, Americium plasma is the best pick for it.<Ref id="Q9611" />
+
+### Cooling them
+
+- **In a turbine**: that's the normal way. The Output Hatch is optional there<Ref id="C9678" />: add it if you want the metal. That's how Americium plasma gives back liquid Americium.<Ref id="Q9616" />
+- **In a Vacuum Freezer**: 144 L of Boron plasma become 144 L of molten Boron,<Ref id="C9679" /> and an Americium plasma cell becomes a molten cell.<Ref id="C9680" /> You lose the energy. For the other plasmas: check in NEI.
+
+### Keeping them hot
+
+| Plasma | Use | Source |
+|---|---|---|
+| Helium | 144 L per Raw Neutronium | <Ref id="C9681" /> |
+| Helium | Space Elevator mining module, 825 L per operation | <Ref id="C9685" /> |
+| Boron | Netherite parts. The Boron comes out molten | <Ref id="C9682" /> |
+| Nickel | Naquadah activation, 2,304 L | <Ref id="C9683" /> |
+| Tin and Bismuth | Mutated Living Solder, 18,000 L of each | <Ref id="C9684" /> |
+| Radon | Optical Assembly, 1,440 L | <Ref id="C9686" /> |
+
+Keep a tank of each **before** the turbines, or they burn everything. <Conseil />
+
+### Plasma chains
+
+Three chains follow each other, one per mark: Force at MK I, Runite at MK II, Celestial Tungsten at MK III. They only become useful at the MK III stage.<Ref id="Q9614" />
+For the first one, count 3.75 Boron reactors<Ref id="Q9608" /> and 2.13 Calcium reactors<Ref id="Q9609" /> per Neon reactor. That one feeds almost 7 Force reactors.<Ref id="Q9610" />
+
+## One reactor per recipe, or a shared one
+
+| Need | Choice |
+|---|---|
+| Power | A dedicated reactor. It runs without a break and only pays one startup. |
+| Metal consumed continuously | A dedicated reactor |
+| Metal needed now and then | A shared reactor, in large batches |
+| Step of a plasma chain | A dedicated reactor per step |
+
+*Table: <Conseil />*
+
+The batch size decides the cost. Here is the size where the startup only weighs 10% of the fusion energy:
+
+| Metal | Energy per ingot | Startup | Batch | Batch time |
+|---|---|---|---|---|
+| Europium<Ref id="C9711 Q9615" /> | 7.1 M EU | 150 M | 212 ingots | 51 min |
+| Duranium<Ref id="C9709" /> | 8.8 M EU | 140 M | 158 ingots | 76 min |
+| Americium<Ref id="C9718" /> | 42.5 M EU | 200 M | 47 ingots | 34 min |
+| Tritanium<Ref id="C9720" /> | 17.7 M EU | 200 M | 113 ingots | 54 min |
+| Iridium<Ref id="C9729" /> | 17.7 M EU | 300 M | 170 ingots | 82 min |
+| Neutronium<Ref id="C9749" /> | 29.5 M EU | 600 M | 203 ingots | 41 min |
+
+*Math for Americium: 9 cycles × 96 ticks × 49,152 = 42.5 M; 200 ÷ 42.5 × 10 = 47.* The quest also advises grouping Americium and Tritanium into large batches.<Ref id="Q9607" />
+
+## The AE2 build
+
+The reactor has its own small network, in green. It sees your fluids through an ME Interface of the main network. The general method is in [Integrating a line into the network](/en/lignes/integrer-au-reseau/).
+
+<Schema id="fusion-reseau" legende="The controller side, seen from outside. In green, the reactor subnet: two ME Fluid Export Bus on the Input Hatches, an Output Hatch (ME), and an ME Fluid Storage Bus facing the cyan ME Interface. In orange, the EU power of the Energy Hatches. The other hatches are not drawn." />
+
+1. **Place the main network's ME Interface** next to the reactor. Leave it blank: with no configuration, it exposes all of its network's storage, fluids included.<Ref id="C900 C9687 C901" />
+2. **Place the green cable and an ME Fluid Storage Bus** facing that Interface.<Ref id="C717" /> Filter it to the two inputs and the output, then set it to **Strict**: the subnet sees nothing else.<Ref id="C2305" />
+3. **Place an ME Fluid Export Bus on each Input Hatch**, set to a single fluid.<Ref id="C719" />
+4. **Place the Output Hatch (ME)** in an output spot, front face against the green cable.<Ref id="C801 C823" /> The plasma or metal comes back through the same Storage Bus.
+5. **Add the Quartz Fiber** between the two cables: it passes power, not channels.<Ref id="Q907" />
+6. **Run the EU cable** to the 16 Energy Hatches. See [Power supply](/en/montages/alimentation/).
+
+**Channels**: 4 on the green side (a Storage Bus, two Export Buses, a hatch)<Ref id="C27 C828" />, 1 on the main side.<Ref id="C29" /> A subnet without a controller takes 8.<Ref id="C07" />
+
+**You should see**: the two Input Hatches fill up, then the output climb in your main terminal after you enable it.
+
+### Choosing the Input Hatch tier
+
+An Input Hatch holds 8,000 L × 2 per tier.<Ref id="C9665" /> It's your buffer against interruptions.
+
+- **Gas for a power reactor**: LuV hatches, 512,000 L. *Math: 512,000 ÷ 156.25 = 3,277 s, or 54 minutes ahead.*
+- **Precious metal**: LV hatch, 16,000 L. The Export Bus fills the hatch to the top. *Math: a LuV hatch would swallow 512,000 ÷ 144 = 3,555 ingots, an LV one 111.*
+
+### Stopping at the right time
+
+Don't use a plain threshold. A Level Emitter flips as soon as the stock passes the value:<Ref id="C1015" /> with a consumer behind it, it stops and restarts endlessly, and each restart pays the startup. Three solutions, from the simplest to the finest: <Conseil />
+
+1. **Power**: size the turbines to burn all the plasma. The reactor never stops.
+2. **Batches**: enable the reactor by hand, and turn it off when the stock is reached.
+3. **Two thresholds**: a low Level Emitter that switches on and a high one that switches off, wired to a redstone latch, then to a Machine Controller Cover on the controller.<Ref id="C1035 C1036" /> Space the thresholds by at least one batch from the table. Test it before you trust it with a reactor.
+
+Pattern crafting comes later: the Crafting Input Bus (ME) takes no fluids,<Ref id="C9688" /> and the Crafting Input Buffer (ME), which does, is a tier 10 hatch.<Ref id="C804" /> From UV on, a Stocking Input Hatch (ME) replaces the two Export Buses.<Ref id="C803" />
+
+## Starting and stopping
+
+**Starting**
+
+1. Controller disabled, structure formed.
+2. Fill the Input Hatches, with enough to hold the whole batch.
+3. Check there's room in the output, and that the turbines run if it's plasma.
+4. Let the reserve fill. The controller displays it.
+5. Enable the reactor, and stay until the third cycle.
+
+**Stopping**
+
+1. Disable the controller. The current cycle finishes.<Ref id="C9612" />
+2. Leave the EU power on. The reserve recharges for next time.
+3. Let the turbines drain the plasma.
+4. Change the filters and empty the Input Hatches before another recipe.
+
+Never cut the power first: the cycle is lost.<Ref id="C9618" />
+
+## Compact Fusion
+
+Same casing and same startups as the ordinary reactor of the same mark, but in a single 47 × 7 × 47 machine.<Ref id="C9640" /> It spans 3 × 3 chunks: keep them loaded.<Ref id="Q9612" />
+
+| Part | Amount | Source |
+|---|---|---|
+| Casing of the mark | 1,662 to 1,695 | <Ref id="C9641" /> |
+| Compact Fusion Coil of the mark | 560 | <Ref id="C9642" /> |
+| Frame Box | 128 | <Ref id="C9643" /> |
+| Glass, check the model in NEI | 63 to 93 | <Ref id="C9644" /> |
+| Energy Hatches | 1 to 32 | <Ref id="C9645" /> |
+| Ordinary controllers of the same mark, in the recipe | 48 | <Ref id="C9654" /> |
+
+It runs 64 recipes at once, multiplied according to the recipe's startup:<Ref id="C9646" />
+
+| Compact | Under 160 M | 160 to 320 M | 320 to 640 M | 640 M to 5.12 G | Rate per hatch | Source |
+|---|---|---|---|---|---|---|
+| MK I | 64 | 64 (160 M at most) | | | 2 A of LuV | <Ref id="C9646 C9621" /> |
+| MK II | 128 | 64 | | | 4 A of ZPM | <Ref id="C9650" /> |
+| MK III | 192 | 128 | 64 | 64 (640 M at most) | 6 A of UV | <Ref id="C9651" /> |
+| MK IV | 256 | 192 | 128 | 64 | 8 A of UHV | <Ref id="C9652" /> |
+| MK V | 320 | 256 | 192 | 128 | 10 A of UEV | <Ref id="C9653" /> |
+
+*Above 5.12 G, the MK V runs 64 recipes. Each boundary belongs to the column on the right. Rate: V × 64 × multiplier ÷ 32.*<Ref id="C9647" />
+
+- An ordinary Energy Hatch accepts 2 A.<Ref id="C9689" /> From compact MK II on, take multi-amp or wireless hatches. Lasers are refused.<Ref id="C9648" />
+- Batch mode is on from the start: it groups recipes that are too short.<Ref id="C9649" />
+- The quest recommends it once you're well into MK III, or even at MK IV.<Ref id="Q9613" /> Before that, several ordinary reactors are cheaper and run several recipes. <Conseil />
+
+## Recommended
+
+<Recommande>
+
+- 16 Energy Hatches from the first reactor. <Conseil />
+- One reactor dedicated to power, another to metals. <Conseil />
+- Large Input Hatches for gases, small ones for expensive metals. <Conseil />
+- An EU buffer of at least one startup next to the reactor. <Conseil />
+- Europium in a large batch: at least 200 ingots in one go. <Conseil />
+- Keeping the old MK I after the MK II, for Helium plasma and Duranium. <Conseil />
+
+</Recommande>
+
+## Avoid
+
+<AEviter>
+
+- **A single threshold** that stops and restarts the reactor: each restart pays the startup.<Ref id="C9614" />
+- **Enabling before the reserve is full**: you lose the inputs and the charge.<Ref id="C9615 C9617" />
+- **Alternating two recipes in small batches** in the same reactor. <Conseil />
+- **Going for Tin plasma without a Helium-3 source**: centrifuging can't keep up. <Conseil />
+- **A Compact Fusion as your first reactor**: it takes 48 controllers.<Ref id="C9654" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+- **The structure is refused.** Check the tier of the Energy Hatches,<Ref id="C9606" /> then the controller's facing: it looks at the centre of the ring.<Ref id="C9602" />
+- **The recipe is refused even though the fluids are there.** The maximum reserve is too small: add Energy Hatches.<Ref id="C9611" />
+- **The reactor shuts off every time you enable it.** The reserve was below the startup cost. Wait, then re-enable it by hand: it won't restart on its own.<Ref id="C9615 C9616" />
+- **EU consumption is much higher than expected.** The reactor keeps stopping and restarting. Look for a missing input or a full output. By default, it waits for room instead of voiding the excess.<Ref id="C9619" />
+- **The metal vanished from the terminal.** It's in the Input Hatch. Take a smaller hatch.
+- **The plasma doesn't reach the network.** The Output Hatch (ME) only connects through its front face,<Ref id="C823" /> and the Storage Bus filter must contain the output.<Ref id="C2305" />
+
+## Sources
+
+<Sources />

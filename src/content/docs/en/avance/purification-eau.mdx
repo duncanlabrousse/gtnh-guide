@@ -1,0 +1,319 @@
+---
+title: Water Purification Plant, grade by grade
+description: "Purified water in 2.9.3: cycle, parallels, success chance, then each unit from grade 1 to grade 8, with exact doses and an automation that holds up."
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+- **What it's for**: engraving and cutting wafers from Europium on, then feeding optics. Each grade is made from the previous one.
+- **When to read it**: in EV, skim. Build the plant and grade 1 in [LuV](/en/progression/luv/), grades 2 to 4 between LuV and [ZPM](/en/progression/zpm/), 5 and 6 in [UV](/en/progression/uv/), 7 and 8 [after UV](/en/progression/apres-uv/).
+- **Prerequisites**: an [Assembly Line](/en/avance/assembly-line/), ZPM circuits and an AE2 network that handles [fluids](/en/ae2/fluides/).
+- **Remember**: everything moves in 120 s cycles.<Ref id="C9801" /> Raising parallels multiplies water and power, never consumables.<Ref id="C9811" /> So a big line costs much less per litre.
+
+## How the plant works
+
+The Water Purification Plant runs no recipe.<Ref id="Q9800" /> It gives the tempo and the power to **units**, one per grade.
+
+### Linking the units
+1. Build the plant: 7 × 9 × 8 blocks.<Ref id="C9809" /> It alone carries the Energy Hatches and the maintenance.<Ref id="C9806" />
+2. Left-click its controller with a Data Stick.<Ref id="C9807" />
+3. Right-click each unit's controller with that same Data Stick.<Ref id="C9808" />
+
+The unit must be at most 64 blocks away on each axis.<Ref id="C9800" /> Many tutorials still say 32.
+
+### The cycle
+
+At the start of the cycle, the plant looks for formed and powered-on units, and starts those that have their inputs.<Ref id="C9803" /> Three consequences:
+- The water of the previous grade must **already be in the Input Hatch**. A unit that's empty at that instant waits for the next cycle.
+- The consumables of grades 3 to 8 go in **during** the cycle.
+- The plant pays the sum of the active units.<Ref id="C9804" /> If power runs short, it stops them all.<Ref id="C9805" />
+
+### Parallels
+
+A new unit runs at 1 parallel.<Ref id="C9810" /> Set the number in the unit's GUI. The actual number is also limited by the water present: 1,000 L per parallel.<Ref id="C9812 C9874" /> Each successful parallel gives 900 L, at every grade.<Ref id="C9866" />
+
+### Success, boost, failure
+- **Boost**: if the Input Hatch also contains water of the grade **being produced**, the unit takes 10% of the output of it and gains 15 success points.<Ref id="C9813 C9814" /> That's 90 L per parallel.
+- **Failure**: half the time, nothing comes out.<Ref id="C9815" /> Otherwise, the water loses one grade, or more, with a one in two chance at each step.<Ref id="C9816" /> At grade 1, you get distilled water back at best.<Ref id="C9817" />
+*Math, failure at grade N: 50% nothing, 25% of grade N − 1, 12.5% of grade N − 2, and so on.*
+
+The boost isn't always worth its price. It costs 90 L and earns 9 L per point gained. So you need to gain more than 10 points.
+- **Yes** at grades 1 and 2: 70 → 85% gives 675 L net instead of 630, and 80 → 95% gives 765 L instead of 720.
+- **No** at grade 3, where the consumable is enough for 100%, and at grade 5 at 99%.
+- **Your call** at grade 6 with nine lenses, **yes** with eight.
+- **Never** at grades 4, 7 and 8: success is 0 or 100%, the water is wasted.<Ref id="C9910 C9956 C9960" />
+
+### Debug Mode
+
+It shortens the cycle to 30 s.<Ref id="C9802" /> It doesn't take the recipe water and returns nothing.<Ref id="C9819" /> But it isn't free: the boost is still taken,<Ref id="C9818" /> and units swallow their consumables as usual. Use it to test a signal, with small reserves. In 30 s, a badly offset pH doesn't have time to reach 7.
+
+## The eight units
+
+From grade 2 on, the previous grade's cell is always the research item.<Ref id="C9848" /> So grade N must be running before you aim for N + 1.
+
+| Grade | Unit | Controller recipe | Highest tier circuits | Size | EU/t per parallel |
+|---|---|---|---|---|---|
+| 1 | Clarifier | LuV<Ref id="C9831" /> | 2 ZPM<Ref id="C9840" /> | 11 × 4 × 11<Ref id="C9850" /> | 30,720<Ref id="C9858" /> |
+| 2 | Ozonation | LuV<Ref id="C9832" /> | 4 ZPM<Ref id="C9841" /> | 9 × 10 × 5<Ref id="C9851" /> | 30,720<Ref id="C9859" /> |
+| 3 | Flocculation | ZPM<Ref id="C9833" /> | 2 UV<Ref id="C9842" /> | 9 × 5 × 8<Ref id="C9852" /> | 122,880<Ref id="C9860" /> |
+| 4 | pH Neutralization | ZPM<Ref id="C9834" /> | 4 UV<Ref id="C9843" /> | 15 × 6 × 5<Ref id="C9853" /> | 122,880<Ref id="C9861" /> |
+| 5 | Extreme Temperature Fluctuation | UV<Ref id="C9835" /> | 8 UV<Ref id="C9844" /> | 23 × 15 × 15<Ref id="C9854" /> | 491,520<Ref id="C9862" /> |
+| 6 | High Energy Laser | UV<Ref id="C9836" /> | 4 UHV<Ref id="C9845" /> | 13 × 9 × 9<Ref id="C9855" /> | 491,520<Ref id="C9863" /> |
+| 7 | Residual Decontaminant Degasser | UEV<Ref id="C9837" /> | 4 UEV<Ref id="C9846" /> | 17 × 25 × 17<Ref id="C9856" /> | 1,966,080<Ref id="C9864" /> |
+| 8 | Absolute Baryonic Perfection | UIV<Ref id="C9838" /> | 8 UEV<Ref id="C9847" /> | 17 × 17 × 17<Ref id="C9857" /> | 7,864,320<Ref id="C9865" /> |
+
+*Math: tier voltage × 30 ÷ 32.*<Ref id="C9825 C9823 C9824" /> The plant controller is a LuV recipe.<Ref id="C9830" /> A grade 7 machine is **crafted** in UEV, but **runs** at a UHV voltage.
+
+## What each grade is for
+
+| Grade | Becomes necessary for | Bonus |
+|---|---|---|
+| 1 | The first Netherite, in LuV<Ref id="Q9803" />; T1 masks, 32,000 L per engraving<Ref id="C9979 C9982" /> | 128 wafers per Naquadah-doped boule, instead of 64<Ref id="C9975 C9976" /> |
+| 2 | The grade 3 unit | Nefarious Gas cracking: 1,000 L for 18,000 L of oil, versus 4,000 L for 12,000 L at grade 1<Ref id="C9972 C9973 C9990 C9974" /> |
+| 3 | Europium wafers<Ref id="C9978" /> | |
+| 4 | T2 masks<Ref id="C9980" /> | Europium engraved twice as fast<Ref id="C9983" /> |
+| 5 | Americium wafers<Ref id="C9977" />; the UHV Neutron Accelerator, 16,000 L<Ref id="C9984" /> | |
+| 6 | T3 masks<Ref id="C9981" />; the UEV Neutron Accelerator, 16,000 L<Ref id="C9985" /> | Americium engraved twice as fast<Ref id="C9983" /> |
+| 7 | Optical boules: 1,000 L each<Ref id="C9986" /> | |
+| 8 | Nothing urgent when you reach UEV | 24 optical wafers instead of 16, 12 chips instead of 8<Ref id="C9987 C9988" />; cheaper Dimensionally Shifted Superfluid<Ref id="C9989" /> |
+
+## The common hookup
+
+For each unit, on your main network:
+1. **Water input**: an ME Fluid Export Bus against the Input Hatch, set to the previous grade. A Stocking Input Hatch (ME) also works, for water only.
+2. **Output**: an Output Hatch (ME). The batch comes out whole or not at all, and the unit only checks room for **one** parallel.<Ref id="C9822 C9820" /> So an almost full hatch loses the whole batch.
+3. **Boost**: add the produced grade to the filter of a second hatch, at grades 1 and 2.
+4. **Consumables**: ordinary hatches and buses. The units refuse the Crafting Input Buffer.<Ref id="C9821" />
+
+Keep a reserve of each grade. One ME Level Emitter per fluid, wired to a Machine Controller Cover on the unit, stops it when the stock is reached. <Conseil /> See [Minimum stocks](/en/ae2/stocks-minimum/).
+
+## Grade 1: Clarifier
+
+**Rule.** You need an Activated Carbon Filter Mesh in the Input Bus. Each cycle has a 20% chance to destroy it.<Ref id="C9868" /> Base success: 70%.<Ref id="C9867" />
+
+**The filter.** In the Large Chemical Reactor, 1 Carbon Dust and 1,000 L of Phosphoric Acid.<Ref id="C9871" /> Then an EBF, at EV coil heat,<Ref id="C9873" /> and a Chemical Bath with water, which returns all the acid.<Ref id="C9872" /> Finally an Assembler: 64 Activated Carbon Dust and 16 Zinc Foil.<Ref id="C9869 C9870" />
+*Math: 30 cycles per hour × 20% = 6 filters per hour, or 384 carbon dust, whatever the number of parallels.*
+
+**Automating.** An Export Bus on the Input Bus, and a Level Maintainer line for 16 filters ahead. <Conseil /> The input is ordinary water.<Ref id="C9874" />
+
+## Grade 2: Ozonation
+
+**Rule.** The unit takes the largest ozone step available at the start of the cycle.<Ref id="C9875 C9876" /> The smallest, 128,000 L, only gives 20%.
+
+| Ozone per cycle | Success | With boost | Net water per parallel |
+|---|---|---|---|
+| 256,000 L | 40% | 55% | 405 L |
+| 512,000 L | 60% | 75% | 585 L |
+| 1,024,000 L | 80% | 95% | 765 L |
+
+*Math, with boost: success × 900 − 90.*
+
+**Danger.** Above 1,024,000 L of ozone seen by the unit, the multiblock explodes.<Ref id="C9877" />
+- Take an ordinary **ZPM Input Hatch**. It holds 8,000 L × 2<sup>7</sup> = 1,024,000 L, exactly the maximum.<Ref id="C9878" /> It fills up unsupervised. In LuV, a LuV hatch caps at 512,000 L: you stay on the 60% step.
+- **Never a Stocking Input Hatch (ME) on ozone.** It shows the whole network stock during the recipe check.<Ref id="C9879" />
+- A single ozone hatch, at the end of the gas chamber.<Ref id="C9884 Q9802" />
+
+**The ozone.** LuV Laser Engraver with a blue lens, not consumed:<Ref id="C9992 C9993" /> 10,000 L of air give 2,000 L in 1 s.<Ref id="C9880 C9881 C9882 C9883" />
+*Math for 1,024,000 L: 512 recipes, 5,120,000 L of air, and 512 × 20 × 30,720 = 315 million EU, or 131,072 EU/t on average over the cycle.*
+So the ozone costs more than four parallels of the unit. Raise parallels before anything else.
+
+## Grade 3: Flocculation
+
+**Rule.** 10% base, then 10 points per **whole** slice of 100,000 L of Polyaluminium Chloride.<Ref id="C9886 C9885 C9839" /> Nine slices give 100%. The unit swallows everything that arrives. A partial slice crushes the success chance.<Ref id="C9887" />
+*Math: 950,000 L instead of 900,000 L, so half a slice too many: 100% × 2<sup>−5</sup> = 3%.*
+
+**Dosing right.** A Fluid Regulator moves a fixed amount on each operation.<Ref id="C9893" /> Give it the size of one slice:
+1. Place a Super Tank of Polyaluminium Chloride against the Input Hatch. Keep it above 1,000,000 L: below 100,000 L, the last slice would leave incomplete.
+2. Place a **LuV** Fluid Regulator on the hatch, in import: **100,000 L every 260 ticks**. It can go up to 32,768 L per tick.<Ref id="C9894" />
+3. Turn it off when the unit isn't running, or the hatch fills up and breaks the count. Put a Wireless Activity Detector Cover on the controller, a Wireless Machine Controller Cover on the hatch, and set the Regulator to "Use Machine Processing State".<Ref id="C9895 C9912 C9896" />
+*Math: 2,400 ÷ 260 = 9.2. It passes 9 or 10 slices per cycle, so always 100%.*
+
+Use an ordinary hatch of 128,000 L or more, so EV at minimum. The unit accepts three Input Hatches at most.<Ref id="C9897" />
+
+**Recycling.** The spent liquid comes out even if the batch fails.<Ref id="C9888" />
+
+For 900,000 L of Polyaluminium Chloride:
+- **Goes in**: 7,200 Aluminium Hydroxide Dust and 2,700,000 L of Hydrochloric Acid.<Ref id="C9889 C9890" />
+- **Comes back** through the Distillation Tower: 1,800 Aluminium Dust and 2,700,000 L of acid.<Ref id="C9892 C9891" />
+
+The acid runs in a closed loop. Production is the bottleneck: 900 recipes of 4 s in EV per cycle,<Ref id="C9994 C9995" /> so overclock and parallels. Prepare two full loads: one in the unit, one being recycled. <Conseil />
+
+## Grade 4: pH Neutralization
+
+**Rule.** The starting pH is rolled between 4.5 and 9.5.<Ref id="C9898" /> At the end of the cycle, it must be within 0.05 of 7.<Ref id="C9899" /> Otherwise, 0%.<Ref id="C9910" />
+
+| Product | Effect | Worst case |
+|---|---|---|
+| Sodium Hydroxide Dust, in the left tower's Input Bus | +0.01 per dust<Ref id="C9900" /> | 250 dusts |
+| Hydrochloric Acid, in the right tower's Input Hatch | −0.01 per 10 L<Ref id="C9901" /> | 2,500 L |
+
+The unit empties these two inputs every second.<Ref id="C9902" /> At pH 0 or 14, it stops.<Ref id="C9903" />
+
+**The idea.** Two pH Sensor Hatches, one per product. Each opens its tap while the pH is on the wrong side. The thresholds come from the wiki;<Ref id="W9801" /> the rates below are recalculated so as not to overshoot the window.
+
+<Schema id="purification-ph" legende="Shape taken from the code. The cyan cable takes 4 channels: soda, acid, water input and output. The Machine Hulls only hold the wireless covers. The Fluid Regulator and the Wireless Machine Controller Cover are on the acid Input Hatch, under the ME Dual Interface." />
+
+**Build**
+1. **Place the top inputs.** Their position is fixed, face upward.<Ref id="C9907 C9908 Q9801" /> Before closing up around the acid hatch, put a Wireless Machine Controller Cover on one of its sides.
+2. **Place the two sensors** under the controller, front face toward empty space.<Ref id="C9906" /> They only emit through that face.<Ref id="C9905" />
+3. **In front of each sensor**, place a Machine Hull with an Advanced Redstone Transmitter on the sensor side.<Ref id="C9914" /> Channel 1 for soda, channel 2 for acid. On a server, take private channels.
+4. **Soda**: an ME Export Bus on the Input Bus, set to Sodium Hydroxide Dust, with a Redstone Card on "Active with signal".<Ref id="C1033 C1034" /> Add **no** Acceleration Card. Next to the cable, a Machine Hull with an Advanced Redstone Receiver on channel 1.<Ref id="C9915" />
+5. **Acid**: an ME Dual Interface stocking Hydrochloric Acid, placed on the Input Hatch. On the hatch, a Fluid Regulator in import, **50 L every 20 ticks**, on "Use Machine Processing State".<Ref id="C9896" /> The Wireless Machine Controller Cover listens to channel 2.<Ref id="C9912" />
+6. **Water**: Input Hatch and Output Hatch (ME) on the back.<Ref id="C9909" />
+
+**Sensor settings**: soda at **6.95, inverted**; acid at **7.05, normal**.<Ref id="C9904 W9801" />
+*Math, soda: 1 dust every 5 ticks,<Ref id="C1031 C9911" /> or 4 per second and +0.04. Worst case: 250 ÷ 4 = 63 s. Acid: −0.05 per second, 50 s at worst.*
+
+One dose too many leaves the pH in the window or wakes the other side, which corrects it. **No ME Fluid Export Bus for the acid**: it sends 1,000 L per operation,<Ref id="C719" /> a whole pH point.
+
+**You should see**: the pH reaches 7 in about a minute, then barely moves.
+
+## Grade 5: Extreme Temperature Fluctuation
+
+**Rule.** The temperature starts at 0 K. Raise it to 10,000 K, then bring it back down to 0 K: +33 points.<Ref id="C9921 C9922" /> Above 12,500 K, the batch is lost.<Ref id="C9920 C9923" />
+- **Helium plasma**: 10 L/s at most,<Ref id="C9916" /> +100 K per litre.<Ref id="C9918" />
+- **Super Coolant**: 100 L/s at most,<Ref id="C9917" /> −5 K per litre.<Ref id="C9919" /> Poured at the same time, it cancels half the heating.
+
+**Automating with a single signal.** The unit has no temperature sensor. A clock is enough:
+1. A Fluid Regulator on the plasma hatch: 10 L every 20 ticks, active **with** the signal.
+2. A Fluid Regulator on the coolant hatch: 100 L every 20 ticks, in **inverted** mode.<Ref id="C9925" />
+3. A redstone clock: **11 s on, 24 s off**, reset at the start of each cycle.
+*Math: 11 s × 10 L × 100 K = 11,000 K, under 12,500 K. 24 s × 100 L × 5 K = 12,000 K of cooling, more than needed. Three rounds = 105 s, or 99%, 330 L of plasma and 7,200 L of Super Coolant.*
+
+Without a reset, the clock sometimes only manages two rounds: 66%, or 81% with the boost.<Ref id="C9924" /> The cycle start can be read on an Activity Detector Cover: its progress drops back to zero. Debug Mode is too short for a whole round. [The UV page](/en/progression/uv/) gives the version with three separate doses.
+
+## Grade 6: High Energy Laser
+
+**Rule.** The unit asks for nine lenses, in this order: Orundum, Amber, Aer, Emerald, Mana Diamond, Blue Topaz, Amethyst, Fluor-Buergerite, Dilithium.<Ref id="C9933 C9934 C9935 C9936 C9937 C9938 C9939 C9940 C9941" />
+
+Each accepted lens adds 10 points.<Ref id="C9926" /> It must then stay in place for 3.75 to 15 s.<Ref id="C9928 C9927" /> The Lens Indicator Hatch lights up when it's time to change. Removed early, it fails the whole batch.<Ref id="C9931" /> The ninth stays until the end of the cycle.<Ref id="C9930" />
+*Math: 8 waits of 9.4 s on average = 75 s. That leaves about 45 s for the swaps.*
+
+**A useful detail**: while the unit is waiting, a wrong lens isn't punished.<Ref id="C9929" /> So a loop that cycles through the nine lenses while the signal is on resyncs by itself.
+
+**Automating**, according to the wiki:<Ref id="W9802" />
+1. An EnderIO Item Conduit on the Lens Housing, and an Input Bus MV or better behind it.
+2. Lens Housing side: insert and extract on the same colour, extraction "Active with Signal", Speed Downgrade.
+3. Input Bus side: insert and extract on the same colour, extraction always active, Speed Downgrade.
+4. A redstone wire from the Lens Indicator Hatch to the conduit.
+5. Orundum in the Lens Housing, the eight others in the Input Bus, in order, with sorting turned on.
+
+The Dilithium lens needs the Mothership, again according to the wiki.<Ref id="W9800" /> Without it, stay on eight lenses and use the boost: 80 + 15 = 95%.<Ref id="C9942" /> To keep its place empty in the queue, put in another **lens**: the Lens Housing refuses any other item.<Ref id="C9932" />
+
+## Grade 7: Degasser
+
+**Rule.** At the start of the cycle, the Degasser Control Hatch emits a signal from 0 to 15.<Ref id="C9957" /> You must insert exactly what it asks for, and nothing else.<Ref id="C9951 C9952" />
+
+| Signal | Chance | Inert gas | Molten superconductor | Molten Neutronium |
+|---|---|---|---|---|
+| 0 | 10% | 10,000 L of **Super Coolant**, alone<Ref id="C9950" /> | | |
+| 1 | 10% | Helium, 10,000 L<Ref id="C9945" /> | | |
+| 2 | 10% | | 1,440 L<Ref id="C9948" /> | |
+| 3 | 10% | Neon, 7,500 L<Ref id="C9946" /> | 1,440 L | |
+| 4 | 10% | | | 4,608 L<Ref id="C9949" /> |
+| 5 | 10% | Krypton, 5,000 L<Ref id="C9946" /> | | 4,608 L |
+| 6 | 10% | | 1,440 L | 4,608 L |
+| 7 | 10% | Xenon, 2,500 L<Ref id="C9947" /> | 1,440 L | 4,608 L |
+| 8 to 15 | 20% | nothing | nothing | nothing<Ref id="C9956" /> |
+
+*Math: bit 4 comes up one time in five,<Ref id="C9944" /> and the eight other values share the remaining 80%.<Ref id="C9943" /> The gas is read on bits 2 and 3.<Ref id="C9953" />*
+- **Superconductor**: a UV base is enough. A UMV base doubles the output, but only on the cycles where it's asked for.<Ref id="C9955 C9954" /> Don't mix two.
+- **Average consumption per cycle**: 576 L of superconductor and 1,843 L of Neutronium. *Math: 40% × 1,440 and 40% × 4,608.*
+- **Automation traps**: the unit swallows any valid fluid present in its hatches.<Ref id="C9958" /> So a leftover dose counts for the next cycle. Two cycles in a row can give the same signal: trigger on the **start of the cycle**, not on the signal changing.
+
+**Automating.** This is where a computer beats redstone. <Conseil /> A community-shared OpenComputers program handles grades 3 to 8, using transposers and adapters.<Ref id="W9803" /> Its 2.9 version is announced as beta: run a test cycle before you trust it with your Neutronium.
+
+**In the meantime**, you can start without wiring everything. Inserting nothing succeeds 20% of the time. Serving only signals 0 and 1 gets you to 40%.
+
+## Grade 8: Absolute Baryonic Perfection
+
+**Rule.** Each cycle, the unit picks two different Quark Releasing Catalysts out of six.<Ref id="C9959" /> You must insert them one right after the other, in either order.<Ref id="C9960" /> You don't know which ones: you have to go through the 15 pairs.
+
+**The cost.** Each catalyst takes 144 L of molten Infinity, then twice that at each repeat of the same one.<Ref id="C9961 C9962" /> Without Infinity, the unit stops.<Ref id="C9969" />
+
+**The cheapest order.** Three sets of six cover the 15 pairs without repeating any:
+
+| Set | Insertion order | Infinity for the set |
+|---|---|---|
+| 1 | Up, Down, Top, Strange, Bottom, Charm | 6 ingots |
+| 2 | Down, Strange, Up, Charm, Top, Bottom | 12 ingots |
+| 3 | Strange, Charm, Down, Bottom, Up, Top | 24 ingots |
+
+*Math: each set contains 5 pairs. Total of 6, 18 or 42 ingots depending on the winning set, so 22 on average.* These are also the totals announced by the OpenComputers program.<Ref id="W9803" />
+
+**Automating**
+1. Insert a set, wait two seconds, then check. As soon as the right pair is in, 2,000 L of Stabilised Baryonic Matter come out.<Ref id="C9963" /> That's your stop signal.
+2. Send the catalysts **one by one**, more than a second apart, if the slot order isn't guaranteed. An Input Bus is read from the last slot to the first,<Ref id="C9971" /> and its sorting can shuffle things.
+3. No Stocking Input Bus here.<Ref id="C9968" />
+4. Keep at least **three copies of each** catalyst. The wrong ones only come back at the end of the cycle.<Ref id="C9970" />
+
+**Recycling.** A success misaligns two catalysts.<Ref id="C9965" /> Each one is realigned in the Laser Engraver, at UHV voltage, with 1,000 L of Stabilised Baryonic Matter.<Ref id="C9966 C9967" /> So the 2,000 L from the success pay for everything. The net gain is 500 L per parallel.<Ref id="C9964" />
+
+## Sizing the line
+
+Water to feed into unit 1 per 1,000 L net of each grade, with the recommended settings:
+
+| Grade | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Net per parallel | 675 L | 765 L | 900 L | 900 L | 891 L | 810 L | 900 L | 900 L |
+| Starting water | 1,480 L | 1,940 L | 2,150 L | 2,390 L | 2,680 L | 3,310 L | 3,680 L | 4,090 L |
+
+*Math: 1,000 ÷ product of the yields, not counting recovered degraded water. Grade 7 with a UV base.*
+
+**Example up to grade 4**, for Europium:
+
+| Unit | Parallels | Output per cycle | EU/t |
+|---|---|---|---|
+| Clarifier | 8 | 5,400 L | 245,760 |
+| Ozonation | 5 | 3,825 L | 153,600 |
+| Flocculation | 3 | 2,700 L | 368,640 |
+| pH Neutralization | 2 | 1,800 L | 245,760 |
+
+Total: **1,013,760 EU/t**, or 8 A in ZPM, without the ozone or the chemistry. Each engraving of a Europium wafer takes 100 L:<Ref id="C9991" /> you cover 18 per cycle. To go further, multiply the whole parallels column. Filters, ozone, chloride and soda don't move.
+
+## Build order
+1. **LuV**: plant, Clarifier, filter chain. Run grade 1 water from the first ZPM circuits.
+2. **Late LuV**: ozone, then Ozonation. Move Nefarious Gas cracking to grade 2.
+3. **ZPM**: a full Polyaluminium Chloride loop **before** Flocculation, then the pH unit.
+4. **UV**: helium plasma and Super Coolant in stock, then grade 5. Grade 6 waits for UHV circuits. See [Fusion](/en/avance/fusion/).
+5. **UEV**: grade 7 before [optical circuits](/en/avance/circuits-avances/), grade 8 when Infinity is comfortable. Each catalyst housing also takes a UEV Field Generator.<Ref id="C10846" />
+
+Keep a floor plan from the start: leave room for units 5, 7 and 8 around the plant.
+
+<Recommande>
+
+- Raising parallels before chasing perfect success.
+- An ordinary ZPM hatch for the ozone: it can't overflow.<Ref id="C9878" />
+- Testing each automation on its own, with the other units off.<Conseil />
+
+</Recommande>
+
+<AEviter>
+
+- A Stocking Input Hatch (ME) on ozone.<Ref id="C9879" />
+- Leaving grade 4, 7 or 8 water in the input of its own unit: the boost takes it for nothing.<Ref id="C9910 C9818" />
+- An ME Fluid Export Bus for the grade 4 acid.<Ref id="C719" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | What to do |
+|---|---|---|
+| The unit stays "Idle" | Not enough water at the start of the cycle | Keep 1,000 L per parallel in the hatch.<Ref id="C9812" /> |
+| All units stop together | Power ran short | Add amps, then turn them back on.<Ref id="C9805" /> |
+| The batch succeeds, but nothing comes out | Output Hatch too full for the whole batch | Empty the hatch, or take an Output Hatch (ME).<Ref id="C9820 C9822" /> |
+| Grade 3 at a few percent | Partial slice | Check the Regulator and the tank level.<Ref id="C9887" /> |
+| Grade 5 at 0% | More than 12,500 K | Shorten the heating.<Ref id="C9920" /> |
+| Grade 6 at 0% | Lens removed too early | Slow down the extraction.<Ref id="C9931" /> |
+| A unit 2 or 4 won't form | Special hatch misplaced | Follow the hologram.<Ref id="Q9801 Q9802" /> |
+
+## Sources
+
+<Sources />

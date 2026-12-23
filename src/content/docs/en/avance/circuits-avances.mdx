@@ -1,0 +1,320 @@
+---
+title: "Advanced circuits: Quantum, Crystal, Wetware and beyond"
+description: "From IV to UIV in 2.9.3: circuit families, crystal chips, cell cultures, boards, advanced SMDs, wafers, Circuit Assembly Line, PCB Factory and AE2 workshop."
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+- **What it's for**: mass producing circuits from EV to UIV, without paying six times the price.
+- **Recommended tier**: read it in late IV. You build the crystal line in LuV, Wetware in ZPM and UV, Bioware in UHV.
+- **Prerequisites**: the [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/) page, a Europium line and an Assembly Line.
+- **Remember**: from crystal onward, the Circuit Assembler only serves to make the first copy. The rest goes through one Circuit Assembly Line (CAL) per circuit.<Ref id="Q4421 Q4422" />
+
+## Families and their tiers
+| Family | Processor | Assembly | Supercomputer | Mainframe | Bottleneck | When |
+|---|---|---|---|---|---|---|
+| Quantum | EV | IV | LuV | ZPM | QBit Processing Unit | IV |
+| Crystal | IV | LuV | ZPM | UV | Europium, LuV laser | LuV |
+| Wetware | LuV | ZPM | UV | UHV | Stemcells, Wetware boards | ZPM for the Assembly, UV for the rest |
+| Bioware | ZPM | UV | UHV | UEV | Biocells, Mutated Living Solder | UHV |
+| Optical | UV | UHV | UEV | UIV | Optical boule, Space Assembler | UEV |
+
+Tier sources: Quantum,<Ref id="C7209 C7210 C7211 C7212" /> Crystal,<Ref id="C4494 C8600 C4783 C4495" /> Wetware,<Ref id="C8601 C4785 C8602 C8603" /> Bioware,<Ref id="C8604 C8605 C8606 C8607" /> Optical.<Ref id="C8608 C8609 C8610 C8611" />
+A circuit's tier isn't the voltage of its recipe. An Optical Processor counts as a UV circuit, but its recipe needs 614,400 EU/t, so a UHV machine.<Ref id="C8608 C8612 C2200" />
+
+### The same tier for less
+Each family eventually offers a four ingredient processor. It replaces the old chains, once you have the voltage. The imprint already set on the CAL stays valid for the new recipe.<Ref id="Q8600" />
+
+| Circuit | Short recipe in the CAL | EU/t | Machine | Source |
+|---|---|---|---|---|
+| LV | Microprocessor with SoC, by 32 | 600 | EV | <Ref id="C8613 C8614" /> |
+| MV | Integrated Processor with SoC | 2,400 | IV | <Ref id="C8615 C8616" /> |
+| HV | Nano Processor with ASoC | 9,600 | LuV | <Ref id="C8617 C8618 Q8601" /> |
+| EV | Quantum Processor with ASoC | 38,400 | ZPM | <Ref id="C8619 C8620 Q8602" /> |
+| IV | Crystal Processor with Crystal SoC | 153,600 | UV | <Ref id="C8621 C8622 Q8603" /> |
+| LuV | Wetware Processor with Living Crystal Chip | 614,400 | UHV | <Ref id="C8623 C8624 Q8604" /> |
+| ZPM | Bioware Processor with Living Bio Chip | 2,457,600 | UEV | <Ref id="C8625 C8626" /> |
+
+The Machine column gives the first tier whose voltage covers the recipe.<Ref id="C2200" /> ASoC and SoC are chips cut from wafers: see further down.
+
+## Quantum: the transition family
+It's made in the Circuit Assembler at no extra cost: one board and two chips per Processor.<Ref id="C7246 C7247" /> The recipes and wafers are on [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/).
+The Quantum Mainframe takes 2 Supercomputers, 24 RAM and 2 aluminium frames. With advanced SMDs, it drops from 80 to 40 s.<Ref id="C8627 C4260 C8628" />
+You need a stock of them as soon as you enter [LuV](/en/progression/luv/). Build some up before starting crystal. <Conseil />
+**When to drop it**: the Mainframe once the Crystal Supercomputer runs, the Assembly once the Crystal Processor runs. Keep the Processor: ASoC makes it worthwhile in ZPM.<Ref id="Q8602" /> <Conseil />
+
+## Crystal: the LuV line
+### Getting the first chip
+1. Prepare an **Exquisite Emerald** or an **Exquisite Olivine** and 16 L of Europium.<Ref id="C8629 C4492" />
+2. Run them through an HV Autoclave, in a Cleanroom and in low gravity: Asteroids or space station.<Ref id="C4492 Q8605" /> The Industrial Autoclave saves you the trip.<Ref id="Q8605" />
+3. Expect repeats: the recipe takes 10 min and only succeeds **10%** of the time.<Ref id="C8630" /> *Math: 1 ÷ 0.1 = 10 attempts on average, so 10 gems, 160 L of Europium and 100 min.*
+
+### Multiplying chips
+You only need one success. After that, the chip is grown:
+
+1. HV Forge Hammer: 1 Raw Crystal Chip gives 9 Raw Crystal Chip Parts.<Ref id="C8631" />
+2. HV Autoclave: 1 Part and 16 L of Europium give back 1 chip, guaranteed, in 10 min.<Ref id="C4493 C8632" />
+3. Send 1 chip in 9 back to the Forge Hammer. The other 8 go to production. *Math for one cycle: 9 × 16 L = 144 L, so 1 Europium ingot for 8 net chips and 90 min of HV Autoclave.*
+
+The Autoclave is the bottleneck: the quest book recommends the Industrial Autoclave for this line.<Ref id="Q8606" />
+Two liquids replace Europium: 250 L of Bacterial Sludge at 60%, or 250 L of Mutagen at 80%.<Ref id="C8633 C8634" /> The Wetware line produces them.
+
+### From chip to processor
+| Step | Machine | Input | Duration | EU/t | Source |
+|---|---|---|---|---|---|
+| Engraved Crystal Chip | EBF, 5,000 K, with gas | 1 chip, 1 Emerald or Olivine plate | 45 s | HV | <Ref id="C8635" /> |
+| Crystal Processing Unit (Crystal CPU) | LuV laser, green lens | 1 Engraved Crystal Chip | 30 s | 10,000 | <Ref id="C8636" /> |
+| Crystal SoC | ZPM laser, blue lens | 1 Crystal CPU | 30 s | 40,000 | <Ref id="C8637" /> |
+| Raw Advanced Crystal Chip | ZPM laser, green lens | 1 Crystal SoC | 60 s | 80,000 | <Ref id="C8638" /> |
+| Living Crystal Chip | UV laser, diamond lens | 1 Raw Advanced Crystal Chip, 50 L of Sterilized Bio Medium | 60 s | 160,000 | <Ref id="C8639" /> |
+
+These engravings need the Cleanroom in a single block machine, not in a multiblock.<Ref id="C8640 Q7217" />
+**In UV, change source.** A cerium doped LuAG gem gives 16 Crystal SoC (green lens) or 16 Raw Advanced Crystal Chips (blue lens) in one go, in 40 s at 160,000 EU/t.<Ref id="C8641 C8642 C8643" /> Keep some gems to restart the growth.<Ref id="Q8607" />
+
+## Wetware: the cell line
+The startup is described step by step on the [UV](/en/progression/uv/) page: bacteria, first medium, first Stemcells. Here are the numbers for scaling it up.
+
+### The growth medium
+Two media go through the Bacterial Vat, then a Fluid Heater: IV for Growth Medium, LuV for Bio Medium. It gives 1,000 L sterile for 1,000 L raw.<Ref id="C8644 C8645" />
+
+| Raw product | Input liquid | Yield | Recipe | Glass | Source |
+|---|---|---|---|---|---|
+| Growth Medium | Bacteria | 4 L → 1 L | IV | IV | <Ref id="C8646" /> |
+| Growth Medium | Bacterial Sludge | 4 L → 2 L | LuV | LuV | <Ref id="C8647" /> |
+| Growth Medium | Mutagen | 4 L → 4 L | ZPM | ZPM | <Ref id="C8648" /> |
+| Bio Medium | Growth Medium, 64 Stemcells | 8 L → 2 L | LuV | LuV | <Ref id="C8649" /> |
+| Bio Medium | Growth Medium, 16 Stemcells | 5 L → 5 L | ZPM | ZPM | <Ref id="C8650" /> |
+| Bio Medium | Growth Medium, 8 Biocells | 5 L → 10 L | UV | UV | <Ref id="C8651" /> |
+
+The Bio Medium recipes also take TCetiE-Seaweed Extract, and the first two take 16 crystals.<Ref id="C8652 C8653" />
+The three Growth Medium recipes keep the same culture, Ova Evolutionis.<Ref id="C8654" /> Bio Medium changes culture: the first starts from a Stemcell, the other two from a Biocell.<Ref id="C8655 C8656 C8657 C8658" /> Both only succeed 7.5% of the time in the Bio Lab.<Ref id="C8657 C8658" /> *Math: 1 ÷ 0.075 ≈ 13 attempts on average.*
+
+### Stemcells and Biocells
+| Product | Inputs | Extra output | Voltage | Source |
+|---|---|---|---|---|
+| 64 Stemcells | 4 Mysterious Crystals, 2 Osmiridium Dust, 1,000 L of Sterilized Growth Medium | **1,000 L of Bacterial Sludge** | LuV, 30 s | <Ref id="C8659 C8660" /> |
+| 32 Biocells | 32 Stemcells, 4 Cosmic Neutronium Dust, 2,000 L of Sterilized Bio Medium | **2,000 L of Mutagen** | UV, 60 s | <Ref id="C8661 C8662" /> |
+
+The crystal's name should be checked in NEI: quests also call it Unknown Crystal.
+Plan an output for these two liquids, or the reactor stops. The most useful thing is sending them back to the Bacterial Vat: 1,000 L of Sludge makes 500 L of Raw Growth Medium again.<Ref id="C8647" />
+*Math: 1,000 × 2 ÷ 4 = 500 L, half the medium consumed by the Stemcell batch.*
+
+### From neuron to Mainframe
+1. **Neuro Processing Unit** (NeuroCPU), in a ZPM Assembly Line, 30 s: 1 Extreme Wetware Lifesupport Circuit Board, 16 Stemcells, 250 L of Sterilized Growth Medium and 250 L of UU-Matter.<Ref id="C8663 C4699" />
+2. **Wetware Processor**: NeuroCPU, Crystal CPU and NanoCPU in equal parts. 38,400 EU/t, so ZPM.<Ref id="C8664 C8665" />
+3. **Assembly**, then **Supercomputer**, at the same voltage.<Ref id="C8666 C8667" />
+4. **Mainframe**: Assembly Line only, so no imprint.<Ref id="Q8608" /> The research needs 24,000 computation, at 64 per second.<Ref id="C8668" /> The recipe takes 2 Supercomputers, 48 RAM and 300,000 EU/t.<Ref id="C8669 C4863" />
+
+The **Living Crystal Chip** recipe skips step 1: one living chip and one board per Processor, with no NeuroCPU.<Ref id="C8623" /> It's the best UHV gain for this family. <Conseil />
+
+## Bioware: same method, one step up
+| Part | Recipe | Voltage | Source |
+|---|---|---|---|
+| Bio Processing Unit (BioCPU) | Assembly Line: 1 Ultra Bio Mutated Circuit Board, 16 Biocells, 500 L of Sterilized Bio Medium, 500 L of UU-Matter | UHV half-voltage, 30 s | <Ref id="C8670 C8671" /> |
+| Bioware Processor | 1 BioCPU, 1 Raw Advanced Crystal Chip, 2 NanoCPU | 153,600, UV | <Ref id="C8672 C8673" /> |
+| Bioware Assembly | 2 Processors, 1 board | 153,600, UV | <Ref id="C8674 C8675" /> |
+| Bioware Supercomputer | Assembly Line: 2 Assemblies, 2 boards, 10 ingots of Mutated Living Solder | UV, research of 48,000 | <Ref id="C8676 C8677" /> |
+| Bioware Mainframe | Assembly Line: 2 Supercomputers, 4 Tritanium frames, 20 ingots of Mutated Living Solder | UHV, research of 96,000 | <Ref id="C8678 C8679" /> |
+
+The CAL stops at the Assembly: there's no imprint for the Supercomputer or the Mainframe.<Ref id="C8680" />
+In UEV, one Living Bio Wafer is cut into **16 Living Bio Chips and 16 Biocells**, with 8,000 L of UU-Matter.<Ref id="C8681" /> The wafer is made in a UHV Autoclave: 1 Photonically Prepared Wafer, 1 Hypogen Dust and 8,000 L of Sterilized Bio Medium.<Ref id="C8682" />
+The rest of the step is on [After UV](/en/progression/apres-uv/).
+
+## Optical and beyond
+1. **Optical boule**: an Americium boule, three lenses that aren't consumed and 16,000 L of UU-Matter, at 7,864,320 EU/t.<Ref id="C8683" />
+2. **UEV cutting**: 16 Photonically Prepared Wafers with 1,000 L of grade 7 water, or 24 with grade 8.<Ref id="C8684 C8685" />
+3. **Photonically Enhanced Wafer**: add a Glowstone nanite, 1,000 L of tin plasma and 4,000 L of Oganesson. Recover the molten tin.<Ref id="C8686" />
+4. **UEV Forge Hammer**: 8 Raw Exposed Optical Chips with grade 7, 12 with grade 8.<Ref id="C8687 C8688 C8689" />
+5. **Optical CPU Containment Housing**: an Optical Circuit Board and foils, in a UEV Forming Press.<Ref id="C8690" />
+6. **Space Assembler**: the chip and its housing give an Optically Perfected CPU.<Ref id="C8691" /> It also makes the Optically Compatible Memory.<Ref id="C8692" />
+7. **Optical Processor**: for 16, count 16 CPUs and 32 memories in the CAL.<Ref id="C8693" />
+
+Assembly, Supercomputer and Mainframe then go through the Assembly Line, with 192,000, 384,000 and 768,000 research.<Ref id="C8694 C8695 C8696" />
+The quest book warns: the CAL and the Assembly Line cost far more than the Nanochip Assembly Complex (NAC) for this family.<Ref id="Q8609" /> So make your first optical circuits this way, then move to the NAC. <Conseil />
+Pico (UMV) and Quantum (UXV) circuits require a NAC.<Ref id="Q8610 Q8611" /> A quest note announces they may disappear: don't build anything permanent on them.<Ref id="Q8612" />
+
+## Boards
+In the Chemical Reactor, these boards need the Cleanroom.<Ref id="C8697" /> The last three are etched with Iron III Chloride. On Elite and Extreme boards, Sodium Persulfate also works, at double the volume.<Ref id="C8697 C8698 C8699 C8700" />
+
+| Board | For one board | Duration | Source |
+|---|---|---|---|
+| Multilayer Fiber-Reinforced | 2 Fiber-Reinforced Circuit Boards, 16 palladium foils, 500 L of Sulfuric Acid | 30 s, HV | <Ref id="C8701" /> |
+| Elite | 1 Multilayer, 8 platinum foils, 2,000 L of Iron III Chloride | 2 min, MV | <Ref id="C8697 C8702" /> |
+| Extreme Wetware Lifesupport | 1 Wetware Lifesupport, 32 Niobium-Titanium foils, 5,000 L | 2 min 30, HV | <Ref id="C8699" /> |
+| Ultra Bio Mutated | 1 Bio Circuit Board, 24 Neutronium foils, 7,500 L | 3 min, EV | <Ref id="C8703" /> |
+
+The Wetware Lifesupport board comes out by 16 from the Circuit Assembler: 16 Multilayer, 1 Petri Dish, 1 LuV pump, 1 IV Sensor, 1 IV circuit and 4,000 L of Sterilized Growth Medium.<Ref id="C8704 C4910" /> The pump and the Sensor are consumed: keep them stocked.
+
+### PCB Factory: build it in UV
+It takes 4 ZPM Circuit Assemblers and 32 Neutronium frames.<Ref id="C4870 C8705" /> It starts from the plastic plate and skips every intermediate board:
+
+| Elite Circuit Board | Chemical Reactor | PCB Factory T1, Epoxid plate |
+|---|---|---|
+| Boards produced | 1 | 8<Ref id="C8706" /> |
+| Palladium foils | 16<Ref id="C8701" /> | 16, so 2 per board<Ref id="C8707" /> |
+| Platinum foils | 8<Ref id="C8702" /> | 16, so 2 per board<Ref id="C8707" /> |
+| Iron III Chloride | 2,000 L<Ref id="C8697" /> | 2,000 L, so 250 L per board<Ref id="C8708" /> |
+
+- **A better plastic yields more.** The order is Epoxid (4), fiber reinforced epoxy (5), Polybenzimidazole (6), Kevlar (7), Radox (8).<Ref id="C8709 C8710 C8711 C8712 C8713" /> With Polybenzimidazole, one plate gives 16 Elite boards, for 27 foils of each metal.<Ref id="C8706 C8707" /> *Math: 8 × √(2^(6 − 4)) = 16; 16 × √(6 − 3) = 27.7, truncated to 27.*
+- **Wetware and Bio boards want the Bio Chamber**, 16 blocks away at most.<Ref id="C8714 Q8613" />
+- **Without cooling, no overclock.**<Ref id="C8715 Q8614" />
+- **Tier 2 and 3**: silver nanites, then gold. Parallels rise with their number to the power of 0.75, up to 256.<Ref id="C8716 C8717 Q8615 Q8616" />
+- **The Optical Circuit Board is only made there**, from Kevlar up.<Ref id="C8718 C8712" />
+
+## Advanced and optical SMDs
+**Advanced SMDs** (ASMD) are mandatory from crystal onward.<Ref id="Q8617" /> They all come out by 64 from an EV Assembler, circuit 6, with 576 L of molten Polybenzimidazole and 4 Tungstensteel bolts.<Ref id="C8719 C8720" /> So nothing stops you from making them from IV, if you have that plastic.
+
+| ASMD | The rest of the recipe | Duration | Source |
+|---|---|---|---|
+| Resistor | 2 Graphene Dust, 16 fine platinum wires | 15 s | <Ref id="C8721 C8720" /> |
+| Diode | 1 Indium Gallium Phosphide Dust, 16 fine Niobium-Titanium wires | 15 s | <Ref id="C8722" /> |
+| Transistor | 2 Vanadium-Gallium foils, 16 fine HSS-G wires | 15 s | <Ref id="C8723" /> |
+| Capacitor | 4 Polybenzimidazole foils, 2 HSS-S foils | 15 s | <Ref id="C8724" /> |
+| Inductor | 1 Samarium ring, 32 fine HSS-E wires | 8 s | <Ref id="C8725" /> |
+On an older circuit, they cut the SMD count to a quarter and the duration in half.<Ref id="Q8617" /> It pays off on the Quantum Mainframe as soon as the line runs. <Conseil />
+
+**Optical SMDs** need a ZPM Assembler and Xenoxene.<Ref id="C8726" /> On the Wetware Processor, they take the batch of 16 from 2 min down to 15 s, but the recipe goes up to 153,600 EU/t.<Ref id="C8665 C8727" /> They become mandatory past UEV.<Ref id="Q8618" />
+
+## Wafers from LuV
+| Engraving | Naquadah | Europium | Americium | Source |
+|---|---|---|---|---|
+| CPU | 8 | 16 | 32 | <Ref id="C7335 C8728 C8729" /> |
+| NAND | 4 | 8 | 16 | <Ref id="C7348 C8730 C8731" /> |
+| NOR | 4 | 8 | 16 | <Ref id="C7350 C8732 C8733" /> |
+| RAM | 8 | 16 | 32 | <Ref id="C7332 C8734 C8735" /> |
+| SoC | 1 | 4 | 8 | <Ref id="C7346 C8736 C8737" /> |
+| ASoC | 1 | 2 | 4 | <Ref id="C8738 C8739 C8740" /> |
+| Engraving voltage | EV | IV | LuV | <Ref id="C8738 C8739 C8740" /> |
+| Water, 100 L per engraving | distilled | grade 3 or 4 | grade 5 or 6 | <Ref id="C7327 C4676 C8741" /> |
+| Wafers per boule | 64, or 128 with purified water | 96 | 128 | <Ref id="C7319 C8742 C4674 C4852" /> |
+
+The better water of each pair halves the engraving time.<Ref id="C8743 C8744" /> One ASoC wafer gives 6 chips.<Ref id="C8745" />
+The Europium boule needs 2 ingots and 6,484 K, the Americium one 4 ingots and 9,000 K.<Ref id="C4677 C4678 C4855 C4856" /> In UEV, a single Photonically Prepared Wafer gives 32 ASoC wafers.<Ref id="C8746" /> Keep Europium for NAND, NOR and RAM: they're the ones that eat wafers. <Conseil />
+
+## The Circuit Assembly Line
+### Prerequisites and build
+The CAL is made in an Assembly Line: a LuV Circuit Assembler, 4 LuV Robot Arms, 4 motors, 1 Field Generator, 1 Emitter and 1 Sensor, 8 Rhodium-Plated Palladium plates and 10 ingots of Indalloy 140.<Ref id="C8747" /> The recipe is at ZPM voltage, which a [LuV Assembly Line](/en/progression/luv/) reaches with enough amps.<Ref id="C8748 C4405 C4406" />
+
+1. Line up **2 to 7 slices** of 3 × 3. A six ingredient recipe needs 7.<Ref id="C8749 C8750" />
+2. On each slice, from top to bottom: three Grate Machine Casings, then glass, Assembly Line Casing, glass, then two Solid Steel Machine Casings around an Input Bus.<Ref id="C8751 C8752 C8753" /> The glass is EV tier at least.<Ref id="C8754" />
+3. Put the controller on top, at the end of the first slice, and the Output Bus at the bottom of the last one.<Ref id="C8755 C8756" />
+4. Add an Energy Hatch on top, a Maintenance Hatch and an Input Hatch on the bottom sides.<Ref id="C8757 C8758 C8759" />
+5. Put **only one item per Input Bus, in the order NEI shows**. The controller is the starting point. One swapped bus, and the recipe no longer exists.<Ref id="C8760 C8761 Q8619" />
+
+### Making an imprint
+1. Cut one copy of the circuit in the Cutting Machine with a Slicer Blade, in a Cleanroom, 15 s.<Ref id="C8762" /> The blade stays.
+2. Make a Raw Imprint Supporting Board: 1 Magneto Resonatic Dust and 4 Circuit Compound MK3 Dust, in an HV Forming Press.<Ref id="C8763" />
+3. Engrave it with an EV laser with a yellow lens and 576 L of Soldering Alloy.<Ref id="C8764" />
+4. In the crafting table, surround the cut circuit with 2 Imprint Supporting Boards and 2 Exquisite Prasiolites.<Ref id="C8765" />
+5. Put the imprint in the controller's slot, or hit the controller with it.<Ref id="C8766 C8767" />
+
+The imprint is consumed and permanent, but the controller keeps it when you break it.<Ref id="C8768 C8769 Q4422" /> So you can move a CAL.
+
+### What you gain
+A *wrap* is a pack of 16 items, made in the Assembler with 72 L of Polyethylene and circuit 16.<Ref id="C8770" /> The CAL outputs 16 circuits per recipe.<Ref id="C4490" />
+
+| For one Crystal Processor | Circuit Assembler | CAL | Source |
+|---|---|---|---|
+| Crystal CPU | 6 | 1 | <Ref id="C4488 C4491" /> |
+| NanoCPU | 12 | 2 | <Ref id="C8771 C8772" /> |
+| Elite boards | 6 | 1 | <Ref id="C8773 C8772" /> |
+| Indalloy 140 | 288 L | 4.5 L | <Ref id="C8774 C8775" /> |
+| Duration | 20 s | 3.75 s | <Ref id="C8774 C8775" /> |
+
+*Math: 1 wrap ÷ 16 circuits = 1 part per circuit; 72 L ÷ 16 = 4.5 L; 60 s ÷ 16 = 3.75 s.*
+
+| Total cost of a Mainframe | In the Circuit Assembler | In the CAL |
+|---|---|---|
+| Crystal: Crystal CPU | 48 | 8 |
+| Crystal: Elite boards | 84 | 14 |
+| Wetware: NeuroCPU | 48 | 8 |
+| Wetware: Extreme boards, NeuroCPU included | 96 | 16 |
+
+*Math: a Mainframe contains 2 Supercomputers, 4 Assemblies and 8 Processors.*<Ref id="C8776 C8777 C8778 C8669 C8779 C8780" /> *Crystal boards in the CAL: 8 + 4 + 2 = 14.*<Ref id="C8772 C8778 C8777" /> *Wetware boards in the CAL: 8 for the NeuroCPUs, 4 for the Assemblies, 2 × 2 for the Supercomputers.*<Ref id="C8663 C8780 C8779" /> *In the Circuit Assembler, each entry is multiplied by six.*<Ref id="C4488 C4905 C4907 C4909" />
+
+The CAL also has a Circuit Assembler mode, set with a screwdriver. It wants 5 slices and limits the recipe to one tier below the Energy Hatch.<Ref id="C8781 C8782 C8783" /> It avoids the Cleanroom.<Ref id="Q7217" /> So for the first Crystal Processor, at 9,600 EU/t, plan a ZPM Energy Hatch.<Ref id="C4489" />
+*Math: LuV 32,768 ÷ 4 = 8,192 EU/t, too little; ZPM 131,072 ÷ 4 = 32,768 EU/t.*<Ref id="C2200" />
+
+## What order to automate in
+This order is an opinion, drawn from the tiers above. <Conseil />
+
+1. **IV: all of Quantum and ASMD.** Start stocking NanoCPU and RAM.
+2. **Entering LuV: a Europium line, then Raw Crystal Chip growth.** Start it before you have the CAL, it's slow.
+3. **LuV: one copy of each crystal circuit, the four imprints, four CALs.** The quest book does count four machines per family.<Ref id="Q8620" />
+4. **LuV: Nano Processor with ASoC.** It takes the load off the old HV chain.<Ref id="Q8601" />
+5. **ZPM: Europium wafers, Quantum Processor with ASoC.**<Ref id="Q8602" />
+6. **ZPM and UV: Wetware**, with three CALs and an Assembly Line for the Mainframe.
+7. **UV: PCB Factory and Bio Chamber**, then LuAG gems.
+8. **UHV: Living Crystal Chips, Optical SMDs, Bioware.**
+9. **UEV: NAC.** See [After UV](/en/progression/apres-uv/).
+
+## The AE2 workshop
+In CAL mode, the machine **refuses the Crafting Input Bus (ME)**.<Ref id="C8784 C849" /> It does read the Stocking Input Bus (ME), as long as each bus targets a single item.<Ref id="C8785 C8786" /> The solution: a small subnet per CAL.
+
+<Schema id="atelier-cal" legende="A 7 slice CAL, raised one block. In green, its subnet: 6 Stocking Input Buses, a Drive and a ME Interface, so 8 channels. In cyan, the main network brings the patterns and the Indalloy, then takes back the circuits." />
+
+1. **Build the CAL one block above the ground.** Face the bottom buses toward the floor: only the front face of a ME hatch connects.<Ref id="C823 C825" />
+2. **Run the green cable** under the first six buses. Add a ME Drive with a small cell, and a blank ME Interface.
+3. **Set each Stocking Input Bus to a single item**, in NEI order, starting from the controller.
+4. **On the main side, place a ME Interface plate facing the green Interface**, with the pattern for 16 circuits. The plate doesn't join the two networks.<Ref id="G904" />
+5. **Pull the circuits out** with a ME Import Bus under the Output Bus. Its cyan cable touches the green one without connecting: the colors differ.<Ref id="C36" />
+6. **Leave the solder out of the pattern**: a main network ME Fluid Export Bus keeps the Input Hatch full.<Ref id="C719" /> That way the pattern only holds items, and an ordinary Interface is enough.
+7. **Power the subnet** through a Quartz Fiber.<Ref id="Q24" />
+8. **Check**: order 16 circuits. The six buses should show their item, then the Drive should empty.
+
+Without a controller, a subnet stops at 8 channels.<Ref id="C07 C08" /> So the build is full: don't add anything to it. No need for blocking mode, since this CAL only knows one recipe. <Conseil />
+**Wraps** are made on a common LV Assembler, with the Polyethylene in the pattern: use a ME Dual Interface.<Ref id="C8770 Q609" /> **Thresholds** are set on the main network's ME Level Maintainer, 5 requests per block.<Ref id="C35" /> See [Minimum stocks](/en/ae2/stocks-minimum/) and [Subnets](/en/ae2/sous-reseaux/).
+
+## Stocks to plan
+For a batch of **16 Crystal Mainframes**, the chain runs 1 Mainframe batch, 2 Supercomputer, 4 Assembly and 8 Processor batches.
+
+| Resource | Wraps | Pieces | Wrap math |
+|---|---|---|---|
+| Crystal CPU | 8 | 128 | 8 × 1 |
+| NanoCPU | 16 | 256 | 8 × 2 |
+| Elite boards | 14 | 224 | 8 + 4 + 2 |
+| ASMD Capacitor | 96 | 1,536 | 8 × 6 + 4 × 8 + 16 |
+| ASMD Transistor | 48 | 768 | 8 × 6 |
+| ASMD Inductor | 32 | 512 | 4 × 6 + 8 |
+| RAM | 136 | 2,176 | 4 × 24 + 2 × 4 + 32 |
+| NOR | 64 | 1,024 | 2 × 32 |
+| NAND | 128 | 2,048 | 2 × 64 |
+
+Recipes: Processor,<Ref id="C4491 C8772" /> Assembly,<Ref id="C8778" /> Supercomputer,<Ref id="C8777" /> Mainframe.<Ref id="C8776" />
+
+- **The four CALs finish together**: 8 min each, without overclock.<Ref id="C8775 C8787 C8788 C8789" /> *Math: 8 × 1 = 4 × 2 = 2 × 4 = 1 × 8 min.*
+- **The Autoclave can't keep up.** *Math: 128 chips = 16 growth cycles, so 16 Europium ingots and 144 × 10 min = 24 h of HV Autoclave.* That's the one to multiply or replace.
+- **Wafers keep up.** *Math with Europium: RAM 2,176 ÷ 32 ÷ 16 = 4.25; NOR 1,024 ÷ 16 ÷ 8 = 8; NAND 2,048 ÷ 32 ÷ 8 = 8; NanoCPU 256 ÷ 8 ÷ 16 = 2. Total: 23 wafers, out of the 96 from one boule.*<Ref id="C7356 C7360 C3807 C7358" />
+Always keep one batch ahead of each intermediate circuit, and two batches of RAM. <Conseil />
+
+## Recommended
+
+<Recommande>
+- **An imprint from the very first copy.** Every circuit made in the Circuit Assembler after that costs six times too much.<Ref id="Q4421" />
+- **Keeping 9 Raw Crystal Chip Parts in a separate chest.** If the culture runs dry, you're back to a 10% success rate.<Ref id="C8630" /> <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **One Stocking Input Bus set to two items.** The CAL no longer recognizes the recipe.<Ref id="C8786" />
+- **Plugging a CAL's Stocking Input Buses into the main network.** It would consume your components as soon as they're in stock, without an order. <Conseil />
+</AEviter>
+
+## Pitfalls and failures
+| Symptom | Cause | Fix |
+|---|---|---|
+| The CAL says no recipe matches | Buses in the wrong order, or fewer buses than ingredients | Compare the order with NEI, from the controller<Ref id="C8760 C8761" /> |
+| The CAL won't start | It hasn't received an imprint | Put it in the controller's slot<Ref id="C8766" /> |
+| The structure breaks after adding a Crafting Input Bus (ME) | Refused in CAL mode | Stocking Input Bus (ME)<Ref id="C8784 C849" /> |
+| Circuit Assembler mode won't start | Fewer than 5 slices, or recipe at the Energy Hatch's tier | Extend it, or upgrade the Energy Hatch<Ref id="C8782 C8783" /> |
+
+## Sources
+
+<Sources />

@@ -1,0 +1,286 @@
+---
+title: Circuits and cleanroom
+description: Circuit families, Cleanroom, wafers, boards and SMD components in 2.9.3, then a circuit workshop in an AE2 subnet with its minimum stock.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it does**: makes EV and IV circuits without you touching them, from the silicon boule to the finished circuit.
+- **Recommended tier**: the Cleanroom in HV, the automated workshop in EV, when AE2 arrives.<Ref id="Q17" />
+- **Requirements**: a Kanthal EBF, Polyethylene, an AE2 network with a Crafting CPU. See [Autocrafting with GregTech](/en/ae2/autocraft-gregtech/) and [Integrating a line into the network](/en/lignes/integrer-au-reseau/).
+- **Remember**: one machine per lens, the Cleanroom at 100% at all times, and the Nano family as soon as you have an EV Circuit Assembler.
+
+On this page, a "chip" is a small component cut from a wafer. RAM means the Random Access Memory Chip, and CPU the Central Processing Unit, not to be confused with AE2's Crafting CPU.
+
+## Families and tiers
+
+Each family starts from a processor. You then assemble two circuits of one level to get the next level.
+
+| Family | LV | MV | HV | EV | IV | LuV |
+|---|---|---|---|---|---|---|
+| Integrated | Microprocessor | Integrated Processor | Processor Assembly | Workstation | Mainframe | |
+| Nano | | | Nano Processor | Nano Assembly | Nano Supercomputer | Nano Mainframe |
+| Quantum | | | | Quantum Processor | Quantum Assembly | Quantum Supercomputer |
+
+Tier sources: Integrated,<Ref id="C7200 C7201 C7202 C7203 C7204 C7213 C7214 C7215" /> Nano,<Ref id="C7205 C7206 C7207 C7208" /> Quantum.<Ref id="C7209 C7210 C7211" /> The Quantum Mainframe gives ZPM.<Ref id="C7212" />
+
+Two exceptions to know:
+
+- The Microprocessor comes out in pairs.<Ref id="C7220" /> It does not lead to MV circuits: the Integrated Processor starts directly from a CPU.<Ref id="C7222 Q7210" />
+- The Quantum Processor is the first EV circuit made in a single craft.<Ref id="Q7209" />
+
+### EV and IV recipes
+
+All of them require the Cleanroom in a Circuit Assembler.
+
+| Circuit | Made from | Chips | Time | EU/t | Machine | Source |
+|---|---|---|---|---|---|---|
+| Integrated Processor | | 1 CPU | 10 s | 60 | MV | <Ref id="C7222 C7223 C7224" /> |
+| Processor Assembly | 2 Integrated Processors | 4 RAM | 20 s | 120 | MV | <Ref id="C7225 C7226 C7227" /> |
+| Workstation | 2 Processor Assemblies | 8 RAM | 20 s | 120 | MV | <Ref id="C7228 C7229 C7230 Q7207" /> |
+| Mainframe | 2 Workstations | 16 RAM | 80 s | 480 | HV | <Ref id="C7231 C7232 C7233" /> |
+| Nano Processor | | 1 Nanocomponent CPU | 10 s | 600 | EV | <Ref id="C7234 C7235 C7236" /> |
+| Nano Assembly | 2 Nano Processors | 8 RAM | 20 s | 600 | EV | <Ref id="C7237 C7238 C7239 C7240" /> |
+| Nano Supercomputer | 2 Nano Assemblies | 16 RAM, 4 NOR | 20 s | 600 | EV | <Ref id="C7241 C7242 C7243 C7244 C7245" /> |
+| Quantum Processor | | 1 QBit, 1 Nanocomponent CPU | 10 s | 2,400 | IV | <Ref id="C7246 C7247 C7248 C7249" /> |
+| Quantum Assembly | 2 Quantum Processors | 4 RAM | 20 s | 2,400 | IV | <Ref id="C7250 C7251 C7252" /> |
+
+A 600 EU/t recipe is over HV (512) and a 2,400 recipe is over EV (2,048).<Ref id="C2200" /> So you need the tier above. The EU/t of the "MV" and "HV" recipes come from the 30/32 rule.<Ref id="C2054" />
+
+### Full cost of one circuit
+
+| Circuit | Processor chips | RAM | Boards | Machine time |
+|---|---|---|---|---|
+| Workstation (EV) | 4 CPU | 16 | 7 | 100 s |
+| Nano Assembly (EV) | 2 Nanocomponent CPU | 8 | 3 | 40 s |
+| Mainframe (IV) | 8 CPU | 48 | 14 | 280 s |
+| Nano Supercomputer (IV) | 4 Nanocomponent CPU | 32 | 7 | 100 s |
+
+*Math, Workstation: RAM = 8 + 2 × 4; boards = 1 + 2 + 4; time = 20 + 2 × 20 + 4 × 10.*
+*Math, Nano Assembly: boards = 1 + 2; time = 20 + 2 × 10.*
+*Math, Mainframe: 2 Workstations + 16 RAM + 80 s. The Mainframe itself has no board.*
+*Math, Nano Supercomputer: 2 Nano Assemblies + 16 RAM + 1 board + 20 s.*
+
+## What to automate first
+
+1. **Better Circuit Board, CPU and RAM.** Everything else depends on them.
+2. **Workstation, then Mainframe.** The recipes stop at HV. The EV Circuit Assembler needs IV circuits: the Mainframe unlocks it.<Ref id="C7230 C7233 Q7208" />
+3. **SMD components.** They become mandatory in EV.<Ref id="Q7214" />
+4. **NanoCPU Wafer, Nano Processor, Nano Assembly.** They replace the Workstation for EV circuits.
+5. **Nano Supercomputer.** It replaces the Mainframe. It adds NOR Memory Chips and SMD Diodes.<Ref id="C7242 C7259" />
+6. **In IV: SoC, then Quantum Processor.** The SoC cuts the cost of LV with an EV assembler, and of MV with an IV assembler.<Ref id="C7253 C7254 C7255" />
+7. **Nano Mainframe** for your first LuV circuits. After that, the Circuit Assembly Line takes over.<Ref id="Q7211" />
+
+Keep the Integrated chain running after step 4. It still supplies MV and HV circuits. <Conseil />
+
+## The Cleanroom
+
+### Building it
+
+1. Aim for a **5 × 5 × 5** room to start with.<Ref id="Q7202" /> The limits go from 3 × 4 × 3 to 15 × 15 × 15, as a rectangle if you like.<Ref id="C7270" />
+2. Make the ceiling out of **Filter Machine Casing**, except its edges, out of **Plascrete**. The rest is Plascrete.<Ref id="Q7200" />
+3. Place the controller **in the center of the ceiling**.<Ref id="Q7201" />
+4. Add **exactly one Energy Hatch and one Maintenance Hatch**.<Ref id="C7281 C7282" />
+5. Place a **Reinforced Door** in the middle of a wall, never on an edge.<Ref id="Q7204 C7278" />
+6. Keep glass and other blocks under **30%** of the Plascrete, with at least 20 Plascrete blocks.<Ref id="C7285 C7286" /> The glass must be EV tier or higher.<Ref id="C7287" />
+
+### Getting power, items and channels in
+
+- **Power**: a Machine Hull or a Cable Diode in the wall.<Ref id="C7283" /> Change them at the same time as the voltage, as the quest asks.<Ref id="Q7203" />
+- **Items and fluids**: through AE2. An Input Bus in the wall is rejected.<Ref id="C7284" />
+- **Channels**: a pair of Wireless Connectors, one outside, one inside. It carries 32 channels, uses none and leaves the wall intact.<Ref id="Q7206 Q7219 C18" />
+
+### Power and climbing to 100%
+
+The Cleanroom draws 40 EU/t at startup and 4 EU/t once clean.<Ref id="C7271 C7272" /> A single LV Energy Hatch is enough, since it accepts 2 A.<Ref id="C7273" />
+
+It gains 1% per cycle. A cycle lasts 45 ticks × (height − 1).<Ref id="C7276 C7277" />
+*Math, height 5: 45 × 4 = 180 ticks, so 9 s; 100 cycles = 900 s, so 15 minutes.*
+An HV or higher hatch shortens this time.<Ref id="C7275 Q7218" />
+
+### Upkeep
+
+- **Below 100%, single block machines lose products.** Each output is rolled: at 90%, about one in ten vanishes.<Ref id="C7291" />
+- **Each maintenance problem takes away 10%.**<Ref id="C7274" /> Put on a Needs Maintenance Cover wired to an alarm.
+- **An open door takes away 2% at every check**, every 5 seconds.<Ref id="C7279 C7280" />
+- **The slightest pollution inside resets the efficiency to zero.**<Ref id="C7288 C7289 C7292" />
+
+### What goes in, what stays out
+
+| Inside | Outside |
+|---|---|
+| Circuit Assembler | EBF for silicon boules |
+| Laser Engraver, for CPU and for the engravings in the table below, except ULPIC<Ref id="C7353 C7342 C7343" /> | Assembling SMD components<Ref id="C7389" /> |
+| Cutting Machine for doped wafers and CPU, Nanocomponent CPU, QBit, NOR, SoC, PIC chips<Ref id="C7322 C7323 C7357 C7358 C7359 C7360 C7361 C7363" /> | Cutting Machine for the basic boule<Ref id="C7321" /> and for RAM and Logic IC chips<Ref id="C7356 C7362" /> |
+| Single block Chemical Reactor: NanoCPU Wafer, QBit Wafer, More Advanced Circuit Board<Ref id="C7366 C7369 C7380" /> | Chemical Reactor for Better and Advanced Circuit Boards<Ref id="C7375 C7377" /> |
+| | All multiblocks<Ref id="Q7217" /> |
+
+A single block machine refuses a Cleanroom recipe if the room is missing or at 0%.<Ref id="C7290" /> A Large Chemical Reactor, however, does these recipes outside.<Ref id="Q7217" />
+
+## Wafers
+
+### 1. The boule, in the EBF
+
+| Boule | Inputs | Circuit | Time | Tier | Heat | Wafers | Source |
+|---|---|---|---|---|---|---|---|
+| Monocrystalline | 32 Silicon Dust, 1 small Gallium Arsenide crystal | 2 | 7 min 30 | MV | 1,784 K | 16 | <Ref id="C7300 C7301 C7314 C7302 C7316 C7303 C7317" /> |
+| Phosphorus doped | 64 Silicon Dust, 2 small crystals, 8 Phosphorus Dust | 3 | 10 min | HV | 2,484 K | 32 | <Ref id="C7304 C7293 C7305 C7315 C7306 C7307 C7308 C7318" /> |
+| Naquadah doped | 16 silicon blocks, 1 full crystal, 1 Naquadah Ingot | 3 | 12 min 30 | EV | 4,484 K | 64 | <Ref id="C7309 C7294 C7310 C7295 C7311 C7312 C7313 C7319" /> |
+
+Both doped boules also need a **gas**: 8,000 L of Nitrogen. Argon cuts the time to 80% and the amount to 85%.<Ref id="C7265 C7266 C7267 C7268" />
+
+The silicon here is the Solar Grade quality. Kanthal is enough for the phosphorus boule.<Ref id="C2045" /> The naquadah one needs TPV coils: Nichrome tops out at 3,601 K.<Ref id="C7328 C7329" />
+
+### 2. Cutting, in the Cutting Machine
+
+Use **Lubricant**: with water or distilled water, cutting takes twice as long.<Ref id="C7324 C7325 C7326" /> The basic boule is cut in LV, outside the Cleanroom.<Ref id="C7320 C7321" />
+
+### 3. Engraving, in the Laser Engraver
+
+The lens is not consumed.<Ref id="C7330 C7333" /> Only its color matters, except for the two Ender lenses.
+
+| Lens | Product | On phosphorus wafer (HV) | On naquadah wafer (EV) | Source |
+|---|---|---|---|---|
+| Cyan | RAM | 4 | 8 | <Ref id="C7331 C7332 C7351 C7352" /> |
+| White | CPU | 4 | 8 | <Ref id="C7334 C7335" /> |
+| Red | Logic IC | 4 | 8 | <Ref id="C7336 C7337 C7338" /> |
+| Ender Eye | NOR | 1 | 4 | <Ref id="C7349 C7350" /> |
+| Ender Pearl | NAND | 1 | 4 | <Ref id="C7347 C7348" /> |
+| Blue | PIC | 1 | 4 | <Ref id="C7339 C7340 C7341" /> |
+| Green | ULPIC | 8 (MV recipe) | different product | <Ref id="C7342 C7343 C7296" /> |
+| Yellow | LPIC, then SoC | 4 LPIC | 1 SoC | <Ref id="C7344 C7345 C7346" /> |
+
+Naquadah wafers also need 100 L of Distilled Water per engraving.<Ref id="C7327" />
+
+### 4. Chips, in the Cutting Machine
+
+One wafer gives 32 RAM,<Ref id="C7356" /> 16 NOR,<Ref id="C7360" /> 8 CPU,<Ref id="C7357" /> 8 Nanocomponent CPU,<Ref id="C7358" /> 6 SoC<Ref id="C7361" /> or 4 QBit.<Ref id="C7359" />
+
+| One boule gives | CPU | RAM |
+|---|---|---|
+| Monocrystalline | 128 | 512 |
+| Phosphorus doped | 1,024 | 4,096 |
+| Naquadah doped | 4,096 | 16,384 |
+
+*Math: wafers per boule × engravings per wafer × chips. Basic boule: 16 × 1 × 8 and 16 × 1 × 32. Phosphorus: 32 × 4 × 8 and 32 × 4 × 32. Naquadah: 64 × 8 × 8 and 64 × 8 × 32.*<Ref id="C7354 C7355" />
+
+### Transformed wafers
+
+- **NanoCPU Wafer**: 1 CPU wafer, 16 Raw Carbon Fibre and 576 L of Molten Glowstone, 60 s, in EV.<Ref id="C7364 C7365 C7366 Q7216" />
+- **QBit Wafer**: 1 NanoCPU Wafer, 1 Indium Gallium Phosphide Dust and 50 L of Radon, 60 s, in EV.<Ref id="C7297 C7367 C7368 C7369" />
+
+## Boards, components and solder
+
+| Board | Family | Recipe | Source |
+|---|---|---|---|
+| Better Circuit Board | Integrated | Plastic Circuit Board, 6 Copper Foil, 250 L of Iron III Chloride, 40 s | <Ref id="C7216 C7374 C7375" /> |
+| Advanced Circuit Board | Nano | Epoxy Circuit Board (8 Gold Foil), 8 Electrum Foil, 500 L of Iron III Chloride, 60 s | <Ref id="C7217 C7378 C7376 C7377" /> |
+| More Advanced Circuit Board | Quantum | Fiber-Reinforced Circuit Board, 12 Energetic Alloy Foil, 1,000 L of Iron III Chloride, Cleanroom | <Ref id="C7218 C7379 C7380" /> |
+
+One Polyethylene plate gives 1 Plastic Circuit Board. One Polytetrafluoroethylene plate gives 4, one Polybenzimidazole plate 8.<Ref id="C7371 C7372 C7373" />
+
+SMD components are made in the Assembler, **all with circuit 3**, in HV.
+
+| Component | Per recipe | With a better metal | Source |
+|---|---|---|---|
+| SMD Resistor | 16 | 32 with Tantalum | <Ref id="C7381 C7382" /> |
+| SMD Transistor | 16 | 32 with Tantalum | <Ref id="C7384 C7385" /> |
+| SMD Capacitor (PVC) | 24 | 48 with Tantalum | <Ref id="C7386 C7390" /> |
+| SMD Inductor | 24 | 32 with Platinum | <Ref id="C7387 C7388" /> |
+| SMD Diode | 64 | | <Ref id="C7383" /> |
+
+**Solder.** Use Soldering Alloy. Tin takes 2 times as much, lead 4 times as much.<Ref id="C7260 C7261 C7262 C7263 C7264" />
+
+## Useful multiblocks
+
+| Multiblock | Available | Benefit | Source |
+|---|---|---|---|
+| Large Chemical Reactor | HV | Boards and NanoCPU Wafers without a Cleanroom | <Ref id="C7298 C7299 Q7217" /> |
+| Hyper-Intensity Laser Engraver | IV, with a LuV circuit | Speed × 3.5, parallel recipes, no Cleanroom | <Ref id="C7391 C7392 C7393 C7394 Q7213 Q7217" /> |
+| Industrial Cutting Factory | IV | Replaces a row of IV Cutting Machines | <Ref id="C7395" /> |
+| Circuit Assembly Line | LuV | One machine per circuit, the imprint cannot be removed | <Ref id="Q7211 Q7212" /> |
+
+In EV and IV, no multiblock replaces the Circuit Assembler. Multiply single block machines around the same Interface.<Ref id="Q25" />
+
+## The workshop in a subnet
+
+The workshop is a network of its own. It has its patterns, its Crafting CPU and its Level Maintainers. A Storage Bus placed on an ME Interface of the main network shows it **all** of the main storage.<Ref id="C900 Q900" /> It takes the ingredients there and drops the circuits there. Your channels and your pattern list stay clean.
+
+<Schema id="atelier-circuits" />
+
+1. Place a **blank ME Interface** on the main network.<Ref id="C901" />
+2. Place an **ME Storage Bus** of the workshop against it. Do not put one the other way round. <Conseil />
+3. Power the workshop with a **Quartz Fiber**.<Ref id="Q24 Q907" />
+4. Add a **Crafting CPU** and an **ME Level Maintainer**. Each takes a channel.<Ref id="C30 C49" />
+5. Place **one ME Interface per lens**, each against its Laser Engraver. If the Interface touches two different engravers, the wafer can go to the wrong lens: a block Interface delivers through all six faces.<Ref id="C625" />
+6. Put the lens in the machine by hand. Do not put it in the pattern.
+7. Turn on the engraver's **Item Auto-Output** towards the Interface: the engraved wafer goes back in on its own, with no extra channel.<Ref id="C615 C616 C617 G603" /> Point the front face elsewhere, since nothing enters through it.<Ref id="C618" />
+8. Do the same with **one Interface per Circuit Assembler**, and a single circuit per machine as long as you have the room. The machine has 6 input slots, all used by some recipes.<Ref id="C7257" /> Turn on Blocking Mode if you put several.<Ref id="C600" />
+9. For the SMD Assemblers, pick circuit 3 in the ghost slot.<Ref id="Q7215 C620" />
+
+**Channels in the schematic**: 1 Storage Bus, 1 Crafting CPU, 1 Level Maintainer, 3 Interfaces. *Math: 1 + 1 + 1 + 3 = 6.* Without a controller, the limit is 8.<Ref id="C07" /> A full workshop goes over it: give it its own controller.
+
+**Fluids.** Solder, distilled water and Lubricant go through an **ME Dual Interface**.<Ref id="Q609 Q709" /> It replaces the ME Interface in front of these machines. The ME Storage Bus from step 2 only shows items: add an **ME Fluid Storage Bus** of the workshop against a blank ME Dual Interface of the main network.<Ref id="C2124" /> Without it, the workshop does not see your solder and refuses the craft. Count one more channel.
+
+**Ordering from the main network.** It sees the circuits in stock, not the workshop's patterns. To order them on demand, add an [ME Pattern Repeater](/en/ae2/sous-reseaux/).<Ref id="Q908 C911" />
+
+## Level Maintainer quantities
+
+The Level Maintainer restarts a craft below a threshold, in batches.<Ref id="Q23" /> It has 5 lines per block.<Ref id="C35" /> Match each batch to a wafer or to a whole recipe.
+
+| Item | Threshold | Batch | Why this batch |
+|---|---|---|---|
+| RAM | 1,024 | 128 | 1 phosphorus wafer: 4 × 32 |
+| CPU | 128 | 32 | 1 phosphorus wafer: 4 × 8 |
+| Nanocomponent CPU | 64 | 8 | 1 NanoCPU Wafer |
+| NOR | 64 | 16 | 1 phosphorus wafer |
+| SMD Resistor, Transistor | 512 | 64 | 4 recipes of 16 |
+| SMD Capacitor, Inductor | 480 | 48 | 2 recipes of 24 |
+| SMD Diode | 256 | 64 | 1 recipe |
+| Better and Advanced Circuit Board | 64 | 16 | 16 recipes |
+| Workstation or Nano Assembly | 32 | 4 | 4 Nano Assemblies: 32 RAM, 8 Nanocomponent CPU |
+| Nano Supercomputer | 16 | 2 | 2 circuits: 64 RAM, 8 Nanocomponent CPU |
+
+The thresholds are a starting point. Double them when a big craft empties them. <Conseil />
+*Math, Nano Assembly line: 4 × 8 RAM and 4 × 2 chips. Nano Supercomputer line: 2 × 32 RAM and 2 × 4 chips.*
+
+That makes 13 lines, so 3 Level Maintainers and 3 channels. *Math: 13 ÷ 5, rounded up.* Start the boules by hand or on a low threshold: a 10 minute craft ties up a whole Crafting CPU.<Ref id="G501 C7306" />
+
+## Recommended
+
+<Recommande>
+- **A bigger room than planned.** Count one machine per lens, per cut and per circuit. <Conseil />
+- **The phosphorus wafer as soon as HV.** The same engraving gives 4 times more CPU and RAM than the basic wafer.<Ref id="C7331 C7334 C7354 C7355" />
+- **A second Crafting CPU for the workshop.** A CPU only handles one order at a time.<Ref id="G501" />
+- **An HV Energy Hatch on the Cleanroom.** It climbs back faster after a maintenance problem.<Ref id="C7275 Q7218" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Starting the workshop before 100%.** You lose whole circuits, ingredients included.<Ref id="C7291" />
+- **Swapping lenses by hand.** AE2 does not know and sends the wafer to the wrong engraver. <Conseil />
+- **Putting a multiblock or a generator in the room.** If it pollutes, everything stops.<Ref id="C7288" />
+- **Making the Nano Processor with ASoC chips.** The recipe costs 6 boards for 1 circuit: it is meant for the Circuit Assembly Line.<Ref id="C7256 Q7211" />
+- **Setting a stock in the link Interface.** The workshop would only see its slots.<Ref id="C901" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The Cleanroom does not form.** Count the glass and the Hulls: the limit is 30%.<Ref id="C7285" />
+- **The Circuit Assembler refuses the recipe.** The room is at 0%, or the recipe is above its tier.<Ref id="C7290" />
+- **Circuits vanish.** Read the Cleanroom percentage: one maintenance problem is enough to make it drop.<Ref id="C7274 C7291" />
+- **The whole workshop shuts off after an addition.** You went past 8 channels without a controller.<Ref id="C08" />
+- **The Level Maintainer starts nothing.** It needs a free CPU and a pattern in the same network.<Ref id="C1003" />
+- **A machine explodes after an upgrade to EV.** A Hull or a Diode lets through a voltage the machine cannot take.<Ref id="Q7203" />
+
+## Sources
+
+<Sources />
