@@ -6,69 +6,6 @@
     "fait": "La recette du Crafting Input Buffer (ME) demande un Quadruple Input Hatch UEV",
     "ligne": 387
   },
-  "C5001": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
-    "extrait": ".itemOutputs(ItemList.Hatch_CraftingInput_Bus_ME.get(1)).metadata(IGRecipeMaps.MODULE_TIER, 1)",
-    "fait": "Le Crafting Input Buffer (ME) se fabrique au Space Assembler, module MK-I",
-    "ligne": 399
-  },
-  "C5002": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
-    "extrait": ".fluidInputs(new FluidStack(solderUEV, 2304), Materials.Grade7PurifiedWater.getFluid(4000))",
-    "fait": "Le Buffer demande 2 304 L de Mutated Living Solder et 4 000 L d'eau purifiée de grade 7",
-    "ligne": 398
-  },
-  "C5003": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
-    "extrait": ".circuit(4).itemOutputs(ItemList.Hatch_Input_Multi_2x2_UEV.get(1L))",
-    "fait": "Le Quadruple Input Hatch UEV se fait à l'assembleur, avec une coque UEV et un tuyau quadruple en Infinity",
-    "ligne": 1670
-  },
-  "C5004": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
-    "extrait": ".itemOutputs(ItemList.Hatch_CraftingInput_Bus_Slave.get(1)).metadata(IGRecipeMaps.MODULE_TIER, 2)",
-    "fait": "Le Crafting Input Proxy se fabrique au Space Assembler, module MK-II",
-    "ligne": 418
-  },
-  "C5005": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
-    "extrait": "ItemList.Sensor_UEV.get(1),",
-    "fait": "Le Crafting Input Proxy demande un Buffer, un Sensor UEV et un Energised Tesseract",
-    "ligne": 413
-  },
-  "C5006": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gtnhintergalactic/tile/multi/elevator/ElevatorUtil.java",
-    "extrait": "AVAILABLE_MODULE_SLOTS = { 6, 12, 15, 18, 24 }",
-    "fait": "Le Space Elevator accepte 6, 12, 15, 18 ou 24 modules selon le moteur, de MK-I à MK-V",
-    "ligne": 43
-  },
-  "C5007": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gtnhintergalactic/tile/multi/elevator/ElevatorUtil.java",
-    "extrait": "if (motorTier >= 3) {",
-    "fait": "À partir du moteur MK-III, le Space Elevator atteint les planètes de tier 9",
-    "ligne": 97
-  },
-  "C5008": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gtnhintergalactic/recipe/MachineRecipes.java",
-    "extrait": "ItemList.Robot_Arm_UHV.get(8), ItemList.Conveyor_Module_UHV.get(16), highComputationStationT3_32,",
-    "fait": "Le module Assembler MK-I demande 8 Robot Arms et 16 Conveyor Modules UHV",
-    "ligne": 365
-  },
-  "C5009": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gtnhintergalactic/recipe/MachineRecipes.java",
-    "extrait": "(int) TierEU.RECIPE_UEV);",
-    "fait": "Le module Assembler MK-I se fabrique sous tension UEV",
-    "ligne": 373
-  },
   "C5010": {
     "depot": "gt5u",
     "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
@@ -132,83 +69,6 @@
     "fait": "L'Energy Hatch UMV demande 2 circuits UMV et 2 puces ZPIC",
     "ligne": 267
   },
-  "C5019": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "ItemList.Field_Generator_UHV.get(2), ItemList.Circuit_Wafer_FPIC.get(64),",
-    "fait": "Le contrôleur de fusion MK-IV demande 2 Field Generators UHV et 64 wafers FPIC",
-    "ligne": 838
-  },
-  "C5020": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UEV), 1L },",
-    "fait": "Le contrôleur de fusion MK-IV demande 4 circuits UEV",
-    "ligne": 833
-  },
-  "C5021": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UIV), 1L },",
-    "fait": "Le contrôleur de fusion MK-V demande 4 circuits UIV",
-    "ligne": 896
-  },
-  "C5022": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "GTOreDictUnificator.get(\"plateDenseMetastableOganesson\", 4), ItemList.Field_Generator_UEV.get(2),",
-    "fait": "Le contrôleur de fusion MK-V demande 4 plaques denses de Metastable Oganesson",
-    "ligne": 900
-  },
-  "C5023": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
-    "extrait": "// INFINITY 11701",
-    "fait": "Les bobines Infinity chauffent à 11 701 K",
-    "ligne": 22
-  },
-  "C5024": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
-    "extrait": "// HYPOGEN 12601",
-    "fait": "Les bobines Hypogen chauffent à 12 601 K",
-    "ligne": 23
-  },
-  "C5025": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
-    "extrait": "// ETERNAL 13501",
-    "fait": "Les bobines Eternal chauffent à 13 501 K",
-    "ligne": 24
-  },
-  "C5026": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
-    "extrait": "// AWAKENEDDRACONIUM 10801",
-    "fait": "Les bobines Awakened Draconium chauffent à 10 801 K",
-    "ligne": 21
-  },
-  "C5027": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UIV), 20L }, ItemList.Field_Generator_UEV.get(4),",
-    "fait": "Le contrôleur de la DTPF demande 20 circuits UIV et 4 Field Generators UEV",
-    "ligne": 634
-  },
-  "C5028": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "getModItem(EternalSingularity.ID, \"eternal_singularity\", 4L),",
-    "fait": "Le contrôleur de la DTPF demande 4 Eternal Singularities",
-    "ligne": 635
-  },
-  "C5029": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "ItemList.Hatch_Energy_UEV.get(4L),",
-    "fait": "Le contrôleur de la DTPF demande 4 Energy Hatches UEV",
-    "ligne": 630
-  },
   "C5030": {
     "depot": "gt5u",
     "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java",
@@ -223,89 +83,12 @@
     "fait": "À l'arrêt, la DTPF perd 100 ticks de marche accumulée par tick",
     "ligne": 103
   },
-  "C5032": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java",
-    "extrait": "beginStructureBlock(33, 24, 33, false)",
-    "fait": "La DTPF occupe 33 × 24 × 33 blocs",
-    "ligne": 598
-  },
-  "C5033": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
-    "extrait": ".itemOutputs(ItemList.Tesseract.get(4)).fluidInputs(Materials.ExcitedDTRC.getFluid(1000))",
-    "fait": "La première recette de Tesseract en donne 4 pour 1 000 L de Resplendent Catalyst",
-    "ligne": 463
-  },
-  "C5034": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
-    "extrait": ".metadata(COIL_HEAT, infinity_heat).addTo(plasmaForgeRecipes);",
-    "fait": "Cette recette de Tesseract demande des bobines Infinity",
-    "ligne": 465
-  },
-  "C5035": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
-    "extrait": "new FluidStack(MaterialsElements.STANDALONE.HYPOGEN.getFluid(), 1584),",
-    "fait": "La boucle d'Hypogen sort 1 584 L par recette avec des bobines Infinity",
-    "ligne": 338
-  },
-  "C5036": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
-    "extrait": ".fluidOutputs(Materials.SpaceTime.getMolten(144L)).duration(40 * SECONDS).eut(1_000_000_000)",
-    "fait": "Première recette de SpaceTime : 144 L en 40 s à 1 milliard d'EU/t",
-    "ligne": 421
-  },
   "C5037": {
     "depot": "coremod",
     "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
     "extrait": ".metadata(COIL_HEAT, hypogen_heat).addTo(plasmaForgeRecipes);",
     "fait": "La première recette de SpaceTime demande des bobines Hypogen",
     "ligne": 422
-  },
-  "C5038": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
-    "extrait": ".fluidOutputs(Materials.SpaceTime.getMolten(576L)).duration(20 * SECONDS).eut(2_000_000_000)",
-    "fait": "Seconde recette de SpaceTime : 576 L en 20 s à 2 milliards d'EU/t",
-    "ligne": 412
-  },
-  "C5039": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
-    "extrait": ".metadata(COIL_HEAT, eternal_heat).addTo(plasmaForgeRecipes);",
-    "fait": "La seconde recette de SpaceTime demande des bobines Eternal",
-    "ligne": 413
-  },
-  "C5040": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
-    "extrait": "Materials.DTR.getFluid(10000L),",
-    "fait": "La première recette de SpaceTime consomme 10 000 L de résidu de la DTPF",
-    "ligne": 418
-  },
-  "C5041": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt02, Materials.SpaceTime, 8),",
-    "fait": "Chaque bobine Eternal demande du fil de SpaceTime",
-    "ligne": 144
-  },
-  "C5042": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "ItemList.EnergisedTesseract.get(32),",
-    "fait": "Le contrôleur du Transcendent Plasma Mixer demande 32 Energised Tesseracts",
-    "ligne": 609
-  },
-  "C5043": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "Materials.ExcitedDTRC.getFluid(2_048_000), Materials.ExcitedDTEC.getFluid(2_048_000), },",
-    "fait": "Le Transcendent Plasma Mixer demande 2 048 000 L de chacun des quatre premiers catalyseurs",
-    "ligne": 614
   },
   "C5044": {
     "depot": "gt5u",
@@ -314,13 +97,6 @@
     "fait": "Le Transcendent Plasma Mixer ne s'alimente que par le réseau d'énergie sans fil",
     "ligne": 4
   },
-  "C5045": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/kekztech/common/tileentities/MTELapotronicSuperCapacitor.java",
-    "extrait": ".put(\"minWirelessCapacitorTier\", VoltageIndex.UHV)",
-    "fait": "Le mode sans fil de la LSC demande au moins un condensateur UHV",
-    "ligne": 416
-  },
   "C5046": {
     "depot": "gt5u",
     "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/lapotronic-super-capacitor.md",
@@ -328,89 +104,12 @@
     "fait": "Le mode sans fil de la LSC peut vider la base de son énergie",
     "ligne": 16
   },
-  "C5047": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
-    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt01, Materials.SpaceTime, 2),",
-    "fait": "Les Wireless Energy Hatches demandent du fil de SpaceTime",
-    "ligne": 7048
-  },
-  "C5048": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
-    "extrait": "(int) TierEU.RECIPE_UIV);",
-    "fait": "Le contrôleur du Nanochip Assembly Complex se fabrique sous tension UIV",
-    "ligne": 237
-  },
-  "C5049": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
-    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UEV), 8 },",
-    "fait": "Le contrôleur du NAC demande 8 circuits UEV",
-    "ligne": 226
-  },
-  "C5050": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
-    "extrait": "ItemList.SpaceElevatorModuleAssemblerT1.get(1),",
-    "fait": "L'Assembly Matrix du NAC consomme un module Assembler MK-I",
-    "ligne": 246
-  },
-  "C5051": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "ItemList.Circuit_OpticalMainframe.get(1L),",
-    "fait": "L'Optical Mainframe se fabrique en ligne d'assemblage",
-    "ligne": 576
-  },
   "C5052": {
     "depot": "coremod",
     "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
     "extrait": "Materials.SpaceTime.getMolten(1440),",
     "fait": "Le Pseudostable Black Hole Containment Field demande 1 440 L de SpaceTime",
     "ligne": 1185
-  },
-  "C5053": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/black-hole-compressor.md",
-    "extrait": "double} the cost per second!",
-    "fait": "Chaque tranche de 30 secondes gagnée au SpaceTime double le coût par seconde du trou noir",
-    "ligne": 12
-  },
-  "C5054": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/black-hole-compressor.md",
-    "extrait": "it will void recipes and eventually close itself!",
-    "fait": "À 0 de stabilité, le trou noir détruit les recettes en cours",
-    "ligne": 9
-  },
-  "C5055": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/black-hole-compressor.md",
-    "extrait": "20 for Compressor} and",
-    "fait": "Circuit 20 pour le mode Compressor, 21 pour le mode Neutronium Compressor",
-    "ligne": 16
-  },
-  "C5056": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineMiscRecipes.java",
-    "extrait": "GTOreDictUnificator.get(OrePrefixes.plateSuperdense, Materials.TranscendentMetal, 1),",
-    "fait": "Le casing UIV de la CoAL demande une plaque superdense de Transcendent Metal",
-    "ligne": 343
-  },
-  "C5057": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BECRecipes.java",
-    "extrait": "Compassline_Casing_UMV.get(1),",
-    "fait": "Le casing UMV de la CoAL se fabrique dans la chaîne BEC",
-    "ligne": 107
-  },
-  "C5058": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BECRecipes.java",
-    "extrait": "ItemList.Transdimensional_Alignment_Matrix.get(1),",
-    "fait": "La Transdimensional Alignment Matrix se fabrique dans la chaîne BEC",
-    "ligne": 89
   },
   "C5059": {
     "depot": "gt5u",
@@ -433,48 +132,6 @@
     "fait": "Un module de Dyson Swarm donne 10 000 000 EU/t avant le facteur de dimension",
     "ligne": 65
   },
-  "C5062": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
-    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UIV), 16L },",
-    "fait": "Le contrôleur du Dyson Swarm demande 16 circuits UIV",
-    "ligne": 543
-  },
-  "C5063": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
-    "extrait": "new Object[] { ItemRefer.Compact_Fusion_MK5.get(1),",
-    "fait": "Le séquenceur d'antimatière demande un réacteur de fusion compact MK-V",
-    "ligne": 1638
-  },
-  "C5064": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
-    "extrait": "(int) TierEU.RECIPE_UMV);",
-    "fait": "Le séquenceur d'antimatière se fabrique sous tension UMV",
-    "ligne": 1652
-  },
-  "C5065": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/antimatter-forge.md",
-    "extrait": "if it runs out of energy/protomatter during a cycle",
-    "fait": "Sans énergie ou sans protomatière, le séquenceur perd 10 % de son antimatière",
-    "ligne": 11
-  },
-  "C5066": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "ItemList.Casing_Dim_Bridge.get(64), getModItem(EternalSingularity.ID, \"eternal_singularity\", 32L),",
-    "fait": "Le contrôleur de la Forge of the Gods demande 32 Eternal Singularities",
-    "ligne": 2405
-  },
-  "C5067": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "ItemList.Sensor_UIV.get(32), new Object[] { OrePrefixes.circuit.get(Materials.UIV), 64L },",
-    "fait": "Le contrôleur de la Forge of the Gods demande 32 Sensors et 64 circuits UIV",
-    "ligne": 2412
-  },
   "C5068": {
     "depot": "gt5u",
     "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
@@ -489,89 +146,12 @@
     "fait": "Le contrôleur de l'Eye of Harmony consomme 4 DTPF",
     "ligne": 161
   },
-  "C5070": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "400 * MINUTES,",
-    "fait": "Le contrôleur de l'Eye of Harmony se fabrique en 400 minutes",
-    "ligne": 178
-  },
-  "C5071": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "512_000_000, // total comp",
-    "fait": "L'Eye of Harmony demande 512 millions de calcul au total",
-    "ligne": 156
-  },
-  "C5072": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
-    "extrait": "2 * 16_384, // comp/s",
-    "fait": "La recherche de l'Eye of Harmony demande 32 768 de calcul par seconde",
-    "ligne": 157
-  },
-  "C5073": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/eye-of-harmony.md",
-    "extrait": "directly from the owner",
-    "fait": "L'Eye of Harmony puise son énergie dans le réseau sans fil du propriétaire",
-    "ligne": 22
-  },
-  "C5074": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/eye-of-harmony.md",
-    "extrait": "Exceeding the minimum required amount for a recipe heavily reduces",
-    "fait": "Trop d'hydrogène ou d'hélium réduit fortement la chance de réussite de l'Eye of Harmony",
-    "ligne": 18
-  },
-  "C5075": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/eye-of-harmony.md",
-    "extrait": "On failure, outputs",
-    "fait": "Un échec de l'Eye of Harmony rend du SpaceTime",
-    "ligne": 14
-  },
-  "C5076": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/eye-of-harmony.md",
-    "extrait": "When running parallels, there is no more pity",
-    "fait": "Avec des Astral Arrays, la garantie contre les échecs en série disparaît",
-    "ligne": 31
-  },
-  "C5077": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/tectech/recipe/EyeOfHarmonyRecipe.java",
-    "extrait": "new FluidStackLong(Materials.Universium.getMolten(1_152), 1_152),",
-    "fait": "Le premier palier d'Universium de l'Eye of Harmony donne 1 152 L",
-    "ligne": 55
-  },
-  "C5078": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/bec/storage.md",
-    "extrait": "of every condensate is deleted each second",
-    "fait": "Un Containment Field trop plein détruit 11 % de chaque condensat par seconde",
-    "ligne": 9
-  },
   "C5079": {
     "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/bec/ionode.md",
-    "extrait": "Excess nanites linearly increase",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/bec/storage.md",
+    "extrait": "If a Containment Field shuts down at any point",
     "fait": "Un Containment Field qui s'arrête perd tout son contenu",
-    "ligne": 8
-  },
-  "C5080": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/bec/assembler.md",
-    "extrait": "The recipe fails and voids if condensate is not supplied by the end",
-    "fait": "Une recette BEC échoue si le condensat manque à la fin",
-    "ligne": 8
-  },
-  "C5081": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/bec/ionode.md",
-    "extrait": "Providing a higher tier nanite than is requested slows progress",
-    "fait": "Des nanites d'un tier trop haut ralentissent la recette BEC",
-    "ligne": 9
+    "ligne": 10
   },
   "C5082": {
     "depot": "coremod",
@@ -579,13 +159,6 @@
     "extrait": "baseStargateTime = 8_000_000 * SECONDS;",
     "fait": "Durée de base des pièces de Stargate dans la chaîne BEC : 8 000 000 secondes",
     "ligne": 232
-  },
-  "C5083": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BECRecipes.java",
-    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.MAX, 16), ItemList.Sensor_UXV.get(32L),",
-    "fait": "Une Stargate Radiation Containment Plate demande 16 circuits MAX et 32 Sensors UXV",
-    "ligne": 245
   },
   "C5084": {
     "depot": "coremod",
@@ -601,68 +174,12 @@
     "fait": "Le Controller Crystal cuit deux semaines au Blast Furnace",
     "ligne": 860
   },
-  "C5086": {
-    "depot": "coremod",
-    "fichier": "src/main/java/com/dreammaster/scripts/ScriptSGCraft.java",
-    "extrait": "ExtremeCraftingManager.getInstance().addExtremeShapedOreRecipe(",
-    "fait": "Les blocs de la Stargate se terminent sur la table 9 × 9 d'Avaritia",
-    "ligne": 85
-  },
-  "C5087": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/foundry/MTEExoFoundry.java",
-    "extrait": "MIN_TIER_WHERE_MODULES_NEEDED = VoltageIndex.UIV;",
-    "fait": "À partir de l'UIV, l'Exo-Foundry a besoin de modules pour ses recettes",
-    "ligne": 143
-  },
-  "C5088": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesCustom.java",
-    "extrait": "ItemList.Field_Generator_UEV.get(4), GregtechItemList.Laser_Lens_Special.get(1) },",
-    "fait": "Le Quantum Force Transformer demande 4 Field Generators UEV",
-    "ligne": 452
-  },
-  "C5089": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java",
-    "extrait": "running_time = Math.max(0, running_time - (long) efficiency_decay_rate);",
-    "fait": "Le temps de marche accumulé descend quand la DTPF est arrêtée",
-    "ligne": 941
-  },
-  "C5090": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java",
-    "extrait": "max_efficiency_time_in_ticks = 3600d * 8d * 20d",
-    "fait": "La remise de la DTPF est complète après 8 heures de marche",
-    "ligne": 101
-  },
-  "C5091": {
-    "depot": "gt5u",
-    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/bec/ionode.md",
-    "extrait": "Excess nanites linearly increase",
-    "fait": "Les nanites en surplus accélèrent la recette BEC en proportion",
-    "ligne": 8
-  },
   "Q5000": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/Tier9UHV-AAAAAAAAAAAAAAAAAAAKOA==.json",
     "extrait": "In this tier you will use Cosmic Neutronium to create strong parts",
     "fait": "L'UHV repose sur le Cosmic Neutronium et ouvre l'Infinity",
     "ligne": 28
-  },
-  "Q5001": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/CompressingtheCo-AAAAAAAAAAAAAAAAAAAKcg==.json",
-    "extrait": "use the Neutronium Compressor to make Infinity Catalyst with 64 of the dust",
-    "fait": "64 poussières au Neutronium Compressor donnent l'Infinity Catalyst",
-    "ligne": 20
-  },
-  "Q5002": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/OneIngotInfinite-AAAAAAAAAAAAAAAAAAAKcw==.json",
-    "extrait": "a simple Dire Crafting Table recipe",
-    "fait": "Le lingot d'Infinity se fait sur la Dire Crafting Table",
-    "ligne": 20
   },
   "Q5003": {
     "depot": "pack",
@@ -678,32 +195,11 @@
     "fait": "Les algues de T Ceti E lancent les circuits bio",
     "ligne": 20
   },
-  "Q5005": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/TheFinalFrontier-AAAAAAAAAAAAAAAAAAAKWA==.json",
-    "extrait": "grab some Barnarda C Saplings and Dirt",
-    "fait": "Les pousses de Barnarda C servent au Radox",
-    "ligne": 20
-  },
   "Q5006": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/BeyondtheLimit-AAAAAAAAAAAAAAAAAAAKiA==.json",
     "extrait": "you will need a chem plant with Rugged Botmium Casings",
     "fait": "Le Mutated Living Solder demande une Chemical Plant en Rugged Botmium Casings",
-    "ligne": 24
-  },
-  "Q5007": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/SolderingsNotWor-AAAAAAAAAAAAAAAAAAAKdw==.json",
-    "extrait": "which prevent the catalyst from losing durability",
-    "fait": "Tungstensteel Pipe Casings et bobines Awakened Draconium protègent le catalyseur",
-    "ligne": 28
-  },
-  "Q5008": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/AssemblingLiving-AAAAAAAAAAAAAAAAAAAKTA==.json",
-    "extrait": "make a UV Circuit Assembling Machine or obtain a UHV energy hatch",
-    "fait": "Les circuits bio demandent une Circuit Assembling Machine UV ou un hatch UHV",
     "ligne": 24
   },
   "Q5009": {
@@ -713,40 +209,12 @@
     "fait": "Le Bioware Mainframe est le premier circuit UEV",
     "ligne": 20
   },
-  "Q5010": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/XenoxeneXenoxsis-AAAAAAAAAAAAAAAAAAAKnQ==.json",
-    "extrait": "with a 38.7% chance of success",
-    "fait": "La culture de Xenoxene réussit dans 38,7 % des cas",
-    "ligne": 24
-  },
-  "Q5011": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/WaitPBIwasntthel-AAAAAAAAAAAAAAAAAAAMsQ==.json",
-    "extrait": "UIV and UMV superconductors, UEV+ hatches, or parts of the Dyson Swarm",
-    "fait": "Le Radox sert aux supraconducteurs UIV et UMV, aux hatches UEV et au Dyson Swarm",
-    "ligne": 20
-  },
   "Q5012": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/UHVEnergyHatch-AAAAAAAAAAAAAAAAAAAKRQ==.json",
     "extrait": "the T8 Rocket or the mkIV reactor",
     "fait": "La fusée T8 et la fusion MK-IV demandent l'Energy Hatch UHV",
     "ligne": 28
-  },
-  "Q5013": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/OpticalSMDs-AAAAAAAAAAAAAAAAAAAMkA==.json",
-    "extrait": "They are required for all circuits beyond UEV",
-    "fait": "Les SMD optiques servent à tous les circuits au-delà de l'UEV",
-    "ligne": 20
-  },
-  "Q5014": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/IndustrialScaleS-AAAAAAAAAAAAAAAAAAAKeQ==.json",
-    "extrait": "a UV Bio Lab",
-    "fait": "La culture d'algues demande un Bio Lab UV",
-    "ligne": 20
   },
   "Q5015": {
     "depot": "pack",
@@ -761,13 +229,6 @@
     "extrait": "the Dimensionally Transcendent Plasma Forge, also known as the DTPF",
     "fait": "L'objectif de l'UEV est la DTPF",
     "ligne": 24
-  },
-  "Q5017": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/DimensionalBreac-_TtL1y6-SfCCNKRrWSvrNQ==.json",
-    "extrait": "You will need 2112 coil blocks in total",
-    "fait": "La DTPF demande 2 112 bobines",
-    "ligne": 33
   },
   "Q5018": {
     "depot": "pack",
@@ -790,40 +251,12 @@
     "fait": "L'Attuned Tengam remplace le Samarium aimanté dès l'UEV",
     "ligne": 20
   },
-  "Q5021": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/TheFinalFrontier-X1tb5rwVSVi5SR5rY7vQIw==.json",
-    "extrait": "Raw Tengam (Raw Tengam, Raw Tengam, Electrotine, Samarium)",
-    "fait": "Le Raw Tengam se trouve sur Seth",
-    "ligne": 20
-  },
-  "Q5022": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/GalaxyinaBottle-AAAAAAAAAAAAAAAAAAAKFw==.json",
-    "extrait": "perhaps consider making a Compact Fusion Reactor instead",
-    "fait": "La version compacte du réacteur MK-IV est conseillée",
-    "ligne": 24
-  },
   "Q5023": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/GalaxyinaBottle-AAAAAAAAAAAAAAAAAAAKFw==.json",
     "extrait": "It is required to make extremely endgame materials such as hypogen",
     "fait": "La fusion MK-IV sert à produire l'Hypogen",
     "ligne": 24
-  },
-  "Q5024": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/Dragonblood-AAAAAAAAAAAAAAAAAAAMsA==.json",
-    "extrait": "For your first batch of Hypogen you will need some Dragonblood",
-    "fait": "Le premier Hypogen demande du Dragonblood",
-    "ligne": 20
-  },
-  "Q5025": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/Hypogen-AAAAAAAAAAAAAAAAAAAKGA==.json",
-    "extrait": "you can turn to the DTPF to make more",
-    "fait": "La DTPF multiplie ensuite l'Hypogen",
-    "ligne": 20
   },
   "Q5026": {
     "depot": "pack",
@@ -839,109 +272,11 @@
     "fait": "Le NAC est conseillé avant les circuits optiques",
     "ligne": 28
   },
-  "Q5028": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/NACOpticalPackag-oyyde6hbRUOyVcAf7IP5HA==.json",
-    "extrait": "two different grades of purified water to function",
-    "fait": "L'organiseur optique du NAC demande deux grades d'eau purifiée",
-    "ligne": 20
-  },
-  "Q5029": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/NACCrystalPackag-FlFle6Z7TZSkgpJjPi4ucA==.json",
-    "extrait": "track the most recent 100,000 circuits crafted",
-    "fait": "Le NAC se calibre sur les 100 000 derniers circuits",
-    "ligne": 20
-  },
-  "Q5030": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/NACCrystalPackag-FlFle6Z7TZSkgpJjPi4ucA==.json",
-    "extrait": "At 60% (60,000) crystal circuits crafted",
-    "fait": "Le NAC est calibré à 60 % de circuits du même type",
-    "ligne": 20
-  },
-  "Q5031": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/FemtoPowerICs-m0Xg_WY_ToWE8Mc-8J28vg==.json",
-    "extrait": "a UEV Cutting Machine or an OC",
-    "fait": "Les Femto Power ICs demandent une découpe UEV",
-    "ligne": 20
-  },
-  "Q5032": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/FuelingtheDTPF-gOySBVKnSAiJk0Fie9k55A==.json",
-    "extrait": "There are four tiers of catalyst you can make right now, and one more to unlock later",
-    "fait": "Quatre catalyseurs sont accessibles en UEV, le cinquième plus tard",
-    "ligne": 20
-  },
-  "Q5033": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/HahaSpinnyIngot-Jk9jZtb6SXSLNX9SND_J0A==.json",
-    "extrait": "You need to macerate your tesseracts to get the dust",
-    "fait": "Le Transcendent Metal part de Tesseracts broyés",
-    "ligne": 20
-  },
   "Q5034": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/HahaSpinnyIngot-Jk9jZtb6SXSLNX9SND_J0A==.json",
     "extrait": "You may proceed to UIV now",
     "fait": "Le Transcendent Metal ouvre l'UIV",
-    "ligne": 20
-  },
-  "Q5035": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/WellThisLooksShi-AAAAAAAAAAAAAAAAAAAKHA==.json",
-    "extrait": "4 eternal singularity is enough for now to move on",
-    "fait": "Quatre Eternal Singularities suffisent au début",
-    "ligne": 20
-  },
-  "Q5036": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/UEVFieldGenerato-uUtOQgjtTCS5AWZPWG0qUQ==.json",
-    "extrait": "powerful machines like the QFT and the Foundry",
-    "fait": "Les Field Generators UEV ouvrent le QFT et l'Exo-Foundry",
-    "ligne": 25
-  },
-  "Q5037": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/WirelessDataforY-pLB6Sb0FSZ65cjWJ_Q4IIg==.json",
-    "extrait": "avoid building and connecting dozens of Data Banks",
-    "fait": "Les hatches de données sans fil évitent des dizaines de Data Banks",
-    "ligne": 20
-  },
-  "Q5038": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/TheQuestforHolyW-WPoaCPPwTBSyn2dmh5DcBA==.json",
-    "extrait": "your Grade 6 Purified Water will no longer be enough",
-    "fait": "Les circuits optiques demandent une eau au-delà du grade 6",
-    "ligne": 28
-  },
-  "Q5039": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/WaterproofTech-1FFkSYHcQPO_6U185CKBiw==.json",
-    "extrait": "unlocked the Space Assembler you can create the Crafting Input Buffer",
-    "fait": "Le Space Assembler ouvre le Crafting Input Buffer",
-    "ligne": 28
-  },
-  "Q5040": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/Tier11UIV-u-1Y-eQ-TLyw-WGi5EEnVA==.json",
-    "extrait": "getting to Eternal Coils",
-    "fait": "L'UIV vise d'abord les catalyseurs de la DTPF et les bobines Eternal",
-    "ligne": 28
-  },
-  "Q5041": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/TranscendentPlas-KGDOhsZGQv2QqDzGdI_YTg==.json",
-    "extrait": "The base processing time is always 5 seconds",
-    "fait": "Une recette du Transcendent Plasma Mixer dure toujours 5 secondes",
-    "ligne": 20
-  },
-  "Q5042": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/TranscendentPlas-KGDOhsZGQv2QqDzGdI_YTg==.json",
-    "extrait": "Most of your power will go here",
-    "fait": "Le Transcendent Plasma Mixer absorbe le gros de l'énergie",
     "ligne": 20
   },
   "Q5043": {
@@ -958,13 +293,6 @@
     "fait": "Les bobines Eternal passent avant la production de SpaceTime",
     "ligne": 20
   },
-  "Q5045": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/GettingMoreOutof-SoOmxNJvRcqY-ofFsWbyoQ==.json",
-    "extrait": "It is a loop, though, so be cautious",
-    "fait": "L'Hypogen tourne en boucle dans la DTPF",
-    "ligne": 20
-  },
   "Q5046": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/AForkinTheRoad-4UNfsN-3TlKiC2JkOUP4Hg==.json",
@@ -977,97 +305,6 @@
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/AForkinTheRoad-4UNfsN-3TlKiC2JkOUP4Hg==.json",
     "extrait": "This path makes the other two paths faster and cheaper",
     "fait": "La voie BEC rend les deux autres plus rapides et moins chères",
-    "ligne": 24
-  },
-  "Q5048": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/MaybeIDoNeedThes-yySGZ5RzSZm38ElTS1kL7g==.json",
-    "extrait": "Now that UMV CoAL is gated behind BEC",
-    "fait": "La CoAL UMV dépend de la chaîne BEC",
-    "ligne": 20
-  },
-  "Q5049": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/AttoPowerICs-S1s9Qw2yQgGm0cKw-W1yvQ==.json",
-    "extrait": "Using your HILE is the next best thing",
-    "fait": "Les Atto Power ICs se découpent au laser, dans la HILE",
-    "ligne": 36
-  },
-  "Q5050": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/BendingSpaceandT--HsIRcNoQYS35kDJwhdUpQ==.json",
-    "extrait": "This lens unlocks a 1-2 recipe for Atto Power ICs",
-    "fait": "Une lentille du trou noir double le rendement des Atto Power ICs",
-    "ligne": 29
-  },
-  "Q5051": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/AssemblyToTheMAX-KV1vw68JTb-KiHQzBEPzBw==.json",
-    "extrait": "More than three unrequested condensates",
-    "fait": "Plus de trois condensats non demandés font échouer les recettes BEC",
-    "ligne": 20
-  },
-  "Q5052": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/QuantumTankX-0U_ex_O9TKWF-ShWD_4UuQ==.json",
-    "extrait": "Keep its power supply exceptionally reliable",
-    "fait": "L'alimentation du Containment Field ne doit jamais tomber",
-    "ligne": 20
-  },
-  "Q5053": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/UMVCircuits-AAAAAAAAAAAAAAAAAAAMqg==.json",
-    "extrait": "You will need a NAC to get started",
-    "fait": "Les circuits UMV demandent un NAC",
-    "ligne": 32
-  },
-  "Q5054": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/SpaceModulesGalo-nghPgh6-TuSKXUlzGXGrpw==.json",
-    "extrait": "access T9 planets as well as 15 module slots",
-    "fait": "Le moteur MK-III ouvre les planètes T9 et 15 emplacements",
-    "ligne": 29
-  },
-  "Q5055": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/FuwusionMK5-vLnSpTweSki3BaorBNQhxQ==.json",
-    "extrait": "make your Metastable Oganesson issues a bit more manageable",
-    "fait": "La fusion MK-V soulage la production de Metastable Oganesson",
-    "ligne": 30
-  },
-  "Q5056": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/TheDarknessofCho-AAAAAAAAAAAAAAAAAAAJbQ==.json",
-    "extrait": "need to use a Void Miner to get them out",
-    "fait": "Les minerais du Deep Dark demandent un Void Miner",
-    "ligne": 25
-  },
-  "Q5057": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/ProjectGodforge-n2AqI9hGSEegVf6hfygemQ==.json",
-    "extrait": "can be used to internally upgrade the Forge",
-    "fait": "Les Graviton Shards améliorent la Forge of the Gods",
-    "ligne": 24
-  },
-  "Q5058": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/TheCatisOutofthe-RAH2M4DoTTaX5a2Sj4hRcQ==.json",
-    "extrait": "skip that annoying puzzle",
-    "fait": "L'Uncertainty Resolution supprime le puzzle des Quantum Computers",
-    "ligne": 20
-  },
-  "Q5059": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/DysonSwarmGround-AAAAAAAAAAAAAAAAAAAL3w==.json",
-    "extrait": "Needs 3.6M L/h of Gelid Cryotheum",
-    "fait": "Le Dyson Swarm consomme 3,6 millions de L de Gelid Cryotheum par heure",
-    "ligne": 24
-  },
-  "Q5060": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/DysonSwarmGround-AAAAAAAAAAAAAAAAAAAL3w==.json",
-    "extrait": "n of m modules are destroyed",
-    "fait": "Le Dyson Swarm perd des modules chaque heure, moins si on lui donne du calcul",
     "ligne": 24
   },
   "Q5061": {
@@ -1084,67 +321,11 @@
     "fait": "L'UMV n'est pas un tier terminé",
     "ligne": 20
   },
-  "Q5063": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/AreyouReady-v5GltE2BTW-Me_rEqy5uFg==.json",
-    "extrait": "extremely slow recipes",
-    "fait": "Les recettes de l'UMV sont très lentes",
-    "ligne": 28
-  },
   "Q5064": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/AreyouReady-v5GltE2BTW-Me_rEqy5uFg==.json",
     "extrait": "consuming most of your power before it starts generating more than it uses",
     "fait": "L'Eye of Harmony consomme d'abord plus qu'il ne produit",
-    "ligne": 28
-  },
-  "Q5065": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/Shirabon-o8_pX-OSRJKBGzDsGujvNw==.json",
-    "extrait": "A helper material needed in some UMV and UXV components",
-    "fait": "Le Shirabon sert à des composants UMV et UXV",
-    "ligne": 28
-  },
-  "Q5066": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/WirelessMultiAmp-2TXAUm6oQ0OhtMK79tC5cw==.json",
-    "extrait": "you can create 4A, 16A and 64A wireless energy hatches",
-    "fait": "Le Shirabon ouvre les hatches sans fil 4A, 16A et 64A",
-    "ligne": 24
-  },
-  "Q5067": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/Convergence-XoEzTtuPQjyeHTyqp9eY8Q==.json",
-    "extrait": "allows the DTPF to run with Perfect Overclocks",
-    "fait": "La Convergence donne des overclocks parfaits à la DTPF",
-    "ligne": 24
-  },
-  "Q5068": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/Convergence-XoEzTtuPQjyeHTyqp9eY8Q==.json",
-    "extrait": "This process is extremely catalyst-hungry",
-    "fait": "La Convergence consomme beaucoup de catalyseur",
-    "ligne": 24
-  },
-  "Q5069": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/ASolderSingulari-cEX6SRxLTnSHOyvKPkBybw==.json",
-    "extrait": "is the final tier of soldering alloy",
-    "fait": "Le Boundless Cosmic Solder est la dernière soudure",
-    "ligne": 24
-  },
-  "Q5070": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/WhiteDwarfMatter-DVLahVNUQ-CvjYwmvkUn-Q==.json",
-    "extrait": "Use it to upgrade your casings up to T4",
-    "fait": "La White Dwarf Matter mène les générateurs de champ au T4",
-    "ligne": 20
-  },
-  "Q5071": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/BlackDwarfMatter-bPYTUdlkSCiRi0eDHHw7tw==.json",
-    "extrait": "Use it to upgrade your casings to T7",
-    "fait": "La Black Dwarf Matter les mène au T7",
     "ligne": 28
   },
   "Q5072": {
@@ -1161,27 +342,6 @@
     "fait": "Le générateur de compression T7 donne l'Universium",
     "ligne": 20
   },
-  "Q5074": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/RawStellarPlasma-uXczmEsfT2uRCSnx8Vm4RQ==.json",
-    "extrait": "make sure to never fully run out",
-    "fait": "Garder une réserve de Raw Stellar Plasma",
-    "ligne": 20
-  },
-  "Q5075": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/StellarCatalyst-fj2VzJf2Rgev7uY-h3CkJQ==.json",
-    "extrait": "create a stable and more powerful catalyst",
-    "fait": "Le Raw Stellar Plasma donne le Stellar Catalyst",
-    "ligne": 28
-  },
-  "Q5076": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/Eternity-wGq5FvuuROyyMPbT_SkMYg==.json",
-    "extrait": "The QFT recipe has a 25% chance of yielding Eternity per attempt",
-    "fait": "La recette d'Eternity au QFT réussit dans 25 % des cas",
-    "ligne": 29
-  },
   "Q5077": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/Magnetohydrodyna-52Yelo6KSLGumzXo-_F5DQ==.json",
@@ -1195,27 +355,6 @@
     "extrait": "You can now move on to the UXV tier",
     "fait": "Le Magmatter ouvre l'UXV",
     "ligne": 28
-  },
-  "Q5079": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/MagneticMonopole-U7Ta5d7PSii76sbIPbltlw==.json",
-    "extrait": "The creation of Magmatter requires the EE upgrade",
-    "fait": "Le Magmatter demande l'amélioration EE de la Forge of the Gods",
-    "ligne": 28
-  },
-  "Q5080": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/SubspaceCooling-hybMIjq9Q9mxxWKEE8gBWQ==.json",
-    "extrait": "allow for 1 Perfect Overclock",
-    "fait": "Le Subspace Cooling donne un overclock parfait au Vacuum Freezer",
-    "ligne": 20
-  },
-  "Q5081": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/UMVEnergyHatch-6rzcSbH2QY2cpChT2zLC_g==.json",
-    "extrait": "Have you checked out wireless energy hatches yet",
-    "fait": "Le livre renvoie aux hatches sans fil dès l'Energy Hatch UMV",
-    "ligne": 24
   },
   "Q5082": {
     "depot": "pack",
@@ -1238,40 +377,12 @@
     "fait": "L'UXV est le dernier tier et sa finalité est la Stargate",
     "ligne": 20
   },
-  "Q5085": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/Tier13UXV-7wI7VuLKRe6lqAJpuYKKJg==.json",
-    "extrait": "upgrade your EOHs to T9 for the Universium boost",
-    "fait": "L'Eye of Harmony doit passer au T9 en UXV",
-    "ligne": 20
-  },
   "Q5086": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/AnOfferingToTheG-ztV-j35XSXaQ0OQ1TSyKew==.json",
     "extrait": "This requirement was brought down to one Stargate in 2.8",
     "fait": "Depuis la 2.8, une seule Stargate suffit pour finir",
     "ligne": 20
-  },
-  "Q5087": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/WhatHow-AAAAAAAAAAAAAAAAAAAKJg==.json",
-    "extrait": "have beaten the hardest challenge",
-    "fait": "La quête finale suit la Stargate",
-    "ligne": 20
-  },
-  "Q5088": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/WhatHow-AAAAAAAAAAAAAAAAAAAKJg==.json",
-    "extrait": "take this second gate and link them together",
-    "fait": "La quête finale donne la seconde Stargate",
-    "ligne": 20
-  },
-  "Q5089": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/TheFactoryMustGr-OCv5OWo6Q9KDfqe1w0ET9w==.json",
-    "extrait": "Try to craft 5 pairs of gates",
-    "fait": "Après la fin : produire cinq paires de Stargates",
-    "ligne": 24
   },
   "Q5090": {
     "depot": "pack",
@@ -1280,74 +391,12 @@
     "fait": "Les cellules univers servent à des recettes ultérieures",
     "ligne": 25
   },
-  "Q5091": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/FabricatingSolar-IGVryoMbRu28q08v4uwSuw==.json",
-    "extrait": "run EOH recipes in parallel",
-    "fait": "Les Astral Arrays lancent l'Eye of Harmony en parallèle",
-    "ligne": 28
-  },
-  "Q5093": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OptimizingPatter-opVg0YQ3RCiBbG62PozSLQ==.json",
-    "extrait": "just add a Pattern Optimization Matrix block",
-    "fait": "Un seul bloc Pattern Optimization Matrix débloque l'optimisation des patterns",
-    "ligne": 24
-  },
-  "Q5094": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/LargeNaquadahRea-AAAAAAAAAAAAAAAAAAALhA==.json",
-    "extrait": "2400 L/s of liquid air",
-    "fait": "Le Large Naquadah Reactor consomme 2 400 L/s d'air liquide",
-    "ligne": 20
-  },
-  "Q5095": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/UXVEnergyHatch-DGfri1njSxOeS79XXo4NIg==.json",
-    "extrait": "You should make these wireless as soon as possible",
-    "fait": "Rendre les hatches UXV sans fil au plus tôt",
-    "ligne": 24
-  },
-  "Q5096": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/StargateRingBloc-AAAAAAAAAAAAAAAAAAAKDQ==.json",
-    "extrait": "need 8 of these to construct a full stargate",
-    "fait": "Une Stargate compte 8 Ring Blocks",
-    "ligne": 20
-  },
-  "Q5097": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/StargateChevronB-AAAAAAAAAAAAAAAAAAAKDw==.json",
-    "extrait": "need 7 of these to construct a full stargate",
-    "fait": "Une Stargate compte 7 Chevron Blocks",
-    "ligne": 20
-  },
-  "Q5098": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/MAXCircuits-2rrP1wt_Qt2LlOqDppdjLQ==.json",
-    "extrait": "needed for high end UXV parts and the Stargate",
-    "fait": "Les circuits MAX servent aux pièces UXV et à la Stargate",
-    "ligne": 37
-  },
   "Q5099": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/UEVEnergyHatch-_hHt1iRERrywJiRVFpOnxw==.json",
     "extrait": "overclock your assembly lines to UIV voltage",
     "fait": "Les hatches UEV portent une ligne d'assemblage à la tension UIV",
     "ligne": 25
-  },
-  "Q5100": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/DysonSwarmGround-AAAAAAAAAAAAAAAAAAAL3w==.json",
-    "extrait": "The maximum output is 337B EU/t",
-    "fait": "Maximum du Dyson Swarm : 337 milliards d'EU/t, sur Horus",
-    "ligne": 24
-  },
-  "W5000": {
-    "url": "https://wiki.gtnewhorizons.com/wiki/Bose-Einstein_Condensate_Line",
-    "titre": "Wiki GTNH, Bose-Einstein Condensate Line",
-    "consulte": "2026-12-23",
-    "fait": "Page du wiki que le livre de quêtes conseille pour la chaîne BEC"
   },
   "W5001": {
     "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
