@@ -1,0 +1,346 @@
+{
+  "supra-poste": {
+    "alt": "Le poste à supraconducteurs : un Electric Blast Furnace avec son sous-réseau et un Vacuum Freezer au nord, un Mixer, un Wiremill, un Assembler et deux Super Tanks au sud, reliés à une ligne de câble ME avec contrôleur et à un câble EU.",
+    "canaux": 10,
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "u": "muffler",
+      "n": "hatch-energie:n",
+      "w": "maintenance:o",
+      "m": "maintenance:e",
+      "1": "hatch-entree-fluide:e",
+      "2": "bus-entree:e",
+      "O": "hatch-me-sortie:s",
+      "x": "smart@B+storage-bus-fluide:o",
+      "y": "smart@B+storage-bus:o+fibre:e",
+      "z": "smart@B+interface:s",
+      "k": "controleur-multibloc:s",
+      "q": "hatch-energie:n",
+      "W": "maintenance:o",
+      "F": "bus-entree:s",
+      "Q": "hatch-me-sortie:s",
+      "i": "interface",
+      "c": "casing",
+      "G": "machine:n",
+      "H": "machine:n",
+      "J": "machine:n",
+      "U": "tank",
+      "s": "smart+storage-bus-fluide:s",
+      "L": "level-maintainer",
+      "a": "batterie"
+    },
+    "noms": {
+      "K": "Electric Blast Furnace",
+      "k": "Vacuum Freezer",
+      "#": "Heat Proof Machine Casing",
+      "c": "Frost Proof Machine Casing",
+      "o": "Coil Block du tier voulu",
+      "I": "ME Dual Interface",
+      "G": "Mixer",
+      "H": "Wiremill",
+      "J": "Assembler",
+      "T": "Super Tank de Nitrogen",
+      "U": "Super Tank de Helium",
+      "a": "Battery Buffer"
+    },
+    "vues": [
+      {
+        "titre": "Le poste complet : 10 canaux sur le réseau principal",
+        "etages": [
+          [
+            "eeeeeeeeeeeea",
+            "n#1x..cqc..e.",
+            "w#2y..Wcc..e.",
+            "OK#z..QFc..e.",
+            "S..I..Si..Le.",
+            "SSSSSSCSSSSe.",
+            "I.I.I.E.s.se.",
+            "G.H.J.e.T.Ue.",
+            "eeeeeeeeeeee."
+          ]
+        ],
+        "ajouts": [
+          {
+            "x": 0,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "z": 2,
+            "s": "u"
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 2,
+            "s": "c"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 3,
+            "s": "c"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 3,
+            "s": "k"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 2,
+            "s": "c"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 3,
+            "s": "c"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 2,
+            "s": "c"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 3,
+            "s": "c"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 2,
+            "s": "c"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 3,
+            "s": "c"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 2,
+            "s": "c"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 3,
+            "s": "c"
+          }
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 4.6,
+            "z": 2.5,
+            "texte": "EBF et son sous-réseau"
+          },
+          {
+            "x": 7.5,
+            "y": 3.6,
+            "z": 2.5,
+            "texte": "Vacuum Freezer"
+          },
+          {
+            "x": 2.5,
+            "y": 1.8,
+            "z": 7.5,
+            "texte": "Mixer, Wiremill, Assembler"
+          },
+          {
+            "x": 9.5,
+            "y": 1.8,
+            "z": 7.5,
+            "texte": "Nitrogen, Helium"
+          }
+        ]
+      }
+    ]
+  }
+}

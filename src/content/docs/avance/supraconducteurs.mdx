@@ -1,0 +1,318 @@
+---
+title: Supraconducteurs et coils, tier par tier
+description: De MV à UMV en 2.9.3, la recette de chaque supraconducteur, le coil qu'il exige, l'échelle complète des coils, le chemin sans impasse et un poste automatisé en AE2.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : le supraconducteur de chaque tier entre dans les Energy Hatches, et les coils décident de ce que ton Electric Blast Furnace (EBF) peut fondre.
+- **Tier conseillé** : jusqu'à l'EV, les supraconducteurs sont facultatifs.<Ref id="Q9400 Q9401" /> À partir de l'IV, tu en as besoin pour fabriquer.<Ref id="Q9402" />
+- **Prérequis** : un EBF, un Vacuum Freezer, un Mixer, un Wiremill, un Assembler et une réserve d'Helium.
+- **À retenir** : un coil manquant bloque tout un tier. Entre le Cupronickel et l'Eternal, dix paliers de coils sont obligatoires, et deux se sautent : HSS-S et Naquadah Alloy.
+
+En EV, lis l'échelle des coils et prépare le TPV puis le HSS-G. Reviens ici au début de chaque tier, avant de commander tes coils. <Conseil />
+
+## Comment on fabrique un supraconducteur
+
+La chaîne est la même partout :
+
+1. **Mixer** : la poudre de base.
+2. **EBF** : 1 poudre et 1 000 L de gaz, circuit 11, donnent 1 lingot chaud.<Ref id="C9468 C9467" />
+3. **Vacuum Freezer** : le lingot refroidit. Seule la base MV sort froide du four.<Ref id="C9450" />
+4. **Wiremill** : 1 lingot donne 2 fils 1x de base, circuit 1.<Ref id="C9489 C9490" />
+5. **Assembler**, circuit 9 : fils de base, petits tuyaux, une Electric Pump du tier et de l'Helium donnent le fil fini.<Ref id="C9501 C9502 C9505 C9503 C9504" />
+
+**La pompe est consommée.** C'est le coût caché de chaque lot.
+
+Le nom « Superconductor Base » désigne le métal avant son passage à l'Helium. Le fil de base **perd** du courant : 64 EU par bloc et par ampère en IV.<Ref id="C9531" /> Seul le fil fini est sans perte.<Ref id="C9532" />
+
+## Étape 1 : les poudres
+
+Mixer du tier visé, 10 s par lot.<Ref id="C9403 C9421" />
+
+| Tier | Mélange | Poudres | Circuit |
+|---|---|---|---|
+| MV | 5 Cadmium, 1 Magnesium, 6 000 L d'Oxygen | 12 | 2<Ref id="C9400 C9401 C9402 C9403" /> |
+| HV | 1 Titanium, 9 Barium, 10 Copper, 20 000 L d'Oxygen | 40 | 2<Ref id="C9404 C9405 C9406 C9407 C9408" /> |
+| EV | 1 Uranium, 3 Platinum | 4 | 2<Ref id="C9409 C9410 C9411" /> |
+| IV | 1 Vanadium, 3 Indium | 4 | 2<Ref id="C9412 C9413 C9414" /> |
+| LuV | 4 Indium, 2 Tin, 2 Barium, 1 Titanium, 7 Copper, 14 000 L d'Oxygen | 30 | **3**<Ref id="C9415 C9416 C9417 C9418 C9419 C9420 C9421" /> |
+| ZPM | 4 Naquadah, 2 Indium, 6 Palladium, 1 Osmium | 13 | 2<Ref id="C9422 C9423 C9424 C9425 C9426" /> |
+| UV | 4 Naquadria, 3 Osmiridium, 1 Europium, 1 Samarium | 9 | 2<Ref id="C9427 C9428 C9429 C9430 C9431" /> |
+| UHV | 6 Draconium, 7 Cosmic Neutronium, 5 Tritanium, 6 Americium | 24 | 2<Ref id="C9432 C9433 C9434 C9435 C9436" /> |
+| UEV | 5 Awakened Draconium, 5 Infinity, 1 Celestial Tungsten, 1 Advanced Nitinol, 144 L de plasma d'Iron | 12 | 2<Ref id="C9437 C9438 C9439 C9440 C9441 C9442" /> |
+| UIV | 4 Radox Polymer, 10 Transcendent Metal, 6 Rhugnor, 5 Chromatic Glass, 144 L de plasma de Bismuth | 25 | 2<Ref id="C9443 C9444 C9445 C9446 C9447 C9448" /> |
+| UMV | SpaceTime, Hypogen et quatre autres fluides, fondus à la DTPF | aucune | voir plus bas<Ref id="C11442 C11443" /> |
+
+Le Radox a sa page : [PBI, Kevlar et polymères de fin de partie](/avance/polymeres-avances/). Pour le Samarium et l'Europium, voir [Terres rares](/avance/terres-rares/), et [Naquadah](/avance/naquadah/) pour le Naquadria.
+
+## Étape 2 : la cuisson
+
+La chaleur du four vaut celle des coils, plus 100 K par tier d'énergie au-dessus de MV.<Ref id="C2041 C2042 C2043" /> En dessous de la température demandée, la recette ne part pas.<Ref id="C2044" />
+
+| Base | Chaleur | Énergie | Durée par lingot | Coils minimum | Refroidissement |
+|---|---|---|---|---|---|
+| MV | 2 500 K | HV | 1 min 40 | Kanthal | aucun<Ref id="C9449 C9450" /> |
+| HV | 3 300 K | HV | 1 min 55 | Nichrome | 10 s<Ref id="C9451 C9477" /> |
+| EV | 4 400 K | EV | 2 min 20 | TPV | 10 s<Ref id="C9452 C9478" /> |
+| IV | 5 200 K | EV | 2 min 50 | **HSS-G** | 10 s<Ref id="C9453 C9480" /> |
+| LuV | 6 000 K | IV | 3 min 30 | HSS-S ou Naquadah | 20 s<Ref id="C9454 C9481" /> |
+| ZPM | 8 100 K | IV | 4 min | Naquadah Alloy ou Trinium | 20 s<Ref id="C9455 C9482" /> |
+| UV | 9 900 K | LuV | 7 min | **Fluxed Electrum** | 40 s<Ref id="C9456 C9483" /> |
+| UHV | 10 500 K | ZPM | 9 min | Fluxed Electrum **avec une énergie UV** | 80 s<Ref id="C9457 C9484 Q9403" /> |
+| UEV | 11 800 K | UV | 13 min 06 | Infinity | 160 s<Ref id="C9458 C9459 C9460 C9485" /> |
+| UIV | 12 700 K | UHV | 13 min 06 | Hypogen | 160 s<Ref id="C9461 C9462 C9463 C9479" /> |
+| UMV | 13 600 K | UEV | 13 min 06 | Eternal | 160 s<Ref id="C9464 C9465 C9466 C9486" /> |
+
+Le Vacuum Freezer doit être au tier de la base, pas à celui du four : LuV pour la base LuV, UHV pour la base UHV.<Ref id="C9487 C9488" />
+
+*Calcul UHV : 9 901 + 6 × 100 = 10 501 K. Avec une énergie ZPM, 10 401 K ne suffisent pas.*
+
+**Les tensions des Energy Hatches s'additionnent.**<Ref id="C9571" /> Deux hatches ZPM donnent donc le tier UV, et les 100 K de plus.
+
+**Le Volcanus ne connaît pas ce bonus** : la quête l'exclut pour la base UHV avec des coils Fluxed Electrum.<Ref id="Q9403" />
+
+### Le bon gaz
+
+Les durées du tableau sont celles du Nitrogen. Les gaz rares cuisent plus vite et se consomment moins.
+
+| Gaz | Durée | Volume par lingot |
+|---|---|---|
+| Aucun, circuit 1 | × 1,25 | 0 L<Ref id="C9469 C9467" /> |
+| Nitrogen | × 1 | 1 000 L<Ref id="C9470" /> |
+| Helium | × 0,9 | 1 000 L<Ref id="C9476" /> |
+| Argon | × 0,8 | 850 L<Ref id="C9471" /> |
+| Radon | × 0,7 | 700 L<Ref id="C9472" /> |
+| Neon | × 0,6 | 550 L<Ref id="C9473" /> |
+| Krypton | × 0,5 | 400 L<Ref id="C9474" /> |
+| Xenon | × 0,4 | 250 L<Ref id="C9475" /> |
+
+Commence au Nitrogen. Passe au Krypton ou au Xenon dès l'UV, quand un lingot coûte 7 minutes. <Conseil /> Garde ton Helium pour l'étape suivante.
+
+## Étape 3 : le fil fini
+
+Assembler du tier, circuit 9, une Electric Pump du tier par lot.
+
+| Tier | Fils par lot | Petits tuyaux | Fluide | Lingots de base | Four au Nitrogen |
+|---|---|---|---|---|---|
+| MV | 3 | 2 Stainless Steel | 2 000 L d'Helium | 1,5 | 2 min 30<Ref id="C9492 C9493 C9494" /> |
+| HV | 6 | 4 Titanium | 4 000 L | 3 | 6 min<Ref id="C9495 C9496 C9497" /> |
+| EV | 9 | 6 Tungstensteel | 6 000 L | 4,5 | 11 min<Ref id="C9498 C9499 C9500" /> |
+| IV | 12 | 8 Niobium-Titanium | 8 000 L | 6 | 17 min<Ref id="C9501 C9502 C9503" /> |
+| LuV | 15 | 10 Enderium | 12 000 L | 7,5 | 26 min<Ref id="C9509 C9510 C9511" /> |
+| ZPM | 18 | 12 Naquadah | 16 000 L | 9 | 36 min<Ref id="C9512 C9513 C9514" /> |
+| UV | 21 | 14 Neutronium | 20 000 L | 10,5 | 74 min<Ref id="C9515 C9516 C9517" /> |
+| UHV | 24 | 16 Bedrockium | 24 000 L | 12 | 108 min<Ref id="C9518 C9519 C9520" /> |
+| UEV | 27 | 18 Infinity | 28 000 L, **liquide** | 13,5 | 177 min<Ref id="C9521 C9522 C9523" /> |
+| UIV | 30 | 20 Transcendent Metal | 68 L de **SpaceTime** fondu | 15 | 197 min<Ref id="C9525 C9526 C9527" /> |
+| UMV | 33 | 22 SpaceTime | 72 L de SpaceTime fondu | 16,5 | 216 min<Ref id="C9528 C9529 C9530" /> |
+
+*Calcul : fils ÷ 2 = lingots ; lingots × durée du tableau précédent, à la durée de base. Avec un four plus puissant, c'est plus court.*
+
+**Helium gazeux ou liquide ?** De MV à UHV, les deux marchent, à volume égal. Le liquide fait gagner un cinquième du temps d'Assembler : 32 s au lieu de 40 s en IV.<Ref id="C9506 C9507 C9508" /> L'UEV exige le liquide ou 56 L de SpaceTime.<Ref id="C9523 C9524" /> Plus tard, le SpaceTime fondu remplace l'Helium partout et raccourcit nettement la recette.<Ref id="Q9409" />
+
+**D'où vient l'Helium ?** De la poudre d'End Stone ou de la monazite de la Lune.<Ref id="Q9405" /> Oublie l'air : 1 802 cellules pour une seule d'Helium.<Ref id="Q9406" /> Voir aussi [Réserves de liquides](/montages/reserves-de-liquides/).
+
+## À quoi servent les fils
+
+### Les Energy Hatches
+
+| Energy Hatch | Supraconducteur demandé | En fils 1x | Hatches par lot |
+|---|---|---|---|
+| EV et moins | aucun | 0 | -<Ref id="C9547" /> |
+| IV | 1 fil 1x | 1 | 12<Ref id="C9546" /> |
+| LuV | 2 fils 1x | 2 | 7<Ref id="C9548" /> |
+| ZPM | 2 fils 2x | 4 | 4<Ref id="C9549" /> |
+| UV | 2 fils 2x | 4 | 5<Ref id="C9550" /> |
+| UHV | 2 fils 4x | 8 | 3<Ref id="C9551" /> |
+| UEV | 2 fils 4x | 8 | 3<Ref id="C9552" /> |
+| UIV | 2 fils 4x | 8 | 3<Ref id="C9553" /> |
+| UMV | 2 fils 4x | 8 | 4<Ref id="C9554" /> |
+
+Un seul lot suffit donc à ouvrir un tier. L'Energy Hatch UXV reprend du fil UMV : 4 fils 8x, soit 32.<Ref id="C9555" /> Le Dynamo Hatch IV prend, lui, un ressort de **base** : garde quelques lingots de côté.<Ref id="C9556" />
+
+### Les Superconducting Coil Blocks
+
+Ils servent à la fusion. La recette baisse avec le tier du fil :
+
+| Fil 2x utilisé | Quantité | Trinium fondu | Lingots de base |
+|---|---|---|---|
+| LuV | 64 | 1 440 L | 64<Ref id="C11430 C11435" /> |
+| ZPM | 32 | 576 L | 32<Ref id="C11431 C11433" /> |
+| UV | 16 | 288 L | 16<Ref id="C11432 C11434" /> |
+
+*Calcul : un fil 2x vaut deux fils 1x, donc un lingot.* Pour le premier réacteur, tu n'as que le fil LuV. Les suivants se font au fil ZPM ou UV. Voir [Fusion](/avance/fusion/).
+
+### Les câbles sans perte
+
+Aucune perte, aucun dégât au contact, mais pas de version isolée.<Ref id="C9532 C9545 C9544" /> Un fil 1x porte :
+
+| MV | HV | EV | IV | LuV | ZPM | UV | UHV | UEV à UMV |
+|---|---|---|---|---|---|---|---|---|
+| 4 A | 6 A | 8 A | 12 A | 16 A | 24 A | 32 A | 48 A | 64 A<Ref id="C9533 C9534 C9535 C9536 C9537 C9538 C9539 C9540 C9541 C9542 C9543" /> |
+
+Réserve-les aux courtes liaisons très chargées, entre la batterie et tes gros multiblocs. <Conseil /> Pour le reste, la quête UHV propose un matériau bon marché et des pertes acceptées.<Ref id="Q9404" /> Voir [Énergie : choisir](/energie/choisir/) et [TecTech et lasers](/avance/tectech-et-lasers/).
+
+## L'échelle des coils
+
+Un EBF demande 16 coils.<Ref id="C2048" /> Jusqu'à l'Awakened Draconium, chaque Coil Block prend 8 fils 2x du métal, des feuilles isolantes et 144 L du métal précédent, à l'Assembler, circuit 3.<Ref id="C9588 C9587 C9597" />
+
+| Coil | Chaleur | Feuilles pour 16 coils | Fluide par coil | Machine, tier | Fondre le métal demande |
+|---|---|---|---|---|---|
+| Cupronickel | 1 801 K | 128 Mica | 144 L de Tin | LV | -<Ref id="C9564 C9572 C9573" /> |
+| Kanthal | 2 701 K | 192 Mica | 144 L de Cupronickel | MV | 1 800 K<Ref id="C9565 C9574 C9575 C11413" /> |
+| Nichrome | 3 601 K | 256 Mica | 144 L de Kanthal | HV | 2 700 K<Ref id="C9566 C9576 C9577 C11414" /> |
+| TPV | 4 501 K | 320 Mica | 144 L de Nichrome | EV | 3 000 K<Ref id="C9567 C9578 C9579 C11415" /> |
+| HSS-G | 5 401 K | 384 Mica | 144 L de TPV | IV | 4 200 K<Ref id="C9568 C9580 C9581 C9582 C11416" /> |
+| HSS-S | 6 301 K | 448 Mica | 144 L de HSS-G | IV | 5 000 K<Ref id="C9569 C9583 C9584 C9585 C11417" /> |
+| Naquadah | 7 201 K | 512 Mica | 144 L de HSS-S | LuV | 5 000 K<Ref id="C9570 C9586 C9587 C11418" /> |
+| Naquadah Alloy | 8 101 K | 576 Mica | 144 L de Naquadah | LuV | 7 200 K<Ref id="C9557 C9589 C9590 C11419" /> |
+| Trinium | 9 001 K | 128 Naquarite | 144 L de Naquadah Alloy | ZPM | 7 200 K<Ref id="C9558 C9591 C9592 C11420" /> |
+| Fluxed Electrum | 9 901 K | 192 Naquarite | 144 L de Trinium | UV | 9 000 K<Ref id="C9559 C9593 C9594 C11421" /> |
+| Awakened Draconium | 10 801 K | 256 Naquarite | 144 L de Fluxed Electrum | UHV | 9 900 K<Ref id="C9560 C9595 C9596 C11422" /> |
+| Infinity | 11 701 K | 384 Naquarite | 576 L d'Awakened Draconium | Assembly Line, UEV | 10 800 K<Ref id="C9561 C9598 C9599 C11400 C11423" /> |
+| Hypogen | 12 601 K | 512 Naquarite | 576 L d'Infinity | Assembly Line, UIV | fusion<Ref id="C9562 C11404 C11405 C11406 C11428" /> |
+| Eternal | 13 501 K | 1 024 Naquarite | 576 L d'Hypogen | Assembly Line, UMV | SpaceTime, à la DTPF<Ref id="C9563 C11408 C11409 C11410" /> |
+
+**Le compte pour un four** : 128 lingots du métal, et 16 lingots du précédent. À partir de l'Infinity, 64 lingots du précédent.
+
+*Calculs : 16 × 8 fils 2x = 128 lingots ; 16 × 144 L = 16 lingots ; 16 × 576 L = 64 lingots.*
+
+Les anciens coils se récupèrent et se recyclent.<Ref id="Q3607" /> Le Naquarite Universal Insulator Foil est décrit sur la page [ZPM](/progression/zpm/).
+
+### Les trois derniers
+
+- **Infinity** : recherche sur un coil Awakened Draconium, 16 777 216 de calcul, puis 1 circuit UHV par coil.<Ref id="C11402 C11403 C11401" />
+- **Hypogen** : 1 circuit UEV par coil.<Ref id="C11407" /> Le métal sort de la fusion par 36 L, avec 1,2 milliard d'EU au démarrage.<Ref id="C11428 C11429" />
+- **Eternal** : 1 circuit UIV et 1 Eternal Singularity par coil.<Ref id="C11411 C11412" /> Son fil est en SpaceTime,<Ref id="C11444" /> dont la première recette demande déjà des coils Hypogen.<Ref id="C11445" />
+
+## Le chemin sans impasse
+
+Fais les coils dans cet ordre. La colonne de droite dit pourquoi le palier est obligatoire.
+
+| Ordre | Coils | Ce que rien d'autre ne permet |
+|---|---|---|
+| 1 | Kanthal | Nichrome (2 700 K), base MV |
+| 2 | Nichrome | TPV (3 000 K), base HV |
+| 3 | TPV | HSS-G (4 200 K), base EV |
+| 4 | **HSS-G** | base IV (5 200 K), donc le premier Energy Hatch IV |
+| 5 | *HSS-S, facultatif* | base LuV (6 000 K) si tu n'as pas encore le Naquadah |
+| 6 | **Naquadah** | Naquadah Alloy et Trinium (7 200 K) |
+| 7 | *Naquadah Alloy, facultatif* | base ZPM (8 100 K) si tu n'as pas encore le Trinium |
+| 8 | **Trinium** | Naquadria et Fluxed Electrum (9 000 K)<Ref id="C11425 C11421" /> |
+| 9 | **Fluxed Electrum** | base UV, Tritanium, Cosmic Neutronium, Awakened Draconium (9 900 K), base UHV<Ref id="C11426 C11427 C11422" /> |
+| 10 | **Awakened Draconium** | Infinity Catalyst et Infinity (10 800 K)<Ref id="C11424 C11423" /> |
+| 11 | **Infinity** | base UEV |
+| 12 | **Hypogen** | base UIV, SpaceTime |
+| 13 | Eternal | base UMV |
+
+### Sauter un palier : quand c'est rentable
+
+**HSS-S.** La quête dit que ce palier peut se sauter.<Ref id="Q9410" /> Le métal HSS-S reste nécessaire : 16 lingots fondus pour tes coils Naquadah.<Ref id="C9587" /> Les coils Naquadah demandent un Assembler LuV. Fais les HSS-S si la base LuV te bloque avant de l'avoir.
+
+**Naquadah Alloy.** La quête le dit facultatif.<Ref id="Q4620" /> Les coils Trinium couvrent aussi la base ZPM, mais ils veulent un Assembler ZPM et 128 Naquarite Foils.<Ref id="C9592 C9591" /> Si tu as les deux, va droit au Trinium. Sinon, 16 coils Naquadah Alloy débloquent ton Energy Hatch ZPM plus tôt. <Conseil />
+
+**Eternal, pour la seule base UMV.** Des coils Hypogen avec deux Energy Hatches UIV donnent 13 601 K, soit 1 K de marge.
+
+*Calcul : deux hatches UIV comptent comme le tier UMV, dix tiers au-dessus de MV : 12 601 + 1 000 = 13 601 K.*
+
+### Trois fausses impasses
+
+- **« Il faut du supraconducteur UV pour chauffer à l'UV. »** Non : la base UV se cuit en LuV, avec des coils Fluxed Electrum.<Ref id="C9456" />
+- **« Il faut un Energy Hatch UV pour la base UHV. »** Deux Energy Hatches ZPM donnent le même tier.<Ref id="C9571" />
+- **« Les coils Infinity veulent de l'UEV, l'Energy Hatch UEV veut des coils Infinity. »** L'Assembly Line accepte une recette un tier au-dessus de ses hatches, si la puissance totale suffit : deux Energy Hatches UHV font l'affaire.<Ref id="C11446 C11447" /> La même règle vaut pour l'Hypogen avec de l'UEV, et pour l'Eternal avec de l'UIV.
+
+## En UIV : la DTPF remplace la chaîne
+
+La Dimensionally Transcendent Plasma Forge (DTPF) sort la base **directement fondue**, sans mélange, cuisson ni refroidissement.<Ref id="Q9407" /> Il ne reste que le moulage, le fil et l'Assembler.
+
+| Base | Coils minimum de la DTPF |
+|---|---|
+| LuV | Awakened Draconium<Ref id="C11437" /> |
+| UHV | Infinity<Ref id="C11438" /> |
+| UEV et UIV | Hypogen<Ref id="C11440 C11439" /> |
+| UMV | Eternal<Ref id="C11441" /> |
+
+La recette LuV prend le circuit 6 : mets-le, ou elle entre en conflit avec d'autres.<Ref id="C11436 Q9408" />
+
+**Pour la base UMV, c'est la voie à prévoir.** L'EBF a bien une recette, mais elle part d'une poudre dont la fabrication directe est à vérifier dans NEI.
+
+## Automatiser avec AE2
+
+### Le poste
+
+Un EBF avec son sous-réseau, un Vacuum Freezer, un Mixer, un Wiremill et un Assembler. Le même poste sert à tous les tiers : seuls les coils et la tension changent.
+
+<Schema id="supra-poste" legende="En vert, le sous-réseau de l'EBF : un ME Fluid Storage Bus pour le gaz, un ME Storage Bus pour la poudre. Le Vacuum Freezer reçoit ses lingots d'une ME Interface posée contre son Input Bus. Au sud, Mixer, Wiremill et Assembler, puis les tanks de Nitrogen et d'Helium. En orange, le câble EU. Le contrôleur dessiné est celui de ton réseau principal." />
+
+Le poste prend **10 canaux** : 7 machines et interfaces, 2 tanks et le Level Maintainer.
+
+1. **Monte l'EBF** comme sur [Ligne de titane](/montages/ligne-titane/), avec le circuit 11 dans son Input Bus.<Ref id="C2049 C9468" />
+2. **Relie le Vacuum Freezer** : ME Interface contre l'Input Bus, Output Bus (ME) en sortie.
+3. **Pose les trois machines simples**, face de sortie contre leur ME Dual Interface et face avant ailleurs, car rien n'entre par elle.<Ref id="C618" /> Active les sorties automatiques.<Ref id="C615 C617" />
+4. **Règle les circuits** : 2 dans le Mixer, 1 dans le Wiremill, 9 dans l'Assembler.
+5. **Verrouille les deux tanks**, avec un ME Fluid Storage Bus filtré.<Ref id="C2117" />
+6. **Respecte les tensions.** Le plan montre un seul câble : tout doit alors être au même tier. Si ton four est en IV et tes machines en LuV, tire deux lignes.
+
+| Pattern, exemple en LuV | Va dans | Entrées | Sortie |
+|---|---|---|---|
+| Poudre | Mixer, circuit **3** | 4 Indium, 2 Tin, 2 Barium, 1 Titanium, 7 Copper, 14 000 L d'Oxygen | 30 poudres |
+| Lingot chaud | EBF | 1 poudre, 1 000 L de Nitrogen | 1 lingot chaud |
+| Lingot | Vacuum Freezer | 1 lingot chaud | 1 lingot |
+| Fil de base | Wiremill | 1 lingot | 2 fils 1x |
+| Fil fini | Assembler | 15 fils de base, 10 petits tuyaux d'Enderium, 1 Electric Pump LuV, 12 000 L d'Helium | 15 fils |
+
+| Ligne du Level Maintainer | Seuil | Lot |
+|---|---|---|
+| Lingot de base du tier actuel | 32 | 8 |
+| Fil fini du tier actuel | un lot | un lot |
+| Lingot de base du tier précédent | 16 | 8 |
+
+Seuils au choix. <Conseil /> Mets le seuil sur le **lingot de base** : c'est le four qui est lent, et le lingot sert aussi aux ressorts des Dynamo Hatches.
+
+**Les pompes** ont leur propre recette d'Assembler ou de ligne d'assemblage. Garde-en deux d'avance par tier, sinon la commande de fil attend.
+
+### Les coils à la commande
+
+Ajoute un second Assembler, circuit 3, avec trois entrées : fils 2x, feuilles, métal précédent fondu. Le fil 2x sort du Wiremill au circuit 2.<Ref id="C9491" /> Donne-lui donc un second Wiremill, ou fais tes fils 2x à la main. Commande 16 coils d'un coup, puis arrête : personne n'a besoin d'un stock de coils. <Conseil />
+
+## Recommandé
+
+<Recommande>
+- **Lancer la base du tier suivant dès que les coils le permettent.** En UHV, un lot occupe le four 108 minutes au Nitrogen.
+- **Ajouter des EBF en parallèle, tous avec les bons coils**, plutôt qu'un seul four surpuissant. <Conseil />
+- **Stocker l'Helium dès l'EV.** Un lot de fil IV en boit 8 000 L.<Ref id="C9503" />
+- **Deux Energy Hatches par EBF**, pour gagner un tier de tension et 100 K.<Ref id="C9571 C2041" />
+- **Refaire tes Superconducting Coil Blocks au fil ZPM ou UV** pour les réacteurs suivants.<Ref id="C11431 C11432" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Câbler toute la base en supraconducteur IV.** Chaque lot de 12 fils mange une pompe IV.<Ref id="C9505" />
+- **Prendre le fil de base pour le fil fini.** Même forme, mais il perd du courant.<Ref id="C9531" />
+- **Laisser le circuit 2 dans le Mixer pour le LuV.** Il faut le 3.<Ref id="C9420" />
+- **Fabriquer 16 coils HSS-S et 16 Naquadah Alloy par réflexe.** Regarde d'abord si le palier suivant est déjà à portée.
+- **Passer la base UHV au Volcanus** avec des coils Fluxed Electrum.<Ref id="Q9403" />
+</AEviter>
+
+## Pièges et pannes
+
+- **L'EBF ne part pas alors que les coils semblent bons.** Il manque 1 K : 9 900 K demandent 9 901, pas les 9 001 du Trinium. Compte aussi le bonus d'énergie.
+- **La base UHV refuse de cuire.** Tu es à 10 401 K, en énergie ZPM. Passe à deux Energy Hatches ZPM.
+- **Le four cuit, mais 25 % plus lentement.** Il tourne au circuit 1, sans gaz.<Ref id="C9469" />
+- **Le lingot chaud s'accumule.** Le Vacuum Freezer est d'un tier trop bas : il lui faut celui de la base.<Ref id="C9487" />
+- **L'Assembler refuse l'Helium gazeux.** En UEV, seule la forme liquide passe.<Ref id="C9523" />
+- **Le fil fini manque toujours.** La pompe du tier n'est pas en stock.
+- **Une machine explose au premier lancement.** Elle est branchée sur le câble du four, un tier trop haut.
+
+## Sources
+
+<Sources />

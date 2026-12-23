@@ -1,0 +1,313 @@
+{
+  "pbi-ligne": {
+    "alt": "La ligne PBI : deux Large Chemical Reactors côte à côte au nord, chacun avec son sous-réseau, et au sud un Mixer, une Canning Machine, un Electrolyzer et deux Super Tanks, reliés à une ligne de câble ME avec contrôleur et à un câble EV.",
+    "canaux": 10,
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "P": "casing",
+      "o": "coil",
+      "h": "bus-entree:h",
+      "n": "hatch-energie:n",
+      "w": "maintenance:o",
+      "m": "maintenance:e",
+      "1": "hatch-entree-fluide:e",
+      "3": "hatch-entree-fluide:o",
+      "O": "hatch-me-fluide:s",
+      "x": "smart@B+storage-bus-fluide:o",
+      "y": "smart@B+storage-bus-fluide:o+fibre:e",
+      "z": "smart@B+storage-bus-fluide:o+interface:s",
+      "X": "smart@R+storage-bus-fluide:e",
+      "Y": "smart@R+storage-bus-fluide:e+fibre:o",
+      "Z": "smart@R+storage-bus-fluide:e+interface:s",
+      "G": "machine:n",
+      "H": "machine:n",
+      "J": "machine:n",
+      "U": "tank",
+      "s": "smart+storage-bus-fluide:s",
+      "L": "level-maintainer",
+      "a": "batterie",
+      "4": "bus-entree:o",
+      "W": "smart@R+storage-bus:e"
+    },
+    "noms": {
+      "K": "Large Chemical Reactor",
+      "P": "PTFE Pipe Casing",
+      "#": "Chemically Inert Machine Casing",
+      "I": "ME Dual Interface",
+      "G": "Mixer EV : Nitration Mixture",
+      "H": "Canning Machine : cellules de Sulfuric Acid",
+      "J": "Electrolyzer EV : Hydrochloric Acid",
+      "T": "Super Tank de Phenol",
+      "U": "Super Tank de Chlorine",
+      "a": "Battery Buffer EV"
+    },
+    "vues": [
+      {
+        "titre": "La ligne complète : 10 canaux sur le réseau principal",
+        "etages": [
+          [
+            "eeeeeeeeeeeea",
+            "nn1x.X3nn..e.",
+            "w#1ySY3#m..e.",
+            "O#1zSZ3#O..e.",
+            "S..ISI..S.Le.",
+            "SSSSSSCSSSSe.",
+            "I.I.I.E.s.se.",
+            "G.H.J.e.T.Ue.",
+            "eeeeeeeeeeee."
+          ]
+        ],
+        "ajouts": [
+          {
+            "x": 0,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 2,
+            "s": "P"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 3,
+            "s": "K"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 3,
+            "s": "h"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 2,
+            "s": "P"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 3,
+            "s": "K"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 2,
+            "s": "4"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 5,
+            "y": 1,
+            "z": 2,
+            "s": "W"
+          }
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 3.6,
+            "z": 2.5,
+            "texte": "LCR A : circuit 1"
+          },
+          {
+            "x": 7.5,
+            "y": 3.6,
+            "z": 2.5,
+            "texte": "LCR B : circuit 9"
+          },
+          {
+            "x": 2.5,
+            "y": 1.8,
+            "z": 7.5,
+            "texte": "Mélange, cellules, chlore"
+          },
+          {
+            "x": 9.5,
+            "y": 1.8,
+            "z": 7.5,
+            "texte": "Tanks tampons"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+---
+title: PBI, Kevlar et polymères de fin de partie
+description: Le PPS et le PBI recette par recette en 2.9.3, une ligne PBI complète en sous-réseau AE2 avec bilan et plan, puis le Kevlar et le Radox, à préparer en UV et en UHV.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : le PPS isole les gros câbles, le PBI entre dans toutes les coques de ZPM à UMV, le Kevlar et le Radox prennent la suite.
+- **Tier conseillé** : PPS en fin d'EV, PBI en IV, Kevlar en UV, Radox en UHV.<Ref id="Q9200 C7180 Q9205 Q9206" />
+- **Prérequis** : la page [Plastiques, caoutchoucs et acides](/lignes/plastiques/), avec ses acides en stock, et la méthode d'[Intégrer une ligne au réseau](/lignes/integrer-au-reseau/).
+- **À retenir** : dans le PBI, le chlore, le Sulfuric Acid et le Phenol tournent en boucle. Tu ne consommes que du Benzene, du Methane, de l'Ammonia, de l'Oxygen et quelques poudres.
+
+En EV, lis la partie PPS et construis-la. Pour le PBI, prépare seulement les stocks de Benzene, d'Ammonia et d'acides. Garde le Kevlar et le Radox pour plus tard. <Conseil />
+
+## Quel polymère, quand, pour quoi
+
+Un lingot ou une plaque vaut 144 L.<Ref id="Q7007" />
+
+| Polymère | Quand | Usages vérifiés |
+|---|---|---|
+| Polyphenylene Sulfide (PPS) | fin EV | Feuilles d'isolant des câbles de tier supérieur<Ref id="Q9200 C9261" /> |
+| Polybenzimidazole (PBI) | IV | 288 L par Hull ZPM, UV et UHV, 576 L par Hull UEV, UIV et UMV<Ref id="C4402 C9266 C9267 C9268 C9269 C9270" /> |
+| Kevlar | UV | 576 L par Hull UXV, panneaux solaires ZPM et UV, lingots de fusée T9<Ref id="C9271 C9277 C9278 C9329" /> |
+| Radox Polymer | UHV | Supraconducteurs UIV et UMV, hatches UEV et suivants, Dyson Swarm<Ref id="Q9206" /> |
+| Polystyrene | HV | Plaques des BioLabs<Ref id="C9284" /> |
+| Polyurethane Resin | UV | Seulement une étape du Kevlar<Ref id="C9300" /> |
+
+**Le Kapton n'existe pas en 2.9.3** : ni matériau ni recette à ce nom. Si un tutoriel t'en demande, il parle d'une autre version ou d'un autre pack.
+
+Le PBI a d'autres usages : 8 Plastic Circuit Boards par plaque,<Ref id="C7011" /> 2 Duct Tapes par plaque,<Ref id="C9272 C9273" /> et 288, 576 puis 864 L dans les panneaux solaires EV, IV et LuV.<Ref id="C9274 C9275 C9276" />
+
+La PCB Factory classe aussi ses plastiques par rang : PTFE 3, Epoxid renforcé de fibre 5, PBI 6, Kevlar 7, Radox 8.<Ref id="C9279 C9280 C9281 C9282 C9283" /> Voir [Circuits avancés](/avance/circuits-avances/).
+
+## PPS : la ligne à finir en EV
+
+| Étape | Entrées | Sorties | Machine, durée, tier |
+|---|---|---|---|
+| Sodium Sulfide | 2 Sodium Dust, 1 Sulfur Dust | 3 poudres | Chemical Reactor, 3 s, LV<Ref id="C7174 C7175 C7176" /> |
+| Dichlorobenzene | 1 000 L de Benzene, 4 000 L de Chlorine, circuit 2 | 1 000 L, 2 000 L de Hydrochloric Acid | LCR, 12 s, LV<Ref id="C7170 C7171 C7172 C7173" /> |
+| PPS | 3 Sodium Sulfide Dust, 8 000 L d'Oxygen, 1 000 L de Dichlorobenzene | **1 500 L**, 4 Salt | LCR, 12 s, HV<Ref id="C7165 C7166 C7167 C7168 C7169 C7198" /> |
+
+LCR veut dire Large Chemical Reactor. Avec de l'Air au lieu de l'Oxygen, tu n'obtiens que 1 000 L.<Ref id="C7169" />
+
+**Le sel et l'acide referment la boucle.** L'électrolyse des 4 Salt rend 2 000 L de Chlorine, celle des 2 000 L d'acide aussi.<Ref id="C2022 C2024 C7084 C7085" /> Tu retrouves donc tes 4 000 L de Chlorine. Le sodium du sel se retrouve de la même façon.
+
+*Bilan d'un lot de 1 500 L, soit 10,4 plaques : 1 000 L de Benzene, 1 Sulfur Dust et 8 000 L d'Oxygen consommés.*
+
+**Pour les câbles**, coupe les plaques en feuilles. Un câble 1x prend 1 feuille de PPS et 72 L de Silicone ou de SBR, circuit 24.<Ref id="C9261 C9262 C9263" /> Une petite poudre isolante en plus fait tomber le caoutchouc à 36 L.<Ref id="C9264 C9265" /> Un câble plus gros multiplie le tout.
+
+Quantité de départ : 128 plaques, soit 18 432 L ou 13 lots. <Conseil />
+
+## PBI : les neuf recettes
+
+Toutes passent au LCR, sauf la Nitration Mixture. Les lignes « par 9 » sont les grands lots à préférer.
+
+| N° | Produit | Entrées | Sorties | Circuit, durée, tier |
+|---|---|---|---|---|
+| 1 | Chlorobenzene | 1 000 L de Benzene, 2 000 L de Chlorine | 1 000 L, 1 000 L de Hydrochloric Acid | 1, 12 s, LV<Ref id="C9200 C9201 C9202 C9203" /> |
+| 2 | Nitration Mixture (Mixer) | 1 cellule de Sulfuric Acid, 1 000 L de Nitric Acid | 2 000 L, 1 cellule vide | 1, 24 s, 2 EU/t<Ref id="C9204 C9205 C9206 C9207 C9208" /> |
+| 3 | Nitrochlorobenzene | 1 000 L de Chlorobenzene, 2 000 L de Nitration Mixture | 1 000 L, 1 000 L de Diluted Sulfuric Acid | 1, 5 s, HV<Ref id="C9209 C9210 C9213 C9211 C9212" /> |
+| 4 | Dichlorobenzidine, par 9 | 1 Copper Dust, 18 000 L de Nitrochlorobenzene | 9 000 L | 9, 90 s, EV<Ref id="C9214 C9215 C9216 C9217 C9218" /> |
+| 5 | Diaminobenzidine | 1 000 L de Dichlorobenzidine, 2 000 L d'Ammonia, 1 Zinc Dust | 1 000 L, 2 000 L de Hydrochloric Acid | aucun, 5 s, IV<Ref id="C9220 C9221 C9222 C9223" /> |
+| 6 | Dimethylbenzene | 1 000 L de Benzene, 2 000 L de Methane | 1 000 L, 4 000 L d'Hydrogen | 1, 200 s, MV<Ref id="C9224 C9225 C9226 C9227" /> |
+| 7 | Phthalic Acid, par 9 | 9 000 L de Dimethylbenzene, 54 000 L d'Oxygen, 1 Potassium Dichromate Dust | 9 000 L, 18 000 L de Water | aucun, 45 s, EV<Ref id="C9228 C9229 C9230 C9231 C9232" /> |
+| 8 | Diphenyl Isophtalate | 1 000 L de Phthalic Acid, 1 000 L de Sulfuric Acid, 2 000 L de Phenol | 1 000 L, 1 000 L de Diluted Sulfuric Acid | aucun, 5 s, IV<Ref id="C9237 C9238 C9239 C9240" /> |
+| 9 | **PBI** | 1 000 L de Diphenyl Isophtalate, 1 000 L de Diaminobenzidine | **1 000 L**, 2 000 L de Phenol | aucun, 5 s, IV<Ref id="C9241 C9243 C9242 C9244" /> |
+
+### Les réactifs à préparer
+
+- **Potassium Dichromate** : 10 Saltpeter et 8 Chromium Trioxide donnent 11 poudres au LCR, avec 2 000 L de Nitric Oxide et 3 000 L d'Oxygen, 5 s, HV.<Ref id="C9253 C9254 C9255 C9256" /> Une poudre sert à 9 000 L de PBI. Un seul lot te donne donc 99 000 L, soit 687 plaques : fais-le à la main.
+- **Chromium Trioxide** : 1 Chrome Dust et 2 000 L d'Oxygen donnent 3 Chromium Dioxide, circuit 1, 40 s, LV.<Ref id="C9245 C9246 C9247 C9248" /> Puis 3 Chromium Dioxide et 1 000 L d'Oxygen donnent 4 Chromium Trioxide, circuit 1, 5 s, MV.<Ref id="C9249 C9250 C9251 C9252" />
+- **Phenol** : il ne sert que d'amorce, le PBI le rend en entier. 1 000 L de Chlorobenzene et 1 000 L de Water, circuit 1, en donnent 1 000 L en 12 s, LV.<Ref id="C9257 C9258 C9259 C9260" />
+- **Nitric Acid** : 1 000 L d'Ammonia et 4 000 L d'Oxygen au LCR, circuit 24.<Ref id="C7067 C7068 C7069" />
+- **Dimethylbenzene** : il sort aussi de la distillation du Wood Tar.<Ref id="Q9203" />
+
+**Raccourci si tu as du goudron de houille** : 5 Lithium Dust et 2 000 L de Naphthalene donnent 2 500 L de Phthalic Acid, en 16 s, LV.<Ref id="C9233 C9234 C9235 C9236" /> Tu sautes les étapes 6 et 7, mais tu consommes du lithium.
+
+### Le bilan
+
+| Pour 9 000 L de PBI (62,5 plaques) | Quantité | Sort de la boucle |
+|---|---|---|
+| Benzene | 27 000 L | non |
+| Methane | 18 000 L | non |
+| Ammonia | 36 000 L, dont 18 000 L en Nitric Acid | non |
+| Oxygen | 153 000 L | non |
+| Zinc, Copper, Potassium Dichromate, Sulfur | 9, 1, 1 et 9 poudres | non |
+| Chlorine | 36 000 L | rendu par l'électrolyse de 36 000 L d'acide |
+| Sulfuric Acid | 27 000 L | rendu par la reconcentration |
+| Phenol | 18 000 L | rendu par le PBI |
+
+*Calculs. Benzene : 18 000 (étape 1) + 9 000 (étape 6). Oxygen : 54 000 (étape 7) + 18 × 4 000 (Nitric Acid) + 27 000 (reconcentration). Hydrochloric Acid : 18 000 (étape 1) + 18 000 (étape 5). Diluted Sulfuric Acid : 18 000 (étape 3) + 9 000 (étape 8).*
+
+La reconcentration rend 3 000 L de Sulfuric Acid pour 3 000 L d'acide dilué, 1 Sulfur Dust et 3 000 L d'Oxygen, au LCR, circuit 23.<Ref id="C7073 C7074" /> L'électrolyse rend 1 000 L de Chlorine par 1 000 L de Hydrochloric Acid.<Ref id="C7084 C7085" /> Il reste 36 000 L d'Hydrogen de l'étape 6, et 36 cellules de l'électrolyse, à brûler ou à réutiliser.
+
+## La ligne PBI en sous-réseau
+
+### Le principe
+
+Deux LCR se partagent les huit recettes. Chacun garde un seul numéro de circuit.
+
+| LCR | Circuit | Recettes | Particularité |
+|---|---|---|---|
+| **A**, aromatiques | 1 | 1, 3 et 6 | Fluides seulement |
+| **B**, finition | 9 | 4, 5, 7, 8 et 9 | Prend aussi trois poudres : Copper, Zinc, Potassium Dichromate |
+
+Les recettes 5, 7, 8 et 9 ne demandent aucun circuit : celui qui reste en place pour la recette 4 ne les gêne pas. Aucune recette ne prend plus de trois fluides, donc trois Input Hatches suffisent.
+
+Un LCR lit l'IV avec un Energy Hatch IV, ou avec deux EV.<Ref id="Q7014" /> L'Energy Hatch IV vient après la ligne de platine :<Ref id="Q9202" /> **commence avec deux hatches EV par LCR**. Tout le poste reste alors sur un seul câble EV.
+
+### Ce qu'il te faut
+
+| Bloc | Quantité | Remarque |
+|---|---|---|
+| Large Chemical Reactor | 2 | même forme que sur la page Plastiques<Ref id="C7193" /> |
+| Energy Hatch EV | 4 | deux par LCR |
+| Input Hatch HV | 6 | 64 000 L chacun : les 54 000 L d'Oxygen tiennent<Ref id="C7190 C9229" /> |
+| Input Bus | 2 | celui de A ne sert qu'au circuit |
+| Output Hatch (ME) | 2 | tier EV<Ref id="C801 C806" /> |
+| Mixer, Canning Machine, Electrolyzer | 1 de chaque, en EV | |
+| ME Dual Interface | 5 en bloc, 2 en plaque | |
+| ME Fluid Storage Bus | 8 | 6 sur les hatches, 2 sur les tanks |
+| ME Storage Bus | 1 | sur l'Input Bus de B |
+| Advanced Blocking Card | 2 | une dans chaque Dual Interface en plaque |
+| Super Tank | 2 | Phenol et Chlorine |
+| Quartz Fiber, ME Level Maintainer | 2 et 1 | |
+
+### Plan
+
+<Schema id="pbi-ligne" legende="Au nord, le LCR A à gauche avec son sous-réseau vert, le LCR B à droite avec le sien en magenta. Le câble magenta monte d'un bloc pour atteindre l'Input Bus de B. Au sud, Mixer, Canning Machine, Electrolyzer, puis les tanks de Phenol et de Chlorine. En orange, le câble EV. Le contrôleur dessiné est celui de ton réseau principal." />
+
+La ligne prend **10 canaux** sur le réseau principal. La reconcentration de l'acide n'est pas dessinée : c'est un troisième LCR, circuit 23, monté comme B.
+
+### Montage
+
+1. **Monte les deux LCR.** Circuit 1 dans l'Input Bus de A, circuit 9 dans celui de B. La case du circuit est à part : rien ne la vide de l'extérieur.<Ref id="C2049 C9371" />
+2. **Pose les ME Fluid Storage Bus** sur les trois Input Hatches de chaque LCR, **sans filtre** : ici, un hatch change de fluide selon la recette.
+3. **Pose le ME Storage Bus** sur l'Input Bus de B.
+4. **Règle tous ces bus** en Bidirectional, avec Report Inaccessible Items sur Yes. Le réseau voit ainsi ce qui attend dans les hatches.<Ref id="C6005 C6006 C6008" />
+5. **Mets une Advanced Blocking Card** dans chaque Dual Interface en plaque, et active le Blocking Mode de la Dual Interface d'en face, côté réseau principal.<Ref id="Q905 C917" /> Le réglage par défaut de la carte ignore les circuits : garde-le.<Ref id="C608" />
+6. **Alimente** chaque sous-réseau par une Quartz Fiber.<Ref id="Q24" />
+7. **Pose les trois machines simples**, face de sortie contre leur Dual Interface et face avant ailleurs,<Ref id="C618" /> sorties automatiques activées.<Ref id="C615 C617" /> Circuit 1 dans le Mixer et l'Electrolyzer.
+8. **Pose les deux tanks**, verrouillés, avec un ME Fluid Storage Bus filtré et une priorité haute.<Ref id="C37 C2117" />
+
+*Tu dois voir* : 4 canaux sur le sous-réseau vert, 5 sur le magenta, 10 sur le réseau principal.
+
+### Patterns
+
+Encode par grands lots : AE2 fait alors un seul envoi au lieu de neuf.
+
+| Pattern | Va dans | Entrées | Sortie à encoder |
+|---|---|---|---|
+| Chlorobenzene | A | 18 000 L de Benzene, 36 000 L de Chlorine | 18 000 L |
+| Nitrochlorobenzene | A | 18 000 L de Chlorobenzene, 36 000 L de Nitration Mixture | 18 000 L |
+| Dimethylbenzene | A | 9 000 L de Benzene, 18 000 L de Methane | 9 000 L |
+| Dichlorobenzidine | B | 1 Copper Dust, 18 000 L de Nitrochlorobenzene | 9 000 L |
+| Phthalic Acid | B | 1 Potassium Dichromate Dust, 9 000 L de Dimethylbenzene, 54 000 L d'Oxygen | 9 000 L |
+| Diaminobenzidine | B | 9 Zinc Dust, 9 000 L de Dichlorobenzidine, 18 000 L d'Ammonia | 9 000 L |
+| Diphenyl Isophtalate | B | 9 000 L de Phthalic Acid, 9 000 L de Sulfuric Acid, 18 000 L de Phenol | 9 000 L |
+| PBI | B | 9 000 L de Diphenyl Isophtalate, 9 000 L de Diaminobenzidine | 9 000 L |
+| Nitration Mixture | Mixer | 1 cellule de Sulfuric Acid, 1 000 L de Nitric Acid | 2 000 L |
+| Cellule d'acide | Canning Machine | 1 cellule vide, 1 000 L de Sulfuric Acid | 1 cellule |
+| Chlore | Electrolyzer | 1 cellule vide, 1 000 L de Hydrochloric Acid | 1 000 L de Chlorine |
+
+**N'encode pas les sous-produits** : Phenol, acides, Hydrogen, Water et cellules vides. Toute sortie encodée devient commandable,<Ref id="C2068" /> et AE2 lancerait du PBI pour obtenir du Phenol. Ils reviennent au réseau quand même.
+
+| Ligne du Level Maintainer | Seuil | Lot |
+|---|---|---|
+| PBI fondu | 36 000 L, soit 250 plaques | 9 000 L |
+| Chlorine | 72 000 L | 8 000 L |
+| Nitration Mixture | 72 000 L | 8 000 L |
+
+Seuils au choix. <Conseil /> **Amorce** avec 18 000 L de Phenol, 36 000 L de Chlorine, 27 000 L de Sulfuric Acid et 64 cellules vides. Sans ce stock, la première commande échoue au calcul.
+
+### Débit
+
+| Machine | Temps pour 62,5 plaques | Charge |
+|---|---|---|
+| LCR B | 22,5 + 11,25 + 135 = **169 s** | 100 % |
+| Electrolyzer EV | 36 × 4,5 s = 162 s | 96 % |
+| Mixer EV | 18 × 3 s = 54 s | 32 % |
+| LCR A | 28 + 6 + 1 = 35 s | 21 % |
+
+*Calculs : le LCR divise la durée par 4 à chaque tier,<Ref id="C7185" /> une machine simple par 2.<Ref id="C2053" /> Recettes 4 et 7 : 90 ÷ 4 et 45 ÷ 4. Recettes 5, 8 et 9 : 27 × 5 s. Recette 6 : 9 × 200 ÷ 64. Recette 3 : 18 × 5 ÷ 16. Electrolyzer : 36 s ÷ 8. Mixer : 24 s ÷ 8.*
+
+Au mieux, compte **environ 1 300 plaques par heure**, moins les temps d'envoi d'AE2. Une coque ZPM en demande 2 : la ligne peut dormir l'essentiel du temps.
+
+Courant : 2 × 7 680 EU/t pour les LCR et 3 × 1 920 au plus pour les machines, soit 21 120 EU/t. Prévois 11 A en EV.
+
+## Kevlar : à préparer en UV
+
+La quête compte 52 étapes.<Ref id="Q9204" /> Commence par la fin, elle te dit ce qu'il faut vraiment.
+
+| Étape | Entrées | Sortie | Machine, durée, tier |
+|---|---|---|---|
+| Liquid Crystal Kevlar | 1 Calcium Chloride, 9 ParaPhenylenediamine, 9 Terephthaloyl Chloride, 1 000 L de N-Methyl-2-Pyrrolidone, circuit 1 | 9 000 L, 2 000 L de Diluted Hydrochloric Acid | LCR, 30 s, UV<Ref id="C9285 C9286 C9287 C9288 C9289 C9290 C9291" /> |
+| Kevlar Fiber | 144 L de Liquid Crystal Kevlar, Spinneret | 8 fibres | Fluid Solidifier, 40 s, EV<Ref id="C9292 C9293 C9294 C9295" /> |
+| Woven Kevlar | 8 fibres, circuit 8 | 1 | Assembler, 15 s, EV<Ref id="C9296 C9297 C9298" /> |
+| **Plaque de Kevlar** | 1 Woven Kevlar, 1 000 L de Polyurethane Resin | 1 plaque | Chemical Bath, 60 s, LV<Ref id="C9299 C9300 C9301" /> |
+| Polyurethane Resin | 1 Kevlar Catalyst, 1 Pentaerythritol, 5 Diphenylmethane Diisocyanate, 4 000 L d'Ethylene Glycol, 1 000 L de Silicon Oil, circuit 1 | 1 000 L | LCR, 10 s, UV<Ref id="C9302 C9303 C9304 C9305 C9306 C9307" /> |
+
+**La résine est le vrai coût.** Une plaque demande 144 L de Liquid Crystal Kevlar, mais 1 000 L de résine. Un lot de 9 000 L de cristal liquide fait 62 plaques, qui boivent 62 lots de résine.
+
+Les deux poudres du cristal liquide :
+
+- **ParaPhenylenediamine** : 1 000 L de 4-Nitroaniline, 6 000 L d'Hydrogen, 100 L de Nitrogen Dioxide et 1 Palladium Dust donnent 16 poudres et 2 000 L de Water, 20 s, UV.<Ref id="C9308 C9309 C9310 C9311 C9312 C9313 C9314" /> Le palladium est consommé.
+- **Terephthaloyl Chloride** : 18 000 L de Thionyl Chloride, 5 000 L de Dimethyl Terephthalate et 6 000 L de Carbon Dioxide donnent 112 poudres, 20 s, EV.<Ref id="C9315 C9316 C9317 C9318 C9319 C9321" /> Il en sort 22 000 L de Diluted Hydrochloric Acid et 18 000 L de Sulfur Dioxide : prévois où les mettre.<Ref id="C9320" />
+
+Plusieurs étapes demandent un LCR en UV, dont la Methylamine seule, 75 s par 1 000 L.<Ref id="C9291 C9307 C9313 C9322 C9323" /> Le reste de l'arbre se lit dans NEI, recette par recette.
+
+**L'abeille Kevlar** saute la chaîne, mais elle arrive tard. Elle naît du croisement Oil et Infinity Catalyst, à 4 %, avec un Replicator UHV comme bloc exigé.<Ref id="C9327 C9328" /> Ses produits, 7,5 % de rayons et 1 % de nuggets, ne sortent qu'au Mega Apiary.<Ref id="C9324 C9325 C9326" />
+
+Ordre conseillé : <Conseil />
+1. Une première série à la main, avec des LCR partagés et les patterns par lots.
+2. La résine en ligne automatique dès que tu dépasses quelques dizaines de plaques.
+3. Le Quantum Force Transformer en UIV, voir plus bas, plutôt qu'une ligne géante.
+
+## Radox : à lancer dès l'UHV
+
+Peu de chimie, mais des étapes très lentes. La quête suggère un Mega multibloc.<Ref id="Q9207" />
+
+| Étape | Entrées | Sorties | Machine, durée, tier |
+|---|---|---|---|
+| Xenoxene | 16 Antimony Trioxide, 16 Osmium, 20 L d'Oil, culture Xenoxene Xenoxsis | 20 L | Bacterial Vat, 3 min, UEV, verre de rang 8, radiations d'Enriched Naquadah<Ref id="C9331 C9332 C9333 C9334" /> |
+| Raw Radox | 64 Barnarda C Logs, 1 000 L de Xenoxene, circuit 24 | 1 000 L, 8 Ash | Pyrolyse Oven ou Industrial Coke Oven, 3 min, UV<Ref id="C9335 C9336 C9337 C9338" /> |
+| Distillation | 5 000 L de Raw Radox | 500 L de Super Light, 300 L de Light, 150 L de Heavy, 100 L de Super Heavy, et 7 autres fluides | Distillation Tower, 40 s, UHV<Ref id="C9339 C9340 C9341 C9342 C9343 C9344" /> |
+| Craquage | 100 L de Super Light, 1 L de plasma de Silver, circuit 24 | 100 L de Cracked Radox | Oil Cracker, 25 s, UV<Ref id="C9345 C9346" /> |
+| Radox Gas | 1 000 L de Cracked Radox | 100 L, 200 L de Light | Distillation Tower, 30 s, UV<Ref id="C9349 C9350" /> |
+| **Radox Polymer** | 2 160 L de Radox Gas, 7 500 L de plasma d'Oxygen, 100 L de plasma de Titanium, circuit 2 | 720 L | LCR seulement, 30 s, UV<Ref id="C9351 C9352 C9353 C9354" /> |
+
+**Recycle les coupes.** Au craqueur, 100 L de Light donnent 50 L de Super Light, et 100 L de Heavy donnent 20 L de Light.<Ref id="C9347 C9348" />
+
+*Calcul pour 720 L de polymère : 2 160 L de Radox Gas demandent 21 600 L de Cracked. Sans recyclage, il faut 216 000 L de Raw Radox. Avec le recyclage du Light et du Heavy, 1 L de Raw rend 0,148 L de Super Light : environ 146 000 L suffisent, soit 9 400 bûches.*
+
+Les plasmas viennent de la fusion : Aluminium et Fluorine pour le Titanium, avec 180 millions d'EU au démarrage ; plasma de Boron et Lithium pour l'Oxygen ; plasma d'Helium et Lithium pour le Boron.<Ref id="C9355 C9356 C9357 C9358" /> Voir [Fusion](/avance/fusion/).
+
+**Combien t'en faut-il ?** Un Input Hatch UEV n'en prend que 4 L, puis la dose double à chaque tier.<Ref id="C9359 C9360" /> La base du supraconducteur UIV en prend 4 poudres pour 25.<Ref id="C9361" /> Le lingot de fusée T9 en prend 576 L.<Ref id="C9330" /> Vise un premier lot de 720 L, pas une usine. <Conseil />
+
+Avant de partir de Barnarda C, prends des pousses et de la terre pour tes bûches.<Ref id="Q9210" /> La culture ne réussit qu'à 38,7 % : prépare plusieurs essais.<Ref id="Q9209" /> Garde du Super Heavy Radox pour le Dimensionally Shifted Superfluid.<Ref id="Q9208" /> Suite sur [UHV](/progression/uhv/) et [UEV](/progression/uev/).
+
+## La sortie de secours : le Quantum Force Transformer
+
+Ce multibloc (QFT) se débloque en UEV.<Ref id="Q9211" /> Il remplace des lignes entières :
+
+| Recette | Entrées solides | Polymères possibles | Tier |
+|---|---|---|---|
+| Plastiques | 64 Carbon Dust | PE, PVC, PTFE, Epoxid, et 9 216 L de PBI | ZPM<Ref id="C9363 C9362 C9364" /> |
+| Caoutchoucs | Carbon et Sulfur | Silicone, SBR, PPS | ZPM<Ref id="C9365" /> |
+| Fin de partie | 64 Carbon, 24 Osmium | 9 216 L de Radox, 9 216 L de Kevlar | UIV, focus de rang 4<Ref id="C9370 C9366 C9367 C9368 C9369" /> |
+
+Chaque sortie est tirée au sort, avec 100 % divisés par le nombre de sorties au départ.<Ref id="Q9212" /> Les quantités du tableau sont celles d'un tirage réussi. Un même réglage donne donc plusieurs polymères à la fois : prévois un tank pour chacun.
+
+Ne démonte pas ta ligne PBI avant que le QFT tourne : les coques UHV et UEV en demandent encore.<Ref id="C9267 C9268" />
+
+## Recommandé
+
+<Recommande>
+- **PPS à l'Oxygen**, jamais à l'Air : moitié plus de plastique par lot.<Ref id="C7168 C7169" />
+- **Le PBI par lots de 9 000 L.** Une seule poudre de Copper et une de Potassium Dichromate par lot.<Ref id="C9214 C9228" />
+- **Un LCR de plus si AE2 attend trop.** Sors la Diaminobenzidine, le Diphenyl Isophtalate ou le PBI de B, avec un circuit vide. <Conseil />
+- **128 plaques de PBI en poche** : les montrer saute la suite de quêtes.<Ref id="Q9201" />
+- **Stocker le PBI fondu**, car les coques le prennent en fluide.<Ref id="C4402 C9266" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Vider le Hydrochloric Acid ou l'acide dilué.** Tu perdrais 36 000 L de Chlorine et 27 000 L de Sulfuric Acid par lot.
+- **Filtrer les bus des LCR partagés.** La recette suivante ne pourrait plus entrer.
+- **Partager un LCR sans Blocking Mode.** Un fluide en avance occupe un hatch et bloque la recette en cours.
+- **Mettre un Energy Hatch IV sur le câble EV du poste.** Il lui faut sa propre ligne IV, et les machines EV ne la supporteraient pas.
+- **Lancer le Kevlar ou le Radox en ligne complète pour une seule pièce.** Regarde d'abord la quantité demandée.
+</AEviter>
+
+## Pièges et pannes
+
+- **La commande de PBI échoue au calcul.** Il manque l'amorce de Phenol : 18 000 L pour un lot de 9 000 L.
+- **Le LCR B refuse l'IV.** Un des deux Energy Hatches EV manque ou n'est pas alimenté.<Ref id="Q7014" />
+- **Le LCR B reste bloqué, hatches pleins.** Le pattern est parti sans sa poudre, ou un fluide est resté du lot d'avant. Vide le hatch fautif, puis relis les quantités du pattern.
+- **Deux recettes se mélangent.** Il manque l'Advanced Blocking Card, ou Report Inaccessible Items est sur No.<Ref id="C917 C6006" />
+- **L'étape 4 ne démarre pas en petit lot.** Avec 1 petite poudre de Copper, la recette veut le circuit 1, pas le 9.<Ref id="C9219" />
+- **Le LCR A s'arrête au Dimethylbenzene.** Quatre litres d'Hydrogen sortent par litre produit : si l'Hydrogen n'a plus de place, la recette attend.<Ref id="C9225" />
+- **Le PPS s'arrête.** Les 4 Salt remplissent la sortie : il faut un Output Bus en plus de l'Output Hatch.<Ref id="C7198" />
+
+## Sources
+
+<Sources />
