@@ -1,0 +1,142 @@
+---
+title: Autocraft avec les machines GregTech
+description: Processing patterns, Blocking Mode, circuits programmés et retour des produits sur les machines GregTech en 2.9.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : faire exécuter une recette de machine par ton réseau, de l'envoi des ingrédients au retour du produit.
+- **Tier conseillé** : EV, dès que l'autocraft d'établi tourne.<Ref id="Q17" />
+- **Prérequis** : un Crafting CPU et un Pattern Terminal. Voir [Autocraft, les bases](/ae2/autocraft-bases/).
+- **À retenir** : le circuit reste dans la machine, le pattern ne décrit que ce qui se consomme, et le produit doit rentrer dans le réseau.
+
+Cette page traite les machines simples. Pour les multiblocs, va sur [Multiblocs](/ae2/multiblocs/). Pour les recettes à fluides, sur [Fluides](/ae2/fluides/) : il leur faut une ME Dual Interface.<Ref id="Q609" />
+
+## Ce que fait vraiment l'Interface
+
+Un processing pattern dit seulement : « si l'Interface pousse ces objets, le réseau recevra ceux-là ». Ce qui se passe entre les deux ne regarde pas AE2.<Ref id="G602" />
+Tu saisis toi-même les entrées et les sorties, quantités comprises.<Ref id="Q600 Q612" />
+
+- L'Interface pousse un lot **complet**, jamais une moitié.<Ref id="G604" />
+- Si la machine n'a pas tout pris, l'Interface garde le reste et refuse tout autre pattern tant qu'elle ne l'a pas livré.<Ref id="C623" />
+- Une Interface en bloc livre par ses six faces.<Ref id="C625" /> Une plaque ne vise que le bloc devant elle.<Ref id="C636" />
+- Elle ne livre jamais à une Interface du même réseau.<Ref id="C629" />
+
+**Une Interface par type de machine.** Un bloc entouré de deux machines différentes peut livrer à la mauvaise. <Conseil />
+Autour d'un même bloc, ne mets que des machines identiques, réglées pareil. Elles se partagent alors le travail pour un seul canal.<Ref id="Q25 C626" />
+
+## Montage : une machine, une Interface
+
+<Schema id="machine-gt-retour" legende="Première vue, le montage conseillé : la face de sortie de la machine touche l'Interface, qui sert à l'aller comme au retour. Seconde vue, la variante avec un ME Import Bus." />
+
+1. **Tourne la face de sortie de la machine** vers l'emplacement de l'Interface. Ce ne peut pas être la face avant : rien n'y entre, rien n'en sort.<Ref id="C618 C631" />
+2. **Pose une ME Interface** contre cette face. L'entrée par la face de sortie est permise par défaut.<Ref id="C617" />
+3. **Active Item Auto-Output** dans la machine. Il est coupé par défaut.<Ref id="C616 C617" /> Les produits partent par la face de sortie, donc dans l'Interface.<Ref id="C615" />
+4. **Règle le circuit** dans la Ghost Circuit Slot de la machine, si la recette en demande un.<Ref id="C620" />
+5. **Encode le processing pattern** sans le circuit. Range-le dans l'Interface.
+6. **Active Blocking Mode** dans l'Interface dès qu'elle porte plusieurs recettes.
+7. **Commande une seule unité** pour vérifier que le produit revient.
+
+## Le retour des produits
+
+Le CPU attend que le produit **entre dans le réseau**. Un coffre lu par un Storage Bus ne suffit pas.<Ref id="G12" />
+
+| Retour | Canal en plus | À savoir | Source |
+|---|---|---|---|
+| Auto-Output vers la même Interface | 0 | Immédiat. Un objet inséré dans une Interface entre dans le réseau | <Ref id="G606 G603" /> |
+| Auto-Output vers une autre Interface | 1 | Quand l'Interface d'envoi ne touche pas la face de sortie | <Ref id="Q602" /> |
+| ME Import Bus sur la machine | 1 | Ne retire que les cases de sortie. Plus lent : ajoute des Acceleration Cards | <Ref id="Q601 C619 Q14 Q511" /> |
+
+Le livre de quêtes juge l'Interface plus rapide et plus légère que l'Import Bus pour une machine qui éjecte seule.<Ref id="Q602 Q14" />
+
+## Blocking Mode et ses variantes
+
+La règle affichée : ne rien pousser si l'inventaire visé contient des objets.<Ref id="C600" /> Sur une machine GregTech simple, le code est plus précis :
+
+- **Seules les cases d'entrée comptent.** Les cases de sortie, la case spéciale et la case de circuit sont ignorées.<Ref id="C606 C607" />
+- **Certains objets ne comptent pas**, même dans une case d'entrée : Programmed Circuit, moules, formes d'extrudeuse et de trancheuse, lentilles.<Ref id="C601 C602 C603 C604 C605" />
+
+Le lot suivant part donc dès que les ingrédients du précédent sont consommés, même si la machine travaille encore.
+Un moule laissé dans la machine ne bloque rien : c'est voulu.
+
+| Réglage | Effet | Source |
+|---|---|---|
+| Blocking Mode | Attend que les cases d'entrée soient vides | <Ref id="C600 C606" /> |
+| Smart Blocking Mode | Même règle, mais le pattern qui vient de passer peut repasser tout de suite | <Ref id="C44 C611" /> |
+| Advanced Blocking Card | Pour livrer à l'Interface d'un sous-réseau. La carte va sur l'Interface du sous-réseau : tout son stockage est examiné | <Ref id="Q21 Q605 C610" /> |
+| Lock Crafting, avec une Locking Card | Verrouille l'Interface selon la redstone, ou après chaque envoi | <Ref id="C612 C630" /> |
+
+Avec l'Advanced Blocking Card, le réglage par défaut continue d'ignorer les circuits. Loose Mode bloque sur n'importe quel objet.<Ref id="C608 C609" /> Le montage est décrit dans [Sous-réseaux](/ae2/sous-reseaux/).
+
+**Lock Crafting** propose quatre verrous : tant qu'il y a un signal de redstone, tant qu'il n'y en a pas, jusqu'à une impulsion, jusqu'au retour du produit.<Ref id="Q610 Q604 C613" />
+Le dernier attend les sorties inscrites dans le pattern.<Ref id="C614" /> C'est le bon choix quand les cases d'entrée se vident bien avant que le produit sorte. <Conseil />
+
+## Circuits programmés et moules
+
+Blocking Mode ne choisit pas le circuit et ne range rien. Il se contente de ne pas compter ces objets.
+
+- La machine lit le circuit de sa Ghost Circuit Slot comme un ingrédient de plus.<Ref id="C621" />
+- Une recette ne consomme pas le circuit.<Ref id="C635" />
+
+**Méthode simple : le circuit dans la machine, pas dans le pattern.** Une machine, ou un groupe, par numéro de circuit. Pareil pour un moule : laisse-le dans une case d'entrée. <Conseil />
+
+Si tu mets le Programmed Circuit<Ref id="C622" /> dans le pattern, AE2 en envoie un vrai à chaque lot. Il n'est pas consommé et Blocking Mode ne le voit pas : la recette suivante arrive par-dessus, avec son propre circuit. Cette suite est déduite du code, pas d'un essai en jeu.<Ref id="C602 C635" />
+
+Sur un multibloc, le Crafting Input Bus (ME) règle ce problème en isolant chaque pattern.<Ref id="C46" />
+
+## Une rangée de machines
+
+<Schema id="rangee-machines" legende="Première vue, huit machines différentes : une ME Interface en plaque par machine, sur une seule branche. Seconde vue, des machines identiques autour d'un bloc : elles se partagent les lots." />
+
+Une plaque prend un canal, comme un bloc.<Ref id="C29" /> Huit machines remplissent donc une branche en câble normal.<Ref id="C01" />
+Avec des Co-Processing Units, le CPU répartit un même pattern entre plusieurs Interfaces.<Ref id="Q504" />
+
+## Patterns multipliés et produits à chance
+
+Un pattern peut décrire un lot : 8 entrées pour 8 sorties au lieu d'une pour une.<Ref id="G601" /> Le CPU fait alors huit fois moins de livraisons.
+
+- **Double pattern**, dans le Pattern Terminal : × 2, × 8 avec Maj, clic droit pour diviser.<Ref id="C637 C627" />
+- **Pattern Optimization Matrix** : un bloc sur le réseau ajoute l'optimisation à l'écran de commande. Elle multiplie par des puissances de 2, et la modification ne s'annule pas toute seule.<Ref id="Q606 Q607 Q613" />
+- Exclus les Interfaces dont la machine n'a presque pas de tampon. Le bouton s'appelle Allow pattern optimization.<Ref id="Q608 C628" />
+
+Le lot doit tenir dans les cases d'entrée. Sinon l'Interface reste coincée avec le surplus.<Ref id="C623 C624" />
+
+**Produits à chance.** Une sortie qui n'est pas garantie ne fonctionne pas dans un processing pattern.<Ref id="Q603" /> N'inscris que les sorties certaines. Les sous-produits aléatoires reviennent quand même par l'Interface et rejoignent ton stock. <Conseil />
+
+## Recommandé
+
+<Recommande>
+- **Une seule Interface pour l'aller et le retour**, collée à la face de sortie. Un canal par machine.<Ref id="G603" />
+- **Blocking Mode sur toute Interface qui porte plusieurs recettes.** Sans lui, deux lots se mélangent dans les cases d'entrée. <Conseil />
+- **Smart Blocking pour une recette commandée en grand nombre.** Le même pattern s'enchaîne sans attendre.<Ref id="C44" />
+- **Un test à l'unité après chaque nouveau pattern.** Une erreur de quantité bloque un CPU entier.<Ref id="C58" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Un coffre et un Storage Bus pour le retour.** La commande reste en attente.<Ref id="G12" />
+- **Des machines différentes autour d'une même Interface en bloc.** Elle livre par toutes ses faces.<Ref id="C625" />
+- **Une sortie à chance dans un pattern.** Le CPU attend un objet qui ne vient pas toujours.<Ref id="Q603" />
+- **Trop multiplier un pattern.** Le livre de quêtes prévient que l'attente s'allonge.<Ref id="Q611" />
+- **Compter sur Blocking Mode pour séparer deux circuits.** Il les ignore.<Ref id="C602" />
+</AEviter>
+
+## Pièges fréquents
+
+- **La commande ne finit jamais.** Le produit n'est pas rentré : Auto-Output coupé, ou mauvaise face.<Ref id="C617 C615" />
+- **Le CPU affiche une attente.** Son écran en donne la raison : Blocking Mode, Lock Mode, ou cible pleine.<Ref id="C632 C624" />
+- **L'Interface ne pousse plus rien.** Un ancien lot n'a pas pu être livré en entier. Vide la machine.<Ref id="C623" />
+- **La machine reste à l'arrêt avec ses ingrédients.** Vérifie le circuit de la Ghost Circuit Slot.<Ref id="C621" />
+- **Le verrou « jusqu'au retour » selon le guide en jeu.** Il parle d'un retour dans cette Interface précise.<Ref id="G605" /> Le code surveille tout le réseau, comme le dit le livre de quêtes.<Ref id="C634 Q604" />
+
+## Sources
+
+<Sources />

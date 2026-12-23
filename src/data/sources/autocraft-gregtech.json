@@ -1,0 +1,401 @@
+{
+  "C600": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.Blocking=Do not push crafting items if inventory contains items.",
+    "fait": "Blocking Mode : pas d’envoi tant que l’inventaire visé contient des objets",
+    "ligne": 642
+  },
+  "C601": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "stack -> !AEApi.instance().registries().blockingModeIgnoreItem()",
+    "fait": "Sur une machine GregTech, les objets de la liste d’exceptions ne comptent pas",
+    "ligne": 1042
+  },
+  "C602": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/crossmod/ae2/AE2Compat.java",
+    "extrait": "registry.register(ItemList.Circuit_Integrated.getItem());",
+    "fait": "Le Programmed Circuit est dans la liste d’exceptions du Blocking Mode",
+    "ligne": 112
+  },
+  "C603": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/crossmod/ae2/AE2Compat.java",
+    "extrait": "ItemList[] nonConsumables = new ItemList[] { ItemList.Shape_Mold_Bottle, ItemList.Shape_Mold_Plate,",
+    "fait": "Les moules (Mold) sont dans la liste d’exceptions",
+    "ligne": 86
+  },
+  "C604": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/crossmod/ae2/AE2Compat.java",
+    "extrait": "ItemList.Shape_Slicer_Flat, ItemList.Shape_Slicer_Stripes, ItemList.Shape_Extruder_Bottle,",
+    "fait": "Les formes d’extrudeuse et de trancheuse aussi",
+    "ligne": 97
+  },
+  "C605": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/crossmod/ae2/AE2Compat.java",
+    "extrait": "registry.register(WerkstoffLoader.items.get(OrePrefixes.lens));",
+    "fait": "Les lentilles aussi",
+    "ligne": 114
+  },
+  "C606": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "// Ignore output slots, special slots, battery slots, and circuit slots",
+    "fait": "Machine simple : seules les cases d’entrée comptent pour le Blocking Mode",
+    "ligne": 334
+  },
+  "C607": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/interfaces/metatileentity/IMetaTileEntity.java",
+    "extrait": "/// Also controls which slots block AE pattern pushes for blocking mode.",
+    "fait": "GregTech désigne lui-même les cases qui bloquent l’envoi d’un pattern",
+    "ligne": 227
+  },
+  "C608": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.AdvancedBlockingModeDefaultDesc=Blocking interfaces follow normal blocking rules (ignore circuits, etc.)",
+    "fait": "Advanced Blocking Card, réglage par défaut : les circuits restent ignorés",
+    "ligne": 766
+  },
+  "C609": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.AdvancedBlockingModeAllDesc=Blocking interfaces will block on any item in this ME system.",
+    "fait": "Advanced Blocking Card, Loose Mode : n’importe quel objet du sous-réseau bloque",
+    "ligne": 768
+  },
+  "C610": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/inv/AdaptorDualityInterface.java",
+    "extrait": "if (dual.getInstalledUpgrades(Upgrades.ADVANCED_BLOCKING) > 0) {",
+    "fait": "Avec la carte, c’est tout le stockage du sous-réseau qui est examiné",
+    "ligne": 72
+  },
+  "C611": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.SmartBlocking=Allows inserting the same recipe.",
+    "fait": "Smart Blocking : la même recette passe quand même",
+    "ligne": 644
+  },
+  "C612": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "if (this.getInstalledUpgrades(Upgrades.LOCK_CRAFTING) == 0) {",
+    "fait": "Sans Locking Card, Lock Crafting revient à « jamais »",
+    "ligne": 258
+  },
+  "C613": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.LockCraftingUntilResultReturned=Until crafting result is returned",
+    "fait": "Lock Crafting : un des quatre réglages, attendre le retour du produit",
+    "ligne": 773
+  },
+  "C614": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "for (IAEStack<?> output : pattern.getCondensedAEOutputs()) {",
+    "fait": "Le verrou attend les produits inscrits dans le pattern",
+    "ligne": 1806
+  },
+  "C615": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "transfer.outOfMachine(this, aBaseMetaTileEntity.getFrontFacing());",
+    "fait": "L’éjection automatique pousse les produits par la face de sortie",
+    "ligne": 664
+  },
+  "C616": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.machines.item_transfer.tooltip=Item Auto-Output",
+    "fait": "Nom du bouton d’éjection automatique des objets",
+    "ligne": 3062
+  },
+  "C617": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "public boolean mAllowInputFromOutputSide = true, mFluidTransfer = false, mItemTransfer = false, mStuttering = false,",
+    "fait": "Par défaut : entrée par la face de sortie permise, éjection automatique coupée",
+    "ligne": 131
+  },
+  "C618": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "if (side == mMainFacing) return false;",
+    "fait": "Rien n’entre par la face avant de la machine",
+    "ligne": 994
+  },
+  "C619": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "return side != mMainFacing && aIndex >= getOutputSlot() && aIndex < getOutputSlot() + mOutputItems.length;",
+    "fait": "Un bus ne retire que les cases de sortie, et jamais par la face avant",
+    "ligne": 988
+  },
+  "C620": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.machines.select_circuit.tooltip=Ghost Circuit Slot",
+    "fait": "La case de circuit de la machine est une case fantôme",
+    "ligne": 3040
+  },
+  "C621": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "if (allowSelectCircuit()) rInputs[mInputSlotCount] = getStackInSlot(getCircuitSlot());",
+    "fait": "Le circuit de la case fantôme est ajouté aux ingrédients lus par la machine",
+    "ligne": 802
+  },
+  "C622": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.integrated_circuit.name=Programmed Circuit",
+    "fait": "Nom en jeu du circuit programmé",
+    "ligne": 10364
+  },
+  "C623": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "if (this.hasItemsToSend() || !this.gridProxy.isActive() || !this.craftingList.contains(patternDetails)) {",
+    "fait": "Une Interface qui n’a pas fini de livrer refuse tout nouveau pattern",
+    "ligne": 1219
+  },
+  "C624": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.scheduledreason.SOMETHING_STUCK=§eTarget is full or can't accept the ingredients",
+    "fait": "Raison affichée quand la machine ne peut pas tout recevoir",
+    "ligne": 868
+  },
+  "C625": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/misc/TileInterface.java",
+    "extrait": "return EnumSet.complementOf(EnumSet.of(ForgeDirection.UNKNOWN));",
+    "fait": "Une ME Interface en bloc livre par ses six faces",
+    "ligne": 251
+  },
+  "C626": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "boolean allAreBusy = true;",
+    "fait": "En Blocking Mode, l’Interface n’est occupée que si toutes ses voisines le sont",
+    "ligne": 1404
+  },
+  "C627": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.DoublePatternHint=Double the stack sizes of pattern inputs and output(s) where possible. 8x when Shift is held. Right-click to divide instead. Click the middle mouse button to customize the multiplier.",
+    "fait": "Bouton Double pattern : ×2, ×8 avec Maj, clic droit pour diviser",
+    "ligne": 698
+  },
+  "C628": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.appliedenergistics2.PatternOptimization=Allow pattern optimization",
+    "fait": "Bouton de l’Interface qui autorise l’optimisation de ses patterns",
+    "ligne": 333
+  },
+  "C629": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "scheduledReason = ScheduledReason.SAME_NETWORK;",
+    "fait": "Une Interface ne livre pas à une Interface du même réseau",
+    "ligne": 1284
+  },
+  "C630": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/api/config/LockCraftingMode.java",
+    "extrait": "LOCK_UNTIL_PULSE,",
+    "fait": "Lock Crafting : les réglages existants",
+    "ligne": 15
+  },
+  "C631": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "&& aBaseMetaTileEntity.getFrontFacing() != mMainFacing",
+    "fait": "L’éjection automatique ne part que si la face de sortie n’est pas la face avant",
+    "ligne": 643
+  },
+  "C632": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/client/gui/implementations/GuiCraftingCPU.java",
+    "extrait": "final ScheduledReason scheduledReason = entry.getScheduledReason();",
+    "fait": "L’écran du Crafting CPU affiche la raison d’une attente",
+    "ligne": 402
+  },
+  "C634": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "nm.addStorageInterceptor(this);",
+    "fait": "Le verrou « jusqu’au retour » surveille le stockage de tout le réseau, pas une Interface précise",
+    "ligne": 1174
+  },
+  "C635": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtility.java",
+    "extrait": "return ItemList.Circuit_Integrated.getWithDamage(0, config);",
+    "fait": "Les recettes demandent le circuit en quantité 0 : il n’est pas consommé",
+    "ligne": 2744
+  },
+  "C636": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartInterface.java",
+    "extrait": "return EnumSet.of(this.getSide());",
+    "fait": "Une ME Interface en plaque ne livre que du côté où elle est posée",
+    "ligne": 368
+  },
+  "C637": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/client/gui/implementations/GuiPatternTerm.java",
+    "extrait": "ActionItems.DOUBLE);",
+    "fait": "Le bouton Double pattern se trouve dans le Pattern Terminal",
+    "ligne": 209
+  },
+  "Q613": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OptimizingPatter-opVg0YQ3RCiBbG62PozSLQ==.json",
+    "extrait": "[warn]permanent and can",
+    "fait": "L’optimisation des patterns ne s’annule pas toute seule",
+    "ligne": 24
+  },
+  "Q600": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideAutocr-AAAAAAAAAAAAAAAAAAAKww==.json",
+    "extrait": "specify all I/O for it yourself",
+    "fait": "Processing pattern : entrées et sorties à saisir soi-même",
+    "ligne": 20
+  },
+  "Q601": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideAutocr-AAAAAAAAAAAAAAAAAAAKww==.json",
+    "extrait": "combined with an ME Import Bus to collect the results",
+    "fait": "Retour par ME Import Bus",
+    "ligne": 20
+  },
+  "Q602": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideAutocr-AAAAAAAAAAAAAAAAAAAKww==.json",
+    "extrait": "collect the results much faster",
+    "fait": "Machine qui éjecte seule : le retour par ME Interface est plus rapide et plus léger",
+    "ligne": 20
+  },
+  "Q603": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/PatternTerminal-AAAAAAAAAAAAAAAAAAAFMA==.json",
+    "extrait": "it will not work correctly as a processing pattern",
+    "fait": "Un produit à chance ne fonctionne pas comme sortie de processing pattern",
+    "ligne": 20
+  },
+  "Q604": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/CardsforAE2Nerds-TP2PEGHQRnGKgKYFziEjrg==.json",
+    "extrait": "until the results have returned to the same network",
+    "fait": "Locking Card : attendre le retour des produits dans le réseau",
+    "ligne": 20
+  },
+  "Q605": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/CardsforAE2Nerds-TP2PEGHQRnGKgKYFziEjrg==.json",
+    "extrait": "where two interfaces are facing each other",
+    "fait": "Advanced Blocking Card : montage à deux Interfaces face à face, carte côté sous-réseau",
+    "ligne": 20
+  },
+  "Q606": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OptimizingPatter-opVg0YQ3RCiBbG62PozSLQ==.json",
+    "extrait": "just add a Pattern Optimization Matrix block",
+    "fait": "Pattern Optimization Matrix : un seul bloc sur le réseau",
+    "ligne": 24
+  },
+  "Q607": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OptimizingPatter-opVg0YQ3RCiBbG62PozSLQ==.json",
+    "extrait": "Patterns are only multiplied by powers of 2",
+    "fait": "L’optimisation multiplie par des puissances de 2",
+    "ligne": 24
+  },
+  "Q608": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OptimizingPatter-opVg0YQ3RCiBbG62PozSLQ==.json",
+    "extrait": "(almost) infinite buffer",
+    "fait": "À exclure : les Interfaces sans tampon presque infini derrière elles",
+    "ligne": 24
+  },
+  "Q609": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ForFluidRecipes-AAAAAAAAAAAAAAAAAAAFGQ==.json",
+    "extrait": "Fluids are being sent first, then items",
+    "fait": "Recettes à fluides : ME Dual Interface",
+    "ligne": 20
+  },
+  "Q610": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/CardsforAE2Nerds-TP2PEGHQRnGKgKYFziEjrg==.json",
+    "extrait": "until a redstone pulse is received",
+    "fait": "Locking Card : attendre une impulsion de redstone",
+    "ligne": 20
+  },
+  "Q611": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OptimizingPatter-opVg0YQ3RCiBbG62PozSLQ==.json",
+    "extrait": "over-optimizing patterns could lead to longer waiting times",
+    "fait": "Trop multiplier allonge l’attente",
+    "ligne": 24
+  },
+  "Q612": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/PatternTerminal-AAAAAAAAAAAAAAAAAAAFMA==.json",
+    "extrait": "you specify the input materials and output materials, including quantity",
+    "fait": "Processing pattern : quantités comprises",
+    "ligne": 20
+  },
+  "G601": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "8 cobblestone = 8 stone instead of 1 cobblestone = 1 stone",
+    "fait": "Un pattern peut décrire un lot entier",
+    "ligne": 80
+  },
+  "G602": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "do not care what happens between pushing ingredients and receiving the result",
+    "fait": "Un processing pattern ne décrit que ce qui part et ce qui revient",
+    "ligne": 71
+  },
+  "G603": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "a channel can be saved by piping the output of a machine back into a nearby interface",
+    "fait": "Retour dans l’Interface : un canal économisé",
+    "ligne": 133
+  },
+  "G604": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "the interface has to push ALL of the ingredients at once",
+    "fait": "L’Interface livre un lot complet, jamais une moitié",
+    "ligne": 140
+  },
+  "G606": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "items can be inserted into them in order to insert them into the network",
+    "fait": "Un objet inséré dans une ME Interface entre dans le réseau",
+    "ligne": 132
+  },
+  "G605": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "previous craft is inserted into that specific interface",
+    "fait": "Formulation du guide en jeu sur le verrou « jusqu’au retour »",
+    "ligne": 162
+  }
+}

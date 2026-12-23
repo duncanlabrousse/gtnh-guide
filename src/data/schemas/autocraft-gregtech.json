@@ -1,0 +1,124 @@
+{
+  "machine-gt-retour": {
+    "alt": "Deux montages pour une machine GregTech : une ME Interface seule collée à la face de sortie, ou une ME Interface pour l’envoi et un ME Import Bus pour le retour.",
+    "symboles": {
+      "r": "smart+import-bus:n"
+    },
+    "vues": [
+      {
+        "titre": "Une Interface : aller et retour, 1 canal",
+        "etages": [
+          [
+            "CSSIG"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3.5,
+            "y": 1.5,
+            "z": 0.5,
+            "texte": "Patterns ici"
+          },
+          {
+            "x": 4.6,
+            "y": 1.5,
+            "z": 0.5,
+            "texte": "Sortie vers l’Interface"
+          }
+        ]
+      },
+      {
+        "titre": "Interface et Import Bus : 2 canaux",
+        "etages": [
+          [
+            "...IG",
+            "CSSSr"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3.5,
+            "y": 1.5,
+            "z": 0.4,
+            "texte": "Aller"
+          },
+          {
+            "x": 4.6,
+            "y": 1.3,
+            "z": 1.6,
+            "texte": "Retour : Import Bus"
+          }
+        ],
+        "angle": [
+          0.5,
+          0.7
+        ]
+      }
+    ]
+  },
+  "rangee-machines": {
+    "alt": "Une rangée de huit machines GregTech, chacune servie par une ME Interface en plaque posée sur le même câble, puis un groupe de machines identiques autour d’une seule ME Interface en bloc.",
+    "symboles": {
+      "g": "machine:n",
+      "i": "smart+interface:n",
+      "o": "machine:o",
+      "e": "machine:e"
+    },
+    "vues": [
+      {
+        "titre": "8 machines différentes : une plaque chacune",
+        "etages": [
+          [
+            "..gggggggg",
+            "CSiiiiiiii"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1,
+            "y": 1.4,
+            "z": 1.5,
+            "texte": "Branche : 8 canaux"
+          },
+          {
+            "x": 6,
+            "y": 1.5,
+            "z": 0.2,
+            "texte": "Face de sortie vers la plaque"
+          }
+        ],
+        "angle": [
+          0.6,
+          0.9
+        ]
+      },
+      {
+        "titre": "Machines identiques : un bloc, 1 canal",
+        "etages": [
+          [
+            "..g..",
+            ".oIe.",
+            "..S..",
+            "..C.."
+          ]
+        ],
+        "ajouts": [
+          {
+            "x": 2,
+            "y": 1,
+            "z": 1,
+            "s": "g"
+          }
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 2.4,
+            "z": 1.5,
+            "texte": "4 machines, mêmes patterns"
+          }
+        ]
+      }
+    ]
+  }
+}
