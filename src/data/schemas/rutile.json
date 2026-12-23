@@ -1,0 +1,76 @@
+{
+  "rutile-atelier": {
+    "alt": "Atelier de rutile vu en trois dimensions : deux Chemical Baths EV, un Electrolyzer HV et une Canning Machine HV en ligne, chacun avec sa ME Dual Interface verte. Un câble vert les relie à un contrôleur, un ME Drive, un Level Maintainer, un Crafting CPU et un terminal. Le réseau principal, en cyan, touche une ME Interface verte par un Export Bus et un Storage Bus.",
+    "canaux": 2,
+    "symboles": {
+      "G": "machine:n",
+      "N": "machine:n",
+      "Q": "machine:n",
+      "J": "interface@B",
+      "K": "controleur@B",
+      "t": "smart@B+terminal:s",
+      "l": "interface@B",
+      "m": "level-maintainer@B",
+      "P": "cpu-stockage@B",
+      "M": "drive:s@B",
+      "q": "smart+storage-bus:e+fibre:n",
+      "w": "smart+export-bus:n"
+    },
+    "noms": {
+      "G": "Chemical Bath EV",
+      "N": "Electrolyzer HV",
+      "Q": "Canning Machine HV",
+      "J": "ME Dual Interface",
+      "l": "ME Interface de liaison"
+    },
+    "vues": [
+      {
+        "titre": "Le sous-réseau complet : 9 canaux chez lui, 2 au principal",
+        "etages": [
+          [
+            ".G.G..N.Q..",
+            ".J.J..J.J..",
+            "bbbbbKbbbbt",
+            "ql.m..P.M..",
+            "Sw.........",
+            "S.........."
+          ],
+          [
+            "eeee..eeee.",
+            "...........",
+            "...........",
+            "...........",
+            "...........",
+            "..........."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2,
+            "y": 2.5,
+            "z": 0.5,
+            "texte": "Bains EV"
+          },
+          {
+            "x": 7.5,
+            "y": 2.5,
+            "z": 0.5,
+            "texte": "Electrolyzer, Canning Machine"
+          },
+          {
+            "x": 0.8,
+            "y": 1.7,
+            "z": 4.6,
+            "texte": "Réseau principal"
+          },
+          {
+            "x": 5.5,
+            "y": 1.8,
+            "z": 2.5,
+            "texte": "Contrôleur du sous-réseau"
+          }
+        ]
+      }
+    ]
+  }
+}

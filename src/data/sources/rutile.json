@@ -1,0 +1,275 @@
+{
+  "C6200": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".outputChances(10000, 6000)",
+    "fait": "Crushed Ilmenite au bain : le Rutile sort à coup sûr, l’Ilmenite Slag 6 fois sur 10",
+    "ligne": 95
+  },
+  "C6201": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".outputChances(10000, 3000)",
+    "fait": "Purified Ilmenite au bain : l’Ilmenite Slag ne sort plus que 3 fois sur 10",
+    "ligne": 85
+  },
+  "C6202": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidOutputs(new FluidStack(ItemList.sGreenVitriol, 2_000))",
+    "fait": "Ilmenite au bain : 2 000 L de Green Vitriol Water Solution",
+    "ligne": 97
+  },
+  "C6203": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/FuelLoader.java",
+    "extrait": ".of(\"solution.greenvitriol\", \"Green Vitriol Water Solution\"",
+    "fait": "Nom en jeu : Green Vitriol Water Solution",
+    "ligne": 40
+  },
+  "C6204": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidInputs(new FluidStack(ItemList.sGreenVitriol, 2000))",
+    "fait": "Electrolyzer : 2 000 L de Green Vitriol et 1 Empty Cell (lignes voisines du même bloc)",
+    "ligne": 846
+  },
+  "C6205": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.SulfuricAcid.getFluid(1_000))",
+    "fait": "Green Vitriol à l’Electrolyzer : rend 1 000 L de Sulfuric Acid",
+    "ligne": 847
+  },
+  "C6206": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Iron, 1),",
+    "fait": "Green Vitriol à l’Electrolyzer : rend 1 Iron Dust et 1 Oxygen Cell (ligne suivante)",
+    "ligne": 844
+  },
+  "C6207": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".duration(45 * SECONDS)",
+    "fait": "Green Vitriol à l’Electrolyzer : 45 secondes",
+    "ligne": 848
+  },
+  "C6208": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LV)",
+    "fait": "Green Vitriol à l’Electrolyzer : recette LV",
+    "ligne": 849
+  },
+  "C6209": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/GTPostLoad.java",
+    "extrait": "builder.itemOutputs(tData.emptyContainer);",
+    "fait": "Vider un récipient plein rend le récipient vide et son fluide (lignes voisines du même bloc)",
+    "ligne": 137
+  },
+  "C6210": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/GTPostLoad.java",
+    "extrait": ".duration((tData.fluid.amount / 62) * TICKS)",
+    "fait": "Vider ou remplir : quantité ÷ 62, en ticks, à 1 EU/t",
+    "ligne": 140
+  },
+  "C6211": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": ".setName(\"basicmachine.canner.tier.03\", \"Advanced Canning Machine II\")",
+    "fait": "Canning Machine HV : 2 cases d’entrée, 2 de sortie et des cuves ; elle lit les recettes de remplissage et de vidage (lignes voisines du même bloc)",
+    "ligne": 7784
+  },
+  "C6212": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": ".setDeprecated()",
+    "fait": "Le Fluid Canner est marqué obsolète",
+    "ligne": 2841
+  },
+  "C6213": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".itemInputs(Materials.IlmeniteSlag.getDust(1))",
+    "fait": "Ilmenite Slag à la Centrifuge : 2 s, recette MV (lignes voisines du même bloc)",
+    "ligne": 103
+  },
+  "C6214": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".outputChances(8000, 500, 2000, 5000, 6000)",
+    "fait": "Ilmenite Slag : Iron 80 %, Niobium 5 %, Tantalum 20 %, Manganese 50 %, Magnesium 60 %",
+    "ligne": 110
+  },
+  "C6215": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingOre.java",
+    "extrait": ".itemOutputs(convertOre(aMaterial, GTUtility.mul(2, tCrushed), byproduct, stoneDust))",
+    "fait": "Macerator : un minerai donne 2 minerais broyés, plus un sous-produit",
+    "ligne": 260
+  },
+  "C6216": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingRawOre.java",
+    "extrait": "GTUtility.mul(2, tCrushed),",
+    "fait": "Macerator : un minerai brut (Raw Ore) donne aussi 2 minerais broyés",
+    "ligne": 222
+  },
+  "C6217": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(MehenBelt, Moon, Asteroids, Callisto, Ganymede, Mercury, Miranda, Pluto, Proteus, TcetiE, Titan)",
+    "fait": "Veine d’Ilmenite et de Chromite : ses dimensions",
+    "ligne": 590
+  },
+  "C6218": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "TitaniumChrome(new OreMixBuilder().name(\"ore.mix.titaniumchrome\")",
+    "fait": "Veine d’Ilmenite et de Chromite : hauteur 10 à 70, poids 16 (lignes suivantes)",
+    "ligne": 585
+  },
+  "C6219": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "Bauxite(new OreMixBuilder().name(\"ore.mix.bauxite\")",
+    "fait": "Veine de Bauxite et d’Ilmenite : hauteur 10 à 80, poids 80, Moon et Asteroids compris (lignes suivantes)",
+    "ligne": 223
+  },
+  "C6220": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".secondary(Materials.Ilmenite)",
+    "fait": "Veine de Bauxite : l’Ilmenite est son minerai secondaire et aussi son minerai épars",
+    "ligne": 243
+  },
+  "C6221": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.crushedPurified, Materials.Bauxite, 32),",
+    "fait": "Bauxite Slurry : 32 Purified Bauxite, 9 Sodium Hydroxide, 4 Quicklime, 5 000 L d’eau, circuit 8, au Mixer (lignes voisines)",
+    "ligne": 38
+  },
+  "C6222": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidOutputs(Materials.BauxiteSlurry.getFluid(8_000))",
+    "fait": "Bauxite Slurry : 8 000 L par recette",
+    "ligne": 31
+  },
+  "C6223": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidOutputs(Materials.HeatedBauxiteSlurry.getFluid(2_000))",
+    "fait": "Fluid Heater : 2 000 L de Bauxite Slurry chauffés en 2 s, recette HV (lignes voisines)",
+    "ligne": 50
+  },
+  "C6224": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": "Materials.BauxiteSlag.getDust(16))",
+    "fait": "Large Chemical Reactor : 8 000 L de slurry chauffé rendent 16 Bauxite Slag et 80 Alumina (lignes voisines)",
+    "ligne": 62
+  },
+  "C6225": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidInputs(Materials.CarbonDioxide.getGas(5_000), Materials.HeatedBauxiteSlurry.getFluid(8_000))",
+    "fait": "Même recette : 5 000 L de Carbon Dioxide, 15 s, recette HV (lignes suivantes)",
+    "ligne": 63
+  },
+  "C6226": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialChemicalBath.java",
+    "extrait": ".addBulkMachineInfo(4, 5f, 1f)",
+    "fait": "Industrial Chemical Bath : 4 recettes en parallèle par tier, 5 fois plus vite",
+    "ligne": 91
+  },
+  "C6227": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialElectrolyzer.java",
+    "extrait": "return RecipeMaps.electrolyzerNonCellRecipes;",
+    "fait": "Industrial Electrolyzer : il utilise les recettes sans cellules",
+    "ligne": 225
+  },
+  "C6228": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/GTplusplus.java",
+    "extrait": ".generateRecipesNotUsingCells(RecipeMaps.electrolyzerRecipes, RecipeMaps.electrolyzerNonCellRecipes);",
+    "fait": "Les recettes sans cellules sont tirées de celles de l’Electrolyzer simple",
+    "ligne": 153
+  },
+  "C6229": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "ItemList.IndustrialChemicalBath.get(1),",
+    "fait": "Le contrôleur de l’Industrial Chemical Bath se fabrique avec un Chemical Bath EV (lignes suivantes)",
+    "ligne": 725
+  },
+  "C6230": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.ingot, Materials.CastIron, 1L),",
+    "fait": "Ilmenite à l’EBF : le lingot rendu est un Cast Iron Ingot",
+    "ligne": 541
+  },
+  "C6231": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/proxy/CommonProxy.java",
+    "extrait": "Upgrades.VOID_OVERFLOW.registerItem(new ItemStack(ItemAndBlockHolder.CELL1K), 1);",
+    "fait": "La Fluid Storage Cell 1k accepte une Overflow Void Card",
+    "ligne": 127
+  },
+  "C6232": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialElectrolyzer.java",
+    "extrait": "private static final double SPEED = 2.8D;",
+    "fait": "Industrial Electrolyzer : 2,8 fois plus vite",
+    "ligne": 55
+  },
+  "C6233": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": ".setName(\"basicmachine.macerator.tier.03\", \"Universal Macerator\")",
+    "fait": "Macerator HV : 2 cases de sortie, contre une en LV et en MV (lignes suivantes)",
+    "ligne": 5826
+  },
+  "Q6200": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/EVChemicalBath-AAAAAAAAAAAAAAAAAAAE5A==.json",
+    "extrait": "If you make an EV one you can also process Ilmenite better",
+    "fait": "Le Chemical Bath EV sert à mieux traiter l’Ilmenite",
+    "ligne": 20
+  },
+  "Q6201": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/FindIlmenite-AAAAAAAAAAAAAAAAAAAFkA==.json",
+    "extrait": "You actually get more Ilmenite from the Bauxite Vein",
+    "fait": "La veine de Bauxite donne plus d’Ilmenite que la veine d’Ilmenite",
+    "ligne": 20
+  },
+  "Q6202": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/BauxiteSlag-AAAAAAAAAAAAAAAAAAALng==.json",
+    "extrait": "You can get it from Sodium Aluminate or from either Ruby, Sapphire, or Green Sapphire Slurry",
+    "fait": "D’où tirer l’Aluminium Hydroxide qui amorce la recette",
+    "ligne": 20
+  },
+  "C6234": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setDefaultLocalName(\"Aluminium Hydroxide\")",
+    "fait": "Nom en jeu : Aluminium Hydroxide",
+    "ligne": 9868
+  },
+  "C6235": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setDefaultLocalName(\"Alumina\")",
+    "fait": "Nom en jeu : Alumina",
+    "ligne": 9888
+  }
+}
