@@ -1,0 +1,317 @@
+---
+title: "UEV : circuits optiques et DTPF"
+description: "Traverser l'UEV en 2.9.3 : Mothership et Tengam, FPIC, fusion MK-IV, eau de grade 7, NAC, circuits optiques, bobines Infinity et Dimensionally Transcendent Plasma Forge."
+---
+
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **Objectif de sortie** : la Dimensionally Transcendent Plasma Forge (DTPF),<Ref id="Q10801" /> puis le Transcendent Metal, qui ouvre l'UIV.<Ref id="Q10802" />
+- **Tier conseillé** : avoir fini l'[UHV](/progression/uhv/). Les pièces UEV se font en tension UHV.<Ref id="C10804" />
+- **Prérequis** : Bioware Mainframe et Mutated Living Solder en autocraft, Infinity en stock,<Ref id="Q10800" /> Space Assembler MK-I posé.
+- **À retenir** : la DTPF n'est pas une machine, c'est un chantier. Elle demande des millions de litres de soudure et d'Oganesson. Lance ces deux productions dès le premier jour.
+
+« Circuit UEV » désigne le Bioware Mainframe, « circuit UIV » l'Optical Mainframe. Pour la vue d'ensemble, lis [Après UV](/progression/apres-uv/).
+
+## L'ordre conseillé
+
+| Étape | Chantier | Il te faut d'abord |
+|---|---|---|
+| 1 | Mothership, puis Tengam sur Seth | Une Shuttle Rocket<Ref id="Q10834" /> |
+| 2 | Moteurs et pompes UEV | Attuned Tengam, Infinity, Quantium |
+| 3 | Puces FPIC, puis UEV Energy Hatch | Des wafers QPIC, une pompe UEV<Ref id="C10812" /> |
+| 4 | Supraconducteur UEV | Une EBF à 11 800 K,<Ref id="C10817" /> du plasma de fer |
+| 5 | Fusion MK-IV | Moteurs, pistons et Field Generators UHV |
+| 6 | Eau de grade 7 | Une hatch UEV de 64 A<Ref id="C10836" /> |
+| 7 | NAC, au choix | L'Assembly Matrix et ses modules |
+| 8 | Circuits optiques jusqu'à l'Optical Mainframe | Étapes 3, 4, 6 et Oganesson |
+| 9 | Field Generators UEV | **4 Optical Mainframe par pièce**<Ref id="C10810" /> |
+| 10 | Structure, puis contrôleur de la DTPF | Tout le reste |
+
+Commence la structure de la DTPF en tâche de fond dès l'étape 3.<Conseil />
+
+## Le Tengam
+
+Tous les moteurs UEV contiennent de l'Attuned Tengam. Il remplace le Samarium aimanté des tiers précédents.<Ref id="Q10805" />
+
+1. Construis un **Mothership**. Lui seul mène au système Amun-Ra.<Ref id="Q10803" />
+2. Va sur **Seth**. La veine de Raw Tengam n'existe que là.<Ref id="C10820" />
+3. Passe la poussière au séparateur électromagnétique, en tension UHV : tu obtiens du Purified Tengam.<Ref id="C10823 C10824" />
+4. Passe-le au Polarizer, en tension UHV : tu obtiens de l'Attuned Tengam.<Ref id="C10825" />
+
+Rapporte large au premier voyage. L'astéroïde de Tengam demande un module minier MK-III et des drones UEV, donc bien plus tard.<Ref id="C10821 C10822" />
+
+Le même système offre une veine d'Infinity Catalyst sur Anubis et une d'Awakened Draconium sur Mehen Belt.<Ref id="Q10804 Q10806" /> Voir aussi [Espace](/progression/espace/).
+
+## Les pièces UEV
+
+| Objet | Ce qui coûte | Source |
+|---|---|---|
+| Casing UEV | 8 plaques d'Infinity | <Ref id="C10800 C10801" /> |
+| Coque UEV | Le casing, 2 câbles 8x de Draconium, 576 L de PBI | <Ref id="C10802 C10803" /> |
+| Electric Motor (UEV) | 8 tiges longues d'Attuned Tengam, 16 d'Infinity | <Ref id="C10808 C10809" /> |
+| Toute pièce UEV | 2 592 L de Quantium et autant de living solder | <Ref id="C10805 C10806" /> |
+| UEV Energy Hatch | 2 puces FPIC, 2 circuits UEV, une pompe UEV | <Ref id="C10811 C10812" /> |
+| Field Generator (UEV) | 4 circuits **UIV** | <Ref id="C10810" /> |
+
+*Calcul : 18 lingots × 144 L = 2 592 L.*
+
+Chaque pièce demande 48 000 de calcul en Research Station.<Ref id="C10807" />
+
+### Les puces FPIC
+
+1. Traite un wafer QPIC avec 64 poussières d'iode et 576 L d'Infinity Catalyst fondu, en salle blanche UHV.<Ref id="C10826 C10827 C10828" />
+2. Découpe : 2 puces par wafer, en tension UEV.<Ref id="C10829 C10830" />
+
+Tu n'as pas encore de machine UEV à ce moment. Utilise un multibloc de découpe avec **deux** UHV Energy Hatches : une seule ne compte qu'un ampère.<Ref id="C10612 C10613 C10614 Q10807" />
+La même règle vaut pour l'UEV Energy Hatch elle-même, dont la recette est en tension UEV.<Ref id="C10813" />
+
+### Le supraconducteur UEV
+
+- **Base** : 5 Awakened Draconium, 5 Infinity, 1 Celestial Tungsten et 1 Advanced Nitinol donnent 12 poussières, avec 144 L de plasma de fer.<Ref id="C10814 C10815 C10816" />
+- **Fil** : 27 fils coûtent une Electric Pump (UEV) et 28 000 L d'hélium liquide.<Ref id="C10818 C10819" />
+- **Celestial Tungsten** : tu peux l'obtenir par la chaîne de plasmas.<Ref id="Q10825" />
+
+La cuisson à 11 800 K dépasse les bobines Awakened Draconium. Prévois un petit EBF en bobines Infinity.<Conseil /> Voir [Supraconducteurs](/avance/supraconducteurs/).
+
+## La fusion MK-IV
+
+Elle ouvre le Metastable Oganesson : 144 L d'Enriched Naquadah Alloy et 250 L d'Oganesson donnent 36 L.<Ref id="C10990 C10992" /> Le démarrage coûte 1 milliard d'EU.<Ref id="C10991" />
+
+| Bloc | Contenu notable | Source |
+|---|---|---|
+| Contrôleur | 4 circuits UEV, 2 Field Generators UHV, 64 wafers FPIC | <Ref id="C10900 C10901" /> |
+| Bobine | 1 Emitter et 1 Sensor UHV | <Ref id="C10904" /> |
+| Casing | 2 moteurs et 1 piston UHV, 2 blocs de Netherite | <Ref id="C10902 C10903" /> |
+
+*Calcul : 2 Field Generators × 4 + 4 = 12 Bioware Mainframe pour le contrôleur.*
+
+Fabrique plutôt la version compacte.<Ref id="Q10810" /> Le MK-IV gagne des overclocks 4/4 : quatre fois plus vite pour quatre fois la puissance, à chaque tier au-dessus du minimum.<Ref id="Q10811" /> Voir [Fusion](/avance/fusion/).
+
+### Le premier Hypogen
+
+Prépare-le maintenant, pour amorcer la boucle de la DTPF :
+
+1. **Dragonblood** : un œuf de dragon, qui n'est pas consommé, et 64 poussières d'Awakened Draconium donnent 288 L.<Ref id="C10910 C10911 C10913 Q10813" />
+2. **Rhugnor** : fusionne 144 L d'Infinity et 288 L de Quantum.<Ref id="C10909" />
+3. **Hypogen** : fusionne 144 L de Dragonblood et 288 L de Rhugnor. Tu obtiens 36 L en 6 min 49 s.<Ref id="C10905 C10906 C10907 C10908" />
+
+*Calcul : un lingot demande 4 recettes, soit 576 L de Dragonblood et 1 152 L de Rhugnor.* Un seul suffit : la DTPF le multiplie ensuite.<Conseil /> Tu ne pourras le travailler qu'en UIV.<Ref id="Q10829" />
+
+## L'eau de grade 7
+
+La recette tourne en tension UHV.<Ref id="C10835" /> Mais l'unité de dégazage contient une Energy Hatch UEV de 64 A et 4 circuits UEV :<Ref id="C10836 C10837" /> c'est donc un achat d'UEV.
+
+L'unité envoie un signal de redstone de 0 à 15, à lire en quatre bits :
+
+| Signal | À insérer | Source |
+|---|---|---|
+| Bit 1 | Un gaz inerte, choisi par les bits 2 et 3 : 10 000 L d'hélium, 7 500 L de néon, 5 000 L de krypton ou 2 500 L de xénon | <Ref id="C10838 C10839 C10840" /> |
+| Bit 2 | 1 440 L de base supraconductrice fondue, UV ou mieux | <Ref id="C10843" /> |
+| Bit 3 | 4 608 L de Neutronium fondu | <Ref id="C10841" /> |
+| Bit 4 | Rien, quels que soient les autres bits | <Ref id="C10845" /> |
+| Aucun bit | 10 000 L de Super Coolant | <Ref id="C10842" /> |
+
+*Calcul : 10 × 144 = 1 440 L ; 32 × 144 = 4 608 L.*
+
+Un fluide non demandé fait échouer la recette.<Ref id="C10844" /> Teste ton automatisme sur les seize valeurs avant de brancher le stock.<Conseil />
+Le grade 8 attend l'Optical Mainframe : chaque logement de catalyseur contient un Field Generator UEV.<Ref id="C10846" /> Voir [Purification de l'eau](/avance/purification-eau/).
+
+## Les circuits optiques
+
+### NAC ou méthode classique ?
+
+Le **NAC** (Nanochip Assembly Complex) fabrique les circuits à grande vitesse, à partir de modules construits à part.<Ref id="Q10819" />
+
+| Pièce | Coût notable | Source |
+|---|---|---|
+| Contrôleur | 8 circuits UEV, 36 864 L de living solder, tension UIV | <Ref id="C10885 C10886 C10887 C10888" /> |
+| Assembly Matrix | Un Space Assembler MK-I, une Advanced Assembly Line, 4 casings de CoAL UEV | <Ref id="C10889 C10890 C10891" /> |
+| Optical Organizer | Une Purification Plant et 4 circuits UEV | <Ref id="C10892 C10894" /> |
+
+Le livre conseille le NAC avant l'optique.<Ref id="Q10818" /> Mais la 2.9.3 a annulé la hausse de prix des circuits optiques.<Ref id="W10800" />
+Mon avis : fais tes premiers Optical Mainframe à la main, puis construis le NAC pour les 36 du contrôleur de la DTPF.<Conseil />
+
+Dans le NAC, certains circuits optiques sortent désorganisés.<Ref id="Q10816" /> L'Optical Organizer réduit ce coût avec deux eaux purifiées à la fois.<Ref id="C10893" /> Le calibrage porte sur les 100 000 derniers circuits.<Ref id="Q10817" />
+
+### La chaîne classique
+
+Il faut une UEV Energy Hatch sur l'assembleur de circuits.<Ref id="Q10814" />
+
+| Étape | Entrées principales | Sortie | Source |
+|---|---|---|---|
+| Boule | Boule d'Americium, 16 000 L d'UU-Matter, plusieurs lentilles | 1 boule | <Ref id="C10850 Q10815" /> |
+| Wafer | Nanite de Glowstone, 1 000 L de plasma d'étain, 4 000 L d'Oganesson | 1 wafer et **1 000 L d'étain fondu** | <Ref id="C10851 C10852 C10853" /> |
+| Puces | 100 L d'eau de grade 7 | 8 puces, ou 12 avec du grade 8 | <Ref id="C10854 C10855 C10856" /> |
+| CPU | 1 puce, 288 L de living solder | 1 | <Ref id="C10857 C10858" /> |
+| Mémoire | 1 puce, 4 fils supraconducteurs UEV, 288 L de living solder | 2 | <Ref id="C10859 C10860 C10861 C10879" /> |
+| Carte | Plastique de tier 7, le Kevlar | selon le plastique | <Ref id="C10877 C10878" /> |
+| Optical Processor | 6 CPU, 12 mémoires, 1 152 L de living solder | 1 | <Ref id="C10862 C10863 C10864" /> |
+| Optical Assembly | 1 carte, 2 Processors, 500 L d'Oganesson | 1 | <Ref id="C10865 C10866 C10867" /> |
+| Optical Computer | 2 cartes, 2 Assemblies, 1 000 L d'Oganesson | 1 | <Ref id="C10868 C10869 C10870" /> |
+| Optical Mainframe | 2 Computers, 2 000 L d'Oganesson, tension UIV | 1 | <Ref id="C10871 C10872 C10873 C10874" /> |
+
+Sors l'étain fondu vers le réseau, sinon la gravure s'arrête.<Conseil />
+Les CPU et les mémoires se font au Space Assembler MK-I. La recherche du Mainframe tire 1 024 de calcul par seconde et 64 A UEV.<Ref id="C10875 C10876" />
+
+**Le prix d'un Optical Mainframe**, hors NAC :
+
+| Ressource | Total | Calcul |
+|---|---|---|
+| Optical Processors | 8 | 2 × 2 × 2 |
+| CPU et mémoires | 48 et 96 | 8 × 6 et 8 × 12 |
+| Puces optiques | 96, soit 12 wafers | 48 pour les CPU, 48 pour les mémoires |
+| Eau de grade 7 | 1 200 L | 12 × 100 |
+| Living solder | 54 144 L, soit 1,34 lot | 9 216 + 5 760 × 3 + 13 824 × 2 |
+| Oganesson | 54 000 L | 12 × 4 000 + 4 × 500 + 2 × 1 000 + 2 000 |
+
+## La DTPF
+
+La DTPF fabrique les matériaux les plus chers du jeu, contre des catalyseurs liquides. Compte sa structure avant de commencer.
+
+| Bloc | Nombre | Ce qu'il coûte |
+|---|---|---|
+| Dimensionally Transcendent Casing | 2 121<Ref id="C10920" /> | 288 L de living solder, 500 L d'Oganesson<Ref id="C10932 C10933" /> |
+| Dimensional Injection Casing | 1 250 à 1 270<Ref id="C10922" /> | 2 wafers FPIC, 576 L de living solder, 1 000 L d'Oganesson<Ref id="C10929 C10930 C10931" /> |
+| Dimensional Bridge | 120<Ref id="C10923" /> | 1 Transcendent Casing, 1 Field Generator UHV, 4 wafers FPIC, 9 216 L de living solder, 8 000 L d'Oganesson<Ref id="C10925 C10926 C10927 C10928" /> |
+| Bobines Infinity | 2 112<Ref id="C10921" /> | 8 lingots d'Infinity en fils, 1 circuit UHV<Ref id="C10934 C10935 C10936" /> |
+| Contrôleur | 1 | 4 Bridges, 20 circuits UIV, 4 Field Generators UEV, 4 Eternal Singularities<Ref id="C10937 C10938 C10939" /> |
+
+**Total du chantier**, avec 4 Bridges de plus pour le contrôleur :
+
+| Ressource | Total | Calcul |
+|---|---|---|
+| Optical Mainframe | 36 | 20 + 4 × 4 |
+| Field Generators UHV | 124 | 120 + 4 |
+| Bioware Mainframe | 496 | 124 × 4, à l'Assembly Line |
+| Wafers FPIC | 2 996 | 124 × 4 + 1 250 × 2 |
+| Infinity | 16 896 lingots | 2 112 × 8, fils seuls |
+| Living solder | 2 583 072 L, soit un peu plus de 64 lots | 2 245 × 288 + 1 250 × 576 + 124 × 9 216 + 73 728<Ref id="C10940" /> |
+| Oganesson | 3 492 500 L | 2 245 × 500 + 1 250 × 1 000 + 124 × 8 000 + 128 000<Ref id="C10941" /> |
+
+Ajoute les 36 Optical Mainframe : 1 949 184 L de soudure et 1 944 000 L d'Oganesson.
+
+### Ce qui réduit la facture
+
+- **La CoAL** (Component Assembly Line) fabrique 64 Field Generators UHV avec 12 lots de 16 circuits UEV.<Ref id="C10974 C10975 C10977" /> *Calcul : 192 circuits au lieu de 256, soit 3 par pièce.* Il lui faut des casings UHV.<Ref id="C10976" />
+- **Passe les bobines Awakened Draconium.** Les Tesseracts exigent des bobines Infinity.<Ref id="C10958 Q10821" />
+- **Quatre Eternal Singularities suffisent** pour l'instant.<Ref id="Q10823" />
+
+Les casings UEV de la CoAL réduisent aussi le coût des composants,<Ref id="Q10824" /> mais il en faut 43.<Ref id="C10970" /> *Calcul : 43 × 8 = 344 circuits UEV et 344 Robot Arms, 43 × 16 = 688 moteurs.*<Ref id="C10971 C10972 C10973" /> Attends d'avoir une production large.<Conseil />
+
+### L'alimenter
+
+La DTPF n'a pas de limite de tension.<Ref id="C10943" /> Elle accepte une seule hatch spéciale (multi-ampères ou laser), et jamais en plus d'une hatch simple.<Ref id="C10942" /> Voir [TecTech et lasers](/avance/tectech-et-lasers/).
+
+Les catalyseurs se suivent, chacun à partir du précédent :
+
+| Catalyseur | Plasmas ajoutés | Source |
+|---|---|---|
+| Crude | Hélium, fer, calcium, niobium | <Ref id="C10949 C10951" /> |
+| Prosaic | Radon, nickel, bore, soufre | <Ref id="C10950" /> |
+| Resplendent | Azote, zinc, argent, titane | <Ref id="C10952" /> |
+| Exotic | Americium, bismuth, oxygène, étain | <Ref id="C10953" /> |
+
+Chaque mélange prend 41 min 40 s pour 1 000 L.<Ref id="C10948" /> L'excitation au Laser Engraver dure autant.<Ref id="C10954 C10955" /> Mets donc plusieurs machines en production passive.<Ref id="Q10822" />
+
+Garde la DTPF en marche : après 8 heures sans arrêt, elle consomme deux fois moins de catalyseur.<Ref id="Q10820" />
+
+### Tes premières recettes
+
+1. **Tesseracts** : 4 pour 1 000 L d'Excited Resplendent, en 80 secondes à 32 000 000 EU/t.<Ref id="C10956 C10957" />
+2. **Transcendent Metal** : broie les Tesseracts,<Ref id="Q10827" /> puis cuis la poussière avec 144 L de tungstène fondu à 11 701 K, en tension UIV.<Ref id="C10966 C10968 C10969" /> Sors les 72 L de Celestial Tungsten.<Ref id="C10967" /> Le refroidissement demande du Titansteel.<Ref id="Q10828" />
+3. **Hypogen** : 144 L en rendent 1 584 L, à 800 000 000 EU/t.<Ref id="C10959 C10960 C10961" /> *Calcul : 1 440 L nets, soit 10 lingots.*
+4. **Infinity** : 1 lingot par Infinity Catalyst suffit avec des bobines Awakened Draconium.<Ref id="C10962 C10963" /> Les 64 lingots par catalyseur exigent des bobines Hypogen.<Ref id="C10964 C10965" />
+
+## Énergie
+
+- Des UEV Energy Hatches sur tes lignes d'assemblage les mènent à la tension UIV.<Ref id="Q10808" />
+- Le plasma de **Celestial Tungsten** a une valeur de carburant de 720 M.<Ref id="Q10831" /> Un seul réacteur compact MK-III peut dépasser 8 milliards d'EU/t.<Ref id="Q10832" />
+- Le plasma d'**Americium** est le meilleur choix en une seule recette, avec les XL Plasma Turbines.<Ref id="Q10833" /> Commence par lui.<Conseil />
+
+*Repère : la boucle d'Hypogen demande 800 000 000 ÷ 8 388 608 = 95,4 A UEV.* Voir [Nucléaire et fusion](/energie/nucleaire-et-fusion/).
+
+## AE2
+
+| Bloc | Coût notable | Quand |
+|---|---|---|
+| Crafting Input Buffer (ME) | Un Crafting Input Bus, un Quadruple Input Hatch UEV, 4 000 L d'eau de grade 7<Ref id="C10980 C10981 C10982" /> | Dès le grade 7, au MK-I<Ref id="C10983" /> |
+| Pattern Optimization Matrix | 16 Optical Processors<Ref id="C10984" /> | Après l'optique |
+| Digital Singularity ME Storage Cell | 1 Eternal Singularity, 4 blocs d'Infinity<Ref id="C10985 C10986" /> | Après les singularités |
+| Crafting Input Proxy | 1 Energised Tesseract, tension UIV<Ref id="C10987 C10988" /> | [UIV](/progression/uiv/) |
+
+Le Crafting Input Buffer en premier : il reçoit les objets **et** les fluides d'un pattern, isolés par recette.<Conseil /> Pour les Data Banks, passe aux hatches de données sans fil : elles évitent d'en construire des dizaines.<Ref id="Q10830" />
+Détails dans [AE2 de fin de partie](/avance/ae2-fin-de-partie/) et [Intégrer une ligne au réseau](/lignes/integrer-au-reseau/).
+
+## Quoi stocker
+
+Ces seuils sont des points de départ.<Conseil />
+
+| Stock | Seuil | Raison |
+|---|---|---|
+| Mutated Living Solder | 200 000 L | Cinq lots d'avance |
+| Oganesson | 500 000 L | Optique et structure de la DTPF |
+| Infinity | 4 000 lingots | Un quart des bobines |
+| Attuned Tengam | 1 000 lingots | Moteurs |
+| Eau de grade 7 | 50 000 L | Puces et Crafting Input Buffer |
+| Bioware Mainframe | 64 | Field Generators UHV |
+| Wafers FPIC | 256 | Injection Casings |
+| Chaque catalyseur excité | 100 000 L | Ne jamais arrêter la DTPF |
+
+## Ce qui change en 2.9
+
+- La 2.9.3 annule la hausse de prix des circuits optiques.<Ref id="W10800" /> Les textes de quêtes qui parlent d'une méthode classique hors de prix sont restés.<Conseil />
+- La 2.9.1 ajoute un mode aléatoire au Crafting Input Proxy.<Ref id="W10801" />
+
+<Recommande>
+
+- Lance l'Oganesson et la soudure en continu dès l'entrée dans le tier.<Conseil />
+- Monte la CoAL en casings UHV avant de produire les 124 Field Generators.<Ref id="C10975 C10976" /><Conseil />
+- Garde le Quantum Force Transformer pour la suite : il contient 4 Field Generators UEV.<Ref id="C10989" />
+- Installe le moteur MK-II avant le module de pompage du Space Elevator.<Ref id="Q10826" />
+
+</Recommande>
+
+<AEviter>
+
+- Poser 2 112 bobines Awakened Draconium pour les remplacer ensuite.<Ref id="C10921 C10958" />
+- Brancher le grade 7 sans automatisme fiable.<Ref id="C10844" />
+- Arrêter la DTPF entre deux commandes.<Ref id="Q10820" />
+
+</AEviter>
+
+### Pertes de temps classiques
+
+- Commander un Field Generator UEV avant le premier Optical Mainframe.<Ref id="C10810" />
+- Revenir de Seth avec quelques stacks de Tengam, puis refaire le voyage.<Ref id="C10820" />
+- Attendre le contrôleur pour commencer la structure de la DTPF.<Conseil />
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Quoi faire |
+|---|---|---|
+| Une recette UEV est refusée en UHV | Une seule Energy Hatch | Pose-en deux.<Ref id="C10612 C10613" /> |
+| Le grade 7 échoue toujours | Un fluide de trop est inséré | N'envoie que ce que le signal demande.<Ref id="C10844" /> |
+| La DTPF ne se forme pas | Hatch simple et hatch spéciale mélangées | Garde un seul type.<Ref id="C10942" /> |
+| Les Tesseracts ne se lancent pas | Bobines trop faibles | Bobines Infinity.<Ref id="C10958" /> |
+| L'EBF du Transcendent Metal se bloque | Celestial Tungsten non évacué | Ajoute une Output Hatch.<Ref id="C10967" /> |
+
+## Tu es prêt pour l'UIV si…
+
+- [ ] l'Optical Mainframe sort en autocraft ;
+- [ ] la DTPF est formée en bobines Infinity ;
+- [ ] les quatre catalyseurs sont produits en passif ;
+- [ ] ton premier lingot de Transcendent Metal est refroidi ;<Ref id="Q10802" />
+- [ ] tu as amorcé la boucle d'Hypogen ;
+- [ ] la soudure et l'Oganesson tiennent sans toi.
+
+La suite : [UIV](/progression/uiv/).
+
+## Sources
+
+<Sources />

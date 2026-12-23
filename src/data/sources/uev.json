@@ -1,0 +1,1379 @@
+{
+  "C10800": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".circuit(8).itemOutputs(ItemList.Casing_UEV.get(1L)).duration(2 * SECONDS + 10 * TICKS)",
+    "fait": "Casing UEV en assembleur",
+    "ligne": 808
+  },
+  "C10801": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTValues.RA.stdBuilder().itemInputs(GTOreDictUnificator.get(OrePrefixes.plate, Materials.Infinity, 8))",
+    "fait": "Casing UEV : 8 plaques d’Infinity",
+    "ligne": 807
+  },
+  "C10802": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Hull_UEV.get(1L)).fluidInputs(Materials.Polybenzimidazole.getMolten(576L))",
+    "fait": "Coque UEV : 576 L de PBI",
+    "ligne": 830
+  },
+  "C10803": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cableGt08, Materials.Draconium, 2L),",
+    "fait": "Coque UEV : 2 câbles 8x de Draconium",
+    "ligne": 828
+  },
+  "C10804": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "int crafting_eu_per_tick = (int) TierEU.RECIPE_UHV;",
+    "fait": "Pièces UEV : recette en tension UHV",
+    "ligne": 1344
+  },
+  "C10805": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "FluidStack fluid_0 = Materials.Quantium.getMolten(18 * INGOTS);",
+    "fait": "Pièces UEV : 18 lingots de Quantium fondu",
+    "ligne": 1339
+  },
+  "C10806": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "FluidStack fluid_1 = MaterialMisc.MUTATED_LIVING_SOLDER.getFluidStack(18 * INGOTS);",
+    "fait": "Pièces UEV : 18 lingots de living solder",
+    "ligne": 1340
+  },
+  "C10807": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "int total_computation = 48_000;",
+    "fait": "Pièces UEV : 48 000 de calcul",
+    "ligne": 1334
+  },
+  "C10808": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new ItemStack[] { GTOreDictUnificator.get(OrePrefixes.stickLong, Materials.TengamAttuned, 8L),",
+    "fait": "Moteur UEV : 8 tiges longues d’Attuned Tengam",
+    "ligne": 1356
+  },
+  "C10809": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stickLong, Materials.Infinity, 16L),",
+    "fait": "Moteur UEV : 16 tiges longues d’Infinity",
+    "ligne": 1357
+  },
+  "C10810": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Emitter_UEV.get(4L), new Object[] { OrePrefixes.circuit.get(Materials.UIV), 4L },",
+    "fait": "Field Generator UEV : 4 circuits UIV",
+    "ligne": 1522
+  },
+  "C10811": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Circuit_Chip_FPIC.get(2L), new Object[] { OrePrefixes.circuit.get(Materials.UEV), 2L },",
+    "fait": "UEV Energy Hatch : 2 puces FPIC et 2 circuits UEV",
+    "ligne": 228
+  },
+  "C10812": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Reactor_Coolant_Sp_6.get(1L), ItemList.Electric_Pump_UEV.get(1L) },",
+    "fait": "UEV Energy Hatch : une pompe UEV",
+    "ligne": 230
+  },
+  "C10813": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "(int) TierEU.RECIPE_UEV);",
+    "fait": "UEV Energy Hatch : recette en tension UEV",
+    "ligne": 236
+  },
+  "C10814": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Infinity, 5L),",
+    "fait": "Base UEV : 5 Infinity pour 12 poussières",
+    "ligne": 524
+  },
+  "C10815": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "MaterialsElements.STANDALONE.CELESTIAL_TUNGSTEN.getDust(1),",
+    "fait": "Base UEV : un Celestial Tungsten et un Advanced Nitinol",
+    "ligne": 525
+  },
+  "C10816": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Iron.getPlasma(144L)).duration(10 * 20).eut(TierEU.RECIPE_UEV)",
+    "fait": "Base UEV : 144 L de plasma de fer, tension UEV",
+    "ligne": 528
+  },
+  "C10817": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setBlastFurnaceTemp(11_800)",
+    "fait": "Base UEV : 11 800 K",
+    "ligne": 13766
+  },
+  "C10818": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(WerkstoffLoader.LiquidHelium.getFluidOrGas(28000))",
+    "fait": "Supraconducteur UEV : 28 000 L d’hélium liquide pour 27 fils",
+    "ligne": 2052
+  },
+  "C10819": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Electric_Pump_UEV.get(1))",
+    "fait": "Supraconducteur UEV : une pompe UEV consommée",
+    "ligne": 2049
+  },
+  "C10820": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(Seth)",
+    "fait": "Veine de Raw Tengam : Seth seulement",
+    "ligne": 1065
+  },
+  "C10821": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/recipe/SpaceMiningRecipes.java",
+    "extrait": "ItemMiningDrones.DroneTiers.UEV.ordinal(),",
+    "fait": "Astéroïde de Tengam : drones UEV au minimum",
+    "ligne": 913
+  },
+  "C10822": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/recipe/SpaceMiningRecipes.java",
+    "extrait": "3,",
+    "fait": "Astéroïde de Tengam : module minier MK-III",
+    "ligne": 910
+  },
+  "C10823": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectromagneticSeparatorRecipes.java",
+    "extrait": ".itemInputs(Materials.TengamRaw.getDust(1))",
+    "fait": "Purified Tengam : une poussière de Raw Tengam",
+    "ligne": 23
+  },
+  "C10824": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectromagneticSeparatorRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UHV)",
+    "fait": "Purified Tengam : Electromagnetic Separator en UHV",
+    "ligne": 30
+  },
+  "C10825": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingTransforming.java",
+    "extrait": ".eut((int) TierEU.RECIPE_UHV)",
+    "fait": "Attuned Tengam : polariseur en UHV",
+    "ligne": 168
+  },
+  "C10826": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": "GTValues.RA.stdBuilder().itemInputs(ItemList.Circuit_Wafer_QPIC.get(1L), Iodine.get(OrePrefixes.dust, 64))",
+    "fait": "Wafer FPIC : un wafer QPIC et 64 poussières d’iode",
+    "ligne": 260
+  },
+  "C10827": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.InfinityCatalyst.getMolten(576L)).requiresCleanRoom().duration(60 * SECONDS)",
+    "fait": "Wafer FPIC : 576 L d’Infinity Catalyst fondu, salle blanche",
+    "ligne": 262
+  },
+  "C10828": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UHV).addTo(UniversalChemical);",
+    "fait": "Wafer FPIC : tension UHV",
+    "ligne": 263
+  },
+  "C10829": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_FPIC.get(2)).fluidInputs(Materials.Lubricant.getFluid(250L))",
+    "fait": "Découpe FPIC : 2 puces par wafer",
+    "ligne": 117
+  },
+  "C10830": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".requiresCleanRoom().duration(45 * SECONDS).eut(TierEU.RECIPE_UEV).addTo(cutterRecipes);",
+    "fait": "Découpe FPIC : tension UEV",
+    "ligne": 118
+  },
+  "C10835": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UHV)",
+    "fait": "Grade 7 : tension UHV",
+    "ligne": 264
+  },
+  "C10836": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "tectech.thing.CustomItemList.eM_energyMulti64_UEV.get(1),",
+    "fait": "Unité grade 7 : une Energy Hatch UEV de 64 A",
+    "ligne": 1369
+  },
+  "C10837": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UEV), 4 },",
+    "fait": "Unité grade 7 : 4 circuits UEV",
+    "ligne": 1377
+  },
+  "C10838": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "private static final Supplier<FluidStack[]> INERT_GASES = () -> new FluidStack[] { Materials.Helium.getGas(10_000),",
+    "fait": "Grade 7 : 10 000 L d’hélium pour le premier gaz",
+    "ligne": 121
+  },
+  "C10839": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "WerkstoffLoader.Neon.getFluidOrGas(7_500), WerkstoffLoader.Krypton.getFluidOrGas(5_000),",
+    "fait": "Grade 7 : néon ou krypton",
+    "ligne": 122
+  },
+  "C10840": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "WerkstoffLoader.Xenon.getFluidOrGas(2_500) };",
+    "fait": "Grade 7 : xénon",
+    "ligne": 123
+  },
+  "C10841": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "private static final FluidStack CATALYST_FLUID = Materials.Neutronium.getMolten(32 * INGOTS);",
+    "fait": "Grade 7 : 32 lingots de Neutronium fondu",
+    "ligne": 145
+  },
+  "C10842": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "private static final FluidStack COOLANT_FLUID = Materials.SuperCoolant.getFluid(10_000);",
+    "fait": "Grade 7 : 10 000 L de Super Coolant sans signal",
+    "ligne": 146
+  },
+  "C10843": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/purification/MTEPurificationUnitDegasser.java",
+    "extrait": "private static final long SUPERCON_FLUID_AMOUNT = 10 * INGOTS;",
+    "fait": "Grade 7 : 10 lingots de base supraconductrice",
+    "ligne": 136
+  },
+  "C10844": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/purification/unit-degasser.md",
+    "extrait": "Inserting any fluid not requested by the signal will always void the recipe",
+    "fait": "Un fluide non demandé fait échouer le grade 7",
+    "ligne": 30
+  },
+  "C10845": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/purification/unit-degasser.md",
+    "extrait": "If this bit is on, {color_note:DISREGARD} all other bits and do not insert anything",
+    "fait": "Bit 4 : ne rien insérer",
+    "ligne": 23
+  },
+  "C10846": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PurifiedWaterRecipes.java",
+    "extrait": "ItemList.Field_Generator_UEV.get(1))",
+    "fait": "Grade 8 : un Field Generator UEV par logement de catalyseur",
+    "ligne": 315
+  },
+  "C10850": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/LaserEngraverRecipes.java",
+    "extrait": ".fluidInputs(Materials.UUMatter.getFluid(16000L)).duration(30 * SECONDS).eut(7_864_320)",
+    "fait": "Boule optique : 16 000 L d’UU-Matter",
+    "ligne": 173
+  },
+  "C10851": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/LaserEngraverRecipes.java",
+    "extrait": "Materials.Glowstone.getNanite(1),",
+    "fait": "Wafer optique : un nanite de Glowstone",
+    "ligne": 183
+  },
+  "C10852": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/LaserEngraverRecipes.java",
+    "extrait": ".fluidInputs(Materials.Tin.getPlasma(1000L), new FluidStack(oganesson, 4000))",
+    "fait": "Wafer optique : 1 000 L de plasma d’étain et 4 000 L d’Oganesson",
+    "ligne": 186
+  },
+  "C10853": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/LaserEngraverRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Tin.getMolten(1000L)).duration(10 * SECONDS).eut(7_864_320)",
+    "fait": "Wafer optique : 1 000 L d’étain fondu en sortie",
+    "ligne": 187
+  },
+  "C10854": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ForgeHammerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_Optical.get(8))",
+    "fait": "Puces optiques : 8 par wafer",
+    "ligne": 153
+  },
+  "C10855": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ForgeHammerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Grade7PurifiedWater.getFluid(100L)).duration(chip_duration_ticks)",
+    "fait": "Puces optiques : 100 L d’eau de grade 7",
+    "ligne": 154
+  },
+  "C10856": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ForgeHammerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_Optical.get(12))",
+    "fait": "Puces optiques : 12 par wafer avec l’eau de grade 8",
+    "ligne": 158
+  },
+  "C10857": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": "gregtech.api.enums.ItemList.Circuit_Chip_Optical.get(1L),",
+    "fait": "CPU optique : une puce optique",
+    "ligne": 134
+  },
+  "C10858": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": ".fluidInputs(new FluidStack(solderUEV, 288)).itemOutputs(ItemList.Optically_Perfected_CPU.get(1L))",
+    "fait": "CPU optique : 288 L de living solder",
+    "ligne": 142
+  },
+  "C10859": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt01, Materials.SuperconductorUEV, 4L),",
+    "fait": "Mémoire optique : 4 fils supraconducteurs UEV",
+    "ligne": 307
+  },
+  "C10860": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": ".fluidInputs(new FluidStack(solderUEV, 288))",
+    "fait": "Mémoire optique : 288 L de living solder pour deux",
+    "ligne": 310
+  },
+  "C10861": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Optically_Compatible_Memory.get(2)).metadata(IGRecipeMaps.MODULE_TIER, 1)",
+    "fait": "Mémoire optique : deux par recette, au MK-I",
+    "ligne": 311
+  },
+  "C10879": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_Optical.get(1L),",
+    "fait": "Mémoire optique : une puce optique pour deux",
+    "ligne": 305
+  },
+  "C10862": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Optically_Perfected_CPU.get(6),",
+    "fait": "Optical Processor : 6 CPU",
+    "ligne": 802
+  },
+  "C10863": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Optically_Compatible_Memory.get(12),",
+    "fait": "Optical Processor : 12 mémoires",
+    "ligne": 803
+  },
+  "C10864": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".fluidInputs(MaterialMisc.MUTATED_LIVING_SOLDER.getFluidStack(8 * INGOTS)).requiresCleanRoom()",
+    "fait": "Optical Processor : 8 lingots de living solder, salle blanche",
+    "ligne": 809
+  },
+  "C10865": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new Object[] { ItemList.Circuit_Board_Optical.get(1L), ItemList.Circuit_OpticalProcessor.get(2L),",
+    "fait": "Optical Assembly : une carte et 2 Processors",
+    "ligne": 516
+  },
+  "C10866": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack[] { MaterialMisc.MUTATED_LIVING_SOLDER.getFluidStack(10 * INGOTS),",
+    "fait": "Optical Assembly : 1 440 L de living solder",
+    "ligne": 524
+  },
+  "C10867": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack(FluidRegistry.getFluid(\"oganesson\"), 500) },",
+    "fait": "Optical Assembly : 500 L d’Oganesson",
+    "ligne": 526
+  },
+  "C10868": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new Object[] { ItemList.Circuit_Board_Optical.get(2L), ItemList.Circuit_OpticalAssembly.get(2L),",
+    "fait": "Optical Computer : 2 cartes et 2 Assemblies",
+    "ligne": 538
+  },
+  "C10869": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack[] { MaterialMisc.MUTATED_LIVING_SOLDER.getFluidStack(20 * INGOTS),",
+    "fait": "Optical Computer : 2 880 L de living solder",
+    "ligne": 547
+  },
+  "C10870": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack(FluidRegistry.getFluid(\"oganesson\"), 1_000) },",
+    "fait": "Optical Computer : 1 000 L d’Oganesson",
+    "ligne": 549
+  },
+  "C10871": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Circuit_OpticalComputer.get(2L), ItemList.Circuit_Parts_InductorXSMD.get(32L),",
+    "fait": "Optical Mainframe : 2 Optical Computers",
+    "ligne": 562
+  },
+  "C10872": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack[] { MaterialMisc.MUTATED_LIVING_SOLDER.getFluidStack(40 * INGOTS),",
+    "fait": "Optical Mainframe : 5 760 L de living solder",
+    "ligne": 573
+  },
+  "C10873": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack(FluidRegistry.getFluid(\"oganesson\"), 2_000) },",
+    "fait": "Optical Mainframe : 2 000 L d’Oganesson",
+    "ligne": 575
+  },
+  "C10874": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "(int) TierEU.RECIPE_UIV);",
+    "fait": "Optical Mainframe : tension UIV",
+    "ligne": 578
+  },
+  "C10875": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "1024,",
+    "fait": "Optical Mainframe : 1 024 de calcul par seconde",
+    "ligne": 558
+  },
+  "C10876": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "64,",
+    "fait": "Optical Mainframe : recherche à 64 A UEV",
+    "ligne": 560
+  },
+  "C10877": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/PCBFactoryMaterialLoader.java",
+    "extrait": "PCBFactoryManager.addPlasticTier(Materials.Kevlar, 7);",
+    "fait": "Le Kevlar est le plastique de tier 7",
+    "ligne": 16
+  },
+  "C10878": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/PCBFactoryRecipes.java",
+    "extrait": "for (int tier = 7; tier <= PCBFactoryManager.mTiersOfPlastics; tier++) {",
+    "fait": "Carte optique : plastique de tier 7 au minimum",
+    "ligne": 587
+  },
+  "C10885": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
+    "extrait": "ItemList.Machine_Multi_NanochipAssemblyComplex.get(1),",
+    "fait": "Contrôleur du NAC",
+    "ligne": 235
+  },
+  "C10886": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UEV), 8 },",
+    "fait": "NAC : 8 circuits UEV",
+    "ligne": 226
+  },
+  "C10887": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
+    "extrait": "new FluidStack[] { MaterialMisc.MUTATED_LIVING_SOLDER.getFluidStack(256 * INGOTS),",
+    "fait": "NAC : 36 864 L de living solder",
+    "ligne": 231
+  },
+  "C10888": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
+    "extrait": "(int) TierEU.RECIPE_UIV);",
+    "fait": "NAC : tension UIV",
+    "ligne": 237
+  },
+  "C10889": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
+    "extrait": "ItemList.SpaceElevatorModuleAssemblerT1.get(1),",
+    "fait": "Assembly Matrix : un Space Assembler MK-I",
+    "ligne": 246
+  },
+  "C10890": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
+    "extrait": "GGItemList.AdvAssLine.get(1),",
+    "fait": "Assembly Matrix : une Advanced Assembly Line",
+    "ligne": 248
+  },
+  "C10891": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
+    "extrait": "ItemRefer.Compassline_Casing_UEV.get(4),",
+    "fait": "Assembly Matrix : 4 casings de CoAL UEV",
+    "ligne": 250
+  },
+  "C10892": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
+    "extrait": "ItemList.Machine_Multi_PurificationPlant.get(1),",
+    "fait": "Optical Organizer : une Purification Plant",
+    "ligne": 405
+  },
+  "C10893": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/nanochip-optical-organizer.md",
+    "extrait": "Requires 2 {aqua:Purified Waters} to be supplied",
+    "fait": "Optical Organizer : deux eaux purifiées à la fois",
+    "ligne": 4
+  },
+  "C10894": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptNanochipRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UEV), 4 },",
+    "fait": "Modules du NAC : 4 circuits UEV",
+    "ligne": 401
+  },
+  "C10900": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UEV), 1L },",
+    "fait": "Fusion MK-IV : quatre fois un circuit UEV",
+    "ligne": 833
+  },
+  "C10902": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Electric_Motor_UHV.get(2), ItemList.Electric_Piston_UHV.get(1),",
+    "fait": "Casing MK-IV : 2 moteurs et 1 piston UHV",
+    "ligne": 878
+  },
+  "C10903": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "getModItem(EtFuturumRequiem.ID, \"netherite_block\", 2),",
+    "fait": "Casing MK-IV : 2 blocs de Netherite",
+    "ligne": 876
+  },
+  "C10904": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Sensor_UHV.get(1), ItemList.Casing_Fusion_Coil.get(1L), },",
+    "fait": "Bobine MK-IV : un Emitter et un Sensor UHV",
+    "ligne": 858
+  },
+  "C10905": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": "MaterialsElements.STANDALONE.DRAGON_METAL.getFluidStack(1 * INGOTS),",
+    "fait": "Premier Hypogen : 144 L de Dragonblood",
+    "ligne": 306
+  },
+  "C10906": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": "MaterialsElements.STANDALONE.RHUGNOR.getFluidStack(2 * INGOTS))",
+    "fait": "Premier Hypogen : 288 L de Rhugnor",
+    "ligne": 307
+  },
+  "C10907": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": ".fluidOutputs(MaterialsElements.STANDALONE.HYPOGEN.getFluidStack(36))",
+    "fait": "Premier Hypogen : 36 L par recette",
+    "ligne": 308
+  },
+  "C10908": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": ".duration(6 * MINUTES + 49 * SECONDS + 12 * TICKS)",
+    "fait": "Premier Hypogen : 6 min 49 s",
+    "ligne": 309
+  },
+  "C10909": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": ".fluidInputs(Materials.Infinity.getMolten(1 * INGOTS), MaterialsAlloy.QUANTUM.getFluidStack(2 * INGOTS))",
+    "fait": "Rhugnor : 144 L d’Infinity et 288 L de Quantum",
+    "ligne": 316
+  },
+  "C10910": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": "new ItemStack(Blocks.dragon_egg, 0),",
+    "fait": "Dragonblood : l’œuf n’est pas consommé",
+    "ligne": 278
+  },
+  "C10911": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": ".fluidOutputs(new FluidStack(FluidRegistry.getFluid(\"molten.dragonblood\"), 288))",
+    "fait": "Dragonblood : 288 L avec un œuf de dragon",
+    "ligne": 282
+  },
+  "C10913": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.DraconiumAwakened, 64))",
+    "fait": "Dragonblood : 64 poussières d’Awakened Draconium",
+    "ligne": 279
+  },
+  "C10920": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java",
+    "extrait": ".addCasing(\"2121\", Casings.DimensionallyTranscendentCasing.getLocalizedName(), false)",
+    "fait": "DTPF : 2 121 Dimensionally Transcendent Casings",
+    "ligne": 600
+  },
+  "C10921": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java",
+    "extrait": ".addCasing(\"2112\", StatCollector.translateToLocal(\"GT5U.MBTT.Tiers.Coil\"), true)",
+    "fait": "DTPF : 2 112 bobines",
+    "ligne": 601
+  },
+  "C10922": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java",
+    "extrait": ".addCasing(\"1250-1270\", Casings.DimensionalInjectionCasing.getLocalizedName(), false)",
+    "fait": "DTPF : 1 250 à 1 270 Dimensional Injection Casings",
+    "ligne": 602
+  },
+  "C10923": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java",
+    "extrait": ".addCasing(\"120\", Casings.DimensionalBridge.getLocalizedName(), false)",
+    "fait": "DTPF : 120 Dimensional Bridges",
+    "ligne": 603
+  },
+  "C10925": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Circuit_Wafer_FPIC.get(4), ItemList.Field_Generator_UHV.get(1L) },",
+    "fait": "Dimensional Bridge : 4 wafers FPIC et 1 Field Generator UHV",
+    "ligne": 659
+  },
+  "C10926": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "MaterialMisc.MUTATED_LIVING_SOLDER.getFluidStack(1 * STACKS),",
+    "fait": "Dimensional Bridge : 9 216 L de living solder",
+    "ligne": 661
+  },
+  "C10927": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack[] { new FluidStack(FluidRegistry.getFluid(\"oganesson\"), 8_000),",
+    "fait": "Dimensional Bridge : 8 000 L d’Oganesson",
+    "ligne": 660
+  },
+  "C10928": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new Object[] { ItemList.Casing_Dim_Trans.get(1), ItemList.MicroTransmitter_UV.get(1),",
+    "fait": "Dimensional Bridge : un Transcendent Casing",
+    "ligne": 655
+  },
+  "C10929": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Super_Chest_IV.get(1), ItemList.Super_Tank_IV.get(1), ItemList.Circuit_Wafer_FPIC.get(2) },",
+    "fait": "Injection Casing : 2 wafers FPIC",
+    "ligne": 680
+  },
+  "C10930": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "MaterialMisc.MUTATED_LIVING_SOLDER.getFluidStack(4 * INGOTS),",
+    "fait": "Injection Casing : 576 L de living solder",
+    "ligne": 682
+  },
+  "C10931": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack[] { new FluidStack(FluidRegistry.getFluid(\"oganesson\"), 1_000),",
+    "fait": "Injection Casing : 1 000 L d’Oganesson",
+    "ligne": 681
+  },
+  "C10932": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack[] { new FluidStack(FluidRegistry.getFluid(\"oganesson\"), 500),",
+    "fait": "Transcendent Casing : 500 L d’Oganesson",
+    "ligne": 698
+  },
+  "C10933": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "MaterialMisc.MUTATED_LIVING_SOLDER.getFluidStack(2 * INGOTS),",
+    "fait": "Transcendent Casing : 288 L de living solder",
+    "ligne": 699
+  },
+  "C10934": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt02, Materials.Infinity, 8),",
+    "fait": "Bobine Infinity : 8 fils 2x d’Infinity",
+    "ligne": 113
+  },
+  "C10935": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OrePrefixes.java",
+    "extrait": ".materialAmount(M * 1)",
+    "fait": "Un fil 2x contient un lingot",
+    "ligne": 1901
+  },
+  "C10936": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new Object[] { new Object[] { OrePrefixes.circuit.get(Materials.UHV), 1L },",
+    "fait": "Bobine Infinity : un circuit UHV",
+    "ligne": 112
+  },
+  "C10937": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UIV), 20L }, ItemList.Field_Generator_UEV.get(4),",
+    "fait": "Contrôleur de la DTPF : 20 circuits UIV et 4 Field Generators UEV",
+    "ligne": 634
+  },
+  "C10938": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "getModItem(EternalSingularity.ID, \"eternal_singularity\", 4L),",
+    "fait": "Contrôleur de la DTPF : 4 Eternal Singularities",
+    "ligne": 635
+  },
+  "C10939": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new Object[] { ItemList.Casing_Dim_Bridge.get(4), ItemList.ExothermicHearth.get(16),",
+    "fait": "Contrôleur de la DTPF : 4 Dimensional Bridges",
+    "ligne": 629
+  },
+  "C10940": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "MaterialMisc.MUTATED_LIVING_SOLDER.getFluidStack(8 * STACKS),",
+    "fait": "Contrôleur de la DTPF : 73 728 L de living solder",
+    "ligne": 641
+  },
+  "C10941": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "new FluidStack[] { new FluidStack(FluidRegistry.getFluid(\"oganesson\"), 128_000),",
+    "fait": "Contrôleur de la DTPF : 128 000 L d’Oganesson",
+    "ligne": 640
+  },
+  "C10942": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java",
+    "extrait": "if (!mEnergyHatches.isEmpty() || mExoticEnergyHatches.size() > 1) {",
+    "fait": "DTPF : une seule hatch spéciale, sans hatch simple",
+    "ligne": 799
+  },
+  "C10943": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java",
+    "extrait": "}.setUnlimitedTierSkips();",
+    "fait": "DTPF : pas de limite de tension",
+    "ligne": 735
+  },
+  "C10954": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": ".duration(41 * MINUTES + 40 * SECONDS)",
+    "fait": "Excitation : 41 min 40 s pour 1 000 L",
+    "ligne": 52
+  },
+  "C10955": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": ".eut((int) TierEU.RECIPE_UHV)",
+    "fait": "Excited Resplendent : tension UHV",
+    "ligne": 53
+  },
+  "C10956": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Tesseract.get(4)).fluidInputs(Materials.ExcitedDTRC.getFluid(1000))",
+    "fait": "Tesseract : 4 par recette pour 1 000 L de Resplendent",
+    "ligne": 463
+  },
+  "C10957": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": ".fluidOutputs(Materials.DTR.getFluid(1000 / 2)).duration(80 * SECONDS).eut(32_000_000)",
+    "fait": "Tesseract : 80 secondes à 32 millions d’EU/t",
+    "ligne": 464
+  },
+  "C10958": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, infinity_heat).addTo(plasmaForgeRecipes);",
+    "fait": "Tesseract : bobines Infinity",
+    "ligne": 465
+  },
+  "C10959": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": "new FluidStack(MaterialsElements.STANDALONE.HYPOGEN.getFluid(), 144),",
+    "fait": "Boucle d’Hypogen : 144 L au départ",
+    "ligne": 332
+  },
+  "C10960": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": "new FluidStack(MaterialsElements.STANDALONE.HYPOGEN.getFluid(), 1584),",
+    "fait": "Boucle d’Hypogen : 1 584 L en sortie",
+    "ligne": 338
+  },
+  "C10961": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 15 * SECONDS).eut(800_000_000).metadata(COIL_HEAT, infinity_heat)",
+    "fait": "Boucle d’Hypogen : 800 millions d’EU/t, bobines Infinity",
+    "ligne": 340
+  },
+  "C10962": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": "Materials.Infinity.getMolten(144L))",
+    "fait": "Infinity en DTPF : 144 L par Infinity Catalyst",
+    "ligne": 519
+  },
+  "C10963": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, awakened_heat).addTo(plasmaForgeRecipes);",
+    "fait": "Cette recette accepte les bobines Awakened Draconium",
+    "ligne": 521
+  },
+  "C10964": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": "Materials.Infinity.getMolten(64L * 144L))",
+    "fait": "Infinity en DTPF : 9 216 L par Infinity Catalyst",
+    "ligne": 528
+  },
+  "C10965": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/DTPFRecipes.java",
+    "extrait": ".duration(infinity.getDuration(2)).eut(infinity.getEUt(2)).metadata(COIL_HEAT, hypogen_heat)",
+    "fait": "Cette recette demande des bobines Hypogen",
+    "ligne": 529
+  },
+  "C10966": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 11701)",
+    "fait": "Transcendent Metal : 11 701 K",
+    "ligne": 621
+  },
+  "C10967": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".fluidOutputs(MaterialsElements.STANDALONE.CELESTIAL_TUNGSTEN.getFluidStack(1 * HALF_INGOTS))",
+    "fait": "Transcendent Metal : 72 L de Celestial Tungsten en sortie",
+    "ligne": 618
+  },
+  "C10968": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".fluidInputs(Materials.Tungsten.getMolten(1 * INGOTS))",
+    "fait": "Transcendent Metal : 144 L de tungstène fondu",
+    "ligne": 617
+  },
+  "C10969": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UIV)",
+    "fait": "Transcendent Metal : tension UIV",
+    "ligne": 620
+  },
+  "C10970": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEComponentAssemblyLine.java",
+    "extrait": ".addCasing(\"43\", StatCollector.translateToLocal(\"componentAssemblyLineCasing.name\"), true)",
+    "fait": "43 casings de composants dans la CoAL",
+    "ligne": 231
+  },
+  "C10971": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineMiscRecipes.java",
+    "extrait": "ComponentType.Robot_Arm.getComponent(t)",
+    "fait": "Casing de CoAL : 8 Robot Arms du tier",
+    "ligne": 318
+  },
+  "C10972": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineMiscRecipes.java",
+    "extrait": ".get(16),",
+    "fait": "Casing de CoAL : 16 moteurs du tier",
+    "ligne": 323
+  },
+  "C10973": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineMiscRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cableGt04, Materials.Draconium, 8), getALCircuit(t, 8),",
+    "fait": "Casing de CoAL : 8 circuits du tier",
+    "ligne": 326
+  },
+  "C10974": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": ".itemOutputs(Field_Generator_UHV.get(64))",
+    "fait": "CoAL : 64 Field Generators UHV par lot",
+    "ligne": 1324
+  },
+  "C10975": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": "get(wrapCircuit, UEV, 12))",
+    "fait": "CoAL : 12 lots de circuits UEV pour 64 Field Generators UHV",
+    "ligne": 1330
+  },
+  "C10976": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": ".metadata(COAL_CASING_TIER, COAL_UHV)",
+    "fait": "CoAL : casings UHV pour les Field Generators UHV",
+    "ligne": 1339
+  },
+  "C10980": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": "ItemList.Hatch_Input_Multi_2x2_UEV.get(1),",
+    "fait": "Crafting Input Buffer : un Quadruple Input Hatch UEV",
+    "ligne": 387
+  },
+  "C10981": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": ".fluidInputs(new FluidStack(solderUEV, 2304), Materials.Grade7PurifiedWater.getFluid(4000))",
+    "fait": "Crafting Input Buffer : living solder et 4 000 L de grade 7",
+    "ligne": 398
+  },
+  "C10982": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": "ItemList.Hatch_CraftingInput_Bus_ME_ItemOnly.get(1),",
+    "fait": "Crafting Input Buffer : part d’un Crafting Input Bus",
+    "ligne": 386
+  },
+  "C10983": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Hatch_CraftingInput_Bus_ME.get(1)).metadata(IGRecipeMaps.MODULE_TIER, 1)",
+    "fait": "Crafting Input Buffer : Space Assembler MK-I",
+    "ligne": 399
+  },
+  "C10984": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_OpticalProcessor.get(16),",
+    "fait": "Pattern Optimization Matrix : 16 Optical Processors",
+    "ligne": 360
+  },
+  "C10985": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": "getModItem(EternalSingularity.ID, \"eternal_singularity\", 1),",
+    "fait": "Digital Singularity Cell : une Eternal Singularity",
+    "ligne": 451
+  },
+  "C10986": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.block, Materials.Infinity, 4L),",
+    "fait": "Digital Singularity Cell : 4 blocs d’Infinity",
+    "ligne": 454
+  },
+  "C10987": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": "ItemList.EnergisedTesseract.get(1))",
+    "fait": "Crafting Input Proxy : un Energised Tesseract",
+    "ligne": 414
+  },
+  "C10988": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/SpaceAssemblerRecipes.java",
+    "extrait": ".duration(15 * SECONDS).eut(TierEU.RECIPE_UIV).addTo(IGRecipeMaps.spaceAssemblerRecipes);",
+    "fait": "Crafting Input Proxy : tension UIV, module MK-II",
+    "ligne": 419
+  },
+  "C10977": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineMiscRecipes.java",
+    "extrait": ".itemInputs(getCircuit(i, 16))",
+    "fait": "Un lot de circuits en contient 16",
+    "ligne": 366
+  },
+  "C10989": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesCustom.java",
+    "extrait": "ItemList.Field_Generator_UEV.get(4), GregtechItemList.Laser_Lens_Special.get(1) },",
+    "fait": "QFT : 4 Field Generators UEV",
+    "ligne": 452
+  },
+  "C10990": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": ".fluidOutputs(GGMaterial.metastableOganesson.getMolten(1 * QUARTER_INGOTS))",
+    "fait": "Metastable Oganesson : 36 L par recette",
+    "ligne": 1509
+  },
+  "C10991": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": ".metadata(FUSION_THRESHOLD, 1_000_000_000L)",
+    "fait": "Metastable Oganesson : 1 milliard d’EU au démarrage",
+    "ligne": 1512
+  },
+  "C10992": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "WerkstoffLoader.Oganesson.getFluidOrGas(250))",
+    "fait": "Metastable Oganesson : 250 L d’Oganesson",
+    "ligne": 1508
+  },
+  "C10901": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Field_Generator_UHV.get(2), ItemList.Circuit_Wafer_FPIC.get(64),",
+    "fait": "Fusion MK-IV : 2 Field Generators UHV et 64 wafers FPIC",
+    "ligne": 838
+  },
+  "C10950": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "Materials.Nickel.getPlasma(1_000),",
+    "fait": "Prosaic : plasmas de radon, nickel, bore et soufre",
+    "ligne": 1698
+  },
+  "C10951": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM)",
+    "fait": "Crude : tension ZPM",
+    "ligne": 1690
+  },
+  "C10952": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "Materials.Zinc.getPlasma(1_000),",
+    "fait": "Resplendent : plasmas d’azote, zinc, argent et titane",
+    "ligne": 1711
+  },
+  "C10953": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "Materials.Tin.getPlasma(1_000))",
+    "fait": "Exotic : plasmas d’americium, bismuth, oxygène et étain",
+    "ligne": 1726
+  },
+  "C10949": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "Materials.Niobium.getPlasma(1_000))",
+    "fait": "Crude : plasmas d’hélium, fer, calcium et niobium",
+    "ligne": 1687
+  },
+  "C10948": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".duration(41 * MINUTES + 40 * SECONDS)",
+    "fait": "Mélange : 41 min 40 s pour 1 000 L",
+    "ligne": 1715
+  },
+  "Q10800": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/Tier10UEV-k9PA3buhTvK1EJpPfA8ZAg==.json",
+    "extrait": "every component will require infinity",
+    "fait": "Tous les composants UEV demandent de l’Infinity",
+    "ligne": 24
+  },
+  "Q10801": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/Tier10UEV-k9PA3buhTvK1EJpPfA8ZAg==.json",
+    "extrait": "Your main goal to advance will be to build the Dimensionally Transcendent Plasma Forge",
+    "fait": "L’objectif de l’UEV est la DTPF",
+    "ligne": 24
+  },
+  "Q10802": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/HahaSpinnyIngot-Jk9jZtb6SXSLNX9SND_J0A==.json",
+    "extrait": "You may proceed to UIV now",
+    "fait": "Le Transcendent Metal ouvre l’UIV",
+    "ligne": 20
+  },
+  "Q10803": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/CanIBuildAMother-1R8whL35Qnm93uBUpchI0A==.json",
+    "extrait": "It is the only way to get to the outermost system, the Amun-Ra system",
+    "fait": "Seul le Mothership mène à Amun-Ra",
+    "ligne": 24
+  },
+  "Q10834": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/AT0RocketWhat-Oiy66UDmTVeZ95pN0yunBg==.json",
+    "extrait": "The Shuttle Rocket is used to create and access a",
+    "fait": "Le Mothership se crée avec la Shuttle Rocket",
+    "ligne": 28
+  },
+  "Q10804": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/TheFinalFrontier-X1tb5rwVSVi5SR5rY7vQIw==.json",
+    "extrait": "Infinity Catalyst vein",
+    "fait": "Veine d’Infinity Catalyst sur Anubis",
+    "ligne": 20
+  },
+  "Q10805": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/TheFinalFrontier-X1tb5rwVSVi5SR5rY7vQIw==.json",
+    "extrait": "which is the UEV+ replacement for Magnetic Samarium",
+    "fait": "L’Attuned Tengam remplace le Samarium aimanté",
+    "ligne": 20
+  },
+  "Q10806": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/TheFinalFrontier-X1tb5rwVSVi5SR5rY7vQIw==.json",
+    "extrait": "Awakened Draconium vein",
+    "fait": "Veine d’Awakened Draconium sur Mehen Belt",
+    "ligne": 20
+  },
+  "Q10807": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/FemtoPowerICs-m0Xg_WY_ToWE8Mc-8J28vg==.json",
+    "extrait": "need a UEV Cutting Machine or an OC",
+    "fait": "Découpe des FPIC : machine UEV ou multibloc overclocké",
+    "ligne": 20
+  },
+  "Q10808": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/UEVEnergyHatch-_hHt1iRERrywJiRVFpOnxw==.json",
+    "extrait": "use these to overclock your assembly lines to UIV voltage",
+    "fait": "Les hatches UEV mènent les lignes d’assemblage à la tension UIV",
+    "ligne": 25
+  },
+  "Q10810": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/GalaxyinaBottle-AAAAAAAAAAAAAAAAAAAKFw==.json",
+    "extrait": "perhaps consider making a Compact Fusion Reactor instead",
+    "fait": "La version compacte est conseillée",
+    "ligne": 24
+  },
+  "Q10811": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/GalaxyinaBottle-AAAAAAAAAAAAAAAAAAAKFw==.json",
+    "extrait": "grants 4/4 OCs for every machine tier above the minimum recipe tier",
+    "fait": "MK-IV : overclocks 4/4",
+    "ligne": 24
+  },
+  "Q10813": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/Dragonblood-AAAAAAAAAAAAAAAAAAAMsA==.json",
+    "extrait": "For your first batch of Hypogen you will need some Dragonblood",
+    "fait": "Le premier Hypogen demande du Dragonblood",
+    "ligne": 20
+  },
+  "Q10814": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/OneLastTime-msIxGO5gQCWJPmEyp_JhtQ==.json",
+    "extrait": "a UEV hatch for your circuit assembly machine",
+    "fait": "Circuits optiques : hatch UEV ou assembleur de circuits UEV",
+    "ligne": 20
+  },
+  "Q10815": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/OpticallyEnriche-VplPMJ0DThWiBNH_Hx5SQA==.json",
+    "extrait": "various lenses to cover all spectra of light",
+    "fait": "Boule optique : plusieurs lentilles",
+    "ligne": 24
+  },
+  "Q10816": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/NACOpticalPackag-oyyde6hbRUOyVcAf7IP5HA==.json",
+    "extrait": "chance of being output in an unorganized form",
+    "fait": "Des circuits optiques sortent désorganisés",
+    "ligne": 20
+  },
+  "Q10817": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/NACOpticalPackag-oyyde6hbRUOyVcAf7IP5HA==.json",
+    "extrait": "most recent 100,000 circuits crafted",
+    "fait": "Calibrage sur 100 000 circuits",
+    "ligne": 20
+  },
+  "Q10818": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/MyEyesHurt1-U4zxsdwqTUKsbTATYEJirg==.json",
+    "extrait": "highly recommended that you invest in a NAC before starting with Optical Circuits",
+    "fait": "Le NAC est conseillé avant l’optique",
+    "ligne": 28
+  },
+  "Q10819": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/IntroducingtheNA-c9yhGUSqSBKfUE-I0l_kbw==.json",
+    "extrait": "Functionality available via separately crafted modules",
+    "fait": "Les modules du NAC se fabriquent à part",
+    "ligne": 25
+  },
+  "Q10820": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/DimensionalBreac-_TtL1y6-SfCCNKRrWSvrNQ==.json",
+    "extrait": "Running it constantly for 8 hours or longer reduces catalyst consumption by 50%",
+    "fait": "Remise de 50 % après 8 heures",
+    "ligne": 33
+  },
+  "Q10821": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/DimensionalBreac-_TtL1y6-SfCCNKRrWSvrNQ==.json",
+    "extrait": "need at least infinity coils to make tesseracts",
+    "fait": "Tesseracts : bobines Infinity au minimum",
+    "ligne": 33
+  },
+  "Q10822": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/FuelingtheDTPF-gOySBVKnSAiJk0Fie9k55A==.json",
+    "extrait": "you will almost certainly want to passive this with many machines",
+    "fait": "Catalyseurs : production passive sur plusieurs machines",
+    "ligne": 20
+  },
+  "Q10823": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/WellThisLooksShi-AAAAAAAAAAAAAAAAAAAKHA==.json",
+    "extrait": "4 eternal singularity is enough for now",
+    "fait": "Quatre Eternal Singularities suffisent",
+    "ligne": 20
+  },
+  "Q10824": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/StoppingtheInfin-3yz1WCEzQ_KQxW8p7_29-Q==.json",
+    "extrait": "at a significantly reduced cost",
+    "fait": "La CoAL UEV réduit le coût des composants",
+    "ligne": 24
+  },
+  "Q10825": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/UEVSuperconducto-s6BLu9oMS86AXyR1FQ1imA==.json",
+    "extrait": "Perhaps consider using the Celestial Tungsten plasma line",
+    "fait": "Le Celestial Tungsten peut venir de la chaîne de plasmas",
+    "ligne": 20
+  },
+  "Q10826": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/SomethingFromNot-BFpBG-zDQSCr3DieB6Cw5g==.json",
+    "extrait": "Will require MK-II motors on Space Elevator to function",
+    "fait": "Le module de pompage demande le moteur MK-II",
+    "ligne": 28
+  },
+  "Q10827": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/HahaSpinnyIngot-Jk9jZtb6SXSLNX9SND_J0A==.json",
+    "extrait": "macerate your tesseracts to get the dust",
+    "fait": "Transcendent Metal : broyer des Tesseracts",
+    "ligne": 20
+  },
+  "Q10828": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/HahaSpinnyIngot-Jk9jZtb6SXSLNX9SND_J0A==.json",
+    "extrait": "a coating of titansteel must be applied during the cooling process",
+    "fait": "Transcendent Metal : Titansteel au refroidissement",
+    "ligne": 20
+  },
+  "Q10829": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/Hypogen-AAAAAAAAAAAAAAAAAAAKGA==.json",
+    "extrait": "You will need UIV to process it",
+    "fait": "L’Hypogen se travaille en UIV",
+    "ligne": 20
+  },
+  "Q10830": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/WirelessDataforY-pLB6Sb0FSZ65cjWJ_Q4IIg==.json",
+    "extrait": "avoid building and connecting dozens of Data Banks",
+    "fait": "Hatches de données sans fil",
+    "ligne": 20
+  },
+  "Q10831": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/CelestialTungste-LSqzsH4oS7OQrZyolb7C0A==.json",
+    "extrait": "whose fuel value of 720M",
+    "fait": "Plasma de Celestial Tungsten : 720 M",
+    "ligne": 20
+  },
+  "Q10832": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/CelestialTungste-LSqzsH4oS7OQrZyolb7C0A==.json",
+    "extrait": "above 8 billion EU per tick",
+    "fait": "Un compact MK-III de Celestial Tungsten dépasse 8 milliards d’EU/t net",
+    "ligne": 20
+  },
+  "Q10833": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/AMERICA-Qrjs7uh5TcSveEbaFnXFog==.json",
+    "extrait": "the best choice for XL Plasma Turbines as a 1-recipe powergen setup",
+    "fait": "Plasma d’Americium : meilleur choix en une recette",
+    "ligne": 20
+  },
+  "W10800": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.9.2%20to%202.9.3.md",
+    "titre": "Changelog 2.9.2 to 2.9.3",
+    "consulte": "2026-12-23",
+    "fait": "La 2.9.3 annule la hausse de prix des circuits optiques"
+  },
+  "W10801": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.9.0%20to%202.9.1.md",
+    "titre": "Changelog 2.9.0 to 2.9.1",
+    "consulte": "2026-12-23",
+    "fait": "La 2.9.1 ajoute un mode aléatoire au Crafting Input Proxy"
+  }
+}
