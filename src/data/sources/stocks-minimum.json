@@ -1,0 +1,380 @@
+{
+  "C1000": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileLevelMaintainer.java",
+    "extrait": "if (stackSize >= quantity) {",
+    "fait": "Level Maintainer : aucune commande tant que le stock atteint le seuil",
+    "ligne": 245
+  },
+  "C1001": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileLevelMaintainer.java",
+    "extrait": "craftItem.setStackSize(batchSize);",
+    "fait": "Level Maintainer : chaque commande vaut exactement un lot",
+    "ligne": 213
+  },
+  "C1002": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileLevelMaintainer.java",
+    "extrait": "if (output != null && output.isSameType(craftItem)) {",
+    "fait": "Level Maintainer : pas de commande si un CPU fabrique déjà cet objet",
+    "ligne": 253
+  },
+  "C1003": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileLevelMaintainer.java",
+    "extrait": "if (allBusy || !isCraftable) {",
+    "fait": "Level Maintainer : il faut un CPU libre et un pattern",
+    "ligne": 228
+  },
+  "C1004": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileLevelMaintainer.java",
+    "extrait": "return cluster.isActive() && cluster.getCraftingAllowMode() != CraftingAllow.ONLY_PLAYER;",
+    "fait": "Level Maintainer : les CPU réservés aux joueurs sont ignorés",
+    "ligne": 333
+  },
+  "C1005": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileLevelMaintainer.java",
+    "extrait": "if (craftingGrid.canEmitFor(craftItem)) {",
+    "fait": "Level Maintainer : ignore un objet fourni par un Level Emitter en mode craft",
+    "ligne": 234
+  },
+  "C1006": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileLevelMaintainer.java",
+    "extrait": "firstRequest = (firstRequest + 1) % REQ_COUNT;",
+    "fait": "Level Maintainer : un calcul à la fois, chaque ligne à son tour",
+    "ligne": 308
+  },
+  "C1007": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileLevelMaintainer.java",
+    "extrait": "if (!isEnable || quantity == 0 || batchSize == 0) {",
+    "fait": "Level Maintainer : ligne coupée, ou seuil ou lot à 0 = ligne inactive",
+    "ligne": 203
+  },
+  "C1008": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "The Requester is idling when the requested amount is already reached or if no available CPU.",
+    "fait": "État Idling",
+    "ligne": 91
+  },
+  "C1009": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "If the Requester has this status for a long time, there is no available space for the export.",
+    "fait": "État Exporting",
+    "ligne": 95
+  },
+  "C1010": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "but can't find a crafting pattern.",
+    "fait": "État Not Found",
+    "ligne": 99
+  },
+  "C1011": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "(not enough ingredients, CPU doesn't have enough memory, recursion)",
+    "fait": "État Can’t Craft",
+    "ligne": 101
+  },
+  "C1012": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "Using larger batches will increase the speed of stocking up items but will require more crafting storage.",
+    "fait": "Un gros lot remplit plus vite mais demande plus de Crafting Storage",
+    "ligne": 104
+  },
+  "C1013": {
+    "depot": "pack",
+    "fichier": "config/ae2fc.cfg",
+    "extrait": "I:maxTick=120",
+    "fait": "Level Maintainer : contrôle au plus toutes les 120 ticks au repos",
+    "ligne": 41
+  },
+  "C1014": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "The system is currently crafting the requested item or fluid.",
+    "fait": "État Crafting",
+    "ligne": 93
+  },
+  "C1015": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartLevelEmitter.java",
+    "extrait": "return flipState == (this.reportingValue >= this.lastReportedValue + 1);",
+    "fait": "Level Emitter : le signal bascule quand le stock atteint le seuil",
+    "ligne": 198
+  },
+  "C1016": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "Emit when levels are above or equal to the limit.",
+    "fait": "Level Emitter : mode « au-dessus ou égal »",
+    "ligne": 625
+  },
+  "C1017": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "Emit when levels are below the limit.",
+    "fait": "Level Emitter : mode « en dessous »",
+    "ligne": 624
+  },
+  "C1018": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartLevelEmitter.java",
+    "extrait": "this.getConfigManager().registerSetting(Settings.REDSTONE_EMITTER, RedstoneMode.HIGH_SIGNAL);",
+    "fait": "Level Emitter : par défaut, il émet à partir du seuil",
+    "ligne": 113
+  },
+  "C1019": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/Registration.java",
+    "extrait": "Upgrades.CRAFTING.registerItem(parts.levelEmitter(), 1);",
+    "fait": "Level Emitter : accepte une Crafting Card",
+    "ligne": 641
+  },
+  "C1020": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "Emit redstone while an item is crafting.",
+    "fait": "Level Emitter avec Crafting Card : premier mode",
+    "ligne": 666
+  },
+  "C1021": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "Emit redstone to craft an item.",
+    "fait": "Level Emitter avec Crafting Card : second mode",
+    "ligne": 665
+  },
+  "C1022": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartLevelEmitter.java",
+    "extrait": "craftingTracker.setEmitable(this, what);",
+    "fait": "En mode « Emit redstone to craft », le Level Emitter déclare l’objet fabricable sans pattern",
+    "ligne": 842
+  },
+  "C1023": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartLevelEmitter.java",
+    "extrait": "if (this.getInstalledUpgrades(Upgrades.CRAFTING) > 0) {",
+    "fait": "Avec une Crafting Card, le Level Emitter ne compare plus le stock au seuil",
+    "ligne": 173
+  },
+  "C1024": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/api/parts/IAdvancedLevelEmitter.java",
+    "extrait": "int SLOT_COUNT = 6;",
+    "fait": "Advanced Level Emitter : 6 cases",
+    "ligne": 12
+  },
+  "C1025": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartAdvancedLevelEmitter.java",
+    "extrait": "final boolean slotState = this.slotInverted[slot] ? this.lastReportedValue[slot] < this.amount[slot]",
+    "fait": "Advanced Level Emitter : un seuil et une inversion par case",
+    "ligne": 193
+  },
+  "C1026": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "AND - Emit when all active slots match",
+    "fait": "Advanced Level Emitter : logique AND",
+    "ligne": 852
+  },
+  "C1027": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "OR - Emit when any active slot matches",
+    "fait": "Advanced Level Emitter : logique OR",
+    "ligne": 853
+  },
+  "C1028": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartBaseExportBus.java",
+    "extrait": "if (this.itemToSend == before && this.isCraftingEnabled() && this.canInjectStackToTarget(aes)) {",
+    "fait": "Export Bus avec Crafting Card : commande seulement s’il n’a rien pu envoyer et que la cible a de la place",
+    "ligne": 126
+  },
+  "C1029": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "Do not use stocked items; only craft items while exporting.",
+    "fait": "Export Bus avec Crafting Card : mode « craft seulement »",
+    "ligne": 647
+  },
+  "C1030": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/MultiCraftingTracker.java",
+    "extrait": "aisC.setStackSize(itemToCraft);",
+    "fait": "Export Bus avec Crafting Card : la commande vaut la quantité envoyée par opération",
+    "ligne": 119
+  },
+  "C1031": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartExportBus.java",
+    "extrait": "default -> 1;",
+    "fait": "Export Bus sans Acceleration Card : 1 objet par opération",
+    "ligne": 51
+  },
+  "C1032": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartExportBus.java",
+    "extrait": "case 4 -> 96;",
+    "fait": "Export Bus avec 4 Acceleration Cards : 96 objets par opération",
+    "ligne": 50
+  },
+  "C1033": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/Registration.java",
+    "extrait": "Upgrades.REDSTONE.registerItem(parts.exportBus(), 1);",
+    "fait": "Export Bus : accepte une Redstone Card",
+    "ligne": 654
+  },
+  "C1034": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.ActiveWithSignal=Active with signal",
+    "fait": "Redstone Card : mode « Active with signal »",
+    "ligne": 622
+  },
+  "C1035": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverControlsWork.java",
+    "extrait": "if ((aInputRedstone > 0) == (state == State.ENABLE_WITH_SIGNAL)) {",
+    "fait": "Machine Controller Cover : la machine travaille selon le signal reçu",
+    "ligne": 102
+  },
+  "C1036": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.cover.controller.name=Machine Controller Cover",
+    "fait": "Nom de la Machine Controller Cover",
+    "ligne": 6021
+  },
+  "C1037": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.interact.desc.MachContr.EnRedstone=§8Enable with Redstone",
+    "fait": "Machine Controller Cover : mode « Enable with Redstone »",
+    "ligne": 5174
+  },
+  "C1038": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartLevelEmitter.java",
+    "extrait": "te.xCoord + this.getSide().offsetX,",
+    "fait": "Level Emitter : il prévient aussi le bloc placé devant lui",
+    "ligne": 158
+  },
+  "C1039": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.appliedenergistics2.CPUOnlyAllowNonPlayer=Only from non-players",
+    "fait": "Crafting CPU : réglage « Only from non-players »",
+    "ligne": 495
+  },
+  "C1040": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartAdvancedLevelEmitter.java",
+    "extrait": "return sawActive && result;",
+    "fait": "Advanced Level Emitter : sans case active, aucun signal",
+    "ligne": 199
+  },
+  "C1041": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/CraftingGridCache.java",
+    "extrait": "if (src.isPlayer() && cpu.getCraftingAllowMode() != CraftingAllow.ONLY_NONPLAYER) {",
+    "fait": "Une commande de joueur n’utilise pas un CPU réglé sur « Only from non-players »",
+    "ligne": 692
+  },
+  "G1000": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/regulated_cobble_gen.md",
+    "extrait": "the network to reboot whenever they do this",
+    "fait": "ME Toggle Bus : le réseau redémarre à chaque bascule",
+    "ligne": 19
+  },
+  "G1001": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/level_emitter_autostocking.md",
+    "extrait": "This setup is for maintaining a large quantity of one item.",
+    "fait": "Montage Level Emitter + Export Bus + Crafting Card",
+    "ligne": 13
+  },
+  "G1002": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/level_emitter.md",
+    "extrait": "do not require a [channel]",
+    "fait": "Affirmation contredite par le code : le Level Emitter prend un canal",
+    "ligne": 18
+  },
+  "G1003": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/level_emitter.md",
+    "extrait": "Do not also place a real pattern for the same item in an interface.",
+    "fait": "Mode « Emit redstone to craft » : pas de vrai pattern pour le même objet",
+    "ligne": 32
+  },
+  "G1004": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/regulated_cobble_gen.md",
+    "extrait": "doing this will eventually jam your network full of cobblestone",
+    "fait": "Une production sans régulation finit par saturer le réseau",
+    "ligne": 11
+  },
+  "G1005": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/level_emitter_autostocking.md",
+    "extrait": "set to \"Emit when levels are below limit\"",
+    "fait": "Stock minimum : Level Emitter réglé sur « en dessous »",
+    "ligne": 27
+  },
+  "Q1000": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/RedstoneBasedonS-AAAAAAAAAAAAAAAAAAAJ2w==.json",
+    "extrait": "based on how much of an item, fluid, or energy",
+    "fait": "Level Emitter : objet, fluide ou énergie",
+    "ligne": 20
+  },
+  "Q1001": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AdvancedLevelEmi-f6IigSUqTbCofTaJXLnLRg==.json",
+    "extrait": "up to 6 types of items to be monitored at once",
+    "fait": "Advanced Level Emitter : 6 objets surveillés",
+    "ligne": 24
+  },
+  "Q1002": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DeckofCards-AAAAAAAAAAAAAAAAAAAJ6w==.json",
+    "extrait": "ll send available items first, then create crafting jobs for the rest.",
+    "fait": "Export Bus avec Crafting Card : le stock d’abord, le craft ensuite",
+    "ligne": 21
+  },
+  "Q1003": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DeckofCards-AAAAAAAAAAAAAAAAAAAJ6w==.json",
+    "extrait": "ll craft them until it reaches the selected amount",
+    "fait": "ME Interface avec Crafting Card : stock tenu dans l’interface",
+    "ligne": 21
+  },
+  "Q1004": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DeckofCards-AAAAAAAAAAAAAAAAAAAJ6w==.json",
+    "extrait": "t tie up a crafting CPU",
+    "fait": "Mode « Emit redstone to craft » : le produit doit revenir, sinon le CPU reste pris",
+    "ligne": 21
+  },
+  "Q1005": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DeckofCards-AAAAAAAAAAAAAAAAAAAJ6w==.json",
+    "extrait": "ll need to put a storage bus on the ME Interface",
+    "fait": "Stock d’une ME Interface : invisible sans Storage Bus",
+    "ligne": 21
+  }
+}

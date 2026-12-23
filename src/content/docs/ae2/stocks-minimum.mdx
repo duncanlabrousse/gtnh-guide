@@ -1,0 +1,163 @@
+---
+title: Stocks minimum
+description: Garder un stock avec le ME Level Maintainer, couper une production avec un Level Emitter et limiter les surplus en 2.9.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : avoir toujours tes composants courants en stock, et arrêter une production quand il y en a assez.
+- **Tier conseillé** : dès que ton autocraft tourne. <Conseil /> Recette du ME Level Maintainer : à vérifier dans NEI.
+- **Prérequis** : des patterns et un Crafting CPU. Voir [Autocraft, bases](/ae2/autocraft-bases/).
+- **À retenir** : un seuil lance la fabrication, une limite l'arrête. Il faut les deux.
+
+## Quel outil pour quel besoin ?
+
+| Besoin | Outil | Canaux |
+|---|---|---|
+| Tenir en stock un objet ou un fluide qui a un pattern | ME Level Maintainer | 1 pour 5 objets<Ref id="C35 C49" /> |
+| Couper ou lancer une machine selon le stock | ME Level Emitter | 1<Ref id="C27" /> |
+| La même chose sur plusieurs objets à la fois | ME Advanced Level Emitter | 1 pour 6 objets<Ref id="C1024 C27" /> |
+| Remplir un coffre ou une machine, en fabriquant s'il le faut | ME Export Bus + Crafting Card | 1<Ref id="C27" /> |
+| Garder quelques objets dans une ME Interface | ME Interface + Crafting Card | 1<Ref id="Q1003 C29" /> |
+
+## Le ME Level Maintainer
+
+Chaque bloc suit 5 lignes. Sur chacune, tu choisis un objet ou un fluide, puis deux nombres.<Ref id="C35 Q23" />
+
+- **Amount to Maintain** : le seuil. Tant que le stock l'atteint, rien ne se passe.<Ref id="C1000" />
+- **Crafting Batch Size** : le lot. Sous le seuil, le bloc commande exactement un lot, pas la différence.<Ref id="C1001" />
+
+Avec un seuil de 1 000 et un lot de 256, un stock tombé à 999 remonte donc à 1 255.
+Un gros lot remplit plus vite, mais demande plus de Crafting Storage.<Ref id="C1012" />
+
+Ce qu'il faut savoir avant de s'y fier :
+
+- Il lui faut **un CPU libre**. Un CPU réglé sur les seules commandes des joueurs ne compte pas.<Ref id="C1003 C1004" />
+- Il ne commande pas un objet qu'un CPU fabrique déjà comme produit final.<Ref id="C1002" />
+- Il calcule une ligne à la fois, chacune à son tour.<Ref id="C1006" />
+- Au repos, il recontrôle le stock toutes les 120 ticks, soit 6 secondes.<Ref id="C1013" />
+- Il ne lit pas la redstone. Chaque ligne a son interrupteur. Un seuil ou un lot à 0 la coupe aussi.<Ref id="C1007" />
+
+### Les états d'une ligne
+
+| État | Ce que ça veut dire | Source |
+|---|---|---|
+| Idling | Le seuil est atteint, ou aucun CPU n'est libre. | <Ref id="C1008" /> |
+| Crafting | La commande est en cours. | <Ref id="C1014" /> |
+| Exporting | Le produit ne rentre pas : plus de place dans le réseau. | <Ref id="C1009" /> |
+| Not Found | Aucun pattern ne fabrique cet objet. | <Ref id="C1010" /> |
+| Can't Craft | Ingrédients manquants, CPU trop petit ou recette en boucle. | <Ref id="C1011" /> |
+
+## Montage : un coin de Level Maintainers
+
+<Schema id="stocks-coin-maintainers" legende="Une branche de huit ME Level Maintainers, soit 40 objets suivis pour 8 canaux. Plus loin sur la dorsale, un petit Crafting CPU qui leur est réservé." />
+
+1. **Ouvre une branche** de ME Smart Cable sur une dorsale. Huit blocs au plus.
+2. **Pose les ME Level Maintainers** des deux côtés du câble.
+3. **Monte un Crafting CPU à part** et règle-le sur **Only from non-players**. Tes commandes à la main ne le prendront plus.<Ref id="C1039 C1041" /> <Conseil />
+4. **Remplis une ligne** : l'objet, le seuil, le lot. Active-la.
+5. **Lis l'état.** Idling avec un stock sous le seuil : il manque un CPU libre.<Ref id="C1008" />
+6. **Range par thème** : un bloc pour les circuits, un autre pour les plaques. Tu retrouveras tes réglages. <Conseil />
+
+## Le ME Level Emitter
+
+Il surveille un objet, un fluide ou l'énergie du réseau, et sort un signal redstone.<Ref id="Q1000" />
+Il prend un canal.<Ref id="C27" />
+
+| Réglage | Le signal est allumé quand… | Source |
+|---|---|---|
+| Emit when levels are above or equal to the limit | le stock atteint le seuil. C'est le réglage par défaut. | <Ref id="C1016 C1018 C1015" /> |
+| Emit when levels are below the limit | le stock est sous le seuil. | <Ref id="C1017 C1015" /> |
+
+Avec une Crafting Card, il ne compare plus rien au seuil.<Ref id="C1019 C1023" /> Il a alors deux modes :
+
+- **Emit redstone while an item is crafting** : signal pendant qu'une commande fabrique l'objet.<Ref id="C1020" />
+- **Emit redstone to craft an item** : l'objet devient commandable sans pattern, et la commande allume le signal. À toi de faire revenir le produit, sinon le CPU reste pris.<Ref id="C1021 C1022 Q1004" />
+
+Dans ce second mode, ne garde pas de vrai pattern pour le même objet.<Ref id="G1003" />
+Le ME Level Maintainer ignore aussi cet objet.<Ref id="C1005" />
+
+### L'Advanced Level Emitter
+
+Il surveille 6 objets, chacun avec son seuil et son inversion.<Ref id="C1024 C1025 Q1001" />
+En **OR**, il émet dès qu'une case active est satisfaite. En **AND**, il les lui faut toutes.<Ref id="C1026 C1027" />
+Sans case active, il n'émet rien.<Ref id="C1040" />
+
+Exemple : inverse chaque case et reste en OR. Le signal dure tant qu'un seul des produits manque.
+
+## Montage : une ferme coupée par un Level Emitter
+
+<Schema id="stocks-ferme-coupee" legende="Le Level Emitter est posé sur le câble, face à la machine. La Machine Controller Cover est sur la face qu'il touche. La ME Interface, collée à la machine, renvoie les produits." />
+
+1. **Amène un ME Smart Cable** contre la machine.
+2. **Pose le ME Level Emitter** sur ce câble, tourné vers la machine. Il prévient le bloc placé devant lui.<Ref id="C1038" />
+3. **Règle-le** : le produit, le seuil, puis **Emit when levels are below the limit**.<Ref id="C1017" />
+4. **Pose une Machine Controller Cover** sur la face touchée, en mode **Enable with Redstone**.<Ref id="C1036 C1037" />
+5. **Vérifie.** Sous le seuil, la machine travaille. Au seuil, elle s'arrête.<Ref id="C1035" />
+
+Pour l'inverse, garde le réglage par défaut de l'émetteur et passe la cover en **Disable with Redstone**.
+
+## L'Export Bus avec Crafting Card
+
+Le bus envoie d'abord ce qu'il trouve en stock, puis commande le reste.<Ref id="Q1002" />
+Le réglage **Do not use stocked items** le force à tout fabriquer.<Ref id="C1029" />
+
+- Il ne commande que s'il n'a rien pu envoyer **et** si la cible a encore de la place. Une cible pleine arrête donc les commandes.<Ref id="C1028" />
+- Chaque commande vaut ce qu'il envoie par opération : 1 objet sans Acceleration Card, 96 avec quatre.<Ref id="C1030 C1031 C1032" />
+
+Le guide en jeu décrit un stock minimum fait d'un Level Emitter, d'un Export Bus à Redstone Card réglée sur **Active with signal**, et d'une ME Interface.<Ref id="G1001 G1005 C1033 C1034" />
+Il marche, mais prend trois canaux pour un objet. Le ME Level Maintainer en prend un pour cinq.<Ref id="C35 C49" />
+
+## Limiter les surplus
+
+Une production passive sans limite finit par remplir le réseau.<Ref id="G1004" />
+
+| Méthode | Quand | Source |
+|---|---|---|
+| Level Emitter + Machine Controller Cover | La machine peut s'arrêter sans dégât. | <Ref id="C1035" /> |
+| Overflow Void Card sur une cellule partitionnée | Le surplus n'a aucune valeur. | <Ref id="C408" /> |
+| Overflow Voiding Mode d'un Super Chest | Même cas, pour le vrac en coffre. | <Ref id="C424" /> |
+
+Les deux dernières méthodes sont détaillées dans [Stockage](/ae2/stockage/).
+
+## Recommandé
+
+<Recommande>
+- **Un lot proportionné au seuil.** Trop petit, il enchaîne les commandes. Trop gros, il occupe le CPU longtemps. <Conseil />
+- **Un CPU réservé aux stocks.** Sans CPU libre, toutes les lignes restent en Idling.<Ref id="C1003 C1008" />
+- **Un seuil sur les intermédiaires aussi.** Un circuit en stock évite de relancer toute la chaîne à chaque commande. <Conseil />
+- **Une limite sur chaque ferme.** Coupe la machine, ou détruis le surplus.<Ref id="G1004" />
+- **Des Acceleration Cards sur un Export Bus à Crafting Card.** Sans elles, il commande un objet à la fois.<Ref id="C1031" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Un ME Toggle Bus sur le réseau principal pour couper une ferme.** Le réseau redémarre à chaque bascule. Mets-le sur un sous-réseau : voir [Sous-réseaux](/ae2/sous-reseaux/).<Ref id="G1000" />
+- **Compter sur un stock gardé dans une ME Interface.** Le réseau ne le voit pas sans Storage Bus.<Ref id="Q1005" />
+- **Un vrai pattern en double d'un Level Emitter en mode craft.** Le guide en jeu le déconseille.<Ref id="G1003" />
+- **Un Level Maintainer pour un produit de ferme.** Il lui faut un pattern. Une ferme se règle par sa limite, pas par un seuil.<Ref id="C1010" /> <Conseil />
+</AEviter>
+
+## Pièges fréquents
+
+- **Le stock dépasse le seuil.** Normal : la commande vaut un lot entier.<Ref id="C1001" />
+- **La ligne reste en Exporting.** Le produit ne trouve pas de place. Regarde ton stockage.<Ref id="C1009" />
+- **Rien ne part alors que le stock est bas.** Un CPU fabrique peut-être déjà cet objet, pour toi ou pour une autre ligne.<Ref id="C1002" />
+- **La machine tourne à l'envers du stock.** Le Level Emitter émet par défaut **à partir** du seuil.<Ref id="C1018" />
+- **L'Advanced Level Emitter reste éteint.** Vérifie qu'au moins une case est active.<Ref id="C1040" />
+
+:::caution[Une phrase à ne pas reprendre du guide en jeu]
+Sa version de décembre 2026 écrit que le Level Emitter se passe de canal.<Ref id="G1002" /> Dans le code, il en demande un comme les autres bus.<Ref id="C27" />
+:::
+
+## Sources
+
+<Sources />

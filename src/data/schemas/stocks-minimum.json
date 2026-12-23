@@ -1,0 +1,92 @@
+{
+  "stocks-coin-maintainers": {
+    "alt": "Un contrôleur, une dorsale dense, une branche de huit Level Maintainers et, sur une autre branche, un petit Crafting CPU réservé aux stocks.",
+    "canaux": 9,
+    "symboles": {
+      "L": "level-maintainer",
+      "P": "cpu-stockage",
+      "O": "cpu-coprocesseur"
+    },
+    "vues": [
+      {
+        "titre": "Huit Level Maintainers et leur CPU",
+        "etages": [
+          [
+            "....LSL....",
+            "....LSL....",
+            "....LSL....",
+            "....LSL....",
+            ".....S.....",
+            "BECDDDDDD..",
+            "........S..",
+            "........PO.",
+            "........PP."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 5.5,
+            "y": 1.8,
+            "z": 0.5,
+            "texte": "8 blocs = 40 objets suivis"
+          },
+          {
+            "x": 9.5,
+            "y": 1.8,
+            "z": 8,
+            "texte": "CPU réservé aux stocks"
+          },
+          {
+            "x": 1,
+            "y": 1.5,
+            "z": 5.5,
+            "texte": "Alimentation"
+          }
+        ]
+      }
+    ]
+  },
+  "stocks-ferme-coupee": {
+    "alt": "Un câble du réseau principal porte un Level Emitter tourné vers une machine GregTech. Une ME Interface collée à la machine renvoie les produits au réseau.",
+    "canaux": 2,
+    "symboles": {
+      "e": "smart+level-emitter:s",
+      "G": "machine:s"
+    },
+    "vues": [
+      {
+        "titre": "Une machine arrêtée par le stock",
+        "etages": [
+          [
+            "CSSeS",
+            "...GI"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3,
+            "y": -0.4,
+            "z": -0.4,
+            "texte": "Level Emitter : émet sous le seuil"
+          },
+          {
+            "x": 3,
+            "y": 1.7,
+            "z": 1.5,
+            "texte": "Machine Controller Cover sur cette face"
+          },
+          {
+            "x": 4.9,
+            "y": 1.5,
+            "z": 1.5,
+            "texte": "Retour des produits"
+          }
+        ],
+        "angle": [
+          2.6,
+          0.7
+        ]
+      }
+    ]
+  }
+}
