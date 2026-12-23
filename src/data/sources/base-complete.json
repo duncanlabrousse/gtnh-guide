@@ -1,0 +1,84 @@
+{
+  "C2300": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/helpers/AENetworkProxy.java",
+    "extrait": "private double idleDraw = 1.0;",
+    "fait": "Un appareil AE2 sans réglage propre consomme 1 au repos, avant multiplicateur",
+    "ligne": 60
+  },
+  "C2301": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/powersink/IC2.java",
+    "extrait": "return Integer.MAX_VALUE;",
+    "fait": "Les blocs AE2 alimentés en EU annoncent un tier d’entrée sans limite",
+    "ligne": 43
+  },
+  "C2302": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "return (IMEMonitor<IAEFluidStack>) this.monitorMap.get(FLUID_STACK_TYPE);",
+    "fait": "Une ME Interface non réglée expose aussi les fluides de son réseau",
+    "ligne": 943
+  },
+  "C2303": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/parts/PartFluidStorageBus.java",
+    "extrait": "public class PartFluidStorageBus extends PartStorageBus {",
+    "fait": "Le ME Fluid Storage Bus est un Storage Bus réglé sur les fluides",
+    "ligne": 17
+  },
+  "C2304": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "public static final long[] V = new long[] { 8L, 32L, 128L, 512L, 2048L, 8192L",
+    "fait": "Tensions GregTech : 512 EU en HV, 2 048 en EV, 8 192 en IV",
+    "ligne": 92
+  },
+  "C2305": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.Strict=Strict - network sees only filtered items",
+    "fait": "Storage Bus en mode Strict : le réseau ne voit que les objets du filtre",
+    "ligne": 617
+  },
+  "C2306": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileEnergyAcceptor.java",
+    "extrait": "public class TileEnergyAcceptor extends AENetworkPowerTile {",
+    "fait": "L’Energy Acceptor reçoit son courant comme les autres blocs AE2 alimentés",
+    "ligne": 29
+  },
+  "Q2300": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier1FluidStor-AAAAAAAAAAAAAAAAAAAJrQ==.json",
+    "extrait": "Use the Fluid Storage Bus instead of the Fluid Storage Cells",
+    "fait": "Garder ses Super Tanks : un Fluid Storage Bus par tank, à la place des cellules à fluides",
+    "ligne": 20
+  },
+  "G2300": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/main_network.md",
+    "extrait": "Sometimes subnets might need their own controller if there are more than 8 devices",
+    "fait": "Un sous-réseau de plus de 8 appareils demande son propre contrôleur",
+    "ligne": 81
+  },
+  "G2301": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/main_network.md",
+    "extrait": "Every good network has an energy cell",
+    "fait": "Une Energy Cell sur tout réseau : plus d’énergie par tick, moins d’à-coups",
+    "ligne": 28
+  },
+  "W2300": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/Applied_Energistics_2",
+    "titre": "Applied Energistics 2 - GT New Horizons",
+    "consulte": "2026-12-23",
+    "fait": "Wiki : sous-réseau lu par Storage Bus sur Interface, Quartz Fiber pour l’énergie seule, câbles colorés conseillés ; les Storage Bus sur coffres et tanks y sont jugés plus lourds que les cellules"
+  },
+  "W2301": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/Automation",
+    "titre": "Automation - GT New Horizons",
+    "consulte": "2026-12-23",
+    "fait": "Wiki : une ligne de machines sur un sous-réseau d’une autre couleur, alimenté par Quartz Fiber ; les produits doivent revenir dans le réseau principal"
+  }
+}

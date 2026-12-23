@@ -1,0 +1,324 @@
+{
+  "montage-base-ensemble": {
+    "alt": "La base sur trois étages : une colonne de trois contrôleurs au centre, le stockage au nord, l’atelier GregTech au sud, les Crafting CPU et l’autocraft à l’étage du haut, et à l’est deux sous-réseaux, vert pour la ferme et magenta pour les liquides.",
+    "symboles": {
+      "M": "drive:s",
+      "s": "smart+storage-bus:n",
+      "i": "smart+interface:s",
+      "G": "machine:n",
+      "P": "cpu-stockage",
+      "O": "cpu-coprocesseur",
+      "N": "cpu-moniteur",
+      "t": "smart+terminal:s",
+      "U": "batterie",
+      "k": "smart+storage-bus:e",
+      "q": "smart+fibre:e",
+      "K": "interface@B",
+      "m": "drive:s@B",
+      "F": "machine:s",
+      "w": "smart+storage-bus-fluide:s+fibre:e",
+      "L": "interface@R",
+      "u": "smart@R+storage-bus-fluide:s"
+    },
+    "noms": {
+      "F": "Ferme",
+      "G": "Machine de l’atelier",
+      "U": "Battery Buffer de la ligne AE2"
+    },
+    "vues": [
+      {
+        "titre": "La base entière : un réseau principal, deux sous-réseaux",
+        "etages": [
+          [
+            ".....MMMM.V.MMMM.....",
+            "......S...s...S......",
+            "......SSSSDSSSS......",
+            "..........D..........",
+            "..........D........F.",
+            "..........D........K.",
+            "..........D......qbbm",
+            ".....UeeeECDDDDDDkK..",
+            "..........D......S...",
+            "..........D......wr..",
+            "..........D......Luuu",
+            "......iiiiDiiii...TTT",
+            "......GGGG.GGGG......"
+          ],
+          [
+            ".....MMMM.V.MMMM.....",
+            "..........s..........",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".........BC..........",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            "....................."
+          ],
+          [
+            ".....................",
+            ".....................",
+            ".....................",
+            "........PN.PO........",
+            "........OPDPO........",
+            "..........D..........",
+            "..........D..........",
+            "..........C..........",
+            "..........D..........",
+            "..........D..........",
+            "........AISIA........",
+            "........IASAI........",
+            "........AISIA........"
+          ]
+        ],
+        "zones": [
+          {
+            "x": 0,
+            "z": 9,
+            "l": 5,
+            "p": 4
+          }
+        ],
+        "etiquettes": [
+          {
+            "x": 10.5,
+            "y": 2.6,
+            "z": 0.5,
+            "texte": "Stockage"
+          },
+          {
+            "x": 10.5,
+            "y": 3.7,
+            "z": 11.5,
+            "texte": "Autocraft"
+          },
+          {
+            "x": 10.5,
+            "y": 1.5,
+            "z": 12.5,
+            "texte": "Atelier GregTech"
+          },
+          {
+            "x": 19,
+            "y": 1.7,
+            "z": 8.5,
+            "texte": "Sous-réseaux"
+          },
+          {
+            "x": 2.5,
+            "y": 0.4,
+            "z": 11,
+            "texte": "Ligne de titane"
+          }
+        ]
+      }
+    ]
+  },
+  "montage-base-raccord": {
+    "alt": "Le raccord d’un sous-réseau : au bout d’une dorsale du réseau principal, un Storage Bus posé contre une ME Interface du sous-réseau vert, et une Quartz Fiber entre un câble cyan et un câble vert.",
+    "symboles": {
+      "k": "smart+storage-bus:e",
+      "q": "smart+fibre:e",
+      "K": "interface@B",
+      "m": "drive:s@B",
+      "F": "machine:s"
+    },
+    "noms": {
+      "F": "Ferme"
+    },
+    "vues": [
+      {
+        "titre": "Le raccord, bloc par bloc",
+        "etages": [
+          [
+            "....qbbKF",
+            "ECDDkKm.."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 4.5,
+            "y": 1.9,
+            "z": 0.5,
+            "texte": "Quartz Fiber : énergie"
+          },
+          {
+            "x": 5,
+            "y": 1.5,
+            "z": 1.9,
+            "texte": "Storage Bus → ME Interface"
+          },
+          {
+            "x": 7.5,
+            "y": 1.6,
+            "z": 0.5,
+            "texte": "Entrée de la ferme"
+          }
+        ]
+      }
+    ]
+  },
+  "montage-base-ordre": {
+    "alt": "Deux états du chantier. D’abord un seul contrôleur, son alimentation, une dorsale et huit ME Drives. Ensuite la colonne de trois contrôleurs avec le stockage, l’atelier, les Crafting CPU et l’autocraft, avant les sous-réseaux.",
+    "symboles": {
+      "M": "drive:s",
+      "s": "smart+storage-bus:n",
+      "i": "smart+interface:s",
+      "G": "machine:n",
+      "P": "cpu-stockage",
+      "O": "cpu-coprocesseur",
+      "N": "cpu-moniteur",
+      "t": "smart+terminal:s",
+      "U": "batterie",
+      "k": "smart+storage-bus:e",
+      "q": "smart+fibre:e",
+      "K": "interface@B",
+      "m": "drive:s@B",
+      "F": "machine:s",
+      "w": "smart+storage-bus-fluide:s+fibre:e",
+      "L": "interface@R",
+      "u": "smart@R+storage-bus-fluide:s"
+    },
+    "noms": {
+      "G": "Machine de l’atelier",
+      "U": "Battery Buffer de la ligne AE2"
+    },
+    "vues": [
+      {
+        "titre": "Fin de la phase 4 : elle stocke déjà",
+        "etages": [
+          [
+            ".....MMMM............",
+            "......S..............",
+            "......SSSSDt.........",
+            "..........D..........",
+            "..........D..........",
+            "..........D..........",
+            "..........D..........",
+            ".....UeeeEC..........",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            "....................."
+          ],
+          [
+            ".....MMMM............",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".........B...........",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            "....................."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 5.5,
+            "y": 1.5,
+            "z": 7.5,
+            "texte": "Énergie"
+          },
+          {
+            "x": 7,
+            "y": 2.6,
+            "z": 0.5,
+            "texte": "8 ME Drives"
+          },
+          {
+            "x": 12,
+            "y": 1.5,
+            "z": 2.5,
+            "texte": "ME Terminal"
+          }
+        ]
+      },
+      {
+        "titre": "Fin de la phase 7 : tout, sauf les sous-réseaux",
+        "etages": [
+          [
+            ".....MMMM.V.MMMM.....",
+            "......S...s...S......",
+            "......SSSSDSSSS......",
+            "..........D..........",
+            "..........D..........",
+            "..........D..........",
+            "..........D..........",
+            ".....UeeeEC..........",
+            "..........D..........",
+            "..........D..........",
+            "..........D..........",
+            "......iiiiDiiii......",
+            "......GGGG.GGGG......"
+          ],
+          [
+            ".....MMMM.V.MMMM.....",
+            "..........s..........",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".........BC..........",
+            ".....................",
+            ".....................",
+            ".....................",
+            ".....................",
+            "....................."
+          ],
+          [
+            ".....................",
+            ".....................",
+            ".....................",
+            "........PN.PO........",
+            "........OPDPO........",
+            "..........D..........",
+            "..........D..........",
+            "..........C..........",
+            "..........D..........",
+            "..........D..........",
+            "........AISIA........",
+            "........IASAI........",
+            "........AISIA........"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 7,
+            "y": 2.6,
+            "z": 0.5,
+            "texte": "Stockage"
+          },
+          {
+            "x": 10.5,
+            "y": 3.7,
+            "z": 3.5,
+            "texte": "Crafting CPU"
+          },
+          {
+            "x": 10.5,
+            "y": 3.7,
+            "z": 11.5,
+            "texte": "Autocraft"
+          },
+          {
+            "x": 10.5,
+            "y": 1.5,
+            "z": 12.5,
+            "texte": "Atelier"
+          }
+        ]
+      }
+    ]
+  }
+}

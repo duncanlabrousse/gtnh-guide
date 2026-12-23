@@ -1,0 +1,250 @@
+---
+title: La base complète
+description: Du terrain vide à la base qui tourne. Un réseau principal, ses dorsales, son stockage, son autocraft, puis trois sous-réseaux raccordés proprement.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : assembler tous les montages du site en une seule base, dans le bon ordre.
+- **Tier conseillé** : EV, là où le livre de quêtes fait démarrer AE2.<Ref id="Q17" />
+- **Prérequis** : les quatre presses et de quoi fabriquer des processeurs. Voir [Premier réseau](/ae2/premier-reseau/). Toutes les recettes : à vérifier dans NEI.
+- **À retenir** : un seul groupe de contrôleurs, une face par usage, et tout ce qui a son propre tri part dans un sous-réseau.
+
+Cette page donne l'ordre et les raccords. Le détail de chaque zone est sur sa page, liée à chaque phase.
+
+## Ce qu'il te faut
+
+Quantités pour la base décrite ici. Adapte-les : seule la méthode compte. <Conseil />
+
+| Bloc | Quantité | Pour |
+|---|---|---|
+| ME Controller | 3 | la colonne centrale |
+| Energy Acceptor, Energy Cell | 1 + 1 | l'alimentation |
+| ME Dense Smart Cable | une quarantaine | les dorsales, une couleur par dorsale |
+| ME Smart Cable | une soixantaine | les branches de 8 |
+| ME Drive | 4, de la place pour 16 | le stockage |
+| Cellules 16k et 64k | 20 + 5 | général et familles |
+| Super Chest + ME Storage Bus | 8 + 8 | le vrac |
+| Terminaux, ME IO Port, ME Security Terminal | 4 en tout | l'accès |
+| Crafting Storage et Co-Processing Units | 4 CPU, 16 blocs | les commandes |
+| ME Interface + Molecular Assembler | 16 + 16 | l'autocraft |
+| ME Interface en plaque | 24 | l'atelier GregTech |
+| Quartz Fiber | 1 par sous-réseau sans alimentation propre | l'énergie des sous-réseaux |
+| Câbles colorés Lime, Magenta et une troisième couleur | selon la taille | les sous-réseaux |
+| Network Tool | 1 | les contrôles |
+
+## Plan d'ensemble
+
+<Schema id="montage-base-ensemble" quantites={false} legende="En cyan, le réseau principal. En vert, le stockage local d'une ferme. En magenta, la réserve de liquides. Le cadre en pointillé réserve la place de la ligne de titane. Plan compact : en jeu, écarte les étages de deux blocs pour circuler. Le schéma montre 2 Super Chests au lieu de 8 et une branche d'atelier au lieu de trois." />
+
+| Zone | Où | Étage | Sa page |
+|---|---|---|---|
+| Énergie | à l'ouest du contrôleur | bas | [Alimentation](/montages/alimentation/) |
+| Stockage | au nord | bas | [Stockage principal](/montages/stockage-principal/) |
+| Atelier GregTech | au sud | bas | [Autocraft GregTech](/ae2/autocraft-gregtech/) |
+| Sous-réseaux | à l'est, loin du reste | bas | [Sous-réseaux](/ae2/sous-reseaux/) |
+| Crafting CPU | au nord | haut | [Autocraft, bases](/ae2/autocraft-bases/) |
+| Autocraft | au sud | haut | [Autocraft, bases](/ae2/autocraft-bases/) |
+
+L'étage du milieu ne porte aucune dorsale. Deux câbles posés l'un sur l'autre se relieraient : garde toujours un étage vide entre deux dorsales, ou donne-leur deux couleurs.<Ref id="C36" />
+
+### Les faces du contrôleur
+
+Une colonne de 3 blocs offre 14 faces libres, à 32 canaux chacune.<Ref id="C02 C04" />
+Celle du dessous est contre le sol et celle de l'ouest sert au courant : il en reste 12, soit 384 canaux.
+
+| Bloc | Face | Usage | Canaux prévus |
+|---|---|---|---|
+| Bas | Ouest | Energy Acceptor | 0 |
+| Bas | Nord | Stockage : 16 ME Drives, 8 Storage Bus de vrac, 4 appareils d'accès | 28 |
+| Bas | Sud | Atelier GregTech : 3 branches de 8 ME Interfaces | 24 |
+| Bas | Est | Raccords de la ferme et des liquides, ligne de titane | 13 |
+| Milieu | les quatre | Réserve : P2P, Wireless Connector, Quantum Bridge | 0 |
+| Haut | Nord | 4 Crafting CPU | 4 |
+| Haut | Sud | Autocraft : 2 branches de 8 ME Interfaces | 16 |
+| Haut | Est | 4 ME Level Maintainers | 4 |
+| Haut | Ouest et dessus | Réserve | 0 |
+| | | **Total** | **89 sur 384** |
+
+*Un Crafting CPU ne prend qu'un canal, quel que soit son nombre de blocs.<Ref id="C30" /> Un ME Level Maintainer aussi.<Ref id="C49" />*
+
+Aucune face ne dépasse 32. La plus chargée, le stockage, garde 4 canaux libres.
+
+### Le budget d'énergie
+
+Le pack multiplie par 10 les consommations d'AE2, et 1 EU vaut 2 AE.<Ref id="C12 C13" /> Les valeurs en tiennent compte.
+
+| Élément | Calcul | AE/t | Source |
+|---|---|---|---|
+| 3 blocs ME Controller | 3 × 30 | 90 | <Ref id="C11" /> |
+| 4 ME Drives | 4 × 20 | 80 | <Ref id="C115" /> |
+| 20 cellules 16k | 20 × 15 | 300 | <Ref id="C2400 C116" /> |
+| 5 cellules 64k | 5 × 20 | 100 | <Ref id="C114" /> |
+| 10 Storage Bus | 10 × 10 | 100 | <Ref id="C2300" /> |
+| 40 ME Interfaces | 40 × 10 | 400 | <Ref id="C2300" /> |
+| 16 blocs de Crafting CPU | 16 × 10 | 160 | <Ref id="C2300" /> |
+| 4 terminaux | 4 × 5 | 20 | <Ref id="C117" /> |
+| | **Total au repos** | **1 250 AE/t, soit 625 EU/t** | |
+
+*Storage Bus, ME Interface et blocs de CPU : valeur par défaut d'AE2, leur code n'en fixe pas d'autre. Molecular Assemblers, Energy Cells et câbles vides ne consomment rien au repos.<Ref id="C519 C119 C124" />*
+
+La ligne de titane n'est pas comptée ici. Ajoute aussi les canaux en transit dans les câbles et l'énergie des crafts.<Ref id="C10" /> Prévois le double : une ligne de 1 A en EV, soit 2 048 EU/t, couvre la base avec de la marge.<Ref id="C2304" /> <Conseil />
+Le Network Tool affiche la consommation réelle : c'est lui qui a le dernier mot.<Ref id="Q212" />
+
+## Phase 1 : l'énergie
+
+1. **Choisis le centre de la base** et pose un Energy Acceptor à côté, face ouest du futur contrôleur.
+2. **Amène une ligne EU réservée à AE2** jusqu'à l'Energy Acceptor. Les blocs AE2 annoncent un tier d'entrée sans limite : la tension de ta ligne ne compte pas pour eux.<Ref id="C2301 C2306" /> Production, batteries et câbles : voir [Alimentation](/montages/alimentation/).
+3. **Pose une Energy Cell** contre l'Energy Acceptor. Elle stocke 2 000 000 AE et ne prend aucun canal.<Ref id="Q05" />
+
+À 1 250 AE/t, une Energy Cell tient environ 80 secondes sans courant. Une Dense Energy Cell, huit fois plus grosse, tient environ 10 minutes.<Ref id="C33" />
+
+**Tu dois voir** : l'Energy Cell se remplir. Avec le Network Tool, la ligne de puissance stockée monte.<Ref id="Q19" />
+
+## Phase 2 : le contrôleur
+
+4. **Pose le premier ME Controller** contre l'Energy Acceptor.
+5. **Empile deux autres blocs** par-dessus quand tu en as besoin. Une colonne respecte toujours la règle de forme et monte jusqu'à 7 blocs.<Ref id="C03 C04" />
+6. **Note tes faces** : recopie le tableau plus haut sur un panneau, à côté du contrôleur. <Conseil />
+
+**Tu dois voir** : la colonne allumée, et le Network Tool qui liste tes blocs de contrôleur.<Ref id="Q19" /> Si plus rien n'a de canal après un ajout, un second contrôleur traîne quelque part sur le réseau.<Ref id="C06" />
+
+## Phase 3 : les dorsales colorées
+
+7. **Tire la dorsale du stockage** en ME Dense Smart Cable depuis la face nord. Donne-lui une couleur.
+8. **Change de couleur à chaque dorsale** : stockage, atelier, autocraft, CPU. Deux couleurs ne se relient jamais, même côte à côte.<Ref id="C36" />
+9. **Ne pose pas de câble Fluix**, même pour dépanner : il rejoint toutes les couleurs.<Ref id="C57 Q07" />
+10. **Ouvre des branches en ME Smart Cable**, 8 appareils chacune. La méthode complète est dans [Contrôleur et câblage](/ae2/controleur-et-cablage/).
+
+Le schéma dessine tout le réseau principal en cyan pour rester lisible. En jeu, la couleur de la dorsale te dit d'où vient une panne.
+
+**Tu dois voir** : aucun trait allumé sur un câble sans appareil, puis un trait de plus à chaque appareil posé.<Ref id="Q22" />
+
+<Schema id="montage-base-ordre" quantites={false} legende="Première vue, la base après la phase 4. Seconde vue, après la phase 7. L'état final est le plan d'ensemble." />
+
+## Phase 4 : le stockage principal
+
+11. **Monte le premier groupe de 8 ME Drives**, relié à la dorsale par un seul câble normal.
+12. **Ajoute le vrac** : un Super Chest par objet de masse, un ME Storage Bus devant chacun.
+13. **Pose un ME Terminal** sur une branche d'accès.
+
+Nombre de cellules, priorités et partitions : tout est dans [Stockage principal](/montages/stockage-principal/).
+
+**Tu dois voir** : un voyant vert sur chaque cellule. Noir : pas de canal ou pas de courant.<Ref id="Q12 Q213" />
+
+## Phase 5 : les Crafting CPU
+
+14. **Monte au troisième bloc du contrôleur** et tire une dorsale depuis sa face nord.
+15. **Colle chaque Crafting CPU à la dorsale**, sans qu'ils se touchent entre eux : deux CPU collés ne se forment pas.<Ref id="C502" />
+16. **Commence par un gros et un ou deux petits.** Un CPU occupé refuse une autre commande.<Ref id="C58 G07" />
+
+**Tu dois voir** : un clic droit sur chaque CPU ouvre son écran de suivi, et chaque CPU ne prend qu'un canal sur la dorsale.<Ref id="G503 C30" />
+
+## Phase 6 : l'autocraft
+
+17. **Tire la dorsale sud du même étage.**
+18. **Monte le damier** de ME Interfaces et de Molecular Assemblers le long d'une branche, 8 ME Interfaces au plus. Les Molecular Assemblers ne prennent pas de canal.<Ref id="Q16" />
+19. **Pose un ME Pattern Terminal** près du stockage et encode un premier pattern. Voir [Autocraft, bases](/ae2/autocraft-bases/).
+
+**Tu dois voir** : l'objet apparaître comme fabricable dans le terminal, puis la commande aboutir.
+
+## Phase 7 : l'atelier GregTech
+
+20. **Aligne tes machines** au sud, à l'étage du bas.
+21. **Pose une ME Interface en plaque par machine**, sur une branche de 8. Plusieurs machines autour d'une ME Interface en bloc ne coûtent qu'un canal.<Ref id="Q25" />
+22. **Passe aux bus et hatches ME** sur les multiblocs dès que tu peux : même canal, moins de lag.<Ref id="Q08" />
+
+Mode bloquant, circuits et retour des produits : voir [Autocraft GregTech](/ae2/autocraft-gregtech/).
+
+**Tu dois voir** : une commande partir dans la machine et son produit revenir dans le réseau. Sinon le CPU reste en attente.<Ref id="G12" />
+
+## Phase 8 : les sous-réseaux
+
+Un sous-réseau garde ses objets chez lui et ne montre au principal que ce que tu choisis.<Ref id="G901" />
+Il se construit en entier d'abord, se teste seul, puis se raccorde. Tout passe par la face est.
+
+<Schema id="montage-base-raccord" legende="Le raccord de la ferme. Le Storage Bus cyan regarde la ME Interface verte : c'est le seul point de contact, avec la Quartz Fiber. Entre les deux réseaux, aucun autre bloc ne se touche." />
+
+| Sous-réseau | Couleur | Qui pose le Storage Bus | Contre quoi | Énergie | Coût sur le principal |
+|---|---|---|---|---|---|
+| Stockage local d'une ferme | Lime | le principal | une ME Interface non réglée du sous-réseau | Quartz Fiber | 1 canal |
+| Réserve de liquides | Magenta | le principal, en ME Fluid Storage Bus | une ME Interface non réglée du sous-réseau | Quartz Fiber | 1 canal |
+| Ligne de titane | une par EBF | personne : deux ME Dual Interfaces face à face | | Quartz Fiber | 11 canaux, toute la ligne comprise |
+
+### La ferme
+
+23. **Côté sous-réseau** : une ME Interface qui reçoit la ferme, un ME Drive de cellules partitionnées, et une seconde ME Interface laissée vide. Réglée pour garder un stock, elle ne montrerait plus que ses propres cases.<Ref id="C901" />
+24. **Côté principal** : un ME Storage Bus contre cette seconde ME Interface. Il lit tout le stockage du sous-réseau.<Ref id="C900 Q900" />
+25. **Règle ce Storage Bus** : filtre sur les produits de la ferme, priorité plus haute que ton stockage.<Ref id="G906" /> Passe-le en mode **Strict** pour ne voir que les objets filtrés.<Ref id="C2305" />
+26. **Pose la Quartz Fiber** entre un câble cyan et un câble vert. Elle passe l'énergie, pas les canaux.<Ref id="C48 C905" />
+
+### La réserve de liquides
+
+Chaque Super Tank reçoit un ME Fluid Storage Bus du sous-réseau.<Ref id="Q2300" />
+Le principal lit le tout avec **un seul** ME Fluid Storage Bus, posé contre une ME Interface du sous-réseau : une ME Interface non réglée expose aussi les fluides.<Ref id="C2302 C2303" />
+Sept tanks coûtent ainsi 1 canal au principal au lieu de 7. Sans contrôleur, le sous-réseau s'arrête à 8 appareils : 7 tanks et l'Interface.<Ref id="C07" />
+Montage complet : [Réserves de liquides](/montages/reserves-de-liquides/).
+
+### La ligne de titane
+
+La ligne se branche directement sur le réseau principal, avec deux branches de câble normal. Seule l'entrée de chaque EBF a son petit sous-réseau.
+
+- **Entrée d'un four** : une ME Dual Interface du principal face à une ME Dual Interface en plaque du sous-réseau. Les ingrédients passent d'un réseau à l'autre.<Ref id="C904 Q905" />
+- **Sortie** : un Output Bus (ME) câblé au réseau principal. Un produit commandé doit entrer dans ce réseau-là.<Ref id="G12 W2301" />
+- **Sans contrôleur** : chaque sous-réseau n'a que 3 appareils, loin de la limite de 8.<Ref id="C07" /> Au-delà, il lui faudrait le sien.<Ref id="G2300" />
+
+Machines, recettes et réglages : [Ligne de titane](/montages/ligne-titane/).
+
+**Tu dois voir**, pour chaque raccord : avec le Network Visualization Tool, le sous-réseau ne s'affiche pas en même temps que le principal.<Ref id="Q903" /> Les produits de la ferme et les fluides apparaissent dans ton terminal, mais un objet déposé au hasard dans ce terminal ne part pas dans le sous-réseau.
+
+## Agrandir ensuite
+
+- **Plus de 32 canaux sur une face** : ouvre une face de la réserve. Ne rallonge pas une dorsale pleine.
+- **Une zone éloignée** : des P2P Tunnels ou une paire de Wireless Connectors depuis l'étage du milieu.<Ref id="Q02 Q03" />
+- **Une autre dimension** : un Quantum Bridge, sans second contrôleur de l'autre côté. Voir [Relier des bases](/ae2/relier-des-bases/).<Ref id="Q20" />
+- **Plus haut** : la colonne accepte 7 blocs, soit 30 faces.<Ref id="C03" />
+- **Des stocks tenus tout seuls** : voir [Stocks minimum](/ae2/stocks-minimum/).
+
+## Recommandé
+
+<Recommande>
+- **Construis dans l'ordre des phases.** Chaque phase se teste avant la suivante, et la base sert dès la phase 4. <Conseil />
+- **Garde l'étage du milieu vide.** C'est ta réserve de faces et ton isolant entre dorsales. <Conseil />
+- **Une Energy Cell sur le réseau principal, dès le début.** Un réseau ne dépense pas en un tick plus qu'il ne stocke.<Ref id="G101 G2301" />
+- **Des sous-réseaux à l'écart**, avec deux blocs de vide autour. Un seul bloc AE2 partagé fusionne les deux réseaux.<Ref id="G10" />
+- **Une couleur par sous-réseau**, différente de toutes tes dorsales. Le wiki le conseille aussi.<Ref id="W2300" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Un ME Drive ou une ME Interface en bloc entre deux réseaux.** Un bloc plein relie tout ce qui le touche. Seules les pièces posées sur un câble séparent.<Ref id="G904 C56" />
+- **Deux dorsales superposées de la même couleur.** Elles se relient et mélangent leurs canaux.<Ref id="C36" />
+- **Un Storage Bus de raccord sans filtre.** Sa priorité est la plus haute : le principal y rangerait d'abord tout ce qui entre.<Ref id="C37" />
+- **Alimenter le sous-réseau par un câble du principal.** Les deux fusionnent. Utilise la Quartz Fiber.<Ref id="G10 Q24" />
+- **Tout brancher sur une seule face.** À 33 appareils, les derniers restent sans canal.<Ref id="C02" />
+</AEviter>
+
+## Pièges et pannes
+
+- **Tout le réseau s'éteint après un raccord.** Le sous-réseau a son contrôleur et touche le tien : conflit, plus aucun canal.<Ref id="C06" /> Cherche le bloc plein qui fait le pont.
+- **Le sous-réseau de la ferme s'éteint au 9ᵉ appareil.** Sans contrôleur, c'est 8 canaux pour tout le réseau.<Ref id="C08" />
+- **Le terminal principal ne voit pas la ferme.** La ME Interface lue par le Storage Bus contient un réglage de stock : vide ses cases.<Ref id="C901" />
+- **Le réseau redémarre en boucle.** Il consomme plus que ta ligne ne fournit. Après une coupure, il attend 30 ticks de courant stable.<Ref id="C121" />
+- **La base s'arrête quand tu pars.** Dans une dimension personnelle comme ailleurs, un chunk déchargé ne fait rien tourner.<Ref id="Q1116 C1112" />
+- **Les liquides n'apparaissent pas.** Vérifie que le bus du principal est bien un ME Fluid Storage Bus, et que la Quartz Fiber alimente le sous-réseau.
+
+:::note[Vérification]
+Les trois schémas sont contrôlés par les tests du site : chaque appareil a son canal, les sous-réseaux restent sous 8 appareils et aucun bloc ne relie deux réseaux par erreur.
+:::
+
+## Sources
+
+<Sources />
