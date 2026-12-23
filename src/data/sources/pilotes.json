@@ -1,0 +1,709 @@
+{
+  "C01": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/GridNode.java",
+    "extrait": "CHANNEL_COUNT = { 0, 8, 32, Integer.MAX_VALUE }",
+    "fait": "8 canaux par nœud normal, 32 par nœud dense",
+    "ligne": 58
+  },
+  "C02": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/pathfinding/PathingCalculation.java",
+    "extrait": "CONTROLLER_FACE_CHANNELS = 32",
+    "fait": "32 canaux au maximum par face de bloc contrôleur",
+    "ligne": 50
+  },
+  "C03": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/pathfinding/ControllerValidator.java",
+    "extrait": "this.maxX - this.minX < 7",
+    "fait": "Contrôleur limité à 7 blocs sur chaque axe",
+    "ligne": 50
+  },
+  "C04": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileController.java",
+    "extrait": "((xx ? 1 : 0) + (yy ? 1 : 0) + (zz ? 1 : 0) <= 1)",
+    "fait": "Voisins contrôleurs des deux côtés sur un seul axe au plus",
+    "ligne": 150
+  },
+  "C05": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileController.java",
+    "extrait": "setValidSides(EnumSet.noneOf(ForgeDirection.class))",
+    "fait": "Un bloc contrôleur fautif perd toutes ses connexions",
+    "ligne": 156
+  },
+  "C06": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/PathGridCache.java",
+    "extrait": "new AdHocChannelUpdater(0)",
+    "fait": "Conflit de contrôleurs : aucun canal attribué sur le réseau",
+    "ligne": 101
+  },
+  "C07": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/PathGridCache.java",
+    "extrait": "isFeatureEnabled(AEFeature.Channels) ? 8",
+    "fait": "Sans contrôleur : 8 canaux pour tout le réseau",
+    "ligne": 254
+  },
+  "C08": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/PathGridCache.java",
+    "extrait": "if (channels > maxChannels)",
+    "fait": "Sans contrôleur : au-delà de 8, le réseau entier tombe à 0 canal",
+    "ligne": 269
+  },
+  "C09": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/pathfinding/PathingCalculation.java",
+    "extrait": "Dense queue is prioritized",
+    "fait": "Ordre de parcours : câbles denses, puis câbles normaux, puis appareils",
+    "ligne": 59
+  },
+  "C10": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/PathGridCache.java",
+    "extrait": "this.setChannelPowerUsage(this.channelsByBlocks / 128.0);",
+    "fait": "Les canaux en transit consomment de l’énergie",
+    "ligne": 97
+  },
+  "C11": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileController.java",
+    "extrait": "setIdlePowerUsage(3)",
+    "fait": "Consommation de base d’un bloc contrôleur : 3, avant multiplicateur",
+    "ligne": 58
+  },
+  "C12": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "D:UsageMultiplier=10.0",
+    "fait": "Le pack multiplie par 10 les consommations AE2",
+    "ligne": 375
+  },
+  "C13": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "D:IC2=2.0",
+    "fait": "1 EU = 2 AE",
+    "ligne": 370
+  },
+  "C14": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/EnergyGridCache.java",
+    "extrait": ".extractAEPower(this.getIdlePowerUsage(), Actionable.MODULATE, PowerMultiplier.CONFIG)",
+    "fait": "Le multiplicateur du pack s’applique à la consommation permanente",
+    "ligne": 175
+  },
+  "C15": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/p2p/PartP2PTunnelME.java",
+    "extrait": "GridFlags.REQUIRE_CHANNEL, GridFlags.COMPRESSED_CHANNEL",
+    "fait": "Chaque extrémité P2P ME demande un canal",
+    "ligne": 47
+  },
+  "C16": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/p2p/PartP2PTunnelME.java",
+    "extrait": "GridFlags.DENSE_CAPACITY, GridFlags.CANNOT_CARRY_COMPRESSED",
+    "fait": "La sortie P2P transporte 32 canaux, mais pas ceux d’un autre P2P ME",
+    "ligne": 48
+  },
+  "C17": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/pathfinding/PathingCalculation.java",
+    "extrait": "// Don't send a compressed channel through this item.",
+    "fait": "Un P2P ME derrière un P2P ME n’obtient pas de canal",
+    "ligne": 216
+  },
+  "C18": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileWirelessBase.java",
+    "extrait": "ae.setFlags(GridFlags.DENSE_CAPACITY);",
+    "fait": "Sans-fil : 32 canaux, et aucun canal demandé pour lui-même",
+    "ligne": 247
+  },
+  "C19": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileWirelessHub.java",
+    "extrait": "super(32);",
+    "fait": "Wireless Hub : 32 liaisons au maximum",
+    "ligne": 20
+  },
+  "C20": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileWirelessBase.java",
+    "extrait": "target.getDimension() != worldObj.provider.dimensionId",
+    "fait": "Sans-fil : même dimension obligatoire",
+    "ligne": 276
+  },
+  "C21": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileWirelessBase.java",
+    "extrait": "* Math.log(dist * dist + 3)",
+    "fait": "Consommation du sans-fil selon la distance",
+    "ligne": 231
+  },
+  "C22": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "D:WirelessConnectorPowerDistanceMultiplier=0.1",
+    "fait": "Réglage de la consommation du sans-fil",
+    "ligne": 441
+  },
+  "C23": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileWirelessBase.java",
+    "extrait": "public void onChunkUnload()",
+    "fait": "La liaison sans fil est coupée quand le chunk se décharge",
+    "ligne": 379
+  },
+  "C24": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/WireLessToolHelper.java",
+    "extrait": "if (source.isHub() && target.isHub())",
+    "fait": "Deux Wireless Hubs ne se relient pas entre eux",
+    "ligne": 191
+  },
+  "C25": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/AEBasePart.java",
+    "extrait": "return what == BusSupport.CABLE;",
+    "fait": "Un bus ou une plaque se pose sur un câble normal uniquement",
+    "ligne": 552
+  },
+  "C26": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/networking/PartDenseCable.java",
+    "extrait": "BusSupport.DENSE_CABLE",
+    "fait": "Le câble dense a son propre type de support",
+    "ligne": 59
+  },
+  "C27": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/PartBasicState.java",
+    "extrait": "setFlags(GridFlags.REQUIRE_CHANNEL)",
+    "fait": "Bus, Level Emitter et P2P : un canal chacun par défaut",
+    "ligne": 43
+  },
+  "C28": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/storage/TileDrive.java",
+    "extrait": "setFlags(GridFlags.REQUIRE_CHANNEL)",
+    "fait": "ME Drive : un canal",
+    "ligne": 119
+  },
+  "C29": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "setFlags(GridFlags.REQUIRE_CHANNEL)",
+    "fait": "ME Interface : un canal",
+    "ligne": 183
+  },
+  "C30": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/crafting/TileCraftingTile.java",
+    "extrait": "GridFlags.MULTIBLOCK, GridFlags.REQUIRE_CHANNEL",
+    "fait": "Crafting CPU : un seul canal pour tout le multibloc",
+    "ligne": 69
+  },
+  "C31": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/reporting/AbstractPartDisplay.java",
+    "extrait": "super(is, true);",
+    "fait": "Terminaux et moniteurs : un canal",
+    "ligne": 38
+  },
+  "C32": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileEnergyCell.java",
+    "extrait": "internalMaxPower = 200000.0",
+    "fait": "Energy Cell : 200 000 avant multiplicateur",
+    "ligne": 32
+  },
+  "C33": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileDenseEnergyCell.java",
+    "extrait": "setInternalMaxPower(200000 * 8)",
+    "fait": "Dense Energy Cell : 8 fois l’Energy Cell",
+    "ligne": 16
+  },
+  "C34": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchCraftingInputME.java",
+    "extrait": "gridProxy.setFlags(GridFlags.REQUIRE_CHANNEL)",
+    "fait": "Crafting Input ME : un canal",
+    "ligne": 675
+  },
+  "C35": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileLevelMaintainer.java",
+    "extrait": "REQ_COUNT = 5",
+    "fait": "ME Level Maintainer : 5 demandes par bloc",
+    "ligne": 71
+  },
+  "C36": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/GridNode.java",
+    "extrait": "from.getColor().matches(this.getColor())",
+    "fait": "Deux couleurs différentes ne se connectent pas",
+    "ligne": 451
+  },
+  "C37": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/NetworkInventoryHandler.java",
+    "extrait": "The inventories are then sorted by priority (highest first)",
+    "fait": "Insertion : priorité la plus haute d’abord",
+    "ligne": 58
+  },
+  "C38": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/NetworkInventoryHandler.java",
+    "extrait": "for (int i = size - 1; i >= 0 && output.getStackSize() < req; i--)",
+    "fait": "Extraction : ordre inverse, priorité la plus basse d’abord",
+    "ligne": 329
+  },
+  "C39": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/NetworkInventoryHandler.java",
+    "extrait": "if (stickyInventoryFound || input == null || i >= size)",
+    "fait": "Sticky : le surplus n’est rangé nulle part ailleurs",
+    "ligne": 140
+  },
+  "C40": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.totalTypes = 63;",
+    "fait": "63 types par cellule standard",
+    "ligne": 74
+  },
+  "C41": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.perType = 512;",
+    "fait": "Cellule 64k : 512 octets réservés par type",
+    "ligne": 92
+  },
+  "C42": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/CraftingCPUCluster.java",
+    "extrait": ".pow(4.0,",
+    "fait": "Pattern Capacity Card : énergie multipliée par 4 par carte",
+    "ligne": 916
+  },
+  "C43": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/CraftingCPUCluster.java",
+    "extrait": "this.accelerator + 1 -",
+    "fait": "Budget d’opérations d’un CPU : 1 + ses Co-Processing Units, moins les opérations récentes",
+    "ligne": 792
+  },
+  "C44": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "this.isBlocking() && !(this.isSmartBlocking() && this.lastInputHash",
+    "fait": "Smart Blocking : laisse passer la même recette",
+    "ligne": 1301
+  },
+  "C45": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "This can be caused by attaching multiple storage buses to the same inventory.",
+    "fait": "Stocking Bus : erreur si plusieurs Storage Bus visent le même inventaire",
+    "ligne": 3531
+  },
+  "C46": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Also ignores other patterns within the same bus",
+    "fait": "Crafting Input ME : chaque pattern est isolé des autres",
+    "ligne": 295
+  },
+  "C47": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/P2PCache.java",
+    "extrait": "return this.inputs.get(freq);",
+    "fait": "Un seul P2P d’entrée par fréquence",
+    "ligne": 185
+  },
+  "C48": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/networking/PartQuartzFiber.java",
+    "extrait": "this.outerProxy.setFlags(GridFlags.CANNOT_CARRY)",
+    "fait": "La Quartz Fiber ne transporte aucun canal",
+    "ligne": 58
+  },
+  "C49": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/tile/TileLevelMaintainer.java",
+    "extrait": "setFlags(GridFlags.REQUIRE_CHANNEL)",
+    "fait": "ME Level Maintainer : un canal",
+    "ligne": 91
+  },
+  "C50": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/qnb/TileQuantumBridge.java",
+    "extrait": "setIdlePowerUsage(22)",
+    "fait": "Quantum Bridge : 22 par bloc, avant multiplicateur",
+    "ligne": 64
+  },
+  "C52": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartToggleBus.java",
+    "extrait": "this.getProxy().setFlags(GridFlags.PREFERRED)",
+    "fait": "Toggle Bus : aucun canal demandé",
+    "ligne": 57
+  },
+  "C53": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/crafting/TileCraftingTile.java",
+    "extrait": "Math.pow(ACCELERATOR_SCALE_FACTOR, meta - 1)",
+    "fait": "Co-Processing Units : 1, 4, 16… jusqu’à 4096 selon le modèle",
+    "ligne": 128
+  },
+  "C54": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/pathfinding/ControllerValidator.java",
+    "extrait": "host instanceof TileController c",
+    "fait": "Les contrôleurs doivent former un seul groupe contigu",
+    "ligne": 41
+  },
+  "C55": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/pathfinding/PathingCalculation.java",
+    "extrait": "channelsByBlocks += node.propagateChannelsUpwards(hasChannel);",
+    "fait": "Chaque canal est compté dans le bloc traversé, puis dans la connexion",
+    "ligne": 301
+  },
+  "C56": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/GridNode.java",
+    "extrait": "else if (hasFlag(GridFlags.DENSE_CAPACITY)) return 2;",
+    "fait": "Tout nœud ordinaire, appareil compris, laisse passer 8 canaux",
+    "ligne": 212
+  },
+  "C57": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/api/util/AEColor.java",
+    "extrait": "this == Transparent || color == Transparent || this == color",
+    "fait": "Un élément sans couleur se connecte à toutes les couleurs",
+    "ligne": 209
+  },
+  "C58": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/CraftingCPUCluster.java",
+    "extrait": "if (this.isBusy() || !this.isActive() || this.availableStorage < job.getByteTotal())",
+    "fait": "Un CPU occupé refuse une autre commande",
+    "ligne": 1157
+  },
+  "G01": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/channels.md",
+    "extrait": "Each normal cable group should serve no more than 8 devices",
+    "fait": "Réseau en arbre, groupes de 8",
+    "ligne": 133
+  },
+  "G02": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/controller.md",
+    "extrait": "Each controller block consumes 6 AE/t",
+    "fait": "Valeur contredite par le code, qui donne 30 AE/t",
+    "ligne": 22
+  },
+  "G03": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/energy.md",
+    "extrait": "stores 200,000 AE",
+    "fait": "Valeur contredite par la config du pack : 2 000 000 AE",
+    "ligne": 68
+  },
+  "G04": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tips_and_tricks.md",
+    "extrait": "Each unique combination of enchantment and durability is another",
+    "fait": "Ne pas stocker l’équipement de monstres",
+    "ligne": 18
+  },
+  "G05": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/bytes_and_types.md",
+    "extrait": "can hold 2x as much as a cell with all 63 types in use",
+    "fait": "Une cellule à 1 type contient 2 fois plus qu’à 63 types",
+    "ligne": 101
+  },
+  "G06": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/storage_types.md",
+    "extrait": "General storage",
+    "fait": "Stockage général, de masse et local",
+    "ligne": 14
+  },
+  "G07": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/main_network.md",
+    "extrait": "1-2 big crafting CPUs for big jobs",
+    "fait": "Plusieurs CPU de tailles différentes",
+    "ligne": 76
+  },
+  "G08": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/specialized_local_storage.md",
+    "extrait": "the items will not overflow into the main network",
+    "fait": "Stockage local par sous-réseau",
+    "ligne": 68
+  },
+  "G09": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/p2p_tunnels.md",
+    "extrait": "The tunnel you shift-right-click will be the input",
+    "fait": "Ordre de liaison des P2P",
+    "ligne": 109
+  },
+  "G10": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/subnetworks.md",
+    "extrait": "all the devices are still connected to the main network",
+    "fait": "Erreur classique : le sous-réseau reste relié au principal",
+    "ligne": 54
+  },
+  "G11": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/cables.md",
+    "extrait": "On dense cables, each line represents 4 channels",
+    "fait": "Lecture des traits sur les câbles",
+    "ligne": 89
+  },
+  "G12": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tips_and_tricks.md",
+    "extrait": "event must occur when returning the result",
+    "fait": "Le produit d’un processing pattern doit entrer dans le réseau",
+    "ligne": 19
+  },
+  "G13": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tips_and_tricks.md",
+    "extrait": "in groups of 8 or less",
+    "fait": "Appareils plein bloc : groupes de 8 au plus",
+    "ligne": 14
+  },
+  "G14": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/storage_types.md",
+    "extrait": "colossal chests, are terrible for performance",
+    "fait": "Storage Bus et gros coffres non optimisés : mauvais pour les performances",
+    "ligne": 34
+  },
+  "G15": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/storage_types.md",
+    "extrait": "It has an Equal Distribution Card",
+    "fait": "Equal Distribution Card : un objet ne remplit pas toute la cellule",
+    "ligne": 39
+  },
+  "G16": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/cables.md",
+    "extrait": "Smart cables on ad-hoc networks instead display the total",
+    "fait": "Sans contrôleur, le Smart Cable affiche le total du réseau",
+    "ligne": 93
+  },
+  "Q01": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MEController-AAAAAAAAAAAAAAAAAAAIWQ==.json",
+    "extrait": "can have 2 adjacent blocks in at most 1 axis",
+    "fait": "Contrôleur : taille, forme, un seul par réseau",
+    "ligne": 20
+  },
+  "Q02": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/BundledAEChannel-AAAAAAAAAAAAAAAAAAAAyw==.json",
+    "extrait": "4 P2P connections, and 16 for dense",
+    "fait": "P2P : 4 liaisons par câble normal, 16 par câble dense",
+    "ligne": 20
+  },
+  "Q03": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MEinYourCleanroo-AAAAAAAAAAAAAAAAAAAFMQ==.json",
+    "extrait": "10 + distance * ln(distance^2 + 3) AE/t",
+    "fait": "Wireless Connector : coût, portée et limites",
+    "ligne": 30
+  },
+  "Q04": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/WirelessHUBs-tM8pT_W3RCqZNDAovERxFg==.json",
+    "extrait": "Great for placing on controller faces",
+    "fait": "Wireless Hub : 32 canaux au total",
+    "ligne": 24
+  },
+  "Q05": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/KeepingYourNetwo-AAAAAAAAAAAAAAAAAAAFCw==.json",
+    "extrait": "Energy cells store up to 2,000,000 AE",
+    "fait": "Energy Cell : 2 000 000 AE, aucun canal",
+    "ligne": 20
+  },
+  "Q06": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DenseCables-AAAAAAAAAAAAAAAAAAAISA==.json",
+    "extrait": "cannot be placed directly on them",
+    "fait": "Câble dense : 32 canaux, pas de bus dessus",
+    "ligne": 20
+  },
+  "Q07": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Cables-AAAAAAAAAAAAAAAAAAAAuA==.json",
+    "extrait": "Only fluix colored cables connect to all other colors",
+    "fait": "Couleurs de câbles et Quartz Fiber",
+    "ligne": 20
+  },
+  "Q08": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AppliedGreg-AAAAAAAAAAAAAAAAAAALPQ==.json",
+    "extrait": "less lag",
+    "fait": "Bus et hatches ME GregTech : moins de lag, 1 canal",
+    "ligne": 20
+  },
+  "Q09": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideExtern-AAAAAAAAAAAAAAAAAAAKwg==.json",
+    "extrait": "will tank TPS",
+    "fait": "Drawer Controller et gros débits : danger pour les TPS",
+    "ligne": 21
+  },
+  "Q10": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AdvStockingBus-qvZq59qRQ2C5Uzm7J7B4UA==.json",
+    "extrait": "main network is probably not a very good idea",
+    "fait": "Advanced Stocking Input Bus : à éviter sur le réseau principal",
+    "ligne": 24
+  },
+  "Q11": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier1ItemStora-AAAAAAAAAAAAAAAAAAAFHw==.json",
+    "extrait": "very performant and usually the best option",
+    "fait": "Stocker en cellules est très performant",
+    "ligne": 20
+  },
+  "Q12": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StoringYourMEDat-AAAAAAAAAAAAAAAAAAAFDA==.json",
+    "extrait": "Higher number",
+    "fait": "ME Drive : 10 cellules, voyants et priorité",
+    "ligne": 24
+  },
+  "Q13": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MoarPatterns-AAAAAAAAAAAAAAAAAAAJ5g==.json",
+    "extrait": "it also uses 4 times the energy",
+    "fait": "Pattern Capacity Card : 9 patterns de plus, énergie ×4",
+    "ligne": 21
+  },
+  "Q14": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/InsertingItemsIn-AAAAAAAAAAAAAAAAAAAFHA==.json",
+    "extrait": "output directly into an ME interface instead",
+    "fait": "Machines rapides : sortir dans une ME Interface",
+    "ligne": 20
+  },
+  "Q15": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/EvenMoreBasicCar-suQSf7Z-QICknl3I1RfymA==.json",
+    "extrait": "can cause your passive systems to jam",
+    "fait": "Sticky Card : risque de blocage",
+    "ligne": 20
+  },
+  "Q16": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AppliedCrafting-AAAAAAAAAAAAAAAAAAAAtg==.json",
+    "extrait": "do NOT require a channel",
+    "fait": "Molecular Assembler : aucun canal",
+    "ligne": 20
+  },
+  "Q17": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StartingYourAE2J-BKJ_IdnHR6ideLC6NnyyPg==.json",
+    "extrait": "You will use it starting from EV and onward",
+    "fait": "AE2 commence en EV",
+    "ligne": 28
+  },
+  "Q18": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ToLinkP2PBuses-AAAAAAAAAAAAAAAAAAAFMw==.json",
+    "extrait": "Remember P2Ps can only have 1 input",
+    "fait": "Lier des P2P avec une Memory Card",
+    "ligne": 20
+  },
+  "Q19": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ToolsoftheTrade-AAAAAAAAAAAAAAAAAAAJ6Q==.json",
+    "extrait": "visualize the channels of your network",
+    "fait": "Network Tool et Network Visualization Tool",
+    "ligne": 20
+  },
+  "Q20": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/QuantumBridgingY-AAAAAAAAAAAAAAAAAAAJ6A==.json",
+    "extrait": "They cost around 1000EU/t for each ring",
+    "fait": "Quantum Bridge : coût, un seul contrôleur",
+    "ligne": 20
+  },
+  "Q21": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/CardsforAE2Nerds-TP2PEGHQRnGKgKYFziEjrg==.json",
+    "extrait": "to ignore non-consumables in a subnet",
+    "fait": "Locking Card et Advanced Blocking Card",
+    "ligne": 20
+  },
+  "Q22": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/SmartCables-AAAAAAAAAAAAAAAAAAAIRw==.json",
+    "extrait": "see how many channels are in use",
+    "fait": "Les Smart Cables affichent les canaux",
+    "ligne": 20
+  },
+  "Q23": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/LevelMaintainer-dmUrFrCfSESWj1ybHqTGNg==.json",
+    "extrait": "configure the crafting batch size",
+    "fait": "ME Level Maintainer : seuil et taille de lot",
+    "ligne": 25
+  },
+  "Q24": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/EnergyAcceptor-AAAAAAAAAAAAAAAAAAAIWA==.json",
+    "extrait": "just transfer power over with a Quartz Fiber",
+    "fait": "Alimenter un sous-réseau par Quartz Fiber",
+    "ligne": 20
+  },
+  "Q25": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/InterfacingwithM-AAAAAAAAAAAAAAAAAAAFFg==.json",
+    "extrait": "using only one channel for the interface",
+    "fait": "ME Interface en bloc : plusieurs machines, un canal",
+    "ligne": 20
+  },
+  "Q26": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Cribs-4pCol8RvR3G0pS2zVqpY1Q==.json",
+    "extrait": "precision of the Assembly Line",
+    "fait": "Crafting Input Bus : Assembly Line, sans fluides ; Buffer en UEV",
+    "ligne": 24
+  },
+  "Q27": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/PatternTerminal-AAAAAAAAAAAAAAAAAAAFMA==.json",
+    "extrait": "accidentally enabling oredict substitution",
+    "fait": "Substitution oredict : à laisser désactivée",
+    "ligne": 20
+  },
+  "Q28": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AppliedGreg-AAAAAAAAAAAAAAAAAAALPQ==.json",
+    "extrait": "must eject each item from its cache",
+    "fait": "Output Bus (ME) : sortie dans l’ordre, cache limité",
+    "ligne": 20
+  }
+}

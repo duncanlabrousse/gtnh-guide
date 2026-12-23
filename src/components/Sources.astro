@@ -1,0 +1,47 @@
+---
+import { sources } from '../data/tout.mjs';
+import { depots } from '../data/depots.mjs';
+// Liste les sources réellement appelées par <Ref> dans la page : aucune saisie en double.
+const corps: string = Astro.locals.starlightRoute.entry.body ?? '';
+const ids = [...new Set([...corps.matchAll(/<Ref id="([^"]+)"/g)].flatMap((m) => m[1].split(' ')))].sort();
+const groupes = [
+  ['C', 'Code et configuration'],
+  ['Q', 'Livre de quêtes'],
+  ['G', 'Guide AE2 en jeu'],
+];
+const lien = (s: any) =>
+  `${(depots as any)[s.depot].url}/${s.fichier.split('/').map(encodeURIComponent).join('/')}#L${s.ligne}`;
+---
+<div class="sources">
+  {groupes.map(([p, titre]) => {
+    const liste = ids.filter((i) => i.startsWith(p));
+    return liste.length > 0 && (
+      <details open={p === 'C'}>
+        <summary>{titre} ({liste.length})</summary>
+        <ul>
+          {liste.map((id) => {
+            const s = (sources as any)[id];
+            const d = (depots as any)[s.depot];
+            return (
+              <li id={`src-${id}`}>
+                <b>{id}</b> {s.fait}.
+                <a href={lien(s)}>{s.fichier.split('/').pop().replace(/-[\w-]{20,}==\.json$/, '')}, ligne {s.ligne}</a>
+                <small>{d.nom} {d.tag}</small>
+              </li>
+            );
+          })}
+        </ul>
+      </details>
+    );
+  })}
+</div>
+<script>
+  // Un appel de source peut viser une liste repliée : on l'ouvre avant d'y aller.
+  const ouvrir = () => {
+    const cible = document.getElementById(location.hash.slice(1));
+    const bloc = cible?.closest('details');
+    if (bloc && !bloc.open) { bloc.open = true; cible!.scrollIntoView(); }
+  };
+  addEventListener('hashchange', ouvrir);
+  ouvrir();
+</script>

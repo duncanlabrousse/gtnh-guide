@@ -1,0 +1,62 @@
+:root {
+  --sl-color-accent-low: #10303a;
+  --sl-color-accent: #2f8ca6;
+  --sl-color-accent-high: #a9e0ee;
+  --g-ctrl: #3f7f96; --g-dense: #4fb3cf; --g-cable: #8fa3ad; --g-porteur: #e0b341;
+  --g-app: #37424a; --g-energie: #5d7a3a; --g-erreur: #b4473d; --g-texte: #fff;
+  --g-fond: #101318; --g-sous: #7fd05a; --g-cpu: #7a4fa0; --g-machine: #737b82; --g-coffre: #8a6a43;
+  --g-oui: #6fbf73; --g-non: #e5786d;
+}
+:root[data-theme='light'] {
+  --sl-color-accent-low: #d3eef5;
+  --sl-color-accent: #1d6c82;
+  --sl-color-accent-high: #0e3a47;
+  --g-dense: #1f86a3; --g-cable: #6b7d86; --g-porteur: #a87800; --g-app: #56646d;
+  --g-fond: #dfe5ea; --g-sous: #3f8f22;
+  --g-oui: #2e7d32; --g-non: #b3362b;
+}
+.schema { margin: 1.5rem 0; padding: 1rem; border: 1px solid var(--sl-color-gray-5); border-radius: 6px; }
+.schema .vues { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.schema .vue3d { flex: 1 1 15rem; min-width: 0; }
+.schema .entete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .4rem; margin-bottom: .5rem; }
+.schema canvas { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: 4px; background: var(--g-fond); cursor: grab; touch-action: pan-y; }
+.schema canvas:active { cursor: grabbing; }
+.schema canvas:focus-visible { outline: 2px solid var(--sl-color-accent); }
+.schema [hidden] { display: none; }
+.schema .outils { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem; font-size: var(--sl-text-xs); }
+.schema .outils.etages { margin-top: .5rem; }
+.schema .outils button { min-width: 2rem; min-height: 2rem; padding: 0 .5rem; border: 1px solid var(--sl-color-gray-5); border-radius: 4px; background: none; color: var(--sl-color-gray-2); font: inherit; cursor: pointer; }
+.schema .outils button:hover, .schema .outils button[aria-pressed=true] { border-color: var(--sl-color-accent); color: var(--sl-color-white); }
+.schema .info { min-height: 1.6em; margin: .4rem 0; font-size: var(--sl-text-xs); color: var(--sl-color-gray-2); }
+.schema .plan summary { cursor: pointer; font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); }
+.schema .sous-titre { margin: .4rem 0; font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); }
+.schema .couches { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
+.schema .couche { flex: 1 1 11rem; min-width: 0; }
+.schema .titre { margin: 0; font-size: var(--sl-text-sm); font-weight: 600; color: var(--sl-color-white); }
+.schema svg { display: block; width: 100%; height: auto; }
+.schema .cable { stroke: var(--g-cable); stroke-width: 6; }
+.schema .cable circle { fill: var(--g-cable); stroke: none; }
+.schema .cable.dense { stroke: var(--g-dense); stroke-width: 13; }
+.schema .cable.dense circle { fill: var(--g-dense); }
+.schema .cable.porteur { stroke: var(--g-porteur); }
+.schema .cable.porteur circle { fill: var(--g-porteur); }
+.schema .piece rect { fill: var(--g-porteur); stroke: var(--sl-color-bg); stroke-width: 1; }
+.schema .fibre { stroke-dasharray: 3 3; }
+.schema .fibre rect { fill: var(--sl-color-white); stroke: none; }
+.schema .legende { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin: 1rem 0 0; padding: 0; font-size: var(--sl-text-sm); }
+.schema .legende li { display: flex; align-items: center; gap: .4rem; }
+.schema figcaption { margin-top: .75rem; font-size: var(--sl-text-sm); color: var(--sl-color-gray-2); }
+.avis { margin: 1.25rem 0; padding: .75rem 1rem; border: 1px solid var(--sl-color-gray-5); border-radius: 6px; }
+.avis-titre { margin: 0 0 .5rem; font-weight: 700; }
+.avis.oui .avis-titre { color: var(--g-oui); }
+.avis.non .avis-titre { color: var(--g-non); }
+.conseil { display: inline-block; padding: 0 .4rem; border: 1px solid var(--sl-color-gray-4); border-radius: 3px; font-size: .75em; color: var(--sl-color-gray-2); }
+.ref { line-height: 0; }
+.ref a { margin-inline-start: .2em; font-size: .85em; text-decoration: none; }
+.sources li { font-size: var(--sl-text-sm); }
+.sources li:target { background: var(--sl-color-accent-low); }
+.sources small { color: var(--sl-color-gray-3); }
+.schema .cable.sous-reseau { stroke: var(--g-sous); }
+.schema .cable.sous-reseau circle { fill: var(--g-sous); }
+.schema .pastille { flex: none; width: 24px; height: 24px; border-radius: 3px; image-rendering: pixelated; }
+.schema svg image { image-rendering: pixelated; }

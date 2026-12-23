@@ -1,0 +1,182 @@
+---
+title: Contrôleur et câblage
+description: Monter un ME Controller et son câblage en 2.9 sans jamais manquer de canaux.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : le ME Controller distribue les canaux. Sans lui, ton réseau s'arrête à 8 canaux.<Ref id="C07" />
+- **Tier conseillé** : EV, là où le livre de quêtes fait démarrer AE2.<Ref id="Q17" />
+- **Prérequis** : avoir débloqué AE2. Recettes et quantités : à vérifier dans NEI.
+- **À retenir** : une face de contrôleur → un câble dense → quatre groupes de 8 appareils.
+
+Les renvois comme <Ref id="C01" /> mènent à la source, en bas de page. L'étiquette <Conseil /> signale un avis de joueur.
+
+## Les règles du jeu
+
+| Élément | Limite | Source |
+|---|---|---|
+| Câble normal (Glass, Covered, Smart) | 8 canaux | <Ref id="C01" /> |
+| Câble dense | 32 canaux | <Ref id="C01" /> |
+| Une face de bloc contrôleur | 32 canaux | <Ref id="C02" /> |
+| Taille du contrôleur | 7 × 7 × 7 blocs | <Ref id="C03 Q01" /> |
+| Contrôleurs par réseau | un seul groupe de blocs | <Ref id="Q01" /> |
+| Réseau sans contrôleur | 8 canaux en tout | <Ref id="C07" /> |
+
+Sans contrôleur, le 9ᵉ appareil à canal ne reste pas seul dans le noir : **tout le réseau perd ses canaux**.<Ref id="C08" />
+
+### Qui consomme un canal ?
+
+| Prend 1 canal | N'en prend pas |
+|---|---|
+| ME Drive<Ref id="C28" /> | Câbles |
+| ME Interface, en bloc ou en plaque<Ref id="C29" /> | Molecular Assembler<Ref id="Q16" /> |
+| Bus d'import, d'export, de stockage, Level Emitter<Ref id="C27" /> | Energy Cell<Ref id="Q05" /> |
+| Terminaux et moniteurs<Ref id="C31" /> | Quartz Fiber<Ref id="C48" /> |
+| Chaque extrémité d'un P2P Tunnel<Ref id="C15 C27" /> | ME Toggle Bus<Ref id="C52" /> |
+| Crafting CPU : 1 pour tout le multibloc<Ref id="C30" /> | Wireless Connector et Wireless Hub<Ref id="C18 Q03" /> |
+| Bus et hatches ME de GregTech<Ref id="Q08 C34" /> | |
+
+### Par où passent les canaux
+
+Le réseau part du contrôleur. Il parcourt d'abord les câbles denses, puis les câbles normaux, puis les appareils.<Ref id="C09" />
+
+Un appareil plein bloc, comme un ME Drive, laisse aussi passer jusqu'à 8 canaux vers son voisin.<Ref id="C01 C56" />
+C'est pratique pour un petit réseau. C'est une source d'erreurs dès que deux groupes se touchent.
+
+## Donner une forme au contrôleur
+
+Un bloc contrôleur peut avoir un voisin contrôleur **des deux côtés sur un seul axe**.<Ref id="C04 Q01" />
+S'il est encadré sur deux axes, il perd toutes ses connexions.<Ref id="C05" />
+Les blocs qu'il reliait forment alors des contrôleurs séparés. S'ils restent joints par un câble, c'est le conflit : plus aucun canal.<Ref id="C54 C06" />
+
+<Schema id="formes-controleur" quantites={false} legende="Le bloc rouge est encadré à la fois en largeur et en profondeur : il se coupe, et les quatre autres ne se touchent plus." />
+
+La forme la plus simple est la colonne. Une colonne de N blocs offre 4 × N + 2 faces libres :
+
+| Hauteur | Faces libres | Canaux au maximum |
+|---|---|---|
+| 1 bloc | 6 | 192 |
+| 3 blocs | 14 | 448 |
+| 5 blocs | 22 | 704 |
+| 7 blocs | 30 | 960 |
+
+*Calcul : faces libres × 32.*<Ref id="C02" /> Si tu alimentes par une face, retire-la du compte.
+
+## Montage : 32 appareils sur une face
+
+<Schema id="dorsale-32" legende="16 ME Drives et 16 ME Interfaces, mais tout autre appareil à canal convient. Une case vide sépare les groupes pour qu'ils ne se touchent pas." />
+
+1. **Pose le ME Controller.** Un seul bloc suffit ici. Laisse de la place au-dessus pour le faire grandir en colonne.
+2. **Alimente-le.** Colle un Energy Acceptor sur une face, puis une Energy Cell derrière. Branche ton câble EU sur l'Energy Acceptor. Le contrôleur accepte aussi l'énergie en direct, au prix d'une face.<Ref id="Q01" />
+3. **Tire la dorsale.** Pars d'une autre face avec du ME Dense Smart Cable.
+4. **Ajoute quatre branches** en ME Smart Cable, perpendiculaires à la dorsale. Laisse la première case de chaque branche sans appareil.
+5. **Pose 8 appareils par branche**, quatre de chaque côté. Jamais neuf.
+6. **Contrôle les traits lumineux.** Sur un câble dense, un trait vaut 4 canaux : la dorsale pleine en montre huit.<Ref id="G11" />
+
+Pour 32 appareils de plus, recommence sur une autre face du contrôleur.
+
+:::note[Vérification]
+Ce plan est contrôlé par un test automatique du site. Il rejoue une version simplifiée du calcul de canaux d'AE2 : les 32 appareils sont servis.
+:::
+
+## Aller loin : les P2P Tunnels
+
+Une dorsale dense plafonne à 32 canaux. Un P2P Tunnel fait passer ces 32 canaux dans **un seul canal** d'un autre câble.<Ref id="Q02" />
+
+- Chaque extrémité prend 1 canal sur le câble porteur.<Ref id="C15" />
+- Un câble porteur normal accepte donc 4 liaisons complètes, un câble dense 16.<Ref id="Q02" />
+- Une entrée peut avoir plusieurs sorties, mais elles se partagent les mêmes 32 canaux.<Ref id="G09 C47" />
+- Un P2P ME ne passe pas dans un autre P2P ME.<Ref id="C16 C17 Q02" />
+
+<Schema id="p2p-96" legende="En jaune, le réseau porteur. Chaque P2P Tunnel est la plaque grise : contre le contrôleur d'un côté, contre un câble dense de l'autre. La pièce blanche est la Quartz Fiber. 3 liaisons, soit 96 canaux dans un câble fin." />
+
+1. **Monte le réseau porteur**, avec un câble d'une couleur à part. Il ne doit rejoindre le reste que par ses P2P et sa Quartz Fiber.
+2. **Pose un P2P Tunnel sur la face tournée vers le contrôleur**, un par lot de 32 canaux. C'est lui qui sépare le câble du contrôleur : la couleur n'y suffit pas.<Ref id="C57" />
+3. **Pose les P2P de sortie** à l'autre bout, chacun face à un câble dense neuf.
+4. **Alimente le porteur** avec une Quartz Fiber reliée au réseau principal. Elle passe l'énergie, pas les canaux.<Ref id="C48 Q07" />
+5. **Lie-les avec une Memory Card** : Maj + clic droit sur l'entrée, clic droit sur la sortie.<Ref id="G09 Q18" />
+
+Sans contrôleur, un porteur s'arrête à 8 extrémités, donc 4 liaisons.<Ref id="C07" /> Au-delà, donne-lui son propre ME Controller.
+Sur un porteur sans contrôleur, les Smart Cables affichent le total du réseau, pas les canaux du câble.<Ref id="G16" />
+
+:::tip[Porteur séparé ou réseau principal ?]
+Le livre de quêtes décrit aussi des P2P portés par le réseau principal.<Ref id="Q02" />
+Le porteur séparé est plus facile à relire et à dépanner. <Conseil />
+:::
+
+## Aller loin : le sans-fil
+
+Les Wireless Connectors font partie d'AE2 en 2.9. Une paire transporte 32 canaux et n'en consomme aucun.<Ref id="Q03 C18" />
+
+- Les deux blocs doivent être **dans la même dimension**.<Ref id="C20" /> Pour changer de dimension, il faut un Quantum Bridge.<Ref id="Q20" />
+- Un Wireless Hub accepte 32 liaisons, mais toujours 32 canaux au total.<Ref id="C19 Q04" /> Dans le livre de quêtes, il se débloque après l'entrée en LuV. Tier de la recette : à vérifier dans NEI.
+- Deux Hubs ne se relient pas entre eux.<Ref id="C24" />
+- La liaison se coupe quand le chunk d'un des blocs se décharge.<Ref id="C23" />
+
+Chaque bloc consomme 10 + d × ln(d² + 3) AE/t, où d est la distance en blocs.<Ref id="Q03 C21 C22" />
+
+| Distance | Par bloc | Pour la paire |
+|---|---|---|
+| 20 blocs | environ 130 AE/t | environ 130 EU/t |
+| 50 blocs | environ 401 AE/t | environ 401 EU/t |
+
+*Calcul avec 1 EU = 2 AE.*<Ref id="C13" />
+
+## Ce que ça consomme
+
+Le pack multiplie par 10 la consommation d'AE2.<Ref id="C12 C14" /> Les valeurs ci-dessous en tiennent compte.
+
+| Élément | Consommation permanente | Source |
+|---|---|---|
+| Un bloc ME Controller | 30 AE/t, soit 15 EU/t | <Ref id="C11 C12" /> |
+| Un câble dense rempli, par bloc | environ 5 AE/t, soit 2,5 EU/t | <Ref id="C10 C12 C55" /> |
+| Un Quantum Bridge, par anneau complet | environ 1 000 EU/t | <Ref id="Q20 C50" /> |
+
+Les canaux en transit coûtent donc de l'énergie : 100 blocs de dorsale pleine demandent environ 250 EU/t.
+À distance égale, une paire sans fil consomme pourtant plus : environ 401 EU/t à 50 blocs, contre 125 pour la dorsale pleine.
+
+## Recommandé
+
+<Recommande>
+- **Une colonne de contrôleurs.** Elle respecte toujours la règle des axes et s'agrandit par le haut, jusqu'à 7 blocs.<Ref id="C03 C04" />
+- **Des groupes de 8 appareils**, chacun sur sa branche. Leurs canaux ne débordent pas sur la branche voisine.<Ref id="G01 G13" />
+- **Des Smart Cables partout au début.** Tu vois les canaux utilisés sans outil.<Ref id="Q22" />
+- **Une couleur par dorsale.** Deux couleurs différentes ne se connectent pas.<Ref id="C36" />
+- **Une face de contrôleur par usage** : stockage, autocraft, machines. Une panne reste alors dans sa zone. <Conseil />
+- **Une face de contrôleur gardée libre.** Tu ajouteras toujours une dorsale. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Un deuxième contrôleur isolé sur le même réseau.** AE2 passe en conflit et ne donne plus aucun canal, à personne.<Ref id="C06" />
+- **Les boucles de câbles.** Les canaux passent d'abord par le dense, puis par les câbles normaux. Leur trajet devient difficile à prévoir.<Ref id="C09 G01" />
+- **Deux groupes de Drives ou d'Interfaces côte à côte.** Ils se connectent et mélangent leurs canaux.<Ref id="C56 G13" />
+- **Du câble Fluix à côté de câbles colorés.** Il se connecte à toutes les couleurs.<Ref id="Q07" />
+- **Une plaque pleine de 3 × 3, une croix ou un gros cube de contrôleurs.** Les blocs encadrés sur deux axes se coupent.<Ref id="C04 C05" />
+- **De longues chaînes de câble dense sur un serveur.** Le livre de quêtes juge le sans-fil plus léger pour les TPS. Il coûte en revanche plus d'énergie.<Ref id="Q03" />
+</AEviter>
+
+## Pièges fréquents
+
+- **Le bus refuse de se poser sur le câble dense.** C'est normal : il lui faut un câble normal. Ajoute une case de Smart Cable.<Ref id="C25 C26 Q06" />
+- **Tout s'éteint après un raccord entre deux bases.** Tu as sans doute relié deux contrôleurs. Un Quantum Bridge prolonge le même réseau : il n'y faut qu'un contrôleur.<Ref id="C06 Q20" />
+- **Le 9ᵉ appareil d'une branche reste noir.** Compte les traits du câble, puis ouvre une nouvelle branche sur la dorsale.<Ref id="C01" />
+- **Le P2P est lié mais rien ne passe.** Vérifie que le porteur a du courant et que chaque extrémité a son canal.<Ref id="C15" />
+- **Tu ne trouves pas la fuite.** Le Network Visualization Tool affiche les canaux à travers les murs.<Ref id="Q19" />
+
+:::caution[Un chiffre à ne pas reprendre du guide en jeu]
+Sa version de décembre 2026 annonce 6 AE/t par bloc contrôleur.<Ref id="G02" /> Le code et la config du pack donnent 30 AE/t.<Ref id="C11 C12 C14" />
+:::
+
+## Sources
+
+<Sources />

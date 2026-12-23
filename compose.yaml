@@ -1,0 +1,15 @@
+services:
+  guide-gtnh:
+    build:
+      context: .
+      args:
+        SITE_URL: ${SITE_URL:-http://localhost:8087}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8087:80"
+    labels:
+      homepage.group: Jeux
+      homepage.name: Guide GTNH
+      homepage.icon: mdi-book-open-variant
+      homepage.href: ${SITE_URL:-http://localhost:8087}
+      homepage.description: Tutoriels GregTech New Horizons 2.9 en français

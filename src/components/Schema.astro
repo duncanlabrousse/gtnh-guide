@@ -1,0 +1,158 @@
+---
+import { schemas } from '../data/tout.mjs';
+import atlas from '../data/atlas.json';
+import { lireVue, nomCase, pieces, reseaux, directions, bilan, textureDe, texturePiece } from '../lib/vue.mjs';
+
+interface Props { id: string; legende?: string; quantites?: boolean }
+const { id, legende, quantites = true } = Astro.props;
+const schema: any = (schemas as any)[id];
+if (!schema) throw new Error(`Schéma inconnu : ${id}`);
+const T = 36;
+const M = 6;
+
+const image = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/textures/ae2.png`;
+const position = (nom: string) => {
+  const k = (atlas.cases as Record<string, number>)[nom];
+  return [k % atlas.colonnes, Math.floor(k / atlas.colonnes)];
+};
+const fondTexture = (nom: string) => {
+  const [x, y] = position(nom);
+  return `background-image:url(${image});background-size:${atlas.colonnes * 24}px ${atlas.lignes * 24}px;background-position:${-x * 24}px ${-y * 24}px`;
+};
+// Beaucoup de petites vues : on garde seulement le glisser, sans boutons.
+const petites = schema.vues.length > 2;
+
+const compte = new Map<string, { n: number; texture: string }>();
+const ajouter = (nom: string, texture: string) => {
+  const l = compte.get(nom) ?? { n: 0, texture };
+  l.n++;
+  compte.set(nom, l);
+};
+
+const vues = schema.vues.map((v: any) => {
+  const cases = lireVue(schema, v);
+  const controle = bilan(cases);
+  const liste = [...cases.values()].map((c: any) => {
+    ajouter(nomCase(c), c.def.genre === 'cable' ? `${c.def.dense ? 'dense' : 'smart'}-${(reseaux as any)[c.reseau].couleur}-8` : textureDe(c.objet));
+    for (const p of c.pieces) ajouter((pieces as any)[p.piece].nom, texturePiece(p.piece));
+    const cable = c.def.genre === 'cable';
+    const calcule = cable && controle[c.reseau]?.controleur && c.parent !== undefined;
+    return {
+      x: c.x, y: c.y, z: c.z, objet: c.objet, dir: c.dir, cable, dense: Boolean(c.def.dense), charge: c.charge,
+      couleur: c.reseau ? (reseaux as any)[c.reseau].couleur : undefined, bras: c.bras, pieces: c.pieces,
+      texte: [nomCase(c), ...c.pieces.map((p: any) => (pieces as any)[p.piece].nom)].join(' + ')
+        + (calcule ? ` : ${c.charge} canaux sur ${c.def.dense ? 32 : 8}` : ''),
+    };
+  });
+  const ys = [...new Set(liste.map((c) => c.y))].sort((a, b) => a - b);
+  const l = v.etages[0][0].length;
+  const h = v.etages[0].length;
+  const plans = ys.map((y) => ({ y, cases: [...cases.values()].filter((c: any) => c.y === y) }));
+  return { ...v, liste, ys, plans, l: l * T + 2 * M, h: h * T + 2 * M, donnees: JSON.stringify({ cases: liste, etiquettes: v.etiquettes, zones: v.zones, angle: v.angle }) };
+});
+const aide = 'Glisse pour tourner. Vise un bloc pour voir son nom.';
+const horizontal = (d: string) => directions[d as 'e'][1] === 0;
+const depl = (d: string) => [directions[d as 'e'][0], directions[d as 'e'][2]];
+---
+<figure class="schema not-content">
+  <div class="vues">
+    {vues.map((v: any) => (
+      <div class="vue3d" data-schema>
+        <div class="entete">
+          <p class="titre">{v.titre}</p>
+          {!petites && <div class="outils" hidden>
+            <button type="button" data-action="plus" aria-label="Agrandir">+</button>
+            <button type="button" data-action="moins" aria-label="Réduire">−</button>
+            <button type="button" data-action="dessus">Dessus</button>
+            <button type="button" data-action="recentrer">Recentrer</button>
+          </div>}
+        </div>
+        <canvas hidden tabindex="0" role="img" aria-label={`${schema.alt} Vue 3D : flèches du clavier pour tourner.`} />
+        {v.ys.length > 1 && !petites && (
+          <div class="outils etages" hidden>
+            <span>Étages</span>
+            <button type="button" data-action="etage" data-etage="tous" aria-pressed="true">Tous</button>
+            {v.ys.slice(0, -1).map((y: number, i: number) => <button type="button" data-action="etage" data-etage={y} aria-pressed="false">{i ? `1 à ${i + 1}` : '1'}</button>)}
+          </div>
+        )}
+        <p class="info" hidden data-aide={petites ? '' : aide}>{petites ? '' : aide}</p>
+        <details class="plan" open>
+          <summary>Plan par étage</summary>
+          <div class="couches">
+            {v.plans.map((p: any, i: number) => (
+              <div class="couche">
+                {v.plans.length > 1 && <p class="sous-titre">Étage {i + 1}</p>}
+                <svg viewBox={`0 0 ${v.l} ${v.h}`} style={`max-width:${v.l * 1.2}px`} role="img" aria-label={`${schema.alt} Étage ${i + 1}.`}>
+                  <g transform={`translate(${M} ${M})`}>
+                    {p.cases.map((c: any) => {
+                      const x = c.x * T;
+                      const y = c.z * T;
+                      const cx = x + T / 2;
+                      const cy = y + T / 2;
+                      if (c.def.genre !== 'cable') return (
+                        <g class={`bloc ${c.def.genre}`}>
+                          <svg x={x} y={y} width={T} height={T} viewBox={`${position(textureDe(c.objet)).join(' ')} 1 1`}>
+                            <image href={image} width={atlas.colonnes} height={atlas.lignes} />
+                          </svg>
+                        </g>
+                      );
+                      return (
+                        <g class={`cable ${c.def.dense ? 'dense' : ''} ${(reseaux as any)[c.reseau].css}`}>
+                          {c.bras.filter(horizontal).map((d: string) => <line x1={cx} y1={cy} x2={cx + depl(d)[0] * (T / 2 + 0.6)} y2={cy + depl(d)[1] * (T / 2 + 0.6)} />)}
+                          <circle cx={cx} cy={cy} r={c.def.dense ? 7 : 4} />
+                          {c.pieces.filter((q: any) => horizontal(q.dir)).map((q: any) => {
+                            const [dx, dy] = depl(q.dir);
+                            return (
+                              <g class={q.piece === 'fibre' ? 'fibre' : 'piece'}>
+                                <line x1={cx} y1={cy} x2={cx + dx * T * 0.4} y2={cy + dy * T * 0.4} />
+                                <rect x={cx + dx * T * 0.42 - (dx ? 3.5 : 13)} y={cy + dy * T * 0.42 - (dy ? 3.5 : 13)} width={dx ? 7 : 26} height={dy ? 7 : 26} rx="1.5" />
+                              </g>
+                            );
+                          })}
+                        </g>
+                      );
+                    })}
+                  </g>
+                </svg>
+              </div>
+            ))}
+          </div>
+        </details>
+        <script type="application/json" is:inline set:html={v.donnees} />
+      </div>
+    ))}
+  </div>
+  <ul class="legende">
+    {[...compte].map(([nom, { n, texture }]) => (
+      <li>
+        <span class="pastille" style={fondTexture(texture)} />
+        {quantites && <strong>{n} ×</strong>} {nom}
+      </li>
+    ))}
+  </ul>
+  {petites && <p class="info">{aide}</p>}
+  {legende && <figcaption>{legende}</figcaption>}
+</figure>
+
+<script>
+  // three.js n'est chargé que lorsqu'un schéma approche de l'écran. Sans WebGL, le plan reste seul affiché.
+  const webgl = (() => { try { return Boolean(document.createElement('canvas').getContext('webgl2')); } catch { return false; } })();
+  if (webgl) {
+    const guet = new IntersectionObserver((entrees) => {
+      for (const e of entrees) {
+        if (!e.isIntersecting) continue;
+        guet.unobserve(e.target);
+        import('../scripts/schema3d.js').then((m) => m.monter(e.target)).catch((err) => {
+          console.error('Vue 3D indisponible', err);
+          e.target.querySelectorAll('canvas, .outils, .info').forEach((n) => ((n as HTMLElement).hidden = true));
+          e.target.querySelector('details')!.open = true;
+        });
+      }
+    }, { rootMargin: '600px' });
+    document.querySelectorAll<HTMLElement>('[data-schema]').forEach((s) => {
+      s.querySelectorAll<HTMLElement>('canvas, .outils, .info').forEach((n) => (n.hidden = false));
+      s.querySelector('details')!.open = false;
+      guet.observe(s);
+    });
+  }
+</script>

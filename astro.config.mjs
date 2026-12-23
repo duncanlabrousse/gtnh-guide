@@ -1,0 +1,32 @@
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
+import starlightLinksValidator from 'starlight-links-validator';
+
+export default defineConfig({
+  site: process.env.SITE_URL ?? 'http://localhost:8087',
+  integrations: [
+    starlight({
+      title: 'Guide GTNH',
+      description: 'Tutoriels en français pour GregTech: New Horizons 2.9. Site non officiel.',
+      locales: { root: { label: 'Français', lang: 'fr' } },
+      customCss: ['./src/styles/guide.css'],
+      // Thème sombre à la première visite ; le sélecteur de Starlight reste disponible.
+      head: [
+        {
+          tag: 'script',
+          content:
+            "try{localStorage.getItem('starlight-theme')??localStorage.setItem('starlight-theme','dark')}catch{}",
+        },
+      ],
+      plugins: [starlightLinksValidator()],
+      sidebar: [
+        { label: 'Accueil', link: '/' },
+        {
+          label: 'Applied Energistics 2',
+          items: ['ae2/controleur-et-cablage', 'ae2/bonnes-pratiques'],
+        },
+        { label: 'Sources et licences', slug: 'sources-et-licences' },
+      ],
+    }),
+  ],
+});

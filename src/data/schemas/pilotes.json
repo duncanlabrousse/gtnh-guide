@@ -1,0 +1,106 @@
+{
+  "formes-controleur": {
+    "alt": "Quatre formes de contrôleur : une colonne valide, un anneau valide, un cadre de cube valide et une croix dont le bloc central se désactive.",
+    "vues": [
+      { "titre": "Colonne : valide", "etages": [["C"], ["C"], ["C"], ["C"], ["C"], ["C"], ["C"]] },
+      { "titre": "Anneau : valide", "etages": [["CCC", "C.C", "CCC"]] },
+      { "titre": "Cadre de cube : valide", "etages": [["CCC", "C.C", "CCC"], ["C.C", "...", "C.C"], ["CCC", "C.C", "CCC"]] },
+      { "titre": "Croix : bloc central coupé", "etages": [[".C.", "CXC", ".C."]] }
+    ]
+  },
+  "dorsale-32": {
+    "alt": "Un contrôleur, une dorsale dense vers la droite et quatre branches de câble normal portant huit appareils chacune.",
+    "canaux": 32,
+    "symboles": { "M": "drive:o", "N": "drive:e" },
+    "vues": [
+      {
+        "titre": "32 appareils sur une seule face",
+        "etages": [
+          [
+            "....MSN.ISI",
+            "....MSN.ISI",
+            "....MSN.ISI",
+            "....MSN.ISI",
+            ".....S...S.",
+            "BECDDDDDDD.",
+            ".....S...S.",
+            "....MSN.ISI",
+            "....MSN.ISI",
+            "....MSN.ISI",
+            "....MSN.ISI"
+          ]
+        ],
+        "etiquettes": [
+          { "x": 1, "y": 1.5, "z": 5.5, "texte": "Alimentation" },
+          { "x": 5.5, "y": 1.5, "z": 5.5, "texte": "Dorsale : 32 canaux" },
+          { "x": 9.5, "y": 1.6, "z": 0.5, "texte": "Branche : 8 canaux" }
+        ]
+      }
+    ]
+  },
+  "p2p-96": {
+    "alt": "Trois P2P d’entrée collés à trois faces du contrôleur, un câble porteur unique, et trois P2P de sortie qui alimentent chacun un câble dense.",
+    "symboles": { "<": "smart@P+p2p:o", ">": "smart@P+p2p:e", "^": "smart@P+p2p:n", "v": "smart@P+p2p:s", "q": "smart@P+fibre:s" },
+    "vues": [
+      {
+        "titre": "Trois dorsales dans un câble fin",
+        "etages": [
+          [
+            ".....D....",
+            ".....D....",
+            "C<...^....",
+            "C<pppp>DDD",
+            "C<.q.v....",
+            "S..S.D....",
+            "SSSS.D...."
+          ]
+        ],
+        "etiquettes": [
+          { "x": 5.5, "y": 1.2, "z": 0.5, "texte": "32 canaux" },
+          { "x": 9.5, "y": 1.2, "z": 3.5, "texte": "32 canaux" },
+          { "x": 5.5, "y": 1.2, "z": 6.5, "texte": "32 canaux" },
+          { "x": 3, "y": 1.2, "z": 3.5, "texte": "Porteur" }
+        ]
+      }
+    ]
+  },
+  "reseau-reference": {
+    "alt": "Une colonne de trois contrôleurs alimentée par le dessus, et quatre dorsales denses : stockage, autocraft, machines et réserve.",
+    "symboles": {
+      "M": "drive:s", "s": "smart+storage-bus:n", "P": "cpu-stockage", "O": "cpu-coprocesseur", "N": "cpu-moniteur",
+      "i": "smart+interface:s", "G": "machine:s"
+    },
+    "vues": [
+      {
+        "titre": "Un réseau, quatre usages",
+        "etages": [
+          [
+            "..MMM..VVV.....",
+            "..SSSSSsss.....",
+            "......D......PP",
+            "......D.....SPP",
+            "......D.....S..",
+            "DDDDDDCDDDDDD..",
+            "......D.....S..",
+            "......D.....SIA",
+            "..iiiSDSiii.SAI",
+            "..GGG...GGG.SIA"
+          ]
+        ],
+        "ajouts": [
+          { "x": 6, "y": 1, "z": 5, "s": "C" }, { "x": 6, "y": 2, "z": 5, "s": "C" },
+          { "x": 6, "y": 3, "z": 5, "s": "E" }, { "x": 6, "y": 4, "z": 5, "s": "B" },
+          { "x": 13, "y": 1, "z": 2, "s": "O" }, { "x": 14, "y": 1, "z": 2, "s": "O" },
+          { "x": 13, "y": 1, "z": 3, "s": "N" }, { "x": 14, "y": 1, "z": 3, "s": "P" }
+        ],
+        "etiquettes": [
+          { "x": 6.5, "y": 1.7, "z": 0.5, "texte": "Stockage" },
+          { "x": 14, "y": 2.7, "z": 3, "texte": "Crafting CPU" },
+          { "x": 14, "y": 1.7, "z": 8.5, "texte": "Autocraft" },
+          { "x": 6.5, "y": 1.7, "z": 9, "texte": "Machines" },
+          { "x": 1, "y": 1.3, "z": 5.5, "texte": "Réserve" }
+        ]
+      }
+    ]
+  }
+}

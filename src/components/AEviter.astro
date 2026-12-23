@@ -1,0 +1,4 @@
+---
+const { titre = 'À éviter' } = Astro.props;
+---
+<section class="avis non"><p class="avis-titre"><span aria-hidden="true">✕</span> {titre}</p><slot /></section>

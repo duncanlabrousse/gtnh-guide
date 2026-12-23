@@ -1,0 +1,157 @@
+---
+title: Bonnes pratiques
+description: La synthèse AE2 pour GTNH 2.9. Ce qu'il faut faire, ce qu'il faut éviter, et pourquoi.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : garder un réseau lisible, économe et facile à agrandir.
+- **Tier conseillé** : dès ton premier réseau en EV.<Ref id="Q17" /> Corriger après coup coûte plus cher.
+- **Prérequis** : savoir ce qu'est un canal. Sinon, commence par [Contrôleur et câblage](/ae2/controleur-et-cablage/).
+
+### Les 8 réflexes
+
+1. Un seul groupe de contrôleurs, avec une face par usage.
+2. Des branches de 8 appareils, jamais 9.
+3. Une Energy Cell sur chaque réseau important.
+4. Le vrac dans un stockage filtré et prioritaire, le reste en cellules ordinaires.
+5. Aucun équipement de monstre dans le réseau.
+6. Des bus et hatches ME sur les multiblocs, plutôt que des Import Bus.
+7. Un sous-réseau dès qu'une ferme ou une machine a besoin de son propre tri.
+8. Un seuil **et** une limite pour chaque production automatique.
+
+## Montage : un réseau de référence
+
+<Schema id="reseau-reference" quantites={false} legende="Trois contrôleurs empilés au centre, alimentés par le dessus. Chaque bras part d'une face différente et transporte jusqu'à 32 canaux." />
+
+1. **Monte une colonne de contrôleurs** au centre. Trois blocs donnent 14 faces libres.
+2. **Alimente-la, par exemple par le dessus** : Energy Acceptor, puis Energy Cell.
+3. **Stockage** : une branche pour les ME Drives, une autre pour les Storage Bus.
+4. **Autocraft** : les Crafting CPU, puis les ME Interfaces et leurs Molecular Assemblers.
+5. **Machines** : une branche de 8 canaux par atelier GregTech.
+6. **Réserve** : laisse ce bras vide. Il servira au premier P2P ou Wireless Connector.
+
+Cette répartition est un point de départ, pas une règle du jeu. <Conseil />
+
+## Canaux et câblage
+
+<Recommande>
+- **Pense en arbre** : contrôleur, dorsale dense, branches de 8.<Ref id="G01 C01" />
+- **Utilise la ME Interface en bloc** quand plusieurs machines l'entourent. Elle ne prend qu'un canal pour toutes.<Ref id="Q25 C29" />
+- **Colore tes dorsales.** Deux couleurs différentes ne se connectent pas.<Ref id="C36" />
+</Recommande>
+<AEviter>
+- **Relier deux contrôleurs.** Le conflit coupe tous les canaux du réseau.<Ref id="C06" />
+- **Coller des Drives ou des Interfaces de deux groupes.** Ils se connectent entre eux.<Ref id="C56 G13" />
+</AEviter>
+
+## Énergie
+
+<Recommande>
+- **Pose une Energy Cell tôt.** Elle stocke 2 000 000 AE, encaisse les pics et ne prend aucun canal.<Ref id="Q05 C32 C12" />
+- **Passe à la Dense Energy Cell pour les gros crafts.** Elle stocke 16 000 000 AE.<Ref id="C33 C12" />
+- **Alimente tes sous-réseaux avec une Quartz Fiber.** Pas besoin d'un autre Energy Acceptor.<Ref id="Q24" />
+</Recommande>
+<AEviter>
+- **Remplir une ME Interface de Pattern Capacity Cards sans y penser.** Chaque carte ajoute 9 patterns, mais multiplie par 4 l'énergie du craft. Trois cartes : 64 fois plus.<Ref id="Q13 C42" />
+</AEviter>
+
+## Stockage
+
+Une cellule standard accepte 63 types d'objets, quelle que soit sa taille.<Ref id="C40" />
+Une grosse cellule ajoute de la place, pas des types.
+
+<Recommande>
+- **Garde des cellules pour le tout-venant.** Le livre de quêtes les juge très performantes.<Ref id="Q11" />
+- **Sors le vrac de ce stockage** : cobble, minerais, lingots. Donne-lui une grosse cellule partitionnée ou un Storage Bus filtré, avec une priorité plus haute.<Ref id="G06" />
+- **Retiens le sens des priorités.** À l'entrée, la plus haute est servie d'abord. À la sortie, c'est la plus basse.<Ref id="C37 C38" />
+- **Ajoute une Equal Distribution Card** à une cellule de vrac partagée. Le cobble ne prendra pas la place du fer.<Ref id="G15" />
+- **Réserve les grosses cellules aux gros volumes.** Avec un seul type, une cellule contient deux fois plus qu'avec 63.<Ref id="G05" />
+</Recommande>
+<AEviter>
+- **Verser le butin d'une ferme à monstres.** Chaque mélange d'usure et d'enchantements compte pour un type.<Ref id="G04" />
+- **Mettre des Sticky Cards partout.** L'objet ne va plus que dans le stockage collant. S'il est plein, l'objet est refusé et la chaîne se bloque.<Ref id="C39 Q15" />
+- **Brancher de gros débits sur un Drawer Controller.** Le livre de quêtes prévient que les TPS s'effondrent, avec un risque de sanction sur un serveur.<Ref id="Q09" />
+- **Poser un Storage Bus sur un énorme coffre à nombreuses cases.** C'est très mauvais pour les performances.<Ref id="G14" />
+- **Viser un même inventaire avec plusieurs Storage Bus.** Un multibloc alimenté par un Stocking Input Bus (ME) peut alors échouer.<Ref id="C45" />
+</AEviter>
+
+## Autocraft
+
+<Recommande>
+- **Plusieurs Crafting CPU** : un ou deux gros, quelques petits. Un CPU occupé refuse une autre commande.<Ref id="G07 C58" />
+- **Des Co-Processing Units dans le gros CPU.** Elles lui permettent d'envoyer plus de lots à la fois. Le modèle de base compte pour 1, les suivants pour 4, 16… jusqu'à 4096.<Ref id="C43 C53" />
+- **Un retour des produits par Import Bus ou ME Interface.** Un coffre lu par un Storage Bus ne suffit pas : la commande reste en attente.<Ref id="G12" />
+- **Le mode bloquant** quand une machine ne doit pas mélanger deux recettes. **Smart Blocking** laisse passer la même recette à la suite.<Ref id="C44" />
+- **Une ME Interface à la sortie des machines rapides**, plutôt qu'un Import Bus. Le transfert est immédiat.<Ref id="Q14" />
+</Recommande>
+<AEviter>
+- **Activer la substitution oredict par erreur.** Le livre de quêtes conseille de la laisser coupée presque toujours.<Ref id="Q27" />
+- **Un seul énorme CPU.** Une commande longue bloque alors toutes les autres. <Conseil />
+- **Laisser le mode bloquant désactivé sur une machine partagée.** Les ingrédients de deux recettes peuvent s'y mélanger. <Conseil />
+</AEviter>
+
+## Machines GregTech
+
+<Recommande>
+- **Remplace le couple bus GregTech + bus ME par un bus ou une hatch ME.** Même canal, nettement moins de lag. Le livre de quêtes demande de le faire au plus tôt sur un serveur.<Ref id="Q08" />
+- **Plus tard, utilise un Crafting Input Bus (ME) sur les multiblocs à recettes variées.** Il traite chaque pattern à part et ignore les autres bus. Il demande l'Assembly Line et refuse les fluides ; le Crafting Input Buffer (ME), qui les accepte, arrive en UEV.<Ref id="C46 Q26" />
+</Recommande>
+<AEviter>
+- **Laisser saturer un Output Bus (ME).** Il vide son cache dans l'ordre : un seul objet refusé bloque tous les suivants.<Ref id="Q28" />
+- **Un Advanced Stocking Input Bus (ME) sur le réseau principal.** Il aspire tout seul les 16 premiers types d'objets. Place-le sur un sous-réseau.<Ref id="Q10" />
+</AEviter>
+
+## Sous-réseaux
+
+<Recommande>
+- **Isole les fermes et le traitement des minerais.** Un sous-réseau garde ses produits chez lui, et le réseau principal les voit pour un seul canal.<Ref id="G08" />
+- **Relie-les par le montage ME Interface + Storage Bus** : l'Interface côté sous-réseau, le Storage Bus côté principal.<Ref id="G08" />
+</Recommande>
+<AEviter>
+- **Un sous-réseau encore relié au principal.** Un seul bloc AE2 partagé suffit à fusionner les deux.<Ref id="G10" />
+- **Compter sur la couleur seule pour séparer deux réseaux.** Un câble Fluix rejoint toutes les couleurs.<Ref id="Q07" />
+</AEviter>
+
+## Stocks minimum
+
+<Recommande>
+- **ME Level Maintainer pour les composants courants.** Il surveille 5 articles par bloc et ne prend qu'un canal.<Ref id="C35 C49" />
+- **Des lots adaptés à ton CPU.** Tu règles la taille de chaque commande.<Ref id="Q23" />
+- **Garde un CPU libre pour ces demandes.** Sinon, elles se disputent ceux de tes commandes. <Conseil />
+</Recommande>
+<AEviter>
+- **Une production passive sans plafond.** Elle remplit tes cellules et bloque le reste. Mets un seuil ou un stockage local. <Conseil />
+</AEviter>
+
+## Pièges fréquents
+
+- **Tout s'éteint d'un coup.** Cherche un deuxième contrôleur, ou un réseau sans contrôleur passé à 9 appareils.<Ref id="C06 C08" />
+- **Un ME Drive montre un voyant orange.** Il reste de la place, mais plus aucun type libre. Le rouge signale une cellule pleine.<Ref id="Q12" />
+- **Le minerai part dans la mauvaise cellule.** Les priorités n'agissent qu'à l'entrée et à la sortie. Elles ne déplacent pas ce qui est déjà rangé.<Ref id="G06" />
+- **Le réseau coupe pendant un gros craft.** Ajoute une Energy Cell, puis regarde tes Pattern Capacity Cards.<Ref id="Q05 Q13" />
+
+## Avant d'agrandir : la liste de contrôle
+
+- [ ] La dorsale visée a encore des canaux libres.
+- [ ] La nouvelle branche porte 8 appareils au plus.
+- [ ] Rien ne touche une branche voisine.
+- [ ] Le Network Tool confirme que l'alimentation suit.<Ref id="Q19" />
+- [ ] Le vrac produit a un stockage filtré et prioritaire.
+- [ ] La production s'arrête toute seule.
+
+:::caution[Deux chiffres à ne pas reprendre du guide en jeu]
+Sa version de décembre 2026 annonce 200 000 AE pour une Energy Cell.<Ref id="G03" /> Avec la config du pack, c'est 2 000 000 AE.<Ref id="C32 C12 Q05" />
+Il annonce 6 AE/t par bloc contrôleur.<Ref id="G02" /> C'est 30 AE/t.<Ref id="C11 C12" />
+:::
+
+## Sources
+
+<Sources />
