@@ -1,0 +1,119 @@
+{
+  "sous-reseau-ferme": {
+    "alt": "À gauche, le réseau principal en cyan : un contrôleur, un câble dense et un Storage Bus. Ce Storage Bus vise une ME Interface du sous-réseau vert, qui porte un ME Drive et une seconde Interface collée à la ferme. Une Quartz Fiber relie les deux réseaux plus bas.",
+    "symboles": {
+      "s": "smart+storage-bus:e",
+      "J": "interface:o@B",
+      "K": "interface:e@B",
+      "M": "drive:s@B",
+      "f": "smart@B+fibre:s"
+    },
+    "vues": [
+      {
+        "titre": "Le stockage local d’une ferme",
+        "etages": [
+          [
+            "CDDsJbbKG",
+            "..S..fM..",
+            "..SSSS..."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1,
+            "y": 1.6,
+            "z": 0.5,
+            "texte": "Réseau principal"
+          },
+          {
+            "x": 3.8,
+            "y": 1.9,
+            "z": 0.5,
+            "texte": "Storage Bus → Interface"
+          },
+          {
+            "x": 6.5,
+            "y": 1.4,
+            "z": 1.9,
+            "texte": "Stockage local"
+          },
+          {
+            "x": 5.3,
+            "y": 1.2,
+            "z": 2.7,
+            "texte": "Quartz Fiber"
+          }
+        ]
+      }
+    ]
+  },
+  "sous-reseau-machine": {
+    "alt": "Un multibloc de 3 × 3 × 3. Côté ouest, une ME Interface en plaque du réseau principal fait face à une ME Interface du sous-réseau vert, dont deux Storage Bus visent l’Input Bus et l’Input Hatch. Côté est, un Output Bus (ME) et une Output Hatch (ME) sont câblés au réseau principal.",
+    "symboles": {
+      "i": "smart+interface:e",
+      "J": "interface:o@B",
+      "u": "smart@B+storage-bus:e",
+      "f": "smart@B+fibre:n",
+      "o": "hatch-me-sortie:e",
+      "h": "hatch-me-fluide:e",
+      "K": "controleur-multibloc:s",
+      "g": "bus-entree:o",
+      "y": "hatch-entree-fluide:o"
+    },
+    "vues": [
+      {
+        "titre": "Un canal à l’entrée, le retour en direct",
+        "etages": [
+          [
+            "..SSSSSSSS",
+            "..S..f###S",
+            "CDDiJug#oS",
+            "......###."
+          ],
+          [
+            "..........",
+            "......###.",
+            ".....uy.hS",
+            "......#K#."
+          ],
+          [
+            "..........",
+            "......###.",
+            "......###.",
+            "......###."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3.9,
+            "y": 1.7,
+            "z": 2.5,
+            "texte": "Interface → Interface"
+          },
+          {
+            "x": 5.6,
+            "y": 2.8,
+            "z": 2.5,
+            "texte": "Input Bus, Input Hatch"
+          },
+          {
+            "x": 9.3,
+            "y": 2.8,
+            "z": 2.5,
+            "texte": "Sorties ME"
+          },
+          {
+            "x": 5.5,
+            "y": 1.3,
+            "z": 0.3,
+            "texte": "Quartz Fiber"
+          }
+        ],
+        "angle": [
+          -1.05,
+          0.6
+        ]
+      }
+    ]
+  }
+}

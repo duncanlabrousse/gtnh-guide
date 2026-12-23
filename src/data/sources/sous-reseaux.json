@@ -1,0 +1,275 @@
+{
+  "C900": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "IMEMonitor internal = this.gridProxy.getStorage().getMEMonitor(entry.getKey());",
+    "fait": "Une ME Interface expose le stockage de son propre réseau",
+    "ligne": 603
+  },
+  "C901": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "super(new AdaptorIInventory(storage));",
+    "fait": "Interface réglée pour garder un stock : elle n’expose plus que ses propres cases",
+    "ligne": 1884
+  },
+  "C902": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartStorageBus.java",
+    "extrait": "* @return Subnet grid if found, null if not connected to a grid different from self",
+    "fait": "Le Storage Bus reconnaît le réseau situé derrière une Interface",
+    "ligne": 610
+  },
+  "C903": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "scheduledReason = ScheduledReason.SAME_NETWORK;",
+    "fait": "Une Interface ne pousse pas ses patterns dans une Interface de son propre réseau",
+    "ligne": 1284
+  },
+  "C904": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/inv/AdaptorDualityInterface.java",
+    "extrait": "return monitor.injectItems(aes, act, dual.getActionSource());",
+    "fait": "Ce qui est poussé dans une Interface va directement dans le stockage de son réseau",
+    "ligne": 66
+  },
+  "C905": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/networking/PartQuartzFiber.java",
+    "extrait": "final IEnergyGrid eg = this.outerProxy.getEnergy();",
+    "fait": "La Quartz Fiber puise l’énergie dans le réseau d’en face",
+    "ligne": 175
+  },
+  "C906": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/networking/PartQuartzFiber.java",
+    "extrait": "this.getProxy().setIdlePowerUsage(0);",
+    "fait": "La Quartz Fiber ne consomme rien",
+    "ligne": 55
+  },
+  "C907": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartPatternRepeater.java",
+    "extrait": "tempPatterns.forEach((entry) -> this.craftingList.addAll(entry.getValue()));",
+    "fait": "Pattern Repeater en mode Provider : il reprend tous les patterns du réseau d’en face",
+    "ligne": 335
+  },
+  "C908": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartPatternRepeater.java",
+    "extrait": "private boolean provider = false;",
+    "fait": "Pattern Repeater : mode Accessor par défaut",
+    "ligne": 86
+  },
+  "C909": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartPatternRepeater.java",
+    "extrait": "private boolean routeOutput = true;",
+    "fait": "Pattern Repeater : le renvoi des produits est actif par défaut",
+    "ligne": 87
+  },
+  "C910": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartPatternRepeater.java",
+    "extrait": "this.routeOutput = !this.routeOutput;",
+    "fait": "Pattern Repeater : Maj + clic droit bascule le renvoi des produits",
+    "ligne": 372
+  },
+  "C911": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartPatternRepeater.java",
+    "extrait": "if (medium.pushPattern(patternDetails, table)) {",
+    "fait": "Pattern Repeater : les ingrédients sont poussés dans la machine du réseau d’origine",
+    "ligne": 267
+  },
+  "C912": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartPatternRepeater.java",
+    "extrait": "public class PartPatternRepeater extends PartBasicState",
+    "fait": "Pattern Repeater : une pièce à canal comme les bus",
+    "ligne": 73
+  },
+  "C913": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "item.appliedenergistics2.ItemPart.PatternRepeater.name=ME Pattern Repeater",
+    "fait": "Nom en jeu : ME Pattern Repeater",
+    "ligne": 1117
+  },
+  "C914": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "if (this.gridProxy.isActive() && Platform.canAccess(this.gridProxy, src)) {",
+    "fait": "Sans droit d’accès au réseau de l’Interface, le Storage Bus ne voit que ses cases",
+    "ligne": 1007
+  },
+  "C915": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "item.appliedenergistics2.ItemMaterial.CardVoidOverflow.name=Overflow Void Card",
+    "fait": "Nom en jeu : Overflow Void Card",
+    "ligne": 1017
+  },
+  "C916": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartPatternRepeater.java",
+    "extrait": "final IAEStack<?> result = this.monitors.get(tempStack.getStackType())",
+    "fait": "Pattern Repeater : les produits attendus sont réinjectés dans le réseau du Provider",
+    "ligne": 450
+  },
+  "Q900": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/InterfacingwithI-AAAAAAAAAAAAAAAAAAAFFw==.json",
+    "extrait": "unless that interface is configured to store items inside itself",
+    "fait": "Storage Bus sur ME Interface : tout le réseau visé, sauf si l’Interface garde un stock",
+    "ligne": 20
+  },
+  "Q901": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/PatternRepeater-8BZy7FpuSjuSYn9iA5E0RQ==.json",
+    "extrait": "It allows recipes to be visible across networks.",
+    "fait": "Pattern Repeater : rend des patterns visibles d’un réseau à l’autre",
+    "ligne": 35
+  },
+  "Q902": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/PatternRepeater-8BZy7FpuSjuSYn9iA5E0RQ==.json",
+    "extrait": "You will need one of each.",
+    "fait": "Pattern Repeater : une paire face à face, un Provider et un Accessor, réglés à la clé",
+    "ligne": 35
+  },
+  "Q903": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ToolsoftheTrade-AAAAAAAAAAAAAAAAAAAJ6Q==.json",
+    "extrait": "a different network, but the P2P tunnels entrances and exits will",
+    "fait": "Network Visualization Tool : un sous-réseau n’apparaît pas avec le réseau sélectionné",
+    "ligne": 20
+  },
+  "Q904": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Cables-AAAAAAAAAAAAAAAAAAAAuA==.json",
+    "extrait": "Anchors are like covers, keeping things from connecting",
+    "fait": "Cable Anchor : empêche une connexion",
+    "ligne": 20
+  },
+  "Q905": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/CardsforAE2Nerds-TP2PEGHQRnGKgKYFziEjrg==.json",
+    "extrait": "where two interfaces are facing each other",
+    "fait": "Sous-réseau standard : deux Interfaces face à face ; la carte va sur celle du sous-réseau",
+    "ligne": 20
+  },
+  "Q906": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MaximumSecurity-AAAAAAAAAAAAAAAAAAAFEg==.json",
+    "extrait": "your subnets may also need one to have access to your main network",
+    "fait": "ME Security Terminal : les sous-réseaux peuvent en avoir besoin aussi",
+    "ligne": 20
+  },
+  "Q907": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Cables-AAAAAAAAAAAAAAAAAAAAuA==.json",
+    "extrait": "carry channels but can carry energy",
+    "fait": "Quartz Fiber : l’énergie, pas les canaux",
+    "ligne": 20
+  },
+  "G900": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/interface.md",
+    "extrait": "exposes the entire [network storage]",
+    "fait": "Storage Bus sur Interface non réglée : tout le stockage du réseau de l’Interface",
+    "ligne": 41
+  },
+  "G901": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/specialized_local_storage.md",
+    "extrait": "to see the main network's storage, and taking up only 1",
+    "fait": "Le sous-réseau ne voit pas le stockage principal ; le lien coûte 1 canal",
+    "ligne": 12
+  },
+  "G902": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/pipe_subnet.md",
+    "extrait": "must be the only storage on the network.",
+    "fait": "Sous-réseau « tuyau » : les Storage Bus sont le seul stockage du réseau",
+    "ligne": 24
+  },
+  "G903": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/pipe_subnet.md",
+    "extrait": "A setup with just an import and export bus will not work.",
+    "fait": "Import Bus + Export Bus sans stockage : rien ne circule",
+    "ligne": 86
+  },
+  "G904": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/interface.md",
+    "extrait": "do not provide a network connection",
+    "fait": "L’Interface en plaque ne relie pas les réseaux, le bloc si",
+    "ligne": 47
+  },
+  "G905": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/subnetworks.md",
+    "extrait": "using 1 channel (from main network) instead of putting an interface on several machines",
+    "fait": "Une Interface vers un sous-réseau : 1 canal pour plusieurs machines",
+    "ligne": 49
+  },
+  "G906": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/specialized_local_storage.md",
+    "extrait": "(5) Storage Bus: Has priority set higher than the main storage",
+    "fait": "Stockage local : Storage Bus en priorité plus haute que le stockage principal",
+    "ligne": 38
+  },
+  "G907": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/subnetworks.md",
+    "extrait": "typically small enough to not require controllers",
+    "fait": "Un petit sous-réseau se passe de contrôleur",
+    "ligne": 44
+  },
+  "G908": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/specialized_local_storage.md",
+    "extrait": "that breaks if it backs up",
+    "fait": "Ferme qui casse si elle sature : détruire l’excédent avec une carte",
+    "ligne": 69
+  },
+  "G909": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/subnetworks.md",
+    "extrait": "Cables with different colors have nothing to do with making a subnetwork",
+    "fait": "La couleur ne crée pas un sous-réseau",
+    "ligne": 57
+  },
+  "C917": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/inv/AdaptorDualityInterface.java",
+    "extrait": "if (dual.getInstalledUpgrades(Upgrades.ADVANCED_BLOCKING) > 0) {",
+    "fait": "Avec l’Advanced Blocking Card, le mode bloquant regarde tout le stockage du sous-réseau",
+    "ligne": 72
+  },
+  "C918": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "item.part_fluid_storage_bus.name=ME Fluid Storage Bus",
+    "fait": "Nom en jeu : ME Fluid Storage Bus",
+    "ligne": 7
+  },
+  "G910": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/specialized_local_storage.md",
+    "extrait": "The cells should be filtered to whatever the farm outputs.",
+    "fait": "Stockage local : cellules partitionnées sur les produits de la ferme",
+    "ligne": 24
+  },
+  "Q908": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/PatternRepeater-8BZy7FpuSjuSYn9iA5E0RQ==.json",
+    "extrait": "then those items would be transferred to the pattern destination on network A",
+    "fait": "Pattern Repeater : les ingrédients viennent du réseau qui commande, le produit y revient",
+    "ligne": 35
+  }
+}

@@ -1,0 +1,134 @@
+---
+title: Sous-réseaux
+description: Isoler une ferme ou une machine dans son propre réseau AE2, et la relier au réseau principal pour un seul canal.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : donner à une ferme ou à une machine son propre petit réseau. Le réseau principal y accède pour un canal, sans être envahi.<Ref id="G901" />
+- **Tier conseillé** : dès ta première ferme automatique, donc dès EV avec AE2.<Ref id="Q17" />
+- **Prérequis** : savoir compter tes canaux. Voir [Contrôleur et câblage](/ae2/controleur-et-cablage/).
+- **À retenir** : le Storage Bus regarde, la ME Interface montre. Le réseau du Storage Bus voit celui de l'Interface, jamais l'inverse.
+
+## Le principe : qui voit quoi
+
+Un sous-réseau est un réseau AE2 à part entière. Il ne partage **aucun câble ni aucun bloc AE2** avec le principal.<Ref id="G10" />
+Deux montages les font communiquer. Dans les deux, une pièce d'un réseau fait face à une ME Interface de l'autre.
+
+| Montage | Ce qui se passe | Source |
+|---|---|---|
+| **Storage Bus** du réseau A face à une **ME Interface** du réseau B | A voit tout le stockage de B. Il peut y ranger et y prendre. | <Ref id="C900 C902 G900 Q900" /> |
+| Le même, vu depuis B | B ne voit rien du stockage de A. | <Ref id="G901" /> |
+| Le même, mais l'Interface garde un stock | A ne voit plus que les cases de cette Interface. | <Ref id="C901 Q900" /> |
+| **ME Interface** de A, avec ses patterns, face à une **ME Interface** de B | Les ingrédients entrent directement dans le stockage de B. | <Ref id="C904 Q905" /> |
+
+Le lien coûte un canal de chaque côté : un pour le Storage Bus, un pour l'Interface.<Ref id="C27 C29" />
+Une Interface ne pousse rien dans une Interface de son propre réseau.<Ref id="C903" /> Si rien ne passe, tes deux réseaux n'en font peut-être qu'un.
+
+## Quand en faire un
+
+- **Une ferme produit sans s'arrêter.** Son stockage local se remplit, puis elle s'arrête. Ton stockage principal reste propre.<Ref id="G08" />
+- **Un multibloc a plusieurs entrées.** Une seule Interface du principal alimente tous ses bus, pour un canal.<Ref id="G905" />
+- **Un appareil ne doit pas tout voir.** L'Advanced Stocking Input Bus (ME), par exemple, aspire ce qu'il trouve.<Ref id="Q10" />
+- **Tu veux trier** sans tuyaux : voir plus bas.
+
+**Passe-t'en** quand un bus ou une hatch ME de GregTech fait déjà le travail,<Ref id="Q08" /> ou quand une ME Interface en bloc touche toutes les machines à servir.<Ref id="Q25" />
+Chaque sous-réseau est un montage de plus à dépanner. <Conseil />
+
+## Montage : le stockage local d'une ferme
+
+<Schema id="sous-reseau-ferme" legende="En vert, le sous-réseau. Il ne touche le réseau principal, en cyan, que par le Storage Bus et la Quartz Fiber, la pièce blanche." />
+
+1. **Pose le ME Drive du sous-réseau.** Partitionne ses cellules sur les produits de la ferme.<Ref id="G910" />
+2. **Colle une ME Interface à la sortie de la ferme**, sur le même câble vert. Ce qu'elle reçoit part dans le Drive.
+3. **Ajoute une seconde ME Interface, vierge.** Aucun stock réglé dedans, sinon le principal ne verra que ses cases.<Ref id="C901 Q900" />
+4. **Côté principal, pose un Storage Bus face à cette Interface.** Donne-lui une priorité plus haute que ton stockage principal.<Ref id="G906" />
+5. **Alimente le sous-réseau par une Quartz Fiber** posée entre un câble vert et un câble du principal.<Ref id="Q24 C905" />
+6. **Contrôle** : les produits apparaissent dans ton terminal principal, et le Network Visualization Tool ne montre pas le sous-réseau avec le principal.<Ref id="Q903" />
+
+Quand les cellules locales sont pleines, rien ne déborde dans le principal : la ferme attend.<Ref id="G08" />
+Si elle casse quand elle sature, mets une Overflow Void Card dans les cellules : l'excédent est détruit.<Ref id="G908 C915" />
+Avec plusieurs produits, une Equal Distribution Card empêche l'un d'eux de tout remplir.<Ref id="G15" />
+
+Sans contrôleur, un sous-réseau a 8 canaux.<Ref id="C07 G907" /> Celui du schéma en prend trois.
+
+## Montage : un sous-réseau de machine
+
+<Schema id="sous-reseau-machine" legende="Multibloc générique. En vert, deux bus de stockage alimentent l'Input Bus et l'Input Hatch. Les hatches d'énergie et de maintenance ne sont pas dessinées. Réseau principal : 3 canaux en tout." />
+
+1. **Sors les produits en direct** : un Output Bus (ME) et une Output Hatch (ME) câblés au réseau principal.<Ref id="Q08" />
+2. **Tire un câble vert** avec un ME Storage Bus face à l'Input Bus. Face à l'Input Hatch, c'est un ME Fluid Storage Bus : voir [Fluides](/ae2/fluides/).<Ref id="C918" />
+3. **Pose une ME Interface vierge** sur ce câble. C'est la porte d'entrée du sous-réseau.
+4. **Côté principal, pose une ME Interface en plaque** face à elle, et mets-y les patterns. La plaque ne relie pas les réseaux. Deux Interfaces en bloc collées les fusionneraient.<Ref id="G904" />
+5. **Ajoute la Quartz Fiber.**<Ref id="Q24" />
+6. **Pour le mode bloquant, mets une Advanced Blocking Card dans l'Interface du sous-réseau.** Le blocage regarde alors le contenu des bus, pas celui de l'Interface.<Ref id="Q905 C917" />
+
+Les ingrédients traversent l'Interface verte sans s'y arrêter. Ils tombent dans les seuls stockages du sous-réseau : les deux bus.<Ref id="C904" />
+Plus tard, le Crafting Input Bus (ME) remplace ce montage : voir [Multiblocs](/ae2/multiblocs/).
+
+## Trier sans tuyaux
+
+Un sous-réseau de tri n'a aucun Drive. Ses seuls stockages sont des Storage Bus, chacun sur un coffre ou une machine.<Ref id="G902" />
+
+- **Entrée** : une ME Interface ou un Import Bus.
+- **Sorties** : un Storage Bus filtré par destination. La priorité la plus haute est servie d'abord.<Ref id="C37" />
+- **Voiture-balai** : un dernier Storage Bus sans filtre, en priorité basse. <Conseil />
+
+Un Import Bus et un Export Bus seuls ne transportent rien : il leur faut un stockage entre eux.<Ref id="G903" />
+
+## Isoler pour de bon
+
+- **La Quartz Fiber passe l'énergie, pas les canaux**, et ne consomme rien.<Ref id="Q907 C48 C906" />
+- **La couleur ne fait pas le sous-réseau.** Deux couleurs ne se connectent pas, mais un câble Fluix les rejoint toutes.<Ref id="G909 C36 Q07" />
+- **Tout appareil en bloc relie ses voisins** : Drive, Interface en bloc, Energy Cell.<Ref id="C56 G10" /> Laisse une case vide entre les deux réseaux.
+- **Un Cable Anchor empêche deux câbles voisins de se connecter.**<Ref id="Q904" />
+
+## Le Pattern Repeater
+
+Le ME Pattern Repeater rend les patterns d'un réseau commandables depuis un autre.<Ref id="Q901 C913" />
+
+1. Pose-en deux **face à face**, un sur chaque réseau. Chacun prend un canal.<Ref id="Q902 C912 C27" />
+2. Règle-les à la clé. **Accessor** du côté qui possède les patterns : c'est le mode par défaut. **Provider** du côté qui commande.<Ref id="Q902 C908" />
+3. Le Provider reprend **tous** les patterns du réseau d'en face, sans filtre.<Ref id="C907" />
+
+À la commande, les ingrédients viennent du réseau qui commande. Ils sont poussés dans la machine de l'autre réseau, et le produit revient au premier.<Ref id="Q908 C911 C916" />
+Maj + clic droit coupe ou rétablit ce retour des produits.<Ref id="C909 C910" />
+
+Utile pour un atelier qui garde ses patterns et son contrôleur. Pour un simple stockage local, le Storage Bus suffit. <Conseil />
+
+## Recommandé
+
+<Recommande>
+- **Une couleur de câble par sous-réseau.** Elle ne suffit pas à isoler, mais elle évite les raccords par erreur.<Ref id="C36" />
+- **Une Quartz Fiber plutôt qu'un second Energy Acceptor.**<Ref id="Q24" />
+- **Des cellules partitionnées dans un stockage local.** La ferme ne garde que ce qu'elle produit.<Ref id="G910" />
+- **Un contrôleur dès que le sous-réseau dépasse 8 appareils à canal.**<Ref id="C07" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Régler un stock dans l'Interface de liaison.** Le Storage Bus ne voit plus que ses cases.<Ref id="C901 Q900" />
+- **Coller un Drive ou une Interface en bloc contre un câble de l'autre réseau.** Les deux réseaux fusionnent.<Ref id="G10 C56" />
+- **Un 9ᵉ appareil sur un sous-réseau sans contrôleur.** Tout le sous-réseau perd ses canaux.<Ref id="C08" />
+- **Un stockage local sans plafond ni carte.** Plein, il arrête la ferme. C'est voulu, sauf si elle casse.<Ref id="G908" />
+</AEviter>
+
+## Pièges fréquents
+
+- **Le principal ne voit pas le stockage local.** Vérifie que l'Interface est vierge, puis que le sous-réseau a du courant.<Ref id="C901 Q24" />
+- **Le sous-réseau voit tout ton stockage.** Un bloc AE2 touche encore les deux réseaux, ou tu as posé le Storage Bus du mauvais côté.<Ref id="G10 C900" />
+- **L'Interface du principal ne pousse rien.** L'Interface d'en face est sur le même réseau qu'elle.<Ref id="C903" />
+- **Tout marchait avant le ME Security Terminal.** Sans droit d'accès, le Storage Bus ne voit plus que les cases de l'Interface. Le sous-réseau peut demander son propre terminal de sécurité.<Ref id="C914 Q906" />
+- **Deux recettes se mélangent dans le multibloc.** Il manque l'Advanced Blocking Card côté sous-réseau.<Ref id="Q905 C917" />
+
+## Sources
+
+<Sources />
