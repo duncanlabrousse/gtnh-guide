@@ -1039,5 +1039,54 @@
     "titre": "Changelog 2.9.2 vers 2.9.3 (DreamAssemblerXXL)",
     "consulte": "2026-12-23",
     "fait": "IC2 Coolant Cell retirée des recettes"
+  },
+  "C17240": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.bolt, Materials.BlueAlloy, 16)",
+    "fait": "Workstation : 16 bolts de Blue Alloy",
+    "ligne": 301
+  },
+  "C17241": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingShaping.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.bolt, aMaterial.mSmeltInto, tAmount * 8)",
+    "fait": "Extruder : 1 lingot donne 8 bolts",
+    "ligne": 307
+  },
+  "C17242": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AlloySmelterRecipes.java",
+    "extrait": "new MaterialStack(Materials.Silver, 1L), new MaterialStack(Materials.Electrotine, 4L),",
+    "fait": "Blue Alloy : 1 Silver et 4 Electrotine donnent 1 lingot",
+    "ligne": 60
+  },
+  "Q17243": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/ForgetSomething-AAAAAAAAAAAAAAAAAAAJjw==.json",
+    "extrait": "find a Saltpeter vein at Y 5-45",
+    "fait": "Electrotine : veine de Saltpeter du Nether, Y 5 à 45",
+    "ligne": 20
+  },
+  "C17244": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGalaxySpace.java",
+    "extrait": "NHItemList.Display.get(),",
+    "fait": "NASA Workbench : 1 Display",
+    "ligne": 762
+  },
+  "C17245": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGalaxySpace.java",
+    "extrait": "getModItem(OpenModularTurrets.ID, \"hardWallTierFour\", 1),",
+    "fait": "NASA Workbench : 2 Hard Walls de tier 4 (W, deux fois dans le motif)",
+    "ligne": 764
+  },
+  "Q17246": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/HVBender-AAAAAAAAAAAAAAAAAAAFCQ==.json",
+    "extrait": "no need to rotate food types anymore",
+    "fait": "Bender HV : Tin Cans ; la nourriture en boîte s’empile par 64 et évite de varier",
+    "ligne": 20
   }
 }

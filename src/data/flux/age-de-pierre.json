@@ -1,0 +1,101 @@
+{
+  "flux-pierre-ordre": {
+    "titre": "Du flint au premier boiler",
+    "alt": "Les outils en flint ouvrent la collecte d'argile et de sable, puis le Coke Oven, qui fournit le combustible. Ils ouvrent aussi le fer, le cuivre et l'étain, donc le Blast Furnace et le Bronze. Combustible, eau, fer et Bronze se rejoignent au Small Coal Boiler.",
+    "noeuds": {
+      "flint": {
+        "t": "Outils en flint",
+        "s": "pioche, hache, pelle",
+        "g": "entree"
+      },
+      "clay": {
+        "t": "Clay et Sand",
+        "s": "108 et 180",
+        "g": "produit"
+      },
+      "veines": {
+        "t": "Veines",
+        "s": "fer, cuivre, étain",
+        "g": "verrou"
+      },
+      "coke": {
+        "t": "Coke Oven",
+        "s": "1 min 30 par bûche"
+      },
+      "fer": {
+        "t": "Fer",
+        "s": "14 lingots",
+        "g": "produit"
+      },
+      "bronze": {
+        "t": "Bronze",
+        "s": "10 lingots",
+        "g": "produit"
+      },
+      "comb": {
+        "t": "Charcoal",
+        "s": "ou Lignite",
+        "g": "produit"
+      },
+      "bf": {
+        "t": "Blast Furnace",
+        "s": "vanilla"
+      },
+      "eau": {
+        "t": "Water Tank",
+        "s": "26 blocs"
+      },
+      "boiler": {
+        "t": "Small Coal Boiler",
+        "s": "120 L/s de vapeur",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "flint",
+        "clay"
+      ],
+      [
+        "flint",
+        "veines"
+      ],
+      [
+        "clay",
+        "coke"
+      ],
+      [
+        "veines",
+        "fer"
+      ],
+      [
+        "veines",
+        "bronze"
+      ],
+      [
+        "coke",
+        "comb"
+      ],
+      [
+        "fer",
+        "bf"
+      ],
+      [
+        "comb",
+        "boiler"
+      ],
+      [
+        "bf",
+        "boiler"
+      ],
+      [
+        "bronze",
+        "boiler"
+      ],
+      [
+        "eau",
+        "boiler"
+      ]
+    ]
+  }
+}

@@ -772,5 +772,117 @@
     "titre": "GT New Horizons, notes de version de 2.8.4 à 2.9.0",
     "consulte": "2026-12-23",
     "fait": "Notes de la 2.9.0 : macérer un câble ne rend plus son Rubber (PR 5518)"
+  },
+  "C17203": {
+    "depot": "pack",
+    "fichier": "config/TwilightForest.cfg",
+    "extrait": "S:PortalCreationItem=dreamcraft:TwilightCrystal",
+    "fait": "Le portail de la Twilight Forest s’ouvre avec un Twilight Crystal",
+    "ligne": 52
+  },
+  "C17204": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(NHItemList.TwilightCrystal.get())",
+    "fait": "Twilight Crystal à l’Assembler : 1 diamant, 4 circuits LV (lignes voisines du même bloc)",
+    "ligne": 930
+  },
+  "Q17205": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/CuttingThingsApa-AAAAAAAAAAAAAAAAAAAAZg==.json",
+    "extrait": "An absolutely mandatory machine to have",
+    "fait": "Cutting Machine : bolts, casings et planches au meilleur rendement",
+    "ligne": 20
+  },
+  "C17206": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "MTEBasicMachineWithRecipe.X.GLASS, 'B', OreDictNames.craftingDiamondBlade },",
+    "fait": "Cutting Machine LV : une lame de scie en diamant",
+    "ligne": 561
+  },
+  "Q17207": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/BasicCircuitAsse-AAAAAAAAAAAAAAAAAAADGw==.json",
+    "extrait": "all circuit assemblers need higher tier circuits",
+    "fait": "Circuit Assembler LV : circuits MV demandés ; nécessaire pour les circuits HV",
+    "ligne": 28
+  },
+  "C17208": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTModHandler.java",
+    "extrait": "case  1 -> OrePrefixes.circuit.get(Materials.MV);",
+    "fait": "BETTER_CIRCUIT : un circuit MV pour une machine LV",
+    "ligne": 698
+  },
+  "C17209": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CannerRecipes.java",
+    "extrait": "ItemList.Battery_RE_LV_Sodium.get(1L)",
+    "fait": "Batterie LV au Sodium : 2 Sodium Dust et une Battery Hull",
+    "ligne": 41
+  },
+  "C17210": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CannerRecipes.java",
+    "extrait": "ItemList.Battery_RE_LV_Cadmium.get(1L)",
+    "fait": "Batterie LV au Cadmium : 2 Cadmium Dust et une Battery Hull",
+    "ligne": 25
+  },
+  "C17211": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CannerRecipes.java",
+    "extrait": "ItemList.Battery_RE_LV_Lithium.get(1L)",
+    "fait": "Batterie LV au Lithium : 2 Lithium Dust et une Battery Hull",
+    "ligne": 33
+  },
+  "Q17212": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/GalliumArsenideC-AAAAAAAAAAAAAAAAAAADRA==.json",
+    "extrait": "You can find sphalerite in sulfur veins at Y 5-20",
+    "fait": "Sphalerite : veines de soufre, Y 5 à 20 ; source de Gallium du tier",
+    "ligne": 24
+  },
+  "C17213": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Sphalerite, 2)",
+    "fait": "Electrolyzer : 2 Sphalerite Dust, recette LV de 10 s",
+    "ligne": 108
+  },
+  "C17214": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".outputChances(10000, 10000, 917)",
+    "fait": "Gallium : 9,17 % de chances",
+    "ligne": 113
+  },
+  "C17215": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Parts_Diode.get(2L)",
+    "fait": "2 Diodes : 4 fils fins de Copper, 1 petit tas de Gallium Arsenide, verre fondu (lignes voisines du même bloc)",
+    "ligne": 4010
+  },
+  "C17216": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Parts_Diode.get(4L)",
+    "fait": "4 Diodes : mêmes pièces, 144 L de Molten Polyethylene (lignes voisines du même bloc)",
+    "ligne": 4002
+  },
+  "Q17217": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/FasterSteelProdu-AAAAAAAAAAAAAAAAAAAClw==.json",
+    "extrait": "A faster alternative to Steel production is to use the Arc Furnace",
+    "fait": "Acier plus rapide : fer en Cast Iron à l’Arc Furnace, puis poudre à l’EBF",
+    "ligne": 25
+  },
+  "Q17218": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/CheaperAnnealedP-AAAAAAAAAAAAAAAAAAAElA==.json",
+    "extrait": "both cheaper and faster to make Annealed Copper in the Arc Furnace",
+    "fait": "Annealed Copper : l’Arc Furnace est moins cher et plus rapide que l’EBF",
+    "ligne": 20
   }
 }

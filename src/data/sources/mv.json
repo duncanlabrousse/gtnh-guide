@@ -1096,5 +1096,131 @@
     "titre": "Journal des changements de la 2.8.4 à la 2.9.0",
     "consulte": "2026-12-23",
     "fait": "Nouveautés 2.9 : pose des tiroirs vers le haut ou le bas, recettes d’Assembler des Dynamo Hatches jusqu’en MV, Raw Silicon à l’EBF affaibli, signal redstone sur les Item Conduits, mods CropsNH et VendingMachine"
+  },
+  "C17219": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingLens.java",
+    "extrait": ".eut(TierEU.RECIPE_MV)",
+    "fait": "Lathe : 1 plaque de gemme donne 1 lentille, 60 s, recette MV (lignes voisines du même bloc)",
+    "ligne": 79
+  },
+  "C17220": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": "new OreDictItemStack(\"craftingLensGreen\", 0)",
+    "fait": "Gravure ULPIC : lentille verte, quantité 0, donc non consommée",
+    "ligne": 363
+  },
+  "C17221": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalBathRecipes.java",
+    "extrait": "FluidRegistry.getFluid(\"ic2hotcoolant\"), 250",
+    "fait": "Refroidir le Kanthal rend 250 L de Hot Coolant",
+    "ligne": 99
+  },
+  "Q17222": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/VentingtheHeat-AAAAAAAAAAAAAAAAAAAAzg==.json",
+    "extrait": "cool down the hot coolant is to use vent covers",
+    "fait": "Vent sur le Chemical Bath, contre une source d’eau : refroidit le Hot Coolant",
+    "ligne": 20
+  },
+  "Q17223": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/SiliconTetrachlo-AAAAAAAAAAAAAAAAAAAMjA==.json",
+    "extrait": "the raw silicon dust you obtained is not pure enough",
+    "fait": "Le silicium brut doit être purifié en Silicon Solar Grade",
+    "ligne": 20
+  },
+  "C17224": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Silicon, 1), ItemList.Cell_Empty.get(2)",
+    "fait": "Trichlorosilane : 1 Silicon Dust et 2 cellules vides, 15 s, LV",
+    "ligne": 4242
+  },
+  "C17225": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.HydrochloricAcid.getFluid(3_000))",
+    "fait": "Trichlorosilane : 3 000 L d’Hydrochloric Acid",
+    "ligne": 4244
+  },
+  "C17226": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Trichlorosilane.getFluid(1_000))",
+    "fait": "1 000 L de Trichlorosilane",
+    "ligne": 4245
+  },
+  "C17227": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.SiliconSG, 1), ItemList.Cell_Empty.get(2)",
+    "fait": "1 Silicon Solar Grade Dust pour 2 cellules d’Hydrogen, 15 s, LV",
+    "ligne": 716
+  },
+  "C17228": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.HydrochloricAcid.getFluid(3_000))",
+    "fait": "L’étape rend 3 000 L d’Hydrochloric Acid",
+    "ligne": 718
+  },
+  "C17229": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setColor(Dyes.dyeGreen)",
+    "fait": "Emerald : couleur verte",
+    "ligne": 6369
+  },
+  "C17230": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": "new OreDictItemStack(\"craftingLensRed\", 0)",
+    "fait": "Gravure ILC : lentille rouge, non consommée",
+    "ligne": 307
+  },
+  "C17231": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setColor(Dyes.dyeRed)",
+    "fait": "Ruby : couleur rouge",
+    "ligne": 7347
+  },
+  "C17232": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": "new OreDictItemStack(\"craftingLensCyan\", 0)",
+    "fait": "Gravure RAM : lentille cyan, non consommée",
+    "ligne": 249
+  },
+  "C17233": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setColor(Dyes.dyeCyan)",
+    "fait": "Green Sapphire : couleur cyan",
+    "ligne": 6515
+  },
+  "C17234": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Parts_Diode.get(4L)",
+    "fait": "Good Integrated Circuit : 4 Diodes",
+    "ligne": 188
+  },
+  "C17235": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Parts_Diode.get(2L)",
+    "fait": "Integrated Logic Circuit : 2 Diodes",
+    "ligne": 175
+  },
+  "C17236": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Parts_Diode.get(6L)",
+    "fait": "6 Diodes avec 4 fils fins d’Annealed Copper et du Molten Polyethylene",
+    "ligne": 4122
   }
 }

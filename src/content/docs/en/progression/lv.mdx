@@ -8,6 +8,7 @@ import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
+import Flux from '../../../../components/Flux.astro';
 import Sources from '../../../../components/Sources.astro';
 
 ## In short
@@ -29,7 +30,9 @@ import Sources from '../../../../components/Sources.astro';
 8. **Aluminium**, then Diodes and your first Good Electronic Circuits.
 9. **Move to MV**.
 
-Steps 2 to 4 follow the quests.<Ref id="Q3400 Q3401" /> After that, prepare step 5 as soon as the Assembler runs: it is what opens the Twilight Forest, together with the Silverwood quest.<Ref id="Q3406" />
+<Flux id="flux-lv-ordre" legende="The gates of the tier: the Twilight Forest before the EBF, the EBF before Diodes." />
+
+Steps 2 to 4 follow the quests.<Ref id="Q3400 Q3401" /> After that, prepare step 5 as soon as the Assembler runs: it is what opens the Twilight Forest, together with the Silverwood quest.<Ref id="Q3406" /> The portal asks for a Twilight Crystal: 1 diamond and 4 LV circuits in the Assembler.<Ref id="C17203 C17204" />
 
 ## Your first machines
 
@@ -41,6 +44,8 @@ Steps 2 to 4 follow the quests.<Ref id="Q3400 Q3401" /> After that, prepare step
 | Polarizer, Lathe | Motor and piston parts, for less<Ref id="Q3401" /> | 2 |
 | Chemical Reactor, Fluid Solidifier | Molten rubber<Ref id="Q3401" /> | 3 |
 | Compressor | Aluminium Dust to Raw Aluminum<Ref id="C3443" /> | Before the EBF |
+| Cutting Machine | Bolts, plates and planks at the best yield; the quest book calls it mandatory<Ref id="Q17205" />. Its recipe takes a diamond saw blade<Ref id="C17206" /> | 3 |
+| Circuit Assembler | Required for HV circuits. Its recipe already asks for **MV** circuits<Ref id="Q17207 C17208" /> | After Diodes |
 | Miner | Mines a 17 × 17 area on its own, for 8 EU/t<Ref id="Q3421 Q3420" /> | As soon as possible |
 | Thermal Centrifuge | Needs 2 A in LV<Ref id="Q3422" /> | Wait for MV |
 | Extruder | Of little use in LV<Ref id="Q3423" /> | Wait for MV |
@@ -61,7 +66,7 @@ The detailed choice is in [Picking your power](/en/energie/choisir/). Here is wh
 | Semifluid Generator | You have Coke Ovens | Burns Creosote 6 times better than a Combustion Generator<Ref id="Q3428" /> |
 | Combustion Generator | You have oil | Light Fuel to desulfurize first; plan on 4 generators for the EBF<Ref id="Q3445 Q3429" /> |
 
-A simple generator outputs 1 A.<Ref id="C3458" /> So for 4 A you need four of them, or a **Battery Buffer**: 2 A in and 1 A out per battery.<Ref id="Q3432" />
+A simple generator outputs 1 A.<Ref id="C3458" /> So for 4 A you need four of them, or a **Battery Buffer**: 2 A in and 1 A out per battery.<Ref id="Q3432" /> LV batteries are filled in the Canning Machine, with 2 Sodium, Cadmium or Lithium dusts.<Ref id="C17209 C17210 C17211" />
 
 ## Cables and losses
 
@@ -93,7 +98,7 @@ Three consequences:
 
 **Redstone Alloy** removes the loss, but it needs the EBF.<Ref id="Q3418" /> Do not confuse it with Red Alloy, which is limited to ULV.
 
-2.9 adds the **Network Analyzer**.<Ref id="W3400" /> It draws the whole power network in the world and shows the cables that are going to burn.<Ref id="Q3424" /> It costs an LV Sensor, an LV Emitter, two Diodes and an LV circuit, among other things.<Ref id="C3461" /> Make it before hooking up the EBF. <Conseil />
+2.9 adds the **Network Analyzer**.<Ref id="W3400" /> It draws the whole power network in the world and shows the cables that are going to burn.<Ref id="Q3424" /> It costs an LV Sensor, an LV Emitter, two Diodes and an LV circuit, among other things.<Ref id="C3461" /> Diodes go through the EBF: make it right after your first Gallium Arsenide, before you expand the network. <Conseil />
 
 ## Rubber and your first plastic
 
@@ -116,11 +121,15 @@ Put the Chemical Reactor against the Assembler and turn on its fluid auto-output
 | Electronic Circuit (LV) | 1 Circuit Board, 2 Resistor, 2 Vacuum Tube, 2 Red Alloy wires, 72 L of solder<Ref id="C3452" /> | 10 s |
 | Good Electronic Circuit (MV) | 1 Good Circuit Board, 2 LV circuits, 2 Diode, 2 Copper wires, 72 L of solder<Ref id="C3453" /> | 15 s |
 
-The Good Electronic Circuit goes into every MV machine.<Ref id="Q3425" /> It can also be crafted by hand; compare both recipes in NEI before a large batch.
+The Good Electronic Circuit goes into every MV machine.<Ref id="Q3425" /> It can also be crafted by hand, and you need it to build the Circuit Assembler; compare both recipes in NEI before a large batch.
 
 For Vacuum Tubes, the Assembler outputs 4 with molten Red Alloy, and 8 with Redstone Alloy, from the same parts.<Ref id="C3454 C3455" /> Rebuild your stock after the EBF.
 
-Diodes need a Gallium Arsenide Crystal, made in the EBF: 1 Gallium Dust and 1 Arsenic Dust, 60 s, 1,511 K.<Ref id="C3462" /> So the MV circuit comes after the furnace. Set aside any Gallium your ores give you. <Conseil /> See [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/) for what comes next.
+Diodes need a Gallium Arsenide Crystal, made in the EBF: 1 Gallium Dust and 1 Arsenic Dust, 60 s, 1,511 K.<Ref id="C3462" /> So the MV circuit comes after the furnace. Gallium comes from Sphalerite, in the Nether sulfur veins, between Y 5 and 20.<Ref id="Q17212" /> In the Electrolyzer, 2 Sphalerite Dust have a 9.17 % chance to give one.<Ref id="C17213 C17214" /> *Math: 1 ÷ 0.0917 = 11 cycles, so 22 Sphalerite Dust on average.*
+
+<Flux id="flux-lv-diodes" legende="From ore to your first MV circuit." />
+
+In the Assembler, a quarter of a Gallium Arsenide Dust and 4 fine Copper wires give 2 Diodes with molten glass, 4 with Molten Polyethylene.<Ref id="C17215 C17216" /> See [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/) for what comes next.
 
 ## The Electric Blast Furnace
 
@@ -201,7 +210,7 @@ For 64 ingots: 160 Alumina Dust, 80 Cryolite Dust, and a bit over 21 minutes. *M
 
 ### Steel goes through the EBF too
 
-1 Iron Dust, 1 Carbon Dust and 1,000 L of Oxygen give 1 steel in 25 s.<Ref id="C3445" /> The Bricked Blast Furnace takes 6 minutes.<Ref id="C3446" /> Keep the old furnace anyway: it takes no time away from the EBF. <Conseil />
+1 Iron Dust, 1 Carbon Dust and 1,000 L of Oxygen give 1 steel in 25 s.<Ref id="C3445" /> The Bricked Blast Furnace takes 6 minutes.<Ref id="C3446" /> Faster still, according to the quest book: smelt iron into Cast Iron in the Arc Furnace, then run its dust through the EBF.<Ref id="Q17217" /> Keep the old furnace anyway: it takes no time away from the EBF. <Conseil />
 
 ## Automation that pays off
 
@@ -242,6 +251,7 @@ These quantities are a ballpark, to adjust to your pace. <Conseil />
 - [ ] Every machine is under a roof.
 
 Start MV with the Electrolyzer, the Extruder and the Miner.<Ref id="Q3427" /> Next is [MV](/en/progression/mv/).
+Alongside it, you can start [Thaumcraft](/en/thaumcraft/debuter/) and [bees](/en/abeilles/debuter/).
 
 ## Recommended
 
@@ -263,6 +273,7 @@ Start MV with the Electrolyzer, the Extruder and the Miner.<Ref id="Q3427" /> Ne
 - **A long Tin line.** At 10 blocks, almost a third of the power is gone.
 - **Bare wire**, even "temporary".
 - **The Extruder and the Thermal Centrifuge** before MV.
+- **Annealed Copper in the EBF.** The Arc Furnace makes it faster and cheaper.<Ref id="Q17218" />
 - **Waiting hours for mica** while you have gems in storage. <Conseil />
 
 </AEviter>

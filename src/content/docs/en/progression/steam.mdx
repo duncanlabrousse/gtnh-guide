@@ -8,6 +8,7 @@ import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
+import Flux from '../../../../components/Flux.astro';
 import Sources from '../../../../components/Sources.astro';
 
 ## In short
@@ -26,8 +27,10 @@ import Sources from '../../../../components/Sources.astro';
 4. **Steam Compressor**, then an anvil and the **Steam Forge Hammer**.
 5. **The BBF.** Start collecting clay, gypsum and calcite from step 2.
 6. **The first 8 steel ingots**, then the flint and steel and the Nether.<Ref id="Q3214" />
-7. **Nether sulfur and the Steam Extractor**, for Rubber.<Ref id="Q3213" />
+7. **Nether sulfur and the Steam Extractor**, for Rubber.<Ref id="Q3213" /> The same vein holds Sphalerite: keep it, it will give the Gallium for Diodes in LV.<Ref id="Q17201" />
 8. **Better boilers**, then cables, the first circuit and the turbine.
+
+<Flux id="flux-steam-critique" legende="In red, what blocks the most players: steel, then sulfur." />
 
 The critical path fits on one line: **BBF → steel → flint and steel → sulfur → Rubber → cables → motors → turbine**.
 Everything that is not on it can wait. <Conseil />
@@ -211,7 +214,7 @@ The "Opinion" column gives a player's point of view, except for the sourced uses
 
 Three points before you start:
 
-- **You need gold.** The Steam Grinder controller takes a Tumbaga Frame Box.<Ref id="C3298" /> 10 Tumbaga Dust take 7 Gold Dust and 3 Copper Dust.<Ref id="C3299 C3300" />
+- **You need gold and diamonds.** The Steam Grinder controller takes a Tumbaga Frame Box and 4 diamonds.<Ref id="C3298 C17202" /> 10 Tumbaga Dust take 7 Gold Dust and 3 Copper Dust.<Ref id="C3299 C3300" />
 - **You need their own hatches and buses**, the ones marked "Steam".<Ref id="Q3238" /> The Steam Hatch contains a ULV Fluid Tank.<Ref id="C3301" />
 - **You need flow rate.** A full Steam Grinder draws 400 L/s, a full Steam Fuser 3,000 L/s, in bronze. *Math: 8 × 80 × 0.625 and 8 × 600 × 0.625.* So the Fuser needs 5 Lava Boilers to run without pausing. If steam runs short, the multiblock stops dead.<Ref id="C3332" />
 
@@ -257,7 +260,7 @@ A turbine turns 7 L of steam into 3 EU.<Ref id="C3303 C3304" /> At full load, it
 | Large Coal Boiler | 6 |
 | Reinforced Lava Boiler | 3 |
 
-Other generators also complete this step.<Ref id="Q3229" /> Before investing further in steam, read [Picking your power](/en/energie/choisir/).
+Other generators also complete this step.<Ref id="Q3229" /> Before investing further in steam, read [Picking your power](/en/energie/choisir/). Volts, amps and losses are explained in [Understanding power](/en/energie/comprendre/).
 
 ## Stocks to build before LV
 
@@ -301,6 +304,23 @@ If you stay on steam, the GT++ LV Advanced Boiler gives 750 L/s and does not exp
 - **2.9.2**: the Steam Macerator can grind bones.<Ref id="W3201" />
 - **2.9.3**: manual filling of the Lava Boiler and the Coke Oven hatches were fixed.<Ref id="W3202" />
 
+## Recommended
+
+<Recommande>
+- **Run the BBF while you explore.** Each ingot takes at least 4 min.
+- **Prepare tubes, resistors and boards in batches** of 8 or 16, rather than one circuit at a time. <Conseil />
+- **Set one diamond aside.** It opens the Twilight Forest in LV.<Ref id="Q17200" />
+- **A single well-equipped trip to the Nether.** Its monsters are buffed.<Ref id="Q3215" /> See [Tools and armor](/en/mods/outils-et-armures/). <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Building every steam multiblock.** The Grinder and the Fuser are enough to reach LV. <Conseil />
+- **Running a single small boiler.** You spend your time waiting for steam.
+- **Smelting Sphalerite or throwing it away.** You will run short of it in LV.<Ref id="Q17201" />
+</AEviter>
+
 ## Pitfalls and failures
 
 | Symptom | Cause | Fix |
@@ -312,14 +332,6 @@ If you stay on steam, the GT++ LV Advanced Boiler gives 750 L/s and does not exp
 | A steam multiblock stops mid-recipe | Its steam tank is empty<Ref id="C3332" /> | Add a buffer or a boiler, then restart it |
 | A steam multiblock does not form | Regular hatch, or more than one Steam Hatch<Ref id="Q3238 C3329" /> | A single Steam Hatch, and the "Steam" buses |
 | An item pipe cannot be removed | You need a steel wrench<Ref id="Q3224" /> | Wait for steel before placing your pipes |
-
-## What wastes time
-
-- **Delaying the BBF.** Each ingot takes at least 4 min: the furnace has to run while you explore.
-- **Going to the Nether unprepared.** Its monsters are buffed.<Ref id="Q3215" /> One well-equipped trip is better than three deaths. <Conseil />
-- **Building every steam multiblock.** The Grinder and the Fuser are enough to reach LV. <Conseil />
-- **Running a single small boiler.** You spend your time waiting for steam.
-- **Crafting circuits one at a time.** Prepare tubes, resistors and boards in batches of 8 or 16. <Conseil />
 
 ## Sources
 

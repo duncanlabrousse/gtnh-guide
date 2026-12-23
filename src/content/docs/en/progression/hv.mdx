@@ -7,6 +7,8 @@ import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Sources from '../../../../components/Sources.astro';
 
 ## In short
@@ -19,6 +21,8 @@ import Sources from '../../../../components/Sources.astro';
 ## Suggested order
 
 The order below follows the recipe dependencies.
+
+<Flux id="flux-hv-verrous" legende="Three gates: the Cleanroom, the Workstations, then the Moon." />
 
 1. **Scale up power and stainless.** Two EBFs, Kanthal coils, an HV generator that holds the load.
 2. **Make the HV components**: Electric Motor, Pump, Piston, Conveyor Module, Robot Arm. These are the most requested parts of the tier.<Ref id="Q3804" />
@@ -97,6 +101,8 @@ The first HV circuit is made without a Cleanroom, from Good Integrated Circuits.
 | Workstation | EV | 2 Processor Assemblies, 8 RAM chips | Circuit Assembler MV | yes | <Ref id="C3800 C3838 Q3821" /> |
 | Mainframe | IV | 2 Workstations, 16 RAM chips | Circuit Assembler HV | yes | <Ref id="C3839 C3840 Q3822" /> |
 
+<Flux id="flux-hv-circuits" legende="Quantities for one Workstation." />
+
 The CPU chip needs the Cleanroom twice: for engraving and for cutting.<Ref id="C3841 C3842" /> The RAM chip is cut outside.<Ref id="C3843" />
 
 ### How many to make before the Moon
@@ -110,6 +116,8 @@ The CPU chip needs the Cleanroom twice: for engraving and for cutting.<Ref id="C
 
 *Math: a Workstation contains 4 CPU chips and 16 RAM. A Mainframe contains 8 CPU and 48 RAM. Total: 10 × 4 + 2 × 8 = 56 CPU, and 10 × 16 + 2 × 48 = 256 RAM.*
 A wafer gives 8 CPU chips or 32 RAM chips.<Ref id="C3842 C3843" /> So you need 7 of them for CPUs and 8 for RAM.
+**Switch to phosphorus-doped wafers.** With Kanthal coils, 64 Silicon Solar Grade Dust and 8 Phosphorus Dust give 32 wafers.<Ref id="C7304 C7305 C7308 C7318" /> Each one gives 4 engraved RAM or CPU wafers, instead of one.<Ref id="C7331 C7355 C7334 C7354" /> A single boule covers the whole batch. *Math: 256 ÷ (32 × 4) = 2 RAM wafers, and 56 ÷ (8 × 4), so 2 CPU wafers.*
+**Plan for Blue Alloy.** Each Workstation takes 16 bolts.<Ref id="C17240" /> The 14 Workstations in the count, Mainframes included, need 28 ingots, so 112 Electrotine Dust.<Ref id="C17241 C17242" /> *Math: 14 × 16 ÷ 8 = 28, then 28 × 4.* Electrotine comes from a Nether Saltpeter vein, between Y 5 and 45.<Ref id="Q17243" />
 This count covers these three machines only. For the other rocket parts, check in NEI.
 
 **SMD components** are made in HV with molten Polyethylene.<Ref id="Q3823 C3847" /> Transistors take Gallium: wait until you have a steady source.<Ref id="Q3824" />
@@ -127,14 +135,18 @@ This count covers these three machines only. For the other rocket parts, check i
 
 It cools hot ingots, Titanium included.<Ref id="Q3826 C2074" /> A single one is enough for a long time: a Titanium ingot spends 7.2 s in it, against 40 s in the EBF.<Ref id="C2074 C2071" />
 
+<Schema id="hv-vacuum-freezer" legende="Shape taken from the code: a hollow cube, controller in the middle of the front face. Hatches and buses go on any casing." />
+
 ### Distillation Tower
+
+<Schema id="hv-distillation-tower" legende="Shape taken from the code, 5 blocks high. One Output Hatch per layer, except the bottom one." />
 
 It outputs all the fractions at once, one per layer.<Ref id="Q3827" /> **Start with a 5-block-high tower**, for your oil. The full version is 12 blocks and swallows almost a dozen stacks of stainless.<Ref id="Q3828 Q3829" />
 
 ### Large Chemical Reactor
 
 Its overclocks are perfect: 4 times faster for 4 times more EU/t.<Ref id="C3852 C3853" /> It accepts fluids without cells, and counts as a Cleanroom for its recipes.<Ref id="Q3830 Q3831" />
-Its casings each need 216 L of molten PTFE.<Ref id="C3854" /> *Math: 22 casings at most, so 4,752 L.*<Ref id="C3855" /> So start PTFE in the single-block Chemical Reactor first: [Plastics](/en/lignes/plastiques/).
+Its casings each need 216 L of molten PTFE.<Ref id="C3854" /> *Math: 22 casings at most, so 4,752 L.*<Ref id="C3855" /> So start PTFE in the single-block Chemical Reactor first: [Plastics](/en/lignes/plastiques/). Before the Moon, the quest names Cryolite as the best source of fluorine.<Ref id="Q7002" />
 
 ### Oil Cracker
 
@@ -157,7 +169,7 @@ The tier 1 rocket really is an HV step. The entry check is higher, though: the N
 
 ### Preparing
 
-1. **Make the NASA Workbench**: 3 GalaxySpace Robot Arms, 2 IV circuits and an HV Assembler. Each arm takes an EV circuit and 2 Nether Star plates.<Ref id="C3844 C3845 C3846 C3809 C3859" /> *Math: 6 plates in all.*
+1. **Make the NASA Workbench**: 3 GalaxySpace Robot Arms, 2 IV circuits, an HV Assembler, a Display and 2 tier 4 Hard Walls from OpenModularTurrets.<Ref id="C17244 C17245" /> Each arm takes an EV circuit and 2 Nether Star plates.<Ref id="C3844 C3845 C3846 C3809 C3859" /> *Math: 6 plates in all.*
 2. **Produce 37 Heavy Duty Plates.**<Ref id="Q3839" /> The HV Assembler makes the alloy in 15 s, the Implosion Compressor presses it with explosives.<Ref id="C3860 C3861" /> *Math: 37 × 15 s = 9 min 15 s of Assembler.*
 3. **Assemble the Tier 1 Control Computer** in the Cleanroom. It takes an HV Emitter and an HV Sensor.<Ref id="C3862 C3863" />
 4. **Build the rocket**: nose cone, plates, 4 fins, engine, computer, Moon Lander and 2 Small Fuel Canisters.<Ref id="Q3840" /> The Lander takes a second engine.<Ref id="Q3841" />
@@ -202,6 +214,8 @@ What your first ingots are for:
 
 The AE2 chapter opens after the "Tier 4 (EV)" quest.<Ref id="Q200" /> In HV, you can already look for the four presses in meteorites.<Ref id="Q201 Q202" /> Set some Certus Quartz aside too. The rest is in [First network](/en/ae2/premier-reseau/).
 
+The **personal dimension** is offered from this chapter.<Ref id="Q1112" /> It is a good spot for your future AE2 base. <Conseil /> See [Linking bases](/en/ae2/relier-des-bases/).
+
 ## Stocks to keep in HV
 
 Comfort thresholds, not recipe minimums. <Conseil />
@@ -235,6 +249,7 @@ Stainless goes fast. *Math: a tower using 39 casings takes 234 Stainless Steel P
 - **The Cleanroom from your first HV components.** Soon, every circuit will require it.<Ref id="Q3807" />
 - **A batch of Workstations rather than one at a time.** The first ten already have a use.
 - **Two HV Energy Hatches per EBF.** The quest book advises it too.<Ref id="Q3856" />
+- **Tin Cans in the HV Bender.** Canned food stacks to 64 and spares you from varying your meals.<Ref id="Q17246" /> See [Survival and food](/en/mods/survie-et-nourriture/).
 - **Cable Diodes or Machine Hulls** to bring power into the Cleanroom.<Ref id="Q3857" />
 - **The Large Chemical Reactor before heavy chemistry.** It also keeps the CO from titanium, lost in a single-block machine.<Ref id="C2007 C2008" />
 </Recommande>
@@ -249,7 +264,7 @@ Stainless goes fast. *Math: a tower using 39 casings takes 234 Stainless Steel P
 - **Making RF Solar Panels for the base.** The first one outputs 10 RF/t.<Ref id="Q3860" />
 </AEviter>
 
-## Classic time wasters
+### Classic time wasters
 
 - **Going to the Moon for a single ore.** Bring back Bauxite, Ilmenite and Neodymium on the same trip. <Conseil />
 - **Forgetting the Nether Stars.** You need them for the NASA Workbench arms. Get them going while circuits are in production. <Conseil />

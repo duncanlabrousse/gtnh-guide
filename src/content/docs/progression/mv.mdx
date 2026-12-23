@@ -7,6 +7,8 @@ import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
 import Ref from '../../../components/Ref.astro';
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Sources from '../../../components/Sources.astro';
 
 ## En bref
@@ -20,6 +22,8 @@ import Sources from '../../../components/Sources.astro';
 Tu es déjà plus loin ? Sers-toi de la [liste de sortie](#tu-es-prêt-pour-hv) pour repérer ce qui n'est pas encore automatisé.
 
 ## L'ordre conseillé
+
+<Flux id="flux-mv-verrous" legende="Deux verrous : le chrome du Kanthal, puis les coils Kanthal eux-mêmes." />
 
 Chaque étape débloque la suivante. L'ordre entre 2 et 4 est un choix ; le reste découle des recettes.
 
@@ -69,9 +73,10 @@ Les coils Cupronickel plafonnent à 1 801 K.<Ref id="C2046" /> Tu commences donc
 | Cutting Machine | Découpe des Ultra Low Power IC, nécessaires aux hatches.<Ref id="C3638 C3637" /> | Haute |
 | Chemical Bath | Refroidit le Kanthal et le silicium.<Ref id="C3631 Q3608" /> | Haute |
 | Assembler | Coils Kanthal, Fluid Drilling Rig.<Ref id="C3706 C3708" /> | Haute |
-| Precision Laser Engraver | Puces ILC et RAM des Advanced Circuits.<Ref id="Q3609 C3650 C3651" /> | Avant les circuits HV |
+| Precision Laser Engraver | Puces ILC et RAM des Advanced Circuits.<Ref id="Q3609 C3650 C3651" /> Il faut une lentille par couleur, voir plus bas. | Avant les circuits HV |
 | Miner | Rayon de 16 blocs, contre 8 en LV.<Ref id="C3703" /> | Selon tes veines |
-| Macerator, Compressor, Wiremill, Lathe | Seulement de la vitesse. | Basse |
+| Lathe | Tailler les lentilles du Laser Engraver : recette MV.<Ref id="C17219" /> | Avant la gravure |
+| Macerator, Compressor, Wiremill | Seulement de la vitesse. | Basse |
 
 Une machine MV sur une recette LV va 2 fois plus vite, mais tire 4 fois plus de courant.<Ref id="Q3601" /> *Calcul : 4 ÷ 2 = 2 fois l'énergie par objet.* Garde tes machines LV pour ce qui n'est pas pressé.
 
@@ -80,6 +85,7 @@ Une machine MV sur une recette LV va 2 fois plus vite, mais tire 4 fois plus de 
 1. **Fais une boule de silicium** : 32 Silicon Solar Grade Dust et un petit cristal de Gallium Arsenide, 450 s à l'EBF, à 1 784 K. Le Cupronickel suffit.<Ref id="C3657 C3707 C3658 C3659 C2046" />
 2. **Coupe-la en 16 Wafer.**<Ref id="C3660" />
 3. **Grave un Wafer en ULPIC.** Tu obtiens 2 wafers gravés, soit 12 puces.<Ref id="C3639 C3638" />
+   La gravure demande une lentille verte, qui n'est pas consommée.<Ref id="C17220" />
 4. **Assemble deux MV Energy Hatches**, à 2 puces chacune.<Ref id="C3637" /> Une recette à 480 EU/t demande 3,75 A en MV. *Calcul : 480 ÷ 128.*
 5. **Prépare du Coolant** : 1 Lapis Dust traite 1 000 L d'eau distillée, mais seulement 125 L d'eau ordinaire.<Ref id="C3635 C3636" />
 6. **Fonds le Kanthal** à 1 800 K, à un degré de la limite du Cupronickel. Refroidis chaque lingot avec 250 L de Coolant.<Ref id="C3629 C2046 C3630" />
@@ -88,6 +94,8 @@ Une machine MV sur une recette LV va 2 fois plus vite, mais tire 4 fois plus de 
 *Calcul pour un EBF : 16 × 8 = 128 fils 2x et 16 × 12 = 192 feuilles de mica.*
 
 Le Kanthal Dust demande autant de chrome que d'aluminium et de fer.<Ref id="C3634" /> Mets ton premier chrome là, avant le Stainless Steel. <Conseil />
+Les 16 coils prennent 128 lingots, donc 43 Chrome Dust et 258 Ruby Dust : lance l'électrolyse du Ruby dès l'étape 2. *Calcul : 128 fils 2x = 128 lingots, 128 ÷ 3 = 43, puis 43 × 6 = 258.*
+Le Coolant ressort chaud du Chemical Bath, sans perte.<Ref id="C17221" /> Une couverture Vent, posée sur la machine contre une source d'eau, le refroidit.<Ref id="Q17222" />
 Les anciens coils resservent dans un Pyrolyse Oven.<Ref id="Q3607" />
 
 ## Les circuits
@@ -100,6 +108,29 @@ Les anciens coils resservent dans un Pyrolyse Oven.<Ref id="Q3607" />
 
 Le premier sert à démarrer. Passe ensuite au Good Integrated Circuit : c'est lui qu'exige l'Advanced Circuit.<Ref id="C3644" />
 
+### Le Silicon Solar Grade
+
+Le silicium brut de l'EBF n'est pas assez pur.<Ref id="Q17223" /> Deux Chemical Reactors suffisent, en boucle fermée :
+
+<Flux id="flux-mv-silicium" legende="L'acide et l'hydrogène reviennent en entier : seul le silicium brut se consomme." />
+
+1. 1 Silicon Dust et 3 000 L d'Hydrochloric Acid donnent 1 000 L de Trichlorosilane et 2 cellules d'Hydrogen, en 15 s.<Ref id="C17224 C17225 C17226" />
+2. Le Trichlorosilane et ces 2 cellules donnent 1 Silicon Solar Grade Dust et rendent les 3 000 L d'acide, en 15 s.<Ref id="C17227 C17228" />
+
+*Calcul : une boule demande 32 poudres, donc 32 × 15 s = 8 min par réacteur.*
+
+### Les lentilles
+
+Le Laser Engraver garde sa lentille. Taille-la au Lathe, avec 1 plaque de la gemme.<Ref id="C17219" />
+
+| Puce | Lentille | Gemme qui convient |
+|---|---|---|
+| ULPIC | Verte<Ref id="C17220" /> | Emerald<Ref id="C17229" /> |
+| ILC | Rouge<Ref id="C17230" /> | Ruby<Ref id="C17231" /> |
+| RAM | Cyan<Ref id="C17232" /> | Green Sapphire<Ref id="C17233" /> |
+
+### Une série d'Advanced Circuits
+
 Les transistors demandent des plaques de Silicon Solar Grade, qui se fond à 2 273 K.<Ref id="C3655 C3656" /> **Sans coils Kanthal, pas d'Advanced Circuit** par cette voie.
 
 Pour 16 Advanced Circuits, il te faut :
@@ -107,6 +138,7 @@ Pour 16 Advanced Circuits, il te faut :
 - 64 puces ILC : 32 en direct, et 32 dans les Integrated Logic Circuit.<Ref id="C3645 C3642 C3648" /> Soit 8 wafers ILC.<Ref id="C3652" />
 - 32 puces RAM, soit 1 wafer.<Ref id="C3646 C3653" />
 - 64 transistors, soit 11 lots de 6.<Ref id="C3647 C3654" />
+- 128 Diodes : 4 par Good Integrated Circuit et 2 par Integrated Logic Circuit.<Ref id="C17234 C17235" /> *Calcul : 16 × (4 + 2 × 2).* L'Annealed Copper en donne 6 par lot, au lieu de 4.<Ref id="C17236" />
 
 Une boule de 16 Wafer couvre donc la série, et il en reste 7. *Calcul : 16 − 8 − 1.* La suite est dans [Circuits et cleanroom](/lignes/circuits-et-cleanroom/).
 
@@ -119,10 +151,14 @@ Une boule de 16 Wafer couvre donc la série, et il en reste 7. *Calcul : 16 − 
 3. **Monte la structure** : 15 cadres en acier, 7 à 8 Solid Steel Machine Casings, et une seule Energy Hatch.<Ref id="C3685 C3686 C3687" />
 4. **Abrite-le de la pluie**, générateurs compris.<Ref id="Q3620" />
 
+<Schema id="mv-drilling-rig" legende="Forme tirée du code. Les cadres d'acier montent sur 6 blocs : prévois la place sous ton toit." />
+
 Le rig de base ne pompe qu'un chunk.<Ref id="C3691" /> Il tire 112 EU/t en MV.<Ref id="C3688" />
 Plus tard, une HV Energy Hatch triple son débit. *Calcul : 0,75 ÷ 0,5 par cycle, et des cycles 2 fois plus courts.*<Ref id="C3689 C3690" />
 
 ### Distiller
+
+<Flux id="flux-mv-petrole" legende="Une Distillery par fraction, et un circuit programmé dans chacune." />
 
 La Distillery ne sort qu'une fraction à la fois.<Ref id="Q3617" /> Le circuit programmé choisit laquelle.<Ref id="C3663" />
 
@@ -192,11 +228,11 @@ La chaîne automatisée : [Chrome et inox](/lignes/chrome-et-inox/).
 
 **Combien de générateurs ?** Un EBF à 480 EU/t occupe 4 Combustion Generators MV. Avec 90 % de rendement, 64 Stainless Steel Ingot coûtent environ 85 000 L de Diesel.<Ref id="C3705" /> *Calcul : 64 × 1 200 ticks × 480 ÷ (480 × 0,9), pertes de câble non comptées.*
 
-Le détail est dans [Choisir son énergie](/energie/choisir/) et [Gaz et turbines](/energie/gaz-et-turbines/).
+Pour le stocker sans pertes : [Stocker et transporter](/energie/stocker-et-transporter/). Le détail est dans [Choisir son énergie](/energie/choisir/) et [Gaz et turbines](/energie/gaz-et-turbines/).
 
 ## La logistique avant AE2
 
-AE2 n'arrive qu'en EV.<Ref id="Q17" /> D'ici là, reste simple : un coin par produit, et peu de transport.
+AE2 n'arrive qu'en EV.<Ref id="Q17" /> D'ici là, reste simple : un coin par produit, et peu de transport. Les mods de transport sont comparés dans [Logistique](/mods/logistique/).
 
 | Outil | Pour quoi | À savoir |
 |---|---|---|

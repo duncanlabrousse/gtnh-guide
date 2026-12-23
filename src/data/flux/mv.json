@@ -1,0 +1,301 @@
+{
+  "flux-mv-verrous": {
+    "titre": "Les verrous du MV",
+    "alt": "L'Electrolyzer tire du chrome du Ruby. Avec deux MV Energy Hatches, l'EBF fond le Kanthal, refroidi au Chemical Bath. Les 16 coils Kanthal permettent de fondre le Silicon Solar Grade, donc les transistors, puis les Advanced Circuits. Le Stainless Steel tourne à côté. Ensemble, ils ouvrent le HV.",
+    "noeuds": {
+      "ruby": {
+        "t": "Ruby Dust",
+        "s": "258",
+        "g": "entree"
+      },
+      "wafer": {
+        "t": "Wafer",
+        "s": "gravés en ULPIC",
+        "g": "entree"
+      },
+      "el": {
+        "t": "Electrolyzer"
+      },
+      "hatch": {
+        "t": "2 MV Energy Hatches",
+        "s": "recettes à 480 EU/t"
+      },
+      "cr": {
+        "t": "Chrome Dust",
+        "s": "43",
+        "g": "verrou"
+      },
+      "kan": {
+        "t": "Kanthal",
+        "s": "1 800 K, puis Coolant"
+      },
+      "inox": {
+        "t": "Stainless Steel",
+        "s": "1 700 K",
+        "g": "produit"
+      },
+      "coil": {
+        "t": "16 coils Kanthal",
+        "s": "2 701 K",
+        "g": "verrou"
+      },
+      "si": {
+        "t": "Silicon Solar Grade",
+        "s": "fondu à 2 273 K",
+        "g": "produit"
+      },
+      "tr": {
+        "t": "Transistors",
+        "g": "produit"
+      },
+      "adv": {
+        "t": "Advanced Circuit",
+        "g": "produit"
+      },
+      "hv": {
+        "t": "Passage en HV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ruby",
+        "el"
+      ],
+      [
+        "el",
+        "cr"
+      ],
+      [
+        "wafer",
+        "hatch"
+      ],
+      [
+        "cr",
+        "kan"
+      ],
+      [
+        "hatch",
+        "kan"
+      ],
+      [
+        "cr",
+        "inox",
+        "ensuite"
+      ],
+      [
+        "kan",
+        "coil"
+      ],
+      [
+        "coil",
+        "si"
+      ],
+      [
+        "si",
+        "tr"
+      ],
+      [
+        "tr",
+        "adv"
+      ],
+      [
+        "adv",
+        "hv"
+      ],
+      [
+        "inox",
+        "hv"
+      ]
+    ]
+  },
+  "flux-mv-silicium": {
+    "titre": "La boucle du silicium",
+    "alt": "Le silicium brut et l'Hydrochloric Acid donnent du Trichlorosilane et de l'Hydrogen dans un premier Chemical Reactor. Le second les recombine en Silicon Solar Grade et rend tout l'acide au premier.",
+    "noeuds": {
+      "si": {
+        "t": "Silicon Dust",
+        "s": "1",
+        "g": "entree"
+      },
+      "hcl": {
+        "t": "Hydrochloric Acid",
+        "s": "3 000 L, en boucle",
+        "g": "produit"
+      },
+      "r1": {
+        "t": "Chemical Reactor 1",
+        "s": "15 s, LV"
+      },
+      "tcs": {
+        "t": "Trichlorosilane",
+        "s": "1 000 L",
+        "g": "produit"
+      },
+      "h": {
+        "t": "Hydrogen",
+        "s": "2 cellules",
+        "g": "produit"
+      },
+      "r2": {
+        "t": "Chemical Reactor 2",
+        "s": "15 s, LV"
+      },
+      "sg": {
+        "t": "Silicon Solar Grade",
+        "s": "1",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "si",
+        "r1"
+      ],
+      [
+        "hcl",
+        "r1"
+      ],
+      [
+        "r1",
+        "tcs"
+      ],
+      [
+        "r1",
+        "h"
+      ],
+      [
+        "tcs",
+        "r2"
+      ],
+      [
+        "h",
+        "r2"
+      ],
+      [
+        "r2",
+        "sg"
+      ],
+      [
+        "r2",
+        "hcl",
+        "acide",
+        "retour"
+      ]
+    ]
+  },
+  "flux-mv-petrole": {
+    "titre": "Du pétrole au Diesel et au plastique",
+    "alt": "La Distillery sépare l'Oil en Light Fuel, Heavy Fuel et Gas sulfurés, un à la fois. L'Hydrogen les désulfure. Le Mixer mélange Light Fuel et Heavy Fuel en Diesel. Le Refinery Gas est craqué à la vapeur, redistillé en Ethylene, puis polymérisé en Polyethylene.",
+    "noeuds": {
+      "oil": {
+        "t": "Oil",
+        "g": "entree"
+      },
+      "dis": {
+        "t": "Distillery",
+        "s": "une fraction par circuit"
+      },
+      "light": {
+        "t": "Sulfuric Light Fuel",
+        "s": "circuit 2",
+        "g": "produit"
+      },
+      "heavy": {
+        "t": "Sulfuric Heavy Fuel",
+        "s": "circuit 1",
+        "g": "produit"
+      },
+      "gas": {
+        "t": "Sulfuric Gas",
+        "s": "circuit 4",
+        "g": "produit"
+      },
+      "h": {
+        "t": "Hydrogen",
+        "g": "entree"
+      },
+      "des": {
+        "t": "Désulfuration",
+        "s": "Chemical Reactor LV"
+      },
+      "mix": {
+        "t": "Mixer MV",
+        "s": "5 Light pour 1 Heavy"
+      },
+      "crk": {
+        "t": "Craquage à la vapeur",
+        "s": "circuit 3"
+      },
+      "diesel": {
+        "t": "Diesel",
+        "s": "480 EU/L",
+        "g": "sortie"
+      },
+      "eth": {
+        "t": "Ethylene",
+        "s": "Distillery, circuit 3",
+        "g": "produit"
+      },
+      "pe": {
+        "t": "Molten Polyethylene",
+        "s": "avec de l'Oxygen",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "oil",
+        "dis"
+      ],
+      [
+        "dis",
+        "light"
+      ],
+      [
+        "dis",
+        "heavy"
+      ],
+      [
+        "dis",
+        "gas"
+      ],
+      [
+        "light",
+        "des"
+      ],
+      [
+        "heavy",
+        "des"
+      ],
+      [
+        "gas",
+        "des"
+      ],
+      [
+        "h",
+        "des"
+      ],
+      [
+        "des",
+        "mix"
+      ],
+      [
+        "des",
+        "crk"
+      ],
+      [
+        "mix",
+        "diesel"
+      ],
+      [
+        "crk",
+        "eth"
+      ],
+      [
+        "eth",
+        "pe"
+      ]
+    ]
+  }
+}

@@ -8,6 +8,7 @@ import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
 import Ref from '../../../components/Ref.astro';
+import Flux from '../../../components/Flux.astro';
 import Sources from '../../../components/Sources.astro';
 
 ## En bref
@@ -26,8 +27,10 @@ import Sources from '../../../components/Sources.astro';
 4. **Steam Compressor**, puis une enclume et le **Steam Forge Hammer**.
 5. **Le BBF.** Commence à ramasser l'argile, le gypse et la calcite dès l'étape 2.
 6. **Les 8 premiers lingots d'acier**, puis le briquet et le Nether.<Ref id="Q3214" />
-7. **Le soufre du Nether et le Steam Extractor**, pour le Rubber.<Ref id="Q3213" />
+7. **Le soufre du Nether et le Steam Extractor**, pour le Rubber.<Ref id="Q3213" /> La même veine contient de la Sphalerite : garde-la, elle donnera le Gallium des Diodes en LV.<Ref id="Q17201" />
 8. **De meilleurs boilers**, puis les câbles, le premier circuit et la turbine.
+
+<Flux id="flux-steam-critique" legende="En rouge, ce qui bloque le plus de joueurs : l'acier, puis le soufre." />
 
 Le chemin critique tient en une ligne : **BBF → acier → briquet → soufre → Rubber → câbles → moteurs → turbine**.
 Tout ce qui n'est pas dessus peut attendre. <Conseil />
@@ -211,7 +214,7 @@ La colonne « Avis » donne un point de vue de joueur, sauf pour les usages sour
 
 Trois points avant de te lancer :
 
-- **Il faut de l'or.** Le contrôleur du Steam Grinder demande une Tumbaga Frame Box.<Ref id="C3298" /> 10 Tumbaga Dust prennent 7 Gold Dust et 3 Copper Dust.<Ref id="C3299 C3300" />
+- **Il faut de l'or et des diamants.** Le contrôleur du Steam Grinder demande une Tumbaga Frame Box et 4 diamants.<Ref id="C3298 C17202" /> 10 Tumbaga Dust prennent 7 Gold Dust et 3 Copper Dust.<Ref id="C3299 C3300" />
 - **Il faut leurs propres hatches et bus**, ceux marqués « Steam ».<Ref id="Q3238" /> La Steam Hatch contient un ULV Fluid Tank.<Ref id="C3301" />
 - **Il faut du débit.** Un Steam Grinder plein tire 400 L/s, un Steam Fuser plein 3 000 L/s, en bronze. *Calcul : 8 × 80 × 0,625 et 8 × 600 × 0,625.* Le Fuser demande donc 5 Lava Boilers pour tourner sans pause. Si la vapeur manque, le multibloc s'arrête net.<Ref id="C3332" />
 
@@ -257,7 +260,7 @@ Une turbine transforme 7 L de vapeur en 3 EU.<Ref id="C3303 C3304" /> À pleine 
 | Large Coal Boiler | 6 |
 | Reinforced Lava Boiler | 3 |
 
-D'autres générateurs valident aussi cette étape.<Ref id="Q3229" /> Avant d'investir plus loin dans la vapeur, lis [Choisir son énergie](/energie/choisir/).
+D'autres générateurs valident aussi cette étape.<Ref id="Q3229" /> Avant d'investir plus loin dans la vapeur, lis [Choisir son énergie](/energie/choisir/). Volts, ampères et pertes sont expliqués dans [Comprendre l'énergie](/energie/comprendre/).
 
 ## Stocks à faire avant le LV
 
@@ -301,6 +304,23 @@ Si tu restes à la vapeur, l'Advanced Boiler LV de GT++ donne 750 L/s et n'explo
 - **2.9.2** : le Steam Macerator peut broyer les os.<Ref id="W3201" />
 - **2.9.3** : le remplissage à la main du Lava Boiler et les hatches du Coke Oven ont été corrigés.<Ref id="W3202" />
 
+## Recommandé
+
+<Recommande>
+- **Fais tourner le BBF pendant que tu explores.** Chaque lingot prend au moins 4 min.
+- **Prépare tubes, résistances et cartes par lots** de 8 ou 16, plutôt qu'un circuit à la fois. <Conseil />
+- **Garde un diamant de côté.** Il ouvre la Twilight Forest en LV.<Ref id="Q17200" />
+- **Un seul voyage bien équipé dans le Nether.** Ses monstres sont renforcés.<Ref id="Q3215" /> Voir [Outils et armures](/mods/outils-et-armures/). <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Construire tous les multiblocs à vapeur.** Le Grinder et le Fuser suffisent pour passer en LV. <Conseil />
+- **Faire tourner un seul petit boiler.** Tu passes ton temps à attendre la vapeur.
+- **Fondre la Sphalerite ou la jeter.** Tu en manqueras en LV.<Ref id="Q17201" />
+</AEviter>
+
 ## Pièges et pannes
 
 | Symptôme | Cause | Solution |
@@ -312,14 +332,6 @@ Si tu restes à la vapeur, l'Advanced Boiler LV de GT++ donne 750 L/s et n'explo
 | Un multibloc à vapeur s'arrête en pleine recette | Sa réserve de vapeur est vide<Ref id="C3332" /> | Ajoute un tampon ou un boiler, puis relance-le |
 | Un multibloc à vapeur ne se forme pas | Hatch ordinaire, ou plus d'une Steam Hatch<Ref id="Q3238 C3329" /> | Une seule Steam Hatch, et les bus « Steam » |
 | Un tuyau d'objets ne se retire pas | Il faut une clé en acier<Ref id="Q3224" /> | Attends l'acier pour poser tes tuyaux |
-
-## Ce qui fait perdre du temps
-
-- **Retarder le BBF.** Chaque lingot prend au moins 4 min : le four doit tourner pendant que tu explores.
-- **Aller au Nether sans préparation.** Ses monstres sont renforcés.<Ref id="Q3215" /> Un seul voyage bien équipé vaut mieux que trois morts. <Conseil />
-- **Construire tous les multiblocs à vapeur.** Le Grinder et le Fuser suffisent pour passer en LV. <Conseil />
-- **Faire tourner un seul petit boiler.** Tu passes ton temps à attendre la vapeur.
-- **Fabriquer les circuits un par un.** Prépare les tubes, résistances et cartes par lots de 8 ou 16. <Conseil />
 
 ## Sources
 

@@ -1,0 +1,205 @@
+{
+  "flux-lv-ordre": {
+    "titre": "Les verrous du LV",
+    "alt": "La turbine alimente Wiremill, Bending Machine et Assembler. L'Assembler fait le Twilight Crystal, qui ouvre la Twilight Forest, donc le Nickel et la Cryolite. Le Nickel, le Lubricant et 4 A de courant donnent l'EBF, qui produit l'aluminium et les Diodes, donc le MV.",
+    "noeuds": {
+      "turbine": {
+        "t": "LV Steam Turbine",
+        "g": "entree"
+      },
+      "base": {
+        "t": "Wiremill, Bending Machine"
+      },
+      "asm": {
+        "t": "Assembler"
+      },
+      "tf": {
+        "t": "Twilight Forest",
+        "s": "diamant et 4 circuits LV",
+        "g": "verrou"
+      },
+      "nickel": {
+        "t": "Nickel",
+        "s": "88 au moins",
+        "g": "produit"
+      },
+      "cryo": {
+        "t": "Cryolite",
+        "s": "5 pour 4 lingots",
+        "g": "produit"
+      },
+      "lub": {
+        "t": "Lubricant",
+        "s": "Energy Hatches",
+        "g": "entree"
+      },
+      "amp": {
+        "t": "4 A LV",
+        "s": "générateurs collés au four",
+        "g": "entree"
+      },
+      "ebf": {
+        "t": "Electric Blast Furnace",
+        "s": "2 LV Energy Hatches",
+        "g": "verrou"
+      },
+      "alu": {
+        "t": "Aluminium",
+        "s": "MV Machine Hull",
+        "g": "produit"
+      },
+      "diode": {
+        "t": "Diodes",
+        "s": "Good Electronic Circuit",
+        "g": "produit"
+      },
+      "mv": {
+        "t": "Passage en MV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "turbine",
+        "base"
+      ],
+      [
+        "base",
+        "asm"
+      ],
+      [
+        "asm",
+        "tf"
+      ],
+      [
+        "tf",
+        "nickel"
+      ],
+      [
+        "tf",
+        "cryo"
+      ],
+      [
+        "nickel",
+        "ebf"
+      ],
+      [
+        "lub",
+        "ebf"
+      ],
+      [
+        "amp",
+        "ebf"
+      ],
+      [
+        "ebf",
+        "alu"
+      ],
+      [
+        "cryo",
+        "alu"
+      ],
+      [
+        "ebf",
+        "diode"
+      ],
+      [
+        "alu",
+        "mv"
+      ],
+      [
+        "diode",
+        "mv"
+      ]
+    ]
+  },
+  "flux-lv-diodes": {
+    "titre": "Du Gallium au circuit MV",
+    "alt": "La Sphalerite passe à l'Electrolyzer et donne parfois du Gallium. Avec de l'arsenic, l'EBF en fait un Gallium Arsenide Crystal, broyé pour les Diodes. Deux Diodes entrent dans chaque Good Electronic Circuit, qui sert à son tour à faire le Circuit Assembler.",
+    "noeuds": {
+      "sph": {
+        "t": "2 Sphalerite Dust",
+        "g": "entree"
+      },
+      "el": {
+        "t": "Electrolyzer",
+        "s": "9,17 % de chances"
+      },
+      "ga": {
+        "t": "Gallium Dust",
+        "s": "1",
+        "g": "verrou"
+      },
+      "as": {
+        "t": "Arsenic Dust",
+        "s": "1",
+        "g": "entree"
+      },
+      "ebf": {
+        "t": "Electric Blast Furnace",
+        "s": "60 s, 1 511 K"
+      },
+      "gaas": {
+        "t": "Gallium Arsenide",
+        "s": "un quart de poudre par lot",
+        "g": "produit"
+      },
+      "cu": {
+        "t": "Fils fins de Copper",
+        "s": "4",
+        "g": "entree"
+      },
+      "asm": {
+        "t": "Assembler",
+        "s": "2 ou 4 Diodes"
+      },
+      "gec": {
+        "t": "Good Electronic Circuit",
+        "s": "2 Diodes chacun",
+        "g": "produit"
+      },
+      "ca": {
+        "t": "Circuit Assembler LV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "sph",
+        "el"
+      ],
+      [
+        "el",
+        "ga"
+      ],
+      [
+        "ga",
+        "ebf"
+      ],
+      [
+        "as",
+        "ebf"
+      ],
+      [
+        "ebf",
+        "gaas"
+      ],
+      [
+        "gaas",
+        "asm"
+      ],
+      [
+        "cu",
+        "asm"
+      ],
+      [
+        "asm",
+        "gec"
+      ],
+      [
+        "gec",
+        "ca"
+      ]
+    ]
+  }
+}

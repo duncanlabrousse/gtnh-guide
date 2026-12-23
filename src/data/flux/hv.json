@@ -1,0 +1,198 @@
+{
+  "flux-hv-verrous": {
+    "titre": "Les verrous du HV",
+    "alt": "Les circuits HV permettent la Cleanroom, qui ouvre les Workstations. Elles servent au Vacuum Freezer, à la Distillation Tower et au NASA Workbench. La fusée mène à la Lune et à son minerai, que l'EBF en Kanthal et le Vacuum Freezer changent en Titanium, donc en EV.",
+    "noeuds": {
+      "inox": {
+        "t": "Inox et circuits HV",
+        "g": "entree"
+      },
+      "clean": {
+        "t": "Cleanroom",
+        "s": "circuits HV seulement",
+        "g": "verrou"
+      },
+      "ws": {
+        "t": "Workstations",
+        "s": "10, plus 2 Mainframes",
+        "g": "verrou"
+      },
+      "vf": {
+        "t": "Vacuum Freezer",
+        "s": "3 Workstations"
+      },
+      "dt": {
+        "t": "Distillation Tower",
+        "s": "4 Workstations"
+      },
+      "nasa": {
+        "t": "NASA Workbench",
+        "s": "3 Workstations, 2 Mainframes"
+      },
+      "cbd": {
+        "t": "Cetane-Boosted Diesel",
+        "s": "courant et fusée",
+        "g": "produit"
+      },
+      "plates": {
+        "t": "Heavy Duty Plates",
+        "s": "37",
+        "g": "entree"
+      },
+      "fusee": {
+        "t": "Fusée de tier 1"
+      },
+      "lune": {
+        "t": "Lune",
+        "s": "Bauxite, Ilmenite, Neodymium",
+        "g": "verrou"
+      },
+      "ti": {
+        "t": "Titanium",
+        "s": "EBF en Kanthal, 2 140 K"
+      },
+      "ev": {
+        "t": "Passage en EV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "inox",
+        "clean"
+      ],
+      [
+        "clean",
+        "ws"
+      ],
+      [
+        "ws",
+        "vf"
+      ],
+      [
+        "ws",
+        "dt"
+      ],
+      [
+        "ws",
+        "nasa"
+      ],
+      [
+        "dt",
+        "cbd",
+        "aide"
+      ],
+      [
+        "nasa",
+        "fusee"
+      ],
+      [
+        "plates",
+        "fusee"
+      ],
+      [
+        "cbd",
+        "fusee"
+      ],
+      [
+        "fusee",
+        "lune"
+      ],
+      [
+        "lune",
+        "ti"
+      ],
+      [
+        "vf",
+        "ti"
+      ],
+      [
+        "ti",
+        "ev"
+      ]
+    ]
+  },
+  "flux-hv-circuits": {
+    "titre": "De la puce au circuit EV",
+    "alt": "Une puce CPU donne un Integrated Processor. Deux Integrated Processors et 4 puces RAM donnent un Processor Assembly. Deux Processor Assemblies et 8 puces RAM donnent une Workstation. Deux Workstations et 16 puces RAM donnent un Mainframe.",
+    "noeuds": {
+      "cpu": {
+        "t": "Puces CPU",
+        "s": "4 au total",
+        "g": "entree"
+      },
+      "ip": {
+        "t": "Integrated Processor",
+        "s": "MV, il en faut 4"
+      },
+      "ram1": {
+        "t": "Puces RAM",
+        "s": "4 par assemblage",
+        "g": "entree"
+      },
+      "pa": {
+        "t": "Processor Assembly",
+        "s": "HV, il en faut 2"
+      },
+      "ram2": {
+        "t": "Puces RAM",
+        "s": "8",
+        "g": "entree"
+      },
+      "blue": {
+        "t": "Bolts de Blue Alloy",
+        "s": "16",
+        "g": "entree"
+      },
+      "ws": {
+        "t": "Workstation",
+        "s": "EV",
+        "g": "produit"
+      },
+      "ram3": {
+        "t": "Puces RAM",
+        "s": "16",
+        "g": "entree"
+      },
+      "mf": {
+        "t": "Mainframe",
+        "s": "IV, 2 Workstations",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "cpu",
+        "ip"
+      ],
+      [
+        "ip",
+        "pa"
+      ],
+      [
+        "ram1",
+        "pa"
+      ],
+      [
+        "pa",
+        "ws"
+      ],
+      [
+        "ram2",
+        "ws"
+      ],
+      [
+        "blue",
+        "ws"
+      ],
+      [
+        "ws",
+        "mf"
+      ],
+      [
+        "ram3",
+        "mf"
+      ]
+    ]
+  }
+}

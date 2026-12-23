@@ -1,0 +1,107 @@
+{
+  "flux-steam-critique": {
+    "titre": "Le chemin critique de la vapeur",
+    "alt": "Argile, gypse et calcite donnent le Bricked Blast Furnace, qui produit l'acier. L'acier ouvre le Nether et son soufre, donc le Rubber, les câbles, les moteurs et enfin la Basic Steam Turbine. La vapeur des boilers alimente les machines et la turbine.",
+    "noeuds": {
+      "mat": {
+        "t": "Matières du BBF",
+        "s": "argile, gypse, calcite",
+        "g": "entree"
+      },
+      "bbf": {
+        "t": "Bricked Blast Furnace",
+        "s": "au moins 4 min par lingot"
+      },
+      "acier": {
+        "t": "Acier",
+        "s": "8 premiers lingots",
+        "g": "verrou"
+      },
+      "soufre": {
+        "t": "Soufre du Nether",
+        "s": "briquet en acier",
+        "g": "verrou"
+      },
+      "resine": {
+        "t": "Sticky Resin",
+        "s": "1 pour 3 Raw Rubber Dust",
+        "g": "entree"
+      },
+      "rubber": {
+        "t": "Rubber",
+        "s": "3 Raw Rubber, 1 Sulfur",
+        "g": "produit"
+      },
+      "cables": {
+        "t": "Câbles d'étain",
+        "g": "produit"
+      },
+      "hull": {
+        "t": "LV Machine Hull",
+        "s": "9 plaques d'acier"
+      },
+      "moteur": {
+        "t": "2 LV Electric Motors"
+      },
+      "circuit": {
+        "t": "Electronic Circuit",
+        "s": "2 Vacuum Tubes"
+      },
+      "turbine": {
+        "t": "Basic Steam Turbine",
+        "s": "1 550 L/s de vapeur",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "mat",
+        "bbf"
+      ],
+      [
+        "bbf",
+        "acier"
+      ],
+      [
+        "acier",
+        "soufre"
+      ],
+      [
+        "soufre",
+        "rubber"
+      ],
+      [
+        "resine",
+        "rubber"
+      ],
+      [
+        "rubber",
+        "cables"
+      ],
+      [
+        "cables",
+        "moteur"
+      ],
+      [
+        "cables",
+        "hull"
+      ],
+      [
+        "cables",
+        "turbine"
+      ],
+      [
+        "moteur",
+        "turbine"
+      ],
+      [
+        "hull",
+        "turbine"
+      ],
+      [
+        "circuit",
+        "turbine"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "hv-vacuum-freezer": {
+    "alt": "Le Vacuum Freezer, un cube creux de 3 blocs de côté. Le contrôleur est au milieu de la face avant, l'Energy Hatch à l'arrière, l'Input Bus à l'ouest, l'Output Bus à l'est et la Maintenance Hatch à côté du contrôleur, en bas.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "n": "hatch-energie:n",
+      "i": "bus-entree:o",
+      "O": "bus-sortie:e",
+      "m": "maintenance:s"
+    },
+    "noms": {
+      "#": "Frost Proof Machine Casing",
+      "K": "Vacuum Freezer (contrôleur)"
+    },
+    "vues": [
+      {
+        "titre": "Deux premiers étages : le centre reste vide",
+        "etages": [
+          [
+            "###",
+            "###",
+            "#m#"
+          ],
+          [
+            "#n#",
+            "i.O",
+            "#K#"
+          ]
+        ]
+      },
+      {
+        "titre": "Le cube fermé",
+        "etages": [
+          [
+            "###",
+            "###",
+            "#m#"
+          ],
+          [
+            "#n#",
+            "i.O",
+            "#K#"
+          ],
+          [
+            "###",
+            "###",
+            "###"
+          ]
+        ]
+      }
+    ]
+  },
+  "hv-distillation-tower": {
+    "alt": "Une Distillation Tower de 3 blocs sur 3 et 5 de haut. Le contrôleur est au milieu de la face avant, tout en bas, avec l'Input Hatch, l'Energy Hatch et la Maintenance Hatch au même étage. Chaque étage au-dessus porte une Output Hatch. L'intérieur est creux, le toit est plein.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "n": "hatch-energie:n",
+      "i": "hatch-entree-fluide:o",
+      "m": "maintenance:s",
+      "x": "hatch-sortie-fluide:e"
+    },
+    "noms": {
+      "#": "Clean Stainless Steel Machine Casing",
+      "K": "Distillation Tower (contrôleur)"
+    },
+    "vues": [
+      {
+        "titre": "La tour courte : 5 blocs de haut",
+        "etages": [
+          [
+            "#n#",
+            "i##",
+            "#Km"
+          ],
+          [
+            "###",
+            "#.x",
+            "###"
+          ],
+          [
+            "###",
+            "#.x",
+            "###"
+          ],
+          [
+            "###",
+            "#.x",
+            "###"
+          ],
+          [
+            "###",
+            "##x",
+            "###"
+          ]
+        ]
+      }
+    ]
+  }
+}
