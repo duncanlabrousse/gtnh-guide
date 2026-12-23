@@ -64,7 +64,9 @@ export function placer(flux) {
     }
   }
   const largeurs = rangs.map((rg) => rg.reduce((s, b) => s + b.l, 0) + ECART * (rg.length - 1));
-  const marge = liens.some((l) => l.retour) ? 34 : 6;
+  // Un lien « retour » passe sur le côté : la marge doit contenir son texte.
+  const retours = liens.filter((l) => l.retour);
+  const marge = retours.length ? Math.max(34, ...retours.map((l) => String(l.texte ?? '').length * 7 + 12)) : 6;
   const largeur = Math.max(...largeurs) + 2 * marge;
   let y = 6;
   rangs.forEach((rg, r) => {
