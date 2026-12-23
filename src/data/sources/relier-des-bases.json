@@ -1,0 +1,275 @@
+{
+  "C1100": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/QuantumCalculator.java",
+    "extrait": "return ones == 1 && threes == 2;",
+    "fait": "Anneau quantique : 3 × 3 × 1, dans n’importe quel plan",
+    "ligne": 46
+  },
+  "C1101": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/QuantumCalculator.java",
+    "extrait": "if (!this.isBlockAtLocation(w, x, y, z, blocks.quantumLink())) {",
+    "fait": "Le bloc central doit être la Quantum Link Chamber",
+    "ligne": 73
+  },
+  "C1102": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/QuantumCluster.java",
+    "extrait": "this.setRing(new TileQuantumBridge[8]);",
+    "fait": "8 Quantum Rings autour du centre",
+    "ligne": 54
+  },
+  "C1103": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/qnb/TileQuantumBridge.java",
+    "extrait": "this.getProxy().setFlags(GridFlags.DENSE_CAPACITY);",
+    "fait": "Quantum Bridge : 32 canaux, et aucun canal demandé pour lui-même",
+    "ligne": 63
+  },
+  "C1104": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/qnb/TileQuantumBridge.java",
+    "extrait": "if (this.isCorner() || this.isCenter()) {",
+    "fait": "Les coins et le centre ne se relient qu’aux blocs de l’anneau",
+    "ligne": 220
+  },
+  "C1105": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/qnb/TileQuantumBridge.java",
+    "extrait": "public void onChunkUnload() {",
+    "fait": "Le pont se coupe quand son chunk se décharge",
+    "ligne": 139
+  },
+  "C1106": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/QuantumCluster.java",
+    "extrait": "return this.center.isPowered() && this.hasQES();",
+    "fait": "Un côté n’est actif qu’alimenté et muni de sa singularité",
+    "ligne": 170
+  },
+  "C1107": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/QuantumCluster.java",
+    "extrait": "AEApi.instance().createGridConnection(sideA.getNode(), sideB.getNode())",
+    "fait": "Le pont relie directement les deux côtés : un seul réseau",
+    "ligne": 127
+  },
+  "C1108": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/QuantumCluster.java",
+    "extrait": "public void onUnload(final WorldEvent.Unload e) {",
+    "fait": "Le pont se coupe quand sa dimension se décharge",
+    "ligne": 58
+  },
+  "C1109": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "I:Singularity=512000",
+    "fait": "Singularity : 512 000 objets dans le Matter Condenser",
+    "ligne": 106
+  },
+  "C1110": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/entity/EntitySingularity.java",
+    "extrait": "for (final ItemStack singularityStack : materials.qESingularity().maybeStack(2)",
+    "fait": "L’explosion donne 2 Quantum Entangled Singularities",
+    "ligne": 108
+  },
+  "C1111": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "ae2fc.tooltip.quantum_bridge_card.desc=Allows wireless terminals to connect to a quantum bridge",
+    "fait": "Quantum Bridge Card : une amélioration de terminal sans fil, pas une pièce de l’anneau",
+    "ligne": 121
+  },
+  "C1112": {
+    "depot": "pack",
+    "fichier": "config/personalspace.cfg",
+    "extrait": "I:firstDimensionId=180",
+    "fait": "Les dimensions personnelles sont des dimensions à part, numérotées à partir de 180",
+    "ligne": 195
+  },
+  "C1113": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileWirelessBase.java",
+    "extrait": "final IGridConnection connection = AEApi.instance().createGridConnection(selfNode, targetNode);",
+    "fait": "Sans-fil : liaison directe entre les deux blocs, quoi qu’il y ait entre eux",
+    "ligne": 156
+  },
+  "C1114": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/qnb/TileQuantumBridge.java",
+    "extrait": "this.internalInventory.setMaxStackSize(1);",
+    "fait": "La Link Chamber contient une seule singularité",
+    "ligne": 65
+  },
+  "C1115": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileWirelessBase.java",
+    "extrait": "}).sum();",
+    "fait": "Sans-fil : la consommation s’additionne pour chaque liaison du bloc",
+    "ligne": 232
+  },
+  "Q1100": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/QuantumBridgingY-AAAAAAAAAAAAAAAAAAAJ6A==.json",
+    "extrait": "even in other dimensions",
+    "fait": "Quantum Bridge : fonctionne entre dimensions",
+    "ligne": 20
+  },
+  "Q1101": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/QuantumBridgingY-AAAAAAAAAAAAAAAAAAAJ6A==.json",
+    "extrait": "connect to one of the 4 Quantum Rings around it",
+    "fait": "Le câble se branche sur l’un des 4 Quantum Rings voisins de la Link Chamber",
+    "ligne": 20
+  },
+  "Q1102": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/QuantumBridgingY-AAAAAAAAAAAAAAAAAAAJ6A==.json",
+    "extrait": "you need to jumpstart it first, so bring an energy cell",
+    "fait": "Le côté distant doit être démarré avec une Energy Cell",
+    "ligne": 20
+  },
+  "Q1103": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/QuantumBridgingY-AAAAAAAAAAAAAAAAAAAJ6A==.json",
+    "extrait": "you may wish to use the P2P Tunnel to bring more across",
+    "fait": "Faire passer plus de 32 canaux : des P2P à travers le pont",
+    "ligne": 20
+  },
+  "Q1104": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/QuantumBridgingY-AAAAAAAAAAAAAAAAAAAJ6A==.json",
+    "extrait": "you may wish to rename the QESs",
+    "fait": "Renommer les singularités quand on a plusieurs ponts",
+    "ligne": 20
+  },
+  "Q1105": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/QuantumEntangled-0qhnm9tYQfmKHzWPUlb8iw==.json",
+    "extrait": "then use an explosion (Tiny TNT works well)",
+    "fait": "Singularity + Ender Dust au sol, puis une explosion",
+    "ligne": 20
+  },
+  "Q1106": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/QuantumEntangled-0qhnm9tYQfmKHzWPUlb8iw==.json",
+    "extrait": "QESs are each a unique pair and will only work with one another",
+    "fait": "Chaque paire de singularités est unique",
+    "ligne": 20
+  },
+  "Q1107": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/SingularSingular-AAAAAAAAAAAAAAAAAAAJ5w==.json",
+    "extrait": "while using a 64k component or higher",
+    "fait": "Singularity : Matter Condenser avec un composant 64k au moins",
+    "ligne": 20
+  },
+  "Q1108": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MEinYourCleanroo-AAAAAAAAAAAAAAAAAAAFMQ==.json",
+    "extrait": "Power needs to be provided on only one side",
+    "fait": "Wireless Connector : l’énergie d’un seul côté suffit",
+    "ligne": 30
+  },
+  "Q1109": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MEinYourCleanroo-AAAAAAAAAAAAAAAAAAAFMQ==.json",
+    "extrait": "connect more than 2 blocks together",
+    "fait": "Wireless Connector : une liaison point à point",
+    "ligne": 30
+  },
+  "Q1110": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MEinYourCleanroo-AAAAAAAAAAAAAAAAAAAFMQ==.json",
+    "extrait": "The Wireless Kit can be used to link the connectors together",
+    "fait": "Le Wireless Kit lie les Wireless Connectors",
+    "ligne": 30
+  },
+  "Q1111": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MEinYourCleanroo-AAAAAAAAAAAAAAAAAAAFMQ==.json",
+    "extrait": "Can connect directly to dense cables",
+    "fait": "Wireless Connector : se branche sur un câble dense",
+    "ligne": 30
+  },
+  "Q1112": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/PersonalDimensio-AAAAAAAAAAAAAAAAAAAA2Q==.json",
+    "extrait": "Probably in a personal dimension?",
+    "fait": "La dimension personnelle est proposée au chapitre HV du livre de quêtes",
+    "ligne": 20
+  },
+  "Q1113": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Chunkloading-AAAAAAAAAAAAAAAAAAAF-Q==.json",
+    "extrait": "are always loaded, even after a server reset",
+    "fait": "World Anchor : chunks toujours chargés",
+    "ligne": 20
+  },
+  "Q1114": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Chunkloading-AAAAAAAAAAAAAAAAAAAF-Q==.json",
+    "extrait": "On the official servers, world anchors are currently disabled",
+    "fait": "World Anchors désactivées sur les serveurs officiels",
+    "ligne": 20
+  },
+  "Q1115": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Chunkloading-AAAAAAAAAAAAAAAAAAAF-Q==.json",
+    "extrait": "stay loaded while the player is logged in",
+    "fait": "Personal Anchor : chargée tant que son propriétaire est connecté",
+    "ligne": 20
+  },
+  "Q1116": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/LoadingtheChunks-AAAAAAAAAAAAAAAAAAALOg==.json",
+    "extrait": "If a chunk is not loaded, nothing happens in it",
+    "fait": "Un chunk non chargé ne fait rien tourner",
+    "ligne": 20
+  },
+  "G1100": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/quantum_bridge.md",
+    "extrait": "only the center block on each side can connect to",
+    "fait": "Seul le bloc central de chaque côté de l’anneau accepte un câble",
+    "ligne": 30
+  },
+  "G1101": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/quantum_bridge.md",
+    "extrait": "each pair of Quantum Rings consumes about 1000 EU/t",
+    "fait": "Valeur contredite par le code : environ 990 EU/t par anneau, donc le double pour la paire",
+    "ligne": 14
+  },
+  "G1102": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/quantum_bridge.md",
+    "extrait": "you must chunk-load the chunks where both Quantum Rings are located",
+    "fait": "Les deux anneaux doivent rester dans des chunks chargés",
+    "ligne": 28
+  },
+  "G1103": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/quantum_bridge.md",
+    "extrait": "be sure to provide a dedicated, independent power supply for the remote Quantum Ring",
+    "fait": "Une alimentation propre pour l’anneau distant",
+    "ligne": 28
+  },
+  "G1104": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/quantum_bridge.md",
+    "extrait": "Creative mode have no effect because they lack valid paired NBT data",
+    "fait": "Une singularité sans paire ne relie rien",
+    "ligne": 19
+  },
+  "C1116": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/entity/EntitySingularity.java",
+    "extrait": "for (final ItemStack is : OreDictionary.getOres(\"dustEnderPearl\")) {",
+    "fait": "La poudre acceptée : dustEnder ou dustEnderPearl",
+    "ligne": 93
+  }
+}

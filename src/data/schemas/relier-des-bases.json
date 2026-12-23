@@ -1,0 +1,103 @@
+{
+  "anneau-quantique": {
+    "alt": "Deux anneaux quantiques : huit ME Quantum Rings autour d’une ME Quantum Link Chamber. Le premier est posé à plat, le second debout. Dans les deux cas, le câble dense arrive au milieu d’un côté, jamais sur un coin.",
+    "symboles": {
+      "Q": "quantum-ring",
+      "L": "quantum-link"
+    },
+    "vues": [
+      {
+        "titre": "À plat, côté base",
+        "etages": [
+          [
+            "QQQ...",
+            "QLQDDC",
+            "QQQ..."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 1.5,
+            "z": 1.5,
+            "texte": "Link Chamber"
+          },
+          {
+            "x": 3.5,
+            "y": 1.5,
+            "z": 1.5,
+            "texte": "Milieu d’un côté"
+          }
+        ]
+      },
+      {
+        "titre": "Debout, côté avant-poste",
+        "etages": [
+          [
+            "QQQ.."
+          ],
+          [
+            "QLQDB"
+          ],
+          [
+            "QQQ.."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 4.5,
+            "y": 2.5,
+            "z": 0.5,
+            "texte": "Energy Cell"
+          }
+        ]
+      }
+    ]
+  },
+  "paire-wireless": {
+    "alt": "Un contrôleur, un câble dense et un Wireless Connector d’un côté d’un mur. De l’autre côté, un second Wireless Connector et un câble dense qui repart avec les mêmes 32 canaux.",
+    "symboles": {
+      "W": "wireless-connector"
+    },
+    "vues": [
+      {
+        "titre": "32 canaux à travers un mur",
+        "etages": [
+          [
+            ".....#.....",
+            "CDDW.#.WDDD",
+            ".....#....."
+          ],
+          [
+            ".....#.....",
+            ".....#.....",
+            ".....#....."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3.5,
+            "y": 1.6,
+            "z": 1.5,
+            "texte": "Wireless Connector"
+          },
+          {
+            "x": 9.5,
+            "y": 1.6,
+            "z": 1.5,
+            "texte": "32 canaux"
+          },
+          {
+            "x": 5.5,
+            "y": 2.5,
+            "z": 1.5,
+            "texte": "Mur"
+          }
+        ]
+      }
+    ],
+    "noms": {
+      "#": "Mur"
+    }
+  }
+}

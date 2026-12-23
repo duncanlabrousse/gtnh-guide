@@ -1,0 +1,136 @@
+---
+title: Relier des bases
+description: Câble, P2P, Wireless Connector ou Quantum Bridge, lequel choisir pour relier deux bases ou une dimension personnelle en GTNH 2.9.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : amener ton réseau AE2 dans une autre salle, une autre base ou une autre dimension.
+- **Tier conseillé** : le sans-fil dès qu'un mur te gêne, le Quantum Bridge quand tu changes de dimension. Tiers des recettes : à vérifier dans NEI.
+- **Prérequis** : un réseau avec contrôleur, et de l'énergie en réserve. Voir [Contrôleur et câblage](/ae2/controleur-et-cablage/).
+- **À retenir** : même dimension → Wireless Connector. Autre dimension → Quantum Bridge. Dans les deux cas, 32 canaux par liaison.
+
+## Choisir
+
+| Moyen | Canaux | Autre dimension | Coût permanent |
+|---|---|---|---|
+| Câble dense | 32<Ref id="C01" /> | Non | environ 5 AE/t par bloc, câble plein<Ref id="C10 C12 C55" /> |
+| P2P Tunnel | 32 par liaison<Ref id="Q02" /> | Seulement si son porteur y va | 1 canal du porteur par extrémité<Ref id="C15" /> |
+| Wireless Connector | 32 par paire, aucun pour lui<Ref id="C18 Q03" /> | Non<Ref id="C20" /> | 10 + d × ln(d² + 3) AE/t par bloc<Ref id="C21 Q03" /> |
+| Wireless Hub | 32 au total, pour 32 liaisons<Ref id="Q04 C19" /> | Non<Ref id="C20" /> | la même formule, pour chaque liaison<Ref id="C1115" /> |
+| Quantum Bridge | 32, aucun pour lui<Ref id="C1103" /> | Oui<Ref id="Q1100" /> | environ 1 980 AE/t par anneau<Ref id="C50 C12" /> |
+
+*d est la distance en blocs. Le P2P et le détail du sans-fil sont dans [Contrôleur et câblage](/ae2/controleur-et-cablage/).*
+
+## Ce que ça coûte
+
+Un anneau compte 9 blocs à 22 AE/t, multipliés par 10 dans le pack.<Ref id="C50 C1102 C12" /> Il en faut deux.
+
+| Distance | Câble dense plein | Paire de Wireless Connectors | Quantum Bridge, les deux anneaux |
+|---|---|---|---|
+| 20 blocs | 50 EU/t | environ 130 EU/t | environ 1 980 EU/t |
+| 50 blocs | 125 EU/t | environ 401 EU/t | environ 1 980 EU/t |
+| 100 blocs | 250 EU/t | environ 931 EU/t | environ 1 980 EU/t |
+| 190 blocs | 475 EU/t | environ 2 004 EU/t | environ 1 980 EU/t |
+
+*Calcul avec 1 EU = 2 AE.*<Ref id="C13" />
+
+Vers 190 blocs, la paire sans fil coûte autant que le pont. Au-delà, le Quantum Bridge est moins cher, même sans changer de dimension.
+Le câble reste le moins gourmand, mais le livre de quêtes juge les longues chaînes de câble dense plus lourdes pour les TPS.<Ref id="Q03" />
+
+## Montage : une paire de Wireless Connectors
+
+<Schema id="paire-wireless" quantites={false} legende="Chaque Wireless Connector se branche sur un câble dense. Rien ne traverse le mur." />
+
+1. **Pose un Wireless Connector de chaque côté**, directement contre un câble dense.<Ref id="Q1111" />
+2. **Lie-les avec le Wireless Kit** : en mode Simple, clic droit sur le premier, puis sur le second.<Ref id="Q1110" />
+3. **Alimente un seul côté.** C'est le même réseau : l'énergie suit.<Ref id="Q1108" />
+
+La liaison est directe entre les deux blocs, quoi qu'il y ait entre eux.<Ref id="C1113" /> Un Wireless Connector n'a qu'un partenaire.<Ref id="Q1109" />
+Pour plusieurs liaisons au même endroit, prends un Wireless Hub, par exemple contre une face de contrôleur : ses liaisons se partagent 32 canaux.<Ref id="Q04" />
+
+## Montage : le Quantum Bridge
+
+<Schema id="anneau-quantique" quantites={false} legende="Huit ME Quantum Rings autour d'une ME Quantum Link Chamber. L'anneau se monte à plat ou debout. Le câble arrive toujours au milieu d'un côté." />
+
+1. **Fabrique une Singularity.** Mets le Matter Condenser en mode Singularity, avec un composant 64k ou plus. Il lui faut 512 000 objets.<Ref id="Q1107 C1109" />
+2. **Intrique-la.** Jette au sol la Singularity et une poudre d'ender (« Enderpearl Dust » dans le livre de quêtes), puis fais exploser une Tiny TNT à côté.<Ref id="Q1105 C1116" /> Tu obtiens deux Quantum Entangled Singularities.<Ref id="C1110" />
+3. **Monte un anneau dans chaque base** : 8 ME Quantum Rings autour d'une ME Quantum Link Chamber, en carré de 3 × 3 sur une seule épaisseur.<Ref id="C1100 C1101 C1102" />
+4. **Place une singularité dans chaque Link Chamber.** Elle n'en contient qu'une.<Ref id="C1114" />
+5. **Branche le câble au milieu d'un côté.** Les coins et le centre ne se relient qu'à l'anneau.<Ref id="C1104 G1100 Q1101" /> Prends du câble dense pour garder les 32 canaux.<Ref id="C1103 C01" />
+6. **Démarre le côté distant avec une Energy Cell chargée.** Chaque côté doit avoir du courant et sa singularité pour que le pont s'ouvre.<Ref id="Q1102 C1106" /> Ensuite, l'énergie passe par le pont.<Ref id="Q1102" />
+
+Deux singularités ne fonctionnent qu'avec leur jumelle.<Ref id="Q1106" /> Avec plusieurs ponts, renomme-les.<Ref id="Q1104" />
+
+:::note[Pas de carte à ajouter]
+L'anneau n'a besoin d'aucune carte. La Quantum Bridge Card d'AE2FluidCraft est une amélioration de terminal sans fil : elle lui donne une portée illimitée.<Ref id="C1111" />
+:::
+
+## Dimension personnelle et chunks
+
+Le livre de quêtes propose la dimension personnelle au chapitre HV.<Ref id="Q1112" />
+C'est une dimension à part.<Ref id="C1112" /> Un Wireless Connector n'y arrive donc pas depuis l'Overworld : il te faut un Quantum Bridge.<Ref id="C20 Q1100" />
+
+Le pont se coupe dès que le chunk d'un anneau se décharge, ou sa dimension entière.<Ref id="C1105 C1108" /> Le sans-fil réagit de la même façon.<Ref id="C23" />
+Garde donc les deux bouts chargés :<Ref id="G1102" />
+
+- une **Personal Anchor** charge ses chunks tant que tu es connecté ;<Ref id="Q1115" />
+- une **World Anchor** les charge en permanence, mais elle est désactivée sur les serveurs officiels.<Ref id="Q1113 Q1114" />
+
+Les règles de chunkloading varient d'un serveur à l'autre : à vérifier sur le tien. Durée et carburant des ancres : à vérifier dans NEI.
+
+## Un contrôleur ou deux
+
+Le pont relie directement ses deux côtés : c'est **un seul réseau**.<Ref id="C1107" /> Il n'y faut donc qu'un contrôleur.<Ref id="Q20" />
+Un second contrôleur à l'arrivée provoque un conflit, et plus aucun canal n'est attribué.<Ref id="C06" />
+
+Avec un seul contrôleur, tu disposes de 32 canaux à l'arrivée. Pour en avoir plus :
+
+- **Plusieurs ponts**, chacun sur une face du contrôleur.<Ref id="C02" />
+- **Des P2P à travers le pont.**<Ref id="Q1103" /> Le pont sert alors de câble porteur dense : 16 liaisons au plus, soit 512 canaux.<Ref id="Q02" /> Un porteur sans contrôleur s'arrête à 4 liaisons.<Ref id="C07" />
+
+**Deux contrôleurs restent possibles si la base distante est un réseau à part.** Le pont appartient au réseau principal. À l'arrivée, son câble porte un Storage Bus face à une ME Interface de la base distante : voir [Sous-réseaux](/ae2/sous-reseaux/).
+Chaque base continue alors de tourner quand le pont tombe. <Conseil />
+
+## Recommandé
+
+<Recommande>
+- **Le Wireless Connector pour les courtes distances** dans une même dimension : une salle voisine, une cleanroom.<Ref id="Q03" />
+- **Une Energy Cell à demeure près de l'anneau distant.** Le guide en jeu conseille une alimentation propre de ce côté.<Ref id="G1103" />
+- **Les deux anneaux dans des chunks que tu charges toi-même.**<Ref id="G1102" />
+- **Des singularités renommées**, dès le deuxième pont.<Ref id="Q1104" />
+- **Une base distante autonome**, avec son contrôleur, reliée comme un sous-réseau. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Deux contrôleurs sur un réseau prolongé par un pont.** Conflit : plus aucun canal.<Ref id="C06 Q20" />
+- **Une paire sans fil sur plusieurs centaines de blocs.** Passé 190 blocs environ, elle coûte plus que deux anneaux.<Ref id="C21 C50" />
+- **Relier deux Wireless Hubs entre eux.** La liaison est refusée.<Ref id="C24" />
+- **Compter sur une singularité sortie du mode créatif.** Sans jumelle, elle ne relie rien.<Ref id="G1104" />
+- **Un anneau distant alimenté seulement par le pont.** S'il perd le courant, il ne repart pas seul.<Ref id="Q1102 C1106" />
+</AEviter>
+
+## Pièges fréquents
+
+- **L'anneau est monté mais reste éteint.** Il manque du courant du côté distant, ou les deux singularités ne sont pas de la même paire.<Ref id="C1106 Q1106" />
+- **Le câble ne se connecte pas à l'anneau.** Tu vises un coin. Vise le milieu d'un côté.<Ref id="C1104" />
+- **Tout s'éteint à l'ouverture du pont.** Tu viens de réunir deux contrôleurs.<Ref id="C06" />
+- **La base distante s'arrête quand tu la quittes.** Ses chunks se déchargent : rien n'y tourne et le pont se coupe.<Ref id="Q1116 C1105" />
+- **Les Wireless Connectors refusent de se lier.** Ils ne sont pas dans la même dimension.<Ref id="C20" />
+
+:::caution[Un chiffre à ne pas reprendre du guide en jeu]
+Sa version de décembre 2026 annonce environ 1 000 EU/t pour une paire d'anneaux.<Ref id="G1101" /> Le code donne ce coût pour **chaque** anneau, comme le livre de quêtes.<Ref id="C50 C12 Q20" />
+:::
+
+## Sources
+
+<Sources />
