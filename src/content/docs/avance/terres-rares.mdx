@@ -1,0 +1,292 @@
+---
+title: "Terres rares : Monazite, Bastnasite et Samarium"
+description: Quelles terres rares servent en 2.9.3, à quel tier, et comment les produire. Le premier lot de Samarium à la main en IV, la voie directe du Samarium Ore Concentrate, puis la ligne automatique avec bilan et sous-réseaux AE2.
+---
+
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : fournir le Neodymium des pièces EV et IV, puis le Samarium de toutes les pièces LuV à UV.
+- **Tier conseillé** : Neodymium en HV et EV, par simple minage. Ligne de Monazite en IV, dès tes quatre premiers circuits LuV.<Ref id="C8841" />
+- **Prérequis** : du Nitric Acid en quantité, un Large Chemical Reactor (LCR), un EBF, un Vacuum Freezer, et du minerai de Monazite.
+- **À retenir** : 40 Crushed Monazite Ore donnent environ 67 Samarium, soit 134 tiges. Fais ce lot à la main. L'usine complète peut attendre d'avoir une vraie source de Samarium.
+
+Tu es en EV : mine la veine dès maintenant et garde tout. Tu construiras le Digester en IV.
+
+## Qui sert à quoi, et quand
+
+| Métal | Usage | Tier | D'où il vient |
+|---|---|---|---|
+| **Neodymium** | 1 tige aimantée par Voltage Coil EV et IV<Ref id="C8800 C8801" /> | EV, IV | Minerai de la Lune<Ref id="Q8802" /> |
+| | Carburant de la fusion de l'Europium<Ref id="C8809" /> | LuV | Même minerai, stock à faire en IV |
+| | 8 plaques aimantées par Neutron Accelerator LuV<Ref id="C8811" /> | LuV | Même minerai |
+| **Samarium** | Moteurs : 1 tige aimantée en LuV, 2 en ZPM, 2 tiges longues en UV<Ref id="C8805 C8806 C8808" /> | LuV à UV | Ligne de Monazite, puis voie directe |
+| | 1 tige aimantée par Voltage Coil LuV et ZPM<Ref id="C8802 C8803" /> | LuV, ZPM | |
+| | 8 plaques aimantées par Neutron Accelerator ZPM<Ref id="C8812" /> | ZPM | |
+| **Europium** | 192 fils fins par moteur ZPM, 16 par Voltage Coil ZPM<Ref id="C8807 C8804" /> | ZPM | Fusion MK I, pas le minerai<Ref id="Q8808" /> |
+| | 2 lingots par boule de silicium à l'Europium<Ref id="C8810" /> | ZPM | |
+| **Lanthanum** | Réduit le Samarium en Distillation Tower<Ref id="C8958 C8960" /> ; 4 plaques par Radiation Protection Plate<Ref id="C8815" /> | LuV et plus | Ligne de Bastnasite |
+| **Gadolinium** | GDC Ceramic Dust<Ref id="C8813" /> ; Compact Fusion en fin de partie<Ref id="Q8801" /> | tardif | Sous-produit du Samarium |
+| **Holmium** | 32 fils fins par PCB Bio Chamber<Ref id="C8814" /> | ZPM et plus | Ligne de Bastnasite |
+
+Le Samarium suit donc toutes les tiges aimantées, du LuV à l'UHV.<Ref id="Q8800" /> En UEV, un autre aimant prend la suite : voir [Après l'UV](/progression/apres-uv/).
+
+**Les quantités restent petites.** Une tige contient un demi-lingot, un fil fin un huitième.<Ref id="C8998 C8999" /> 64 moteurs LuV demandent 32 Samarium. 64 moteurs ZPM en demandent 64, mais 1 536 Europium. *Calcul : 64 × 2 ÷ 2 = 64 ; 64 × 192 ÷ 8 = 1 536.*
+
+## Où miner
+
+| Source | Où | Ce que tu en tires |
+|---|---|---|
+| Veine de Monazite, Y 20 à 40 | Moon, Deimos, Callisto, Io, Venus et d'autres<Ref id="C8822 C8823" /> | Beaucoup de Bastnasite, de la Monazite, un peu de Neodymium<Ref id="C8824 C8825 C8826" /> |
+| Veine de Mytryl | Io dans ta progression, aussi Anubis et Horus<Ref id="C8834" /> | Le Samarium est un sous-produit du Mytryl et du Rubracium<Ref id="C8832 C8833 Q8803" /> |
+| Veine de Samarium | Seth, Barnarda C, Alpha Centauri Bb<Ref id="C8827 C8828" /> | Du minerai de Samarium, bien après la première ligne |
+
+Tes minerais ne donnent jamais de Samarium Dust. Le pack met à la place du **Samarium Ore Concentrate**, deux pour un.<Ref id="C8829 C8830" /> Le Cerium devient de même de la Cerium-Rich Mixture.<Ref id="C8831" />
+
+### Le Neodymium, sans ligne
+
+1. Mine la veine sur la Lune et traite le minerai de Neodymium comme un autre. C'est aussi un sous-produit de la Monazite.<Ref id="C8835" />
+2. Passe la poudre purifiée de Monazite et de Bastnasite à l'Electromagnetic Separator. Elle ressort entière, avec 40 % de chance d'une Small Pile de Neodymium et 20 % d'un nugget.<Ref id="C8836 C8837 C8838" />
+3. Cuis à 1 297 K,<Ref id="C8820" /> puis aimante les tiges dans un Polarizer HV.<Ref id="C8816 C8817" />
+
+Vise quelques centaines de lingots avant la fin de l'IV : la fusion change 1 nugget de Neodymium en 1 nugget d'Europium.<Ref id="C8809" /> Le plan de stock est dans [LuV](/progression/luv/).
+
+:::caution[Garde la Monazite]
+L'Electromagnetic Separator travaille sur la poudre. Le Digester, lui, demande du **Crushed Monazite Ore**.<Ref id="C8860" /> Réserve au moins 40 Crushed Monazite avant de tout broyer.
+:::
+
+## Les deux multiblocs de la ligne
+
+| | Digester | Dissolution Tank |
+|---|---|---|
+| Rôle | Attaque le minerai à l'acide | Dilue une solution à un rapport exact |
+| Contrôleur | Hull IV, 4 circuits **LuV**, 1 440 L de PTFE fondu<Ref id="C8840 C8841 C8842" /> | Hull EV, 4 circuits EV<Ref id="C8843 C8844" /> |
+| Taille | 7 × 4 × 7<Ref id="C8845" /> | 5 × 5 × 5<Ref id="C8853" /> |
+| Blocs | 40 à 54 Robust Tungstensteel, 16 Heat Proof, 9 Clean Stainless Steel Machine Casings, 16 coils<Ref id="C8846 C8847 C8849 C8848" /> | 30 à 44 Clean Stainless Steel, 9 Heat Proof Machine Casings, 24 blocs de verre<Ref id="C8854 C8856 C8855" /> |
+| À savoir | Overclock parfait, 400 de pollution par seconde, Muffler Hatch obligatoire<Ref id="C8850 C8851 Q8804" /> | S'arrête si le rapport est faux<Ref id="C8857 C8858" /> |
+
+Toutes les recettes de Digester de cette page demandent 800 K :<Ref id="C8915 C8930 C8916 C8852" /> les premiers coils que tu as en stock suffisent.
+
+:::danger[Le rapport de la Dissolution Tank]
+La machine additionne ce que contiennent ses Input Hatches. Il faut **exactement** 10 pour 1, ou 9 pour 1, selon la recette. Un litre de trop et elle s'éteint.<Ref id="C8857 C8858" /> Jamais de tuyau d'eau branché en continu : un volume compté, puis l'autre.
+:::
+
+## Étape 1 : la ligne de Monazite, un lot à la main
+
+C'est la version minimale, à faire en IV. Le livre de quêtes la suit pas à pas.
+
+| Étape | Machine | Entrées | Sorties | Durée | Réf. |
+|---|---|---|---|---|---|
+| 1. Attaque | Digester, 800 K | 2 Crushed Monazite Ore, 700 L de Nitric Acid | 400 L de Muddy Monazite Rare Earth Solution, 1 Silicon Dioxide | 20 s, EV | <Ref id="C8860 C8861 C8862 C8863 C8915" /> |
+| 2. Dilution, 10 pour 1 | Dissolution Tank, circuit 1 | 1 Saltpeter, 10 000 L d'eau, 1 000 L de solution | 11 000 L de Diluted Monazite Rare Earth Mud, 4 Tiny Hafnia-Zirconia Blend, 1 Thorianite, 2 Tiny Monazite | 45 s, HV | <Ref id="C8864 C8865 C8866 C8867 C8868 C8869 C8870" /> |
+| 3. Tamis | Sifting Machine | 1 000 L de boue diluée | 0,9 Monazite Sulfate, et du Silicon Dioxide, Rutile, Ilmenite et Red Zircon à chance | 20 s, HV | <Ref id="C8872 C8871" /> |
+| 4. Mélange | Mixer | 1 Monazite Sulfate, 6 000 L d'eau | 7 000 L de Diluted Monazite Sulfate | 24 s, HV | <Ref id="C8873 C8874" /> |
+| 5. Nitration | LCR, circuit 14 | 9 000 L de sulfate dilué, 1 800 L d'Ammonium Nitrate Solution | 3 Acidic Monazite Powder | 216 s, HV | <Ref id="C8875 C8876 C8877 C8878 C8879" /> |
+| 6. Tamis | Sifting Machine | 1 Acidic Monazite Powder | 0,9 Rare Earth Filtrate, 0,7 Thorium-Phosphate Cake | 30 s, HV | <Ref id="C8880" /> |
+| 7. Bain | Chemical Bath | 1 Filtrate, 320 L d'Ammonium Nitrate Solution | 1 Neutralized Filtrate | 6 s, HV | <Ref id="C8881" /> |
+| 8. Tamis | Sifting Machine | 1 Neutralized Filtrate | 0,9 Hydroxide Concentrate, 0,9 Uranium Filtrate | 40 s, HV | <Ref id="C8882" /> |
+| 9. Séchage | EBF, 1 200 K | 1 Hydroxide Concentrate | 1 Dried Concentrate | 15 s, MV | <Ref id="C8883" /> |
+| 10. Acide | Chemical Reactor | 1 Dried Concentrate, 500 L de Nitric Acid | 1 000 L de Nitrogenated Concentrate | 25 s, HV | <Ref id="C8884 C8885" /> |
+| 11. Mélange | Mixer | ces 1 000 L, 1 cellule d'eau | 1 000 L de Nitric-Leached Monazite Mixture, 1 cellule vide | 10 s, MV | <Ref id="C8886 C8887" /> |
+| 12. Tamis | Sifting Machine | 1 000 L de mélange | 1 000 L de Leached Concentrate, 0,11 Cerium Dioxide | 20 s, HV | <Ref id="C8891 C8890" /> |
+| 13. Froid | Vacuum Freezer | 1 000 L de Leached Concentrate | 1 Cooled Concentrate | 5 s, HV | <Ref id="C8892" /> |
+| 14. Séparation | Electromagnetic Separator | 1 Cooled Concentrate | 0,9 Rarer Earth Sediment, et une fois sur vingt 5 Europium III Oxide | 30 s, EV | <Ref id="C8893 C8894 C8895" /> |
+| 15. Chlore | EBF, 1 200 K | 1 Rarer Earth Sediment, 1 000 L de Chlorine | 1 Heterogenous Halogenic Mixture | 25 s, HV | <Ref id="C8896 C8897" /> |
+| 16. Acétone | Mixer | cette poudre, 1 Salt, 1 000 L d'Acetone | 1 Saturated Monazite Rare Earth | 10 s, HV | <Ref id="C8898 C8899 C8900" /> |
+| 17. Centrifugation | Centrifuge | 4 Saturated Monazite Rare Earth | 3 Samaric Residue, 400 L de Chloromethane | 157,5 s, EV | <Ref id="C8903 C8904 C8905" /> |
+| 18. Fin | Sifting Machine | 3 Samaric Residue | **2 Samarium, 1 Gadolinium** | 6,7 s, EV | <Ref id="C8906 C8907" /> |
+
+Les noms du tableau sont abrégés : NEI ajoute souvent « Monazite » devant.
+
+### Bilan du premier lot : 40 Crushed Monazite Ore
+
+| Entre | Quantité | Sort | Quantité moyenne |
+|---|---|---|---|
+| Crushed Monazite Ore | 40 | **Samarium** | **67** |
+| Nitric Acid, Ammonium Nitrate compris | 253 000 L | Gadolinium | 34 |
+| Ammonia | 164 000 L | Europium III Oxide | 37 |
+| Eau | 555 000 L | Uranium Filtrate | 150 |
+| Chlorine | 135 000 L | Thorium-Phosphate Cake | 129 |
+| Acetone | 135 000 L | Hafnia-Zirconia Blend | 3,6 |
+| Saltpeter, Salt | 8, 135 | Thorianite | 8 |
+
+*Calcul : 40 minerais = 8 000 L de solution = 88 000 L de boue = 79,2 sulfates = 554 400 L = 184,8 poudres acides. Puis 184,8 × 0,9 × 0,9 = 149,7 concentrés, × 0,9 = 134,7 sédiments, × 3/4 × 2/3 = 67,4 Samarium.*
+
+L'Ammonium Nitrate Solution se fait au LCR, avec 1 000 L de Nitric Acid et 1 000 L d'Ammonia pour 1 000 L.<Ref id="C8908" /> C'est elle qui avale les deux tiers de l'acide. Le livre de quêtes prévient : la ligne en est gourmande.<Ref id="Q8805" /> Prépare 256 000 L avant de lancer. <Conseil />
+
+### Le goulot : les tamis
+
+Ce lot demande près de 17 200 s de Sifting Machine au tier de base. Compte environ 2 h 20 avec un seul tamis EV, 1 h 10 avec un IV.
+*Calcul par lot : 88 × 20 s + 184,8 × 30 s + 166,3 × 40 s + 149,7 × 20 s + 33,7 × 6,65 s = 17 170 s, divisés par 2 en EV et par 4 en IV.* La Centrifuge vient ensuite, avec 5 300 s.
+
+**Pose quatre tamis avant de doubler quoi que ce soit d'autre.** <Conseil />
+
+### Du Samarium Dust à la tige
+
+1. **EBF à 1 345 K** pour le lingot.<Ref id="C8819" />
+2. **Extruder** pour la tige : un lingot en contient deux.<Ref id="C8998" />
+3. **Polarizer IV** : la recette est de voltage IV, un Polarizer EV ne suffit pas.<Ref id="C8818" />
+
+## Étape 2 : la voie directe du Samarium
+
+Elle part du Samarium Ore Concentrate et saute toute la Monazite. Avec une source stable de minerai, c'est la meilleure.<Ref id="Q8811" />
+
+| Étape | Machine | Entrées | Sorties | Durée | Réf. |
+|---|---|---|---|---|---|
+| A. Attaque | Digester, 800 K | 16 Samarium Ore Concentrate, 200 L de Nitric Acid | 800 L de Muddy Samarium Rare Earth Solution, 1 Thorium-Phosphate Concentrate | 10 s, EV | <Ref id="C8926 C8927 C8928 C8929 C8930" /> |
+| B. Acide, 1 pour 1 | Dissolution Tank, circuit 1 | 1 000 L de Nitric Acid, 1 000 L de la solution | 2 000 L de Samarium Rare Earth Mud, 0,8 Cerium Dioxide, 0,6 Cerium Ore Concentrate | 10 s, EV | <Ref id="C8933 C8934 C8935 C8936 C8937" /> |
+| C. Eau, 9 pour 1 | Dissolution Tank, circuit 1 | 9 000 L d'eau, 1 000 L de Mud | 10 000 L de Diluted Samarium Rare Earth Solution, 1,5 Neodymium Rare Earth Concentrate | 30 s, EV | <Ref id="C8938 C8939 C8940 C8941 C8942" /> |
+| D. Précipitation | LCR, circuit 13 | 2 000 L de solution diluée, 3 000 L d'Oxalate | 5 Samarium(III) Oxalate, 50 L de la solution de l'étape A, un peu de Dephosphated Samarium Concentrate | 10 s, EV | <Ref id="C8943 C8944 C8945 C8946 C8947" /> |
+| E. Chlorure | LCR | 5 Samarium(III) Oxalate, 6 000 L d'Hydrochloric Acid | 8 Samarium(III)-Chloride, 6 000 L de Carbon Monoxide | 10 s, EV | <Ref id="C8948 C8949 C8950 C8951" /> |
+| F. Sel | Mixer | 2 Samarium(III)-Chloride, 1 Salt | 3 Samarium Chloride-Sodium Chloride Blend | 5 s, LV | <Ref id="C8952 C8953" /> |
+| G. Électrolyse | Electrolyzer, circuit 1 | 6 Blend | **1 Samarium**, 1 Sodium, 4 000 L de Chlorine, 2 Tiny Rarest Earth Residue | 1 s, **IV** | <Ref id="C8954 C8955 C8956 C8957" /> |
+
+Si tu as du minerai de Samarium, 8 Crushed Samarium Ore donnent directement 1 200 L à l'étape A.<Ref id="C8931 C8932" />
+
+**En ZPM, remplace F et G.** Une Distillation Tower prend 9 Lanthanum et 5 184 L de Samarium(III)-Chloride fondu, l'équivalent de 36 poudres, et rend 16 lingots de Samarium fondu.<Ref id="C8958 C8959 C8960 C8961" /> L'électrolyse n'en tire que 9 des mêmes 36 poudres. Deux Energy Hatches LuV suffisent pour cette tension, selon la quête.<Ref id="Q8812" /> Le Lanthanum revient en Lanthanum Chloride, à électrolyser.<Ref id="C8962 C8963" />
+
+### Combien rend chaque voie
+
+| Voie, à partir de Samarium Ore Concentrate | Samarium par concentré | Machines |
+|---|---|---|
+| Simple : Calcium puis Centrifuge | 0,075 | 2 machines EV |
+| Greffe sur la ligne de Monazite | 0,5 | Ligne de Monazite |
+| Directe, au LCR sans Dissolution Tank | 0,5 | Digester, 2 LCR |
+| **Directe complète** | **2** | Digester, 2 Dissolution Tanks, 2 LCR |
+| Directe, fin en Distillation Tower | 3,6 | Les mêmes, voltage ZPM |
+
+- **Simple** : 2 concentrés et 3 Calcium donnent 1 Dephosphated Samarium Concentrate ;<Ref id="C8920 C8921 C8922 C8923" /> 6 de ceux-ci donnent 0,9 Samarium.<Ref id="C8924 C8925" /> C'est 27 fois moins que la voie complète. La quête la présente comme la voie facile à faible rendement.<Ref id="Q8810" />
+- **Greffe** : à l'étape 16, remplace le sel par 2 Samarium Ore Concentrate. Tu obtiens 3 Saturated Monazite au lieu de 1.<Ref id="C8901 C8902" />
+- **Sans Dissolution Tank** : le LCR divise par deux l'étape B, et donne 8 000 L au lieu de 10 000 L à l'étape C, avec presque deux fois plus d'eau.<Ref id="C8964 C8965 C8966" />
+
+*Calcul de la voie complète : 16 concentrés = 800 L = 1 600 L de Mud = 16 000 L dilués = 8 précipitations = 64 chlorures = 16 Samarium. Les 8 précipitations rendent 400 L de la solution de départ, la moitié de la mise : l'effet cumulé double le tout, soit 32.*
+
+### Les réactifs par Samarium
+
+| Réactif | Par Samarium | Retour |
+|---|---|---|
+| Oxalate | 1 500 L | Rien |
+| Hydrochloric Acid | 3 000 L | 4 000 L de Chlorine à l'étape G |
+| Nitric Acid | 56 L | Rien |
+| Salt | 2 | 1 Sodium et une part du Chlorine : de quoi le refaire |
+
+L'**Oxalate** se fait au LCR, circuit 9 : 1 Vanadium Pentoxide, 9 000 L de Methanol, 9 000 L de Carbon Monoxide et 27 000 L d'Oxygen donnent 9 000 L d'Oxalate et 9 000 L d'eau, en HV.<Ref id="C8967 C8968 C8969 C8970 C8971 C8972" /> L'étape E rend 3 000 L de Carbon Monoxide par Samarium, le double de ce que demande l'Oxalate. **Cette boucle se ferme seule** : il ne manque que le Methanol et l'Oxygen.
+
+## Étape 3 : les compléments
+
+### Europium III Oxide
+
+Garde-le : tu ne peux rien en faire sans un premier Europium.<Ref id="Q8807" /> Ensuite, 5 oxydes et 1 Europium donnent 6 Europium Oxide, puis 2 Europium Oxide donnent 1 Europium.<Ref id="C8910 C8911 C8913" /> Tu gagnes donc 2 Europium par lot de 5. La première recette tire 8 400 EU/t, la seconde 33 000 :<Ref id="C8912 C8914" /> il te faut un Chemical Reactor LuV et un Electrolyzer ZPM.
+
+Les 37 oxydes du premier lot rendent environ 15 Europium. C'est un bonus : la vraie source est la [fusion](/avance/fusion/).
+
+### Thorium, uranium, zirconium, hafnium
+
+- **Thorium-Phosphate Cake** : EBF, puis Thermal Centrifuge pour 1 Thorium et 1 Phosphate.<Ref id="C8909" />
+- **Hafnia-Zirconia Blend** : la quête demande de ne rien jeter, les deux métaux servent plus tard.<Ref id="Q8806" />
+
+### La Cerium-Rich Mixture
+
+À l'étape 11, 3 Cerium-Rich Mixture remplacent la cellule d'eau et donnent 2 000 L au lieu de 1 000 L.<Ref id="C8888 C8889" /> **Toute la fin de la ligne double**, pour une poudre que tes minerais rendent souvent. C'est le premier réglage à ajouter quand tu refais un lot.
+
+### La ligne de Bastnasite
+
+Elle ne vaut le coup que pour le Holmium, le Lanthanum et le Terbium. <Conseil /> Pour le Samarium, elle rend près de neuf fois moins que la Monazite.
+
+1. **Attaque** : 2 Crushed Bastnasite Ore donnent 400 L de solution,<Ref id="C8980 C8981" /> doublés par un craquage à la vapeur.<Ref id="C8982" />
+2. **Mixer** : 320 L de Sodiumfluorosilicate par cellule, pour 1 320 L de Conditioned Bastnasite Mud.<Ref id="C8983 C8984" />
+3. **Dissolution Tank**, 10 pour 1, puis **tamis** : 1 000 L deviennent 400 L filtrés.<Ref id="C8985 C8986" />
+4. **EBF** : 1 000 L donnent 1 Bastnasite Rare Earth Oxides.<Ref id="C8987" />
+5. **Bain d'Hydrochloric Acid, grillage, mouillage, puis fluor** : la poudre prend 4 000 L de Fluorine et rend 4 000 L d'Hydrofluoric Acid.<Ref id="C8988 C8989" />
+6. **Centrifuge** : 1 Rarer Earth Oxides et 0,9 Cerium Dioxide.<Ref id="C8990" />
+7. **Nitric Acid, Acetone, Centrifuge** : 0,8 Neodymium Rare Earth Concentrate, 0,5 Samaric Rare Earth Concentrate, 750 L de Diluted Acetone.<Ref id="C8991 C8992" />
+8. **Branche Neodymium** : 2 concentrés donnent 1 Lanthanum Chloride et 1 Neodymium Oxide.<Ref id="C8993" />
+9. **Branche Samarium** : fluoration, puis 8 concentrés et 4 Calcium donnent 1 Holmium et 4 Samarium-Terbium Mixture.<Ref id="C8994 C8995" /> 4 de ces mélanges, une fois nitrés, donnent 2 Terbium Nitrate et 2 Samaric Residue.<Ref id="C8996 C8997" />
+
+*Calcul pour 5 minerais : 1 000 L, puis 2 640 L conditionnés, 29 040 L dilués, 11 616 L filtrés, 11,6 oxydes, 5,8 Samaric, 0,73 Holmium et environ 1 Samarium. La Monazite en donne 8,4.* Les durées et les tiers de ces étapes sont à lire dans NEI.
+
+## Intégrer à AE2
+
+**Pas de pattern de bout en bout.** Cinq étapes de la Monazite passent par des sorties à chance, et AE2 attendrait un produit qui ne vient pas toujours.<Ref id="Q603" /> Fais une ligne passive : elle tourne tant que le Samarium est bas. La méthode est dans [Intégrer une ligne au réseau](/lignes/integrer-au-reseau/).
+
+| Réseau | Contenu | Ce qu'il échange avec le principal |
+|---|---|---|
+| Principal | Patterns de Nitric Acid, Ammonium Nitrate Solution, Oxalate, Hydrochloric Acid | Fournit les réactifs |
+| Sous-réseau 1, Monazite | Digester, Dissolution Tank, LCR, EBF, 4 tamis et les machines simples | Prend le minerai, rend Samarium, Gadolinium, Europium III Oxide |
+| Sous-réseau 2, voie directe | 1 Digester, 2 Dissolution Tanks, 2 LCR, 1 Mixer, 1 Electrolyzer | Prend le Samarium Ore Concentrate, rend Samarium, Neodymium Rare Earth Concentrate, Chlorine, Sodium |
+
+Les deux dépassent 8 appareils : chacun a son ME Controller.<Ref id="C07" />
+
+### Brancher la Dissolution Tank
+
+C'est le seul poste délicat. Un ME Fluid Export Bus remplit une hatch sans compter : il fausse le rapport.
+
+1. **Pose une ME Dual Interface du sous-réseau** contre une hatch qui accepte plusieurs fluides, comme la Quadruple Input Hatch. <Conseil />
+2. **Mets-y un pattern exact, fluides seuls**, par exemple 10 000 L d'eau et 1 000 L de solution. Le Saltpeter n'entre pas dans une hatch : garde-le hors du pattern, et sers-le à l'Input Bus par un ME Export Bus filtré.
+3. **Active le Blocking Mode.** Aucun autre lot ne part tant que la hatch contient un reste.<Ref id="C600 C715" /> Sans lui, une moitié de deuxième lot arrive au mauvais moment et la machine s'éteint.<Ref id="C8857 C8858" />
+4. **Ne déclare en sortie que le fluide.** Les poudres à chance de l'étape B arrivent quand même dans le réseau, sans bloquer la commande.<Ref id="Q603" />
+5. **Donne au sous-réseau un petit CPU et un ME Level Maintainer** sur le fluide dilué : il commande un lot dès que le stock baisse.<Ref id="C1000 C1003" />
+
+Laisse le circuit programmé dans la machine, pas dans le pattern. <Conseil />
+
+### Tampons
+
+| Fluide | Où | Taille | Pourquoi |
+|---|---|---|---|
+| Nitric Acid | Mur de tanks du principal | 256 000 L et plus | Un lot de 40 minerais |
+| Ammonium Nitrate Solution | Mur de tanks du principal | seuil de 64 000 L | 1 800 L par étape 5, 320 L par bain |
+| Boue et sulfate dilués | Cellules de fluide du sous-réseau | une cellule chacun | Simples passages, jamais sur le principal |
+| Oxalate | Mur de tanks du principal | seuil de 48 000 L | 32 Samarium d'avance |
+
+Le montage est dans [Réserves de liquides](/montages/reserves-de-liquides/).
+
+## L'ordre de construction
+
+1. **EV, maintenant** : mine la veine de la Lune. Garde la Monazite en Crushed Ore, monte ton stock de Neodymium, et automatise le Nitric Acid.
+2. **Début d'IV** : construis la Dissolution Tank. Son contrôleur est au prix de l'EV.<Ref id="C8843 C8844" />
+3. **IV, avec tes 4 premiers circuits LuV** : le Digester.<Ref id="C8841" /> Lance le lot de 40 minerais à la main. **Tu dois voir** : 67 Samarium environ, plus ou moins quelques-uns.
+4. **IV** : le Polarizer IV, et tes premières tiges.
+5. **LuV** : si les moteurs mangent ton stock, refais un lot avec la Cerium-Rich Mixture. Stocke le Samarium Ore Concentrate d'Io.
+6. **LuV ou ZPM** : quand ce concentré s'accumule, monte la voie directe et son sous-réseau.
+7. **ZPM** : passe la fin en Distillation Tower. N'ouvre la Bastnasite que si le Holmium manque.
+
+Plus tard, des recettes UV extraient le Samarium et d'autres terres rares avec des nano-résines.<Ref id="C8917 C8918" /> Rien ne presse d'agrandir ta ligne avant de les avoir regardées dans NEI. <Conseil />
+
+## Recommandé
+
+<Recommande>
+- **Un lot à la main avant toute automatisation.** Il couvre 134 tiges, et tu sauras quelle étape te gêne. <Conseil />
+- **Les grandes recettes**, circuits 14 et 9 : elles rendent des poudres entières, pas des Tiny Dust.<Ref id="C8875 C8878" />
+- **Le LCR pour la nitration** : son overclock parfait divise la durée par 4 à chaque tier.<Ref id="C8859" />
+- **Garder une pile de chaque métal.** Zirconium, Hafnium, Cerium et Samarium en main valident d'un coup les quêtes de la ligne.<Ref id="Q8809" />
+- **Une cellule par sous-produit** : la ligne en sort une dizaine.
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Transformer tout le Samarium Ore Concentrate par la voie simple.** Tu perds 96 % de ce que rendrait la voie directe. Prends-en juste assez pour ton premier moteur.<Ref id="C8924 C8925" />
+- **Monter les lignes de Monazite et de Bastnasite ensemble.** La seconde ne sert presque à rien avant le ZPM. <Conseil />
+- **Chercher du minerai d'Europium.** La quête le déconseille.<Ref id="Q8808" />
+- **Alimenter la Dissolution Tank par un tuyau.**<Ref id="C8858" />
+- **Jeter l'Europium III Oxide ou l'Hafnia-Zirconia Blend.**<Ref id="Q8807 Q8806" />
+</AEviter>
+
+## Pièges et pannes
+
+- **La Dissolution Tank s'éteint.** Le rapport est faux. Vide ses hatches, remets les deux volumes exacts, puis relance-la.<Ref id="C8857 Q8813" />
+- **Le Digester ne se forme pas.** Il manque souvent le Muffler Hatch.<Ref id="Q8804" />
+- **La nitration ne part pas.** Au circuit 14, il faut 9 000 L et 1 800 L d'un coup.<Ref id="C8876 C8877" />
+- **La Centrifuge attend.** Elle prend les Saturated Monazite par 4.<Ref id="C8903" />
+- **Plus de Nitric Acid.** C'est le coût normal : 3 750 L par Samarium avec la Monazite, contre 56 L par la voie directe.
+- **Le Polarizer refuse la tige.** Il est EV : la recette est IV.<Ref id="C8818" />
+- **Le Digester demande un circuit LuV, et les moteurs LuV du Samarium.** Ce n'est pas une impasse : les premiers circuits LuV se font en IV. Voir [IV](/progression/iv/).
+
+## Sources
+
+<Sources />

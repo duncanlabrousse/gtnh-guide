@@ -1,0 +1,1416 @@
+{
+  "C9000": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/util/NaquadahRecipeOutputs.java",
+    "extrait": "return convertNaquadah(PlatinumSludgeOutputs.convert(outputs), 2);",
+    "fait": "Les sorties de minerai sont doublées : 2 oxydes par poudre",
+    "ligne": 19
+  },
+  "C9001": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/util/NaquadahRecipeOutputs.java",
+    "extrait": "return GGMaterial.naquadahEarth.get(dust, output.stackSize * multiplier);",
+    "fait": "Naquadah des minerais : Naquadah Oxide Mixture",
+    "ligne": 41
+  },
+  "C9002": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/util/NaquadahRecipeOutputs.java",
+    "extrait": "return GGMaterial.enrichedNaquadahEarth.get(dust, output.stackSize * multiplier);",
+    "fait": "Enriched Naquadah des minerais : Enriched-Naquadah Oxide Mixture",
+    "ligne": 44
+  },
+  "C9003": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/util/NaquadahRecipeOutputs.java",
+    "extrait": "return GGMaterial.naquadriaEarth.get(dust, output.stackSize * multiplier);",
+    "fait": "Naquadria des minerais : Naquadria Oxide Mixture",
+    "ligne": 47
+  },
+  "C9004": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(10, 90)",
+    "fait": "Veine de Naquadah : Y 10 à 90",
+    "ligne": 72
+  },
+  "C9005": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "EndAsteroids,",
+    "fait": "Veine de Naquadah : End Asteroids",
+    "ligne": 77
+  },
+  "C9006": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "Asteroids,",
+    "fait": "Veine de Naquadah : Asteroids",
+    "ligne": 79
+  },
+  "C9007": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "Mercury,",
+    "fait": "Veine de Naquadah : Mercury",
+    "ligne": 84
+  },
+  "C9008": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "Venus)",
+    "fait": "Veine de Naquadah : Venus",
+    "ligne": 89
+  },
+  "C9009": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".sporadic(Materials.NaquadahEnriched)),",
+    "fait": "Veine de Naquadah : Enriched Naquadah épars",
+    "ligne": 93
+  },
+  "C9010": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(Maahes)",
+    "fait": "Veine de Naquadria : Maahes seulement",
+    "ligne": 1041
+  },
+  "C9011": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/SmallOres.java",
+    "extrait": ".enableInDim(BarnardE, BarnardF, Ceres, Enceladus, Io, KuiperBelt, Mercury, Pluto, Proteus, Venus)),",
+    "fait": "Naquadah en small ores : Ceres, Io, Mercury, Venus et d’autres",
+    "ligne": 433
+  },
+  "C9012": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.NaquadahEnriched)",
+    "fait": "Minerai de Naquadah : l’Enriched Naquadah est un sous-produit",
+    "ligne": 1151
+  },
+  "C9013": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Naquadria)",
+    "fait": "Minerai d’Enriched Naquadah : la Naquadria est un sous-produit",
+    "ligne": 4017
+  },
+  "C9014": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/SmallOres.java",
+    "extrait": ".enableInDim(Mercury)),",
+    "fait": "Deep Iron en small ores : Mercury",
+    "ligne": 526
+  },
+  "C9015": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GGMaterial.naquadahEarth.get(OrePrefixes.dust, 2))",
+    "fait": "Fonte directe : 2 Naquadah Oxide Mixture",
+    "ligne": 513
+  },
+  "C9016": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(Materials.Naquadah.getNuggets(1))",
+    "fait": "Fonte directe : 1 nugget",
+    "ligne": 515
+  },
+  "C9017": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".duration(2 * MINUTES)",
+    "fait": "Fonte directe : 2 minutes, voltage IV à la ligne suivante",
+    "ligne": 516
+  },
+  "C9018": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(COIL_HEAT, 5000)",
+    "fait": "Fonte directe : 5 000 K",
+    "ligne": 518
+  },
+  "C9020": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GGMaterial.naquadahEarth.get(OrePrefixes.dust, 2))",
+    "fait": "Attaque : 2 Naquadah Oxide Mixture",
+    "ligne": 141
+  },
+  "C9021": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(GGMaterial.fluoroantimonicAcid.getFluidOrGas(3_000))",
+    "fait": "Attaque : 3 000 L de Fluoroantimonic Acid",
+    "ligne": 143
+  },
+  "C9022": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.lowQualityNaquadahEmulsion.getFluidOrGas(2_000))",
+    "fait": "Attaque : 2 000 L de Low Quality Naquadah Emulsion",
+    "ligne": 144
+  },
+  "C9023": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(GGMaterial.titaniumTrifluoride.get(OrePrefixes.dust, 4))",
+    "fait": "Attaque : 4 Titanium Trifluoride",
+    "ligne": 145
+  },
+  "C9024": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(COIL_HEAT, 3000)",
+    "fait": "Attaque : 3 000 K, 5 s, HV (lignes voisines)",
+    "ligne": 148
+  },
+  "C9025": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.SodiumHydroxide, 27))",
+    "fait": "Neutralisation : 27 Sodium Hydroxide",
+    "ligne": 258
+  },
+  "C9026": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(GGMaterial.lowQualityNaquadahEmulsion.getFluidOrGas(10_000))",
+    "fait": "Neutralisation : 10 000 L d’émulsion",
+    "ligne": 260
+  },
+  "C9027": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.lowQualityNaquadahSolution.getFluidOrGas(9_000))",
+    "fait": "Neutralisation : 9 000 L de Low Quality Naquadah Solution",
+    "ligne": 266
+  },
+  "C9028": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Antimony, 15))",
+    "fait": "Neutralisation : 15 Antimony",
+    "ligne": 264
+  },
+  "C9029": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".outputChances(6250, 6250, 10000)",
+    "fait": "Neutralisation : deux piles de Gallium Hydroxide à 62,5 %, l’Antimony est certain",
+    "ligne": 265
+  },
+  "C9030": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.galliumHydroxide.get(OrePrefixes.dust, 64),",
+    "fait": "Neutralisation : 64 Gallium Hydroxide, et 48 à la ligne suivante",
+    "ligne": 262
+  },
+  "C9031": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "Neutralisation : EV, 50 s à la ligne précédente",
+    "ligne": 268
+  },
+  "C9032": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.P507.getFluidOrGas(4_000),",
+    "fait": "Extraction : 4 000 L de P-507",
+    "ligne": 198
+  },
+  "C9033": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.lowQualityNaquadahSolution.getFluidOrGas(36_000))",
+    "fait": "Extraction : 36 000 L de Low Quality Naquadah Solution",
+    "ligne": 199
+  },
+  "C9034": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.naquadahAdamantiumSolution.getFluidOrGas(30_000))",
+    "fait": "Extraction : 30 000 L de Naquadah Adamantium Solution",
+    "ligne": 202
+  },
+  "C9035": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.fluorineRichWasteLiquid.getFluidOrGas(10_000),",
+    "fait": "Extraction : 10 000 L de Fluorine-Rich Waste Liquid",
+    "ligne": 201
+  },
+  "C9036": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".duration(3 * MINUTES + 20 * SECONDS)",
+    "fait": "Extraction : 200 s, EV à la ligne suivante",
+    "ligne": 203
+  },
+  "C9037": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(GGMaterial.naquadahAdamantiumSolution.getFluidOrGas(3_000))",
+    "fait": "Neutron Activator : 3 000 L de Naquadah Adamantium Solution",
+    "ligne": 229
+  },
+  "C9038": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.adamantine.get(OrePrefixes.dust, 4),",
+    "fait": "Neutron Activator : 4 Adamantine",
+    "ligne": 226
+  },
+  "C9039": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.naquadahEarth.get(OrePrefixes.dust, 2),",
+    "fait": "Neutron Activator : 2 Naquadah Oxide Mixture rendus",
+    "ligne": 227
+  },
+  "C9040": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.concentratedEnrichedNaquadahSludge.get(OrePrefixes.dust, 1))",
+    "fait": "Neutron Activator : 1 Concentrated Enriched-Naquadah Sludge",
+    "ligne": 228
+  },
+  "C9041": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.naquadahRichSolution.getFluidOrGas(2_000))",
+    "fait": "Neutron Activator : 2 000 L de Naquadah-Rich Solution",
+    "ligne": 230
+  },
+  "C9042": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".duration(5 * SECONDS)",
+    "fait": "Neutron Activator : 5 secondes",
+    "ligne": 231
+  },
+  "C9043": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(NKE_RANGE, computeRangeNKE(230, 200))",
+    "fait": "Naquadah : fenêtre de 200 à 230 MeV",
+    "ligne": 233
+  },
+  "C9044": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.SodiumHydroxide, 27))",
+    "fait": "Autoclave : 27 Sodium Hydroxide",
+    "ligne": 237
+  },
+  "C9045": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(GGMaterial.naquadahRichSolution.getFluidOrGas(5_000))",
+    "fait": "Autoclave : 5 000 L de Naquadah-Rich Solution",
+    "ligne": 238
+  },
+  "C9046": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(GGMaterial.naquadahine.get(OrePrefixes.dust, 30))",
+    "fait": "Autoclave : 30 Naquadahine",
+    "ligne": 239
+  },
+  "C9047": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.P507.getFluidOrGas(1_000))",
+    "fait": "Autoclave : 1 000 L de P-507 rendus",
+    "ligne": 240
+  },
+  "C9048": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_MV)",
+    "fait": "Autoclave : MV, 50 s à la ligne précédente",
+    "ligne": 242
+  },
+  "C9049": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.naquadahine.get(OrePrefixes.dust, 3),",
+    "fait": "Lingot : 3 Naquadahine et 1 Carbon",
+    "ligne": 248
+  },
+  "C9050": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(COIL_HEAT, 5000)",
+    "fait": "Lingot : 5 000 K, IV, 2 s (lignes voisines)",
+    "ligne": 254
+  },
+  "C9051": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".duration(16 * SECONDS)",
+    "fait": "Refroidissement : 16 secondes, IV à la ligne suivante",
+    "ligne": 543
+  },
+  "C9052": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GGMaterial.naquadahine.get(OrePrefixes.dust, 3), Materials.Sodium.getDust(4))",
+    "fait": "Poudre : 3 Naquadahine et 4 Sodium",
+    "ligne": 506
+  },
+  "C9053": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(Materials.Naquadah.getDust(1), Materials.SodiumOxide.getDust(6))",
+    "fait": "Poudre : 1 Naquadah et 6 Sodium Oxide",
+    "ligne": 507
+  },
+  "C9054": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".duration(5 * SECONDS)",
+    "fait": "Poudre : 5 s, EV à la ligne suivante",
+    "ligne": 508
+  },
+  "C9055": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.naquadahine.get(OrePrefixes.dust, 3),",
+    "fait": "Boule de silicium : 3 Naquadahine à la place des lingots",
+    "ligne": 495
+  },
+  "C9056": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "return new ProcessingLogic().enablePerfectOverclock();",
+    "fait": "Large Chemical Reactor : overclock parfait",
+    "ligne": 157
+  },
+  "C9057": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "return side != getBaseMetaTileEntity().getFrontFacing();",
+    "fait": "Une cover se pose sur toutes les faces du contrôleur, sauf l’avant",
+    "ligne": 302
+  },
+  "C9058": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/items/GGMaterial.java",
+    "extrait": "new Werkstoff.Stats().setElektrolysis(true),",
+    "fait": "Le Magnesium Sulphate s’électrolyse",
+    "ligne": 1463
+  },
+  "C9059": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "ZPM, // NAQUADAH 7201",
+    "fait": "Coils de Naquadah : 7 201 K",
+    "ligne": 17
+  },
+  "C9078": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "UHV, // TRINIUM 9001",
+    "fait": "Coils Trinium : 9 001 K",
+    "ligne": 19
+  },
+  "C9079": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".addTo(quantumForceTransformerRecipes);",
+    "fait": "Le Quantum Force Transformer a ses propres recettes de naquadah",
+    "ligne": 70
+  },
+  "C9060": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GGMaterial.titaniumTrifluoride.get(OrePrefixes.dust, 4))",
+    "fait": "4 Titanium Trifluoride",
+    "ligne": 153
+  },
+  "C9061": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(Materials.Hydrogen.getGas(3_000))",
+    "fait": "3 000 L d’Hydrogen",
+    "ligne": 155
+  },
+  "C9062": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(Materials.HydrofluoricAcid.getFluid(3_000))",
+    "fait": "3 000 L d’Hydrofluoric Acid",
+    "ligne": 156
+  },
+  "C9063": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.ingotHot, Materials.Titanium, 1))",
+    "fait": "1 lingot chaud de Titanium",
+    "ligne": 157
+  },
+  "C9064": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(COIL_HEAT, 2000)",
+    "fait": "2 000 K, EV, 6 s (lignes voisines)",
+    "ligne": 160
+  },
+  "C9065": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Quicklime, 40))",
+    "fait": "40 Quicklime",
+    "ligne": 208
+  },
+  "C9066": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(GGMaterial.fluorineRichWasteLiquid.getFluidOrGas(1_500))",
+    "fait": "1 500 L de Fluorine-Rich Waste Liquid",
+    "ligne": 209
+  },
+  "C9067": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(WerkstoffLoader.Fluorspar.get(OrePrefixes.dust, 60))",
+    "fait": "60 Fluorspar",
+    "ligne": 211
+  },
+  "C9068": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.wasteLiquid.getFluidOrGas(1_000))",
+    "fait": "1 000 L de Waste Liquid",
+    "ligne": 210
+  },
+  "C9069": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_MV)",
+    "fait": "MV, 50 s à la ligne précédente",
+    "ligne": 213
+  },
+  "C9070": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": "new Werkstoff.Stats().setElektrolysis(true),",
+    "fait": "Le Fluorspar s’électrolyse",
+    "ligne": 1377
+  },
+  "C9071": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "new FluidStack[] { Materials.SaltWater.getFluid(3_000), Materials.Phenol.getFluid(2_000),",
+    "fait": "Waste Liquid à la Distillation Tower : Salt Water, Phenol, et Hydrochloric Acid à la ligne suivante",
+    "ligne": 218
+  },
+  "C9072": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Chrome, 3),",
+    "fait": "Waste Liquid : 3 Chrome par 10 000 L",
+    "ligne": 220
+  },
+  "C9073": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.galliumHydroxide.get(OrePrefixes.dust, 7),",
+    "fait": "7 Gallium Hydroxide et 3 Sodium",
+    "ligne": 355
+  },
+  "C9074": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Gallium, 1),",
+    "fait": "1 Gallium",
+    "ligne": 358
+  },
+  "C9075": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.SodiumHydroxide, 9))",
+    "fait": "9 Sodium Hydroxide",
+    "ligne": 359
+  },
+  "C9076": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_LV)",
+    "fait": "LV",
+    "ligne": 361
+  },
+  "C9077": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.IndiumGalliumPhosphide, 3))",
+    "fait": "Indium Gallium Phosphide : 6 Indium Phosphate et 7 Gallium Hydroxide pour 3",
+    "ligne": 433
+  },
+  "C9080": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": ".itemInputs(Materials.Antimony.getDust(8))",
+    "fait": "8 Antimony, circuit 24",
+    "ligne": 1436
+  },
+  "C9081": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "GGMaterial.ether.getFluidOrGas(1_000),",
+    "fait": "1 000 L d’Ether",
+    "ligne": 1439
+  },
+  "C9082": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "Materials.Fluorine.getGas(40_000),",
+    "fait": "40 000 L de Fluorine",
+    "ligne": 1440
+  },
+  "C9083": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "Materials.Ice.getSolid(8_000))",
+    "fait": "8 000 L d’Ice fondue",
+    "ligne": 1441
+  },
+  "C9084": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": ".fluidOutputs(GGMaterial.antimonyPentafluorideSolution.getFluidOrGas(8_000))",
+    "fait": "8 000 L d’Antimony Pentafluoride Solution",
+    "ligne": 1442
+  },
+  "C9085": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "IV, 40 s à la ligne précédente",
+    "ligne": 1444
+  },
+  "C9086": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "GGMaterial.antimonyPentafluorideSolution.getFluidOrGas(4_000),",
+    "fait": "Distillation : 4 000 L",
+    "ligne": 1448
+  },
+  "C9087": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "new FluidStack[] { GGMaterial.antimonyPentafluoride.getFluidOrGas(4_000),",
+    "fait": "Distillation : 4 000 L d’Antimony Pentafluoride",
+    "ligne": 1449
+  },
+  "C9088": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "GGMaterial.ether.getFluidOrGas(500) },",
+    "fait": "Distillation : 500 L d’Ether rendus",
+    "ligne": 1450
+  },
+  "C9089": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "TierEU.RECIPE_MV);",
+    "fait": "Distillation : MV, 5 s à la ligne précédente",
+    "ligne": 1453
+  },
+  "C9090": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": "Materials.HydrofluoricAcid.getFluid(1_000))",
+    "fait": "1 000 L d’Hydrofluoric Acid pour 1 000 L d’Antimony Pentafluoride",
+    "ligne": 580
+  },
+  "C9091": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.fluoroantimonicAcid.getFluidOrGas(1_000))",
+    "fait": "1 000 L de Fluoroantimonic Acid",
+    "ligne": 581
+  },
+  "C9092": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".duration(42 * SECONDS)",
+    "fait": "42 secondes, EV à la ligne suivante",
+    "ligne": 582
+  },
+  "C9093": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".fluidInputs(Materials.Ethanol.getFluid(1_000), Materials.SulfuricAcid.getFluid(1_000))",
+    "fait": "Ether : 1 000 L d’Ethanol et 1 000 L de Sulfuric Acid",
+    "ligne": 491
+  },
+  "C9094": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.ether.getFluidOrGas(500), Materials.DilutedSulfuricAcid.getFluid(1_500))",
+    "fait": "Ether : 500 L, avec 1 500 L de Diluted Sulfuric Acid",
+    "ligne": 492
+  },
+  "C9099": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FluidExtractorRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Ice.getSolid(1000L))",
+    "fait": "Fluid Extractor : 1 Ice Dust donne 1 000 L d’Ice fondue",
+    "ligne": 486
+  },
+  "C9100": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(Materials.SeedOil.getFluid(3_000))",
+    "fait": "2-Ethyl-1-Hexanol : 3 000 L de Seed Oil, avec une plaque de cuivre non consommée",
+    "ligne": 167
+  },
+  "C9101": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.towEthyl1Hexanol.getFluidOrGas(1_000))",
+    "fait": "1 000 L de 2-Ethyl-1-Hexanol",
+    "ligne": 169
+  },
+  "C9102": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Sodium, 2))",
+    "fait": "P-507 : 2 Sodium",
+    "ligne": 176
+  },
+  "C9103": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.towEthyl1Hexanol.getFluidOrGas(2_000),",
+    "fait": "P-507 : 2 000 L de 2-Ethyl-1-Hexanol, avec 1 000 L de Phosphoric Acid et 2 000 L d’Ethanol",
+    "ligne": 178
+  },
+  "C9104": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.P507.getFluidOrGas(1_000))",
+    "fait": "1 000 L de P-507",
+    "ligne": 181
+  },
+  "C9105": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "Materials.Hydrogen.getCells(8))",
+    "fait": "2-Ethyl-1-Hexanol : 8 cellules d’Hydrogen",
+    "ligne": 166
+  },
+  "C9106": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".duration(1 * MINUTES)",
+    "fait": "P-507 : 1 minute, EV à la ligne suivante",
+    "ligne": 182
+  },
+  "C9110": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GGMaterial.enrichedNaquadahEarth.get(OrePrefixes.dust, 4))",
+    "fait": "4 Enriched-Naquadah Oxide Mixture",
+    "ligne": 272
+  },
+  "C9111": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(GGMaterial.P507.getFluidOrGas(1_000), Materials.SulfuricAcid.getFluid(18_000))",
+    "fait": "1 000 L de P-507 et 18 000 L de Sulfuric Acid",
+    "ligne": 273
+  },
+  "C9112": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.enrichedNaquadahRichSolution.getFluidOrGas(4_000),",
+    "fait": "4 000 L d’Enriched-Naquadah-Rich Solution",
+    "ligne": 275
+  },
+  "C9113": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.wasteLiquid.getFluidOrGas(1_000))",
+    "fait": "1 000 L de Waste Liquid",
+    "ligne": 276
+  },
+  "C9114": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.naquadahEarth.get(OrePrefixes.dust, 1),",
+    "fait": "1 Naquadah Oxide Mixture",
+    "ligne": 278
+  },
+  "C9115": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.triniumSulphate.get(OrePrefixes.dust, 1))",
+    "fait": "1 Trinium Sulphate",
+    "ligne": 279
+  },
+  "C9116": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".duration(20 * SECONDS)",
+    "fait": "20 s, EV à la ligne suivante",
+    "ligne": 280
+  },
+  "C9117": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.SodiumHydroxide, 60))",
+    "fait": "60 Sodium Hydroxide",
+    "ligne": 295
+  },
+  "C9118": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(GGMaterial.enrichedNaquadahRichSolution.getFluidOrGas(10_000))",
+    "fait": "10 000 L d’Enriched-Naquadah-Rich Solution",
+    "ligne": 296
+  },
+  "C9119": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(GGMaterial.concentratedEnrichedNaquadahSludge.get(OrePrefixes.dust, 8))",
+    "fait": "8 Concentrated Enriched-Naquadah Sludge",
+    "ligne": 297
+  },
+  "C9120": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.P507.getFluidOrGas(2_500))",
+    "fait": "2 500 L de P-507 rendus",
+    "ligne": 298
+  },
+  "C9121": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "HV, 50 s à la ligne précédente",
+    "ligne": 300
+  },
+  "C9122": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GGMaterial.concentratedEnrichedNaquadahSludge.get(OrePrefixes.dust, 16))",
+    "fait": "16 Concentrated Enriched-Naquadah Sludge",
+    "ligne": 304
+  },
+  "C9123": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.enrichedNaquadahSulphate.get(OrePrefixes.dust, 37),",
+    "fait": "64 + 64 + 37 Enriched-Naquadah Sulphate",
+    "ligne": 308
+  },
+  "C9124": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "WerkstoffLoader.Sodiumsulfate.get(OrePrefixes.dust, 12),",
+    "fait": "64 + 64 + 12 Sodium Sulfate",
+    "ligne": 311
+  },
+  "C9125": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.lowQualityNaquadriaSulphate.get(OrePrefixes.dust, 2))",
+    "fait": "2 Low Quality Naquadria Sulphate",
+    "ligne": 312
+  },
+  "C9126": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(NKE_RANGE, computeRangeNKE(480, 460))",
+    "fait": "Enriched Naquadah : fenêtre de 460 à 480 MeV",
+    "ligne": 315
+  },
+  "C9127": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".duration(6 * SECONDS)",
+    "fait": "6 secondes",
+    "ligne": 313
+  },
+  "C9128": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.enrichedNaquadahSulphate.get(OrePrefixes.dust, 11),",
+    "fait": "11 Enriched-Naquadah Sulphate, et 2 Zinc à la ligne suivante",
+    "ligne": 321
+  },
+  "C9129": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "WerkstoffLoader.ZincSulfate.get(OrePrefixes.dust, 12))",
+    "fait": "1 lingot chaud d’Enriched Naquadah et 12 Zinc Sulfate",
+    "ligne": 325
+  },
+  "C9130": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(COIL_HEAT, 7500)",
+    "fait": "7 500 K, IV, 5 s (lignes voisines)",
+    "ligne": 328
+  },
+  "C9131": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(WerkstoffLoader.ZincSulfate.get(OrePrefixes.dust, 6))",
+    "fait": "6 Zinc Sulfate",
+    "ligne": 286
+  },
+  "C9132": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(Materials.SulfuricAcid.getFluid(1_000))",
+    "fait": "1 000 L de Sulfuric Acid, et 1 Zinc à la ligne suivante",
+    "ligne": 288
+  },
+  "C9133": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GGMaterial.triniumSulphate.get(OrePrefixes.dust, 6))",
+    "fait": "6 Trinium Sulphate",
+    "ligne": 333
+  },
+  "C9134": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Trinium, 1))",
+    "fait": "1 Trinium, avec 1 000 L de Sulfuric Acid",
+    "ligne": 336
+  },
+  "C9135": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CentrifugeRecipes.java",
+    "extrait": "GTValues.RA.stdBuilder().itemInputs(GTOreDictUnificator.get(OrePrefixes.dust.get(Materials.DeepIron), 4L))",
+    "fait": "4 Deep Iron",
+    "ligne": 557
+  },
+  "C9136": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CentrifugeRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Trinium, 1L))",
+    "fait": "1 Trinium, avec 3 Iron",
+    "ligne": 560
+  },
+  "C9137": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CentrifugeRecipes.java",
+    "extrait": ".duration(40 * SECONDS).eut(TierEU.RECIPE_LuV).addTo(centrifugeRecipes);",
+    "fait": "40 secondes, LuV",
+    "ligne": 561
+  },
+  "C9138": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(70 * SECONDS).eut(TierEU.RECIPE_LuV).metadata(COIL_HEAT, 7200).metadata(ADDITIVE_AMOUNT, 1000)",
+    "fait": "Trinium : 7 200 K, 70 s, LuV",
+    "ligne": 304
+  },
+  "C9139": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Trinium, 1L),",
+    "fait": "Naquadah Alloy : 1 Trinium pour 2 Naquadah et 1 Carbon",
+    "ligne": 564
+  },
+  "C9140": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GGMaterial.naquadriaEarth.get(OrePrefixes.dust, 4))",
+    "fait": "4 Naquadria Oxide Mixture",
+    "ligne": 342
+  },
+  "C9141": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(Materials.PhosphoricAcid.getFluid(4_000))",
+    "fait": "4 000 L de Phosphoric Acid",
+    "ligne": 343
+  },
+  "C9142": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.lowQualityNaquadriaPhosphate.get(OrePrefixes.dust, 4))",
+    "fait": "4 Low Quality Naquadria Phosphate, avec 6 Indium Phosphate",
+    "ligne": 346
+  },
+  "C9143": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".outputChances(2000, 10000)",
+    "fait": "Indium Phosphate : 20 % de chance",
+    "ligne": 347
+  },
+  "C9144": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM)",
+    "fait": "Centrifugation ZPM, 20 s à la ligne précédente",
+    "ligne": 349
+  },
+  "C9145": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.lowQualityNaquadriaPhosphate.get(OrePrefixes.dust, 10),",
+    "fait": "10 Low Quality Naquadria Phosphate",
+    "ligne": 379
+  },
+  "C9146": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "Materials.SulfuricAcid.getCells(30))",
+    "fait": "30 cellules de Sulfuric Acid",
+    "ligne": 380
+  },
+  "C9147": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.naquadriaRichSolution.getFluidOrGas(9_000))",
+    "fait": "9 000 L de Naquadria-Rich Solution",
+    "ligne": 381
+  },
+  "C9148": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Barite, 1), ItemList.Cell_Empty.get(30))",
+    "fait": "1 Barite et 30 cellules vides",
+    "ligne": 382
+  },
+  "C9149": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "IV, 50 s à la ligne précédente",
+    "ligne": 384
+  },
+  "C9150": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.naquadriaSulphate.get(OrePrefixes.dust, 44),",
+    "fait": "44 Naquadria Sulphate",
+    "ligne": 389
+  },
+  "C9151": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.lowQualityNaquadriaSulphate.get(OrePrefixes.dust, 6))",
+    "fait": "6 Low Quality Naquadria Sulphate",
+    "ligne": 390
+  },
+  "C9152": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(NKE_RANGE, computeRangeNKE(1100, 1050))",
+    "fait": "Naquadria : fenêtre de 1 050 à 1 100 MeV",
+    "ligne": 394
+  },
+  "C9153": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemInputs(GGMaterial.lowQualityNaquadriaSulphate.get(OrePrefixes.dust, 3), Materials.Water.getCells(3))",
+    "fait": "3 Low Quality Naquadria Sulphate et 3 cellules d’eau",
+    "ligne": 398
+  },
+  "C9154": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(GGMaterial.P507.getFluidOrGas(500))",
+    "fait": "500 L de P-507",
+    "ligne": 399
+  },
+  "C9155": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.lowQualityNaquadriaSolution.getFluidOrGas(3_500))",
+    "fait": "3 500 L de Low Quality Naquadria Solution",
+    "ligne": 400
+  },
+  "C9156": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "EV, 25 s à la ligne précédente",
+    "ligne": 403
+  },
+  "C9157": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.lowQualityNaquadriaSolution.getFluidOrGas(7_000),",
+    "fait": "Distillation de 7 000 L",
+    "ligne": 407
+  },
+  "C9158": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "new FluidStack[] { GGMaterial.P507.getFluidOrGas(1_000),",
+    "fait": "1 000 L de P-507 rendus",
+    "ligne": 408
+  },
+  "C9159": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.naquadriaRichSolution.getFluidOrGas(5_400), Materials.DilutedSulfuricAcid.getFluid(12_000) },",
+    "fait": "5 400 L de Naquadria-Rich Solution et 12 000 L de Diluted Sulfuric Acid",
+    "ligne": 409
+  },
+  "C9160": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.enrichedNaquadahEarth.get(OrePrefixes.dust, 2),",
+    "fait": "2 Enriched-Naquadah Oxide Mixture",
+    "ligne": 410
+  },
+  "C9161": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "TierEU.RECIPE_IV);",
+    "fait": "IV, 25 s à la ligne précédente",
+    "ligne": 412
+  },
+  "C9162": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.naquadriaSulphate.get(OrePrefixes.dust, 11),",
+    "fait": "11 Naquadria Sulphate, et 2 Magnesium à la ligne suivante",
+    "ligne": 417
+  },
+  "C9163": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.magnesiumSulphate.get(OrePrefixes.dust, 12))",
+    "fait": "1 lingot chaud de Naquadria et 12 Magnesium Sulphate",
+    "ligne": 421
+  },
+  "C9164": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(COIL_HEAT, 9100)",
+    "fait": "9 100 K, ZPM, 5 s (lignes voisines)",
+    "ligne": 424
+  },
+  "C9165": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "Materials.Naquadria.getMolten(9 * INGOTS),",
+    "fait": "Moteur UV : 9 lingots de Naquadria fondue",
+    "ligne": 112
+  },
+  "C9166": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Naquadah, 9))",
+    "fait": "9 Naquadah à la Centrifuge",
+    "ligne": 485
+  },
+  "C9167": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".outputChances(5000, 1000)",
+    "fait": "50 % de 2 Enriched-Naquadah Oxide Mixture, 10 % de 2 Naquadria Oxide Mixture",
+    "ligne": 489
+  },
+  "C9168": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".duration(24 * MINUTES)",
+    "fait": "24 minutes",
+    "ligne": 490
+  },
+  "C9170": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": ".beginVariableStructureBlock(5, 5, 6, 256, 5, 5, false)",
+    "fait": "Neutron Activator : 5 × 5, 6 blocs de haut au minimum",
+    "ligne": 202
+  },
+  "C9171": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": ".addCasing(\"32\", StatCollector.translateToLocal(\"gt.mbtt.structure.any_tiered_glass\"), false)",
+    "fait": "32 blocs de verre",
+    "ligne": 211
+  },
+  "C9172": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": ".addCasing(\"18\", StatCollector.translateToLocal(\"gt.blockcasings2.6.name\"), false)",
+    "fait": "18 Processor Machine Casings",
+    "ligne": 213
+  },
+  "C9173": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": ".addCasing(\"16\", OrePrefixes.frameGt.getLocalizedNameForItem(Materials.Steel), false)",
+    "fait": "16 Steel Frame Boxes",
+    "ligne": 214
+  },
+  "C9174": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": ".addCasing(\"4\", StatCollector.translateToLocal(\"speedingPipe.name\"), false)",
+    "fait": "4 Speeding Pipe Casings",
+    "ligne": 215
+  },
+  "C9175": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": ".addCasing(\"7-27\", StatCollector.translateToLocal(\"gt.blockcasings4.1.name\"), false)",
+    "fait": "7 à 27 Clean Stainless Steel Machine Casings",
+    "ligne": 212
+  },
+  "C9177": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "gregtech.api.enums.HatchElement.OutputHatch,",
+    "fait": "Bord du bas : sorties, maintenance, accélérateurs et capteurs",
+    "ligne": 258
+  },
+  "C9178": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "gregtech.api.enums.HatchElement.InputHatch,",
+    "fait": "Bord du haut : entrées et maintenance",
+    "ligne": 242
+  },
+  "C9179": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": ".setDuration((int) Math.ceil(recipe.mDuration * GTUtility.powInt(0.9f, height - 4)))",
+    "fait": "Chaque étage au-delà de 4 : durée × 0,9",
+    "ligne": 128
+  },
+  "C9180": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "* GTUtility.powInt(0.95, height - 4),",
+    "fait": "Chaque étage au-delà de 4 : gain d’énergie × 0,95",
+    "ligne": 370
+  },
+  "C9181": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "return OverclockCalculator.ofNoOverclock(recipe)",
+    "fait": "Pas d’overclock",
+    "ligne": 127
+  },
+  "C9182": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "if (mProgresstime < mMaxProgresstime && (eV > mCeil || eV < mFloor)) {",
+    "fait": "Une seule sortie de fenêtre pendant la recette suffit",
+    "ligne": 388
+  },
+  "C9183": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "this.mOutputItems = new ItemStack[] { ItemRefer.Radioactive_Waste.get(4) };",
+    "fait": "La sortie devient 4 Radioactive Waste",
+    "ligne": 390
+  },
+  "C9184": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "this.eV -= 72000;",
+    "fait": "À l’arrêt des accélérateurs : 72 keV perdus par seconde",
+    "ligne": 376
+  },
+  "C9185": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "return 1200000000;",
+    "fait": "Énergie maximale : 1 200 MeV",
+    "ligne": 327
+  },
+  "C9186": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "if (this.eV > maxNeutronKineticEnergy()) doExplosion(4 * 32);",
+    "fait": "Explosion au-dessus",
+    "ligne": 382
+  },
+  "C9187": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "if (baseTile != null && baseTile.isActive() && this.getRepairStatus() == this.getIdealStatus()) {",
+    "fait": "Les accélérateurs ne comptent que si la maintenance est parfaite",
+    "ligne": 366
+  },
+  "C9188": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "if (input.isItemEqual(Materials.Graphite.getDust(1)) || input.isItemEqual(Materials.Beryllium.getDust(1))) {",
+    "fait": "Graphite ou Beryllium en poudre servent de modérateur",
+    "ligne": 398
+  },
+  "C9189": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "int consume = Math.min(this.eV / 10000000, input.stackSize);",
+    "fait": "Modérateur : 1 poudre par 10 MeV, toute la pile y passe",
+    "ligne": 399
+  },
+  "C9190": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "return true;",
+    "fait": "Batch Mode actif par défaut",
+    "ligne": 347
+  },
+  "C9191": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "parametrization.trySetParameters(batchSetting.hatchId(), batchSetting.parameterId(), 1);",
+    "fait": "Le coupe-fil désactive le Batch Mode",
+    "ligne": 167
+  },
+  "C9192": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/GTMetaTileEntity/MTENeutronAccelerator.java",
+    "extrait": "return (int) (V[mTier] * 8 / 10);",
+    "fait": "Neutron Accelerator : 80 % de la tension du tier par tick",
+    "ligne": 36
+  },
+  "C9193": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTENeutronActivator.java",
+    "extrait": "(R.nextInt(tHatch.getMaxEUConsume() + 1) + tHatch.getMaxEUConsume()) * 10",
+    "fait": "Gain par tick : entre 10 et 20 eV par EU",
+    "ligne": 369
+  },
+  "C9194": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/GTMetaTileEntity/MTENeutronAccelerator.java",
+    "extrait": "return 2;",
+    "fait": "Neutron Accelerator : 2 A",
+    "ligne": 111
+  },
+  "C9195": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/GTMetaTileEntity/MTENeutronSensor.java",
+    "extrait": "isOn = (eV >= threshold) ^ inverted;",
+    "fait": "Neutron Sensor : signal au-dessus du seuil, inversable",
+    "ligne": 166
+  },
+  "C9196": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".itemInputs(ItemRefer.HiC_T2.get(2), ItemList.Emitter_EV.get(2), ItemRefer.Neutron_Source.get(1))",
+    "fait": "Neutron Activator : 2 Hi-Computation Station Mk-II, 2 Emitters EV, 1 Neutron Source",
+    "ligne": 1346
+  },
+  "C9197": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".addTo(GoodGeneratorRecipeMaps.preciseAssemblerRecipes);",
+    "fait": "Neutron Activator : recette de Precise Assembler",
+    "ligne": 1354
+  },
+  "C9198": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV)",
+    "fait": "Hi-Computation Station Mk-II : voltage LuV",
+    "ligne": 1059
+  },
+  "C9199": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEPreciseAssembler.java",
+    "extrait": "logic.setMaxTierSkips(0);",
+    "fait": "Precise Assembler : aucun saut de tier",
+    "ligne": 235
+  },
+  "Q9000": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/YourFirstNaquada-AAAAAAAAAAAAAAAAAAAGgw==.json",
+    "extrait": "too complex and does not fit in IV",
+    "fait": "La quête déconseille la ligne complète en IV",
+    "ligne": 20
+  },
+  "Q9001": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/P507-AAAAAAAAAAAAAAAAAAALdw==.json",
+    "extrait": "can be 100% recycled",
+    "fait": "Le P-507 se recycle entièrement : pas besoin d’une ligne",
+    "ligne": 20
+  },
+  "Q9002": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/EnrichedNaquadah-AAAAAAAAAAAAAAAAAAALaA==.json",
+    "extrait": "is much shorter than the Naquadah line",
+    "fait": "La ligne d’Enriched Naquadah est plus courte",
+    "ligne": 20
+  },
+  "Q9003": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/EnrichedNaquadah-AAAAAAAAAAAAAAAAAAALaA==.json",
+    "extrait": "something you will need for Trinium Coils",
+    "fait": "Enriched Naquadah : pour le Prismatic Naquadah des coils Trinium",
+    "ligne": 20
+  },
+  "Q9004": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/EnrichedNaquadah-AAAAAAAAAAAAAAAAAAALZw==.json",
+    "extrait": "you can fully recycle the zinc",
+    "fait": "Le Zinc se recycle entièrement",
+    "ligne": 20
+  },
+  "Q9005": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/NeutronAccelerat-AAAAAAAAAAAAAAAAAAALeg==.json",
+    "extrait": "You can use a controller cover to stop it",
+    "fait": "Une Machine Controller Cover arrête l’accélérateur",
+    "ligne": 20
+  },
+  "Q9006": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/NeutronSensor-AAAAAAAAAAAAAAAAAAALeQ==.json",
+    "extrait": "enter the threshold value in eV",
+    "fait": "Neutron Sensor : seuil en eV",
+    "ligne": 20
+  },
+  "Q9007": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/NeutronActivator-AAAAAAAAAAAAAAAAAAALeA==.json",
+    "extrait": "still consume your input material but output trash",
+    "fait": "Hors de la fenêtre : entrées perdues",
+    "ligne": 20
+  },
+  "Q9008": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/SiliconBoule-AAAAAAAAAAAAAAAAAAALgA==.json",
+    "extrait": "It takes less time than with naquadah ingots",
+    "fait": "Boule de silicium : plus vite avec le Naquadahine",
+    "ligne": 20
+  },
+  "Q9009": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/MercuryTrip-AAAAAAAAAAAAAAAAAAAGtA==.json",
+    "extrait": "Grab a ton of it so you can get trinium out of it",
+    "fait": "Deep Iron de Mercury : la source de Trinium",
+    "ligne": 20
+  },
+  "Q9010": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/Onceagain-AAAAAAAAAAAAAAAAAAALig==.json",
+    "extrait": "Most naquadria can be concentrated again",
+    "fait": "La Naquadria de basse qualité se reconcentre",
+    "ligne": 20
+  },
+  "Q9011": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/NNQQNQQ-AAAAAAAAAAAAAAAAAAALhg==.json",
+    "extrait": "You have to build a line for it",
+    "fait": "La Naquadria demande sa propre ligne",
+    "ligne": 20
+  }
+}

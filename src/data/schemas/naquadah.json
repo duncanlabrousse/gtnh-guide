@@ -1,0 +1,55 @@
+{
+  "naquadah-activateur": {
+    "alt": "Un Neutron Activator de 5 × 5 et 6 blocs de haut, contrôleur au sud. Un câble vert dessert ses deux hatches de sortie, monte le long de la face ouest et alimente l’Input Hatch du dernier étage. Au sud, un ME Drive et une ME Dual Interface verte, lue par un ME Storage Bus cyan. À l’est, deux Neutron Sensors, un Neutron Accelerator et son câble EU.",
+    "canaux": 1,
+    "symboles": {
+      "d": "casing",
+      "F": "casing",
+      "g": "casing",
+      "P": "casing",
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "1": "hatch-me-sortie:s@B",
+      "2": "hatch-me-fluide:s@B",
+      "a": "hatch-energie:e",
+      "n": "maintenance:e",
+      "h": "hatch-entree-fluide:o",
+      "b": "smart@B",
+      "x": "smart@B+export-bus-fluide:e",
+      "i": "interface@B",
+      "D": "drive@B",
+      "y": "smart+storage-bus:e",
+      "z": "smart+fibre:e"
+    },
+    "noms": {
+      "#": "Clean Stainless Steel Machine Casing",
+      "d": "Processor Machine Casing",
+      "F": "Steel Frame Box",
+      "g": "Verre",
+      "P": "Speeding Pipe Casing",
+      "K": "Neutron Activator",
+      "a": "Neutron Accelerator",
+      "n": "Neutron Sensor",
+      "i": "ME Dual Interface"
+    },
+    "vues": [
+      {
+        "titre": "Un Neutron Activator et son raccord : 5 canaux dans le sous-réseau, 1 en face",
+        "etages": [
+          [".........", "..#####..", "..#ddd#..", ".b#dddn..", ".b#dddn..", ".b12Kmae.", ".bbb...e.", "zb.D...e.", "yi.....e."],
+          [".........", "..F...F..", "...ggg...", ".b.gPg...", "...ggg...", "..F...F..", ".........", ".........", "........."],
+          [".........", "..F...F..", "...ggg...", ".b.gPg...", "...ggg...", "..F...F..", ".........", ".........", "........."],
+          [".........", "..F...F..", "...ggg...", ".b.gPg...", "...ggg...", "..F...F..", ".........", ".........", "........."],
+          [".........", "..F...F..", "...ggg...", ".b.gPg...", "...ggg...", "..F...F..", ".........", ".........", "........."],
+          [".........", "..#####..", "..#ddd#..", ".xhddd#..", "..#ddd#..", "..#####..", ".........", ".........", "........."]
+        ],
+        "etiquettes": [
+          { "x": 4.5, "y": 6.8, "z": 3.5, "texte": "Neutron Activator" },
+          { "x": 1.5, "y": 1.9, "z": 8.5, "texte": "Raccord" },
+          { "x": 7.5, "y": 1.6, "z": 3.5, "texte": "2 capteurs" }
+        ],
+        "angle": [0.6, 0.7]
+      }
+    ]
+  }
+}
