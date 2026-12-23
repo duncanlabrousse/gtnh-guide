@@ -127,6 +127,12 @@ for (const [n, a, b, c] of [['Eu', '#1c1c20', '#3a3a42', '#c8452f'], ['Fluide', 
   t[`coeur-smart-${n}`] = await dessin(r(0, 0, 16, 16, a) + r(6, 6, 4, 4, c));
 }
 
+const vitre = r(0, 0, 16, 16, '#a9d3df') + r(1, 1, 14, 14, '#c9e8f0') + [[3, 8], [4, 7], [5, 6], [6, 5], [7, 4], [8, 3], [8, 12], [9, 11], [10, 10], [11, 9], [12, 8]].map(([x, y]) => r(x, y, 2, 1, '#f4fcff')).join('');
+t.verre = await dessin(vitre + r(0, 0, 16, 1, '#7fa9b6') + r(0, 15, 16, 1, '#7fa9b6') + r(0, 0, 1, 16, '#7fa9b6') + r(15, 0, 1, 16, '#7fa9b6'));
+const diagonales = Array.from({ length: 12 }, (_, i) => r(i + 2, i + 2, 2, 1, '#9aa5ad') + r(12 - i, i + 2, 2, 1, '#9aa5ad')).join('');
+t.cadre = await dessin(r(0, 0, 16, 16, '#1b2126') + diagonales + r(0, 0, 16, 2, '#9aa5ad') + r(0, 14, 16, 2, '#7b868e') + r(0, 0, 2, 16, '#9aa5ad') + r(14, 0, 2, 16, '#7b868e'));
+t.pierre = await dessin(r(0, 0, 16, 16, '#77736c') + r(1, 1, 14, 14, '#8d8980') + r(3, 3, 10, 10, '#a09b90') + r(6, 6, 4, 4, '#6b665d'));
+
 const noms = Object.keys(t);
 const cote = Math.ceil(Math.sqrt(noms.length));
 mkdirSync(`${R}public/textures`, { recursive: true });

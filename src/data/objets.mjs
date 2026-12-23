@@ -41,6 +41,9 @@ export const objets = {
   'bus-entree': { nom: 'Input Bus', genre: 'hatch' },
   'bus-sortie': { nom: 'Output Bus', genre: 'hatch' },
   coffre: { nom: 'Super Chest', genre: 'coffre' },
+  verre: { nom: 'Verre', genre: 'machine' },
+  cadre: { nom: 'Frame Box', genre: 'machine' },
+  pierre: { nom: 'Bloc de pierre taillée', genre: 'machine' },
 };
 
 // Pièces posées sur une face de câble.

@@ -62,7 +62,7 @@ export const textes = (lang) => mots[lang === 'en' ? 'en' : 'fr'];
 // Noms du catalogue (objets.mjs) qui ne sont pas déjà en anglais.
 const catalogue = {
   'ME Controller désactivé': 'Disabled ME Controller', 'Machine GregTech': 'GregTech machine', 'Casing du multibloc': 'Multiblock casing',
-  'Contrôleur du multibloc': 'Multiblock controller', 'Câble EU': 'EU cable', 'Générateur': 'Generator', 'ME Interface (plaque)': 'ME Interface (panel)',
+  'Contrôleur du multibloc': 'Multiblock controller', 'Câble EU': 'EU cable', 'Générateur': 'Generator', 'Verre': 'Glass', 'Bloc de pierre taillée': 'Cut stone block', 'ME Interface (plaque)': 'ME Interface (panel)',
   ' du réseau porteur': ' (carrier network)', ' du sous-réseau': ' (subnet)', ' du second sous-réseau': ' (second subnet)',
 };
 export const nomAnglais = (lang, nom) => {
