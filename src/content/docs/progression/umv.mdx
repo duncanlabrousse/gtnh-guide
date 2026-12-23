@@ -1,0 +1,260 @@
+---
+title: "UMV et la Stargate"
+description: "Traverser l'UMV en 2.9.3 : SpaceTime en masse, circuits Quantum, Eye of Harmony, Universium, Magmatter, puis l'UXV et la Stargate."
+---
+
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **Objectif de sortie** : de l'Universium, du MHDCSM et du Magmatter. Le Magmatter ouvre l'UXV,<Ref id="Q11200" /> dernier tier avant la Stargate.<Ref id="Q11201" />
+- **Tier conseillé** : avoir fini l'[UIV](/progression/uiv/), avec la seconde recette de SpaceTime et une chaîne BEC en marche.
+- **Prérequis** : circuits Pico, BHC, Forge of the Gods commencée, réseau d'énergie sans fil.
+- **À retenir** : ce tier tourne autour de l'Eye of Harmony (EoH). Avant lui, tout dépend des circuits Quantum.<Conseil />
+
+Les sigles de l'UIV (DTPF, TPM, NAC, BHC, BEC, CoAL) sont expliqués sur [sa page](/progression/uiv/). MHDCSM veut dire Magnetohydrodynamically Constrained Star Matter. 1 TEU vaut 1 000 GEU.
+
+Le livre de quêtes prévient que ce tier n'est pas terminé et peut changer.<Ref id="Q11202" /> Il annonce aussi des recettes très lentes.<Ref id="Q11203" />
+
+## L'ordre conseillé
+
+1. **Pièces UMV**, en SpaceTime, puis Energy Hatch UMV.
+2. **CoAL en casings UMV**, pour économiser le SpaceTime.<Ref id="Q11204" />
+3. **Shirabon**, en continu et tout de suite : il est lent.<Ref id="Q11205" />
+4. **Circuits Quantum (UXV)**, puis Field Generators UMV. C'est le vrai verrou du tier.<Conseil />
+5. **Forge of the Gods** jusqu'au plasma, pour l'Hexanite.
+6. **Convergence** sur les DTPF.
+7. **Eye of Harmony** en T1, puis White Dwarf Matter, puis générateurs T4.
+8. **Black Dwarf Matter**, puis générateurs T7 et Universium.
+9. **Eternity**, puis **MHDCSM**.
+10. **Second anneau de la Forge**, puis Magmatter. Tu entres en UXV.
+
+:::caution[Un circuit au-dessus de ton tier]
+Un Field Generator UMV demande 4 circuits **UXV**.<Ref id="C11200" /> Le contrôleur de l'EoH prend 16 de ces générateurs.<Ref id="C11201" /> *Calcul : 16 × 4 = 64 circuits Quantum avant même de poser le premier bloc.*
+:::
+
+## Les pièces UMV
+
+| Élément | Valeur | Source |
+|---|---|---|
+| Recherche | 192 000 de calcul, à 256 par seconde | <Ref id="C11202 C11203" /> |
+| Fabrication | 50 s sous tension UIV | <Ref id="C11204 C11205" /> |
+| Fluides d'un moteur | 576 L d'Hypogen, 576 L de Celestial Tungsten, 2 592 L de Mutated Living Solder, 4 000 L de Dimensionally Shifted Superfluid | <Ref id="C11206 C11207 C11208 C11209" /> |
+| Solides d'un moteur, entre autres | 16 long rods de SpaceTime, 32 d'Attuned Tengam, 512 fils fins d'Hypogen | <Ref id="C11210 C11211 C11212" /> |
+| Energy Hatch UMV | 2 circuits UMV, 2 puces Zepto, 1 pompe UMV, sous tension UMV | <Ref id="C11213 C11214 C11215" /> |
+
+*Calculs : 192 000 ÷ 256 = 750 s ; 4 lingots × 144 = 576 L ; 18 × 144 = 2 592 L ; 8 piles × 64 = 512 fils.*
+
+**La CoAL UMV** se fabrique dans la chaîne BEC. Il en faut 43 casings,<Ref id="Q11206" /> et chacun prend 8 Robot Arms, 10 Pistons, 16 Motors, 8 circuits UMV et une plaque superdense de SpaceTime.<Ref id="C11216 C11217 C11218 C11219" />
+*Calcul : 43 × 8 = 344 Robot Arms et 344 circuits UMV.* Deux CoAL peuvent partager un mur de casings, si tu en retournes une.<Ref id="Q11207" />
+
+## Les circuits et les puces
+
+| Objet | Où | Ce qu'il faut prévoir | Source |
+|---|---|---|---|
+| Wafer Zepto | Beam Crafter, UIV | Wafer Atto, poussière de SpaceTime, 576 L de Creon, 576 L de Mellion, gravitons et glueballs | <Ref id="C11220 C11221 C11222 C11223 C11224" /> |
+| Puce Zepto | Laser, UMV, salle blanche | 2 puces par wafer, avec la lentille gravitationnelle | <Ref id="C11225" /> |
+| Circuit UXV (Quantum) | NAC, tension MAX, 400 s de base | 1 rack de 2 circuits Pico, 8 puces Zepto, 500 L de Space | <Ref id="C11226 C11227 C11228 C11229 C11230 C11231" /> |
+| Circuit MAX (Planck) | NAC, tension MAX, 600 s de base | Puces Yocto, Magmatter, Eternity, Universium | <Ref id="C11232 C11233 C11234 C11235 C11236" /> |
+
+- La matrice d'assemblage du NAC demande des casings de CoAL **UIV** pour le Quantum et **UMV** pour le Planck.<Ref id="C11237 C11238" /> Pour le Quantum, il en faut 20.<Ref id="Q11208" />
+- Tous les circuits spéciaux comptent dans le calibrage.<Ref id="Q11209" /> Garde un NAC pour cette famille.<Conseil />
+- Un circuit Quantum consomme 2 circuits Pico, donc 4 Optical Mainframes.<Ref id="C11227 C11239" /> *Calcul : 64 Quantum = 128 Pico = 256 Optical Mainframes.*
+
+## Les matériaux clés
+
+| Matériau | Recette | Piège | Source |
+|---|---|---|---|
+| Shirabon | DTPF, 13 500 K : 1 152 L de Metastable Oganesson, 2 304 L de Precious Metal Alloy, 288 L de SpaceTime, 5 000 L de résidu → 144 L | Bobines Eternal obligatoires, 1,5 GEU/t | <Ref id="C11240 C11241 C11242 C11243 C11244 C11245 C11246" /> |
+| Hexanite | Fusion MK-V : 576 L de plasma de redstone et 576 L d'Ichorium fondu → 576 L d'Unformed Hexanite | Le plasma de redstone demande la Forge of the Gods | <Ref id="C11247 C11248 C11249 Q11210" /> |
+| Boundless Cosmic Solder | Beam Crafter, UMV : 160 000 L d'Inactive Cosmic Solder, 2 304 L de SpaceTime, 64 Pseudo Stars, 2 nanites de Transcendent Metal → 160 000 L | Les nanites ne reviennent que dans 80 % des cas | <Ref id="C11250 C11251 C11252 C11253 C11254" /> |
+| Eternity | Quantum Force Transformer (QFT) | 25 % de réussite par essai, 20 736 L d'Universium pour les cinq premiers | <Ref id="Q11211 Q11212" /> |
+| MHDCSM | Electric Implosion Compressor, UXV : nanites de White Dwarf, Black Dwarf et Universium, 9 216 L de Raw Stellar Plasma → 2 304 L | Tu en recouvres des pièces en Eternity | <Ref id="C11255 C11256 C11257 C11258 Q11213" /> |
+| Magmatter | Forge of the Gods, module Heliofusion Exoticizer | Amélioration EE et un second module | <Ref id="Q11214 Q11215" /> |
+
+*Calculs : 8 lingots × 144 = 1 152 L ; 16 × 144 = 2 304 L ; 2 × 144 = 288 L ; 4 × 144 = 576 L ; 64 × 144 = 9 216 L.*
+
+- L'Inactive Cosmic Solder sort du TPM et demande 25 L de Raw Stellar Plasma pour 4 000 L.<Ref id="C11259 C11260" /> Il faut donc un premier passage de l'EoH.
+- Coule l'Hexanite à l'Exo-Foundry : le livre juge la Mass Solidifier trop lente.<Ref id="Q11216" />
+- La base du supraconducteur UMV sort de la DTPF avec des bobines Eternal : SpaceTime, Orundum, Hypogen, Titansteel, Dragonblood et plasma d'oxygène.<Ref id="C11261 C11262 C11263 C11264 C11265 C11266 C11267" />
+
+## L'Eye of Harmony
+
+### Le prix d'entrée
+
+| Élément | Quantité | Source |
+|---|---|---|
+| Multiblocs consommés | 16 Space Elevators, 4 Forges of the Gods, 4 DTPF | <Ref id="C11268 C11269" /> |
+| Machines consommées | 64 Quantum Computers, 64 Void Miners III, 64 Infinite Fluid Drilling Rigs | <Ref id="C11270 C11271 C11272" /> |
+| Pièces UMV | 16 Field Generators, 16 Robot Arms | <Ref id="C11201" /> |
+| Fluides | 144 000 L de Time, 144 000 L de Space, 147 456 L de Shirabon et autant de Metastable Oganesson | <Ref id="C11273 C11274" /> |
+| Recherche | 512 millions de calcul à 32 768 par seconde, sous 64 A en tension MAX | <Ref id="C11275 C11276 C11277" /> |
+| Fabrication | 400 minutes | <Ref id="C11278" /> |
+
+*Calculs : 16 stacks × 64 × 144 = 147 456 L ; 512 000 000 ÷ 32 768 = 15 625 s, soit 4 h 20.*
+
+La structure mesure 33 × 33 × 33.<Ref id="C11279" /> Elle prend 896 et 534 casings renforcés, 31 Infinite Spacetime Energy Boundary Casings et trois jeux de générateurs de champ :<Ref id="C11280 C11281 C11282" />
+
+| Générateur | Nombre | Effet par tier au-dessus du premier | Source |
+|---|---|---|---|
+| Spacetime Compression | 138 | Fixe le tier de planète accessible | <Ref id="C11283 C11284" /> |
+| Time Dilation | 168 | Temps divisé par 2, réussite − 9,25 points | <Ref id="C11285 C11286" /> |
+| Stabilisation | 48 | Réussite + 5 points, rendement − 5 points | <Ref id="C11287 C11288" /> |
+
+**Le coût réel d'un jeu.** Un générateur Stabilisation consomme un générateur de chacun des deux autres types.<Ref id="C11289" /> Chaque générateur Compression consomme un BHC complet.<Ref id="C11290" /> Un générateur de tier N demande N circuits UXV.<Ref id="C11291 C11292 C11293" />
+*Calcul : il faut fabriquer 138 + 48 = 186 Compression, 168 + 48 = 216 Dilation et 48 Stabilisation. Un jeu T1 prend 450 circuits UXV et 186 BHC. Un jeu T4 prend 1 800 circuits.*
+
+Un générateur ne contient pas celui du tier précédent.<Ref id="C11294 C11295 C11289" /> Tu peux donc passer de T1 à T4 sans fabriquer T2 ni T3.<Conseil />
+
+### Brancher l'EoH
+
+1. Pose **un** Input Bus classique et **deux** Input Hatches classiques. Les versions ME (stocking) et les Crafting Inputs sont refusés.<Ref id="C11296 C11297 C11298 C11299 C11300" />
+2. Pose un Output Bus (ME) et un Output Hatch (ME).<Ref id="C11301 C11302" /> Il n'y a pas d'Energy Hatch : l'énergie vient du réseau sans fil du propriétaire.<Ref id="C11303 C11304" />
+3. Insère le bloc de planète avec un clic droit sur le contrôleur. Il choisit la recette.<Ref id="C11305" />
+4. Mets un circuit programmé dans le bus : son numéro donne le nombre d'overclocks.<Ref id="C11306" />
+5. Dose l'hydrogène et l'hélium : 1 milliard de litres de chaque, multiplié par le tier de fusée de la planète plus un.<Ref id="C11307" />
+
+:::danger[Le trop-plein tue la recette]
+Un excès de fluide baisse la réussite **et** le rendement.<Ref id="C11308" /> La pénalité vaut 1 − exp(−(30 × excès)²).<Ref id="C11309" />
+*Calcul : 5 % de trop donnent 1 − exp(−2,25), soit 89 % de pénalité.* Coupe l'arrivée à la quantité exacte.<Conseil />
+:::
+
+Ces hatches refusent le stocking : sors les gaz de l'AE2 avec un Fluid Export Bus ou un Fluid Interface, et compte la dose avant de l'envoyer.<Conseil />
+
+### Monter les tiers
+
+| Compression | Ce que sort l'EoH | À quoi ça sert | Source |
+|---|---|---|---|
+| T1 à T3 | 1 152, 4 608 puis 18 432 L de White Dwarf Matter | Générateurs jusqu'au T4 | <Ref id="C11310 C11311 C11312 Q11217" /> |
+| T4 à T6 | 1 152, 4 608 puis 18 432 L de Black Dwarf Matter | Générateurs jusqu'au T7 | <Ref id="C11313 C11314 C11315 Q11218" /> |
+| T7 à T9 | 1 152, 4 608 puis 18 432 L d'Universium | Eternity, MHDCSM, pièces UXV | <Ref id="C11316 C11317 C11318" /> |
+
+- La réussite de base vaut 100 % moins 5 points par tier de fusée.<Ref id="C11319" /> *Calcul pour une planète de tier 7 avec tout au T7 : 65 % − 55,5 + 30 = 39,5 %.*<Ref id="Q11219 Q11220" />
+- Un compteur garantit une réussite après plusieurs échecs. Il repart à zéro si tu changes de recette.<Ref id="C11320" /> Reste sur la même planète.<Conseil />
+- Un échec rend du SpaceTime.<Ref id="C11321" />
+- L'EoH devient rentable en énergie quand tout est au T7.<Ref id="Q11221" /> Avant, il consomme l'essentiel de ta production.<Ref id="Q11222" />
+- Les générateurs T8 et T9 demandent des composants Resplendent, donc du MHDCSM.<Ref id="C11322 Q11223" />
+- Chaque passage donne aussi du Raw Stellar Plasma, la base du Stellar Catalyst.<Ref id="C11323 Q11224" /> Garde toujours une réserve.<Ref id="Q11225" />
+
+La durée de base chute au T5 : 100 000 s pour un générateur T1, 250 000 s pour un T4, 5 000 s pour un T5.<Ref id="C11324" /> *Calcul : 2 000 000, 5 000 000 et 100 000 ticks, divisés par 20.* Prévois beaucoup de nanites pour les quatre premiers tiers.<Conseil />
+
+## La Forge of the Gods, jusqu'au Magmatter
+
+| Amélioration | Shards, au moins | Ce qu'elle ouvre | Objets à fournir, entre autres | Source |
+|---|---|---|---|---|
+| GPCI | 5 | Plasmas | 8 ordinateurs de fusion MK-V | <Ref id="C11325 C11326" /> |
+| QGPIU | 10 | Quark Gluon Plasma | 4 TPM, 2 fusions compactes MK-V | <Ref id="C11327 C11328 C11329" /> |
+| CD | 41 | Second anneau, 4 modules | 32 Field Generators UMV, 8 Boundary Casings de l'EoH | <Ref id="C11330 C11331 C11332" /> |
+| EE | 68 | Magmatter | 2 cadres d'Universium, 48 Stabilisation T7, 32 Exoticizers, 64 Field Generators UMV | <Ref id="C11333 C11334 C11335 C11336 C11337" /> |
+| END | 80 | Troisième anneau, 4 modules | 64 Field Generators UXV, 4 Astral Arrays | <Ref id="C11338 C11339 C11340" /> |
+
+*Les shards sont des cumuls calculés sur le chemin le moins cher de l'arbre.*<Ref id="C11341" />
+
+- Un jalon de niveau N rapporte N × (N + 1) ÷ 2 shards.<Ref id="C11342" /> *Calcul : quatre jalons au niveau 4 donnent 40 shards. Il manque un shard pour CD : pousse un jalon au niveau 5.*
+- Le jalon de composition compte les types de modules et les anneaux.<Ref id="C11343" /> Pose un module de chaque type dès qu'il est débloqué.
+- EE demande des générateurs T7 et de l'Universium. Le Magmatter arrive donc **après** l'EoH T7, pas avant.<Ref id="C11334 C11335" />
+- Le module Magmatter consomme du Time, du Space et un plasma dans des quantités tirées au hasard.<Ref id="C11344 C11345" /> Il en sort 576 L par parallèle.<Ref id="C11346" />
+
+## Énergie et AE2
+
+- **Hatches sans fil.** Un hatch simple prend 4 circuits du tier **au-dessus**, 2 fils de SpaceTime et 1 Energised Tesseract.<Ref id="C11347 C11348 C11349" /> Donc 4 circuits UMV pour un hatch UIV, 4 circuits UXV pour un hatch UMV. Les versions 4A et plus demandent du Shirabon.<Ref id="Q11226 C11350" />
+- **Garde ton Dyson Swarm ou ton antimatière** pendant toute la montée de l'EoH.<Conseil />
+- **Convergence.** La Transdimensional Alignment Matrix donne des overclocks parfaits à une DTPF déjà à sa remise maximale.<Ref id="Q11227 Q11228" /> Elle prend 4 Field Generators UMV et 64 Robot Arms UMV.<Ref id="C11351 C11352" /> Elle consomme beaucoup de catalyseur.<Ref id="Q11229" />
+- **Subspace Cooling.** 20 L/s d'Infinity donnent un overclock parfait au Vacuum Freezer, 20 L/s de SpaceTime en donnent deux.<Ref id="Q11230" />
+- **Calcul sans fil.** Des hatches serveurs envoient le calcul à des hatches clients, sans câble.<Ref id="Q11231" />
+- **AE2.** Les commandes durent des heures : préfère des [stocks minimum](/ae2/stocks-minimum/) à des commandes géantes.<Conseil /> Isole la chaîne BEC et le NAC dans leurs [sous-réseaux](/ae2/sous-reseaux/).<Conseil />
+- **Moteur MK-IV du Space Elevator** : 18 modules, pour 4 moteurs et 1 circuit UIV.<Ref id="C11353 C11354 C11355" />
+
+## Quoi stocker
+
+Ces seuils sont des repères.<Conseil />
+
+| Produit | Réserve | Pourquoi |
+|---|---|---|
+| Circuits UXV | 500 | Un jeu T1 en prend 450 <Ref id="C11291 C11292 C11293" /> |
+| Shirabon | 300 000 L | 147 456 L pour le contrôleur de l'EoH <Ref id="C11274" /> |
+| Raw Stellar Plasma | 10 millions de L | Stellar Catalyst, puis EoH en parallèle <Ref id="Q11225 Q11224" /> |
+| Universium | 20 736 L **réservés** | Démarrer la boucle d'Eternity <Ref id="Q11212" /> |
+| Eternity | De quoi relancer la boucle | Pièces en MHDCSM <Ref id="Q11213" /> |
+
+## Ensuite : l'UXV et la Stargate
+
+Depuis la 2.8, **une seule** Stargate termine la partie.<Ref id="Q11232" />
+
+1. **CoAL UXV en premier** : chaque litre d'Universium compte.<Ref id="Q11233" /> Un casing demande des plaques denses de MHDCSM et de Magmatter.<Ref id="C11356 C11357" />
+2. **EoH au T9**, pour l'Universium.<Ref id="Q11234" /> Pour une planète T10, le livre conseille T9, T8 et T9 : la Dilation reste au T8 pour que l'énergie soit positive.<Ref id="Q11235" />
+3. **Astral Arrays**, pour lancer l'EoH en parallèle.<Ref id="Q11236" /> Il en faut 8 637 pour le maximum.<Ref id="C11358" /> L'EoH consomme alors du Raw Stellar Plasma, et la garantie contre les échecs disparaît.<Ref id="C11359 C11360" />
+4. **Humongous Input Hatch**, qui réduit l'attente entre deux cycles de l'EoH.<Ref id="Q11237" />
+5. **Circuits MAX**, avec un NAC calibré sur le Quantum.<Ref id="Q11238" />
+6. **Cellules univers** de l'AE2 : la base de la Stargate en consomme.<Ref id="Q11239 C11361" />
+
+### Ce que coûte une Stargate
+
+Les blocs se font sur la table 9 × 9 d'Avaritia.<Ref id="C11362" /> Il faut 8 Ring Blocks, 7 Chevron Blocks et 1 base.<Ref id="Q11240 Q11241" />
+
+:::caution[Le compte du livre est trompeur]
+La **base** consomme 8 Chevron Blocks de plus,<Ref id="C11363 C11364" /> et chaque Chevron Block consomme un Ring Block.<Ref id="C11365" /> *Calcul : 7 + 8 = 15 Chevron Blocks, et 8 + 15 = 23 Ring Blocks à fabriquer.*
+:::
+
+| Pièce BEC | Total pour l'anneau et la base | Circuits MAX par pièce | Source |
+|---|---|---|---|
+| Radiation Containment Plate | 509 | 16 | <Ref id="C11366 C11367" /> |
+| Stargate Chevron | 309 | 32 | <Ref id="C11368 C11369" /> |
+| Stargate Frame Part | 1 337 | Aucun, mais 4 Material Meshes | <Ref id="C11366 C11370" /> |
+
+*Calcul des plaques : 23 × 11 + 15 × 16 + 16 = 509. Chevrons : 23 × 3 + 15 × 4 × 4 = 309. Cadres : 23 × 19 + 15 × 4 × 15 = 1 337. Circuits MAX : 509 × 16 + 309 × 32 = 18 032, sans les autres pièces.*
+
+- Une plaque ou un chevron dure 8 000 000 s de base, un cadre la moitié.<Ref id="C11371 C11372" /> *Calcul : 8 000 000 ÷ 86 400 = 92,6 jours avec une seule nanite.* Les nanites en surplus accélèrent en proportion.<Ref id="C11373" /> Multiplie aussi les Nodes.
+- Le Core Crystal et le Controller Crystal cuisent chacun deux semaines de base, à 100 000 K et en tension MAX.<Ref id="C11374 C11375 C11376" /> Le premier boit 128 millions de litres de Stargate Crystal Slurry, le second 128 millions de MHDCSM.<Ref id="C11377 C11378" /> Aucune bobine n'atteint cette chaleur : c'est le travail du module Helioflare Power Forge, avec l'amélioration SEFCP. Sa chaleur vaut 12 601 + 1 000 × log(facteur de combustible) ÷ log(1,12).<Ref id="C11379 C11380 C11381" /> *Calcul : il faut un facteur d'environ 20 030.* Il faut donc aussi l'amélioration TSE, qui lève la limite de combustible, et du MHDCSM comme combustible.<Ref id="C11382 C11383 C11384" /> *À ce facteur, il en part 20 030 ÷ 25 = 801 L/s.*<Ref id="C11385" />
+- Le Core Crystal est requis pour la base.<Ref id="C11386" /> L'alimentation et le contrôleur ne servent qu'à **utiliser** la porte.<Ref id="Q11242" />
+
+La quête finale t'offre une seconde Stargate, pour relier les deux.<Ref id="Q11243 Q11244" />
+
+## Recommandé
+<Recommande>
+- Lance le Shirabon et les circuits Quantum le premier jour de l'UMV.
+- Mets de côté le premier Universium pour la boucle d'Eternity.<Ref id="Q11245" />
+- Fabrique des Nodes BEC en plus dès maintenant : les générateurs et la Stargate passent tous par là.<Conseil />
+</Recommande>
+
+## À éviter
+<AEviter>
+- Lancer un jeu complet de générateurs T2 : passe du T1 au T4.<Conseil />
+- Vider le Raw Stellar Plasma : l'EoH en parallèle en a besoin pour démarrer.<Ref id="Q11225" />
+- Changer de planète après une série d'échecs : la garantie repart de zéro.<Ref id="C11320" />
+</AEviter>
+
+## Pertes de temps classiques
+
+| Erreur | Ce que ça coûte | À la place |
+|---|---|---|
+| Découvrir les circuits UXV au moment du contrôleur de l'EoH | 64 circuits à 400 s de base <Ref id="C11201 C11230" /> | Lance-les avant la CoAL UMV |
+| Viser le Magmatter avant l'Universium | L'amélioration EE reste bloquée <Ref id="C11334" /> | EoH T7 d'abord |
+| Activer la Convergence sans stock de catalyseur | DTPF à l'arrêt <Ref id="Q11229" /> | Monte le TPM avant |
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Que faire |
+|---|---|---|
+| L'EoH ne se forme pas | Hatch de stocking, Crafting Input ou Energy Hatch présent <Ref id="C11298 C11299 C11300 C11303" /> | Remets des hatches classiques |
+| L'EoH échoue presque toujours | Trop d'hydrogène ou d'hélium <Ref id="C11309" /> | Dose exactement |
+| Il ne sort que du SpaceTime | Recette ratée <Ref id="C11321" /> | Ajoute de la Stabilisation |
+| La matrice du NAC refuse la recette | Casings de CoAL trop bas <Ref id="C11237" /> | Passe-les en UIV, ou UMV |
+
+## Tu es prêt pour l'UXV si…
+
+- [ ] La CoAL UMV tourne et le SpaceTime ne manque plus.
+- [ ] Les circuits Quantum sortent en continu.
+- [ ] L'EoH est au T7 et rend plus d'énergie qu'il n'en prend.
+- [ ] L'Universium a une réserve intouchable.
+- [ ] La boucle d'Eternity se relance seule.
+- [ ] Le MHDCSM et le Magmatter sortent, même lentement.
+
+Vue d'ensemble : [après UV](/progression/apres-uv/).
+
+## Sources
+<Sources />
