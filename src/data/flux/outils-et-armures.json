@@ -1,0 +1,52 @@
+{
+  "flux-achats-equipement": {
+    "titre": "Dans quel ordre t'équiper",
+    "alt": "Le diagramme part de la MV et suit deux branches : le vol et la protection. Elles se rejoignent en EV dans la Mechanical Armor, puis avancent ensemble en IV et en ZPM.",
+    "noeuds": {
+      "mv": { "t": "Piston Boots", "s": "avant la HV", "g": "entree" },
+      "jet": { "t": "Electric Jetpack", "s": "HV, Y 185 au plus" },
+      "exo": { "t": "Mechanical Armor", "s": "HV, cadre et core T1" },
+      "ajet": { "t": "Advanced Electric Jetpack", "s": "EV, 3 000 000 EU" },
+      "lin": { "t": "Protective Lining", "s": "HV, danger couvert" },
+      "aug": { "t": "Augment Electric Jetpack", "s": "EV, prend le jetpack", "g": "sortie" },
+      "iv": { "t": "Core et cadres IV", "s": "5 emplacements" },
+      "vec": { "t": "Vectored Jetpack", "s": "IV" },
+      "zpm": { "t": "Gravitational Control Module", "s": "ZPM, vol créatif", "g": "sortie" }
+    },
+    "liens": [
+      ["mv", "jet"], ["mv", "exo"], ["jet", "ajet"], ["exo", "lin"], ["exo", "aug"], ["ajet", "aug"],
+      ["aug", "vec"], ["lin", "iv"], ["iv", "vec"], ["vec", "zpm"]
+    ]
+  },
+  "flux-mechanical-armor": {
+    "titre": "Monter une pièce de Mechanical Armor",
+    "alt": "Quatre éléments fabriqués séparément entrent dans la Modification Table dans un ordre fixe : exosquelette, cadre, core, augments. Il en sort une pièce équipée.",
+    "noeuds": {
+      "exo": { "t": "Exosquelette", "s": "Forming Press HV", "g": "entree" },
+      "cadre": { "t": "Frame", "s": "Assembler, choix des emplacements", "g": "entree" },
+      "core": { "t": "Energy Core", "s": "Assembler, choix du tier", "g": "entree" },
+      "aug": { "t": "Augments", "s": "avec une Armor Chip", "g": "entree" },
+      "un": { "t": "1. Poser la pièce" },
+      "deux": { "t": "2. Ajouter le cadre" },
+      "trois": { "t": "3. Ajouter le core" },
+      "quatre": { "t": "4. Ajouter les augments" },
+      "fin": { "t": "Charger la pièce", "s": "HV pour le core T1", "g": "sortie" }
+    },
+    "liens": [
+      ["exo", "un"], ["cadre", "deux"], ["core", "trois"], ["aug", "quatre"],
+      ["un", "deux"], ["deux", "trois"], ["trois", "quatre"], ["quatre", "fin"]
+    ]
+  },
+  "flux-se-deplacer": {
+    "titre": "Quel moyen de déplacement",
+    "alt": "Un choix selon le trajet. À la verticale, l'Elevator suffit. Entre deux points de la base, le Travel Anchor. Pour explorer, un jetpack.",
+    "noeuds": {
+      "q": { "t": "Quel trajet ?", "g": "choix" },
+      "h": { "t": "Elevator", "s": "d'un étage à l'autre", "g": "sortie" },
+      "b": { "t": "Travel Anchor", "s": "entre deux points fixes", "g": "sortie" },
+      "p": { "t": "Staff of Traveling", "s": "16 blocs, sans ancre", "g": "sortie" },
+      "e": { "t": "Jetpack", "s": "exploration", "g": "sortie" }
+    },
+    "liens": [["q", "h", "vertical"], ["q", "b", "base"], ["q", "p", "chantier"], ["q", "e", "loin"]]
+  }
+}

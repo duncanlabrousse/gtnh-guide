@@ -1,0 +1,211 @@
+{
+  "flux-repas": {
+    "titre": "Quoi manger maintenant",
+    "alt": "Un choix selon ta situation. Pour gagner des cœurs, mange un aliment nouveau. En sortie, emporte des boîtes. À la base, alterne plusieurs plats complets.",
+    "noeuds": {
+      "q": {
+        "t": "Que veux-tu ?",
+        "g": "choix"
+      },
+      "n": {
+        "t": "Un aliment nouveau",
+        "s": "NEI : not yet eaten"
+      },
+      "b": {
+        "t": "Plusieurs plats",
+        "s": "4 fois chacun sur 20"
+      },
+      "c": {
+        "t": "Des boîtes",
+        "s": "machine HV"
+      },
+      "n2": {
+        "t": "Des cœurs",
+        "s": "50 points = 1 cœur",
+        "g": "sortie"
+      },
+      "b2": {
+        "t": "La faim pleine",
+        "s": "et les 5 nutriments",
+        "g": "sortie"
+      },
+      "c2": {
+        "t": "Repas immédiat",
+        "s": "sans lassitude",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "q",
+        "n",
+        "plus de vie"
+      ],
+      [
+        "q",
+        "b",
+        "à la base"
+      ],
+      [
+        "q",
+        "c",
+        "en sortie"
+      ],
+      [
+        "n",
+        "n2"
+      ],
+      [
+        "b",
+        "b2"
+      ],
+      [
+        "c",
+        "c2"
+      ]
+    ]
+  },
+  "flux-dangers": {
+    "titre": "Quelle protection pour quel danger",
+    "alt": "Quatre dangers : gaz et pollution, radioactivité, chaleur, électricité. Tous mènent à une protection complète. La chaleur accepte aussi une potion de Fire Resistance.",
+    "noeuds": {
+      "p": {
+        "t": "Pollution",
+        "s": "dès 550 000",
+        "g": "verrou"
+      },
+      "r": {
+        "t": "Radioactivité",
+        "s": "objets en main",
+        "g": "verrou"
+      },
+      "h": {
+        "t": "Chaleur",
+        "s": "objets brûlants",
+        "g": "verrou"
+      },
+      "e": {
+        "t": "Électricité",
+        "s": "câble nu",
+        "g": "verrou"
+      },
+      "z": {
+        "t": "Protection complète",
+        "s": "Hazmat ou augment"
+      },
+      "f": {
+        "t": "Fire Resistance",
+        "s": "potion"
+      },
+      "ok": {
+        "t": "Aucun dégât",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "p",
+        "z"
+      ],
+      [
+        "r",
+        "z"
+      ],
+      [
+        "h",
+        "z"
+      ],
+      [
+        "e",
+        "z"
+      ],
+      [
+        "h",
+        "f",
+        "ou"
+      ],
+      [
+        "z",
+        "ok"
+      ],
+      [
+        "f",
+        "ok"
+      ]
+    ]
+  },
+  "flux-ferme": {
+    "titre": "Du spawner au multibloc",
+    "alt": "Un spawner trouvé dans le monde se casse et donne un Broken Spawner. Il fixe le monstre du Powered Spawner. Celui-ci sert d'abord une salle à pics, puis entre dans l'Extreme Entity Crusher.",
+    "noeuds": {
+      "s": {
+        "t": "Spawner du monde",
+        "g": "entree"
+      },
+      "b": {
+        "t": "Broken Spawner",
+        "s": "100 % en le cassant",
+        "g": "produit"
+      },
+      "v": {
+        "t": "Powered Spawner vide",
+        "s": "craft EnderIO",
+        "g": "entree"
+      },
+      "a": {
+        "t": "Anvil",
+        "s": "30 niveaux"
+      },
+      "p": {
+        "t": "Powered Spawner réglé",
+        "g": "produit"
+      },
+      "q": {
+        "t": "Es-tu en EV ?",
+        "g": "choix"
+      },
+      "f": {
+        "t": "Salle à pics",
+        "s": "simple, en RF",
+        "g": "sortie"
+      },
+      "e": {
+        "t": "Extreme Entity Crusher",
+        "s": "1 920 EU/t",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "s",
+        "b"
+      ],
+      [
+        "b",
+        "a"
+      ],
+      [
+        "v",
+        "a"
+      ],
+      [
+        "a",
+        "p"
+      ],
+      [
+        "p",
+        "q"
+      ],
+      [
+        "q",
+        "f",
+        "non"
+      ],
+      [
+        "q",
+        "e",
+        "oui"
+      ]
+    ]
+  }
+}

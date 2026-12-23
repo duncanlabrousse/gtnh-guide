@@ -1,0 +1,772 @@
+{
+  "C15000": {
+    "depot": "pack",
+    "fichier": "config/SpiceOfLife.cfg",
+    "extrait": "S:food.modifier.formula=",
+    "fait": "Un aliment garde sa valeur jusqu’à 4 fois dans l’historique, puis perd 1/8 par fois",
+    "ligne": 149
+  },
+  "C15001": {
+    "depot": "pack",
+    "fichier": "config/SpiceOfLife.cfg",
+    "extrait": "I:food.history.length=20",
+    "fait": "L’historique compte 20 aliments",
+    "ligne": 121
+  },
+  "C15002": {
+    "depot": "pack",
+    "fichier": "config/SpiceOfLife.cfg",
+    "extrait": "I:new.player.food.eaten.threshold=10",
+    "fait": "Les 10 premiers aliments ne comptent pas",
+    "ligne": 156
+  },
+  "C15003": {
+    "depot": "pack",
+    "fichier": "config/SpiceOfLife.cfg",
+    "extrait": "I:hearts.milestones.base=50",
+    "fait": "50 points pour un cœur",
+    "ligne": 12
+  },
+  "C15004": {
+    "depot": "pack",
+    "fichier": "config/SpiceOfLife.cfg",
+    "extrait": "I:hearts.milestones.increment=0",
+    "fait": "Le coût du cœur suivant n’augmente pas",
+    "ligne": 18
+  },
+  "C15005": {
+    "depot": "pack",
+    "fichier": "config/SpiceOfLife.cfg",
+    "extrait": "I:hearts.milestones.maximum=-1",
+    "fait": "Pas de maximum de cœurs",
+    "ligne": 21
+  },
+  "C15006": {
+    "depot": "pack",
+    "fichier": "config/SpiceOfLife.cfg",
+    "extrait": "B:affect.food.hunger.values=true",
+    "fait": "La baisse touche la faim rendue",
+    "ligne": 89
+  },
+  "Q15000": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/MoreFoodMoreHear-AAAAAAAAAAAAAAAAAAAKsQ==.json",
+    "extrait": "Each food contributes its shank-value once.",
+    "fait": "Chaque aliment compte une seule fois",
+    "ligne": 20
+  },
+  "Q15001": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/MoreFoodMoreHear-AAAAAAAAAAAAAAAAAAAKsQ==.json",
+    "extrait": "You get 1 point for every half shank",
+    "fait": "Un point par demi-jambon",
+    "ligne": 20
+  },
+  "Q15002": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/MoreFoodMoreHear-AAAAAAAAAAAAAAAAAAAKsQ==.json",
+    "extrait": "not yet eaten",
+    "fait": "Recherche NEI des aliments jamais mangés",
+    "ligne": 20
+  },
+  "C15010": {
+    "depot": "pack",
+    "fichier": "config/HungerOverhaul/HungerOverhaul.cfg",
+    "extrait": "I:minHungerToHeal=8",
+    "fait": "Il faut 8 points de faim pour guérir",
+    "ligne": 278
+  },
+  "C15011": {
+    "depot": "pack",
+    "fichier": "config/HungerOverhaul/HungerOverhaul.cfg",
+    "extrait": "S:foodHungerDivider=2.0",
+    "fait": "Hunger Overhaul divise la faim rendue par 2",
+    "ligne": 122
+  },
+  "C15012": {
+    "depot": "pack",
+    "fichier": "config/HungerOverhaul/HungerOverhaul.cfg",
+    "extrait": "I:cropRegrowthMultiplier=2",
+    "fait": "Les cultures poussent deux fois moins vite",
+    "ligne": 44
+  },
+  "C15013": {
+    "depot": "pack",
+    "fichier": "config/HungerOverhaul/HungerOverhaul.cfg",
+    "extrait": "I:damageOnStarve=2",
+    "fait": "La famine inflige 2 points de dégâts",
+    "ligne": 296
+  },
+  "C15020": {
+    "depot": "nutrition",
+    "fichier": "src/main/java/ca/wescook/nutrition/NutritionConfig.java",
+    "extrait": "@Config.DefaultInt(50)",
+    "fait": "Nutrition : départ à 50",
+    "ligne": 29
+  },
+  "C15021": {
+    "depot": "nutrition",
+    "fichier": "src/main/java/ca/wescook/nutrition/NutritionConfig.java",
+    "extrait": "@Config.Comment(\"The nutrition value subtracted from each nutrient upon death.\")",
+    "fait": "Nutrition : perte à la mort, 15 par défaut",
+    "ligne": 77
+  },
+  "C15022": {
+    "depot": "nutrition",
+    "fichier": "src/main/java/ca/wescook/nutrition/effects/EffectsList.java",
+    "extrait": ".nutrientRange(0, 20)",
+    "fait": "Mining Fatigue sous 20 de moyenne",
+    "ligne": 25
+  },
+  "C15023": {
+    "depot": "nutrition",
+    "fichier": "src/main/java/ca/wescook/nutrition/effects/EffectsList.java",
+    "extrait": ".nutrientRange(0, 10)",
+    "fait": "Weakness sous 10 de moyenne",
+    "ligne": 43
+  },
+  "C15024": {
+    "depot": "nutrition",
+    "fichier": "src/main/java/ca/wescook/nutrition/effects/EffectsList.java",
+    "extrait": ".nutrientRange(70, 100)",
+    "fait": "Strength à partir de 70",
+    "ligne": 37
+  },
+  "C15025": {
+    "depot": "nutrition",
+    "fichier": "src/main/java/ca/wescook/nutrition/effects/EffectsList.java",
+    "extrait": ".nutrientRange(80, 100)",
+    "fait": "Resistance à partir de 80",
+    "ligne": 49
+  },
+  "C15026": {
+    "depot": "nutrition",
+    "fichier": "src/main/java/ca/wescook/nutrition/effects/EffectsList.java",
+    "extrait": ".nutrientRange(90, 100)",
+    "fait": "Haste à partir de 90",
+    "ligne": 55
+  },
+  "C15027": {
+    "depot": "nutrition",
+    "fichier": "src/main/java/ca/wescook/nutrition/potions/PotionToughness.java",
+    "extrait": "return (amplifier + 1) * 4D; // 4 = two hearts",
+    "fait": "Toughness : 2 cœurs par niveau",
+    "ligne": 18
+  },
+  "C15028": {
+    "depot": "nutrition",
+    "fichier": "src/main/java/ca/wescook/nutrition/effects/EffectsList.java",
+    "extrait": "Effect.builder(\"toughness\", ModPotions.toughness)",
+    "fait": "Toughness compte les nutriments au-dessus de 90",
+    "ligne": 30
+  },
+  "Q15010": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/FeedingYourself-AAAAAAAAAAAAAAAAAAAACg==/Food20-AAAAAAAAAAAAAAAAAAAEmg==.json",
+    "extrait": "And you can eat as much as you want without getting tired of the food.",
+    "fait": "Les boîtes ne lassent pas",
+    "ligne": 20
+  },
+  "Q15011": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/BasicCanner-AAAAAAAAAAAAAAAAAAACcA==.json",
+    "extrait": "or to fill tin cans with any kind of food (HV+)",
+    "fait": "Remplir des boîtes : HV",
+    "ligne": 20
+  },
+  "Q15012": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/FeedingYourself-AAAAAAAAAAAAAAAAAAAACg==/HeartyBreakfast-AAAAAAAAAAAAAAAAAAAEQQ==.json",
+    "extrait": "provide you with a very nourishing meal",
+    "fait": "Le petit déjeuner complet",
+    "ligne": 32
+  },
+  "Q15013": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/FeedingYourself-AAAAAAAAAAAAAAAAAAAACg==/NoChickenEscapes-AAAAAAAAAAAAAAAAAAAHQQ==.json",
+    "extrait": "Just a chicken, potato, carrot, and some dough.",
+    "fait": "Chicken Pot Pie : quatre ingrédients",
+    "ligne": 24
+  },
+  "Q15014": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/FeedingYourself-AAAAAAAAAAAAAAAAAAAACg==/AMagicalLunchbox-ogXyVJTpQ8ONbZthhrupqg==.json",
+    "extrait": "can hold up to 1000 hunger and 1000 saturation points",
+    "fait": "Talisman of Nourishment : 1 000 points de faim",
+    "ligne": 24
+  },
+  "C15030": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM)",
+    "fait": "Personal Healing NanoBooster : Assembly Line ZPM",
+    "ligne": 595
+  },
+  "C15031": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".circuit(1).itemOutputs(getModItem(TinkerConstruct.ID, \"heartCanister\", 1, 0)).duration(2 * MINUTES)",
+    "fait": "Heart Canister vide : Assembler, 2 min",
+    "ligne": 5151
+  },
+  "C15032": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV).addTo(assemblerRecipes);",
+    "fait": "Heart Canister vide : HV",
+    "ligne": 5152
+  },
+  "C15033": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTCCoreMod.java",
+    "extrait": "infusionRecipe = TCHelper.addInfusionCraftingRecipe(",
+    "fait": "Red Heart : infusion Thaumcraft",
+    "ligne": 637
+  },
+  "C15034": {
+    "depot": "tinkersconstruct",
+    "fichier": "src/main/java/tconstruct/armor/items/HeartCanister.java",
+    "extrait": "this.setMaxStackSize(10);",
+    "fait": "Les Heart Canisters s’empilent par 10",
+    "ligne": 40
+  },
+  "C15040": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtility.java",
+    "extrait": "&& !aEntity.isPotionActive(Potion.fireResistance)",
+    "fait": "La Fire Resistance annule les dégâts de chaleur",
+    "ligne": 2059
+  },
+  "C15041": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtility.java",
+    "extrait": "&& !HazardProtection.isWearingFullHeatHazmat(aEntity)) {",
+    "fait": "La protection complète annule les dégâts de chaleur",
+    "ligne": 2060
+  },
+  "C15042": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtility.java",
+    "extrait": "long aDamage = getTier(aVoltage) * aAmperage * 4;",
+    "fait": "Électrocution : tier × ampères × 4",
+    "ligne": 2078
+  },
+  "C15043": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtility.java",
+    "extrait": "&& !HazardProtection.isWearingFullRadioHazmat(aEntity)) {",
+    "fait": "La protection complète annule la radioactivité",
+    "ligne": 2089
+  },
+  "C15132": {
+    "depot": "gt5u",
+    "fichier": "src/mixin/java/gregtech/mixin/mixins/late/ic2/MixinIc2Hazmat.java",
+    "extrait": "return Hazard.STANDARD_HAZARDS.contains(hazard);",
+    "fait": "Le Hazmat IC2 couvre les dangers courants",
+    "ligne": 28
+  },
+  "C15044": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtility.java",
+    "extrait": "aLevel * 180 * aAmountOfItems + Math.max(",
+    "fait": "La durée de la radiation suit le nombre d’objets",
+    "ligne": 2133
+  },
+  "C15045": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/pollution/Pollution.java",
+    "extrait": "if (!(HazardProtection.isWearingFullGasHazmat(tEnt))) {",
+    "fait": "La protection contre les gaz arrête les effets",
+    "ligne": 188
+  },
+  "C15046": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionSmogLimit=550000",
+    "fait": "Smog à 550 000",
+    "ligne": 307
+  },
+  "C15047": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionPoisonLimit=750000",
+    "fait": "Poison à 750 000",
+    "ligne": 252
+  },
+  "C15048": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionVegetationLimit=1000000",
+    "fait": "Végétation détruite à 1 000 000",
+    "ligne": 313
+  },
+  "C15049": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionSourRainLimit=2000000",
+    "fait": "Pluie acide à 2 000 000",
+    "ligne": 310
+  },
+  "Q15020": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/NoviceThaumaturg-AAAAAAAAAAAAAAAAAAAAFg==/WarpWarnings-AAAAAAAAAAAAAAAAAAAG8g==.json",
+    "extrait": "inflicting progressively more dire effects upon them",
+    "fait": "La Warp aggrave ses effets avec le temps",
+    "ligne": 20
+  },
+  "C15050": {
+    "depot": "pack",
+    "fichier": "config/InfernalMobs.cfg",
+    "extrait": "I:eliteRarity=20",
+    "fait": "Un monstre sur 20 est infernal",
+    "ligne": 847
+  },
+  "C15051": {
+    "depot": "pack",
+    "fichier": "config/InfernalMobs.cfg",
+    "extrait": "I:minEliteModifiers=2",
+    "fait": "Au moins 2 modificateurs",
+    "ligne": 863
+  },
+  "C15052": {
+    "depot": "pack",
+    "fichier": "config/InfernalMobs.cfg",
+    "extrait": "S:mobHealthFactor=1.8",
+    "fait": "Facteur de vie 1,8",
+    "ligne": 875
+  },
+  "C15053": {
+    "depot": "pack",
+    "fichier": "config/InfernalMobs.cfg",
+    "extrait": "D:vengeanceMultiplier=0.5",
+    "fait": "Vengeance renvoie la moitié des dégâts",
+    "ligne": 989
+  },
+  "C15054": {
+    "depot": "pack",
+    "fichier": "config/InfernalMobs.cfg",
+    "extrait": "B:EntityWitch=true",
+    "fait": "Les Witches sont toujours infernales",
+    "ligne": 456
+  },
+  "C15055": {
+    "depot": "pack",
+    "fichier": "config/InfernalMobs.cfg",
+    "extrait": "B:EntityBlaze=true",
+    "fait": "Les Blazes sont toujours infernaux",
+    "ligne": 30
+  },
+  "C15056": {
+    "depot": "pack",
+    "fichier": "config/SpecialMobs.cfg",
+    "extrait": "I:_vanilla=3",
+    "fait": "Creeper ordinaire : poids 3",
+    "ligne": 187
+  },
+  "C15057": {
+    "depot": "pack",
+    "fichier": "config/SpecialMobs.cfg",
+    "extrait": "I:drowning=1",
+    "fait": "Drowning Creeper : poids 1",
+    "ligne": 193
+  },
+  "Q15021": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CreepingDread-AAAAAAAAAAAAAAAAAAAHMg==.json",
+    "extrait": "it surrounds you in a ball of cobble filled with water",
+    "fait": "Drowning Creeper",
+    "ligne": 20
+  },
+  "Q15022": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CaughtintheWeb-AAAAAAAAAAAAAAAAAAAHMw==.json",
+    "extrait": "Witch spiders reflect missile damage back at you.",
+    "fait": "Witch Spider : renvoie les tirs",
+    "ligne": 20
+  },
+  "Q15023": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CowsAreSupposedt-AAAAAAAAAAAAAAAAAAAFww==.json",
+    "extrait": "use a proper GregTech Knife or Butchery Knife",
+    "fait": "Couteau GregTech contre les animaux explosifs",
+    "ligne": 20
+  },
+  "Q15024": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/MobRepellators-tgH86mIERWKIh8OAleKrSw==.json",
+    "extrait": "prevents mobs from spawning in its radius",
+    "fait": "Mob Repellator dès la LV",
+    "ligne": 20
+  },
+  "C15060": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEMonsterRepellent.java",
+    "extrait": "return powered ? 16 + (48 * aTier) : 4 + (12 * aTier);",
+    "fait": "Portée du Mob Repellator",
+    "ligne": 238
+  },
+  "C15061": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"EEE\", \" M \", \"CCC\", 'M', ItemList.Hull_LV, 'E', ItemList.Emitter_LV.get(1L), 'C',",
+    "fait": "Mob Repellator LV : 3 Emitters LV",
+    "ligne": 3643
+  },
+  "C15070": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": "getModItem(EnderIO.ID, \"itemFrankenSkull\", 1, 2),",
+    "fait": "Powered Spawner : 1 tête de Frankenzombie",
+    "ligne": 876
+  },
+  "C15071": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "D:brokenSpawnerDropChance=1.0",
+    "fait": "Un spawner cassé donne toujours un Broken Spawner",
+    "ligne": 981
+  },
+  "C15072": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:powerSpawnerAddSpawnerCost=30",
+    "fait": "Changer le monstre coûte 30 niveaux",
+    "ligne": 989
+  },
+  "C15073": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:poweredSpawnerSpawnRange=4",
+    "fait": "Apparition à 4 blocs",
+    "ligne": 1043
+  },
+  "C15074": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:poweredSpawnerMaxNearbyEntities=6",
+    "fait": "Arrêt à 6 monstres proches",
+    "ligne": 1028
+  },
+  "C15075": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:poweredSpawnerMaxPlayerDistance=0",
+    "fait": "Marche sans joueur à côté",
+    "ligne": 1031
+  },
+  "C15076": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "B:poweredSpawnerUseVanillaSpawChecks=false",
+    "fait": "Marche en pleine lumière",
+    "ligne": 1046
+  },
+  "C15077": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:poweredSpawnerLevelOnePowerPerTickRF=160",
+    "fait": "Spawner de base : 160 RF/t",
+    "ligne": 1007
+  },
+  "C15130": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:vacumChestRange=6",
+    "fait": "Vacuum Chest : 6 blocs",
+    "ligne": 348
+  },
+  "C15131": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/machine/spawner/TilePoweredSpawner.java",
+    "extrait": "double x = xCoord + (worldObj.rand.nextDouble() - worldObj.rand.nextDouble()) * spawnRange;",
+    "fait": "Les apparitions se groupent près du spawner",
+    "ligne": 368
+  },
+  "C15078": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptExtraUtilities.java",
+    "extrait": "\"blockDiamond\",",
+    "fait": "Diamond Spikes : craft avec un bloc de diamant",
+    "ligne": 802
+  },
+  "C15079": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptExtraUtilities.java",
+    "extrait": "getModItem(ExtraUtilities.ID, \"spike_base_diamond\", 2, 0),",
+    "fait": "Un craft donne 2 Diamond Spikes",
+    "ligne": 794
+  },
+  "C15080": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": ".beginStructureBlock(5, 7, 5, true)",
+    "fait": "Extreme Entity Crusher : 5 × 7 × 5",
+    "ligne": 365
+  },
+  "C15081": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "{\"fgggf\", \"gsssg\", \"gsssg\", \"gsssg\", \"fgggf\"},",
+    "fait": "Étage des pics",
+    "ligne": 211
+  },
+  "C15082": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "{\"CC~CC\", \"CCCCC\", \"CCCCC\", \"CCCCC\", \"CCCCC\"},",
+    "fait": "Contrôleur au milieu de la face avant, en bas",
+    "ligne": 212
+  },
+  "C15083": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": ".addCasing(\"35-46\", Casings.SolidSteelMachineCasing.getLocalizedName(), false)",
+    "fait": "35 à 46 Solid Steel Machine Casings",
+    "ligne": 369
+  },
+  "C15084": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": ".addCasing(\"60\", StatCollector.translateToLocal(\"gt.mbtt.structure.any_tiered_glass\"), true)",
+    "fait": "60 verres",
+    "ligne": 368
+  },
+  "C15085": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "\"20\",",
+    "fait": "20 Steel Frame Boxes",
+    "ligne": 371
+  },
+  "C15086": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "\"9\",",
+    "fait": "9 Diamond Spikes",
+    "ligne": 375
+  },
+  "C15087": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "if (hatch.getTierForStructure() > glassTier) {",
+    "fait": "Le verre doit valoir le tier de l’Energy Hatch",
+    "ligne": 1033
+  },
+  "C15088": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.EV), 'H', gregtech.api.enums.ItemList.Hull_EV, 'V',",
+    "fait": "Contrôleur : craft avec circuits et Hull EV",
+    "ligne": 163
+  },
+  "C15089": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "'R', gregtech.api.enums.ItemList.Robot_Arm_EV, 'C',",
+    "fait": "Contrôleur : 2 Robot Arms EV",
+    "ligne": 162
+  },
+  "C15090": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/MobHandlerLoader.java",
+    "extrait": "public final int mEUt = 1920;",
+    "fait": "1 920 EU/t par cycle",
+    "ligne": 68
+  },
+  "C15091": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "public static final int INFERNAL_POWER_MULTIPLIER = 8;",
+    "fait": "Infernal : puissance × 8",
+    "ligne": 151
+  },
+  "C15092": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/MobHandlerLoader.java",
+    "extrait": "if (recipe.infernalityAllowed && mEUt * 8 <= MTE.getMaxInputEu()",
+    "fait": "Pas de tirage infernal sans la puissance",
+    "ligne": 153
+  },
+  "C15093": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "if (getMaxInputEu() < tRecipeEUt) return CheckRecipeResultRegistry.insufficientPower(tRecipeEUt);",
+    "fait": "Un monstre toujours infernal est refusé sans la puissance",
+    "ligne": 671
+  },
+  "C15094": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "public static final int LIQUID_XP_PER_OP = 120;",
+    "fait": "120 L d’expérience liquide par cycle",
+    "ligne": 147
+  },
+  "C15095": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "public static final int MOB_SPAWN_INTERVAL = 55;",
+    "fait": "55 ticks au moins par monstre",
+    "ligne": 144
+  },
+  "C15096": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/MobHandlerLoader.java",
+    "extrait": "return Math.max(MOB_SPAWN_INTERVAL, (int) ((recipe.maxEntityHealth / attackDamage) * 10d));",
+    "fait": "Durée selon la vie du monstre",
+    "ligne": 86
+  },
+  "C15097": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "public static final double DIAMOND_SPIKES_DAMAGE = 9d;",
+    "fait": "Les pics comptent 9 de dégâts",
+    "ligne": 146
+  },
+  "C15098": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "public static final int MAX_LOOTING_LEVEL = 4;",
+    "fait": "Looting IV au plus",
+    "ligne": 145
+  },
+  "C15099": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "if (aStack.getItem() != poweredSpawnerItem) return SimpleCheckRecipeResult.ofFailure(\"EEC_nospawner\");",
+    "fait": "Un Powered Spawner dans le contrôleur",
+    "ligne": 637
+  },
+  "C15100": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "public static final int MIN_RECIPE_TIME = 20;",
+    "fait": "20 ticks au moins",
+    "ligne": 149
+  },
+  "Q15030": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AnIndustrialMobf-AAAAAAAAAAAAAAAAAAABdQ==.json",
+    "extrait": "weapon is optional however",
+    "fait": "Arme facultative",
+    "ligne": 28
+  },
+  "Q15031": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AnIndustrialMobf-AAAAAAAAAAAAAAAAAAABdQ==.json",
+    "extrait": "Enchanting the spikes in the structure does nothing",
+    "fait": "Enchanter les pics ne sert à rien",
+    "ligne": 28
+  },
+  "C15110": {
+    "depot": "vendingmachine",
+    "fichier": "src/main/java/com/cubefury/vendingmachine/blocks/MTEVendingMachine.java",
+    "extrait": ".addShape(\"main\", new String[][] { { \"cc\", \"c~\", \"cc\" } })",
+    "fait": "Vending Machine : 2 de large, 3 de haut",
+    "ligne": 94
+  },
+  "C15111": {
+    "depot": "vendingmachine",
+    "fichier": "src/main/java/com/cubefury/vendingmachine/blocks/MTEVendingMachine.java",
+    "extrait": ".addController(\"Middle right, 2nd layer\")",
+    "fait": "Contrôleur à droite, au milieu",
+    "ligne": 359
+  },
+  "C15112": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptVendingMachine.java",
+    "extrait": ".duration(5 * SECONDS).itemOutputs(VMItems.uplinkHatch).eut(TierEU.RECIPE_MV).addTo(assemblerRecipes);",
+    "fait": "Uplink Hatch : Assembler MV",
+    "ligne": 66
+  },
+  "C15113": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptVendingMachine.java",
+    "extrait": "\"frameGtIron\",",
+    "fait": "Casing : Iron Frame Box, donc début de partie",
+    "ligne": 56
+  },
+  "Q15040": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/CoinsCoinsCoins-McmojGJJS3m8fS6c4olJmQ==.json",
+    "extrait": "You will progressively unlock new trades as you complete quests.",
+    "fait": "Les quêtes ouvrent les échanges",
+    "ligne": 20
+  },
+  "Q15041": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/CoinsCoinsCoins-McmojGJJS3m8fS6c4olJmQ==.json",
+    "extrait": "You can also share coins between a team.",
+    "fait": "Porte-monnaie d’équipe",
+    "ligne": 20
+  },
+  "Q15042": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/VendingUplinkHat-_Hu6__h5TDazRXcEeZvyUg==.json",
+    "extrait": "allow the Vending Machine access to coins in your AE network",
+    "fait": "L’Uplink Hatch prend les pièces dans AE2",
+    "ligne": 24
+  },
+  "Q15043": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TipsandTricks-AAAAAAAAAAAAAAAAAAAALA==/LootbagUptiering-ZM4oSqeWQRW1Y-zoE01ivg==.json",
+    "extrait": "it will cost 3 of the previous bag tier",
+    "fait": "3 sacs pour un sac supérieur",
+    "ligne": 20
+  },
+  "C15120": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "S:backup_timer=30m",
+    "fait": "Sauvegarde toutes les 30 min",
+    "ligne": 56
+  },
+  "C15121": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "I:backups_to_keep=12",
+    "fait": "12 sauvegardes gardées",
+    "ligne": 59
+  },
+  "C15122": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "B:chunk_claiming=false",
+    "fait": "Le claim est coupé par défaut",
+    "ligne": 442
+  },
+  "C15123": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "B:home=false",
+    "fait": "/home est coupé par défaut",
+    "ligne": 165
+  },
+  "C15124": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "B:grief_protection=true",
+    "fait": "Un claim protège les blocs",
+    "ligne": 408
+  },
+  "C15125": {
+    "depot": "pack",
+    "fichier": "serverutilities/server/ranks.txt",
+    "extrait": "serverutilities.claims.max_chunks: 100",
+    "fait": "Joueur : 100 chunks à claim",
+    "ligne": 6
+  },
+  "C15126": {
+    "depot": "pack",
+    "fichier": "serverutilities/serverutilities.cfg",
+    "extrait": "B:need_online_players=true",
+    "fait": "Pas de sauvegarde sans joueur connecté",
+    "ligne": 95
+  },
+  "Q15044": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/LoadingtheChunks-AAAAAAAAAAAAAAAAAAALOg==.json",
+    "extrait": "With default settings, you will not be able to chunkload.",
+    "fait": "ServerUtilities ne garde pas de chunk chargé par défaut",
+    "ligne": 20
+  }
+}

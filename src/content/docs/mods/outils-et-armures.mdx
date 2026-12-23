@@ -1,0 +1,235 @@
+---
+title: Outils, armures et déplacements
+description: Quels outils et quelle armure fabriquer à chaque tier, comment voler, prospecter et te déplacer, et ce qu'il ne faut plus construire dans GTNH 2.9.3.
+---
+
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : miner plus vite, survivre, voler et poser des blocs en masse.
+- **Tier conseillé** : lis cette page maintenant, en EV. La nouvelle armure commence en HV, et son vol devient possible en EV.
+- **Prérequis** : un Assembler et un Forming Press HV. La feuille de route [EV](/progression/ev/) dit d'où viennent le titane et les circuits.
+- **À retenir** : ne fabrique plus d'armure Nano, Quantum ni de GraviChestPlate. Le jeu les marque comme dépréciés et renvoie à la **Mechanical Armor** de GregTech.<Ref id="C14840 C14841 C14842" />
+
+Aucun de ces objets n'est exigé par les machines. L'équipement est donc **utile**, jamais bloquant. Fais exception pour la protection contre les dangers et la combinaison spatiale : sans elles, certaines zones te tuent.
+
+## L'ordre d'achat
+
+<Flux id="flux-achats-equipement" legende="Le vol et la protection se rejoignent dans la Mechanical Armor en EV." />
+
+| Quand | Objet | Recette | Pourquoi |
+|---|---|---|---|
+| Avant la HV | Piston Boots | craft | 3 blocs de saut, course plus rapide <Ref id="Q14846" /> |
+| LV | Item Dislocator | craft, batterie au lithium LV <Ref id="C14900" /> | aimant de 8 blocs <Ref id="C14901" /> |
+| MV | Field Engineer's Toolbox | Polyethylene fondu <Ref id="C14814" /> | tous les outils dans un seul objet |
+| HV | Electric Jetpack | circuits et moteurs HV <Ref id="C14882" /> | premier vol électrique |
+| HV | Mechanical Armor, core T1 | Forming Press et Assembler HV <Ref id="C14843 C14848" /> | protection et augments |
+| EV | Advanced Electric Jetpack | circuit EV <Ref id="C14883" /> | plus haut, et ingrédient de l'augment |
+| EV | Prospector's Scanner EV | circuits et Sensor EV <Ref id="C14820" /> | 7 × 7 chunks d'un coup <Ref id="Q14800" /> |
+| IV | Core T2 et cadres IV | Assembler IV <Ref id="C14850 C14868" /> | 5 emplacements par pièce <Ref id="Q14827" /> |
+| IV | Vajra | craft, batterie IV <Ref id="C14815" /> | casse les blocs d'un coup |
+
+En EV, dans l'ordre : Advanced Electric Jetpack, Mechanical Armor avec Protective Lining, puis l'augment de vol. <Conseil />
+
+## Les outils
+
+### Tinkers' Construct
+
+**Utile du début à la HV, facultatif ensuite.** Les outils se réparent, gagnent de l'expérience et des modificateurs. Ils montent jusqu'au niveau 99, avec 20 modificateurs.<Ref id="Q14805" />
+
+Ce que GTNH change :
+
+- **Le niveau de minage se débloque à l'usage.** Une tête neuve ne mine pas tout de suite au niveau de son matériau.<Ref id="C14805" /> Une tête de monstre posée sur l'outil saute cette étape.<Ref id="Q14806" />
+- **Changer une pièce coûte de l'expérience.** La pénalité est de 33 %, et de 67 % sur la progression du niveau de minage.<Ref id="C14801 C14802" />
+- **Mourir abîme les outils.** Ils perdent 10 % de durabilité.<Ref id="C14804" />
+- **L'auto-smelt ne marche pas.** N'y dépense pas de modificateur.<Ref id="Q14808" />
+- **Le Ball of Moss demande Thaumcraft.** Il répare l'outil tout seul, mais sa recette est une infusion.<Ref id="Q14811" />
+
+| Outil | Ce qu'il fait | Matériaux conseillés |
+|---|---|---|
+| Hammer | mine en 3 × 3 <Ref id="Q14807" /> | Steel au début, Vanadiumsteel en MV |
+| Lumber Axe | abat l'arbre entier <Ref id="Q14809" /> | Steel |
+
+Le couple Vanadiumsteel et Damascus Steel demande un Extruder MV.<Ref id="Q14812 Q14807" />
+
+Côté modificateurs, commence par Reinforced pour la durabilité, puis Redstone pour la vitesse. <Conseil /> Un bloc d'or et un diamant donnent un modificateur de plus.<Ref id="Q14810" />
+
+### Outils électriques GregTech
+
+Un outil électrique se craft avec une tête du matériau de ton choix, un moteur et une batterie. Son tier fixe la vitesse et l'énergie.
+
+| | Drill LV | Drill HV |
+|---|---|---|
+| Moteur | Electric Motor LV <Ref id="C14808" /> | Electric Motor HV <Ref id="C14809" /> |
+| Énergie | 100 000 EU <Ref id="C14806" /> | 1 600 000 EU <Ref id="C14807" /> |
+| Coût par bloc | 50 EU <Ref id="C14810" /> | 800 EU <Ref id="C14811" /> |
+| Vitesse | × 3 <Ref id="C14812" /> | × 9 <Ref id="C14813" /> |
+| Blocs par charge | 2 000 | 2 000 |
+
+*Calcul : 100 000 ÷ 50 = 2 000. 1 600 000 ÷ 800 = 2 000.*
+
+Le tier n'allonge donc pas l'autonomie, il triple la vitesse. Ces valeurs sont celles de la batterie du craft montré ; compare les autres batteries dans NEI.
+
+### Field Engineer's Toolbox
+
+La Toolbox range tes outils et se comporte comme celui que tu choisis. La touche Pick Block (clic molette) prend le bon outil pour le bloc visé.<Ref id="Q14815" /> Un clic droit sur un Maintenance Hatch applique tous les outils d'un coup.<Ref id="Q14814" /> Fabrique-la dès que tu as du Polyethylene : elle sert à chaque multibloc.
+
+### Vajra
+
+Le Vajra casse un bloc pour 3 333 EU, sur une réserve de 100 000 000 EU.<Ref id="C14816 C14817" /> Il se charge en IV.<Ref id="C14818" /> *Calcul : 100 000 000 ÷ 3 333 ≈ 30 000 blocs.* C'est l'outil de démontage idéal une fois en IV.
+
+## Matter Manipulator
+
+Cet outil pose, retire, copie et déplace des zones entières de blocs. **Utile dès l'IV**, facultatif avant.
+
+| Version | Portée | Vitesse | Capacités | Recette | Circuits à prévoir |
+|---|---|---|---|---|---|
+| Prototype (réserve de 10 000 000 EU <Ref id="C14825" />) | 32 <Ref id="C14836" /> | 16 blocs/s <Ref id="C14826" /> | formes géométriques <Ref id="Q14820" /> | Assembler HV <Ref id="C14831" /> | 2 IV <Ref id="C14832" /> |
+| MKI | 64 <Ref id="C14837" /> | 64 blocs/s <Ref id="C14827" /> | retrait, échange, câbles, réseau AE2 <Ref id="C14828" /> | Assembler IV <Ref id="C14834" /> | 2 ZPM <Ref id="C14833" /> |
+| MKII | 128 <Ref id="C14838" /> | 256 blocs/s <Ref id="C14829" /> | copie et déplacement <Ref id="C14830" /> | LuV <Ref id="C14839" /> | 2 UV <Ref id="C14835" /> |
+
+*Calcul : 16 par 20 ticks = 16/s. 32 par 10 ticks = 64/s. 64 par 5 ticks = 256/s.*
+
+:::caution[Le tier de la recette trompe]
+Le Prototype s'assemble en HV, mais il demande des circuits IV et un Primal Charm de Thaumcraft.<Ref id="C14824 C14832" /> Le MKI s'assemble en IV, mais il demande des circuits ZPM.<Ref id="C14833" /> Regarde les circuits, pas la tension.
+:::
+
+Pour construire depuis le réseau, le MKI lit ton stock par un ME Wireless Access Point.<Ref id="Q14821" /> Voir [Le stockage principal](/montages/stockage-principal/).
+
+## Prospecter
+
+1. **Note chaque filon.** Un clic droit sur un minerai naturel inscrit le filon sur la carte JourneyMap.<Ref id="Q14802" />
+2. **En LV, le Seismic Prospector.** Il liste les minerais des chunks voisins et les fluides du sous-sol.<Ref id="Q14803" />
+3. **En EV, le Prospector's Scanner EV.** Avec une tête en Shadow Metal, il couvre 7 × 7 chunks et environ 1 080 filons avant de casser.<Ref id="Q14800" />
+
+Le scanner n'est ni réparable, ni rechargeable.<Ref id="Q14801" /> En EV, chaque chunk a 72 % de chances de répondre.<Ref id="C14822 C14823" /> *Calcul : (1 + 8) × 8 = 72.* Un chunk vide mérite donc un second essai. Un clic droit sur la bedrock donne le fluide.
+
+Pour choisir quoi miner, voir [Le traitement des minerais](/lignes/minerais/).
+
+## L'armure
+
+### Avant la Mechanical Armor
+
+La combinaison Hazmat d'IC2 suffit contre la radioactivité et les gaz. Chaque pièce sort d'un Assembler LV, en 25 s, avec 144 L de Glue.<Ref id="C14880" /> Elle s'use vite, mais se répare avec du Rubber et de la Glue.<Ref id="Q14830" /> Garde-la : elle devient un ingrédient plus loin.
+
+### Mechanical Armor
+
+Chaque pièce reçoit un cadre, un core d'énergie, puis des augments. Pour changer le cadre ou le core, retire d'abord tous les augments.<Ref id="C14888" />
+
+<Flux id="flux-mechanical-armor" legende="L'ordre de pose dans la Modification Table est obligatoire." />
+
+**Le set complet d'exosquelettes** demande 96 Stainless Steel Plates, des Carbon Plates et de l'IC2 Coolant.<Ref id="C14844 C14845 C14846 C14847" /> *Calcul : 20 + 32 + 28 + 16 = 96.*
+
+**Le core** fixe l'énergie et les augments acceptés. Il en faut un par pièce.
+
+| Core | Énergie | Recette |
+|---|---|---|
+| T1 | 1 000 000 EU <Ref id="C14852" /> | Assembler HV, 1 Energy Crystal <Ref id="C14848 C14849" /> |
+| T2 | 10 000 000 EU <Ref id="C14853" /> | Assembler IV <Ref id="C14850" /> |
+| T3 | 100 000 000 EU <Ref id="C14854" /> | Assembler ZPM <Ref id="C14851" /> |
+
+**Le cadre** fixe la protection et les emplacements.<Ref id="C14858" />
+
+| Cadre HV | Protection | Mouvement | Utilitaire | Pour |
+|---|---|---|---|---|
+| Light <Ref id="C14855" /> | 1 | 2 | 0 | plastron, bottes |
+| Medium <Ref id="C14856" /> | 1 | 0 | 2 | casque |
+| Heavy <Ref id="C14857" /> | 2 | 0 | 1 | jambières |
+
+La dernière colonne est un choix de répartition. <Conseil /> Les cadres se fabriquent en Assembler HV.<Ref id="C14867" /> Un cadre IV consomme le cadre HV du même type : rien n'est perdu.<Ref id="C14868 C14869" />
+
+**La réduction des dégâts** vaut 75 % avec un set complet de cadres HV, 85 % en IV et 95 % en ZPM.<Ref id="C14859 C14860 C14861" /> Le plastron en porte 40 %, les jambières 30 %, le casque et les bottes 15 % chacun.<Ref id="C14862 C14863 C14864" /> *Calcul, plastron HV seul : 0,75 × 40 % = 30 %.*
+
+Chaque point absorbé coûte 100 EU.<Ref id="C14865" /> Une armure vide ne protège plus.<Ref id="C14887" /> Les dégâts imparables passent toujours.<Ref id="C14866" />
+
+### Les augments à prendre d'abord
+
+Les augments de tier 1 partent d'une Basic Armor Chip, faite en Assembler HV.<Ref id="C14871" />
+
+| Augment | Effet | À savoir |
+|---|---|---|
+| Protective Lining | protection complète contre les dangers | une seule pièce équipée suffit <Ref id="C14873" /> |
+| Electric Jetpack | vol | consomme un Advanced Electric Jetpack, du TungstenSteel et un circuit EV <Ref id="C14874 C14875" /> |
+| Optical Brightness Adjuster | vision nocturne <Ref id="Q14825" /> | casque |
+| Astronaut's Equipment | combinaison spatiale <Ref id="Q14826" /> | avant [l'espace](/progression/espace/) |
+| Apprentice Striders | vitesse, saut, marche automatique <Ref id="Q14828" /> | infusion Thaumcraft |
+
+La Protective Lining se craft avec les quatre pièces Hazmat, du plomb et la puce.<Ref id="C14872" />
+
+Les augments Item Attractor, Kinetic Actuators et Photon Diffraction Array existent dans le code, sans recette retrouvée. À vérifier dans NEI.
+
+## Voler
+
+| Moyen | Tier | Altitude maximale | Réserve |
+|---|---|---|---|
+| Potion de vol | MV | vol créatif | 7 min, 8 usages <Ref id="Q14838" /> |
+| Electric Jetpack | HV | Y 185 <Ref id="Q14835" /> | charge en LV |
+| Advanced Electric Jetpack | EV | Y 256 <Ref id="Q14837" /> | 3 000 000 EU <Ref id="Q14836" /> |
+| Augment Electric Jetpack | EV | | celle du core |
+| Vectored Jetpack | IV <Ref id="C14877" /> | | celle du core |
+| Gravitational Control Module | ZPM <Ref id="C14878" /> | vol créatif | celle du core |
+
+L'augment consomme 20 EU/t en vol.<Ref id="C14876" /> *Calcul, core T1 : 1 000 000 ÷ 20 = 50 000 ticks, soit environ 41 minutes.*
+
+Pour voler plus longtemps, porte un **Charge Pack** à la ceinture.<Ref id="Q14839" /> Il recharge les objets de son tier ou d'un tier inférieur.<Ref id="Q14840" /> La version HV sort d'un Assembler HV, la version EV d'un Assembler EV.<Ref id="C14884 C14885" /> Prends la HV : elle suffit au core T1.
+
+## Se déplacer
+
+<Flux id="flux-se-deplacer" legende="Choisis selon le trajet, pas selon le tier." />
+
+- **Elevator** : monte et descend d'un étage. Il se craft avec de l'acier et une Ender Pearl Plate.<Ref id="C14897" />
+- **Travel Anchor** : regarde une autre ancre et saute. Il demande un Elevator et un Field Generator LV.<Ref id="C14892 C14893" /> Compte 2 s entre deux sauts.<Ref id="C14891" />
+- **Staff of Traveling** : 16 blocs droit devant, ou 128 blocs vers une ancre.<Ref id="C14895 C14896" /> Il demande deux circuits HV.<Ref id="C14894" />
+- **EnderIO Telepad** : téléporte vers des coordonnées fixes.<Ref id="Q14847" /> Il demande des Field Generators ZPM : oublie-le pour l'instant.<Ref id="C14898" />
+
+La quête annonce 128 blocs entre deux Travel Anchors, la configuration du pack 512.<Ref id="Q14845 C14890" /> Teste sur ton serveur avant d'espacer tes ancres.
+
+Pour les longues distances, pose un waypoint JourneyMap à chaque base et relie-les comme dans [Relier des bases](/ae2/relier-des-bases/).
+
+## Sacs, aimant et terminal
+
+**Sacs.** Le petit sac s'obtient avec le premier acier : 36 emplacements, quatre sacs au plus sur toi.<Ref id="Q14851 Q14852" /> L'Adventure Backpack arrive en MV, avec réservoirs et table de craft.<Ref id="Q14853" /> Il occupe la même place que le Coal Jetpack et le Copterpack.<Ref id="Q14854" />
+
+**Aimant.** L'Item Dislocator attire à 8 blocs, sa version supérieure à 32.<Ref id="C14901" /> Celle-ci demande du Magnetic Neodymium ; la quête la place en HV.<Ref id="C14902 Q14850" /> Coupe l'aimant près de tes machines qui déposent au sol.
+
+**Terminal sans fil.** Le Wireless Terminal tient 1,6 million d'AE et consomme 1 AE/t par bloc de distance.<Ref id="Q14855" /> Passe ensuite au Wireless Ultra Terminal, qui réunit quatre terminaux.<Ref id="Q14856" /> L'Infinity Booster Card supprime la limite de portée, bien plus tard.<Ref id="Q14857" /> Le montage est dans [Le stockage principal](/montages/stockage-principal/).
+
+## Recommandé
+
+<Recommande>
+- Monte d'abord la Protective Lining : une pièce protège tout le corps.
+- Garde ta combinaison Hazmat et ton Advanced Electric Jetpack, ils entrent dans les augments.
+- Porte un Charge Pack HV dès que tu voles à l'électricité.
+- Range tes outils dans une Toolbox avant de multiplier les multiblocs.
+- Scanne avec un outil EV avant de partir miner.
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- Fabriquer une armure Nano, Quantum ou un GraviChestPlate en 2.9.3.
+- Poser un modificateur d'auto-smelt sur un outil Tinkers.
+- Lancer un Matter Manipulator MKI en début d'IV : il attend des circuits ZPM.
+- Compter sur l'armure quand son core est vide.
+- Changer souvent la tête d'un outil de haut niveau.
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause | Solution |
+|---|---|---|
+| Un augment refuse d'entrer | core trop faible ou emplacement d'un autre type | change le core ou le cadre |
+| Impossible de retirer le cadre | des augments sont encore en place | retire d'abord tous les augments |
+| Le Charge Pack ne charge pas une pièce | la pièce est d'un tier supérieur | prends un Charge Pack de ce tier |
+| La pioche neuve ne mine pas un minerai | niveau de minage pas encore débloqué | mine un peu, ou pose une tête de monstre |
+| Le jetpack plafonne | altitude maximale atteinte | passe à la version EV |
+
+## Sources
+
+<Sources />

@@ -1,0 +1,919 @@
+{
+  "C14801": {
+    "depot": "pack",
+    "fichier": "config/IguanaTinkerTweaks/main.cfg",
+    "extrait": "I:XpPenality=33",
+    "fait": "Pénalité d’expérience de 33 % au remplacement d’une pièce",
+    "ligne": 140
+  },
+  "C14802": {
+    "depot": "pack",
+    "fichier": "config/IguanaTinkerTweaks/main.cfg",
+    "extrait": "I:PickBoostXpPenality=67",
+    "fait": "Pénalité de 67 % sur l’expérience du niveau de minage",
+    "ligne": 137
+  },
+  "C14804": {
+    "depot": "pack",
+    "fichier": "config/TinkersConstruct.cfg",
+    "extrait": "B:\"Tools lose 10% durability on death\"=true",
+    "fait": "Une mort retire 10 % de durabilité aux outils",
+    "ligne": 52
+  },
+  "C14805": {
+    "depot": "pack",
+    "fichier": "config/IguanaTinkerTweaks/main.cfg",
+    "extrait": "B:pickaxeBoostRequired=true",
+    "fait": "Le niveau de minage se débloque à l’usage",
+    "ligne": 164
+  },
+  "C14806": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingToolHead.java",
+    "extrait": "new long[] { 100_000L, 32L, 1L, -1L }),",
+    "fait": "Drill LV : 100 000 EU, 32 EU/t, tier 1",
+    "ligne": 286
+  },
+  "C14807": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingToolHead.java",
+    "extrait": "new long[] { 1_600_000L, 512L, 3L, -1L }),",
+    "fait": "Drill HV : 1 600 000 EU, 512 EU/t, tier 3",
+    "ligne": 355
+  },
+  "C14808": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingToolHead.java",
+    "extrait": "ItemList.Electric_Motor_LV.get(1L)",
+    "fait": "Drill LV : craft avec une tête de drill et un Electric Motor LV",
+    "ligne": 288
+  },
+  "C14809": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingToolHead.java",
+    "extrait": "ItemList.Electric_Motor_HV.get(1L)",
+    "fait": "Drill HV : craft avec une tête de drill et un Electric Motor HV",
+    "ligne": 357
+  },
+  "C14810": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tools/ToolDrillLV.java",
+    "extrait": "return 50;",
+    "fait": "Drill LV : 50 EU par bloc",
+    "ligne": 26
+  },
+  "C14811": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tools/ToolDrillHV.java",
+    "extrait": "return 800;",
+    "fait": "Drill HV : 800 EU par bloc",
+    "ligne": 17
+  },
+  "C14812": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tools/ToolDrillLV.java",
+    "extrait": "return 3.0F;",
+    "fait": "Drill LV : vitesse × 3",
+    "ligne": 41
+  },
+  "C14813": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tools/ToolDrillHV.java",
+    "extrait": "return 9.0F;",
+    "fait": "Drill HV : vitesse × 9",
+    "ligne": 47
+  },
+  "C14814": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Polyethylene.getMolten(4 * INGOTS))",
+    "fait": "Toolbox : 4 lingots de Polyethylene fondu",
+    "ligne": 3311
+  },
+  "C14815": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/recipes/CraftingRecipes.java",
+    "extrait": "OrePrefixes.battery.get(Materials.IV) });",
+    "fait": "Vajra : craft avec une batterie IV",
+    "ligne": 542
+  },
+  "C14816": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tools/ToolVajra.java",
+    "extrait": "public int maxCharge = (int) 1e8;",
+    "fait": "Vajra : 100 000 000 EU",
+    "ligne": 53
+  },
+  "C14817": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tools/ToolVajra.java",
+    "extrait": "public int baseCost = 3333;",
+    "fait": "Vajra : 3 333 EU par bloc",
+    "ligne": 54
+  },
+  "C14818": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tools/ToolVajra.java",
+    "extrait": "public int tier = 5;",
+    "fait": "Vajra : charge en IV",
+    "ligne": 55
+  },
+  "C14820": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/detrav/items/processing/ProcessingDetravToolProspector.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.EV), 'X', ItemList.Sensor_EV });",
+    "fait": "Prospector’s Scanner EV : craft avec circuits EV et Sensor EV",
+    "ligne": 78
+  },
+  "C14822": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/detrav/items/behaviours/BehaviourDetravToolProspector.java",
+    "extrait": "int chance = Math.min(((1 + aStack.getItemDamage()) * 8), 100);",
+    "fait": "Chance de réussite par chunk, selon le tier",
+    "ligne": 67
+  },
+  "C14823": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/detrav/enums/IDDetraveMetaGeneratedTool01.java",
+    "extrait": "ProspectorScannerEV(8),",
+    "fait": "Le scanner EV porte le numéro 8",
+    "ligne": 8
+  },
+  "Q14800": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/PortableProspect-AAAAAAAAAAAAAAAAAAAFyg==.json",
+    "extrait": "EV Shadow Metal 7x7 - 1080",
+    "fait": "Scanner EV en Shadow Metal : 7 × 7 chunks, 1 080 filons en moyenne",
+    "ligne": 20
+  },
+  "Q14801": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/PortableProspect-AAAAAAAAAAAAAAAAAAAFyg==.json",
+    "extrait": "make it repairable or rechargeable",
+    "fait": "Ni réparable, ni rechargeable",
+    "ligne": 20
+  },
+  "Q14802": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/Thepowerofprospe-bMKIeFhNQluRks9YzpqEGQ==.json",
+    "extrait": "to save a vein to map right-click a naturally generated ore",
+    "fait": "Clic droit sur un minerai naturel : le filon s’inscrit sur la carte",
+    "ligne": 20
+  },
+  "Q14803": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/AnalyzingtheSoil-AAAAAAAAAAAAAAAAAAAC_w==.json",
+    "extrait": "A seismic prospector will tell you the ores in the surrounding chunks",
+    "fait": "Seismic Prospector : minerais des chunks voisins et fluides du sous-sol",
+    "ligne": 20
+  },
+  "Q14805": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/YourFirstTool-AAAAAAAAAAAAAAAAAAAB2A==.json",
+    "extrait": "They will level up to level 99 if you play long enough, with 20 modifier slots.",
+    "fait": "Les outils montent au niveau 99 et gagnent 20 modificateurs",
+    "ligne": 20
+  },
+  "Q14806": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/YourFirstTool-AAAAAAAAAAAAAAAAAAAB2A==.json",
+    "extrait": "you can use it to skip the level-up process",
+    "fait": "Une tête de monstre saute le palier de minage",
+    "ligne": 20
+  },
+  "Q14807": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/OneBlockMiningis-AAAAAAAAAAAAAAAAAAAC5g==.json",
+    "extrait": "Higher tier metals require the MV extruder.",
+    "fait": "Hammer 3 × 3, métaux de haut tier à l’Extruder MV",
+    "ligne": 20
+  },
+  "Q14808": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/CuttingaTreelogb-AAAAAAAAAAAAAAAAAAAC5w==.json",
+    "extrait": "Keep in mind that the auto-smelt modifier doesn",
+    "fait": "L’auto-smelt ne marche pas",
+    "ligne": 20
+  },
+  "Q14809": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/CuttingaTreelogb-AAAAAAAAAAAAAAAAAAAC5w==.json",
+    "extrait": "you are now able to cut down an entire tree in one hit",
+    "fait": "Le Lumber Axe abat un arbre entier",
+    "ligne": 20
+  },
+  "Q14810": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/ExtraModifier-AAAAAAAAAAAAAAAAAAAEag==.json",
+    "extrait": "A gold block and a diamond are all you need.",
+    "fait": "Un bloc d’or et un diamant donnent un modificateur",
+    "ligne": 24
+  },
+  "Q14811": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/NoSelfHealingToo-AAAAAAAAAAAAAAAAAAAHSA==.json",
+    "extrait": "The Ball of Moss is in the GTNH tab of the Thaumonomicon, and requires infusion.",
+    "fait": "Le Ball of Moss demande une infusion",
+    "ligne": 20
+  },
+  "Q14812": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/BetterTools-AAAAAAAAAAAAAAAAAAAHdg==.json",
+    "extrait": "Vanadiumsteel head parts with Damascus Steel rods",
+    "fait": "Outils MV : têtes Vanadiumsteel, manches Damascus Steel",
+    "ligne": 20
+  },
+  "Q14814": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/AToolboxForAllYo-VAZfRG1BQt6JwqRQ_PNP0g==.json",
+    "extrait": "Toolboxes can also fix maintenance hatches",
+    "fait": "La Toolbox répare les Maintenance Hatches",
+    "ligne": 24
+  },
+  "Q14815": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/AToolboxForAllYo-VAZfRG1BQt6JwqRQ_PNP0g==.json",
+    "extrait": "press the Pick Block bind",
+    "fait": "La touche Pick Block choisit l’outil",
+    "ligne": 24
+  },
+  "C14825": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "10_000_000L,",
+    "fait": "Prototype : 10 000 000 EU",
+    "ligne": 182
+  },
+  "C14826": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "16, 20,",
+    "fait": "Prototype : 16 blocs toutes les 20 ticks",
+    "ligne": 180
+  },
+  "C14827": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "32, 10,",
+    "fait": "MKI : 32 blocs toutes les 10 ticks",
+    "ligne": 189
+  },
+  "C14828": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "ALLOW_GEOMETRY | CONNECTS_TO_AE | ALLOW_REMOVING | ALLOW_EXCHANGING | ALLOW_CONFIGURING | ALLOW_CABLES,",
+    "fait": "MKI : AE2, retrait, échange, câbles",
+    "ligne": 192
+  },
+  "C14829": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "64, 5,",
+    "fait": "MKII : 64 blocs toutes les 5 ticks",
+    "ligne": 198
+  },
+  "C14830": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "ALLOW_CABLES | ALLOW_COPYING | ALLOW_MOVING,",
+    "fait": "MKII : copie et déplacement",
+    "ligne": 201
+  },
+  "C14831": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": ".itemOutputs(MMItemList.MK0.get(1)).eut((int) TierEU.RECIPE_HV).duration(30 * SECONDS)",
+    "fait": "Prototype : Assembler HV, 30 s",
+    "ligne": 141
+  },
+  "C14832": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.IV), 2 },",
+    "fait": "Prototype : le Computer Core prend 2 circuits IV",
+    "ligne": 94
+  },
+  "C14833": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.ZPM), 2 },",
+    "fait": "MKI : le Computer Core prend 2 circuits ZPM",
+    "ligne": 164
+  },
+  "C14834": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": ".itemOutputs(MMItemList.MK1.get(1)).eut((int) TierEU.RECIPE_IV).duration(30 * SECONDS)",
+    "fait": "MKI : Assembler IV, 30 s",
+    "ligne": 211
+  },
+  "C14835": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UV), 2 },",
+    "fait": "MKII : le Computer Core prend 2 circuits UV",
+    "ligne": 238
+  },
+  "C14836": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "32,",
+    "fait": "Prototype : portée 32 blocs",
+    "ligne": 179
+  },
+  "C14837": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "64,",
+    "fait": "MKI : portée 64 blocs",
+    "ligne": 188
+  },
+  "C14838": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "128,",
+    "fait": "MKII : portée 128 blocs",
+    "ligne": 197
+  },
+  "C14824": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "getModItem(Thaumcraft.ID, \"ItemResource\", 1, 15), // primal charm",
+    "fait": "Prototype : le Teleporter Core prend un Primal Charm",
+    "ligne": 107
+  },
+  "C14839": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": ".itemOutputs(MMItemList.MK2.get(1)).eut((int) TierEU.RECIPE_LuV).duration(30 * SECONDS)",
+    "fait": "MKII : recette LuV, 30 s",
+    "ligne": 295
+  },
+  "C14887": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/armor/MechArmorBase.java",
+    "extrait": "int max = context.getArmorState().charge < damage * 100 ? 0 : Integer.MAX_VALUE;",
+    "fait": "Sans charge suffisante, aucune protection",
+    "ligne": 394
+  },
+  "C14888": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockmachines.modificationtable.tooltip=",
+    "fait": "Ordre de pose, et retrait des augments avant le cadre ou le core",
+    "ligne": 531
+  },
+  "Q14821": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/CertifiedGeek7Da-n7bXGuetSf2NltGy5xk4IA==.json",
+    "extrait": "Matter Manipulator to see the contents of your system",
+    "fait": "Le Wireless Access Point sert aussi le Matter Manipulator",
+    "ligne": 20
+  },
+  "Q14820": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/PrototypeMatterM-AVth34rQQ3iuYeQaKrsSQg==.json",
+    "extrait": "to create and manipulate shapes for",
+    "fait": "Prototype : mode Geometry seulement",
+    "ligne": 30
+  },
+  "C14840": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/client/util/DeprecationTooltip.java",
+    "extrait": "addItem(IndustrialCraft2, \"itemArmorNanoChestplate\", USE_MECHANICAL_ARMOR);",
+    "fait": "L’armure Nano est dépréciée",
+    "ligne": 46
+  },
+  "C14841": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/client/util/DeprecationTooltip.java",
+    "extrait": "addItem(GraviSuite, \"graviChestPlate\", USE_MECHANICAL_ARMOR);",
+    "fait": "Le GraviChestPlate est déprécié",
+    "ligne": 58
+  },
+  "C14842": {
+    "depot": "coremod",
+    "fichier": "src/main/resources/assets/dreamcraft/lang/en_US.lang",
+    "extrait": "dreamcraft.tooltip.deprecated.mechanical_armor=",
+    "fait": "L’infobulle renvoie à la Mechanical Armor",
+    "ligne": 1846
+  },
+  "C14843": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Mechanical_Chestplate.get(1)).duration(20 * SECONDS).eut(TierEU.RECIPE_HV)",
+    "fait": "Exosquelette : Forming Press HV, 20 s",
+    "ligne": 68
+  },
+  "C14844": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.StainlessSteel, 32),",
+    "fait": "Plastron : 32 Stainless Steel Plates",
+    "ligne": 65
+  },
+  "C14845": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.StainlessSteel, 20),",
+    "fait": "Casque : 20 Stainless Steel Plates",
+    "ligne": 56
+  },
+  "C14846": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.StainlessSteel, 28),",
+    "fait": "Jambières : 28 Stainless Steel Plates",
+    "ligne": 74
+  },
+  "C14847": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.StainlessSteel, 16),",
+    "fait": "Bottes : 16 Stainless Steel Plates",
+    "ligne": 83
+  },
+  "C14848": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": ".duration(10 * SECONDS).eut(TierEU.RECIPE_HV).addTo(assemblerRecipes);",
+    "fait": "Core T1 : Assembler HV, 10 s",
+    "ligne": 97
+  },
+  "C14849": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": "ItemList.IC2_EnergyCrystal.getWildcard(1),",
+    "fait": "Core T1 : 1 Energy Crystal",
+    "ligne": 93
+  },
+  "C14850": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Armor_Core_T2.get(1)).duration(10 * SECONDS).eut(TierEU.RECIPE_IV)",
+    "fait": "Core T2 : Assembler IV",
+    "ligne": 105
+  },
+  "C14851": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": ".duration(10 * SECONDS).eut(TierEU.RECIPE_ZPM).addTo(assemblerRecipes);",
+    "fait": "Core T3 : Assembler ZPM",
+    "ligne": 114
+  },
+  "C14852": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/MechArmorAugmentRegistries.java",
+    "extrait": ".setChargeMax(1_000_000)",
+    "fait": "Core T1 : 1 000 000 EU",
+    "ligne": 323
+  },
+  "C14853": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/MechArmorAugmentRegistries.java",
+    "extrait": ".setChargeMax(10_000_000)",
+    "fait": "Core T2 : 10 000 000 EU",
+    "ligne": 331
+  },
+  "C14854": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/MechArmorAugmentRegistries.java",
+    "extrait": ".setChargeMax(100_000_000)",
+    "fait": "Core T3 : 100 000 000 EU",
+    "ligne": 339
+  },
+  "C14855": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/MechArmorAugmentRegistries.java",
+    "extrait": ".setSlotCounts(1, 2, 0, 0)",
+    "fait": "Light Frame : 1 protection, 2 mouvement",
+    "ligne": 132
+  },
+  "C14856": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/MechArmorAugmentRegistries.java",
+    "extrait": ".setSlotCounts(1, 0, 2, 0)",
+    "fait": "Medium Frame : 1 protection, 2 utilitaire",
+    "ligne": 140
+  },
+  "C14857": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/MechArmorAugmentRegistries.java",
+    "extrait": ".setSlotCounts(2, 0, 1, 0)",
+    "fait": "Heavy Frame : 2 protection, 1 utilitaire",
+    "ligne": 148
+  },
+  "C14858": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/FrameBuilder.java",
+    "extrait": "public FrameBuilder setSlotCounts(int protectionSlots, int movementSlots, int utilitySlots, int prismaticSlots) {",
+    "fait": "Ordre des emplacements d’un cadre",
+    "ligne": 17
+  },
+  "C14859": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/MechArmorAugmentRegistries.java",
+    "extrait": ".setProtection(0.75f)",
+    "fait": "Cadres HV : protection 0,75",
+    "ligne": 135
+  },
+  "C14860": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/MechArmorAugmentRegistries.java",
+    "extrait": ".setProtection(0.85f)",
+    "fait": "Cadres IV : protection 0,85",
+    "ligne": 160
+  },
+  "C14861": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/MechArmorAugmentRegistries.java",
+    "extrait": ".setProtection(0.95f)",
+    "fait": "Cadres ZPM : protection 0,95",
+    "ligne": 185
+  },
+  "C14862": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/armor/MechArmorBase.java",
+    "extrait": "case 1 -> 0.40F;",
+    "fait": "Le plastron compte pour 40 %",
+    "ligne": 363
+  },
+  "C14863": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/armor/MechArmorBase.java",
+    "extrait": "case 0, 3 -> 0.15F;",
+    "fait": "Casque et bottes : 15 % chacun",
+    "ligne": 362
+  },
+  "C14864": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/armor/MechArmorBase.java",
+    "extrait": "case 2 -> 0.30F;",
+    "fait": "Les jambières comptent pour 30 %",
+    "ligne": 364
+  },
+  "C14865": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/armor/MechArmorBase.java",
+    "extrait": "if (context.drainEnergy(damage * 100)) context.save();",
+    "fait": "Un point de dégât absorbé coûte 100 EU",
+    "ligne": 407
+  },
+  "C14866": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/armor/MechArmorBase.java",
+    "extrait": "if (source.isUnblockable()) return new ArmorProperties(0, 0, 0);",
+    "fait": "Les dégâts imparables passent",
+    "ligne": 388
+  },
+  "C14867": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Armor_Frame_Light.get(1)).duration(10 * SECONDS).eut(TierEU.RECIPE_HV)",
+    "fait": "Light Frame : Assembler HV",
+    "ligne": 134
+  },
+  "C14868": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Armor_Frame_Nimble.get(1)).duration(10 * SECONDS).eut(TierEU.RECIPE_IV)",
+    "fait": "Nimble Frame : Assembler IV",
+    "ligne": 166
+  },
+  "C14869": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": "ItemList.Armor_Frame_Light.get(1),",
+    "fait": "La Nimble Frame consomme une Light Frame",
+    "ligne": 161
+  },
+  "C14871": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": ".duration(5 * SECONDS).eut(TierEU.RECIPE_HV).addTo(assemblerRecipes);",
+    "fait": "Basic Armor Chip : Assembler HV",
+    "ligne": 252
+  },
+  "C14872": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": "OrePrefixes.plate.get(Materials.Lead), 'R', ItemList.Armor_Chip_T1.get(1) });",
+    "fait": "Protective Lining : Lead Plates et Basic Armor Chip",
+    "ligne": 292
+  },
+  "C14873": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/hazards/HazardProtection.java",
+    "extrait": "if (protectsAgainstHazardFully(entity, stack, hazard)) {",
+    "fait": "Une seule pièce à protection complète suffit",
+    "ligne": 50
+  },
+  "C14874": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": "getModItem(GraviSuite.ID, \"advJetpack\", 1, WILDCARD, missing),",
+    "fait": "L’augment Electric Jetpack consomme un Advanced Electric Jetpack",
+    "ligne": 346
+  },
+  "C14875": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": "OrePrefixes.stick.get(Materials.TungstenSteel), 'C', OrePrefixes.circuit.get(Materials.EV),",
+    "fait": "Electric Jetpack (augment) : TungstenSteel et circuit EV",
+    "ligne": 348
+  },
+  "C14876": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/behaviors/JetpackBehavior.java",
+    "extrait": "context.drainEnergy(20)",
+    "fait": "Jetpack (augment) : 20 EU/t en vol",
+    "ligne": 70
+  },
+  "C14877": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Augment_VectoredJetpack.get(1)).duration(15 * SECONDS).eut(TierEU.RECIPE_IV)",
+    "fait": "Vectored Jetpack : Assembler IV",
+    "ligne": 396
+  },
+  "C14878": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/MechanicalArmorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Augment_CreativeFlight.get(1)).duration(60 * SECONDS).eut(TierEU.RECIPE_ZPM)",
+    "fait": "Gravitational Control Module : Precise Assembler ZPM",
+    "ligne": 446
+  },
+  "Q14825": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/Augmentation-hwvNowyHS7WJOK4xDcUw0A==.json",
+    "extrait": "Optical Brightness Adjuster",
+    "fait": "Vision nocturne : augment utilitaire de casque",
+    "ligne": 20
+  },
+  "Q14826": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/Augmentation-hwvNowyHS7WJOK4xDcUw0A==.json",
+    "extrait": "Gain space suit capability.",
+    "fait": "Astronaut’s Equipment vaut combinaison spatiale",
+    "ligne": 20
+  },
+  "Q14827": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/AdvancedMechanic-z7sXK-B1SSyRD9ukAs1JEw==.json",
+    "extrait": "The adaptive frame uniquely has a ",
+    "fait": "Cadres IV : 5 emplacements, Prismatic sur l’Adaptive",
+    "ligne": 24
+  },
+  "Q14828": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/ApprenticeStride-RfnfUKHhQkK5225EbXV6bA==.json",
+    "extrait": "increased speed, jump boost, and built-in step assist",
+    "fait": "Apprentice Striders : vitesse, saut, marche automatique",
+    "ligne": 24
+  },
+  "C14880": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialCraft.java",
+    "extrait": ".fluidInputs(FluidRegistry.getFluidStack(\"glue\", 144)).duration(25 * SECONDS).eut(TierEU.RECIPE_LV)",
+    "fait": "Hazmat : Assembler LV, 144 L de Glue, 25 s",
+    "ligne": 1245
+  },
+  "Q14830": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/RepairingYourHaz-AAAAAAAAAAAAAAAAAAAHYA==.json",
+    "extrait": "using some rubber sheets and a glue bucket",
+    "fait": "La combinaison se répare au Rubber et à la Glue",
+    "ligne": 20
+  },
+  "C14882": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "'M', ItemList.Electric_Motor_HV, 'B',",
+    "fait": "Electric Jetpack : circuits HV et Electric Motors HV",
+    "ligne": 1437
+  },
+  "C14883": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/CraftingRecipeLoader.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.EV), 'Y', OrePrefixes.wireGt02.get(Materials.Platinum) });",
+    "fait": "Advanced Electric Jetpack : circuit EV et 2x Platinum Wire",
+    "ligne": 1907
+  },
+  "Q14835": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/ElectricJetpack-AAAAAAAAAAAAAAAAAAACiw==.json",
+    "extrait": "fly higher than Y-185",
+    "fait": "Electric Jetpack : Y 185 au plus",
+    "ligne": 24
+  },
+  "Q14836": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/AdvancedElectric-AAAAAAAAAAAAAAAAAAACjQ==.json",
+    "extrait": "3,000,000 EU internal storage",
+    "fait": "Advanced Electric Jetpack : 3 000 000 EU",
+    "ligne": 28
+  },
+  "Q14837": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/AdvancedElectric-AAAAAAAAAAAAAAAAAAACjQ==.json",
+    "extrait": "limited to a maximum flying height of Y-256",
+    "fait": "Advanced Electric Jetpack : Y 256 au plus",
+    "ligne": 28
+  },
+  "Q14838": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/BasicFlightPotio-4LY2S8QsSw-JdMGrF8FUsQ==.json",
+    "extrait": "giving you 7 minutes of Creative flight with 8 uses",
+    "fait": "Potion de vol : 7 min, 8 usages",
+    "ligne": 20
+  },
+  "Q14839": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/SpareBattery-vv296Z3mSUqkQEaiJqQcOw==.json",
+    "extrait": "Simply place it in the belt bauble slot",
+    "fait": "Charge Pack : emplacement ceinture",
+    "ligne": 20
+  },
+  "Q14840": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/SpareBattery-vv296Z3mSUqkQEaiJqQcOw==.json",
+    "extrait": "The Charge Pack will charge anything of-tier or lower- but not higher.",
+    "fait": "Charge Pack : son tier ou moins",
+    "ligne": 20
+  },
+  "C14884": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "Charge Pack HV : Assembler HV",
+    "ligne": 1393
+  },
+  "C14885": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "Charge Pack EV : Assembler EV",
+    "ligne": 1408
+  },
+  "Q14845": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/ThePowerofEnderm-AAAAAAAAAAAAAAAAAAAAhQ==.json",
+    "extrait": "teleport from one anchor to any other within 128 blocks",
+    "fait": "Travel Anchor : 128 blocs selon la quête",
+    "ligne": 24
+  },
+  "C14890": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:travelAnchorMaxDistance=512",
+    "fait": "Travel Anchor : 512 blocs dans la config",
+    "ligne": 30
+  },
+  "C14891": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:travelAnchorCooldown=40",
+    "fait": "Travel Anchor : 40 ticks entre deux sauts",
+    "ligne": 27
+  },
+  "C14892": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": "ItemList.Field_Generator_LV.get(1L),",
+    "fait": "Travel Anchor : craft avec un Field Generator LV",
+    "ligne": 843
+  },
+  "C14893": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": "getModItem(OpenBlocks.ID, \"elevator\", 1, 0),",
+    "fait": "Travel Anchor : craft avec un Elevator",
+    "ligne": 837
+  },
+  "C14894": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": "\"circuitAdvanced\",",
+    "fait": "Staff of Traveling : 2 circuits HV",
+    "ligne": 1082
+  },
+  "C14895": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:travelStaffMaxBlinkDistance=16",
+    "fait": "Staff of Traveling : 16 blocs vers l’avant",
+    "ligne": 1244
+  },
+  "C14896": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:travelStaffMaxDistance=128",
+    "fait": "Staff of Traveling : 128 blocs vers une ancre",
+    "ligne": 1247
+  },
+  "C14897": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptOpenBlocks.java",
+    "extrait": "\"plateEnderPearl\",",
+    "fait": "Elevator : craft avec une Ender Pearl Plate",
+    "ligne": 160
+  },
+  "C14898": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": "ItemList.Field_Generator_ZPM.get(1L),",
+    "fait": "EnderIO Telepad : Field Generators ZPM",
+    "ligne": 180
+  },
+  "Q14846": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/StepAssistant-AAAAAAAAAAAAAAAAAAAG8w==.json",
+    "extrait": "jump up to THREE blocks in height and increase run speed",
+    "fait": "Piston Boots : 3 blocs de saut, vitesse",
+    "ligne": 24
+  },
+  "Q14847": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/Alternativetobla-iWmU5h_ZSPqAcObmxgW5bw==.json",
+    "extrait": "teleport the player to a set coordinate",
+    "fait": "Telepad : vers des coordonnées fixes",
+    "ligne": 24
+  },
+  "C14900": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptDraconicEvolution.java",
+    "extrait": "ItemList.Battery_RE_LV_Lithium.get(1L),",
+    "fait": "Item Dislocator : batterie au lithium LV",
+    "ligne": 94
+  },
+  "C14901": {
+    "depot": "draconicevolution",
+    "fichier": "src/main/java/com/brandon3055/draconicevolution/common/items/tools/Magnet.java",
+    "extrait": "int range = stack.getItemDamage() == 0 ? 8 : 32;",
+    "fait": "Item Dislocator : 8 blocs ; version supérieure : 32",
+    "ligne": 135
+  },
+  "C14902": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptDraconicEvolution.java",
+    "extrait": "\"ingotNeodymiumMagnetic\",",
+    "fait": "Version supérieure : Magnetic Neodymium",
+    "ligne": 688
+  },
+  "Q14850": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/MagnetsMagic-AAAAAAAAAAAAAAAAAAALSw==.json",
+    "extrait": "In HV you can craft it into the better one",
+    "fait": "Le meilleur aimant se fait en HV",
+    "ligne": 24
+  },
+  "Q14851": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/HowCanICarryAllT-AAAAAAAAAAAAAAAAAAACLg==.json",
+    "extrait": "It has 36 slots",
+    "fait": "Petit sac : 36 emplacements",
+    "ligne": 20
+  },
+  "Q14852": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/HowCanICarryAllT-AAAAAAAAAAAAAAAAAAACLg==.json",
+    "extrait": "You can carry up to four of these backpacks in your inventory.",
+    "fait": "Quatre sacs au plus",
+    "ligne": 20
+  },
+  "Q14853": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/SometimesLifeisS-AAAAAAAAAAAAAAAAAAAIQA==.json",
+    "extrait": "a built-in crafting table",
+    "fait": "Adventure Backpack : réservoirs, table de craft, stockage",
+    "ligne": 20
+  },
+  "Q14854": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/SometimesLifeisS-AAAAAAAAAAAAAAAAAAAIQA==.json",
+    "extrait": "It uses up the same slot as the Coal Jetpack",
+    "fait": "Même emplacement que les jetpacks de l’Adventure Backpack",
+    "ligne": 20
+  },
+  "Q14855": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/WirelessAppliedE-AAAAAAAAAAAAAAAAAAAFFA==.json",
+    "extrait": "Holds 1.6m AE in its battery and drains 1 AE/t for each block",
+    "fait": "Wireless Terminal : 1,6 M AE, 1 AE/t par bloc",
+    "ligne": 24
+  },
+  "Q14856": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Wireless20-AAAAAAAAAAAAAAAAAAAJ7g==.json",
+    "extrait": "combine 4 different types of terminals",
+    "fait": "Terminal sans fil universel : 4 terminaux en un",
+    "ligne": 25
+  },
+  "Q14857": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/Wireless30-AAAAAAAAAAAAAAAAAAAJ7w==.json",
+    "extrait": "This upgrade allows unlimited range.",
+    "fait": "Infinity Booster Card : portée illimitée",
+    "ligne": 24
+  }
+}
