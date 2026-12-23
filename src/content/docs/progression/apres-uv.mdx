@@ -1,0 +1,316 @@
+---
+title: "Après UV : UHV, UEV, UIV et UMV"
+description: Les quatre derniers grands tiers de GTNH 2.9.3 dans l'ordre, avec leurs verrous, leurs multiblocs, leur énergie, puis l'UXV et la Stargate.
+---
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+- **À quoi ça sert.** Savoir ce qui bloque chaque tier après l'UV, et dans quel ordre lever ces verrous.
+- **Tier conseillé.** UV terminé. Avant, passe par [le tier UV](/progression/uv/).
+- **Prérequis.** Ligne d'assemblage, Research Station, fusion, Space Elevator et un AE2 qui lance ses crafts seul.
+- **À retenir.** Chaque tier tourne autour d'un seul métal. Automatise-le avant de fabriquer des machines.<Conseil />
+
+| Tier | Métal des composants | Verrou principal | Puce de l'Energy Hatch | Ce qui ouvre la suite |
+|---|---|---|---|---|
+| UHV | Cosmic Neutronium <Ref id="C5010" /> | Infinity Catalyst, circuits bio | QPIC <Ref id="C5015" /> | Le premier lingot d'Infinity |
+| UEV | Infinity <Ref id="C5011" /> | DTPF, circuits optiques | FPIC, Femto <Ref id="C5016" /> | Le Transcendent Metal <Ref id="Q5034" /> |
+| UIV | Transcendent Metal <Ref id="C5012" /> | Catalyseurs, bobines Hypogen | APIC, Atto <Ref id="C5017" /> | Le premier SpaceTime <Ref id="Q5043" /> |
+| UMV | SpaceTime <Ref id="C5013" /> | Eye of Harmony, Forge of the Gods | ZPIC, Zepto <Ref id="C5018" /> | Le Magmatter <Ref id="Q5078" /> |
+| UXV | MHDCSM <Ref id="C5014" /> | Universium, circuits MAX | à vérifier dans NEI | La Stargate <Ref id="Q5084" /> |
+
+MHDCSM veut dire Magnetohydrodynamically Constrained Star Matter. La DTPF est la Dimensionally Transcendent Plasma Forge.
+1 MEU vaut un million d'EU, 1 GEU un milliard.
+
+De l'UHV à l'UMV, une Energy Hatch demande 2 circuits de son tier et 2 de ces puces de puissance (Power IC).<Ref id="C5015 C5016 C5017 C5018" />
+C'est le bon repère pour savoir si tu es vraiment entré dans un tier.<Conseil />
+
+### Ce que la 2.9 change ici
+- Le Nanochip Assembly Complex (NAC) et la chaîne à condensat de Bose-Einstein (BEC) arrivent. L'antimatière passe de l'UMV à l'UIV.<Ref id="W5001" />
+- La 2.9.1 corrige les quantités rendues par l'Eye of Harmony et ajoute un mode aléatoire au Crafting Input Proxy.<Ref id="W5002" />
+- Un tutoriel écrit pour la 2.8 ignore donc deux chaînes devenues obligatoires.<Conseil />
+
+## UHV : le premier Infinity
+**Objectif.** Des composants en Cosmic Neutronium, puis ton premier Infinity.<Ref id="Q5000" />
+
+### Chantiers dans l'ordre
+1. **Energy Hatch UHV.** La fusée T8 et la fusion MK-IV en dépendent.<Ref id="Q5012" />
+2. **Fusée T8.** Elle ouvre Barnarda, α Centauri, T Ceti et Vega. Rapporte dès le premier voyage :
+   - la poussière d'Infinity Catalyst des petits minerais de Vega B ;<Ref id="Q5003" />
+   - des algues de T Ceti E, pour les circuits ;<Ref id="Q5004" />
+   - des pousses et de la terre de Barnarda C, pour le Radox.<Ref id="Q5005" />
+3. **Infinity.** Le Neutronium Compressor transforme 64 poussières en Infinity Catalyst.<Ref id="Q5001" /> Le lingot se fait ensuite sur la Dire Crafting Table.<Ref id="Q5002" />
+4. **Mutated Living Solder.** Cette soudure remplace l'Indalloy 140 dès l'UEV. Il faut une Chemical Plant en Rugged Botmium Casings.<Ref id="Q5006" />
+5. **Circuits bio.** Il faut une Circuit Assembling Machine UV, ou un hatch UHV sur ton multibloc.<Ref id="Q5008" /> Le Bioware Mainframe est le premier circuit UEV.<Ref id="Q5009" />
+6. **Radox.** Ce plastique sert aux hatches UEV et suivants, aux supraconducteurs UIV et UMV et au Dyson Swarm.<Ref id="Q5011" />
+
+### Ce qui bloque
+| Verrou | Détail | Source |
+|---|---|---|
+| Culture de Xenoxene | 38,7 % de réussite par essai | <Ref id="Q5010" /> |
+| Algues en série | Il faut un Bio Lab UV | <Ref id="Q5014" /> |
+| Soudure | Des Tungstensteel Pipe Casings et des bobines Awakened Draconium évitent d'user le catalyseur | <Ref id="Q5007" /> |
+| SMD optiques | Obligatoires pour tous les circuits au-delà de l'UEV | <Ref id="Q5013" /> |
+
+Lance la culture de Xenoxene et le Radox en parallèle de l'Infinity : ce sont les deux attentes les plus longues.<Conseil />
+
+### Énergie
+- La sortie maximale des turbines à plasma quadruple en UHV.<Ref id="Q5015" /> Voir [gaz et turbines](/energie/gaz-et-turbines/).
+- Le Large Naquadah Reactor reste une bonne base.<Conseil /> Il lui faut 2 400 L/s d'air liquide en continu.<Ref id="Q5094" />
+- La LSC (Lapotronic Super Capacitor) accepte le mode sans fil avec au moins un condensateur UHV.<Ref id="C5045" />
+
+:::danger[Le mode sans fil de la LSC]
+La LSC verse tout son surplus au réseau sans fil. Le jeu prévient que cela peut paralyser la base.<Ref id="C5046" />
+Garde une seconde réserve câblée pour l'AE2 et la production d'énergie.<Conseil />
+:::
+
+### AE2
+- Passe toutes tes lignes longues en stock minimum : Infinity Catalyst, soudure, SMD.<Conseil /> Méthode : [les stocks minimum](/ae2/stocks-minimum/).
+- Un seul bloc Pattern Optimization Matrix débloque le bouton d'optimisation des patterns pour les grosses commandes.<Ref id="Q5093" />
+
+## UEV : tout coûte de l'Infinity
+**Objectif.** Construire la DTPF.<Ref id="Q5016" /> Elle fabrique ensuite l'Infinity, les Tesseracts et l'Hypogen.
+
+### Chantiers dans l'ordre
+1. **CoAL en casings UEV.** La Component Assembly Line réduit nettement le coût des composants UEV.<Ref id="Q5026" />
+2. **Attuned Tengam.** Il remplace le Samarium aimanté dès l'UEV.<Ref id="Q5020" /> Le minerai Raw Tengam est sur Seth.<Ref id="Q5021" /> On y va par le Mothership, ou plus tard avec le moteur MK-III du Space Elevator.<Ref id="C5007" />
+3. **Femto Power ICs**, avec une découpe UEV ou un multibloc overclocké, puis l'Energy Hatch UEV.<Ref id="Q5031 C5016" />
+4. **Fusion MK-IV**, pour l'Hypogen.<Ref id="Q5023" /> Prends la version compacte, les recettes sont lentes.<Ref id="Q5022" />
+5. **Space Assembler MK-I**, un module du Space Elevator : 8 Robot Arms et 16 Conveyor Modules UHV, sous tension UEV.<Ref id="C5008 C5009" />
+6. **Eau purifiée.** Le grade 6 ne suffit plus pour les circuits optiques.<Ref id="Q5038" />
+7. **NAC**, avant de lancer les circuits optiques.<Ref id="Q5027" />
+8. **Optical Mainframe**, ton premier circuit UIV. La recette tourne sous tension UIV : des Energy Hatches UEV sur la ligne d'assemblage y suffisent.<Ref id="C5051 Q5099" />
+9. **DTPF**, puis Tesseracts, puis Transcendent Metal. C'est lui qui ouvre l'UIV.<Ref id="Q5033 Q5034" />
+
+### La DTPF
+| Élément | Valeur | Source |
+|---|---|---|
+| Encombrement | 33 × 24 × 33 blocs | <Ref id="C5032" /> |
+| Bobines | 2 112 | <Ref id="Q5017" /> |
+| Contrôleur, entre autres | 20 circuits UIV, 4 Field Generators UEV, 4 Energy Hatches UEV, 4 Eternal Singularities | <Ref id="C5027 C5028 C5029" /> |
+| Remise sur le catalyseur | 50 % après 8 heures de marche | <Ref id="C5030 C5090 Q5019" /> |
+| Perte à l'arrêt | 100 ticks de marche par tick | <Ref id="C5031 C5089" /> |
+
+*Calcul : 8 h = 576 000 ticks ; 576 000 ÷ 100 = 5 760 ticks, soit 288 s. Une remise tout juste complète s'efface en 4 min 48 s d'arrêt.*
+
+Les bobines fixent les recettes accessibles.
+
+| Bobine | Température | Ce qu'elle ouvre | Source |
+|---|---|---|---|
+| Awakened Draconium | 10 801 K | Le démarrage de la DTPF | <Ref id="C5026" /> |
+| Infinity | 11 701 K | Tesseract, boucle d'Hypogen | <Ref id="C5023 C5034 C5035" /> |
+| Hypogen | 12 601 K | Premier SpaceTime | <Ref id="C5024 C5037" /> |
+| Eternal | 13 501 K | SpaceTime rentable | <Ref id="C5025 C5039" /> |
+
+Saute les bobines Awakened Draconium : les Tesseracts demandent au moins celles en Infinity.<Ref id="Q5018" />
+La première recette donne 4 Tesseracts pour 1 000 L de Resplendent Catalyst.<Ref id="C5033" />
+
+### Hypogen et catalyseurs
+- Le premier Hypogen demande du Dragonblood.<Ref id="Q5024" /> Une fois amorcé, il se multiplie dans la DTPF.<Ref id="Q5025" />
+- Quatre catalyseurs sont accessibles en UEV, le cinquième attend l'Eye of Harmony.<Ref id="Q5032 Q5075" /> Fais-les tourner en continu dès maintenant.<Conseil />
+- Quatre Eternal Singularities suffisent à ce stade.<Ref id="Q5035" />
+
+### Le NAC
+- Le contrôleur demande 8 circuits UEV et se fabrique sous tension UIV.<Ref id="C5049 C5048" />
+- L'Assembly Matrix, sans laquelle rien ne sort, consomme un module Space Assembler MK-I.<Ref id="C5050" />
+- Il retient les 100 000 derniers circuits. À 60 % d'un même type, il est calibré et gagne un bonus.<Ref id="Q5029 Q5030" />
+- L'organiseur optique consomme deux grades d'eau purifiée à la fois.<Ref id="Q5028" />
+
+Garde un NAC par famille de circuits : mélanger les types casse le calibrage.<Conseil />
+
+### Énergie
+- La fusion MK-IV demande 4 circuits UEV, 2 Field Generators UHV et 64 wafers de Femto Power IC.<Ref id="C5020 C5019" />
+- Dimensionne pour la DTPF en marche permanente, pas pour une recette de temps en temps.<Conseil /> Voir [nucléaire et fusion](/energie/nucleaire-et-fusion/).
+
+### AE2 : le Crafting Input Buffer
+Le **Crafting Input Buffer (ME)** accepte des patterns avec fluides, ce que le Crafting Input Bus ne fait pas. C'est bien un bloc UEV.
+
+- Il demande un Quadruple Input Hatch UEV, donc une coque UEV et un tuyau quadruple en Infinity.<Ref id="C5000 C5003" />
+- Il se fabrique au Space Assembler MK-I, avec 2 304 L de Mutated Living Solder et 4 000 L d'eau purifiée de grade 7.<Ref id="C5001 C5002" />
+
+Le livre de quêtes le cite dès le Space Assembler.<Ref id="Q5039" /> La coque UEV te retient quand même jusqu'à l'UEV.
+Réglages et pièges : [AE2 et multiblocs](/ae2/multiblocs/).
+
+Les hatches de données sans fil évitent aussi de câbler des dizaines de Data Banks.<Ref id="Q5037" />
+
+## UIV : DTPF à fond, puis trois voies
+**Objectif.** Régler les catalyseurs, puis obtenir les bobines Eternal.<Ref id="Q5040" />
+
+### Chantiers dans l'ordre
+1. **Moteur MK-III du Space Elevator.** Il donne les planètes T9 et 15 emplacements de modules.<Ref id="Q5054 C5006" />
+2. **Transcendent Plasma Mixer** (TPM), pour produire les catalyseurs en masse.
+3. **Bobines Hypogen**, avec la boucle d'Hypogen. Garde toujours de quoi la relancer.<Ref id="Q5045" />
+4. **Premier SpaceTime.** Il ouvre l'UMV.<Ref id="Q5043" />
+5. **Bobines Eternal**, avant de produire du SpaceTime en série.<Ref id="Q5044" /> Chacune demande un peu de fil de SpaceTime.<Ref id="C5041" />
+6. **Pseudostable Black Hole Containment Field** (BHC), le compresseur à trou noir. Il demande 1 440 L de SpaceTime.<Ref id="C5052" />
+7. **Les trois voies** : BEC, antimatière, Forge of the Gods.<Ref id="Q5046" />
+
+### SpaceTime : deux recettes très différentes
+| | Première recette | Seconde recette |
+|---|---|---|
+| Bobines | Hypogen <Ref id="C5037" /> | Eternal <Ref id="C5039" /> |
+| Sortie | 144 L <Ref id="C5036" /> | 576 L <Ref id="C5038" /> |
+| Durée de base | 40 s <Ref id="C5036" /> | 20 s <Ref id="C5038" /> |
+| Puissance de base | 1 GEU/t <Ref id="C5036" /> | 2 GEU/t <Ref id="C5038" /> |
+
+*Calcul : 144 ÷ 40 = 3,6 L/s contre 576 ÷ 20 = 28,8 L/s, soit 8 fois plus vite. Les deux recettes coûtent 800 GEU (40 × 20 × 1 et 20 × 20 × 2) : le litre revient 4 fois moins cher avec la seconde.*
+
+La première recette consomme aussi 10 000 L du résidu que rejette la DTPF.<Ref id="C5040" /> Stocke ce résidu dès l'UEV.<Conseil />
+
+### Le Transcendent Plasma Mixer
+- Chaque recette dure 5 secondes, quel que soit le nombre de parallèles.<Ref id="Q5041" />
+- Son contrôleur demande 32 Energised Tesseracts et 2 048 000 L de chacun des quatre premiers catalyseurs.<Ref id="C5042 C5043" />
+- Il ne s'alimente **que** par le réseau d'énergie sans fil.<Ref id="C5044" /> Prépare une LSC en mode sans fil avant de le poser.
+- Il absorbe le gros de ton énergie.<Ref id="Q5042" /> Règle le nombre de parallèles avant le premier lancement.
+
+### Le trou noir (BHC)
+1. Mets le circuit 20 pour le mode Compressor, 21 pour le mode Neutronium Compressor.<Ref id="C5055" />
+2. Ouvre le trou noir avec sa graine, puis lance des lots courts.
+3. Ferme-le avec le collapser avant 0 de stabilité : à 0, il détruit les recettes en cours.<Ref id="C5054" />
+
+Injecter du SpaceTime arrête la chute, mais le coût double toutes les 30 secondes gagnées.<Ref id="C5053" />
+
+### Quelle voie en premier ?
+| Voie | Ce qu'elle apporte | Ce qu'elle demande |
+|---|---|---|
+| BEC | Les deux autres voies moins chères et plus rapides <Ref id="Q5047" />, la CoAL UMV <Ref id="C5057 Q5048" /> | Une alimentation sans coupure <Ref id="Q5052" /> |
+| Antimatière | Beaucoup d'énergie | Une fusion compacte MK-V et la tension UMV <Ref id="C5063 C5064" /> |
+| Forge of the Gods | La fonte de presque tout, puis le Magmatter | 64 circuits UIV, 32 Sensors UIV, 32 Eternal Singularities <Ref id="C5067 C5066" /> |
+
+Commence par la BEC : la CoAL UMV en dépend, et elle réduit la facture du reste.<Conseil />
+
+**Règles de la chaîne BEC.** Lis aussi la page que le livre de quêtes conseille.<Ref id="W5000" />
+
+- Un Containment Field qui s'arrête perd tout son contenu.<Ref id="C5079" />
+- Trop plein, il détruit 11 % de chaque condensat par seconde.<Ref id="C5078" />
+- Une recette échoue, objets perdus, si le condensat manque à la fin.<Ref id="C5080" />
+- Plus de trois condensats non demandés sur le réseau font échouer toutes les recettes.<Ref id="Q5051" />
+- Des nanites d'un tier trop haut ralentissent la recette.<Ref id="C5081" />
+
+### Circuits et puces
+- Les circuits UMV, dits Pico, passent obligatoirement par le NAC.<Ref id="Q5053" />
+- Les Atto Power ICs se découpent dans la HILE (Hyper-Intensity Laser Engraver).<Ref id="Q5049" /> Une lentille forgée au trou noir fait passer la recette de 1 à 2 puces.<Ref id="Q5050" />
+- La CoAL en casings UIV demande des plaques superdenses de Transcendent Metal, donc le BHC.<Ref id="C5056" />
+- L'Exo-Foundry a besoin de modules pour les recettes UIV et plus.<Ref id="C5087" />
+
+### Énergie
+- **Dyson Swarm** : 10 000 modules au plus, 10 MEU/t chacun.<Ref id="C5060 C5061" />
+- **Fusion MK-V** : son contrôleur demande 4 circuits UIV et 4 plaques denses de Metastable Oganesson.<Ref id="C5021 C5022" />
+- **Antimatière** : tu perds 10 % du stock si l'énergie ou la protomatière manque.<Ref id="C5065" />
+
+*Calcul : 10 000 × 10 MEU/t = 100 GEU/t. Sur Horus, le facteur 3,37 donne 337 GEU/t.*<Ref id="Q5100" />
+
+- Le Dyson Swarm demande 16 circuits UIV pour le contrôleur et 3,6 millions de litres de Gelid Cryotheum par heure.<Ref id="C5062 Q5059" />
+- Il perd des modules chaque heure. Du calcul fourni en continu réduit la casse.<Ref id="Q5060" />
+- La fusion MK-V soulage surtout ta production de Metastable Oganesson.<Ref id="Q5055" />
+
+### AE2 : le Crafting Input Proxy
+Le **Crafting Input Proxy** recopie les patterns d'un Bus ou d'un Buffer sur plusieurs machines. Tu le lies avec un Data Stick.<Ref id="Q5061" />
+Il se fabrique au Space Assembler MK-II, avec un Buffer, un Sensor UEV et un Energised Tesseract.<Ref id="C5004 C5005" />
+
+L'Uncertainty Resolution supprime le puzzle des Quantum Computers.<Ref id="Q5058" /> Fabrique-la dès que tu multiplies les ordinateurs.<Conseil />
+
+## UMV : l'Eye of Harmony
+**Objectif.** Faire tourner l'Eye of Harmony (EoH) jusqu'à l'Universium, et finir la Forge of the Gods jusqu'au Magmatter.
+Le livre de quêtes prévient que ce tier n'est pas terminé et peut changer.<Ref id="Q5062" />
+
+### Chantiers dans l'ordre
+1. **CoAL en casings UMV**, pour économiser le SpaceTime.<Ref id="Q5083" />
+2. **Shirabon**, un matériau lent qui sert aux composants UMV et UXV.<Ref id="Q5065" />
+3. **Hatches sans fil.** Les simples demandent du fil de SpaceTime.<Ref id="C5047" /> Les versions 4A, 16A et 64A demandent du Shirabon.<Ref id="Q5066" />
+4. **Convergence** sur tes DTPF, avec la Transdimensional Alignment Matrix, une pièce de la chaîne BEC.<Ref id="Q5067 C5058" />
+5. **Boundless Cosmic Solder**, la dernière soudure.<Ref id="Q5069" />
+6. **Eye of Harmony**, puis ses générateurs de champ, tier par tier.
+7. **Eternity, MHDCSM et Magmatter**, qui ouvrent l'UXV.<Ref id="Q5077 Q5078" />
+
+### Le prix de l'Eye of Harmony
+| Élément du contrôleur | Quantité | Source |
+|---|---|---|
+| Multiblocs consommés | 16 Space Elevators, 4 Forges of the Gods, 4 DTPF | <Ref id="C5068 C5069" /> |
+| Calcul | 512 millions au total, 32 768 par seconde | <Ref id="C5071 C5072" /> |
+| Durée de fabrication | 400 minutes | <Ref id="C5070" /> |
+
+*Calcul : 512 000 000 ÷ 32 768 = 15 625 s, soit environ 4 h 20 de recherche.*
+
+### Faire monter l'EoH
+1. Lance les premières recettes pour obtenir la White Dwarf Matter. Elle mène les générateurs de champ au T4.<Ref id="Q5070" />
+2. La Black Dwarf Matter les mène au T7.<Ref id="Q5071" />
+3. Tout au T7, l'EoH produit enfin plus d'énergie qu'il n'en consomme.<Ref id="Q5072" />
+4. La compression T7 donne aussi l'Universium : 1 152 L par réussite, avant pénalités.<Ref id="Q5073 C5077" />
+
+Trois règles évitent les mauvaises surprises :
+
+- L'EoH puise dans le réseau sans fil de son propriétaire.<Ref id="C5073" />
+- Un excès d'hydrogène ou d'hélium fait chuter la réussite et la sortie. Dose au plus juste.<Ref id="C5074" />
+- Un échec rend du SpaceTime, pas les produits prévus.<Ref id="C5075" />
+
+### Ce qui bloque ensuite
+| Verrou | Détail | Source |
+|---|---|---|
+| Eternity | 25 % de réussite par essai au Quantum Force Transformer (QFT) | <Ref id="Q5076" /> |
+| Magmatter | Amélioration EE de la Forge of the Gods, payée en Graviton Shards | <Ref id="Q5079 Q5057" /> |
+| Raw Stellar Plasma | À ne jamais vider : les Astral Arrays en vivent | <Ref id="Q5074" /> |
+| Catalyseurs | La Convergence en consomme énormément | <Ref id="Q5068" /> |
+
+### Énergie
+- L'EoH consomme l'essentiel de ta production avant d'être rentable.<Ref id="Q5064" /> Garde ton Dyson Swarm ou ton antimatière pendant toute la montée.<Conseil />
+- Passe tes grosses machines aux hatches sans fil.<Ref id="Q5081" />
+- Le Subspace Cooling donne un overclock parfait au Vacuum Freezer contre de l'Infinity liquide.<Ref id="Q5080" />
+
+### AE2 et calcul
+- Le calcul circule lui aussi sans fil, d'un hatch serveur vers des hatches clients.<Ref id="Q5082" />
+- Les recettes sont très lentes.<Ref id="Q5063" /> Limite les commandes géantes et préfère des stocks minimum permanents.<Conseil />
+
+## Fin de partie : l'UXV et la Stargate
+L'UXV est le dernier tier, et la Stargate son but.<Ref id="Q5084" />
+Depuis la 2.8, **une seule** Stargate suffit pour terminer une partie. Il en fallait deux jusqu'à la 2.7.<Ref id="Q5086" />
+
+1. Rends les Energy Hatches UXV sans fil au plus vite.<Ref id="Q5095" />
+2. Passe l'EoH au T9 pour l'Universium.<Ref id="Q5085" />
+3. Ajoute des Astral Arrays pour lancer l'EoH en parallèle.<Ref id="Q5091" /> La garantie contre les échecs en série disparaît alors.<Ref id="C5076" />
+4. Fabrique les cellules AE2 « univers » : des recettes suivantes les demandent.<Ref id="Q5090" />
+5. Lance les circuits MAX.<Ref id="Q5098" />
+6. Compte les deux cristaux dans ton planning : chacun demande deux semaines de base au Blast Furnace.<Ref id="C5084 C5085" />
+7. Produis les pièces dans la chaîne BEC, puis assemble les blocs sur la table 9 × 9 d'Avaritia.<Ref id="C5082 C5086" />
+
+| Pièce de la Stargate | Détail | Source |
+|---|---|---|
+| Anneau | 8 Ring Blocks et 7 Chevron Blocks | <Ref id="Q5096 Q5097" /> |
+| Une Containment Plate | 16 circuits MAX et 32 Sensors UXV, entre autres | <Ref id="C5083" /> |
+| Durée de base d'une plaque | 8 000 000 s | <Ref id="C5082" /> |
+
+*Calcul : 8 000 000 ÷ 86 400 = 92,6 jours sans accélération. Les nanites en surplus réduisent cette durée.*<Ref id="C5091" />
+
+La quête finale t'offre la seconde Stargate, pour relier les deux.<Ref id="Q5087 Q5088" />
+Ensuite, le livre propose de produire cinq paires, si tu veux continuer.<Ref id="Q5089" />
+
+## Recommandé
+<Recommande>
+- Monte la CoAL du tier avant de produire ses composants en série. Un casing plus haut que la recette divise aussi le temps par deux par tier.<Ref id="C5059" />
+- Fabrique le QFT dès les Field Generators UEV : il en demande 4 et remplace de longues lignes de chimie.<Ref id="C5088 Q5036" /><Conseil />
+- Ouvre le Deep Dark en UIV pour les minerais qui te manquent. Il faut un Void Miner.<Ref id="Q5056" />
+- Isole chaque grosse ligne dans son propre [sous-réseau AE2](/ae2/sous-reseaux/).<Conseil />
+- Garde une réserve intouchable de chaque produit en boucle : Hypogen, Eternity, Raw Stellar Plasma.<Conseil />
+</Recommande>
+
+## À éviter
+<AEviter>
+- Arrêter la DTPF entre deux commandes : la marche accumulée se perd 100 fois plus vite qu'elle ne se gagne.<Ref id="C5031" />
+- Produire du SpaceTime en masse avec les bobines Hypogen.<Ref id="Q5044" />
+- Brancher un Containment Field sur la même énergie que des machines gourmandes.<Conseil />
+</AEviter>
+
+## Pièges et pannes
+| Symptôme | Cause probable | Que faire |
+|---|---|---|
+| Le TPM ne démarre pas | Pas d'énergie dans le réseau sans fil <Ref id="C5044" /> | Vérifie la LSC et son mode sans fil |
+| La DTPF consomme trop de catalyseur | Remise perdue pendant un arrêt <Ref id="C5031" /> | Vise 8 heures sans interruption |
+| Toutes les recettes BEC échouent | Plus de trois condensats étrangers <Ref id="Q5051" /> | Sépare les réseaux |
+
+Pour une recette qui n'est pas citée ici : à vérifier dans NEI.
+
+## Sources
+<Sources />
