@@ -1,0 +1,1521 @@
+{
+  "C7000": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Board_Plastic.get(1L)).fluidInputs(Materials.SulfuricAcid.getFluid(500L))",
+    "fait": "Plastic Circuit Board : 1 par plaque de Polyethylene",
+    "ligne": 89
+  },
+  "C7001": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Board_Plastic.get(2L)).fluidInputs(Materials.SulfuricAcid.getFluid(500L))",
+    "fait": "Plastic Circuit Board : 2 par plaque de PVC",
+    "ligne": 96
+  },
+  "C7002": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Polytetrafluoroethylene.getMolten(216))",
+    "fait": "Chemically Inert Machine Casing : 216 L de PTFE",
+    "ligne": 2838
+  },
+  "C7003": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Polytetrafluoroethylene.getMolten(1 * INGOTS))",
+    "fait": "Coque de batterie EV : 144 L de PTFE",
+    "ligne": 455
+  },
+  "C7004": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Board_Plastic.get(4L)).fluidInputs(Materials.SulfuricAcid.getFluid(500L))",
+    "fait": "Plastic Circuit Board : 4 par plaque de PTFE",
+    "ligne": 103
+  },
+  "C7005": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.Epoxid, 1),",
+    "fait": "Epoxid Circuit Board : 1 plaque d’Epoxid",
+    "ligne": 131
+  },
+  "C7006": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.foil, Materials.Gold, 8))",
+    "fait": "Epoxid Circuit Board : 8 Gold Foil",
+    "ligne": 132
+  },
+  "C7007": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingWire.java",
+    "extrait": ".fluidInputs(Materials.RubberSilicone.getMolten(costMultiplier * HALF_INGOTS))",
+    "fait": "Câble : 72 L de Silicone par unité",
+    "ligne": 413
+  },
+  "C7008": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingWire.java",
+    "extrait": ".fluidInputs(Materials.Rubber.getMolten(costMultiplier * INGOTS))",
+    "fait": "Câble : 144 L de Rubber par unité",
+    "ligne": 395
+  },
+  "C7009": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingWire.java",
+    "extrait": ".fluidInputs(Materials.StyreneButadieneRubber.getMolten(costMultiplier * 3 * QUARTER_INGOTS))",
+    "fait": "Câble : 108 L de SBR par unité",
+    "ligne": 404
+  },
+  "C7010": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingWire.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.foil, Materials.PolyphenyleneSulfide, costMultiplier))",
+    "fait": "Les autres câbles demandent du PPS Foil",
+    "ligne": 492
+  },
+  "C7011": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Board_Plastic.get(8L)).fluidInputs(Materials.SulfuricAcid.getFluid(500L))",
+    "fait": "Plastic Circuit Board : 8 par plaque de PBI",
+    "ligne": 110
+  },
+  "C7012": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingWire.java",
+    "extrait": "int costMultiplier = cableWidth / 4 + 1;",
+    "fait": "Une unité pour un câble 1x",
+    "ligne": 229
+  },
+  "C7013": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "addDefaultPolymerizationRecipes(Materials.Ethylene.mGas, Materials.Polyethylene.mStandardMoltenFluid);",
+    "fait": "Ethylene vers Polyethylene : recettes de polymérisation communes",
+    "ligne": 4009
+  },
+  "C7014": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Tetrafluoroethylene.mGas,",
+    "fait": "Tetrafluoroethylene : mêmes recettes de polymérisation",
+    "ligne": 4012
+  },
+  "C7015": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "addDefaultPolymerizationRecipes(Materials.VinylChloride.mGas, Materials.PolyvinylChloride.mStandardMoltenFluid);",
+    "fait": "Vinyl Chloride vers PVC : mêmes recettes de polymérisation",
+    "ligne": 4015
+  },
+  "C7016": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(ItemList.Cell_Air.get(1))",
+    "fait": "Polymérisation de base : 1 cellule d’Air",
+    "ligne": 3943
+  },
+  "C7017": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(new FluidStack(aPolymer, 1 * INGOTS))",
+    "fait": "Avec l’Air : 144 L de plastique",
+    "ligne": 3947
+  },
+  "C7018": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(8 * SECONDS)",
+    "fait": "Polymérisation à l’Air : 8 s, LV",
+    "ligne": 3948
+  },
+  "C7019": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Oxygen.getCells(1))",
+    "fait": "Polymérisation de base : 1 cellule d’Oxygen",
+    "ligne": 3953
+  },
+  "C7020": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(new FluidStack(aPolymer, 3 * HALF_INGOTS))",
+    "fait": "Avec l’Oxygen : 3 demi-lingots, soit 216 L",
+    "ligne": 3957
+  },
+  "C7021": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(8 * SECONDS)",
+    "fait": "Polymérisation à l’Oxygen : 8 s, LV",
+    "ligne": 3958
+  },
+  "C7022": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(new FluidStack(aPolymer, 3_240))",
+    "fait": "Air et TiCl4 : 3 240 L de plastique",
+    "ligne": 3988
+  },
+  "C7023": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(40 * SECONDS)",
+    "fait": "Air et TiCl4 : 40 s, LV",
+    "ligne": 3989
+  },
+  "C7024": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Oxygen.getGas(7_500),",
+    "fait": "Au LCR : 7 500 L d’Oxygen",
+    "ligne": 3997
+  },
+  "C7025": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(new FluidStack(aPolymer, 4_320))",
+    "fait": "Oxygen et TiCl4 : 4 320 L de plastique",
+    "ligne": 3999
+  },
+  "C7026": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(40 * SECONDS)",
+    "fait": "Oxygen et TiCl4 : 40 s, LV",
+    "ligne": 4000
+  },
+  "C7027": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "new FluidStack(aBasicMaterial, 15 * INGOTS),",
+    "fait": "Au LCR : 15 lingots de gaz, soit 2 160 L",
+    "ligne": 3996
+  },
+  "C7028": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "convertCellToFluid(builder, false)",
+    "fait": "Recettes communes : au LCR, les cellules deviennent des fluides",
+    "ligne": 397
+  },
+  "C7029": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Gas.getSeverelySteamCracked(1_000),",
+    "fait": "Severely Steam-Cracked Refinery Gas : distillation de 1 000 L",
+    "ligne": 1040
+  },
+  "C7030": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Ethylene.getGas(300), Materials.Methane.getGas(700), Materials.Helium.getGas(100) },",
+    "fait": "Refinery Gas craqué : 300 L d’Ethylene et 700 L de Methane",
+    "ligne": 1042
+  },
+  "C7031": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Naphtha.getSeverelySteamCracked(1_000),",
+    "fait": "Severely Steam-Cracked Naphtha : distillation de 1 000 L",
+    "ligne": 1087
+  },
+  "C7032": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Ethane.getGas(65), Materials.Ethylene.getGas(500), Materials.Methane.getGas(500) },",
+    "fait": "Naphtha craqué : 500 L d’Ethylene",
+    "ligne": 1091
+  },
+  "C7033": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Toluene.getFluid(20), Materials.Benzene.getFluid(100), Materials.Butene.getGas(50),",
+    "fait": "Naphtha craqué : 100 L de Benzene",
+    "ligne": 1089
+  },
+  "C7034": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Butadiene.getGas(50), Materials.Propane.getGas(15), Materials.Propene.getGas(300),",
+    "fait": "Naphtha craqué : 50 L de Butadiene et 300 L de Propene",
+    "ligne": 1090
+  },
+  "C7035": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.WoodGas.getGas(1_000),",
+    "fait": "Wood Gas : distillation de 1 000 L",
+    "ligne": 626
+  },
+  "C7036": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "new FluidStack[] { Materials.CarbonDioxide.getGas(390), Materials.Ethylene.getGas(120),",
+    "fait": "Wood Gas : 120 L d’Ethylene",
+    "ligne": 628
+  },
+  "C7037": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "256);",
+    "fait": "Wood Gas : 40 ticks à 256 EU/t",
+    "ligne": 632
+  },
+  "C7038": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Ethanol.getCells(1))",
+    "fait": "Ethylene : 1 000 L d’Ethanol",
+    "ligne": 1615
+  },
+  "C7039": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.SulfuricAcid.getFluid(1_000))",
+    "fait": "Ethylene : 1 000 L de Sulfuric Acid",
+    "ligne": 1618
+  },
+  "C7040": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.DilutedSulfuricAcid.getFluid(1_000))",
+    "fait": "Ethylene par l’Ethanol : l’acide ressort dilué",
+    "ligne": 1619
+  },
+  "C7041": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(60 * SECONDS)",
+    "fait": "Ethylene par l’Ethanol : 60 s, MV",
+    "ligne": 1620
+  },
+  "C7042": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTProxy.java",
+    "extrait": ".fluidInputs(new FluidStack(uncrackedFluid, 1_000), Materials.Steam.getGas(1_000))",
+    "fait": "Vapocraquage à l’Oil Cracker : 1 000 L de fluide et 1 000 L de Steam",
+    "ligne": 1571
+  },
+  "C7043": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTProxy.java",
+    "extrait": ".fluidOutputs(new FluidStack(crackedFluids[i], 1_200))",
+    "fait": "Oil Cracker : 1 200 L de fluide craqué",
+    "ligne": 1572
+  },
+  "C7044": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTProxy.java",
+    "extrait": ".fluidOutputs(new FluidStack(crackedFluids[i], 800))",
+    "fait": "Chemical Reactor : 800 L de fluide craqué",
+    "ligne": 1582
+  },
+  "C7045": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTProxy.java",
+    "extrait": ".circuit(i + 1)",
+    "fait": "Circuit 1, 2 ou 3 selon l’intensité du craquage",
+    "ligne": 1570
+  },
+  "C7046": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".fluidInputs(Materials.Biomass.getFluid(3_000))",
+    "fait": "Distillation Tower : 3 000 L de Biomass",
+    "ligne": 599
+  },
+  "C7047": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Ethanol.getFluid(1_800),",
+    "fait": "Biomass : 1 800 L d’Ethanol",
+    "ligne": 601
+  },
+  "C7048": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".duration(12 * SECONDS + 10 * TICKS)",
+    "fait": "Biomass : 12,5 s, HV",
+    "ligne": 604
+  },
+  "C7049": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/PyrolyseRecipes.java",
+    "extrait": ".circuit(5)",
+    "fait": "Pyrolyse Oven, 16 bûches : circuit 5",
+    "ligne": 68
+  },
+  "C7050": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/PyrolyseRecipes.java",
+    "extrait": ".fluidOutputs(Materials.WoodGas.getGas(1_500))",
+    "fait": "Pyrolyse Oven : 1 500 L de Wood Gas",
+    "ligne": 70
+  },
+  "C7051": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "new FluidStack[] { Materials.Creosote.getFluid(250), Materials.Phenol.getFluid(100),",
+    "fait": "Wood Tar : distillation en Phenol et Benzene",
+    "ligne": 645
+  },
+  "C7052": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.HydricSulfide.getGas(1_000), Materials.Oxygen.getGas(4_000))",
+    "fait": "Sulfuric Acid au LCR : 1 000 L de Hydrogen Sulfide et 4 000 L d’Oxygen",
+    "ligne": 5560
+  },
+  "C7053": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.SulfuricAcid.getFluid(1_000))",
+    "fait": "Hydrogen Sulfide : 1 000 L de Sulfuric Acid",
+    "ligne": 5561
+  },
+  "C7054": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(24 * SECONDS)",
+    "fait": "Hydrogen Sulfide vers acide : 24 s, LV, circuit 24",
+    "ligne": 5562
+  },
+  "C7055": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Sulfur.getDust(1))",
+    "fait": "Sulfuric Acid au LCR : 1 Sulfur Dust",
+    "ligne": 5539
+  },
+  "C7056": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Oxygen.getGas(3_000), Materials.Water.getFluid(1_000))",
+    "fait": "Sulfuric Acid au LCR : 3 000 L d’Oxygen et 1 000 L de Water",
+    "ligne": 5541
+  },
+  "C7057": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.SulfuricAcid.getFluid(1_000))",
+    "fait": "Soufre : 1 000 L de Sulfuric Acid",
+    "ligne": 5542
+  },
+  "C7058": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(24 * SECONDS)",
+    "fait": "Soufre vers acide : 24 s, LV, circuit 24",
+    "ligne": 5543
+  },
+  "C7059": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Chlorine.getCells(1))",
+    "fait": "Hydrochloric Acid : 1 000 L de Chlorine",
+    "ligne": 1693
+  },
+  "C7060": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Hydrogen.getGas(1_000))",
+    "fait": "Hydrochloric Acid : 1 000 L d’Hydrogen",
+    "ligne": 1696
+  },
+  "C7061": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.HydrochloricAcid.getFluid(1_000))",
+    "fait": "Hydrochloric Acid : 1 000 L",
+    "ligne": 1697
+  },
+  "C7062": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(3 * SECONDS)",
+    "fait": "Hydrochloric Acid : 3 s, ULV, circuit 1",
+    "ligne": 1698
+  },
+  "C7063": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Fluorine.getCells(1))",
+    "fait": "Hydrofluoric Acid : 1 000 L de Fluorine",
+    "ligne": 2161
+  },
+  "C7064": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Hydrogen.getGas(1_000))",
+    "fait": "Hydrofluoric Acid : 1 000 L d’Hydrogen",
+    "ligne": 2164
+  },
+  "C7065": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.HydrofluoricAcid.getFluid(1_000))",
+    "fait": "Hydrofluoric Acid : 1 000 L",
+    "ligne": 2165
+  },
+  "C7066": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(3 * SECONDS)",
+    "fait": "Hydrofluoric Acid : 3 s, ULV, circuit 1",
+    "ligne": 2166
+  },
+  "C7067": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Ammonia.getGas(1_000), Materials.Oxygen.getGas(4_000))",
+    "fait": "Nitric Acid au LCR : 1 000 L d’Ammonia et 4 000 L d’Oxygen",
+    "ligne": 5469
+  },
+  "C7068": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.NitricAcid.getFluid(1_000), Materials.Water.getFluid(1_000))",
+    "fait": "Nitric Acid : 1 000 L, et 1 000 L de Water",
+    "ligne": 5470
+  },
+  "C7069": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(16 * SECONDS)",
+    "fait": "Nitric Acid : 16 s, LV, circuit 24",
+    "ligne": 5471
+  },
+  "C7070": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.SulfurDioxide.getGas(1_000))",
+    "fait": "1 Sulfur Dust et 2 000 L d’Oxygen : Sulfur Dioxide, circuit 3",
+    "ligne": 2830
+  },
+  "C7071": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.SulfurTrioxide.getGas(1_000))",
+    "fait": "Sulfur Dioxide et Oxygen : Sulfur Trioxide, circuit 1",
+    "ligne": 2962
+  },
+  "C7072": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.SulfurTrioxide.getGas(1_000))",
+    "fait": "Sulfur Trioxide et Water : Sulfuric Acid, circuit 1",
+    "ligne": 3001
+  },
+  "C7073": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Oxygen.getGas(3_000), Materials.DilutedSulfuricAcid.getFluid(3_000))",
+    "fait": "Reconcentration : 3 000 L d’Oxygen et 3 000 L d’acide dilué",
+    "ligne": 5017
+  },
+  "C7074": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.SulfuricAcid.getFluid(3_000))",
+    "fait": "Reconcentration : 3 000 L de Sulfuric Acid",
+    "ligne": 5018
+  },
+  "C7075": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(5 * SECONDS)",
+    "fait": "Reconcentration : 5 s, HV",
+    "ligne": 5019
+  },
+  "C7076": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.DilutedSulfuricAcid.getFluid(3_000),",
+    "fait": "Distillation : 3 000 L de Diluted Sulfuric Acid",
+    "ligne": 708
+  },
+  "C7077": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "new FluidStack[] { Materials.SulfuricAcid.getFluid(2_000), Materials.Water.getFluid(1_000) },",
+    "fait": "Distillation : 2 000 L de Sulfuric Acid et 1 000 L de Water",
+    "ligne": 709
+  },
+  "C7078": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "600,",
+    "fait": "Distillation du Diluted Sulfuric Acid : 600 ticks à 120 EU/t",
+    "ligne": 711
+  },
+  "C7079": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.DilutedHydrochloricAcid.getFluid(2_000),",
+    "fait": "Distillation : 2 000 L de Diluted Hydrochloric Acid",
+    "ligne": 687
+  },
+  "C7080": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "new FluidStack[] { Materials.Water.getFluid(1_000), Materials.HydrochloricAcid.getFluid(1_000) },",
+    "fait": "Distillation : 1 000 L de Hydrochloric Acid et 1 000 L de Water",
+    "ligne": 688
+  },
+  "C7081": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "600,",
+    "fait": "Distillation du Diluted Hydrochloric Acid : 600 ticks à 64 EU/t",
+    "ligne": 690
+  },
+  "C7082": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".itemInputs(Materials.Empty.getCells(1))",
+    "fait": "Électrolyse de l’acide : 1 cellule vide",
+    "ligne": 761
+  },
+  "C7083": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".itemOutputs(Materials.Hydrogen.getCells(1))",
+    "fait": "Électrolyse de l’acide : 1 cellule d’Hydrogen",
+    "ligne": 763
+  },
+  "C7084": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidInputs(Materials.HydrochloricAcid.getFluid(1_000))",
+    "fait": "Électrolyse : 1 000 L de Hydrochloric Acid",
+    "ligne": 764
+  },
+  "C7085": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Chlorine.getGas(1_000))",
+    "fait": "Électrolyse de l’acide : 1 000 L de Chlorine",
+    "ligne": 765
+  },
+  "C7086": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".duration(36 * SECONDS)",
+    "fait": "Électrolyse de l’acide : 36 s, LV, circuit 1",
+    "ligne": 766
+  },
+  "C7087": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".itemOutputs(Materials.SodiumHydroxide.getDust(3), Materials.Hydrogen.getCells(1))",
+    "fait": "Électrolyse du Salt Water : 3 Sodium Hydroxide Dust et 1 cellule d’Hydrogen",
+    "ligne": 742
+  },
+  "C7088": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidInputs(Materials.SaltWater.getFluid(1_000))",
+    "fait": "Électrolyse : 1 000 L de Salt Water",
+    "ligne": 743
+  },
+  "C7089": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Chlorine.getGas(1_000))",
+    "fait": "Électrolyse du Salt Water : 1 000 L de Chlorine",
+    "ligne": 744
+  },
+  "C7090": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".duration(36 * SECONDS)",
+    "fait": "Électrolyse du Salt Water : 36 s, LV",
+    "ligne": 745
+  },
+  "C7091": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.HydrochloricAcid.getFluid(1_000),",
+    "fait": "Vinyl Chloride au LCR : 1 000 L de Hydrochloric Acid, circuit 2",
+    "ligne": 5593
+  },
+  "C7092": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Ethylene.getGas(1_000),",
+    "fait": "Vinyl Chloride : 1 000 L d’Ethylene",
+    "ligne": 5594
+  },
+  "C7093": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.VinylChloride.getGas(1_000), Materials.Water.getFluid(1_000))",
+    "fait": "Vinyl Chloride : 1 000 L, et 1 000 L de Water",
+    "ligne": 5596
+  },
+  "C7094": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(8 * SECONDS)",
+    "fait": "Vinyl Chloride par l’acide : 8 s, LV",
+    "ligne": 5597
+  },
+  "C7095": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Chlorine.getGas(2_000),",
+    "fait": "Vinyl Chloride, circuit 24 : 2 000 L de Chlorine",
+    "ligne": 5604
+  },
+  "C7096": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Ethylene.getGas(2_000),",
+    "fait": "Vinyl Chloride, circuit 24 : 2 000 L d’Ethylene",
+    "ligne": 5605
+  },
+  "C7097": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.VinylChloride.getGas(2_000), Materials.Water.getFluid(1_000))",
+    "fait": "Vinyl Chloride, circuit 24 : 2 000 L",
+    "ligne": 5607
+  },
+  "C7098": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(12 * SECONDS)",
+    "fait": "Vinyl Chloride, circuit 24 : 12 s, LV",
+    "ligne": 5608
+  },
+  "C7099": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Ethylene.getCells(1))",
+    "fait": "Vinyl Chloride au Chemical Reactor : 1 cellule d’Ethylene",
+    "ligne": 3048
+  },
+  "C7100": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Chlorine.getGas(2_000))",
+    "fait": "Vinyl Chloride au Chemical Reactor : 2 000 L de Chlorine",
+    "ligne": 3051
+  },
+  "C7101": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(8 * SECONDS)",
+    "fait": "Vinyl Chloride au Chemical Reactor : 8 s, LV",
+    "ligne": 3053
+  },
+  "C7102": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Hydrogen.getCells(1))",
+    "fait": "Hydrofluoric Acid au Chemical Reactor : 1 cellule d’Hydrogen",
+    "ligne": 2171
+  },
+  "C7103": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Fluorine.getGas(1_000))",
+    "fait": "Hydrofluoric Acid : 1 000 L de Fluorine en fluide",
+    "ligne": 2174
+  },
+  "C7104": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemOutputs(Materials.Empty.getCells(1))",
+    "fait": "Hydrofluoric Acid : la cellule ressort vide",
+    "ligne": 2173
+  },
+  "C7105": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(3 * SECONDS)",
+    "fait": "Hydrofluoric Acid au Chemical Reactor : 3 s, ULV",
+    "ligne": 2176
+  },
+  "C7106": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.HydrofluoricAcid.getFluid(4_000),",
+    "fait": "Tetrafluoroethylene : 4 000 L de Hydrofluoric Acid",
+    "ligne": 5354
+  },
+  "C7107": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Methane.getGas(2_000),",
+    "fait": "Tetrafluoroethylene : 2 000 L de Methane",
+    "ligne": 5355
+  },
+  "C7108": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Chlorine.getGas(12_000))",
+    "fait": "Tetrafluoroethylene : 12 000 L de Chlorine",
+    "ligne": 5356
+  },
+  "C7109": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Tetrafluoroethylene.getGas(1_000), Materials.HydrochloricAcid.getFluid(12_000))",
+    "fait": "1 000 L de Tetrafluoroethylene et 12 000 L de Hydrochloric Acid",
+    "ligne": 5357
+  },
+  "C7110": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(27 * SECONDS)",
+    "fait": "Tetrafluoroethylene : 27 s, MV",
+    "ligne": 5358
+  },
+  "C7111": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Methane.getCells(1), Materials.Empty.getCells(2))",
+    "fait": "Chloroform : 1 cellule de Methane et 2 cellules vides",
+    "ligne": 4048
+  },
+  "C7112": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Chlorine.getGas(6_000))",
+    "fait": "Chloroform : 6 000 L de Chlorine",
+    "ligne": 4050
+  },
+  "C7113": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(4 * SECONDS)",
+    "fait": "Chloroform : 4 s, LV",
+    "ligne": 4052
+  },
+  "C7114": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Chloroform.getCells(2), Materials.Empty.getCells(4))",
+    "fait": "Tetrafluoroethylene au Chemical Reactor : 2 cellules de Chloroform et 4 cellules vides",
+    "ligne": 2209
+  },
+  "C7115": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.HydrofluoricAcid.getFluid(4_000))",
+    "fait": "Tetrafluoroethylene : 4 000 L de Hydrofluoric Acid",
+    "ligne": 2211
+  },
+  "C7116": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(24 * SECONDS)",
+    "fait": "Tetrafluoroethylene au Chemical Reactor : 24 s, MV",
+    "ligne": 2213
+  },
+  "C7117": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.SodiumHydroxide.getDust(3))",
+    "fait": "Epichlorohydrin au LCR : 3 Sodium Hydroxide Dust, circuit 23",
+    "ligne": 5215
+  },
+  "C7118": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Propene.getGas(1_000),",
+    "fait": "Epichlorohydrin : 1 000 L de Propene",
+    "ligne": 5218
+  },
+  "C7119": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Chlorine.getGas(4_000),",
+    "fait": "Epichlorohydrin : 4 000 L de Chlorine",
+    "ligne": 5219
+  },
+  "C7120": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.SaltWater.getFluid(1_000),",
+    "fait": "Epichlorohydrin : rend 1 000 L de Salt Water",
+    "ligne": 5223
+  },
+  "C7121": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.HydrochloricAcid.getFluid(2_000))",
+    "fait": "Epichlorohydrin : rend 2 000 L de Hydrochloric Acid",
+    "ligne": 5224
+  },
+  "C7122": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(32 * SECONDS)",
+    "fait": "Epichlorohydrin : 32 s, LV",
+    "ligne": 5225
+  },
+  "C7123": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Propene.getGas(1_000),",
+    "fait": "Phenol et Acetone : 1 000 L de Propene, circuit 24",
+    "ligne": 5307
+  },
+  "C7124": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Benzene.getFluid(1_000),",
+    "fait": "Phenol et Acetone : 1 000 L de Benzene",
+    "ligne": 5308
+  },
+  "C7125": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.PhosphoricAcid.getFluid(100),",
+    "fait": "Phenol et Acetone : 100 L de Phosphoric Acid",
+    "ligne": 5309
+  },
+  "C7126": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Phenol.getFluid(1_000), Materials.Acetone.getFluid(1_000))",
+    "fait": "1 000 L de Phenol et 1 000 L d’Acetone",
+    "ligne": 5311
+  },
+  "C7127": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(24 * SECONDS)",
+    "fait": "Phenol et Acetone : 24 s, LV",
+    "ligne": 5312
+  },
+  "C7128": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.SodiumHydroxide.getDust(6))",
+    "fait": "Epoxid direct : 6 Sodium Hydroxide Dust, circuit 24",
+    "ligne": 5328
+  },
+  "C7129": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Acetone.getFluid(1_000),",
+    "fait": "Epoxid direct : 1 000 L d’Acetone",
+    "ligne": 5331
+  },
+  "C7130": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Phenol.getFluid(2_000),",
+    "fait": "Epoxid direct : 2 000 L de Phenol",
+    "ligne": 5332
+  },
+  "C7131": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.HydrochloricAcid.getFluid(1_000),",
+    "fait": "Epoxid direct : 1 000 L de Hydrochloric Acid",
+    "ligne": 5333
+  },
+  "C7132": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Epichlorohydrin.getFluid(2_000))",
+    "fait": "Epoxid direct : 2 000 L d’Epichlorohydrin",
+    "ligne": 5334
+  },
+  "C7133": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Epoxid.getMolten(1_000),",
+    "fait": "Epoxid direct : 1 000 L d’Epoxid",
+    "ligne": 5336
+  },
+  "C7134": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.SaltWater.getFluid(2_000),",
+    "fait": "Epoxid direct : rend 2 000 L de Salt Water",
+    "ligne": 5337
+  },
+  "C7135": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(24 * SECONDS)",
+    "fait": "Epoxid direct : 24 s, LV",
+    "ligne": 5339
+  },
+  "C7136": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.HydrochloricAcid.getCells(1), Materials.Acetone.getCells(1))",
+    "fait": "Bisphenol A : 1 cellule de Hydrochloric Acid et 1 cellule d’Acetone",
+    "ligne": 4330
+  },
+  "C7137": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Phenol.getFluid(2_000))",
+    "fait": "Bisphenol A : 2 000 L de Phenol",
+    "ligne": 4332
+  },
+  "C7138": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(8 * SECONDS)",
+    "fait": "Bisphenol A : 8 s, LV",
+    "ligne": 4334
+  },
+  "C7139": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.SodiumHydroxide.getDust(6), Materials.Epichlorohydrin.getCells(2))",
+    "fait": "Epoxid au Chemical Reactor : 6 Sodium Hydroxide Dust et 2 cellules d’Epichlorohydrin, sur 1 000 L de Bisphenol A",
+    "ligne": 1998
+  },
+  "C7140": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(10 * SECONDS)",
+    "fait": "Epoxid au Chemical Reactor : 10 s, LV",
+    "ligne": 2002
+  },
+  "C7141": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".fluidInputs(Materials.HeavyFuel.getFluid(100))",
+    "fait": "Distillery, circuit 3 : 100 L de Heavy Fuel",
+    "ligne": 265
+  },
+  "C7142": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Phenol.getFluid(25))",
+    "fait": "Heavy Fuel : 25 L de Phenol",
+    "ligne": 266
+  },
+  "C7143": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Silicon.getDust(1))",
+    "fait": "Polydimethylsiloxane au LCR : 1 Raw Silicon Dust, circuit 24",
+    "ligne": 5363
+  },
+  "C7144": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Methane.getGas(2_000),",
+    "fait": "Polydimethylsiloxane : 2 000 L de Methane",
+    "ligne": 5367
+  },
+  "C7145": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Chlorine.getGas(4_000),",
+    "fait": "Polydimethylsiloxane : 4 000 L de Chlorine",
+    "ligne": 5368
+  },
+  "C7146": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemOutputs(Materials.Polydimethylsiloxane.getDust(3))",
+    "fait": "3 Polydimethylsiloxane Dust",
+    "ligne": 5365
+  },
+  "C7147": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(24 * SECONDS)",
+    "fait": "Polydimethylsiloxane : 24 s, 96 EU/t",
+    "ligne": 5371
+  },
+  "C7148": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.HydrochloricAcid.getFluid(2_000), Materials.DilutedHydrochloricAcid.getFluid(2_000))",
+    "fait": "Rend 2 000 L de Hydrochloric Acid et 2 000 L de Diluted Hydrochloric Acid",
+    "ligne": 5370
+  },
+  "C7149": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Polydimethylsiloxane.getDust(9), Materials.Sulfur.getDust(1))",
+    "fait": "Silicone Rubber : 9 Polydimethylsiloxane Dust et 1 Sulfur Dust",
+    "ligne": 2296
+  },
+  "C7150": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.RubberSilicone.getMolten(9 * INGOTS))",
+    "fait": "Silicone Rubber : 9 lingots, soit 1 296 L",
+    "ligne": 2297
+  },
+  "C7151": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(30 * SECONDS)",
+    "fait": "Silicone Rubber : 30 s, LV",
+    "ligne": 2298
+  },
+  "C7152": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Benzene.getCells(1))",
+    "fait": "Styrene : 1 000 L de Benzene, circuit 1",
+    "ligne": 3302
+  },
+  "C7153": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Ethylene.getGas(1_000))",
+    "fait": "Styrene : 1 000 L d’Ethylene",
+    "ligne": 3305
+  },
+  "C7154": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Hydrogen.getGas(2_000))",
+    "fait": "Styrene : rend 2 000 L d’Hydrogen",
+    "ligne": 3306
+  },
+  "C7155": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(6 * SECONDS)",
+    "fait": "Styrene : 6 s, LV",
+    "ligne": 3307
+  },
+  "C7156": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Styrene.getFluid(540),",
+    "fait": "SBR brut : 540 L de Styrene",
+    "ligne": 5671
+  },
+  "C7157": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Butadiene.getGas(1620),",
+    "fait": "SBR brut : 1 620 L de Butadiene",
+    "ligne": 5672
+  },
+  "C7158": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Oxygen.getGas(7_500))",
+    "fait": "SBR brut : 7 500 L d’Oxygen",
+    "ligne": 5674
+  },
+  "C7159": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Titaniumtetrachloride.getFluid(100),",
+    "fait": "SBR brut : 100 L de Titaniumtetrachloride",
+    "ligne": 5673
+  },
+  "C7160": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemOutputs(Materials.RawStyreneButadieneRubber.getDust(30))",
+    "fait": "SBR brut au LCR, circuit 4 : 30 poudres",
+    "ligne": 5669
+  },
+  "C7161": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(32 * SECONDS)",
+    "fait": "SBR brut : 32 s, MV",
+    "ligne": 5675
+  },
+  "C7162": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.RawStyreneButadieneRubber.getDust(9), Materials.Sulfur.getDust(1))",
+    "fait": "SBR : 9 poudres brutes et 1 Sulfur Dust",
+    "ligne": 3322
+  },
+  "C7163": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.StyreneButadieneRubber.getMolten(9 * INGOTS))",
+    "fait": "SBR : 9 lingots, soit 1 296 L",
+    "ligne": 3323
+  },
+  "C7164": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(30 * SECONDS)",
+    "fait": "SBR : 30 s, LV",
+    "ligne": 3324
+  },
+  "C7165": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.SodiumSulfide.getDust(3), Materials.Oxygen.getCells(8))",
+    "fait": "PPS : 3 Sodium Sulfide Dust et 8 cellules d’Oxygen",
+    "ligne": 3370
+  },
+  "C7166": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Dichlorobenzene.getFluid(1_000))",
+    "fait": "PPS : 1 000 L de Dichlorobenzene",
+    "ligne": 3372
+  },
+  "C7167": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.PolyphenyleneSulfide.getMolten(1_500))",
+    "fait": "PPS à l’Oxygen : 1 500 L",
+    "ligne": 3373
+  },
+  "C7168": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(12 * SECONDS)",
+    "fait": "PPS : 12 s, HV",
+    "ligne": 3374
+  },
+  "C7169": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.PolyphenyleneSulfide.getMolten(1_000))",
+    "fait": "PPS à l’Air : 1 000 L",
+    "ligne": 3364
+  },
+  "C7170": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Benzene.getCells(1))",
+    "fait": "Dichlorobenzene : 1 000 L de Benzene, circuit 2",
+    "ligne": 3331
+  },
+  "C7171": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Chlorine.getGas(4_000))",
+    "fait": "Dichlorobenzene : 4 000 L de Chlorine",
+    "ligne": 3334
+  },
+  "C7172": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.HydrochloricAcid.getFluid(2_000))",
+    "fait": "Dichlorobenzene : rend 2 000 L de Hydrochloric Acid",
+    "ligne": 3335
+  },
+  "C7173": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(12 * SECONDS)",
+    "fait": "Dichlorobenzene : 12 s, LV",
+    "ligne": 3336
+  },
+  "C7174": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Sodium.getDust(2), Materials.Sulfur.getDust(1))",
+    "fait": "Sodium Sulfide : 2 Sodium Dust et 1 Sulfur Dust",
+    "ligne": 781
+  },
+  "C7175": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemOutputs(Materials.SodiumSulfide.getDust(3))",
+    "fait": "Sodium Sulfide : 3 poudres",
+    "ligne": 782
+  },
+  "C7176": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(60)",
+    "fait": "Sodium Sulfide : 60 ticks, LV",
+    "ligne": 783
+  },
+  "C7177": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Diphenylisophthalate.getCells(1), Materials.Diaminobenzidin.getCells(1))",
+    "fait": "PBI : 1 000 L de chacun des deux ingrédients",
+    "ligne": 2497
+  },
+  "C7178": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Polybenzimidazole.getMolten(1_000))",
+    "fait": "PBI : 1 000 L",
+    "ligne": 2499
+  },
+  "C7179": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "PBI : recette IV, 5 s",
+    "ligne": 2501
+  },
+  "C7180": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "Diphenyl Isophtalate : recette IV",
+    "ligne": 2461
+  },
+  "C7181": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "Diaminobenzidine : recette IV",
+    "ligne": 2490
+  },
+  "C7182": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.PhthalicAcid.getCells(1), Materials.SulfuricAcid.getCells(1))",
+    "fait": "Diphenyl Isophtalate : 1 000 L de Sulfuric Acid",
+    "ligne": 2456
+  },
+  "C7183": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Phenol.getFluid(2_000))",
+    "fait": "Diphenyl Isophtalate : 2 000 L de Phenol",
+    "ligne": 2458
+  },
+  "C7184": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Ammonia.getCells(2), Materials.Zinc.getDust(1))",
+    "fait": "Diaminobenzidine : 2 000 L d’Ammonia et 1 Zinc Dust",
+    "ligne": 2485
+  },
+  "C7185": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "return new ProcessingLogic().enablePerfectOverclock();",
+    "fait": "LCR : overclock parfait",
+    "ligne": 157
+  },
+  "C7186": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "logic.setAvailableAmperage(useSingleAmp ? 1 : getMaxInputAmps());",
+    "fait": "Un seul Energy Hatch : 1 ampère",
+    "ligne": 1178
+  },
+  "C7187": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.pipeLarge, Materials.Polytetrafluoroethylene, 2L),",
+    "fait": "Contrôleur du LCR : 2 grands tuyaux PTFE",
+    "ligne": 1787
+  },
+  "C7188": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": ".addElement('P', ofBlock(GregTechAPI.sBlockCasings8, 1))",
+    "fait": "Un seul bloc central : le PTFE Pipe Casing",
+    "ligne": 73
+  },
+  "C7189": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": ".addCasing(\"1\", StatCollector.translateToLocal(\"GT5U.structure.heating_coil\"), false)",
+    "fait": "Un seul coil dans la structure",
+    "ligne": 119
+  },
+  "C7190": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInput.java",
+    "extrait": "return 8000 * (1 << mTier);",
+    "fait": "Input Hatch : 8 000 L × 2 puissance tier, soit 64 000 L en HV",
+    "ligne": 211
+  },
+  "C7191": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": ".setDeprecated()",
+    "fait": "Fluid Canner : machine marquée obsolète",
+    "ligne": 2841
+  },
+  "C7192": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": ".setRecipes(cannerRecipes)",
+    "fait": "Canning Machine : mêmes recettes que le Fluid Canner",
+    "ligne": 7761
+  },
+  "C7193": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "transpose(new String[][] { { \"ccc\", \"cxc\", \"ccc\" }, { \"c~c\", \"xPx\", \"cxc\" }, { \"ccc\", \"cxc\", \"ccc\" }, }))",
+    "fait": "Forme du LCR : contrôleur au centre avant, tuyau au cœur",
+    "ligne": 72
+  },
+  "C7194": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".circuit(24)",
+    "fait": "Tetrafluoroethylene au LCR : circuit 24",
+    "ligne": 5352
+  },
+  "C7195": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".circuit(2)",
+    "fait": "Polymérisation au TiCl4 : circuit 2",
+    "ligne": 3994
+  },
+  "C7196": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/maps/FluidCannerBackend.java",
+    "extrait": ".itemOutputs(GTUtility.getContainerItem(item, true));",
+    "fait": "Canning Machine : vide une cellule et rend le récipient",
+    "ligne": 55
+  },
+  "C7197": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "if (mCoilAmount != 1) {",
+    "fait": "Exactement un coil, sinon erreur de structure",
+    "ligne": 176
+  },
+  "Q7000": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/MoltenPlastic-AAAAAAAAAAAAAAAAAAAC7g==.json",
+    "extrait": "Molten polyethylene can be made in a chemical reactor",
+    "fait": "Polyethylene fondu dès MV",
+    "ligne": 24
+  },
+  "Q7001": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/PolyvinylChlorid-AAAAAAAAAAAAAAAAAAAHUQ==.json",
+    "extrait": "Polyvinyl Chloride is PVC",
+    "fait": "PVC dans le chapitre MV",
+    "ligne": 20
+  },
+  "Q7002": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/TeflonDon-AAAAAAAAAAAAAAAAAAAHFA==.json",
+    "extrait": "the best sources for fluorine might be cryolite",
+    "fait": "PTFE en HV ; fluor de la cryolite, puis de la Bastnasite",
+    "ligne": 20
+  },
+  "Q7003": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/Epoxid-AAAAAAAAAAAAAAAAAAAEyA==.json",
+    "extrait": "Epoxid is needed for Advanced Circuits boards",
+    "fait": "Epoxid en EV pour les circuits",
+    "ligne": 24
+  },
+  "Q7004": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/HigherTierCables-AAAAAAAAAAAAAAAAAAAJkg==.json",
+    "extrait": "Silicone or Styrene-Butadiene Rubber to coat higher tier cables",
+    "fait": "PPS et caoutchouc synthétique pour les câbles de tier supérieur",
+    "ligne": 20
+  },
+  "Q7005": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/Polybenzimidazol-AAAAAAAAAAAAAAAAAAAGmw==.json",
+    "extrait": "needed in ZPM Hulls",
+    "fait": "PBI en IV : coques ZPM",
+    "ligne": 20
+  },
+  "Q7006": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/BringMeMyVatofPo-AAAAAAAAAAAAAAAAAAADbA==.json",
+    "extrait": "There are also recipes specific to only the LCR",
+    "fait": "LCR : des recettes exclusives, parfois une étape en moins",
+    "ligne": 24
+  },
+  "Q7007": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/MoltenPolyethyle-AAAAAAAAAAAAAAAAAAAC9w==.json",
+    "extrait": "hold 144L, perfect for 1 ingot or plate",
+    "fait": "144 L pour 1 lingot ou 1 plaque",
+    "ligne": 24
+  },
+  "Q7008": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/PVCSheets-AAAAAAAAAAAAAAAAAAAHUg==.json",
+    "extrait": "PVC Sheets make SMDs",
+    "fait": "PVC : SMD, Plastic Circuit Boards et tuyaux à objets",
+    "ligne": 20
+  },
+  "Q7009": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/SpecialRubberfro-AAAAAAAAAAAAAAAAAAALvA==.json",
+    "extrait": "They are mostly interchangeable",
+    "fait": "SBR et Silicone presque interchangeables, un usage propre à chacun",
+    "ligne": 20
+  },
+  "Q7010": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/EarlyEthylene-AAAAAAAAAAAAAAAAAAALsg==.json",
+    "extrait": "the best way to go is to severely steam-crack Refinery Gas",
+    "fait": "Ethylene : craquer le Refinery Gas à la vapeur, au maximum",
+    "ligne": 20
+  },
+  "Q7011": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/SulfuricAcid-AAAAAAAAAAAAAAAAAAALsw==.json",
+    "extrait": "actually a useful byproduct",
+    "fait": "Le Hydrogen Sulfide de la désulfuration sert au Sulfuric Acid",
+    "ligne": 20
+  },
+  "Q7012": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/Phenol-AAAAAAAAAAAAAAAAAAAEzQ==.json",
+    "extrait": "The easiest way is to get phenol out of heavy fuel",
+    "fait": "Phenol : la voie du Heavy Fuel est la plus simple",
+    "ligne": 20
+  },
+  "Q7013": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/SpecialRubberfro-AAAAAAAAAAAAAAAAAAALvA==.json",
+    "extrait": "it is not required to have an improved rubber until the start of IV",
+    "fait": "Caoutchouc amélioré obligatoire au début de l’IV",
+    "ligne": 20
+  },
+  "Q7014": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/ChemicalReaction-AAAAAAAAAAAAAAAAAAAGoA==.json",
+    "extrait": "either two EV energy hatches or one IV energy hatch",
+    "fait": "LCR pour les recettes IV",
+    "ligne": 20
+  },
+  "Q7015": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/BringMeMyVatofPo-AAAAAAAAAAAAAAAAAAADbA==.json",
+    "extrait": "there is no benefit accrued from using higher tiers",
+    "fait": "LCR : le tier du coil ne change rien",
+    "ligne": 24
+  },
+  "Q7016": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/BringMeMyVatofPo-AAAAAAAAAAAAAAAAAAADbA==.json",
+    "extrait": "by toggling the void mode in the GUI",
+    "fait": "LCR : destruction des surplus au choix",
+    "ligne": 24
+  },
+  "C7198": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemOutputs(Materials.Salt.getDust(4), Materials.Empty.getCells(8))",
+    "fait": "PPS : rend aussi 4 Salt",
+    "ligne": 3371
+  },
+  "C7199": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemOutputs(Materials.Phenol.getCells(2))",
+    "fait": "PBI : rend aussi 2 000 L de Phenol",
+    "ligne": 2498
+  }
+}

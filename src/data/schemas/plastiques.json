@@ -1,0 +1,382 @@
+{
+  "plastiques-ptfe": {
+    "alt": "La ligne PTFE : deux Large Chemical Reactors côte à côte au nord, chacun avec un sous-réseau de trois ME Fluid Storage Bus, et au sud un Electrolyzer, un Chemical Reactor, une Canning Machine et deux Super Tanks, reliés à une ligne de câble ME avec contrôleur et à un câble EU.",
+    "canaux": 10,
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "P": "casing",
+      "o": "coil",
+      "h": "bus-entree:h",
+      "n": "hatch-energie:n",
+      "w": "maintenance:o",
+      "m": "maintenance:e",
+      "1": "hatch-entree-fluide:e",
+      "3": "hatch-entree-fluide:o",
+      "O": "hatch-me-fluide:s",
+      "x": "smart@B+storage-bus-fluide:o",
+      "y": "smart@B+storage-bus-fluide:o+fibre:e",
+      "z": "smart@B+storage-bus-fluide:o+interface:s",
+      "X": "smart@R+storage-bus-fluide:e",
+      "Y": "smart@R+storage-bus-fluide:e+fibre:o",
+      "Z": "smart@R+storage-bus-fluide:e+interface:s",
+      "G": "machine:n",
+      "H": "machine:n",
+      "J": "machine:n",
+      "U": "tank",
+      "s": "smart+storage-bus-fluide:s",
+      "L": "level-maintainer",
+      "a": "batterie"
+    },
+    "noms": {
+      "K": "Large Chemical Reactor",
+      "P": "PTFE Pipe Casing",
+      "#": "Chemically Inert Machine Casing",
+      "I": "ME Dual Interface",
+      "G": "Electrolyzer HV",
+      "H": "Chemical Reactor HV : Hydrofluoric Acid",
+      "J": "Canning Machine",
+      "T": "Super Tank de Chlorine",
+      "U": "Super Tank de Hydrochloric Acid",
+      "a": "Battery Buffer HV"
+    },
+    "vues": [
+      {
+        "titre": "La ligne complète : 10 canaux sur le réseau principal",
+        "etages": [
+          [
+            "eeeeeeeeeeeea",
+            "n#1x.X3#n..e.",
+            "w#1ySY3#m..e.",
+            "O#1zSZ3#O..e.",
+            "S..ISI..S.Le.",
+            "SSSSSSCSSSSe.",
+            "I.I.I.E.s.se.",
+            "G.H.J.e.T.Ue.",
+            "eeeeeeeeeeee."
+          ]
+        ],
+        "ajouts": [
+          {
+            "x": 0,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 2,
+            "s": "P"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 3,
+            "s": "K"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 3,
+            "s": "h"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 2,
+            "s": "P"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 3,
+            "s": "K"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 3,
+            "s": "h"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 3,
+            "s": "#"
+          }
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 3.6,
+            "z": 2.5,
+            "texte": "Tetrafluoroethylene"
+          },
+          {
+            "x": 7.5,
+            "y": 3.6,
+            "z": 2.5,
+            "texte": "PTFE"
+          },
+          {
+            "x": 2.5,
+            "y": 1.8,
+            "z": 7.5,
+            "texte": "Chlore, acide, cellules"
+          },
+          {
+            "x": 9.5,
+            "y": 1.8,
+            "z": 7.5,
+            "texte": "Tanks tampons"
+          }
+        ]
+      }
+    ]
+  },
+  "plastiques-lcr": {
+    "alt": "Un Large Chemical Reactor de 3 × 3 × 3 : trois Input Hatches en bas du flanc est, contrôleur au milieu de la face avant, coil et Input Bus sur le dessus, Output Hatch (ME) devant. À droite, le sous-réseau vert et la ME Dual Interface du réseau principal.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "h": "bus-entree:h",
+      "n": "hatch-energie:n",
+      "w": "maintenance:o",
+      "1": "hatch-entree-fluide:e",
+      "O": "hatch-me-fluide:s",
+      "x": "smart@B+storage-bus-fluide:o",
+      "y": "smart@B+storage-bus-fluide:o+fibre:e",
+      "z": "smart@B+storage-bus-fluide:o+interface:s",
+      "P": "casing"
+    },
+    "noms": {
+      "K": "Large Chemical Reactor",
+      "P": "PTFE Pipe Casing",
+      "#": "Chemically Inert Machine Casing",
+      "I": "ME Dual Interface"
+    },
+    "vues": [
+      {
+        "titre": "Un LCR câblé, forme réelle",
+        "etages": [
+          [
+            "e.....",
+            "n#1x..",
+            "w#1yS.",
+            "O#1zS.",
+            "S..IS.",
+            "SSSSS."
+          ],
+          [
+            "......",
+            "###...",
+            "#P#...",
+            "#K#...",
+            "......",
+            "......"
+          ],
+          [
+            "......",
+            "###...",
+            "#o#...",
+            "#h#...",
+            "......",
+            "......"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3.5,
+            "y": 1.7,
+            "z": 1.5,
+            "texte": "Sous-réseau : 4 canaux"
+          },
+          {
+            "x": 1.5,
+            "y": 3.5,
+            "z": 2.5,
+            "texte": "Coil"
+          },
+          {
+            "x": 0.5,
+            "y": 1.6,
+            "z": 5.5,
+            "texte": "Vers le réseau principal"
+          }
+        ],
+        "angle": [
+          1.0,
+          0.6
+        ]
+      }
+    ]
+  }
+}

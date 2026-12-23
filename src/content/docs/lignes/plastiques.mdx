@@ -1,0 +1,294 @@
+---
+title: Plastiques, caoutchoucs et acides
+description: Polyethylene, PVC, PTFE, Epoxid, Silicone et SBR en 2.9.3, avec les acides à garder en stock, l'ordre de construction en EV et une ligne PTFE complète en sous-réseau AE2.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : fabriquer les matières que réclament les circuits, les gros câbles et les multiblocs, et les acides qui vont avec.
+- **Tier conseillé** : Polyethylene et PVC dès MV, PTFE en HV, Epoxid en EV. PPS avant tes câbles IV, PBI en IV.<Ref id="Q7000 Q7001 Q7002 Q7003 Q7004 Q7005" />
+- **Prérequis** : pour la ligne du bas de page, un réseau AE2 avec contrôleur et la méthode de [Intégrer une ligne au réseau](/lignes/integrer-au-reseau/).
+- **À retenir** : le Large Chemical Reactor (LCR) change tout. Il prend plusieurs fluides sans cellules, et certaines recettes n'existent que chez lui.<Ref id="Q7006" /> Le chlore tourne en boucle : ne vide jamais ton Hydrochloric Acid.
+
+Un lingot ou une plaque vaut 144 L de plastique fondu.<Ref id="Q7007" /> 1 000 L font donc un peu moins de 7 plaques.
+
+## À quoi sert chaque matière
+
+| Matière | Quand | Usages vérifiés |
+|---|---|---|
+| Polyethylene (PE) | MV | Plastic Circuit Board : 1 par plaque<Ref id="C7000" /> |
+| Polyvinyl Chloride (PVC) | MV | Tuyaux à objets, SMD ; Plastic Circuit Board : 2 par plaque<Ref id="Q7008 C7001" /> |
+| Polytetrafluoroethylene (PTFE) | HV | Casings du LCR, coque de batterie EV ; Plastic Circuit Board : 4 par plaque<Ref id="C7002 C7003 C7004" /> |
+| Epoxid | EV | Epoxid Circuit Board : 1 plaque et 8 Gold Foil<Ref id="C7005 C7006" /> |
+| Silicone Rubber | HV | Isoler les câbles, avec deux fois moins de litres que le Rubber<Ref id="C7007 C7008" /> |
+| Styrene-Butadiene Rubber (SBR) | HV | Même rôle que le Silicone ; quelques usages propres à chacun<Ref id="Q7009 C7009" /> |
+| Polyphenylene Sulfide (PPS) | fin EV | Câbles de tier supérieur, avec Silicone ou SBR<Ref id="Q7004 C7010" /> |
+| Polybenzimidazole (PBI) | IV | Coques ZPM ; Plastic Circuit Board : 8 par plaque<Ref id="Q7005 C7011" /> |
+
+Pour un câble simple (1x), compte 144 L de Rubber, 108 L de SBR ou 72 L de Silicone.<Ref id="C7008 C7009 C7007 C7012" />
+Dès que le PTFE coule, fais tes Plastic Circuit Boards avec : une plaque remplace quatre plaques de Polyethylene.<Ref id="C7004 C7000" />
+
+## La règle de polymérisation
+
+PE, PVC et PTFE partagent exactement les mêmes recettes. Seul le gaz de départ change.<Ref id="C7013 C7014 C7015" />
+
+| Gaz de départ | Avec | Circuit | Sortie | Machine | Durée, EU/t |
+|---|---|---|---|---|---|
+| 144 L | 1 000 L d'Air | 1 | 144 L | Chemical Reactor ou LCR | 8 s, 30<Ref id="C7016 C7017 C7018" /> |
+| 144 L | 1 000 L d'Oxygen | 1 | 216 L | Chemical Reactor ou LCR | 8 s, 30<Ref id="C7019 C7020 C7021" /> |
+| 2 160 L | 7 500 L d'Air, 100 L de Titaniumtetrachloride | 2 | 3 240 L | LCR seul | 40 s, 30<Ref id="C7022 C7023" /> |
+| 2 160 L | 7 500 L d'Oxygen, 100 L de Titaniumtetrachloride | 2 | **4 320 L** | LCR seul | 40 s, 30<Ref id="C7024 C7025 C7026 C7027" /> |
+
+*Calcul : 4 320 ÷ 2 160 = 2 L de plastique par litre de gaz, contre 1,5 avec l'Oxygen seul et 1 avec l'Air.*
+
+L'Oxygen fond aussi : 7 500 L pour 2 160 L de gaz, contre 15 000 L par la recette de base. Le Titaniumtetrachloride (TiCl4) vient de ta [ligne de titane](/montages/ligne-titane/).
+
+Dans le Chemical Reactor simple, l'Air ou l'Oxygen entre en cellule. Le LCR accepte la même recette tout en fluide.<Ref id="C7028" />
+
+## Le point de départ : l'Ethylene
+
+| Voie | Étape | Résultat | Source |
+|---|---|---|---|
+| Refinery Gas (pétrole) | Severely Steam-Cracked, puis distillation de 1 000 L | 300 L d'Ethylene, 700 L de Methane | <Ref id="C7029 C7030" /> |
+| Naphtha (pétrole) | Severely Steam-Cracked, puis distillation de 1 000 L | 500 L d'Ethylene, 500 L de Methane, 300 L de Propene, 100 L de Benzene, 50 L de Butadiene | <Ref id="C7031 C7032 C7033 C7034" /> |
+| Wood Gas (bois) | Distillation de 1 000 L, 2 s à 256 EU/t | 120 L d'Ethylene, 130 L de Methane | <Ref id="C7035 C7036 C7037" /> |
+| Ethanol (biomasse) | 1 000 L d'Ethanol et 1 000 L de Sulfuric Acid, circuit 1, 60 s, MV | 1 000 L d'Ethylene et 1 000 L de Diluted Sulfuric Acid | <Ref id="C7038 C7039 C7040 C7041" /> |
+
+**Pétrole d'abord.** Le livre de quêtes conseille le Refinery Gas craqué au maximum pour débuter.<Ref id="Q7010" />
+L'Oil Cracker rend 1 200 L pour 1 000 L de gaz et 1 000 L de Steam, le Chemical Reactor seulement 800 L.<Ref id="C7042 C7043 C7044" /> Circuit 3 pour le niveau « Severely ».<Ref id="C7045" />
+Au Naphtha, une seule Distillation Tower te donne presque tout : Ethylene, Propene pour l'Epoxid, Benzene et Butadiene pour le SBR. C'est la voie à viser en EV. <Conseil /> Onze fluides sortent à la fois : prévois une place pour chacun. Le Butadiene reste rare : les 1 620 L d'un lot de SBR demandent 32 400 L de Naphtha craqué.<Ref id="C7034 C7157" />
+
+**Biomasse si tu as déjà la ferme.** Une Distillation Tower tire 1 800 L d'Ethanol de 3 000 L de Biomass, en 12,5 s, HV.<Ref id="C7046 C7047 C7048" /> L'acide dilué ressort et se reconcentre, voir plus bas.
+
+**Bois : un appoint.** 16 bûches donnent 1 500 L de Wood Gas au Pyrolyse Oven, circuit 5, donc 180 L d'Ethylene.<Ref id="C7049 C7050 C7036" /> Garde cette voie pour ses goudrons : le Wood Tar rend du Phenol et du Benzene.<Ref id="C7051" />
+
+## Les acides à garder en stock
+
+| Acide | Recette LCR conseillée | Circuit | Durée | Tier | Source |
+|---|---|---|---|---|---|
+| Sulfuric Acid | 1 000 L de Hydrogen Sulfide, 4 000 L d'Oxygen : 1 000 L | 24 | 24 s | LV | <Ref id="C7052 C7053 C7054" /> |
+| Sulfuric Acid | 1 Sulfur Dust, 3 000 L d'Oxygen, 1 000 L de Water : 1 000 L | 24 | 24 s | LV | <Ref id="C7055 C7056 C7057 C7058" /> |
+| Hydrochloric Acid | 1 000 L d'Hydrogen, 1 000 L de Chlorine : 1 000 L | 1 | 3 s | ULV | <Ref id="C7059 C7060 C7061 C7062" /> |
+| Hydrofluoric Acid | 1 000 L d'Hydrogen, 1 000 L de Fluorine : 1 000 L | 1 | 3 s | ULV | <Ref id="C7063 C7064 C7065 C7066" /> |
+| Nitric Acid | 1 000 L d'Ammonia, 4 000 L d'Oxygen : 1 000 L, et 1 000 L de Water | 24 | 16 s | LV | <Ref id="C7067 C7068 C7069" /> |
+
+Au Chemical Reactor simple, le Sulfuric Acid demande trois passages : Sulfur Dioxide (circuit 3), Sulfur Trioxide (circuit 1), puis eau (circuit 1).<Ref id="C7070 C7071 C7072" />
+Le Hydrogen Sulfide sort gratuitement de la désulfuration du pétrole.<Ref id="Q7011" /> Branche-la sur cette recette avant de brûler ton soufre. <Conseil />
+
+### Les boucles qui évitent d'en refaire
+
+| Déchet | Traitement | Tu récupères | Source |
+|---|---|---|---|
+| 3 000 L de Diluted Sulfuric Acid | LCR, circuit 23, 1 Sulfur Dust et 3 000 L d'Oxygen, 5 s, HV | 3 000 L de Sulfuric Acid | <Ref id="C7073 C7074 C7075" /> |
+| 3 000 L de Diluted Sulfuric Acid | Distillation Tower, 30 s, 120 EU/t | 2 000 L de Sulfuric Acid, 1 000 L de Water | <Ref id="C7076 C7077 C7078" /> |
+| 2 000 L de Diluted Hydrochloric Acid | Distillation Tower, 30 s, 64 EU/t | 1 000 L de Hydrochloric Acid, 1 000 L de Water | <Ref id="C7079 C7080 C7081" /> |
+| 1 000 L de Hydrochloric Acid | Electrolyzer, circuit 1, 1 cellule vide, 36 s, LV | 1 000 L de Chlorine, 1 cellule d'Hydrogen | <Ref id="C7082 C7083 C7084 C7085 C7086" /> |
+| 1 000 L de Salt Water | Electrolyzer, circuit 1, 1 cellule vide, 36 s, LV | 3 Sodium Hydroxide Dust, 1 000 L de Chlorine, 1 cellule d'Hydrogen | <Ref id="C7087 C7088 C7089 C7090" /> |
+
+Stock de départ : un Super Tank verrouillé pour le Sulfuric Acid, le Hydrochloric Acid et le Chlorine. Des cellules de fluides suffisent au Nitric Acid et au Hydrofluoric Acid. <Conseil /> Le montage du mur est sur [Réserves de liquides](/montages/reserves-de-liquides/).
+
+## PVC
+
+1. **Vinyl Chloride**, au LCR, circuit 2 : 1 000 L d'Ethylene, 1 000 L de Hydrochloric Acid et 1 000 L d'Oxygen donnent 1 000 L, et 1 000 L de Water, en 8 s, LV.<Ref id="C7091 C7092 C7093 C7094" /> C'est un bon débouché pour ton acide en trop.
+2. **Variante au chlore**, au LCR, circuit 24 : 2 000 L d'Ethylene, 2 000 L de Chlorine et 1 000 L d'Oxygen donnent 2 000 L, et 1 000 L de Water, en 12 s, LV.<Ref id="C7095 C7096 C7097 C7098" />
+3. **Polymérise** avec la règle ci-dessus.
+
+Au Chemical Reactor simple : 1 cellule d'Ethylene et 2 000 L de Chlorine, circuit 1, 8 s, LV. L'acide ressort en cellule.<Ref id="C7099 C7100 C7101" />
+
+## PTFE
+
+| Étape | Entrées | Sorties | Machine | Durée, tier |
+|---|---|---|---|---|
+| Hydrofluoric Acid | 1 cellule d'Hydrogen, 1 000 L de Fluorine, circuit 1 | 1 000 L, 1 cellule vide | Chemical Reactor | 3 s, ULV<Ref id="C7102 C7103 C7104 C7105" /> |
+| Tetrafluoroethylene | 4 000 L de Hydrofluoric Acid, 2 000 L de Methane, 12 000 L de Chlorine, circuit 24 | 1 000 L, et 12 000 L de Hydrochloric Acid | LCR | 27 s, MV<Ref id="C7106 C7107 C7108 C7109 C7110" /> |
+| PTFE | 2 160 L de Tetrafluoroethylene, 7 500 L d'Oxygen, 100 L de TiCl4, circuit 2 | 4 320 L | LCR | 40 s, LV<Ref id="C7024 C7025 C7027 C7026" /> |
+
+**Le premier lot se fait sans LCR**, car ses casings contiennent du PTFE.<Ref id="C7002" /> Deux recettes de Chemical Reactor :
+- **Chloroform** : 1 cellule de Methane, 2 cellules vides et 6 000 L de Chlorine donnent 1 000 L, et 3 cellules de Hydrochloric Acid. 4 s, LV.<Ref id="C7111 C7112 C7113" />
+- **Tetrafluoroethylene** : 2 cellules de Chloroform, 4 cellules vides et 4 000 L de Hydrofluoric Acid donnent 1 000 L, et 6 cellules de Hydrochloric Acid. 24 s, MV.<Ref id="C7114 C7115 C7116" />
+
+**Le fluor** : la quête cite la cryolite comme meilleure source avant la Lune, puis la Bastnasite.<Ref id="Q7002" /> Quantités d'électrolyse : à vérifier dans NEI.
+
+## Epoxid
+
+| Étape, au LCR | Entrées | Sorties | Circuit, durée, tier |
+|---|---|---|---|
+| Epichlorohydrin | 3 Sodium Hydroxide Dust, 1 000 L de Propene, 4 000 L de Chlorine, 1 000 L de Water | 1 000 L, 1 000 L de Salt Water, 2 000 L de Hydrochloric Acid | 23, 32 s, LV<Ref id="C7117 C7118 C7119 C7120 C7121 C7122" /> |
+| Phenol et Acetone | 1 000 L de Propene, 1 000 L de Benzene, 100 L de Phosphoric Acid, 2 000 L d'Oxygen | 1 000 L de Phenol, 1 000 L d'Acetone | 24, 24 s, LV<Ref id="C7123 C7124 C7125 C7126 C7127" /> |
+| Epoxid direct | 6 Sodium Hydroxide Dust, 1 000 L d'Acetone, 2 000 L de Phenol, 1 000 L de Hydrochloric Acid, 2 000 L d'Epichlorohydrin | 1 000 L d'Epoxid, 2 000 L de Salt Water, 2 000 L de Diluted Hydrochloric Acid | 24, 24 s, LV<Ref id="C7128 C7129 C7130 C7131 C7132 C7133 C7134 C7135" /> |
+
+La dernière recette saute le Bisphenol A. Au Chemical Reactor, il reste obligatoire : 1 cellule d'Acetone, 1 cellule d'acide et 2 000 L de Phenol en 8 s, puis l'Epoxid en 10 s, LV.<Ref id="C7136 C7137 C7138 C7139 C7140" />
+
+**Il manque du Phenol** : l'Epoxid en veut deux pour une Acetone, et la recette en donne autant de l'un que de l'autre. Complète au Heavy Fuel : 100 L donnent 25 L de Phenol, en Distillery, circuit 3.<Ref id="C7141 C7142" /> La quête juge cette voie la plus simple.<Ref id="Q7012" /> Pour 1 000 L d'Epoxid, compte 4 000 L de Heavy Fuel.
+
+**La soude tourne en boucle.** Pour 1 000 L d'Epoxid, tu utilises 12 Sodium Hydroxide Dust et tu obtiens 4 000 L de Salt Water. L'électrolyse les retransforme en 12 Sodium Hydroxide Dust et 4 000 L de Chlorine.<Ref id="C7087 C7089" />
+
+*Calcul : 2 lots d'Epichlorohydrin × 3 + 6 = 12 ; 2 × 1 000 L + 2 000 L = 4 000 L ; 4 × 3 = 12.*
+
+## Silicone et SBR
+
+**Silicone Rubber**, un seul LCR pour l'essentiel :
+1. 1 Raw Silicon Dust, 2 000 L de Methane, 4 000 L de Chlorine et 1 000 L de Water, circuit 24, donnent 3 Polydimethylsiloxane Dust en 24 s, à 96 EU/t.<Ref id="C7143 C7144 C7145 C7146 C7147" /> Il en sort aussi 2 000 L de Hydrochloric Acid et 2 000 L de Diluted Hydrochloric Acid.<Ref id="C7148" />
+2. 9 Polydimethylsiloxane Dust et 1 Sulfur Dust donnent 1 296 L de Silicone Rubber, en 30 s, LV.<Ref id="C7149 C7150 C7151" />
+
+**Styrene-Butadiene Rubber** :
+1. **Styrene** : 1 000 L de Benzene et 1 000 L d'Ethylene, circuit 1, 6 s, LV. Rend aussi 2 000 L d'Hydrogen.<Ref id="C7152 C7153 C7154 C7155" />
+2. **Poudre brute**, au LCR, circuit 4 : 540 L de Styrene, 1 620 L de Butadiene, 7 500 L d'Oxygen et 100 L de TiCl4 donnent 30 poudres en 32 s, MV.<Ref id="C7156 C7157 C7158 C7159 C7160 C7161" />
+3. **Vulcanisation** : 9 poudres et 1 Sulfur Dust donnent 1 296 L, en 30 s, LV.<Ref id="C7162 C7163 C7164" />
+
+**Lequel d'abord ?** Le Silicone : moins cher au câble, et il réutilise le chlore et le Methane du PTFE. <Conseil /> Le livre de quêtes conseille d'avoir les deux, et ne juge le caoutchouc amélioré obligatoire qu'au début de l'IV.<Ref id="Q7009 Q7013" />
+
+## Aperçu : PPS et PBI
+
+**PPS**, à lancer en fin d'EV. 1 000 L de Dichlorobenzene, 3 Sodium Sulfide Dust et 8 000 L d'Oxygen donnent 1 500 L, en 12 s, HV. Avec de l'Air, 1 000 L seulement.<Ref id="C7165 C7166 C7167 C7168 C7169" /> Il en sort aussi 4 Salt : ce LCR a besoin d'un Output Bus.<Ref id="C7198" />
+- Dichlorobenzene : 1 000 L de Benzene et 4 000 L de Chlorine, circuit 2, 12 s, LV. Rend 2 000 L de Hydrochloric Acid.<Ref id="C7170 C7171 C7172 C7173" />
+- Sodium Sulfide : 2 Sodium Dust et 1 Sulfur Dust donnent 3 poudres, en 3 s, LV.<Ref id="C7174 C7175 C7176" />
+
+**PBI**, en IV. 1 000 L de Diphenyl Isophtalate et 1 000 L de Diaminobenzidine donnent 1 000 L, et 2 000 L de Phenol à réutiliser, en 5 s, recette IV.<Ref id="C7177 C7178 C7179 C7199" /> Les deux ingrédients demandent aussi l'IV.<Ref id="C7180 C7181" /> Un LCR y arrive avec deux Energy Hatches EV ou un seul IV.<Ref id="Q7014" /> Tu y consommeras du Sulfuric Acid, du Phenol, de l'Ammonia et du Zinc.<Ref id="C7182 C7183 C7184" /> Attends d'avoir tes acides en stock.
+
+## Dans quel ordre construire en EV
+
+Cet ordre est un avis. <Conseil />
+
+1. **Ethylene et Methane** au Naphtha ou au Refinery Gas, avec un tank chacun.
+2. **Sulfuric Acid** depuis la désulfuration, puis sa boucle de reconcentration.
+3. **PTFE à la main**, de quoi monter deux LCR : 34 casings, soit 7 344 L, plus les tuyaux.
+4. **La ligne PTFE** ci-dessous. Passe aussitôt tes Plastic Circuit Boards au PTFE.
+5. **Epoxid**, dont tes circuits EV ont besoin. Voir [Circuits et cleanroom](/lignes/circuits-et-cleanroom/).
+6. **Silicone**, puis **PPS** avant d'attaquer les câbles IV.
+7. **SBR**, puis **PBI** une fois en [IV](/progression/iv/).
+
+## La ligne PTFE en sous-réseau
+
+### Bilan et dimensionnement
+
+Une recette de Tetrafluoroethylene rend tout son chlore en Hydrochloric Acid. Douze électrolyses en refont 12 000 L de Chlorine et 12 cellules d'Hydrogen. Quatre cellules refont les 4 000 L de Hydrofluoric Acid. **Tu ne consommes que du Fluorine, du Methane, de l'Oxygen et un peu de TiCl4.**
+
+| Pour 4 320 L de PTFE (30 plaques) | Quantité moyenne |
+|---|---|
+| Fluorine | 8 640 L |
+| Methane | 4 320 L |
+| Oxygen | 7 500 L |
+| Titaniumtetrachloride | 100 L |
+| Chlorine en circulation | 25 920 L, tous rendus |
+
+*Calcul : il faut 2 160 L de Tetrafluoroethylene, soit 2,16 fois la recette de 1 000 L.*
+
+Un LCR a l'overclock parfait : durée divisée par 4 à chaque tier.<Ref id="C7185" /> Une machine simple ne la divise que par 2.<Ref id="C2053" /> Avec un seul Energy Hatch, un multibloc n'utilise qu'un ampère.<Ref id="C7186" />
+
+| Machine, en HV | Temps pour 30 plaques | Charge |
+|---|---|---|
+| Electrolyzer | 25,92 × 9 s = 233 s | **100 %** |
+| Chemical Reactor, acide | 8,64 × 3 s = 26 s au plus | 11 % |
+| LCR, Tetrafluoroethylene | 2,16 × 6,75 s = 15 s | 6 % |
+| LCR, PTFE | 2,5 s | 1 % |
+
+*Calcul : 36 s ÷ 4 = 9 s en HV ; 27 s ÷ 4 = 6,75 s ; 40 s ÷ 16 = 2,5 s.*
+
+L'Electrolyzer fixe donc le débit : **environ 460 plaques par heure** avec un seul en HV. Pour doubler, ajoute un Electrolyzer, pas un LCR. Prévois 4 A en HV : les quatre machines prennent au plus 480 EU/t chacune, soit 1 920 EU/t.<Ref id="C2052 C2054" />
+
+### Ce qu'il te faut
+
+| Bloc | Quantité | Remarque |
+|---|---|---|
+| Large Chemical Reactor | 2 | contrôleurs, avec 2 grands tuyaux PTFE chacun<Ref id="C7187" /> |
+| Chemically Inert Machine Casing | 34 | 17 par LCR, à 216 L de PTFE pièce<Ref id="C7002" /> |
+| PTFE Pipe Casing, Coil Block | 2 et 2 | un tuyau au centre ; un seul coil, de n'importe quel tier<Ref id="C7188 C7189 Q7015" /> |
+| Input Hatch HV | 6 | 64 000 L chacun<Ref id="C7190" /> |
+| Input Bus | 2 | seulement pour le circuit<Ref id="C2049" /> |
+| Output Hatch (ME) | 2 | tier EV<Ref id="C801 C806" /> |
+| Energy Hatch HV, Maintenance Hatch | 2 et 2 | un par LCR |
+| Electrolyzer, Chemical Reactor, Canning Machine | 1 de chaque | les deux premiers en HV |
+| ME Dual Interface | 5 en bloc, 2 en plaque | les plaques sont celles des sous-réseaux |
+| ME Fluid Storage Bus | 8 | 6 sur les hatches, 2 sur les tanks |
+| Super Tank | 2 | tampons de Chlorine et de Hydrochloric Acid |
+| Quartz Fiber, ME Level Maintainer | 2 et 1 | courant des sous-réseaux ; 4 lignes utilisées sur 5<Ref id="Q24 C35" /> |
+
+Le Fluid Canner est marqué obsolète dans le code 2.9.3. La Canning Machine partage ses recettes : prends-la.<Ref id="C7191 C7192" />
+
+### Plan
+
+<Schema id="plastiques-ptfe" legende="Au nord, les deux LCR : Tetrafluoroethylene à gauche, PTFE à droite, chacun avec son sous-réseau. Au sud, Electrolyzer, Chemical Reactor, Canning Machine et les deux tanks tampons. En orange, le câble EU." />
+
+La ligne prend **10 canaux** : 6 à l'ouest du contrôleur, 4 à l'est.
+
+<Schema id="plastiques-lcr" legende="Un LCR en forme réelle. Les trois Input Hatches s'alignent en bas du flanc est, chacun devant son ME Fluid Storage Bus. Le contrôleur est au milieu de la face avant, au deuxième étage. Au centre du cube, invisible une fois fermé, le PTFE Pipe Casing." />
+
+### Montage
+
+1. **Monte chaque LCR** : cube de 3 × 3 × 3, contrôleur au centre de la face avant, PTFE Pipe Casing au cœur.<Ref id="C7193" /> Le coil va au centre d'une autre face : ici, le dessus. Les hatches vont n'importe où dans les casings.
+2. **Règle le circuit** dans l'Input Bus : 24 pour le Tetrafluoroethylene, 2 pour le PTFE.<Ref id="C7194 C7195" />
+3. **Tire trois câbles de sous-réseau** le long des Input Hatches, avec un ME Fluid Storage Bus sur chacun. **Filtre chaque bus sur un seul fluide.** Sans filtre, un même fluide peut occuper deux hatches et bloquer le troisième. <Conseil />
+4. **Ajoute la ME Dual Interface en plaque** au bout, et la ME Dual Interface du réseau principal en face. Ce que la seconde pousse entre droit dans le sous-réseau.<Ref id="C714 C904" />
+5. **Alimente** chaque sous-réseau par une Quartz Fiber.<Ref id="Q24" />
+6. **Pose les trois machines simples**, face de sortie contre leur Dual Interface et face avant ailleurs, car rien n'entre par elle,<Ref id="C618" /> sorties automatiques des objets et des fluides activées.<Ref id="C615 C617" /> Circuit 1 dans l'Electrolyzer et dans le Chemical Reactor.
+7. **Pose les tanks tampons**, verrouillés, chacun avec un ME Fluid Storage Bus filtré et une priorité haute.<Ref id="C37 C2117" />
+
+*Tu dois voir* : 4 canaux sur chaque sous-réseau, 10 sur le réseau principal.
+
+| Pattern | Entrées | Sorties à encoder |
+|---|---|---|
+| PTFE | 2 160 L de Tetrafluoroethylene, 7 500 L d'Oxygen, 100 L de TiCl4 | 4 320 L de PTFE fondu |
+| Tetrafluoroethylene | 4 000 L de Hydrofluoric Acid, 2 000 L de Methane, 12 000 L de Chlorine | 1 000 L de Tetrafluoroethylene, 12 000 L de Hydrochloric Acid |
+| Acide | 1 cellule d'Hydrogen, 1 000 L de Fluorine | 1 000 L de Hydrofluoric Acid **seulement** |
+| Chlore | 1 cellule vide, 1 000 L de Hydrochloric Acid | 1 000 L de Chlorine, 1 cellule d'Hydrogen |
+| Cellules | 1 cellule d'Hydrogen | 1 cellule vide, 1 000 L d'Hydrogen<Ref id="C7196" /> |
+
+N'écris pas la cellule vide dans le pattern « Acide » : toute sortie encodée devient commandable, et AE2 ferait de l'acide pour obtenir des cellules.<Ref id="C2068" /> Elle revient quand même par la Dual Interface.
+
+| Ligne du Level Maintainer | Seuil | Lot |
+|---|---|---|
+| PTFE fondu | 43 200 L, soit 300 plaques | 4 320 L |
+| Chlorine | 48 000 L | 8 000 L |
+| Hydrofluoric Acid | 16 000 L | 4 000 L |
+| Cellule vide | 32 | 16 |
+
+Seuils au choix. <Conseil /> **Amorce** avec 72 000 L de Chlorine et 128 cellules vides. Un lot de PTFE lance trois recettes de Tetrafluoroethylene, donc réserve 36 000 L de Chlorine d'un coup. Ce chlore vient du sel : 2 Salt donnent 1 000 L.<Ref id="C2022 C2024" />
+
+Pour les plaques, ajoute un Fluid Solidifier avec un moule à plaque et sa Dual Interface. Le reste du réseau peut boire le PTFE fondu directement.
+
+### Adapter la ligne
+
+- **Epoxid** : trois LCR au lieu de deux, pour le Phenol, l'Epichlorohydrin et l'Epoxid direct. Les deux derniers prennent aussi une poudre : relie leur Input Bus au sous-réseau par un ME Storage Bus. Le Phenol et l'Epoxid direct boivent quatre fluides : ajoute à ces deux LCR un quatrième Input Hatch, au deuxième étage du flanc, avec son bus. Leur sous-réseau passe à 5 canaux, celui de l'Epoxid à 6 avec l'Input Bus. L'Electrolyzer traite le Salt Water et le Hydrochloric Acid, tous deux au circuit 1.
+- **PVC** : les deux LCR gardent leurs trois Input Hatches et passent tous deux au circuit 2. Change les filtres : Ethylene, Hydrochloric Acid et Oxygen à gauche, Vinyl Chloride au lieu du Tetrafluoroethylene à droite.
+- **Silicone** : un LCR pour la poudre, un pour la vulcanisation, sur le même Electrolyzer. Les deux prennent des poudres : relie leur Input Bus au sous-réseau par un ME Storage Bus. Le premier rend aussi une poudre : ajoute-lui un Output Bus (ME), qui prend un canal.
+
+## Recommandé
+
+<Recommande>
+- **Du TiCl4 dans toutes tes polymérisations au LCR.** Un tiers de plastique en plus, et deux fois moins d'Oxygen.<Ref id="C7025 C7020" />
+- **Un LCR par recette.** Le circuit reste en place, aucun mélange. <Conseil />
+- **Des tanks tampons sur les fluides en boucle** : Chlorine et Hydrochloric Acid. Ils absorbent les à-coups de l'Electrolyzer. <Conseil />
+- **Le Hydrochloric Acid en trop vers le PVC** avant l'électrolyse : 8 s de LCR contre 36 s d'Electrolyzer.<Ref id="C7094 C7086" />
+- **Stocker les plastiques fondus**, puis solidifier à la demande. Beaucoup de recettes prennent le fluide. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Vider le Hydrochloric Acid.** Tu jettes le chlore de toute la boucle.
+- **Activer la destruction des surplus sur le LCR.** Le contrôleur le propose ; ici, il doit s'arrêter, pas détruire.<Ref id="Q7016" />
+- **Des coils chers dans un LCR.** Aucun bonus.<Ref id="Q7015" />
+- **Un Overflow Voiding Mode sur un tank tampon relié au réseau.** AE2 croit avoir rangé ce qui est détruit.<Ref id="C2113 C2122" />
+- **Empiler les LCR quand la ligne est lente.** Regarde d'abord l'Electrolyzer.
+</AEviter>
+
+## Pièges et pannes
+
+- **« Structure incomplète ».** Il y a deux coils, ou aucun : il en faut exactement un.<Ref id="C7197" />
+- **Le LCR a ses fluides mais ne part pas.** Le circuit de l'Input Bus manque, ou un hatch contient le mauvais fluide.
+- **La commande de PTFE échoue au calcul.** Il manque du chlore pour trois recettes d'avance, ou du Fluorine.
+- **L'Electrolyzer s'arrête.** Plus de cellules vides : la Canning Machine est coupée, ou l'Hydrogen n'a plus de place où aller. La boucle en rend 8 000 L pour 1 000 L de Tetrafluoroethylene : prévois un tank, et brûle ou détruis le surplus.
+- **Le pattern contient de l'Hydrogen fluide au lieu de la cellule.** Un clic droit avec un récipient plein encode son fluide.<Ref id="G701" /> Pose la cellule d'un clic gauche.
+- **L'Output Hatch (ME) ne se connecte pas.** Seule sa face avant se relie au câble.<Ref id="C823" />
+
+## Sources
+
+<Sources />
