@@ -1,0 +1,167 @@
+---
+title: Blood Magic
+description: À quoi sert vraiment Blood Magic dans GTNH 2.9.3, quand monter chaque tier d'autel, et comment automatiser le sang.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : du confort (sigils, rituels), des météores de minerai, et des objets de fin de partie.
+- **Verdict** : facultatif en EV. Tu peux l'ignorer jusqu'à l'UHV.
+- **Quand il compte** : le contrôleur du Draconic Evolution Fusion Crafter demande 8 Life Shards et 8 Soul Shards, dans une recette UEV.<Ref id="C15200 C15236 C15201" />
+- **Prérequis** : Thaumcraft, une Attuned Stone de [Witchery](/mods/witchery/)<Ref id="C15205" /> et des Mana Diamonds de [Botania](/mods/botania/).<Ref id="C15206" />
+- **À retenir** : les nombres du pack diffèrent de ceux du mod d'origine. Chaque slate coûte cher en sang, donc l'automatisation passe avant les runes.
+
+Le LP (Life Point) est l'unité de sang. L'autel le stocke sous forme de fluide, la Life Essence. Ton **réseau** personnel le stocke à distance, grâce à un orbe lié à toi.
+
+## Ce que GregTech lui demande
+
+| Objet | Usage | Quand | Avis |
+| --- | --- | --- | --- |
+| Life Shard et Soul Shard | Contrôleur du DE Fusion Crafter<Ref id="C15200 C15236 C15201" /> | UHV-UEV | Nécessaire pour ce multibloc |
+| Diamant lié de Blood Arsenal | Chaos Locator<Ref id="C15202" /> | Fin de partie | Facultatif |
+| Blood Stained Glass | Verre de tier EV pour multiblocs<Ref id="C15203" /> | EV | Autres verres possibles |
+| Slates | Combustible magique : 8 000 pour une Demonic Slate<Ref id="C15204" /> | EV et plus | Peu rentable <Conseil /> |
+
+Le détail du Chaos Locator est dans [Dimensions et boss](/mods/dimensions-et-boss/).
+
+## Les verrous de chaque tier
+
+<Flux id="flux-bm-tiers" legende="Un orbe demande l'autel de son tier. L'autel suivant demande les slates et les objets du tier d'avant." />
+
+| Tier | Orbe : coût | Capacité du réseau | Slate : coût |
+| --- | --- | --- | --- |
+| 1 | 5 000 LP<Ref id="C15220" /> | 5 000<Ref id="C15240" /> | Blank, 1 000 LP<Ref id="C15226" /> |
+| 2 | 10 000 LP<Ref id="C15221" /> | 25 000<Ref id="C15241" /> | Reinforced, 2 500 LP<Ref id="C15227" /> |
+| 3 | 30 000 LP<Ref id="C15222" /> | 150 000<Ref id="C15242" /> | Imbued, 7 500 LP<Ref id="C15228" /> |
+| 4 | 60 000 LP<Ref id="C15223" /> | 1 000 000<Ref id="C15243" /> | Demonic, 20 000 LP<Ref id="C15229" /> |
+| 5 | 120 000 LP<Ref id="C15224" /> | 10 000 000<Ref id="C15244" /> | Ethereal, 60 000 LP<Ref id="C15230" /> |
+| 6 | 300 000 LP<Ref id="C15225" /> | 30 000 000<Ref id="C15245" /> | Aucune |
+
+L'orbe le plus haut que tu as lié fixe la limite de ton réseau.<Ref id="Q15203" /> Les quêtes placent l'orbe 1 en MV, l'orbe 2 en HV, l'orbe 3 après le titane, l'orbe 4 après le Tungstensteel, l'orbe 5 en LuV.<Ref id="Q15220 Q15221 Q15222 Q15223 Q15224" /> En EV, tu peux donc viser le **tier 3**.
+
+## Construire l'autel
+
+<Schema id="bm-autel" quantites={true} legende="Change de vue pour passer du tier 2 au tier 4. Chaque anneau est un bloc plus bas que le précédent." />
+
+| Tier | Runes ajoutées | Total | Piliers et chapeaux |
+| --- | --- | --- | --- |
+| 2 | 8<Ref id="C15250" /> | 8 | Aucun |
+| 3 | 20<Ref id="C15253" /> | 28 | 4 piliers de 2 Bloody Thaumium<Ref id="C15251 C15257" />, Glowstone au-dessus<Ref id="C15252 C15262" /> |
+| 4 | 28<Ref id="C15254" /> | 56 | 4 piliers de 4 Bloody Void<Ref id="C15263 C15259" />, Large Bloodstone Brick<Ref id="C15258" /> |
+| 5 | 52<Ref id="C15255" /> | 108 | 4 beacons<Ref id="Q15202" /> |
+| 6 | 76<Ref id="C15256" /> | 184 | 4 piliers de 7 Bloody Ichorium<Ref id="C15264 C15260" />, Crystal Cluster<Ref id="C15261" /> |
+
+*Calcul des côtés : 4 × 5, 4 × 7, 4 × 13 et 4 × 19 runes.* Au tier 6, l'emprise est de 23 × 23 blocs. *Calcul : 11 + 1 + 11.* Laisse ce vide dès le départ.
+
+Une Blood Rune se fait à l'Assembler : 4 Blank Slates, un orbe non consommé<Ref id="C15210 C15211" /> et 1 152 L de Wet Concrete.<Ref id="C15212" /> La Blank Slate part d'une Arcane Slate, coupée par 9 avec 1 000 L de Life Essence.<Ref id="C15208 C15209" />
+
+*Calcul pour le tier 2 : 8 runes × 4 slates × 1 000 LP = 32 000 LP, plus 4 découpes à 1 000 L, soit 36 000.* Pour le tier 3 : 20 × 4 × 1 000 = 80 000 LP de plus, sans la découpe.
+
+### Dans quel ordre
+
+1. **Pose l'autel seul**, au centre d'un terrain dégagé. Sa cuve tient 10 000 L, avec un tampon d'échange de 1 000 L.<Ref id="Q15200" />
+2. **Fabrique le couteau.** Il demande une dague de Botania.<Ref id="C15207" /> Chaque usage donne 125 LP.<Ref id="C15265" />
+3. **Sors le sang** vers la Cutting Machine : pompe, seau ou cellules.<Ref id="Q15217" />
+4. **Lie l'orbe faible**, puis fabrique le Divination Sigil. Il affiche le sang de l'autel et du réseau.<Ref id="Q15215" />
+5. **Monte le tier 2**, puis le Dagger of Sacrifice, à 10 000 LP.<Ref id="C15231" /> Il donne 600 LP par monstre.<Ref id="C15266" />
+6. **Passe au tier 3** avec ce sang de monstres.
+
+*Calcul : 36 000 LP représentent 288 coups de couteau, ou 60 monstres à la dague.* L'encens permet de donner tous ses cœurs sauf un d'un coup.<Ref id="Q15216" />
+
+## Les runes utiles
+
+| Rune | Effet | Quand |
+| --- | --- | --- |
+| Rune of Sacrifice | +12 % de LP par monstre<Ref id="C15272" /> | Dès qu'une ferme alimente l'autel |
+| Rune of Augmented Capacity | +35 % de la cuve de base<Ref id="C15274" /> | Au tier 3 |
+| Rune of Dislocation | Débit d'échange × 1,5<Ref id="C15275" /> | Quand tu pompes le sang |
+| Speed Rune | +25 % de vitesse<Ref id="C15270" /> | Seulement avec un sang abondant |
+| Rune of Superior Capacity | Cuve × 1,14<Ref id="C15273" /> | Au tier 4 |
+
+La Speed Rune vide l'autel plus vite. Sans réserve, elle complique les crafts.<Ref id="Q15205" /> Au tier 2, seules les 4 runes du milieu de chaque côté acceptent une amélioration.<Ref id="C15250" />
+
+## Les shards de fin de partie
+
+Ne confonds pas deux objets. Le **Demon Blood Shard** vient d'un démon invoqué avec des piédestaux. Les **Life Shards** et **Soul Shards** viennent des démons du portail, ouvert par le rituel Convocation of the Damned.
+
+Chaque petit démon du portail lâche l'un ou l'autre, au hasard,<Ref id="C15237" /> avec 60 % de chances par tirage. Looting ajoute un tirage par niveau.<Ref id="C15238" /> *Calcul : avec Looting III, 4 × 0,6 = 2,4 shards par démon en moyenne.* Il t'en faut 16 pour le Fusion Crafter.
+
+Le rituel coûte 15 000 000 LP.<Ref id="C15294" /> C'est plus que l'orbe 5 seul : ajoute au moins 13 Runes of the Orb.<Ref id="Q15218" /> Il est interdit dans l'Overworld<Ref id="C15297" /> et fonctionne mal en dimension personnelle.<Ref id="Q15209" /> Choisis une dimension spatiale. Le tier 6 vient ensuite : ses Crystal Clusters demandent aussi ces shards.<Ref id="Q15219" />
+
+## Automatiser le sang
+
+<Flux id="flux-bm-sang" legende="Le rituel prend un peu dans ton réseau et rend beaucoup dans l'autel. L'orbe posé dans l'autel referme la boucle." />
+
+Le rituel **Well of Suffering** frappe les monstres proches et remplit l'autel.
+
+- Activation : 50 000 LP.<Ref id="C15267" /> Il faut donc au moins l'orbe 3.
+- Effet : 25 LP par monstre,<Ref id="C15268" /> toutes les 25 ticks,<Ref id="C15269" /> jusqu'à 10 blocs.<Ref id="C15271" />
+- Coût : 2 LP par monstre et par passage.<Ref id="C15285" />
+- Il contient des pierres Dusk.<Ref id="C15276" /> La craie Dusk se fait à l'autel de tier 4.<Ref id="C15232 Q15213" />
+
+La bonne version GregTech est l'**Extreme Entity Crusher** (EEC), un multibloc fait de circuits et d'un Hull EV.<Ref id="C15284" /> En mode rituel, il compte pour 100 monstres,<Ref id="C15280" /> paie 100 fois le coût<Ref id="C15283" /> et divise sa consommation d'EU par 4.<Ref id="C15281" />
+
+*Calcul : 100 × 25 = 2 500 LP reçus et 200 LP payés toutes les 25 ticks, soit 92 LP nets par tick avant les runes.*
+
+## Les rituels qui valent le coup
+
+| Rituel | Activation | Intérêt |
+| --- | --- | --- |
+| Ritual of the Green Grove | 1 000 LP<Ref id="C15290" /> | Accélère les cultures<Ref id="C15235" /> |
+| Ritual of Magnetism | 5 000 LP<Ref id="C15291" /> | Remonte les minerais du sous-sol, à vérifier dans NEI |
+| Reap of the Harvest Moon | 20 000 LP<Ref id="C15292" /> | Récolte automatique, à vérifier dans NEI |
+| Mark of the Falling Tower | 100 000 LP<Ref id="C15293" /> | Appelle un météore de minerai |
+
+Le Soul Compactor de Blood Arsenal réduit un rituel à un seul bloc.<Ref id="Q15206" />
+
+### Les météores
+
+Le catalyseur jeté sur le rituel choisit le minerai. Le réseau doit contenir tout le coût.<Conseil />
+
+| Catalyseur | Coût | Intérêt |
+| --- | --- | --- |
+| Nether Star<Ref id="C15301" /> | 750 000 LP<Ref id="C15300" /> | Tungstate<Ref id="C15302" /> |
+| Emitter HV<Ref id="C15309 C15310" /> | 2 000 000 LP<Ref id="C15303" /> | Monazite<Ref id="C15304" /> |
+| Field Generator IV<Ref id="C15308 C15307" /> | 1 500 000 LP<Ref id="C15305" /> | Naquadah<Ref id="C15306" /> |
+
+Le premier tient dans l'orbe 4, les deux autres demandent l'orbe 5. La pierre maîtresse doit voir le ciel.<Ref id="Q15208" /> Les météores n'abîment pas les blocs.<Ref id="C15296" /> Une fois en IV, compare avec tes multiblocs de minage : ils ne demandent aucun sang. <Conseil />
+
+<Recommande>
+
+- **Attends d'avoir une raison.** En EV, le tier 3 donne les sigils utiles. Le reste peut attendre.
+- **Garde 23 × 23 blocs libres** autour de l'autel.
+- **Automatise avant le tier 4**, avec un EEC en mode rituel.
+- **Prépare le tier 5 en UHV**, pour le portail des démons.
+
+</Recommande>
+
+<AEviter>
+
+- **Poser des Speed Runes au tier 2.** Le craft réclame alors plus de sang que tu n'en donnes.
+- **Lancer la Convocation of the Damned chez toi.** La ville des démons s'étend très loin autour du portail.<Ref id="Q15209" />
+- **Chercher le Rhythm of the Beating Anvil.** Il est désactivé dans le pack.<Ref id="C15295" />
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Solution |
+| --- | --- | --- |
+| Le craft recule | L'autel est vide<Ref id="C15233" /> | Remplis la cuve avant de poser l'objet |
+| L'autel reste au tier précédent | Un pilier ou une rune manque | Compare avec la vue 3D ci-dessus |
+| Nausée pendant un rituel | Réseau à sec<Ref id="C15234" /> | Remets l'orbe dans un autel de son tier |
+| Pas de Demon Blood Shard | Butin non garanti<Ref id="Q15210" /> | Prépare plusieurs invocations |
+
+Les quêtes citent parfois d'anciennes valeurs, par exemple 100 LP par coup de couteau.<Ref id="Q15201" /> La configuration du pack fait foi.
+
+## Sources
+
+<Sources />

@@ -1,0 +1,164 @@
+---
+title: Dimensions et boss
+description: Twilight Forest, Nether, End, Wither et Chaos Guardian dans GTNH 2.9.3. Quand y aller, dans quel ordre, et ce que chaque combat débloque.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : des minerais absents de l'Overworld, des Nether Stars, et quelques butins sans remplaçant.
+- **Verdict** : le Nether, l'End et la Naga sont nécessaires. Le reste de la Twilight Forest sert surtout à la magie.
+- **En EV** : va dans l'End pour ses astéroïdes, et prépare une première Nether Star.
+- **Prérequis** : une armure solide et un moyen de voler pour l'End.
+- **À retenir** : les trophées de la Twilight Forest ne se consomment pas. Un boss tué une fois peut fournir son butin sans fin.
+
+Les planètes ont leur propre page : [Espace](/progression/espace/).
+
+## Ce que chaque endroit débloque
+
+<Flux id="flux-dimensions-debut" legende="Les deux premières dimensions, et ce que chacune t'apporte." />
+
+| Endroit | Quand | Ce que tu y cherches | Avis |
+| --- | --- | --- | --- |
+| Nether | Dès le Steam | Sulfur, Nether Quartz, Saltpeter, Beryllium | Nécessaire |
+| Twilight Forest | LV | Naga Scale, Nickel, Sapphire, Olivine, shards | Nécessaire jusqu'à la Naga |
+| Wither | HV | Première Nether Star | Nécessaire |
+| End | HV-EV | Tungstate et Platinum des astéroïdes, Dragon Egg | Nécessaire |
+| Chaos Guardian | UEV | Chaos Shards | Nécessaire en UIV |
+
+Les tiers de cette colonne sont des conseils de joueur, sauf ceux justifiés plus bas. <Conseil />
+
+### Les minerais propres à chaque dimension
+
+| Veine | Nether | Twilight Forest | End |
+| --- | --- | --- | --- |
+| Sulfur<Ref id="C15831" /> | Oui | Non | Non |
+| Nether Quartz<Ref id="C15830" /> et Quartz<Ref id="C15842" /> | Oui | Non | Non |
+| Saltpeter et Electrotine<Ref id="C15840" /> | Oui | Non | Non |
+| Tetrahedrite<Ref id="C15832" /> et Beryllium<Ref id="C15833" /> | Oui | Non | Oui |
+| Molybdenum<Ref id="C15834" /> | Oui | Oui | Oui |
+| Nickel<Ref id="C15835" /> | Non | Oui | Oui |
+| Sapphire<Ref id="C15836" /> et Olivine<Ref id="C15837" /> | Non | Oui | Olivine : astéroïdes |
+| Shards Aqua et Ignis<Ref id="C15841" /> | Non | Oui | Non |
+| Tungstate<Ref id="C15838" /> et Platinum<Ref id="C15839" /> | Non | Non | Astéroïdes |
+
+Ces lignes ne comptent pas les planètes. Le tungstène de l'End évite un voyage en fusée : voir [Progression EV](/progression/ev/).
+
+## Twilight Forest
+
+### Ouvrir le portail
+
+<Schema id="di-portail" quantites={true} legende="Quatre blocs d'eau au niveau du sol, douze fleurs sur l'herbe tout autour." />
+
+1. Fabrique un Twilight Crystal à l'Assembler LV,<Ref id="C15800" /> avec un Diamond et 4 circuits LV.<Ref id="C15801" />
+2. Creuse un trou de 2 × 2, remplis-le d'eau et entoure-le de 12 fleurs.<Ref id="Q15803" />
+3. Jette le cristal dans l'eau. Un diamant ne suffit pas ici.<Ref id="C15802" />
+
+Le portail ne s'ouvre que depuis l'Overworld,<Ref id="C15803" /> donc pas depuis ta dimension personnelle.
+
+### L'ordre des boss
+
+<Flux id="flux-twilight" legende="Chaque structure reste protégée tant que le boss précédent n'est pas validé." />
+
+| Boss | Points de vie | S'ouvre après | Le trophée donne, à l'Assembler |
+| --- | --- | --- | --- |
+| Naga | Selon la difficulté | Rien | Naga Scale, avec 2 Salis Mundus<Ref id="C15820" /> |
+| Lich | 100<Ref id="C15813" /> | Naga<Ref id="C15805" /> | Lich Bone<Ref id="C15827" /> |
+| Minoshroom | 120<Ref id="C15814" /> | Lich<Ref id="C15806" /> | Pierre décorative |
+| Hydra | 360<Ref id="C15815" /> | Minoshroom<Ref id="C15807" /> | Fiery Blood<Ref id="C15823" /> |
+| Knight Phantoms | 35 chacun<Ref id="C15816" /> | Trophy Pedestal<Ref id="C15808" /> | Pierre décorative |
+| Ur-Ghast | 250<Ref id="C15817" /> | Knight Phantoms<Ref id="C15809" /> | Fiery Tears<Ref id="C15825" /> ou Carminite<Ref id="C15826" /> |
+| Alpha Yeti | 200<Ref id="C15818" /> | Ur-Ghast<Ref id="C15810" /> | Rien trouvé |
+| Snow Queen | 200<Ref id="C15819" /> | Alpha Yeti<Ref id="C15811" /> | Snow Queen Blood<Ref id="C15828" /> |
+| Troll Lairs | Pas de boss | Snow Queen<Ref id="C15812" /> | Lamp of Cinders<Ref id="C15868" /> |
+
+Entre l'Hydra et les Knight Phantoms, pose un trophée sur le Trophy Pedestal devant la forteresse.
+
+**Jusqu'où aller ?** La Naga suffit pour commencer Thaumcraft : la première baguette demande des Naga Scales.<Ref id="C15829 Q15800" /> Continue seulement si une recette de magie te réclame un butin plus loin. Garde un exemplaire de chaque trophée : la recette ne le consomme pas.<Ref id="C15821" /> Celle de la Naga Scale tourne à la moitié d'une recette MV,<Ref id="C15822" /> celle du Fiery Blood à la moitié d'une recette EV.<Ref id="C15824" />
+
+## Nether
+
+Le Nether donne tôt le soufre et le quartz. En LuV, la ligne Netherite t'y ramène.<Ref id="Q15816" /> Avant d'entrer, prends une protection contre le feu et des blocs pour murer les Ghasts. <Conseil />
+
+## Le Wither et les Nether Stars
+
+<Schema id="di-wither" quantites={true} legende="Quatre Soul Sands en T, trois crânes dessus. Pose le dernier crâne en dernier, puis recule." />
+
+Le montage reste celui du jeu de base.<Ref id="Q15805" /> Ne le fais jamais dans ta base.<Ref id="Q15806" /> La quête prévient qu'il faut beaucoup d'étoiles.<Ref id="Q15804" /> Un Field Generator EV en demande une à lui seul.<Ref id="C15843" />
+
+- **Crânes** : la plante Withereed en donne parfois.<Ref id="Q15807" /> C'est plus tranquille que de chasser les Wither Skeletons.
+- **Combat** : invoque-le au bout d'un tunnel étroit et profond, loin de tout. Il y manœuvre mal. <Conseil />
+- **Ensuite** : ne chasse plus. Une étoile suffit pour lancer la boucle du Null Catalyst, décrite dans [Witchery](/mods/witchery/).
+
+## L'End et Hardcore Ender Expansion
+
+<Flux id="flux-dimensions-end" legende="Trois visites à trois moments : les astéroïdes, le dragon, puis le Chaos Guardian." />
+
+Hardcore Ender Expansion (HEE) remplace l'End du jeu de base. Des Ender Eyes jetés dans l'Overworld te guident jusqu'au portail.<Ref id="Q15809" />
+
+### Le dragon
+
+Le combat est bien plus dur que d'habitude.<Ref id="Q15810" /> Le dragon a 250 points de vie de base,<Ref id="C15844" /> plus 80<Ref id="C15846" /> car le pack renforce les monstres,<Ref id="C15847" /> plus 15 par dragon déjà tué, avec un plafond de 90.<Ref id="C15845" /> *Calcul : 250 + 80 = 330 au premier combat, 420 au plus.*
+
+1. **Équipe-toi** d'un moyen de voler<Ref id="Q15811" /> et d'une arme à distance.
+2. **Détruis d'abord les cristaux** : ils soignent le dragon. <Conseil />
+3. **Récupère le Dragon Heart**<Ref id="C15850" /> avant de partir.
+4. **Prends l'œuf** : accroupis-toi et frappe-le avec une épée.<Ref id="C15848 Q15808" /> Sinon, il se téléporte.
+
+L'œuf sert à fabriquer le Dragonblood en UHV, sans être consommé.<Ref id="C15854 C15855" /> Si un autre joueur du serveur l'a pris, tu peux en refaire un : recette EV,<Ref id="C15852" /> Cleanroom, 60 minutes,<Ref id="C15853" /> avec un Dragon Heart non consommé.<Ref id="C15851" />
+
+### Le reste de l'End
+
+- **Îlots flottants** : minerai et End Stone à volonté.<Ref id="Q15812" />
+- **Ender Towers** : elles se durcissent en montant. Viens avec une armure solide.<Ref id="Q15813" />
+- **Biome Compass** : elle montre les îles de HEE.<Ref id="Q15814" />
+- **À ignorer** : la Scorching Pickaxe, sans effet sur les minerais GregTech,<Ref id="Q15815" /> et le Temple Caller, désactivé.<Ref id="C15849" />
+
+## Le Chaos Guardian
+
+<Flux id="flux-chaos" legende="Le combat se fait avant l'UIV. Le Draconic Evolution Fusion Crafter doit déjà exister." />
+
+- **Où** : dans l'End, sur une île tous les 10 000 blocs.<Ref id="C15857" /> Il n'y en a pas au centre.<Ref id="C15858" />
+- **Force** : 2 000 points de vie,<Ref id="C15856" /> des cristaux qui le soignent, et il casse les blocs.<Ref id="C15867" />
+- **Butin** : le Chaos Crystal donne 5 Chaos Shards.<Ref id="C15859" /> Le casser crée un vortex :<Ref id="C15860" /> envole-toi aussitôt.
+- **Pourquoi** : chaque Chaotic Core demande 2 gros Chaos Fragments,<Ref id="C15861" /> dans un DE Fusion Crafter à casings de tier 4.<Ref id="C15862" /> Ces casings se font en UEV.<Ref id="C15865" /> Les casings de tier 5 demandent 4 Chaotic Cores chacun, en UIV.<Ref id="C15863 C15864" /> L'Exo-Foundry en demande aussi pour son châssis de tier 3.<Ref id="C15866" />
+
+Avant ce tier, laisse-le tranquille : aucun chantier ne demande ses shards.<Conseil />
+
+<Recommande>
+
+- **Tue la Naga dès le LV**, puis reviens à GregTech.
+- **Range un trophée de chaque boss** à côté d'un Assembler relié à ton réseau AE2.
+- **Mine les astéroïdes de l'End en EV** pour le Tungstate.
+- **Garde le premier Dragon Heart et le premier Dragon Egg.**
+
+</Recommande>
+
+<AEviter>
+
+- **Finir la Twilight Forest par principe.** Après la Naga, aucun butin n'est exigé par une ligne GregTech de ce guide.
+- **Invoquer le Wither près de tes machines** ou de ton réseau ME.
+- **Attaquer le Chaos Guardian en armure d'EV.** Attends une armure de fin de partie : voir [Outils et armures](/mods/outils-et-armures/).
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Solution |
+| --- | --- | --- |
+| Une structure de la Twilight Forest reste protégée | Succès précédent non validé | Jette puis ramasse le butin du boss<Ref id="Q15801" /> |
+| Le boss a disparu | Combat interrompu ou tué par un autre joueur | Œuf de boss à la Vending Machine<Ref id="Q15802" /> |
+| Le portail ne s'ouvre pas | Mauvaise dimension ou diamant ordinaire | Overworld et Twilight Crystal |
+| La table d'Uncrafting ne fait rien | Désactivée dans le pack<Ref id="C15804" /> | Utilise le Macerator ou l'Arc Furnace |
+| L'œuf du dragon se téléporte | Clic sans être accroupi | Accroupis-toi, épée en main |
+
+## Sources
+
+<Sources />

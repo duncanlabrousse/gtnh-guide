@@ -1,0 +1,278 @@
+{
+ "flux-dimensions-debut": {
+  "titre": "Du Steam à l'EV",
+  "alt": "Le Nether donne le soufre et les crânes du Wither, donc les Nether Stars. La Twilight Forest donne la Naga Scale pour Thaumcraft.",
+  "noeuds": {
+   "ne": {
+    "t": "Nether",
+    "s": "dès le Steam",
+    "g": "entree"
+   },
+   "tf": {
+    "t": "Twilight Forest",
+    "s": "LV",
+    "g": "entree"
+   },
+   "su": {
+    "t": "Sulfur, quartz",
+    "g": "sortie"
+   },
+   "wi": {
+    "t": "Wither"
+   },
+   "na": {
+    "t": "Naga"
+   },
+   "ns": {
+    "t": "Nether Star",
+    "s": "Field Generator EV",
+    "g": "sortie"
+   },
+   "th": {
+    "t": "Première baguette",
+    "s": "Thaumcraft",
+    "g": "sortie"
+   }
+  },
+  "liens": [
+   [
+    "ne",
+    "su"
+   ],
+   [
+    "ne",
+    "wi",
+    "crânes"
+   ],
+   [
+    "tf",
+    "na"
+   ],
+   [
+    "wi",
+    "ns"
+   ],
+   [
+    "na",
+    "th"
+   ]
+  ]
+ },
+ "flux-dimensions-end": {
+  "titre": "L'End, de l'EV à l'UIV",
+  "alt": "L'End donne d'abord le tungstène de ses astéroïdes. Le dragon donne l'œuf du Dragonblood en UHV, puis le Chaos Guardian ouvre les Chaotic Cores.",
+  "noeuds": {
+   "en": {
+    "t": "End",
+    "s": "HV-EV",
+    "g": "entree"
+   },
+   "tu": {
+    "t": "Tungstate",
+    "s": "astéroïdes",
+    "g": "sortie"
+   },
+   "dr": {
+    "t": "Dragon"
+   },
+   "ch": {
+    "t": "Chaos Guardian",
+    "s": "UEV"
+   },
+   "db": {
+    "t": "Dragonblood",
+    "s": "UHV",
+    "g": "sortie"
+   },
+   "cc": {
+    "t": "Chaotic Core",
+    "s": "casings UIV",
+    "g": "sortie"
+   }
+  },
+  "liens": [
+   [
+    "en",
+    "tu"
+   ],
+   [
+    "en",
+    "dr"
+   ],
+   [
+    "en",
+    "ch"
+   ],
+   [
+    "dr",
+    "db"
+   ],
+   [
+    "ch",
+    "cc"
+   ]
+  ]
+ },
+ "flux-twilight": {
+  "titre": "L'ordre de la Twilight Forest",
+  "alt": "Naga, Lich, Minoshroom, Hydra, puis un trophée sur le piédestal. Viennent ensuite les Knight Phantoms, l'Ur-Ghast, l'Alpha Yeti, la Snow Queen et les Troll Lairs.",
+  "noeuds": {
+   "na": {
+    "t": "Naga",
+    "s": "Naga Scale",
+    "g": "entree"
+   },
+   "th": {
+    "t": "Thaumcraft",
+    "s": "tu peux t'arrêter ici",
+    "g": "sortie"
+   },
+   "li": {
+    "t": "Lich",
+    "s": "100 points de vie"
+   },
+   "mi": {
+    "t": "Minoshroom",
+    "s": "120 points de vie"
+   },
+   "hy": {
+    "t": "Hydra",
+    "s": "360 points de vie"
+   },
+   "pe": {
+    "t": "Trophy Pedestal",
+    "s": "pose un trophée",
+    "g": "verrou"
+   },
+   "kn": {
+    "t": "Knight Phantoms",
+    "s": "35 points de vie chacun"
+   },
+   "ur": {
+    "t": "Ur-Ghast",
+    "s": "250 points de vie"
+   },
+   "ye": {
+    "t": "Alpha Yeti",
+    "s": "200 points de vie"
+   },
+   "sn": {
+    "t": "Snow Queen",
+    "s": "200 points de vie"
+   },
+   "tr": {
+    "t": "Troll Lairs",
+    "s": "Lamp of Cinders",
+    "g": "sortie"
+   }
+  },
+  "liens": [
+   [
+    "na",
+    "th"
+   ],
+   [
+    "na",
+    "li"
+   ],
+   [
+    "li",
+    "mi"
+   ],
+   [
+    "mi",
+    "hy"
+   ],
+   [
+    "hy",
+    "pe"
+   ],
+   [
+    "pe",
+    "kn"
+   ],
+   [
+    "kn",
+    "ur"
+   ],
+   [
+    "ur",
+    "ye"
+   ],
+   [
+    "ye",
+    "sn"
+   ],
+   [
+    "sn",
+    "tr"
+   ]
+  ]
+ },
+ "flux-chaos": {
+  "titre": "Du Chaos Guardian à l'UIV",
+  "alt": "Le Chaos Guardian libère le Chaos Crystal, qui donne 5 Chaos Shards. Avec des casings de tier 4, ils deviennent des Chaotic Cores, puis des casings de tier 5.",
+  "noeuds": {
+   "gu": {
+    "t": "Chaos Guardian",
+    "s": "2 000 points de vie",
+    "g": "entree"
+   },
+   "cr": {
+    "t": "Chaos Crystal",
+    "s": "vortex quand il casse"
+   },
+   "sh": {
+    "t": "Chaos Shard",
+    "s": "5 par cristal",
+    "g": "produit"
+   },
+   "t4": {
+    "t": "DE Fusion Crafter",
+    "s": "casings de tier 4, UEV",
+    "g": "verrou"
+   },
+   "co": {
+    "t": "Chaotic Core",
+    "s": "2 gros fragments",
+    "g": "produit"
+   },
+   "t5": {
+    "t": "Casing de tier 5",
+    "s": "4 cores, UIV",
+    "g": "sortie"
+   },
+   "ex": {
+    "t": "Exo-Foundry",
+    "s": "châssis de tier 3",
+    "g": "sortie"
+   }
+  },
+  "liens": [
+   [
+    "gu",
+    "cr"
+   ],
+   [
+    "cr",
+    "sh"
+   ],
+   [
+    "sh",
+    "co"
+   ],
+   [
+    "t4",
+    "co"
+   ],
+   [
+    "co",
+    "t5"
+   ],
+   [
+    "co",
+    "ex"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "flux-bm-tiers": {
+  "titre": "Les verrous de Blood Magic",
+  "alt": "Witchery et Botania ouvrent l'autel et l'orbe 1. Les tiers 3 à 5 suivent le titane, le Tungstensteel puis le Rhodium-Plated Palladium. Le tier 5 ouvre le portail des démons, dont les shards servent au DE Fusion Crafter et au tier 6.",
+  "noeuds": {
+   "w": {
+    "t": "Attuned Stone",
+    "s": "Witchery",
+    "g": "entree"
+   },
+   "b": {
+    "t": "Mana Diamond",
+    "s": "Botania",
+    "g": "entree"
+   },
+   "t1": {
+    "t": "Autel tier 1",
+    "s": "orbe 1, en MV"
+   },
+   "t2": {
+    "t": "Autel tier 2",
+    "s": "8 runes"
+   },
+   "t3": {
+    "t": "Autel tier 3",
+    "s": "28 runes, en EV"
+   },
+   "t4": {
+    "t": "Autel tier 4",
+    "s": "56 runes, en IV"
+   },
+   "t5": {
+    "t": "Autel tier 5",
+    "s": "108 runes, en LuV"
+   },
+   "ti": {
+    "t": "Titanium",
+    "g": "verrou"
+   },
+   "tu": {
+    "t": "Tungstensteel",
+    "g": "verrou"
+   },
+   "rp": {
+    "t": "Rhodium-Plated Palladium",
+    "g": "verrou"
+   },
+   "cv": {
+    "t": "Convocation of the Damned",
+    "s": "15 000 000 LP"
+   },
+   "sh": {
+    "t": "Life et Soul Shard",
+    "g": "produit"
+   },
+   "df": {
+    "t": "DE Fusion Crafter",
+    "s": "UEV",
+    "g": "sortie"
+   },
+   "t6": {
+    "t": "Autel tier 6",
+    "s": "facultatif",
+    "g": "sortie"
+   }
+  },
+  "liens": [
+   [
+    "w",
+    "t1"
+   ],
+   [
+    "b",
+    "t1"
+   ],
+   [
+    "t1",
+    "t2"
+   ],
+   [
+    "t2",
+    "t3"
+   ],
+   [
+    "ti",
+    "t3",
+    "orbe 3"
+   ],
+   [
+    "t3",
+    "t4"
+   ],
+   [
+    "tu",
+    "t4",
+    "orbe 4"
+   ],
+   [
+    "t4",
+    "t5"
+   ],
+   [
+    "rp",
+    "t5",
+    "orbe 5"
+   ],
+   [
+    "t5",
+    "cv"
+   ],
+   [
+    "cv",
+    "sh"
+   ],
+   [
+    "sh",
+    "df"
+   ],
+   [
+    "sh",
+    "t6"
+   ]
+  ]
+ },
+ "flux-bm-sang": {
+  "titre": "La boucle du sang automatique",
+  "alt": "Le réseau paie 200 LP au rituel. L'Extreme Entity Crusher en mode rituel verse 2 500 LP dans l'autel, qui fabrique les slates et recharge le réseau par l'orbe.",
+  "noeuds": {
+   "eu": {
+    "t": "Énergie",
+    "s": "EU divisés par 4",
+    "g": "entree"
+   },
+   "res": {
+    "t": "Réseau de l'orbe",
+    "s": "200 LP toutes les 25 ticks",
+    "g": "entree"
+   },
+   "rit": {
+    "t": "Well of Suffering"
+   },
+   "eec": {
+    "t": "Extreme Entity Crusher",
+    "s": "mode rituel"
+   },
+   "au": {
+    "t": "Blood Altar",
+    "s": "+2 500 LP toutes les 25 ticks",
+    "g": "produit"
+   },
+   "or": {
+    "t": "Orbe dans l'autel"
+   },
+   "sl": {
+    "t": "Slates et runes",
+    "g": "sortie"
+   }
+  },
+  "liens": [
+   [
+    "res",
+    "rit"
+   ],
+   [
+    "eu",
+    "eec"
+   ],
+   [
+    "rit",
+    "eec"
+   ],
+   [
+    "eec",
+    "au"
+   ],
+   [
+    "au",
+    "sl"
+   ],
+   [
+    "au",
+    "or"
+   ],
+   [
+    "or",
+    "res",
+    "recharge",
+    "retour"
+   ]
+  ]
+ }
+}

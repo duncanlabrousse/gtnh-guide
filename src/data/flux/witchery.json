@@ -1,0 +1,181 @@
+{
+ "flux-nether-star": {
+  "titre": "La boucle des Nether Stars",
+  "alt": "Une Nether Star et un Mana Diamond donnent les premiers Null Catalysts. Ils se doublent au Mixer avec un peu de poussière d'étoile, puis deviennent des Nether Stars avec du Salis Mundus.",
+  "noeuds": {
+   "s1": {
+    "t": "Première Nether Star",
+    "s": "et 1 Mana Diamond",
+    "g": "entree"
+   },
+   "mx": {
+    "t": "Mixer LV",
+    "s": "9 deviennent 18"
+   },
+   "mc": {
+    "t": "Magma Cream",
+    "s": "et Blaze Powder, 9 + 9",
+    "g": "entree"
+   },
+   "nc": {
+    "t": "Null Catalyst",
+    "s": "9 gardés, 9 utilisés",
+    "g": "produit"
+   },
+   "sm": {
+    "t": "Salis Mundus",
+    "s": "16 par étoile",
+    "g": "entree"
+   },
+   "as": {
+    "t": "Assembler HV",
+    "s": "45 s par étoile"
+   },
+   "ns": {
+    "t": "Nether Star",
+    "s": "9 par tour, 8 nettes",
+    "g": "sortie"
+   },
+   "ma": {
+    "t": "Macerator",
+    "s": "1 étoile en poussière"
+   }
+  },
+  "liens": [
+   [
+    "s1",
+    "mx"
+   ],
+   [
+    "mc",
+    "mx"
+   ],
+   [
+    "mx",
+    "nc"
+   ],
+   [
+    "nc",
+    "mx",
+    "9 en réserve",
+    "retour"
+   ],
+   [
+    "nc",
+    "as"
+   ],
+   [
+    "sm",
+    "as"
+   ],
+   [
+    "as",
+    "ns"
+   ],
+   [
+    "ns",
+    "ma",
+    "1 étoile"
+   ],
+   [
+    "ma",
+    "mx",
+    "poussière",
+    "retour"
+   ]
+  ]
+ },
+ "flux-attuned-stone": {
+  "titre": "Des graines à l'Attuned Stone",
+  "alt": "Les pousses de chêne cuites et la Mandrake donnent le Mutandis. Le Mutandis donne le Rowan, dont la pousse cuite donne le Whiff of Magic de l'Attuned Stone.",
+  "noeuds": {
+   "ch": {
+    "t": "Pousse de chêne",
+    "g": "entree"
+   },
+   "gr": {
+    "t": "Graines Witchery",
+    "g": "entree"
+   },
+   "o1": {
+    "t": "Witches Oven",
+    "s": "avec Clay Jars"
+   },
+   "ap": {
+    "t": "Anointing Paste",
+    "s": "Mixer MV"
+   },
+   "ex": {
+    "t": "Exhale of the Horned One",
+    "g": "produit"
+   },
+   "ca": {
+    "t": "Witches' Cauldron",
+    "s": "+ Mandrake Root, œuf"
+   },
+   "mu": {
+    "t": "Mutandis",
+    "g": "produit"
+   },
+   "ro": {
+    "t": "Pousse de Rowan",
+    "s": "cuite au four"
+   },
+   "wh": {
+    "t": "Whiff of Magic",
+    "g": "produit"
+   },
+   "md": {
+    "t": "Mana Diamond",
+    "s": "et seau de lave",
+    "g": "entree"
+   },
+   "at": {
+    "t": "Attuned Stone",
+    "g": "sortie"
+   }
+  },
+  "liens": [
+   [
+    "ch",
+    "o1"
+   ],
+   [
+    "gr",
+    "ap"
+   ],
+   [
+    "o1",
+    "ex"
+   ],
+   [
+    "ap",
+    "ca"
+   ],
+   [
+    "ex",
+    "ca"
+   ],
+   [
+    "ca",
+    "mu"
+   ],
+   [
+    "mu",
+    "ro"
+   ],
+   [
+    "ro",
+    "wh"
+   ],
+   [
+    "wh",
+    "at"
+   ],
+   [
+    "md",
+    "at"
+   ]
+  ]
+ }
+}

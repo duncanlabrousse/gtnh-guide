@@ -1,0 +1,604 @@
+{
+  "C15800": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(NHItemList.TwilightCrystal.get()).duration(30 * SECONDS).eut(TierEU.RECIPE_LV / 2)",
+    "fait": "Twilight Crystal : moitié d’une recette LV, 30 s",
+    "ligne": 930
+  },
+  "C15801": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.LV, 4L))",
+    "fait": "Twilight Crystal : 4 circuits LV",
+    "ligne": 929
+  },
+  "C15802": {
+    "depot": "pack",
+    "fichier": "config/TwilightForest.cfg",
+    "extrait": "S:PortalCreationItem=dreamcraft:TwilightCrystal",
+    "fait": "Portail : s’ouvre au Twilight Crystal",
+    "ligne": 52
+  },
+  "C15803": {
+    "depot": "pack",
+    "fichier": "config/TwilightForest.cfg",
+    "extrait": "B:AllowPortalsInOtherDimensions=false",
+    "fait": "Portail : seulement depuis l’Overworld",
+    "ligne": 40
+  },
+  "C15804": {
+    "depot": "pack",
+    "fichier": "config/TwilightForest.cfg",
+    "extrait": "B:DisableUncrafting=true",
+    "fait": "Uncrafting désactivé",
+    "ligne": 46
+  },
+  "C15805": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/TFFeature.java",
+    "extrait": ".setRequiredAchievement(TFAchievementPage.twilightKillNaga);",
+    "fait": "Lich Tower : après la Naga",
+    "ligne": 88
+  },
+  "C15806": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/TFFeature.java",
+    "extrait": ".setRequiredAchievement(TFAchievementPage.twilightKillLich);",
+    "fait": "Labyrinth : après le Lich",
+    "ligne": 98
+  },
+  "C15807": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/TFFeature.java",
+    "extrait": ".setRequiredAchievement(TFAchievementPage.twilightProgressLabyrinth)",
+    "fait": "Hydra Lair : après le Labyrinth",
+    "ligne": 96
+  },
+  "C15808": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/TFFeature.java",
+    "extrait": ".setRequiredAchievement(TFAchievementPage.twilightProgressTrophyPedestal)",
+    "fait": "Knight Stronghold : après le Trophy Pedestal",
+    "ligne": 102
+  },
+  "C15809": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/TFFeature.java",
+    "extrait": ".setRequiredAchievement(TFAchievementPage.twilightProgressKnights);",
+    "fait": "Dark Tower : après les Knight Phantoms",
+    "ligne": 100
+  },
+  "C15810": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/TFFeature.java",
+    "extrait": ".setRequiredAchievement(TFAchievementPage.twilightProgressUrghast);",
+    "fait": "Yeti Lairs : après l’Ur-Ghast",
+    "ligne": 105
+  },
+  "C15811": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/TFFeature.java",
+    "extrait": ".setRequiredAchievement(TFAchievementPage.twilightProgressYeti);",
+    "fait": "Ice Tower : après l’Alpha Yeti",
+    "ligne": 90
+  },
+  "C15812": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/TFFeature.java",
+    "extrait": ".setRequiredAchievement(TFAchievementPage.twilightProgressGlacier)",
+    "fait": "Troll Lairs : après la Snow Queen",
+    "ligne": 107
+  },
+  "C15813": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/entity/boss/EntityTFLich.java",
+    "extrait": "MAX_HEALTH = 100;",
+    "fait": "Lich : 100 points de vie",
+    "ligne": 67
+  },
+  "C15814": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/entity/boss/EntityTFMinoshroom.java",
+    "extrait": "setBaseValue(120.0D);",
+    "fait": "Minoshroom : 120 points de vie",
+    "ligne": 35
+  },
+  "C15815": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/entity/boss/EntityTFHydra.java",
+    "extrait": "MAX_HEALTH = 360;",
+    "fait": "Hydra : 360 points de vie",
+    "ligne": 47
+  },
+  "C15816": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/entity/boss/EntityTFKnightPhantom.java",
+    "extrait": "setBaseValue(35.0D);",
+    "fait": "Knight Phantom : 35 chacun points de vie",
+    "ligne": 95
+  },
+  "C15817": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/entity/boss/EntityTFUrGhast.java",
+    "extrait": "setBaseValue(250);",
+    "fait": "Ur-Ghast : 250 points de vie",
+    "ligne": 96
+  },
+  "C15818": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/entity/boss/EntityTFYetiAlpha.java",
+    "extrait": "setBaseValue(200.0D);",
+    "fait": "Alpha Yeti : 200 points de vie",
+    "ligne": 104
+  },
+  "C15819": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/entity/boss/EntityTFSnowQueen.java",
+    "extrait": "setBaseValue(200.0D);",
+    "fait": "Snow Queen : 200 points de vie",
+    "ligne": 109
+  },
+  "C15820": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTwilightForest.java",
+    "extrait": ".itemOutputs(getModItem(TwilightForest.ID, \"item.nagaScale\", 1, 0)).duration(30 * SECONDS)",
+    "fait": "Trophée de Naga et 2 Salis Mundus : 1 Naga Scale",
+    "ligne": 312
+  },
+  "C15821": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTwilightForest.java",
+    "extrait": "getModItem(TwilightForest.ID, \"item.trophy\", 0, 1))",
+    "fait": "Trophée de Naga : non consommé",
+    "ligne": 311
+  },
+  "C15822": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTwilightForest.java",
+    "extrait": ".eut(TierEU.RECIPE_MV / 2)",
+    "fait": "Naga Scale : moitié d’une recette MV",
+    "ligne": 313
+  },
+  "C15823": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTwilightForest.java",
+    "extrait": ".itemOutputs(getModItem(TwilightForest.ID, \"item.fieryBlood\", 1, 0)).duration(1 * MINUTES)",
+    "fait": "Trophée d’Hydra : Fiery Blood",
+    "ligne": 318
+  },
+  "C15824": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTwilightForest.java",
+    "extrait": ".eut(TierEU.RECIPE_EV / 2)",
+    "fait": "Fiery Blood : moitié d’une recette EV",
+    "ligne": 319
+  },
+  "C15825": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTwilightForest.java",
+    "extrait": ".itemOutputs(getModItem(TwilightForest.ID, \"item.fieryTears\", 1, 0))",
+    "fait": "Trophée d’Ur-Ghast : Fiery Tears",
+    "ligne": 324
+  },
+  "C15826": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTwilightForest.java",
+    "extrait": ".itemOutputs(getModItem(TwilightForest.ID, \"item.carminite\", 1, 0)).duration(1 * MINUTES + 15 * SECONDS)",
+    "fait": "Trophée d’Ur-Ghast : Carminite",
+    "ligne": 330
+  },
+  "C15827": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(NHItemList.LichBone.get()).duration(45 * SECONDS).eut(TierEU.RECIPE_HV / 2)",
+    "fait": "Trophée de Lich : Lich Bone",
+    "ligne": 497
+  },
+  "C15828": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(NHItemList.SnowQueenBlood.get()).duration(1 * MINUTES + 30 * SECONDS).eut(TierEU.RECIPE_IV)",
+    "fait": "Trophée de Snow Queen : Snow Queen Blood",
+    "ligne": 517
+  },
+  "C15829": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumcraft.java",
+    "extrait": "getModItem(TwilightForest.ID, \"item.nagaScale\", 1, 0),",
+    "fait": "Première baguette Thaumcraft : Naga Scale",
+    "ligne": 497
+  },
+  "C15830": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(NETHER)",
+    "fait": "Nether Quartz : Nether",
+    "ligne": 191
+  },
+  "C15831": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(NETHER)",
+    "fait": "Sulfur : Nether",
+    "ligne": 203
+  },
+  "C15832": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(NETHER, THE_END)",
+    "fait": "Tetrahedrite : Nether et End",
+    "ligne": 179
+  },
+  "C15833": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(NETHER, THE_END)",
+    "fait": "Beryllium : Nether et End",
+    "ligne": 482
+  },
+  "C15834": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(NETHER, THE_END, TWILIGHT_FOREST)",
+    "fait": "Molybdenum : Nether, End et Twilight Forest",
+    "ligne": 340
+  },
+  "C15835": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(THE_END, TWILIGHT_FOREST)",
+    "fait": "Nickel : End et Twilight Forest",
+    "ligne": 291
+  },
+  "C15836": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(TWILIGHT_FOREST)",
+    "fait": "Sapphire : Twilight Forest",
+    "ligne": 380
+  },
+  "C15837": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(TWILIGHT_FOREST)",
+    "fait": "Olivine : Twilight Forest",
+    "ligne": 431
+  },
+  "C15838": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "EndAsteroids,",
+    "fait": "Tungstate : astéroïdes de l’End",
+    "ligne": 355
+  },
+  "C15839": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(EndAsteroids, Asteroids, Maahes, MehenBelt)",
+    "fait": "Platinum : astéroïdes de l’End",
+    "ligne": 305
+  },
+  "C15840": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(NETHER)",
+    "fait": "Saltpeter et Electrotine : Nether",
+    "ligne": 699
+  },
+  "C15841": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(TWILIGHT_FOREST)",
+    "fait": "Shards Aqua et Ignis : Twilight Forest",
+    "ligne": 540
+  },
+  "C15842": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(NETHER)",
+    "fait": "Quartz : Nether",
+    "ligne": 406
+  },
+  "C15843": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "'G', OrePrefixes.gem.get(Materials.NetherStar), 'C',",
+    "fait": "Field Generator EV : 1 Nether Star",
+    "ligne": 393
+  },
+  "C15844": {
+    "depot": "hardcoreenderexpansion",
+    "fichier": "src/main/java/chylex/hee/entity/boss/EntityBossDragon.java",
+    "extrait": "250D + Math",
+    "fait": "Dragon : 250 points de vie de base",
+    "ligne": 158
+  },
+  "C15845": {
+    "depot": "hardcoreenderexpansion",
+    "fichier": "src/main/java/chylex/hee/entity/boss/EntityBossDragon.java",
+    "extrait": ".getDragonDeathAmount() * 15)",
+    "fait": "Dragon : 15 points de plus par mort, 90 au plus",
+    "ligne": 159
+  },
+  "C15846": {
+    "depot": "hardcoreenderexpansion",
+    "fichier": "src/main/java/chylex/hee/entity/boss/EntityBossDragon.java",
+    "extrait": "+ (ModCommonProxy.opMobs ? 80D : 0D));",
+    "fait": "Dragon : 80 points de plus en mode renforcé",
+    "ligne": 160
+  },
+  "C15847": {
+    "depot": "pack",
+    "fichier": "config/HardcoreEnderExpansion.cfg",
+    "extrait": "B:overpoweredMobs=true",
+    "fait": "Monstres renforcés dans l’End",
+    "ligne": 40
+  },
+  "C15848": {
+    "depot": "hardcoreenderexpansion",
+    "fichier": "src/main/java/chylex/hee/block/BlockDragonEggCustom.java",
+    "extrait": "&& player.getHeldItem().getItemUseAction() == EnumAction.block) {",
+    "fait": "Dragon Egg : accroupi, avec une épée en main",
+    "ligne": 84
+  },
+  "C15849": {
+    "depot": "pack",
+    "fichier": "config/HardcoreEnderExpansion.cfg",
+    "extrait": "B:enableTempleCaller=false",
+    "fait": "Temple Caller désactivé",
+    "ligne": 31
+  },
+  "C15850": {
+    "depot": "draconicevolution",
+    "fichier": "src/main/java/com/brandon3055/draconicevolution/common/handler/MinecraftForgeEventHandler.java",
+    "extrait": "new ItemStack(ModItems.dragonHeart));",
+    "fait": "Dragon : Dragon Heart",
+    "ligne": 150
+  },
+  "C15851": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": "getModItem(DraconicEvolution.ID, \"dragonHeart\", 0, 0))",
+    "fait": "Dragon Heart : non consommé pour refaire un Dragon Egg",
+    "ligne": 307
+  },
+  "C15852": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "Dragon Egg : recette EV",
+    "ligne": 310
+  },
+  "C15853": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".requiresCleanRoom().duration(60 * MINUTES)",
+    "fait": "Dragon Egg : Cleanroom et 60 minutes",
+    "ligne": 309
+  },
+  "C15854": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": "new ItemStack(Blocks.dragon_egg, 0),",
+    "fait": "Dragonblood : Dragon Egg non consommé",
+    "ligne": 278
+  },
+  "C15855": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UHV)",
+    "fait": "Dragonblood : recette UHV",
+    "ligne": 283
+  },
+  "C15856": {
+    "depot": "draconicevolution",
+    "fichier": "src/main/java/com/brandon3055/draconicevolution/common/entity/EntityChaosGuardian.java",
+    "extrait": "setBaseValue(2000);",
+    "fait": "Chaos Guardian : 2 000 points de vie",
+    "ligne": 117
+  },
+  "C15857": {
+    "depot": "pack",
+    "fichier": "config/DraconicEvolution.cfg",
+    "extrait": "I:\"Chaos Island Separation\"=10000",
+    "fait": "Îles du chaos : tous les 10 000 blocs",
+    "ligne": 38
+  },
+  "C15858": {
+    "depot": "draconicevolution",
+    "fichier": "src/main/java/com/brandon3055/draconicevolution/common/world/ChaosWorldGenHandler.java",
+    "extrait": "if (closestSpawn.x == 0 && closestSpawn.z == 0) return;",
+    "fait": "Aucune île du chaos en 0, 0",
+    "ligne": 39
+  },
+  "C15859": {
+    "depot": "draconicevolution",
+    "fichier": "src/main/java/com/brandon3055/draconicevolution/common/blocks/ChaosCrystal.java",
+    "extrait": "return 5;",
+    "fait": "Chaos Crystal : 5 Chaos Shards",
+    "ligne": 78
+  },
+  "C15860": {
+    "depot": "draconicevolution",
+    "fichier": "src/main/java/com/brandon3055/draconicevolution/common/tileentities/TileChaosShard.java",
+    "extrait": "EntityChaosVortex vortex = new EntityChaosVortex(worldObj);",
+    "fait": "Chaos Crystal cassé : vortex",
+    "ligne": 61
+  },
+  "C15861": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": "\"chaosFragment\", 2, 2),",
+    "fait": "Chaotic Core : 2 gros Chaos Fragments",
+    "ligne": 235
+  },
+  "C15862": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": ".metadata(DEFC_CASING_TIER, 4)",
+    "fait": "Chaotic Core : DE Fusion Crafter à casings de tier 4",
+    "ligne": 241
+  },
+  "C15863": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": "\"chaoticCore\", 4, 0))",
+    "fait": "Casing de tier 5 : 4 Chaotic Cores",
+    "ligne": 120
+  },
+  "C15864": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UIV)",
+    "fait": "Casing de tier 5 : recette UIV",
+    "ligne": 123
+  },
+  "C15865": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/DEFCRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UEV)",
+    "fait": "Casing de tier 4 : recette UEV",
+    "ligne": 113
+  },
+  "C15866": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BECRecipes.java",
+    "extrait": "IngredientFactory.getModItem(DraconicEvolution.ID, \"chaoticCore\", 2),",
+    "fait": "Exo-Foundry Chassis Tier 3 : 2 Chaotic Cores",
+    "ligne": 75
+  },
+  "C15867": {
+    "depot": "pack",
+    "fichier": "config/DraconicEvolution.cfg",
+    "extrait": "B:\"Can dragon break blocks\"=true",
+    "fait": "Le Chaos Guardian casse les blocs",
+    "ligne": 35
+  },
+  "C15868": {
+    "depot": "twilightforest",
+    "fichier": "src/main/java/twilightforest/TFAchievementPage.java",
+    "extrait": "TFItems.lampOfCinders,",
+    "fait": "Troll : Lamp of Cinders",
+    "ligne": 165
+  },
+  "Q15800": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/KillAlltheThings-AAAAAAAAAAAAAAAAAAAAJQ==/ABigUglySnake-AAAAAAAAAAAAAAAAAAADhg==.json",
+    "extrait": "Required for your first wand",
+    "fait": "Naga : nécessaire à la première baguette",
+    "ligne": 20
+  },
+  "Q15801": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/KillAlltheThings-AAAAAAAAAAAAAAAAAAAAJQ==/ABigUglySnake-AAAAAAAAAAAAAAAAAAADhg==.json",
+    "extrait": "try to drop and pickup everything",
+    "fait": "Succès manquant : reposer et reprendre le butin",
+    "ligne": 20
+  },
+  "Q15802": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/KillAlltheThings-AAAAAAAAAAAAAAAAAAAAJQ==/ABigUglySnake-AAAAAAAAAAAAAAAAAAADhg==.json",
+    "extrait": "Spawn Eggs from the Vending Machine",
+    "fait": "Œufs de boss dans la Vending Machine",
+    "ligne": 20
+  },
+  "Q15803": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/NoviceThaumaturg-AAAAAAAAAAAAAAAAAAAAFg==/SearchingforAnsw-AAAAAAAAAAAAAAAAAAAA4Q==.json",
+    "extrait": "place water in a 2x2 grid, with 12 flowers surrounding it",
+    "fait": "Portail : 4 blocs d’eau et 12 fleurs",
+    "ligne": 24
+  },
+  "Q15805": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/KillAlltheThings-AAAAAAAAAAAAAAAAAAAAJQ==/TimetoKillWither-AAAAAAAAAAAAAAAAAAACMw==.json",
+    "extrait": "placing 4 soul sand blocks in a T shape, with 3 wither skulls on top",
+    "fait": "Wither : 4 Soul Sands en T et 3 crânes",
+    "ligne": 20
+  },
+  "Q15806": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/KillAlltheThings-AAAAAAAAAAAAAAAAAAAAJQ==/TimetoKillWither-AAAAAAAAAAAAAAAAAAACMw==.json",
+    "extrait": "do so in your base",
+    "fait": "Wither : jamais dans la base",
+    "ligne": 20
+  },
+  "Q15804": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/KillAlltheThings-AAAAAAAAAAAAAAAAAAAAJQ==/TimetoKillWither-AAAAAAAAAAAAAAAAAAADlA==.json",
+    "extrait": "need a ton of nether stars",
+    "fait": "Wither : il faut beaucoup de Nether Stars",
+    "ligne": 24
+  },
+  "Q15807": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/WitherSkullsEasy-AAAAAAAAAAAAAAAAAAAHhw==.json",
+    "extrait": "produce fully formed wither skulls",
+    "fait": "Withereed : donne des crânes",
+    "ligne": 24
+  },
+  "Q15808": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/KillAlltheThings-AAAAAAAAAAAAAAAAAAAAJQ==/KillEnderDragon-AAAAAAAAAAAAAAAAAAABkA==.json",
+    "extrait": "Hold shift and whack it with a vanilla sword",
+    "fait": "Dragon Egg : accroupi avec une épée vanilla",
+    "ligne": 20
+  },
+  "Q15809": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HardcoreEnderExp-AAAAAAAAAAAAAAAAAAAAKw==/IsThistheEndNoit-AAAAAAAAAAAAAAAAAAAD2g==.json",
+    "extrait": "will guide you to the nearest stronghold",
+    "fait": "Ender Eyes : guident vers le stronghold",
+    "ligne": 24
+  },
+  "Q15810": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HardcoreEnderExp-AAAAAAAAAAAAAAAAAAAAKw==/WelcometotheEnd-AAAAAAAAAAAAAAAAAAAJLg==.json",
+    "extrait": "challenging, far more than usual",
+    "fait": "Dragon : combat plus dur que d’habitude",
+    "ligne": 20
+  },
+  "Q15811": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HardcoreEnderExp-AAAAAAAAAAAAAAAAAAAAKw==/WelcometotheEnd-AAAAAAAAAAAAAAAAAAAJLg==.json",
+    "extrait": "Any means of flight is also highly recommended",
+    "fait": "End : un moyen de voler est conseillé",
+    "ligne": 20
+  },
+  "Q15812": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HardcoreEnderExp-AAAAAAAAAAAAAAAAAAAAKw==/WelcometotheEnd-AAAAAAAAAAAAAAAAAAAJLg==.json",
+    "extrait": "End blobs out there for you to gather ore",
+    "fait": "End : îlots à minerai et à End Stone",
+    "ligne": 20
+  },
+  "Q15813": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HardcoreEnderExp-AAAAAAAAAAAAAAAAAAAAKw==/EnderTowers-AAAAAAAAAAAAAAAAAAAJLQ==.json",
+    "extrait": "bring strong protective armor",
+    "fait": "Ender Towers : armure solide",
+    "ligne": 20
+  },
+  "Q15814": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HardcoreEnderExp-AAAAAAAAAAAAAAAAAAAAKw==/HEEBiomeCompass-AAAAAAAAAAAAAAAAAAAJMw==.json",
+    "extrait": "points to the nearest Biome Islands",
+    "fait": "Biome Compass : montre les îles",
+    "ligne": 20
+  },
+  "Q15815": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HardcoreEnderExp-AAAAAAAAAAAAAAAAAAAAKw==/ScorchingPickaxe-AAAAAAAAAAAAAAAAAAAJQg==.json",
+    "extrait": "GT Ores are not affected",
+    "fait": "Scorching Pickaxe : sans effet sur les minerais GT",
+    "ligne": 20
+  },
+  "Q15816": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/BeholdTheNetheri-AlYEP7f4T-KHgH8vicSXdg==.json",
+    "extrait": "you will need to journey into the nether",
+    "fait": "LuV : la ligne Netherite passe par le Nether",
+    "ligne": 20
+  }
+}

@@ -1,0 +1,126 @@
+---
+title: Witchery
+description: Le Null Catalyst pour multiplier les Nether Stars, l'Attuned Stone pour Blood Magic, et ce que tu peux ignorer dans Witchery.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : un seul objet compte pour GregTech, le **Null Catalyst**. Il multiplie les Nether Stars.
+- **Verdict** : le Null Catalyst est très utile dès le HV. Le reste du mod est facultatif.
+- **Tier conseillé** : HV pour la boucle des Nether Stars, MV pour les premiers pas du mod.
+- **Prérequis** : une première Nether Star et un Mana Diamond de [Botania](/mods/botania/).
+- **À retenir** : la boucle ne demande ni four, ni chaudron, ni autel de Witchery. Tu peux donc en profiter sans jouer le mod.
+
+Le code de Witchery est fermé.<Ref id="C15627" /> Ce qui se passe dans ses propres machines vient donc ici des quêtes. Les recettes ajoutées par le pack viennent du code.
+
+## Multiplier les Nether Stars
+
+<Flux id="flux-nether-star" legende="La poussière d'une seule étoile double 9 catalyseurs. Chaque catalyseur devient une étoile." />
+
+La quête du NASA Workbench conseille elle-même cette boucle.<Ref id="Q15600" />
+
+### Le premier catalyseur
+
+Au Mixer LV : 6 Magma Creams, 1 Nether Star, 1 Flint et 1 Mana Diamond donnent 2 Null Catalysts.<Ref id="C15600 C15601 C15602" /> Mets un circuit programmé sur 3.
+
+### La boucle
+
+| Étape | Machine | Entrée | Sortie |
+| --- | --- | --- | --- |
+| 1. Doubler | Mixer LV, circuit 4<Ref id="C15605" /> | 9 Null Catalysts, 9 Magma Creams, 9 Blaze Powders,<Ref id="C15609" /> 1 Nether Star Dust<Ref id="C15603" /> | 18 Null Catalysts en 2 s<Ref id="C15604" /> |
+| 2. Transformer | Assembler HV<Ref id="C15608" /> | 1 Null Catalyst et 16 Salis Mundus<Ref id="C15606" /> | 1 Nether Star en 45 s<Ref id="C15607" /> |
+| 3. Reboucler | Macerator | 1 Nether Star | 1 Nether Star Dust, à vérifier dans NEI |
+
+*Calcul d'un tour : 18 − 9 = 9 catalyseurs gagnés, donc 9 étoiles. Une étoile part en poussière. Il en reste 8.* Le coût est de 144 Salis Mundus, 9 Magma Creams et 9 Blaze Powders. *Calcul : 9 × 16 = 144.*
+
+**Mise en route.** Avec 2 catalyseurs, tu n'as pas les 9 de la grande recette. L'établi fait la même chose à l'unité, avec une petite pile de poussière d'étoile.<Ref id="C15628" />
+
+1. Garde tes 2 premiers catalyseurs. N'en transforme aucun.
+2. Transforme une deuxième Nether Star en poussière, puis en 9 petites piles.
+3. Double à la main : 2, puis 4, puis 8, puis 9. *Calcul : 7 petites piles suffisent.*
+4. Passe ensuite au Mixer.
+
+Dans ton réseau AE2, fais un pattern pour chaque étape. Garde toujours au moins 9 catalyseurs avec un ME Level Maintainer. <Conseil />
+
+Le vrai coût devient le Salis Mundus. Sa production se prépare du côté de [Thaumcraft](/thaumcraft/automatiser/). Les étoiles servent au NASA Workbench et aux Field Generators : voir [Progression EV](/progression/ev/).
+
+## Ce que les autres mods lui demandent
+
+| Objet | Demandé par | Avis |
+| --- | --- | --- |
+| Null Catalyst | Nether Stars | **Fais-le maintenant** |
+| Attuned Stone | Blood Altar de [Blood Magic](/mods/blood-magic/)<Ref id="C15612" /> | Nécessaire si tu veux ce mod |
+| Infinity Egg | Dragonblood : 432 L par craft au lieu de 288, œuf non consommé<Ref id="C15618 C15619 C15617" /> | Bonus en UHV<Ref id="C15620" /> |
+| Pousses de Witchery | Acceptées par le Tree Growth Simulator<Ref id="C15621" /> | Confort |
+
+*Calcul : 432 ÷ 288 = 1,5 fois plus de Dragonblood.*
+
+## Premiers pas jusqu'à l'Attuned Stone
+
+<Flux id="flux-attuned-stone" legende="Le four donne les fumées, le chaudron donne le Mutandis, et le Mutandis donne la pousse de Rowan." />
+
+1. **Ramasse les graines** : passe une houe sur de l'herbe loin de l'eau.<Ref id="Q15601" /> Plante Mandrake, Belladonna, Snowbell et Water Artichoke.
+2. **Ouvre l'onglet Witchery** du Thaumonomicon. La suite du mod en dépend.<Ref id="Q15602" />
+3. **Fabrique le Witches Oven** à l'Arcane Workbench. Il demande une plaque de Thaumium.<Ref id="C15613" />
+4. **Fabrique des Clay Jars** à la Forming Press LV.<Ref id="C15615" /> Sans eux, le four ne donne aucune fumée.<Ref id="Q15603" />
+5. **Cuis des pousses de chêne** pour obtenir l'Exhale of the Horned One.<Ref id="Q15607" />
+6. **Fabrique l'Anointing Paste** au Mixer MV : les 4 graines et 1 000 L d'eau.<Ref id="C15614" /> Utilise-la sur un chaudron posé au sol.<Ref id="Q15609" />
+7. **Remplis le chaudron** avec 3 seaux d'eau<Ref id="Q15608" /> et allume un feu dessous, sur de la Netherrack.<Ref id="Q15610" />
+8. **Fais du Mutandis** : Mandrake Root, Exhale of the Horned One et un œuf.<Ref id="Q15611" />
+9. **Utilise-le sur des pousses** jusqu'à obtenir un Rowan. Cuis ces pousses : elles donnent le Whiff of Magic.<Ref id="Q15612" />
+10. **Assemble l'Attuned Stone** : Whiff of Magic,<Ref id="C15610" /> Mana Diamond<Ref id="C15611" /> et seau de lave. La recherche suit celle du four.<Ref id="C15616" />
+
+### Le four et l'autel
+
+<Schema id="wi-base" quantites={true} legende="À gauche, l'autel de 2 × 3 entouré de plantes. À droite, le four avec un Fume Funnel de chaque côté." />
+
+- **Four** : pose un Fume Funnel à gauche et un à droite.<Ref id="Q15604" /> Complet, il donne une fumée dans 90 % des cas.<Ref id="Q15605" />
+- **Autel** : 6 blocs en 2 × 3.<Ref id="Q15613" /> Une nappe rouge apparaît quand la forme est bonne. L'Attuned Stone n'en a pas besoin.
+- **Puissance** : elle dépend de la diversité des plantes autour.<Ref id="Q15614" /> La pierre et le sable ne comptent pas.<Ref id="Q15621" />
+- **Distillery** : place-la à moins de 14 blocs de l'autel.<Ref id="Q15616" />
+
+## Ce qui rend service en plus
+
+- **Changer de biome.** Le pack l'autorise.<Ref id="C15624" /> La voie simple passe par le chaudron, avec un autel à 5 450 de puissance.<Ref id="Q15617" /> Le rayon maximal est de 4 blocs.<Ref id="Q15618" /> C'est utile pour une ruche ou une fleur exigeante.
+- **Poppet de protection contre la mort.** C'est le premier conseillé par les quêtes.<Ref id="Q15620" />
+- **Wood Ash.** Toute pousse cuite dans un four en donne.<Ref id="C15623" />
+
+Tu peux ignorer les vampires, les loups-garous, les malédictions et le Spirit World : aucun chantier GregTech de cette page n'en dépend.
+
+<Recommande>
+
+- **Lance la boucle des Nether Stars** dès ta première étoile, avant de chasser d'autres Withers.
+- **Garde une réserve de 9 Null Catalysts** que ton réseau ne consomme jamais.
+- **Arrête-toi à l'Attuned Stone** si tu ne viens que pour Blood Magic.
+
+</Recommande>
+
+<AEviter>
+
+- **Transformer tous tes catalyseurs en étoiles.** Il faudrait repartir d'une étoile entière et d'un Mana Diamond.
+- **Installer une Poppet Shelf en dimension personnelle.** Le pack la limite aux dimensions vanilla et au Spirit World.<Ref id="C15622" /> Pose-la dans l'Overworld : elle garde son chunk chargé.<Ref id="C15625" />
+- **Suivre le wiki d'origine sans vérifier.** Les recettes du pack diffèrent, et le Silver Vat est désactivé.<Ref id="C15626" />
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Solution |
+| --- | --- | --- |
+| Le four cuit sans donner de fumée | Pas de Clay Jar | Remplis la case à droite du combustible<Ref id="Q15603" /> |
+| La viande ou le bois ne donnent rien | Panne connue de cette version | Cuis des pousses<Ref id="Q15606" /> |
+| La Mandrake crie et attaque | Récolte de jour | Récolte la nuit<Ref id="Q15619" /> |
+| La Distillery reste à l'arrêt | Autel trop loin ou vide | Rapproche-la, plante autour de l'autel |
+| Le Mixer refuse la duplication | Mauvais circuit | Circuit 4 pour doubler, 3 pour le premier craft |
+
+## Sources
+
+<Sources />

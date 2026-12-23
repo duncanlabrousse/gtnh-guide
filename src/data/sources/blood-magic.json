@@ -1,0 +1,765 @@
+{
+  "C15200": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 8, 29),",
+    "fait": "Contrôleur du Draconic Evolution Fusion Crafter : 8 Soul Shards",
+    "ligne": 965
+  },
+  "C15201": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "(int) TierEU.RECIPE_UEV);",
+    "fait": "Contrôleur du Draconic Evolution Fusion Crafter : recette UEV",
+    "ligne": 972
+  },
+  "C15236": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 8, 28),",
+    "fait": "Contrôleur du Draconic Evolution Fusion Crafter : 8 Life Shards",
+    "ligne": 966
+  },
+  "C15237": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/demonVillage/demonHoard/demon/EntityMinorDemonGrunt.java",
+    "extrait": "ItemStack drop = this.worldObj.rand.nextBoolean() ? lifeShardStack : soulShardStack;",
+    "fait": "Démon du portail : un Life Shard ou un Soul Shard",
+    "ligne": 103
+  },
+  "C15238": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/demonVillage/demonHoard/demon/EntityMinorDemonGrunt.java",
+    "extrait": "rand.nextFloat() < 0.6f ? 1 : 0;",
+    "fait": "Démon du portail : 60 % de chances par tirage, un tirage de plus par niveau de Looting",
+    "ligne": 100
+  },
+  "Q15219": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/BloodAltarTier6-AAAAAAAAAAAAAAAAAAADoQ==.json",
+    "extrait": "made out of demon soul shards",
+    "fait": "Tier 6 : les Crystal Clusters demandent des shards de démon",
+    "ligne": 28
+  },
+  "C15202": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGregtech.java",
+    "extrait": "getModItem(BloodArsenal.ID, \"blood_infused_diamond_bound\", 1, 0),",
+    "fait": "Chaos Locator : demande un diamant lié de Blood Arsenal",
+    "ligne": 1532
+  },
+  "C15203": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GlassTier.java",
+    "extrait": "addCustomGlass(BloodArsenal.ID, \"blood_stained_glass\", 0, 4, 5);",
+    "fait": "Blood Stained Glass : verre de tier 4 (EV)",
+    "ligne": 184
+  },
+  "C15204": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/FuelLoader.java",
+    "extrait": ".metadata(FUEL_VALUE, 8000)",
+    "fait": "Demonic Slate : 8 000 en combustible magique",
+    "ligne": 110
+  },
+  "C15205": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "getModItem(Witchery.ID, \"ingredient\", 1, 10),",
+    "fait": "Blood Altar : demande une Attuned Stone de Witchery",
+    "ligne": 460
+  },
+  "C15206": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "getModItem(Botania.ID, \"manaResource\", 1, 2),",
+    "fait": "Orbe faible : demande des Mana Diamonds de Botania",
+    "ligne": 1503
+  },
+  "C15207": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "getModItem(Botania.ID, \"enderDagger\", 1, 0),",
+    "fait": "Couteau de sacrifice : demande une dague de Botania",
+    "ligne": 613
+  },
+  "C15208": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": ".itemOutputs(NHItemList.ArcaneSlate.get(9))",
+    "fait": "Cutting Machine : 9 Arcane Slates par bloc",
+    "ligne": 400
+  },
+  "C15209": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "getFluidStack(\"lifeessence\", 1000)).duration(10 * SECONDS).eut(48)",
+    "fait": "Arcane Slates : 1 000 L de Life Essence, 48 EU/t, 10 s",
+    "ligne": 401
+  },
+  "C15210": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "getModItem(BloodMagic.ID, \"blankSlate\", 4, 0),",
+    "fait": "Blood Rune : 4 Blank Slates",
+    "ligne": 319
+  },
+  "C15211": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": ".eut(TierEU.RECIPE_MV / 2).addTo(assemblerRecipes);",
+    "fait": "Blood Rune : Assembler, moitié d’une recette MV",
+    "ligne": 323
+  },
+  "C15212": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "getFluidStack(\"wet.concrete\", 1152)",
+    "fait": "Blood Rune : 1 152 L de Wet Concrete, orbe non consommé",
+    "ligne": 322
+  },
+  "C15220": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "5000",
+    "fait": "Orbe faible : tier 1, 5 000 LP",
+    "ligne": 4194
+  },
+  "C15221": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "10000",
+    "fait": "Orbe d’apprenti : tier 2, 10 000 LP",
+    "ligne": 4202
+  },
+  "C15222": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "30000",
+    "fait": "Orbe de magicien : tier 3, 30 000 LP",
+    "ligne": 4210
+  },
+  "C15223": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "60000",
+    "fait": "Orbe de maître : tier 4, 60 000 LP",
+    "ligne": 4218
+  },
+  "C15224": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "120000",
+    "fait": "Orbe d’archimage : tier 5, 120 000 LP",
+    "ligne": 4226
+  },
+  "C15225": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "300000",
+    "fait": "Orbe transcendant : tier 6, 300 000 LP",
+    "ligne": 4234
+  },
+  "C15226": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "1000",
+    "fait": "Blank Slate : tier 1, 1 000 LP",
+    "ligne": 4242
+  },
+  "C15227": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "2500",
+    "fait": "Reinforced Slate : tier 2, 2 500 LP",
+    "ligne": 4250
+  },
+  "C15228": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "7500",
+    "fait": "Imbued Slate : tier 3, 7 500 LP",
+    "ligne": 4258
+  },
+  "C15229": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "20000",
+    "fait": "Demonic Slate : tier 4, 20 000 LP",
+    "ligne": 4266
+  },
+  "C15230": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "60000",
+    "fait": "Slate de tier 5 : 60 000 LP",
+    "ligne": 4274
+  },
+  "C15231": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "10000",
+    "fait": "Dagger of Sacrifice : tier 2, 10 000 LP",
+    "ligne": 4306
+  },
+  "C15240": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/ModItems.java",
+    "extrait": "new EnergyBattery(5000)",
+    "fait": "Orbe de tier 1 : 5000 LP",
+    "ligne": 264
+  },
+  "C15241": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/ModItems.java",
+    "extrait": "new ApprenticeBloodOrb(25000)",
+    "fait": "Orbe de tier 2 : 25000 LP",
+    "ligne": 265
+  },
+  "C15242": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/ModItems.java",
+    "extrait": "new MagicianBloodOrb(150000)",
+    "fait": "Orbe de tier 3 : 150000 LP",
+    "ligne": 266
+  },
+  "C15243": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/ModItems.java",
+    "extrait": "new MasterBloodOrb(1000000)",
+    "fait": "Orbe de tier 4 : 1000000 LP",
+    "ligne": 267
+  },
+  "C15244": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/ModItems.java",
+    "extrait": "new ArchmageBloodOrb(10000000)",
+    "fait": "Orbe de tier 5 : 10000000 LP",
+    "ligne": 268
+  },
+  "C15245": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/ModItems.java",
+    "extrait": "new TranscendentBloodOrb(30000000)",
+    "fait": "Orbe de tier 6 : 30000000 LP",
+    "ligne": 269
+  },
+  "C15250": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/bloodAltarUpgrade/UpgradedAltars.java",
+    "extrait": "secondTierAltar.add(new AltarComponent(-1, -1, -1, AlchemicalWizardry.secondTierRunes, true, false));",
+    "fait": "Tier 2 : anneau de 8 runes un bloc sous l’autel ; coins sans amélioration",
+    "ligne": 125
+  },
+  "C15251": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/bloodAltarUpgrade/UpgradedAltars.java",
+    "extrait": "thirdTierAltar.add(new AltarComponent(-3, -1, -3, AlchemicalWizardry.thirdTierPillars, false, false));",
+    "fait": "Tier 3 : pilier à 3 blocs du centre, de -1 à 0",
+    "ligne": 142
+  },
+  "C15252": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/bloodAltarUpgrade/UpgradedAltars.java",
+    "extrait": "thirdTierAltar.add(new AltarComponent(-3, 1, -3, AlchemicalWizardry.thirdTierCaps, false, false));",
+    "fait": "Tier 3 : chapeau du pilier à la hauteur +1",
+    "ligne": 150
+  },
+  "C15253": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/bloodAltarUpgrade/UpgradedAltars.java",
+    "extrait": "thirdTierAltar.add(new AltarComponent(3, -2, i, AlchemicalWizardry.thirdTierRunes, true, true));",
+    "fait": "Tier 3 : côtés de runes",
+    "ligne": 156
+  },
+  "C15254": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/bloodAltarUpgrade/UpgradedAltars.java",
+    "extrait": "fourthTierAltar.add(new AltarComponent(5, -3, i, AlchemicalWizardry.fourthTierRunes, true, true));",
+    "fait": "Tier 4 : côtés de runes",
+    "ligne": 165
+  },
+  "C15255": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/bloodAltarUpgrade/UpgradedAltars.java",
+    "extrait": "fifthTierAltar.add(new AltarComponent(8, -4, i, AlchemicalWizardry.fifthTierRunes, true, true));",
+    "fait": "Tier 5 : côtés de runes",
+    "ligne": 187
+  },
+  "C15256": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/bloodAltarUpgrade/UpgradedAltars.java",
+    "extrait": "sixthTierAltar.add(new AltarComponent(11, -5, i, AlchemicalWizardry.sixthTierRunes, true, true));",
+    "fait": "Tier 6 : côtés de runes",
+    "ligne": 205
+  },
+  "C15257": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "dreamcraft:BloodyThaumium:0",
+    "fait": "Piliers du tier 3",
+    "ligne": 61
+  },
+  "C15258": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "AWWayofTime:largeBloodStoneBrick",
+    "fait": "Chapeaux du tier 4 : Large Bloodstone Brick",
+    "ligne": 40
+  },
+  "C15259": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "dreamcraft:BloodyVoid:0",
+    "fait": "Piliers du tier 4",
+    "ligne": 43
+  },
+  "C15260": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "dreamcraft:BloodyIchorium:0",
+    "fait": "Piliers du tier 6",
+    "ligne": 49
+  },
+  "C15261": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "AWWayofTime:blockCrystal",
+    "fait": "Chapeaux du tier 6",
+    "ligne": 46
+  },
+  "C15262": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "minecraft:glowstone",
+    "fait": "Chapeaux du tier 3 : Glowstone ou équivalent",
+    "ligne": 52
+  },
+  "C15265": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "I:\"LP per self-sacrifice\"=125",
+    "fait": "Couteau : 125 LP par usage",
+    "ligne": 489
+  },
+  "C15266": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "I:\"LP per sacrifice\"=600",
+    "fait": "Dagger of Sacrifice : 600 LP par monstre",
+    "ligne": 487
+  },
+  "C15268": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "I:\"LP per sacrifice with Well of Suffering ritual\"=25",
+    "fait": "Well of Suffering : 25 LP par monstre",
+    "ligne": 488
+  },
+  "C15267": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "50000",
+    "fait": "Well of Suffering : 50 000 LP à l’activation",
+    "ligne": 308
+  },
+  "C15269": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/rituals/RitualEffectWellOfSuffering.java",
+    "extrait": "public static final int timeDelay = 25;",
+    "fait": "Well of Suffering : un passage tous les 25 ticks",
+    "ligne": 22
+  },
+  "C15271": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/rituals/RitualEffectWellOfSuffering.java",
+    "extrait": "int d0 = 10;",
+    "fait": "Well of Suffering : monstres jusqu’à 10 blocs",
+    "ligne": 60
+  },
+  "C15276": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/rituals/RitualEffectWellOfSuffering.java",
+    "extrait": "wellOfSufferingRitual.add(new RitualComponent(-3, -1, -3, RitualComponent.DUSK));",
+    "fait": "Well of Suffering : pierres Dusk",
+    "ligne": 120
+  },
+  "C15270": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/tileEntity/TEAltar.java",
+    "extrait": "this.consumptionMultiplier = (float) (0.25 * upgrades.getSpeedUpgrades());",
+    "fait": "Speed Rune : +25 % par rune",
+    "ligne": 802
+  },
+  "C15272": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/tileEntity/TEAltar.java",
+    "extrait": "this.sacrificeEfficiencyMultiplier = (float) (0.12 * upgrades.getSacrificeUpgrades());",
+    "fait": "Rune of Sacrifice : +12 % par rune",
+    "ligne": 804
+  },
+  "C15273": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/tileEntity/TEAltar.java",
+    "extrait": "Math.pow(1.14, upgrades.getBetterCapacitiveUpgrades())",
+    "fait": "Superior Capacity : × 1,14 par rune",
+    "ligne": 806
+  },
+  "C15274": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/tileEntity/TEAltar.java",
+    "extrait": "+ 0.35 * upgrades.getAltarCapacitiveUpgrades()));",
+    "fait": "Capacity : +35 % de la base par rune",
+    "ligne": 807
+  },
+  "C15275": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/tileEntity/TEAltar.java",
+    "extrait": "(Math.pow(1.5, upgrades.getDisplacementUpgrades()));",
+    "fait": "Displacement : × 1,5 par rune",
+    "ligne": 808
+  },
+  "C15280": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "100 * RitualEffectWellOfSuffering.amount",
+    "fait": "EEC en mode rituel : 100 fois le gain d’un monstre",
+    "ligne": 565
+  },
+  "C15281": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "public static final long RITUAL_EU_DIVISOR = 4L;",
+    "fait": "EEC en mode rituel : EU divisés par 4",
+    "ligne": 155
+  },
+  "C15283": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "SoulNetworkHandler.syphonFromNetwork(owner, effect.getCostPerRefresh() * 100);",
+    "fait": "EEC en mode rituel : paie 100 fois le coût",
+    "ligne": 578
+  },
+  "C15284": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/loaders/RecipeLoader.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.EV), 'H', gregtech.api.enums.ItemList.Hull_EV, 'V',",
+    "fait": "Extreme Entity Crusher : Hull EV et circuits EV",
+    "ligne": 163
+  },
+  "C15285": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "2",
+    "fait": "Well of Suffering : 2 LP par monstre et par passage",
+    "ligne": 309
+  },
+  "C15290": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "1000",
+    "fait": "Green Grove : 1 000 LP à l’activation",
+    "ligne": 263
+  },
+  "C15291": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "5000",
+    "fait": "Magnetism : 5 000 LP à l’activation",
+    "ligne": 231
+  },
+  "C15292": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "20000",
+    "fait": "Harvest Moon : 20 000 LP à l’activation",
+    "ligne": 207
+  },
+  "C15293": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "100000",
+    "fait": "Falling Tower : 100 000 LP à l’activation",
+    "ligne": 199
+  },
+  "C15294": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "15000000",
+    "fait": "Convocation : 15 000 000 LP à l’activation",
+    "ligne": 169
+  },
+  "C15295": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "B:\"Rhythm of the Beating Anvil\"=true",
+    "fait": "Rhythm of the Beating Anvil : sur la liste noire",
+    "ligne": 384
+  },
+  "C15296": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "B:doMeteorsDestroyBlocks=false",
+    "fait": "Les météores ne détruisent pas les blocs",
+    "ligne": 329
+  },
+  "C15297": {
+    "depot": "pack",
+    "fichier": "config/AWWayofTime.cfg",
+    "extrait": "0",
+    "fait": "Portail démoniaque interdit dans la dimension 0",
+    "ligne": 90
+  },
+  "C15300": {
+    "depot": "pack",
+    "fichier": "config/BloodMagic/meteors/LegacyVariousOreBunch.json",
+    "extrait": "\"cost\": 750000,",
+    "fait": "Météore à la Nether Star : 750 000 LP",
+    "ligne": 13
+  },
+  "C15301": {
+    "depot": "pack",
+    "fichier": "config/BloodMagic/meteors/LegacyVariousOreBunch.json",
+    "extrait": "\"focusItem\": \"minecraft:nether_star\"",
+    "fait": "Catalyseur : Nether Star",
+    "ligne": 14
+  },
+  "C15302": {
+    "depot": "pack",
+    "fichier": "config/BloodMagic/meteors/LegacyVariousOreBunch.json",
+    "extrait": "\"OREDICT:oreBlackgraniteTungstate:100\",",
+    "fait": "Ce météore contient du Tungstate",
+    "ligne": 4
+  },
+  "C15303": {
+    "depot": "pack",
+    "fichier": "config/BloodMagic/meteors/PureMoonOreMeteor.json",
+    "extrait": "\"cost\": 2000000,",
+    "fait": "Météore à l’Emitter HV : 2 000 000 LP",
+    "ligne": 15
+  },
+  "C15304": {
+    "depot": "pack",
+    "fichier": "config/BloodMagic/meteors/PureMoonOreMeteor.json",
+    "extrait": "\"OREDICT:oreMarbleMonazite:75\",",
+    "fait": "Ce météore contient de la Monazite",
+    "ligne": 11
+  },
+  "C15305": {
+    "depot": "pack",
+    "fichier": "config/BloodMagic/meteors/SpaceyOres.json",
+    "extrait": "\"cost\": 1500000,",
+    "fait": "Météore au Field Generator IV : 1 500 000 LP",
+    "ligne": 18
+  },
+  "C15306": {
+    "depot": "pack",
+    "fichier": "config/BloodMagic/meteors/SpaceyOres.json",
+    "extrait": "\"OREDICT:oreBlackgraniteNaquadah:100\",",
+    "fait": "Ce météore contient du Naquadah",
+    "ligne": 3
+  },
+  "C15307": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/IDMetaItem01.java",
+    "extrait": "Field_Generator_IV(674)",
+    "fait": "Field Generator IV : identifiant 674",
+    "ligne": 368
+  },
+  "C15308": {
+    "depot": "pack",
+    "fichier": "config/BloodMagic/meteors/SpaceyOres.json",
+    "extrait": "\"focusItem\": \"gregtech:gt.metaitem.01:32674\",",
+    "fait": "Catalyseur : objet 32674",
+    "ligne": 19
+  },
+  "C15309": {
+    "depot": "pack",
+    "fichier": "config/BloodMagic/meteors/PureMoonOreMeteor.json",
+    "extrait": "\"focusItem\": \"gregtech:gt.metaitem.01:32682\"",
+    "fait": "Catalyseur : objet 32682",
+    "ligne": 16
+  },
+  "C15310": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/IDMetaItem01.java",
+    "extrait": "Emitter_HV(682)",
+    "fait": "Emitter HV : identifiant 682",
+    "ligne": 376
+  },
+  "Q15200": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAoQ==.json",
+    "extrait": "has a 10,000L blood tank, plus a 1,000L I/O buffer",
+    "fait": "Autel : cuve de 10 000 L et tampon de 1 000 L",
+    "ligne": 32
+  },
+  "Q15202": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/BloodAltarTier5-AAAAAAAAAAAAAAAAAAADoA==.json",
+    "extrait": "most of the way through adept thaumaturgy",
+    "fait": "Tier 5 : les beacons viennent de Thaumcraft",
+    "ligne": 20
+  },
+  "Q15203": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/PortableBattery-AAAAAAAAAAAAAAAAAAAApA==.json",
+    "extrait": "The highest tier orb you have bound",
+    "fait": "L’orbe le plus haut fixe la limite du réseau",
+    "ligne": 24
+  },
+  "Q15205": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/RunesTier2-AAAAAAAAAAAAAAAAAAABzw==.json",
+    "extrait": "makes it much more difficult to actually craft anything",
+    "fait": "La Speed Rune complique les crafts",
+    "ligne": 20
+  },
+  "Q15206": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/MicroRituals-AAAAAAAAAAAAAAAAAAAJmg==.json",
+    "extrait": "Use the Soul Compactor to reduce them to a single block!",
+    "fait": "Soul Compactor : rituel réduit à un bloc",
+    "ligne": 20
+  },
+  "Q15208": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/SummontheMeteor-s4B77B7FSamWlvHY8hfqqA==.json",
+    "extrait": "requires at least a singular block to see the sky",
+    "fait": "Météore : ciel dégagé au-dessus de la pierre maîtresse",
+    "ligne": 20
+  },
+  "Q15209": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/Convocationofthe-AAAAAAAAAAAAAAAAAAACyg==.json",
+    "extrait": "does not work well in the Personal Dimension",
+    "fait": "Convocation : à éviter en dimension personnelle",
+    "ligne": 24
+  },
+  "Q15210": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/DemonBloodShards-AAAAAAAAAAAAAAAAAAAJmA==.json",
+    "extrait": "always drop the shard",
+    "fait": "Demon Blood Shard : butin non garanti",
+    "ligne": 24
+  },
+  "Q15213": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/AdvancedRituals-AAAAAAAAAAAAAAAAAAACyA==.json",
+    "extrait": "More powerful rituals require dusk runes",
+    "fait": "Rituels avancés : pierres Dusk",
+    "ligne": 20
+  },
+  "Q15215": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/SeeAlltheThings-AAAAAAAAAAAAAAAAAAABmA==.json",
+    "extrait": "how much blood there is in your altar",
+    "fait": "Divination Sigil : lit l’autel et le réseau",
+    "ligne": 20
+  },
+  "Q15216": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/IncenseCrucible-1PpNSMRMR_-6fCQnguQX-A==.json",
+    "extrait": "allowing the player to completely sacrifice all of their hearts but one",
+    "fait": "Encens : sacrifie tous les cœurs sauf un",
+    "ligne": 24
+  },
+  "Q15217": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/Tier1Slates-AAAAAAAAAAAAAAAAAAABlw==.json",
+    "extrait": "pump the blood out, use buckets, or fill cells",
+    "fait": "Trois façons de sortir le sang",
+    "ligne": 20
+  },
+  "C15263": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/bloodAltarUpgrade/UpgradedAltars.java",
+    "extrait": "for (int i = -2; i <= 1; i++) {",
+    "fait": "Tier 4 : piliers de 4 blocs, de -2 à 1",
+    "ligne": 170
+  },
+  "C15264": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/bloodAltarUpgrade/UpgradedAltars.java",
+    "extrait": "for (int i = -4; i <= 2; i++) {",
+    "fait": "Tier 6 : piliers de 7 blocs, de -4 à 2",
+    "ligne": 194
+  },
+  "Q15201": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/Poke-AAAAAAAAAAAAAAAAAAAAsQ==.json",
+    "extrait": "You get 100LP in the altar for each use",
+    "fait": "Quête : 100 LP par usage du couteau",
+    "ligne": 20
+  },
+  "C15232": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBloodMagic.java",
+    "extrait": "10000",
+    "fait": "Craie Dusk : autel de tier 4, 10 000 LP",
+    "ligne": 4362
+  },
+  "C15233": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/java/WayofTime/alchemicalWizardry/common/tileEntity/TEAltar.java",
+    "extrait": "this.efficiencyMultiplier = (float) Math.pow(0.80, upgrades.getSpeedUpgrades());",
+    "fait": "Perte de progression quand le sang manque, modifiée par les Speed Runes",
+    "ligne": 803
+  },
+  "C15234": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/MTEExtremeEntityCrusher.java",
+    "extrait": "SoulNetworkHandler.causeNauseaToPlayer(owner);",
+    "fait": "Réseau insuffisant : nausée",
+    "ligne": 560
+  },
+  "C15235": {
+    "depot": "bloodmagic",
+    "fichier": "src/main/resources/assets/alchemicalwizardrybooks/lang/en_US.lang",
+    "extrait": "a way to speed up crops",
+    "fait": "Green Grove : accélère les cultures",
+    "ligne": 23
+  },
+  "Q15218": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/Convocationofthe-AAAAAAAAAAAAAAAAAAACyg==.json",
+    "extrait": "15M LP (Archmage Blood Orb and",
+    "fait": "Convocation : orbe 5 et au moins 13 Runes of the Orb",
+    "ligne": 24
+  },
+  "Q15220": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/PortableBattery-AAAAAAAAAAAAAAAAAAAApA==.json",
+    "extrait": "weakBloodOrb",
+    "fait": "Orbe 1 : quête du chapitre MV",
+    "ligne": 30
+  },
+  "Q15221": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/ApprenticeOrb-AAAAAAAAAAAAAAAAAAABpw==.json",
+    "extrait": "apprenticeBloodOrb",
+    "fait": "Orbe 2 : après l’inox",
+    "ligne": 30
+  },
+  "Q15222": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/MagicansOrb-AAAAAAAAAAAAAAAAAAABqA==.json",
+    "extrait": "magicianBloodOrb",
+    "fait": "Orbe 3 : après le titane",
+    "ligne": 30
+  },
+  "Q15223": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/MasterOrbGetting-AAAAAAAAAAAAAAAAAAACxA==.json",
+    "extrait": "masterBloodOrb",
+    "fait": "Orbe 4 : après le Tungstensteel",
+    "ligne": 30
+  },
+  "Q15224": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/ArchmageOrbLetTh-AAAAAAAAAAAAAAAAAAACww==.json",
+    "extrait": "archmageBloodOrb",
+    "fait": "Orbe 5 : après le Rhodium-Plated Palladium",
+    "ligne": 34
+  }
+}
