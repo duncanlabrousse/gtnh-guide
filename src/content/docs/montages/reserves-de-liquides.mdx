@@ -1,0 +1,229 @@
+---
+title: Réserves de liquides
+description: Monter le mur de tanks de la base en sous-réseau, le relier au réseau ME, et poser un tank tampon devant chaque machine gourmande.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : garder en un seul endroit les fluides que ta base consomme par millions de litres, et les rendre visibles dans le réseau ME.
+- **Tier conseillé** : EV. Le Super Tank IV est le tank de ce tier.<Ref id="C2105" />
+- **Prérequis** : un réseau ME avec contrôleur, et les pièces d'AE2FluidCraft. La théorie des fluides est dans [Fluides](/ae2/fluides/), celle des sous-réseaux dans [Sous-réseaux](/ae2/sous-reseaux/).
+- **À retenir** : un tank par fluide, verrouillé ; tous les tanks sur un sous-réseau ; un seul canal côté réseau principal.
+
+## Choisir son contenant
+
+### Super Tanks et Quantum Tanks
+
+La capacité double à chaque tier.<Ref id="Q2100" /> Les deux familles sont le même bloc dans le code : seuls le tier et le nom changent.<Ref id="C2106" />
+
+| Tank | Tier | Capacité | Sortie automatique, au plus |
+|---|---|---|---|
+| Super Tank I | LV | 4 000 000 L<Ref id="C2100" /> | 2 560 L/s |
+| Super Tank II | MV | 8 000 000 L | 10 240 L/s |
+| Super Tank III | HV | 16 000 000 L | 10 240 L/s |
+| Super Tank IV | EV | 32 000 000 L<Ref id="C2101" /> | 40 960 L/s<Ref id="C2108" /> |
+| Super Tank V | IV | 64 000 000 L<Ref id="C2102" /> | 40 960 L/s<Ref id="C2108" /> |
+| Quantum Tank I | tier 6 | 128 000 000 L<Ref id="C2103" /> | 163 840 L/s |
+| Quantum Tank II | tier 7 | 256 000 000 L | 163 840 L/s |
+| Quantum Tank III | tier 8 | 512 000 000 L | 655 360 L/s |
+| Quantum Tank IV | tier 9 | 1 024 000 000 L | 2 621 440 L/s |
+| Quantum Tank V | tier 10 | 2 147 483 640 L<Ref id="C2104" /> | 10 485 760 L/s |
+
+*Capacités sans renvoi : la même table du code, qui double à chaque ligne. Débits : calcul avec la formule du code.*<Ref id="C2107" /> Recettes : à vérifier dans NEI.
+
+Un tank a quatre réglages, tous dans son interface :
+
+| Réglage | Effet | Source |
+|---|---|---|
+| Lock Fluid Mode | Le tank se verrouille sur le premier fluide reçu et refuse les autres | <Ref id="C2117 C2114" /> |
+| Overflow Voiding Mode | Tank plein : le surplus est détruit | <Ref id="C2115" /> |
+| Void Full Mode | Tout ce qui entre est détruit | <Ref id="C2116" /> |
+| Fluid Auto-Output | Une fois par seconde, pousse le fluide dans le bloc placé devant la face avant | <Ref id="C2109 C2110" /> |
+
+La **face avant** porte le dessin d'un tuyau. Elle laisse sortir le fluide mais refuse qu'il entre, sauf si tu actives « Input Fluid from Output Side » (bouton, ou tournevis sur cette face).<Ref id="C2111 C2112" />
+
+Un tank garde son contenu quand tu le démontes à la clé. Accroupi, la clé le vide : attention.<Ref id="C2118 Q2103" />
+
+### Face aux cellules de fluides
+
+| | Tank + ME Fluid Storage Bus | ME Fluid Storage Cell |
+|---|---|---|
+| Capacité à EV | 32 000 000 L par Super Tank IV<Ref id="C2101" /> | La 16k égale un Super Tank IV, la 64k dépasse 128 000 000 L<Ref id="Q2101 Q2106" /> |
+| Fluides par contenant | 1 | 1 par cellule<Ref id="Q2102" /> |
+| Montée en tier | × 2<Ref id="Q2100" /> | × 4<Ref id="Q2100" /> |
+| Canaux | 1 par tank<Ref id="C2120 C27" /> | 1 par ME Drive, pour 10 cellules<Ref id="C28 Q12" /> |
+| Accès sans réseau | Oui : tuyau, sortie automatique, seau | Non |
+| Charge du serveur | D'après le wiki, plus lourde que les cellules<Ref id="W2100" /> | Le livre de quêtes juge les cellules très performantes<Ref id="Q11" /> |
+
+Le livre de quêtes juge les cellules moins chères et te laisse choisir.<Ref id="Q2100" />
+Mon découpage : le mur de tanks pour la douzaine de fluides consommés en masse et tirés par tuyau, des cellules pour tout le reste. <Conseil />
+
+### Les gros réservoirs multiblocs
+
+Deux existent en 2.9.3 :
+
+- **TFFT** : jusqu'à 25 fluides, chacun limité à un vingt-cinquième de la capacité totale.<Ref id="C2128 C2129" /> Un TFFT Storage Field Block de tier IV apporte 64 000 000 L et coûte 14 EU/t.<Ref id="C2127" /> Un ME Fluid Storage Bus sur le TFFT Multi I/O Hatch donne accès à tout.<Ref id="C2130 Q2104" /> D'après le wiki, il s'ouvre en HV mais revient cher : les cellules sont conseillées à sa place.<Ref id="W2101" />
+- **YOTTank** : un seul fluide, avec son propre hatch ME.<Ref id="Q2105" /> Tier et recette : à vérifier dans NEI.
+
+Aucun des deux n'est nécessaire en EV. <Conseil />
+
+## Ce qu'il te faut
+
+Pour le mur de 16 tanks du plan :
+
+| Bloc | Quantité | Rôle |
+|---|---|---|
+| Super Tank ou Quantum Tank | 16 | Un par fluide, ou plusieurs pour un fluide très consommé |
+| ME Fluid Storage Bus<Ref id="C2119" /> | 17 | 16 sur les tanks, 1 côté réseau principal |
+| ME Controller | 1 | Le sous-réseau dépasse 8 canaux<Ref id="C07" /> |
+| ME Dual Interface<Ref id="C2125" /> | 1 | La porte entre les deux réseaux |
+| ME Smart Cable, une couleur à part | 13 | Les deux lignes du sous-réseau |
+| Quartz Fiber | 1 | L'énergie du sous-réseau<Ref id="Q24" /> |
+
+Le ME Dual Interface dépend du processeur de fluides de rang 1.<Ref id="Q2107" /> Recettes : à vérifier dans NEI.
+
+## Plan d'ensemble
+
+<Schema id="mur-de-tanks" legende="Trois niveaux : tanks, câbles, tanks. Chaque case de câble vert porte deux bus, l'un vers le tank du dessous, l'autre vers celui du dessus. La pièce blanche est la Quartz Fiber." />
+
+Le câble pris en sandwich est l'astuce du plan : huit tanks pour quatre cases de câble, et les faces avant restent libres, tournées vers l'allée.
+
+## Montage pas à pas
+
+### Phase 1 : les tanks
+
+1. **Pose la rangée du bas** : quatre tanks, face avant vers l'allée. Recommence deux cases plus loin pour la seconde rangée.
+2. **Verrouille chaque tank avant de le remplir.** Active Lock Fluid Mode, puis verse un seau ou une cellule du bon fluide : le tank se verrouille dessus.<Ref id="C2117" />
+3. **Laisse la sortie automatique éteinte.** Sur le mur, c'est le réseau qui sert les fluides.
+4. **Étiquette.** Un panneau par tank, ou une couleur par famille de fluides. <Conseil />
+
+*Tu dois voir* : dans l'interface de chaque tank, la case « Locked Fluid » remplie avec le bon fluide.
+
+### Phase 2 : le sous-réseau
+
+5. **Tire une ligne de ME Smart Cable colorée au-dessus de chaque rangée**, une case de câble par tank.
+6. **Pose un ME Fluid Storage Bus vers le bas sur chaque case.** Le bus touche le dessus du tank : ce n'est pas la face avant, donc le fluide peut entrer.<Ref id="C2111" />
+7. **Pose le ME Controller** au bout de la première ligne. Ramène la seconde ligne sur une autre face : une ligne de câble normal ne porte que 8 canaux.<Ref id="C01" />
+8. **Alimente le sous-réseau** par une Quartz Fiber posée entre un de ses câbles et un câble du réseau principal. Elle passe l'énergie, pas les canaux.<Ref id="C48 Q24" />
+9. **Pose la rangée du haut**, puis un second bus vers le haut sur chaque case de câble.
+10. **Règle chaque bus** : mets son fluide dans le filtre. Le filtre a 18 cases, une seule suffit.<Ref id="C2123" />
+
+*Tu dois voir* : 8 canaux sur chaque ligne de Smart Cable, et aucun bus éteint.
+
+### Phase 3 : la porte vers le réseau principal
+
+11. **Colle le ME Dual Interface contre le contrôleur du sous-réseau.** Ne configure rien dedans.
+12. **Amène un câble du réseau principal** et pose un ME Fluid Storage Bus dessus, tourné vers le Dual Interface. Ce bus lit tous les fluides du sous-réseau.<Ref id="C2124" />
+13. **Donne-lui une priorité haute**, par exemple 100. Le réseau range d'abord dans le stockage le plus prioritaire : les fluides iront au mur avant d'aller dans tes cellules.<Ref id="C37" />
+
+*Tu dois voir* : dans un terminal du réseau principal, les fluides du mur apparaissent avec leur quantité. Verse un seau d'eau dans le réseau : c'est le tank d'eau qui monte. Si le terminal reste vide, vois [Fluides](/ae2/fluides/) pour l'affichage.
+
+Le mur ne coûte qu'**un canal** au réseau principal, contre 16 si tu branchais chaque tank en direct.
+
+## Réglages
+
+| Élément | Réglage | Valeur |
+|---|---|---|
+| Tank du mur | Lock Fluid Mode | Activé, toujours |
+| Tank du mur | Fluid Auto-Output | Éteint |
+| Tank du mur | Overflow Voiding Mode | Éteint, sauf sous-produit sans valeur |
+| Tank du mur | Void Full Mode | Jamais |
+| Bus sur un tank | Filtre | Le fluide du tank |
+| Bus sur un tank | Priorité | 0 partout ; plus haut sur le tank à remplir en premier |
+| Bus du réseau principal | Filtre | Vide |
+| Bus du réseau principal | Priorité | Au-dessus de tes cellules de fluides, par exemple 100 |
+| ME Dual Interface | Configuration | Vide |
+
+Les valeurs de priorité sont un choix, seule leur comparaison compte.<Ref id="C37" /> <Conseil />
+
+## Quel tank pour quel fluide
+
+Ces tailles sont des avis, à ajuster à ta consommation. <Conseil />
+
+| Fluide | Contenant conseillé | Remarque |
+|---|---|---|
+| Eau | Un tank du tier courant | Consommée partout : le premier tank à poser |
+| Oxygène, hydrogène | Un tank chacun | Ils sortent souvent ensemble, et l'un des deux déborde toujours |
+| Chlore | Un tank, sans vidage | Trop long à produire pour être détruit |
+| Produits pétroliers | Un tank verrouillé par produit gardé | Les produits de passage vont mieux en cellules |
+| Fluides rares ou en petite quantité | Cellules | Un tank de 32 000 000 L pour 10 000 L est un canal gâché |
+
+## Le tank tampon d'une machine gourmande
+
+Une machine qui boit beaucoup ne doit pas dépendre du débit d'un bus. Donne-lui un tank à elle. <Conseil />
+
+<Schema id="tank-tampon" legende="Le réseau remplit le tank, le tank nourrit la machine par sa face avant et un tuyau. Un seul canal." />
+
+1. **Pose un Super Tank à côté de la machine**, face avant tournée vers elle ou vers un Fluid Pipe.
+2. **Verrouille-le** sur le fluide voulu.
+3. **Active Fluid Auto-Output.** Un Super Tank I pousse déjà 2 560 L par seconde.<Ref id="C2107 C2109" />
+4. **Pose un ME Fluid Export Bus** sur un câble du réseau, tourné vers une autre face du tank, et mets le fluide dans son filtre.<Ref id="C2126" />
+
+Le bus s'arrête seul quand le tank est plein : le tank ne déclare que ce qu'il a vraiment accepté.<Ref id="C2113 C2122" /> La capacité du tank est donc ton seuil. Débit du bus et cartes : voir [Fluides](/ae2/fluides/).
+
+*Tu dois voir* : le tank monte, la machine tourne, et le tank reste plein quand elle s'arrête.
+
+:::danger[Jamais de mode de vidage sur un tank tampon]
+En Overflow Voiding Mode, un tank plein déclare avoir tout accepté et détruit le surplus.<Ref id="C2113" /> Le réseau le croit.<Ref id="C2122" /> Un Export Bus viderait alors tout ton stock dans le néant, seconde après seconde.
+:::
+
+## Débordement et seuils
+
+Quand tous les tanks d'un fluide sont pleins, le sous-réseau refuse le surplus. Il reste dans le réseau principal, ou bloque la machine qui le produit. Trois réponses :
+
+- **Une cellule de secours.** Une ME Fluid Storage Cell à priorité plus basse reçoit ce que le mur refuse.<Ref id="C37" />
+- **Détruire le surplus.** Active Overflow Voiding Mode sur le tank : plein, il détruit ce qui arrive en trop.<Ref id="C2115" /> À réserver aux sous-produits sans valeur.
+- **Arrêter la production.** Un Fluid Detector Cover sur le tank émet un signal redstone selon son niveau, avec un seuil réglable.<Ref id="C2131 C2133" /> Un Machine Controller Cover réglé sur « Disable with Redstone » arrête la machine.<Ref id="C2132 C2134" /> Côté réseau, le ME Level Emitter fait la même chose : voir [Stocks minimum](/ae2/stocks-minimum/).
+
+## Agrandir ensuite
+
+- **Un tier de plus** : remplace un tank par le suivant, sa capacité double.<Ref id="Q2100" /> Le bus et son filtre restent en place.
+- **Un second mur** : recommence sur une autre face du contrôleur du sous-réseau. Il lui reste des faces de 32 canaux.<Ref id="C02" />
+- **Plusieurs tanks pour un fluide** : même filtre sur chaque bus, et une priorité plus haute sur le tank à remplir en premier.<Ref id="C37" />
+- **Passer aux cellules** : une cellule 64k dépasse déjà le Quantum Tank I.<Ref id="Q2106 C2103" />
+
+## Recommandé
+
+<Recommande>
+- **Verrouiller chaque tank avant de le brancher.** Un tank vide et libre accepte n'importe quel fluide.<Ref id="C2114" />
+- **Mettre le mur en sous-réseau.** 16 tanks ne prennent qu'un canal sur le réseau principal.<Ref id="C2124" />
+- **Filtrer chaque bus.** Le verrou protège le tank, le filtre dit au réseau où ranger : garde les deux. <Conseil />
+- **Brancher les bus ailleurs que sur la face avant.** Elle refuse l'entrée par défaut.<Ref id="C2111" />
+- **Un tank tampon devant chaque gros consommateur.** La machine survit à une coupure du réseau ME. <Conseil />
+- **Garder une cellule de secours** à basse priorité pour ce que le mur refuse. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Void Full Mode sur un tank relié au réseau.** Tout ce qui entre est détruit.<Ref id="C2116" />
+- **Overflow Voiding Mode derrière un Export Bus.** Le bus ne s'arrête plus et détruit ton stock.<Ref id="C2113 C2122" />
+- **Deux bus sur le même tank.** Un canal dépensé pour rien. <Conseil />
+- **Brancher 16 tanks en direct sur le réseau principal.** 16 canaux, contre un seul en sous-réseau.<Ref id="C27" />
+- **Relier le sous-réseau au principal par un câble.** Les deux réseaux fusionnent et les deux contrôleurs entrent en conflit.<Ref id="C06" />
+- **Un TFFT en EV pour faire comme tout le monde.** D'après le wiki, il coûte cher pour ce qu'il apporte à ce tier.<Ref id="W2101" />
+</AEviter>
+
+## Pièges et pannes
+
+- **Le fluide n'entre pas dans le tank.** Le bus est sur la face avant, ou le tank est verrouillé sur un autre fluide.<Ref id="C2111 C2114" />
+- **Le mur n'apparaît pas dans le terminal.** Vérifie la Quartz Fiber : sans énergie, le sous-réseau est éteint. Vérifie aussi que le bus du réseau principal touche bien le ME Dual Interface.
+- **Tout le réseau s'éteint après le montage.** Un câble sans couleur relie les deux réseaux quelque part.<Ref id="C57 C06" />
+- **Un fluide disparaît.** Cherche un tank en mode de vidage : le réseau croit avoir rangé ce que le tank détruit.<Ref id="C2113 C2122" />
+- **Le neuvième bus d'une ligne reste noir.** Une ligne de câble normal s'arrête à 8 canaux : ouvre une autre face du contrôleur.<Ref id="C01" />
+- **Le tank s'est vidé au démontage.** Tu étais accroupi : la clé vide alors le tank.<Ref id="Q2103" />
+
+:::note[Tutoriels plus anciens]
+Le wiki ne décrit pas ce montage pas à pas. Il confirme l'usage des Storage Bus sur super tanks et prévient de leur coût pour le serveur.<Ref id="W2100" /> Les chiffres de cette page viennent du code 2.9.3.
+:::
+
+## Sources
+
+<Sources />

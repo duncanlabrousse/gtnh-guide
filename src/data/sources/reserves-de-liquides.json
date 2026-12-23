@@ -1,0 +1,315 @@
+{
+  "C2100": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "case 1 -> 4000000;",
+    "fait": "Tank de tier 1 (Super Tank I) : 4 000 000 L",
+    "ligne": 72
+  },
+  "C2101": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "case 4 -> 32000000;",
+    "fait": "Tank de tier 4 (Super Tank IV) : 32 000 000 L",
+    "ligne": 75
+  },
+  "C2102": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "case 5 -> 64000000;",
+    "fait": "Tank de tier 5 (Super Tank V) : 64 000 000 L",
+    "ligne": 76
+  },
+  "C2103": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "case 6 -> 128000000;",
+    "fait": "Tank de tier 6 (Quantum Tank I) : 128 000 000 L",
+    "ligne": 77
+  },
+  "C2104": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "case 10 -> 2147483640;",
+    "fait": "Tank de tier 10 (Quantum Tank V) : 2 147 483 640 L",
+    "ligne": 81
+  },
+  "C2105": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "ItemList.Super_Tank_EV.set(new MTESuperTank(SUPER_TANK_EV.ID, \"super.tank.tier.04\", \"\", 4).getStackForm(1L));",
+    "fait": "Le Super Tank IV est le tank de tier 4 (EV) ; les Super Tanks vont du tier 1 au tier 5",
+    "ligne": 8271
+  },
+  "C2106": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEQuantumTank.java",
+    "extrait": ".translateToLocalFormatted(\"gt.blockmachines.quantum.tank.name\", GTUtility.getRomanNumeral(mTier - 5));",
+    "fait": "Le numéro d’un Quantum Tank est son tier moins 5 : le Quantum Tank I est de tier 6",
+    "ligne": 30
+  },
+  "C2107": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "return 20 * (1 << (3 + 2 * tierPump(tier)));",
+    "fait": "Débit maximal de la sortie automatique, par seconde, selon le tier",
+    "ligne": 483
+  },
+  "C2108": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "case 4, 5 -> 4;",
+    "fait": "Tiers 4 et 5 : 20 × 2^11 = 40 960 L par seconde",
+    "ligne": 90
+  },
+  "C2109": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "if (mOutputFluid && getDrainableStack() != null && (aTick % 20 == 0)) {",
+    "fait": "La sortie automatique agit une fois par seconde",
+    "ligne": 468
+  },
+  "C2110": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "IFluidHandler tTank = aBaseMetaTileEntity.getITankContainerAtSide(aBaseMetaTileEntity.getFrontFacing());",
+    "fait": "La sortie automatique pousse dans le bloc placé devant la face avant",
+    "ligne": 469
+  },
+  "C2111": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "return mAllowInputFromOutputSide || side != getBaseMetaTileEntity().getFrontFacing();",
+    "fait": "La face avant refuse l’entrée de fluide, sauf si l’option est activée",
+    "ligne": 498
+  },
+  "C2112": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "mAllowInputFromOutputSide = !mAllowInputFromOutputSide;",
+    "fait": "Le tournevis sur la face avant bascule l’entrée par la face de sortie",
+    "ligne": 352
+  },
+  "C2113": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "return (mVoidFluidPart || mVoidFluidFull) ? aFluid.amount : amount;",
+    "fait": "En mode de vidage, le tank déclare avoir accepté tout le fluide reçu, même ce qu’il détruit",
+    "ligne": 459
+  },
+  "C2114": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "return !mLockFluid || lockedFluid == null || lockedFluid.equals(aFluid.getFluid());",
+    "fait": "Un tank verrouillé refuse tout autre fluide",
+    "ligne": 175
+  },
+  "C2115": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.machines.digitaltank.voidoverflow.tooltip.1=§7Voids all fluid excess if the tank is full",
+    "fait": "Overflow Voiding Mode : le surplus est détruit quand le tank est plein",
+    "ligne": 3030
+  },
+  "C2116": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.machines.digitaltank.voidfull.tooltip.1=§7Voids all fluids that enter the tank",
+    "fait": "Void Full Mode : tout ce qui entre est détruit",
+    "ligne": 3032
+  },
+  "C2117": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.machines.digitaltank.lockfluid.tooltip.2=§7It will be locked to the first fluid type that enters the tank",
+    "fait": "Lock Fluid Mode : le tank se verrouille sur le premier fluide reçu",
+    "ligne": 3037
+  },
+  "C2118": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.machines.digitaltank.tooltip1=Will keep its contents when harvested",
+    "fait": "Le tank garde son contenu quand on le démonte",
+    "ligne": 3025
+  },
+  "C2119": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "item.part_fluid_storage_bus.name=ME Fluid Storage Bus",
+    "fait": "Nom exact : ME Fluid Storage Bus, mod AE2FluidCraft",
+    "ligne": 7
+  },
+  "C2120": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/common/parts/PartFluidStorageBus.java",
+    "extrait": "public class PartFluidStorageBus extends PartStorageBus {",
+    "fait": "Le ME Fluid Storage Bus est un ME Storage Bus réglé sur les fluides : mêmes priorité, filtre et canal",
+    "ligne": 17
+  },
+  "C2121": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/features/registries/entries/AEFluidTankHandler.java",
+    "extrait": "return type == FLUID_STACK_TYPE && te instanceof IFluidHandler;",
+    "fait": "Un bus à fluides lit tout bloc qui se comporte comme un réservoir",
+    "ligne": 23
+  },
+  "C2122": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/MEMonitorIFluidHandler.java",
+    "extrait": "int filled = this.handler.fill(this.side, input.getFluidStack(), type == Actionable.MODULATE);",
+    "fait": "Le réseau considère comme rangé ce que le réservoir déclare avoir accepté",
+    "ligne": 80
+  },
+  "C2123": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartStorageBus.java",
+    "extrait": "final int slotsToUse = 18 + this.getInstalledUpgrades(Upgrades.CAPACITY) * 9;",
+    "fait": "Le filtre d’un Storage Bus a 18 cases, plus 9 par Capacity Card",
+    "ligne": 740
+  },
+  "C2124": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/inventory/external/AEFluidInterfaceHandler.java",
+    "extrait": "return monitorable != null ? monitorable.getFluidInventory() : null;",
+    "fait": "Un bus à fluides posé contre une interface lit les fluides du réseau de cette interface",
+    "ligne": 34
+  },
+  "C2125": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "tile.fluid_interface.name=ME Dual Interface",
+    "fait": "Nom exact : ME Dual Interface",
+    "ligne": 64
+  },
+  "C2126": {
+    "depot": "ae2fc",
+    "fichier": "src/main/resources/assets/ae2fc/lang/en_US.lang",
+    "extrait": "item.part_fluid_export.name=ME Fluid Export Bus",
+    "fait": "Nom exact : ME Fluid Export Bus",
+    "ligne": 6
+  },
+  "C2127": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/tileentities/MTETankTFFT.java",
+    "extrait": "T4(64_000_000L, 14), // EV",
+    "fait": "TFFT Storage Field Block de tier IV : 64 000 000 L et 14 EU/t par bloc",
+    "ligne": 84
+  },
+  "C2128": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/tileentities/MTETankTFFT.java",
+    "extrait": "public static final int MAX_DISTINCT_FLUIDS = 25;",
+    "fait": "TFFT : 25 fluides différents au plus",
+    "ligne": 230
+  },
+  "C2129": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/tfft-fluid-tank.md",
+    "extrait": "Partitions 1/25th of the total capacity for each fluid, no overflowing allowed",
+    "fait": "TFFT : chaque fluide dispose d’un vingt-cinquième de la capacité",
+    "ligne": 2
+  },
+  "C2130": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/kekztech/lang/en_US.lang",
+    "extrait": "kekztech.multiblock.TankTFFT.footer2=Place a fluid storage bus on the Multi I/O Hatch to interact with all fluids directly",
+    "fait": "TFFT : un bus à fluides sur le TFFT Multi I/O Hatch donne accès à tous les fluides",
+    "ligne": 188
+  },
+  "C2131": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.cover.fluid_detector.tooltip=Gives out Fluid Amount as Redstone",
+    "fait": "Fluid Detector Cover : niveau du tank en signal redstone",
+    "ligne": 6026
+  },
+  "C2132": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.cover.controller.name=Machine Controller Cover",
+    "fait": "Nom exact : Machine Controller Cover",
+    "ligne": 6021
+  },
+  "C2133": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverLiquidMeter.java",
+    "extrait": "* The special value {@code 0} means threshold check is disabled.",
+    "fait": "Le Fluid Detector Cover a un seuil réglable ; 0 le désactive",
+    "ligne": 38
+  },
+  "C2134": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.interact.desc.MachContr.DisRedstone=§8Disable with Redstone",
+    "fait": "Le Machine Controller Cover peut arrêter la machine sur signal redstone",
+    "ligne": 5175
+  },
+  "Q2100": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier1FluidStor-AAAAAAAAAAAAAAAAAAAJrQ==.json",
+    "extrait": "Super Tanks double in capacity each tier, but the Cells quadruple",
+    "fait": "Les tanks doublent à chaque tier, les cellules quadruplent ; le bus à fluides permet de garder ses tanks",
+    "ligne": 20
+  },
+  "Q2101": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/16kFluidStorageC-AAAAAAAAAAAAAAAAAAAJtA==.json",
+    "extrait": "These hold over 32 ML of a single fluid. Enough to match a Super Tank IV!",
+    "fait": "Une cellule de fluide 16k vaut un Super Tank IV",
+    "ligne": 20
+  },
+  "Q2102": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/1kFluidStorageCe-AAAAAAAAAAAAAAAAAAAJsg==.json",
+    "extrait": "these can only hold one type of fluid each",
+    "fait": "Une ME Fluid Storage Cell ne contient qu’un seul fluide",
+    "ligne": 20
+  },
+  "Q2103": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/SuperTankI-AAAAAAAAAAAAAAAAAAADsA==.json",
+    "extrait": "You can now pick them up with a wrench without voiding the fluids",
+    "fait": "Un tank se déplace à la clé sans perdre son contenu ; accroupi, la clé le vide",
+    "ligne": 25
+  },
+  "Q2104": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TFFT-AAAAAAAAAAAAAAAAAAAKzQ==.json",
+    "extrait": "You can use the multi hatch to access all the fluids at once with an ME Fluid Storage Bus",
+    "fait": "TFFT : accès à tous les fluides par un ME Fluid Storage Bus",
+    "ligne": 20
+  },
+  "Q2105": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/OneFluidTanktoSt-tQecVBhjRRyfR3sqeNBrtA==.json",
+    "extrait": "It has a special ME input hatch for ae2 connections",
+    "fait": "YOTTank : un seul fluide, avec un hatch ME dédié",
+    "ligne": 20
+  },
+  "Q2106": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/64kFluidStorageC-AAAAAAAAAAAAAAAAAAAJtQ==.json",
+    "extrait": "These hold over 128 ML of a single fluid.",
+    "fait": "Une cellule de fluide 64k dépasse 128 000 000 L",
+    "ligne": 20
+  },
+  "Q2107": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier1FluidStor-AAAAAAAAAAAAAAAAAAAJrQ==.json",
+    "extrait": "used to craft Dual Interfaces",
+    "fait": "Le ME Dual Interface dépend du processeur de fluides de rang 1",
+    "ligne": 20
+  },
+  "W2100": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/Applied_Energistics_2",
+    "titre": "Applied Energistics 2",
+    "consulte": "2026-12-23",
+    "fait": "D’après le wiki : les Storage Bus sur super tanks sont une alternative aux cellules, mais montent moins bien en taille et chargent plus le serveur"
+  },
+  "W2101": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/TFFT",
+    "titre": "TFFT",
+    "consulte": "2026-12-23",
+    "fait": "D’après le wiki : TFFT dès HV, mais le multibloc coûte cher et les cellules de fluides sont conseillées à la place"
+  }
+}

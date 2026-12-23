@@ -1,0 +1,98 @@
+{
+  "mur-de-tanks": {
+    "alt": "Seize tanks en deux rangées et deux niveaux. Entre les deux niveaux, une ligne de câble vert porte un bus vers le haut et un bus vers le bas à chaque case. Les deux lignes rejoignent un contrôleur vert, collé à un ME Dual Interface que lit un bus du réseau principal.",
+    "symboles": {
+      "s": "smart@B+storage-bus-fluide:b+storage-bus-fluide:h",
+      "K": "controleur@B",
+      "J": "interface@B",
+      "a": "smart+storage-bus-fluide:o",
+      "q": "smart@B+fibre:e"
+    },
+    "noms": {
+      "J": "ME Dual Interface",
+      "T": "Super Tank ou Quantum Tank"
+    },
+    "vues": [
+      {
+        "titre": "16 tanks, 17 canaux, un seul canal côté réseau principal",
+        "etages": [
+          [
+            "TTTT.....",
+            ".........",
+            "TTTT....."
+          ],
+          [
+            "ssssbKJa.",
+            ".....bqSS",
+            "ssssbb..."
+          ],
+          [
+            "TTTT.....",
+            ".........",
+            "TTTT....."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2,
+            "y": 3.5,
+            "z": 0.5,
+            "texte": "Un bus dessous, un bus dessus"
+          },
+          {
+            "x": 5.5,
+            "y": 2.6,
+            "z": 0.5,
+            "texte": "Contrôleur du sous-réseau"
+          },
+          {
+            "x": 8,
+            "y": 2.5,
+            "z": 1.5,
+            "texte": "Vers le réseau principal"
+          },
+          {
+            "x": 2,
+            "y": 1.6,
+            "z": 1.5,
+            "texte": "Allée : faces avant"
+          }
+        ]
+      }
+    ]
+  },
+  "tank-tampon": {
+    "alt": "Un câble du réseau principal porte un bus d’export tourné vers un tank. La face avant du tank donne sur un tuyau qui rejoint la machine.",
+    "symboles": {
+      "x": "smart+export-bus-fluide:e"
+    },
+    "noms": {
+      "G": "Chemical Reactor",
+      "T": "Super Tank (tampon)"
+    },
+    "vues": [
+      {
+        "titre": "Tank tampon : 1 canal",
+        "etages": [
+          [
+            "SSxTfG"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 1.7,
+            "z": 0.5,
+            "texte": "ME Fluid Export Bus"
+          },
+          {
+            "x": 4.5,
+            "y": 1.7,
+            "z": 0.5,
+            "texte": "Face avant : sortie auto"
+          }
+        ]
+      }
+    ]
+  }
+}
