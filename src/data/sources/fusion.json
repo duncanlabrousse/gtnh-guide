@@ -1,0 +1,1171 @@
+{
+  "C9600": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "\"   eccx~xcce   \", \"    hhccchh    \", \"      xhx      \", },",
+    "fait": "Fusion : couche du milieu, contrôleur entre deux places de sortie",
+    "ligne": 101
+  },
+  "C9601": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "\"               \", \"      ihi      \", \"    hh   hh    \", \"   h       h   \",",
+    "fait": "Fusion : couches du haut et du bas, places d’entrée",
+    "ligne": 94
+  },
+  "C9602": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "if (!checkPiece(STRUCTURE_PIECE_MAIN, 7, 1, 12, errors)) return;",
+    "fait": "Fusion : le contrôleur est à la case 7, 1, 12 de la structure, sur le bord intérieur de l’anneau",
+    "ligne": 241
+  },
+  "C9603": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": ".addCasing(\"79-123\"",
+    "fait": "Fusion : 79 à 123 casings",
+    "ligne": 198
+  },
+  "C9604": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": ".addCasing(\"32\"",
+    "fait": "Fusion : 32 coils",
+    "ligne": 199
+  },
+  "C9605": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": ".addEnergyHatch(\"1-16\"",
+    "fait": "Fusion : 1 à 16 Energy Hatches",
+    "ligne": 200
+  },
+  "C9606": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "if (tHatch.mTier < tier()) return false;",
+    "fait": "Fusion : Energy Hatch du tier du réacteur au moins",
+    "ligne": 251
+  },
+  "C9607": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "if (!(aMetaTileEntity instanceof MTEHatchEnergy tHatch)) return false;",
+    "fait": "Fusion : seule l’Energy Hatch ordinaire est acceptée",
+    "ligne": 250
+  },
+  "C9608": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "public boolean getDefaultHasMaintenanceChecks() {",
+    "fait": "Fusion : pas de contrôle de maintenance",
+    "ligne": 535
+  },
+  "C9609": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "return (capableStartupCanonical() + (3000L * Math.abs(tier() - 5)))",
+    "fait": "Fusion : la réserve dépend du nombre d’Energy Hatches",
+    "ligne": 212
+  },
+  "C9610": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "long energyToMove = GTValues.V[tier()] / MAX_ENERGY_HATCHES;",
+    "fait": "Fusion : chaque hatch transfère un seizième de la tension du tier par tick",
+    "ligne": 390
+  },
+  "C9611": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "if (!mRunningOnLoad && recipe.getMetadataOrDefault(FUSION_THRESHOLD, 0L) > maxEUStore()) {",
+    "fait": "Fusion : recette refusée si son démarrage dépasse la réserve maximale",
+    "ligne": 319
+  },
+  "C9612": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "if (aBaseMetaTileEntity.isAllowedToWork()) checkRecipe();",
+    "fait": "Fusion : en fin de cycle, la recette suivante s’enchaîne sans coût de démarrage",
+    "ligne": 425
+  },
+  "C9613": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "if (aTick % 100 == 0 || aBaseMetaTileEntity.hasWorkJustBeenEnabled()",
+    "fait": "Fusion à l’arrêt : recherche d’une recette toutes les 100 ticks",
+    "ligne": 428
+  },
+  "C9614": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "aBaseMetaTileEntity.decreaseStoredEnergyUnits(",
+    "fait": "Fusion : le démarrage est débité à chaque départ depuis l’arrêt",
+    "ligne": 438
+  },
+  "C9615": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "< this.mLastRecipe.getMetadataOrDefault(FUSION_THRESHOLD, 0L) + this.mEUt) {",
+    "fait": "Fusion : arrêt si la réserve est sous le coût de démarrage, après consommation des entrées",
+    "ligne": 435
+  },
+  "C9616": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "igte.disableWorking();",
+    "fait": "Arrêt d’un multibloc : la machine est désactivée",
+    "ligne": 1486
+  },
+  "C9617": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "setStoredEU(0);",
+    "fait": "Débit forcé : une réserve insuffisante tombe à 0",
+    "ligne": 1328
+  },
+  "C9618": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "if (this.mEUStore <= 0 && mMaxProgresstime > 0) {",
+    "fait": "Fusion : réserve vide en cours de cycle, arrêt",
+    "ligne": 398
+  },
+  "C9619": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/interfaces/tileentity/IVoidable.java",
+    "extrait": "return supportsVoidProtection() ? VoidingMode.VOID_NONE : VoidingMode.VOID_ALL;",
+    "fait": "Par défaut, un multibloc protégé ne détruit pas ses sorties",
+    "ligne": 46
+  },
+  "C9620": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/fusion-computer.md",
+    "extrait": "Changing recipes consumes the start cost again",
+    "fait": "Infobulle : changer de recette reprend le coût de démarrage",
+    "ligne": 5
+  },
+  "C9621": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer1.java",
+    "extrait": "return 160_000_000;",
+    "fait": "Fusion MK I : démarrage jusqu’à 160 M EU",
+    "ligne": 44
+  },
+  "C9622": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer2.java",
+    "extrait": "return 320_000_000;",
+    "fait": "Fusion MK II : démarrage jusqu’à 320 M EU",
+    "ligne": 44
+  },
+  "C9623": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer3.java",
+    "extrait": "return 640_000_000;",
+    "fait": "Fusion MK III : démarrage jusqu’à 640 M EU",
+    "ligne": 44
+  },
+  "C9624": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvFusionMk4.java",
+    "extrait": "return 5_120_000_000L;",
+    "fait": "Fusion MK IV : démarrage jusqu’à 5,12 G EU",
+    "ligne": 56
+  },
+  "C9625": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/advanced/MTEAdvFusionMk5.java",
+    "extrait": "return 20_480_000_000L;",
+    "fait": "Fusion MK V : démarrage jusqu’à 20,48 G EU",
+    "ligne": 56
+  },
+  "C9626": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/overclockdescriber/FusionOverclockDescriber.java",
+    "extrait": "return getFusionTier() - FusionSpecialValueFormatter.getFusionTier(startEnergy, voltage);",
+    "fait": "Fusion : un overclock par niveau de réacteur au-dessus de la recette",
+    "ligne": 59
+  },
+  "C9627": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/overclockdescriber/FusionOverclockDescriber.java",
+    "extrait": "return 2.0;",
+    "fait": "Fusion MK I à III : overclock 2/2",
+    "ligne": 36
+  },
+  "C9628": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/AdvancedFusionOverclockDescriber.java",
+    "extrait": "return 4.0;",
+    "fait": "Fusion MK IV et V : overclock 4/4",
+    "ligne": 17
+  },
+  "C9629": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/nei/formatter/FusionSpecialValueFormatter.java",
+    "extrait": "if (startupPower <= 10 * M * 16) {",
+    "fait": "Niveau d’une recette de fusion : seuils de démarrage",
+    "ligne": 36
+  },
+  "C9630": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/nei/formatter/FusionSpecialValueFormatter.java",
+    "extrait": "if (voltage <= GTValues.V[6]) {",
+    "fait": "Niveau d’une recette de fusion : seuils de tension",
+    "ligne": 48
+  },
+  "C9631": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockcasings.15.name=Superconducting Coil Block",
+    "fait": "Nom du coil MK I : Superconducting Coil Block",
+    "ligne": 9888
+  },
+  "C9632": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockcasings.6.name=LuV Machine Casing",
+    "fait": "Nom du casing MK I : LuV Machine Casing",
+    "ligne": 9879
+  },
+  "C9633": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockcasings4.6.name=Fusion Machine Casing",
+    "fait": "Nom du casing MK II",
+    "ligne": 9928
+  },
+  "C9634": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockcasings4.7.name=Fusion Coil Block",
+    "fait": "Nom du coil MK II et MK III",
+    "ligne": 9929
+  },
+  "C9635": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockcasings4.8.name=Fusion Machine Casing Mk-II",
+    "fait": "Nom du casing MK III",
+    "ligne": 9930
+  },
+  "C9636": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/miscutils/lang/en_US.lang",
+    "extrait": "gtplusplus.blockcasings.3.12.name=Fusion Machine Casing Mk-III",
+    "fait": "Nom du casing MK IV",
+    "ligne": 4077
+  },
+  "C9637": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/miscutils/lang/en_US.lang",
+    "extrait": "gtplusplus.blockcasings.3.13.name=Advanced Fusion Coil",
+    "fait": "Nom du coil MK IV",
+    "ligne": 4078
+  },
+  "C9638": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/miscutils/lang/en_US.lang",
+    "extrait": "gtplusplus.blockcasings.6.0.name=Fusion Machine Casing Mk-IV",
+    "fait": "Nom du casing MK V",
+    "ligne": 4104
+  },
+  "C9639": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/miscutils/lang/en_US.lang",
+    "extrait": "gtplusplus.blockcasings.6.1.name=Advanced Fusion Coil II",
+    "fait": "Nom du coil MK V",
+    "ligne": 4105
+  },
+  "C9640": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/base/MTELargeFusionComputer.java",
+    "extrait": ".beginStructureBlock(47, 7, 47, false)",
+    "fait": "Compact Fusion : 47 × 7 × 47",
+    "ligne": 230
+  },
+  "C9641": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/base/MTELargeFusionComputer.java",
+    "extrait": ".addCasing(\"1662-1695\"",
+    "fait": "Compact Fusion : 1 662 à 1 695 casings",
+    "ligne": 232
+  },
+  "C9642": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/base/MTELargeFusionComputer.java",
+    "extrait": ".addCasing(\"560\"",
+    "fait": "Compact Fusion : 560 coils",
+    "ligne": 233
+  },
+  "C9643": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/base/MTELargeFusionComputer.java",
+    "extrait": ".addCasing(\"128\"",
+    "fait": "Compact Fusion : 128 Frame Boxes",
+    "ligne": 234
+  },
+  "C9644": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/base/MTELargeFusionComputer.java",
+    "extrait": ".addCasing(\"63-93\"",
+    "fait": "Compact Fusion : 63 à 93 blocs de verre",
+    "ligne": 235
+  },
+  "C9645": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/base/MTELargeFusionComputer.java",
+    "extrait": ".addEnergyHatch(\"1-32\"",
+    "fait": "Compact Fusion : 1 à 32 Energy Hatches",
+    "ligne": 236
+  },
+  "C9646": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/base/MTELargeFusionComputer.java",
+    "extrait": "maxParallel = getMaxPara() * extraPara(powerToStart);",
+    "fait": "Compact Fusion : 64 parallèles, multipliés selon le démarrage de la recette",
+    "ligne": 553
+  },
+  "C9647": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/base/MTELargeFusionComputer.java",
+    "extrait": "return GTValues.V[tier()] * getMaxPara() * extraPara(100) / MAX_ENERGY_HATCHES;",
+    "fait": "Compact Fusion : puissance tirée par hatch",
+    "ligne": 463
+  },
+  "C9648": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/base/MTELargeFusionComputer.java",
+    "extrait": "if (tHatch.getClass() != MTEHatchEnergyMulti.class",
+    "fait": "Compact Fusion : hatches multi-ampères et sans fil acceptées, laser refusées",
+    "ligne": 601
+  },
+  "C9649": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/base/MTELargeFusionComputer.java",
+    "extrait": "public boolean getDefaultBatchMode() {",
+    "fait": "Compact Fusion : batch mode actif par défaut",
+    "ligne": 671
+  },
+  "C9650": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeFusionComputer2.java",
+    "extrait": "return startEnergy < 160000000L ? 2 : 1;",
+    "fait": "Compact MK II : ×2 si le démarrage est sous 160 M",
+    "ligne": 87
+  },
+  "C9651": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeFusionComputer3.java",
+    "extrait": "return (startEnergy < 160000000L ? 3 : (startEnergy < 320000000L ? 2 : 1));",
+    "fait": "Compact MK III : ×3, ×2 ou ×1",
+    "ligne": 87
+  },
+  "C9652": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeFusionComputer4.java",
+    "extrait": "if (startEnergy < 160000000L) return 4;",
+    "fait": "Compact MK IV : jusqu’à ×4",
+    "ligne": 115
+  },
+  "C9653": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeFusionComputer5.java",
+    "extrait": "if (startEnergy < 160000000L) return 5;",
+    "fait": "Compact MK V : jusqu’à ×5",
+    "ligne": 117
+  },
+  "C9654": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "ItemList.FusionComputer_LuV.get(48),",
+    "fait": "Compact MK I : 48 contrôleurs MK I, Assembler LuV",
+    "ligne": 1292
+  },
+  "C9655": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidInputs(Materials.Hydrogen.getGas(160))",
+    "fait": "Centrifuge : 160 L d’Hydrogen donnent 40 L de Deuterium en 8 s, 20 EU/t",
+    "ligne": 505
+  },
+  "C9656": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidInputs(Materials.Deuterium.getGas(160))",
+    "fait": "Centrifuge : 160 L de Deuterium donnent 40 L de Tritium en 8 s, 80 EU/t",
+    "ligne": 512
+  },
+  "C9657": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidInputs(Materials.Helium.getGas(80))",
+    "fait": "Centrifuge : 80 L d’Helium donnent 5 L d’Helium-3 en 8 s, 80 EU/t",
+    "ligne": 519
+  },
+  "C9658": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Helium3.getGas(1800L))",
+    "fait": "Mercury Stone Dust : 1 800 L d’Helium-3 par recette, en Centrifuge",
+    "ligne": 231
+  },
+  "C9659": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/recipe/GasSiphonRecipes.java",
+    "extrait": "new GasSiphonRecipe(\"planet.uranus\", 5).addFluid(1, Materials.Deuterium.getGas(5_000))",
+    "fait": "Planetary Gas Siphon : Deuterium sur Uranus",
+    "ligne": 43
+  },
+  "C9660": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/recipe/GasSiphonRecipes.java",
+    "extrait": "new GasSiphonRecipe(\"planet.neptune\", 6).addFluid(1, Materials.Tritium.getGas(3_000))",
+    "fait": "Planetary Gas Siphon : Tritium sur Neptune",
+    "ligne": 50
+  },
+  "C9661": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/recipe/GasSiphonRecipes.java",
+    "extrait": ".addFluid(2, Materials.Helium3.getGas(500))",
+    "fait": "Planetary Gas Siphon : Helium-3 sur Neptune",
+    "ligne": 51
+  },
+  "C9662": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/recipe/SpacePumpingRecipes.java",
+    "extrait": "Materials.Helium3.getGas(2_800_000)",
+    "fait": "Pompage spatial : Helium-3",
+    "ligne": 53
+  },
+  "C9663": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/recipe/SpacePumpingRecipes.java",
+    "extrait": "Materials.Deuterium.getGas(1_568_000)",
+    "fait": "Pompage spatial : Deuterium",
+    "ligne": 65
+  },
+  "C9664": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/recipe/SpacePumpingRecipes.java",
+    "extrait": "Materials.Tritium.getGas(240_000)",
+    "fait": "Pompage spatial : Tritium",
+    "ligne": 66
+  },
+  "C9665": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInput.java",
+    "extrait": "return 8000 * (1 << mTier);",
+    "fait": "Input Hatch : 8 000 L × 2 puissance le tier",
+    "ligne": 211
+  },
+  "C9666": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": "case \"Helium\" -> recipeBuilder.metadata(FUEL_VALUE, 81_920)",
+    "fait": "Plasma de Helium : 81 920 EU par litre",
+    "ligne": 278
+  },
+  "C9667": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": "case \"Boron\" -> recipeBuilder.metadata(FUEL_VALUE, 112_640)",
+    "fait": "Plasma de Boron : 112 640 EU par litre",
+    "ligne": 223
+  },
+  "C9669": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": "case \"Tin\" -> recipeBuilder.metadata(FUEL_VALUE, 150_000)",
+    "fait": "Plasma de Tin : 150 000 EU par litre",
+    "ligne": 401
+  },
+  "C9670": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": "case \"Force\" -> recipeBuilder.metadata(FUEL_VALUE, 180_000)",
+    "fait": "Plasma de Force : 180 000 EU par litre",
+    "ligne": 263
+  },
+  "C9672": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": "case \"Americium\" -> recipeBuilder.metadata(FUEL_VALUE, 501_760)",
+    "fait": "Plasma de Americium : 501 760 EU par litre",
+    "ligne": 202
+  },
+  "C9673": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": "case \"Radon\" -> recipeBuilder.metadata(FUEL_VALUE, 450_560)",
+    "fait": "Plasma de Radon : 450 560 EU par litre",
+    "ligne": 362
+  },
+  "C9674": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": "case \"Bismuth\" -> recipeBuilder.metadata(FUEL_VALUE, 425_984)",
+    "fait": "Plasma de Bismuth : 425 984 EU par litre",
+    "ligne": 220
+  },
+  "C9677": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbinePlasma.java",
+    "extrait": "// Output the depowered fluid (e.g. plasma.helium -> helium or molten.helium)",
+    "fait": "Large Plasma Turbine : elle rend le fluide refroidi",
+    "ligne": 155
+  },
+  "C9678": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbinePlasma.java",
+    "extrait": ".addOutputHatch(\"0+\"",
+    "fait": "Large Plasma Turbine : Output Hatch facultative",
+    "ligne": 94
+  },
+  "C9679": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/VacuumFreezerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Boron.getPlasma(1 * INGOTS))",
+    "fait": "Vacuum Freezer : 144 L de plasma de Boron deviennent 144 L de Boron fondu",
+    "ligne": 326
+  },
+  "C9680": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/VacuumFreezerRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.cellPlasma, Materials.Americium, 1L))",
+    "fait": "Vacuum Freezer : cellule de plasma d’Americium vers cellule fondue, LuV",
+    "ligne": 319
+  },
+  "C9681": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "fluidInputs(Materials.Helium.getPlasma(144L))",
+    "fait": "Raw Neutronium : 144 L de plasma d’Helium",
+    "ligne": 745
+  },
+  "C9682": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidInputs(Materials.Boron.getPlasma(2L * inverseMultiplier))",
+    "fait": "Pièces en Netherite : plasma de Boron, en Arc Furnace",
+    "ligne": 519
+  },
+  "C9683": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(Materials.Nickel.getPlasma(16 * INGOTS))",
+    "fait": "Activation du naquadah : 2 304 L de plasma de Nickel",
+    "ligne": 110
+  },
+  "C9684": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/item/chemistry/RecipeLoaderGenericChem.java",
+    "extrait": "Materials.Bismuth.getPlasma(18_000),",
+    "fait": "Mutated Living Solder : 18 000 L de plasma de Tin et de Bismuth",
+    "ligne": 161
+  },
+  "C9685": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhintergalactic/tile/multi/elevatormodules/TileEntityModuleMiner.java",
+    "extrait": "protected static int PLASMA_HELIUM_USAGE = 825;",
+    "fait": "Module mineur du Space Elevator : 825 L de plasma d’Helium par opération",
+    "ligne": 99
+  },
+  "C9686": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "Materials.Radon.getPlasma(10 * INGOTS), Materials.SuperCoolant.getFluid(10_000L),",
+    "fait": "Optical Assembly : 1 440 L de plasma de Radon",
+    "ligne": 525
+  },
+  "C9687": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "return (IMEMonitor<IAEFluidStack>) this.monitorMap.get(FLUID_STACK_TYPE);",
+    "fait": "Une ME Interface sans réglage expose aussi les fluides de son réseau",
+    "ligne": 943
+  },
+  "C9688": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "\"Crafting Input Bus (ME)\",",
+    "fait": "Crafting Input Bus (ME) : version sans fluides",
+    "ligne": 8338
+  },
+  "C9689": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchEnergy.java",
+    "extrait": "return 2;",
+    "fait": "Energy Hatch ordinaire : 2 A en entrée",
+    "ligne": 87
+  },
+  "C9690": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/TranscendentPlasmaMixerRecipes.java",
+    "extrait": "Materials.Lead.getPlasma(1_000),",
+    "fait": "Transcendent Plasma Mixer : la plupart des plasmas de fusion, 1 000 L de chaque",
+    "ligne": 119
+  },
+  "C9691": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": ".atLeast(HatchElement.InputHatch.or(HatchElement.InputBus))",
+    "fait": "Fusion : Input Hatches sans condition de tier",
+    "ligne": 112
+  },
+  "C9692": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/production/MTEQuantumForceTransformer.java",
+    "extrait": "private static final Fluid mFermium =",
+    "fait": "Quantum Force Transformer : il utilise les plasmas de Neptunium et de Fermium",
+    "ligne": 97
+  },
+  "C9700": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Deuterium.getGas(125), Materials.Tritium.getGas(125))",
+    "fait": "125 L de Deuterium + 125 L de Tritium donnent 125 L de plasma d’Helium : 3 840 EU/t, 0,8 s, démarrage 40 M",
+    "ligne": 37
+  },
+  "C9701": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Glowstone.getMolten(1 * NUGGETS), Materials.Helium.getPlasma(4))",
+    "fait": "16 L de Glowstone + 4 L de plasma d’Helium donnent 16 L de Sunnarium : 7 680 EU/t, 1,6 s, démarrage 40 M",
+    "ligne": 141
+  },
+  "C9702": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/bartworksHandler/BacteriaRegistry.java",
+    "extrait": "GTValues.RA.stdBuilder().fluidInputs(Helium.getPlasma(144), Lithium.getMolten(144))",
+    "fait": "144 L de plasma d’Helium + 144 L de Lithium donnent 144 L de plasma de Boron : 10 240 EU/t, 12 s, démarrage 50 M",
+    "ligne": 156
+  },
+  "C9703": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Deuterium.getGas(125), Materials.Helium3.getGas(125))",
+    "fait": "125 L de Deuterium + 125 L d’Helium-3 donnent 125 L de plasma d’Helium : 1 920 EU/t, 0,8 s, démarrage 60 M",
+    "ligne": 45
+  },
+  "C9704": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderNuclear.java",
+    "extrait": ".fluidInputs(Materials.Boron.getPlasma(1 * INGOTS), Materials.Calcium.getPlasma(1 * NUGGETS))",
+    "fait": "144 L de plasma de Boron + 16 L de plasma de Calcium donnent 1 000 L de plasma de Neon : 30 720 EU/t, 3,2 s, démarrage 100 M",
+    "ligne": 449
+  },
+  "C9705": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderNuclear.java",
+    "extrait": "new FluidStack(MaterialsElements.getInstance().NEON.getPlasma(), 1 * INGOTS),",
+    "fait": "144 L de plasma de Neon + 2 L d’Arcanite donnent 1 000 L de plasma de Force : 30 720 EU/t, 1,6 s, démarrage 100 M",
+    "ligne": 458
+  },
+  "C9707": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Magnesium.getMolten(8 * NUGGETS), Materials.Oxygen.getGas(8 * NUGGETS))",
+    "fait": "128 L de Magnesium + 128 L d’Oxygen donnent 16 L de plasma de Calcium : 7 680 EU/t, 6,4 s, démarrage 120 M",
+    "ligne": 166
+  },
+  "C9709": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Gallium.getMolten(1 * NUGGETS), Materials.Radon.getGas(125))",
+    "fait": "16 L de Gallium + 125 L de Radon donnent 16 L de Duranium : 15 360 EU/t, 3,2 s, démarrage 140 M",
+    "ligne": 206
+  },
+  "C9711": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Neodymium.getMolten(1 * NUGGETS), Materials.Hydrogen.getGas(3 * NUGGETS))",
+    "fait": "16 L de Neodymium + 48 L d’Hydrogen donnent 16 L d’Europium : 24 576 EU/t, 1,6 s, démarrage 150 M",
+    "ligne": 93
+  },
+  "C9712": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Neodymium.getMolten(2 * NUGGETS), Materials.Promethium.getMolten(1 * NUGGETS))",
+    "fait": "32 L de Neodymium + 16 L de Promethium donnent 32 L d’Europium : 24 576 EU/t, 0,4 s, démarrage 150 M",
+    "ligne": 101
+  },
+  "C9713": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Tungsten.getMolten(1 * NUGGETS), Materials.Helium.getGas(1 * NUGGETS))",
+    "fait": "16 L de Tungsten + 16 L d’Helium donnent 16 L d’Osmium : 24 578 EU/t, 12,8 s, démarrage 150 M",
+    "ligne": 150
+  },
+  "C9714": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Beryllium.getMolten(1 * NUGGETS), Materials.Deuterium.getGas(375))",
+    "fait": "16 L de Beryllium + 375 L de Deuterium donnent 125 L de plasma de Nitrogen : 15 360 EU/t, 0,8 s, démarrage 180 M",
+    "ligne": 61
+  },
+  "C9715": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Copper.getMolten(1 * HALF_INGOTS), Materials.Tritium.getGas(250))",
+    "fait": "72 L de Copper + 250 L de Tritium donnent 72 L de plasma de Zinc : 49 152 EU/t, 0,8 s, démarrage 180 M",
+    "ligne": 238
+  },
+  "C9716": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/bartworksHandler/BacteriaRegistry.java",
+    "extrait": "GTValues.RA.stdBuilder().fluidInputs(Aluminium.getMolten(144), Fluorine.getGas(144))",
+    "fait": "144 L d’Aluminium + 144 L de Fluorine donnent 144 L de plasma de Titanium : 49 152 EU/t, 8 s, démarrage 180 M",
+    "ligne": 152
+  },
+  "C9717": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/bartworksHandler/BacteriaRegistry.java",
+    "extrait": "GTValues.RA.stdBuilder().fluidInputs(Boron.getPlasma(144), Lithium.getMolten(144))",
+    "fait": "144 L de plasma de Boron + 144 L de Lithium donnent 144 L de plasma d’Oxygen : 49 152 EU/t, 12 s, démarrage 180 M",
+    "ligne": 160
+  },
+  "C9718": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Lutetium.getMolten(1 * NUGGETS), Materials.Chrome.getMolten(1 * NUGGETS))",
+    "fait": "16 L de Lutetium + 16 L de Chrome donnent 16 L d’Americium : 49 152 EU/t, 4,8 s, démarrage 200 M",
+    "ligne": 109
+  },
+  "C9719": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Lutetium.getMolten(2 * NUGGETS), Materials.Promethium.getMolten(1 * NUGGETS))",
+    "fait": "32 L de Lutetium + 16 L de Promethium donnent 32 L d’Americium : 38 764 EU/t, 1,2 s, démarrage 200 M",
+    "ligne": 117
+  },
+  "C9720": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Titanium.getMolten(3 * NUGGETS), Materials.Duranium.getMolten(2 * NUGGETS))",
+    "fait": "48 L de Titanium + 32 L de Duranium donnent 16 L de Tritanium : 30 720 EU/t, 3,2 s, démarrage 200 M",
+    "ligne": 214
+  },
+  "C9722": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Cobalt.getMolten(1 * INGOTS), Materials.Silicon.getMolten(1 * INGOTS))",
+    "fait": "144 L de Cobalt + 144 L de Silicon donnent 144 L de plasma de Niobium : 49 152 EU/t, 0,8 s, démarrage 200 M",
+    "ligne": 246
+  },
+  "C9723": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".fluidInputs(GGMaterial.uraniumBasedLiquidFuel.getFluidOrGas(10), Materials.Hydrogen.getGas(100L))",
+    "fait": "10 L d’Uranium Based Liquid Fuel + 100 L d’Hydrogen donnent 10 L d’Uranium Based Liquid Fuel (Excited State) : 7 680 EU/t, 2 s, démarrage 200 M",
+    "ligne": 181
+  },
+  "C9724": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": "Materials.Lutetium.getMolten(1 * NUGGETS),",
+    "fait": "16 L de Lutetium + 20 L de Plutonium Based Liquid Fuel donnent 20 L de Plutonium Based Liquid Fuel (Excited State) : 15 360 EU/t, 1 s, démarrage 220 M",
+    "ligne": 279
+  },
+  "C9725": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Aluminium.getMolten(1 * NUGGETS), Materials.Lithium.getMolten(1 * NUGGETS))",
+    "fait": "16 L d’Aluminium + 16 L de Lithium donnent 144 L de plasma de Sulfur : 10 240 EU/t, 1,6 s, démarrage 240 M",
+    "ligne": 53
+  },
+  "C9728": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Silver.getMolten(1 * INGOTS), Materials.Helium3.getGas(375))",
+    "fait": "144 L de Silver + 375 L d’Helium-3 donnent 288 L de plasma de Tin : 49 152 EU/t, 0,8 s, démarrage 280 M",
+    "ligne": 262
+  },
+  "C9729": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Lithium.getMolten(1 * NUGGETS), Materials.Tungsten.getMolten(1 * NUGGETS))",
+    "fait": "16 L de Lithium + 16 L de Tungsten donnent 16 L d’Iridium : 30 720 EU/t, 3,2 s, démarrage 300 M",
+    "ligne": 29
+  },
+  "C9731": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderNuclear.java",
+    "extrait": ".fluidInputs(Materials.Niobium.getPlasma(1 * INGOTS), Materials.Zinc.getPlasma(1 * INGOTS))",
+    "fait": "144 L de plasma de Niobium + 144 L de plasma de Zinc donnent 144 L de plasma de Krypton : 122 880 EU/t, 1,6 s, démarrage 300 M",
+    "ligne": 468
+  },
+  "C9732": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderNuclear.java",
+    "extrait": "new FluidStack(MaterialsElements.getInstance().KRYPTON.getPlasma(), 1 * INGOTS),",
+    "fait": "144 L de plasma de Krypton + 1 000 L de plasma de Force donnent 1 000 L de plasma d’Astral Titanium : 122 880 EU/t, 1,6 s, démarrage 300 M",
+    "ligne": 477
+  },
+  "C9733": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderNuclear.java",
+    "extrait": "new FluidStack(MaterialsElements.STANDALONE.ASTRAL_TITANIUM.getPlasma(), 1 * INGOTS),",
+    "fait": "144 L de plasma d’Astral Titanium + 2 L de Titansteel donnent 1 000 L de plasma de Runite : 122 880 EU/t, 1,6 s, démarrage 300 M",
+    "ligne": 487
+  },
+  "C9734": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": "GGMaterial.lightNaquadahFuel.getFluidOrGas(780),",
+    "fait": "780 L de Light Naquadah Fuel + 360 L de Heavy Naquadah Fuel donnent 100 L de Naquadah Based Liquid Fuel Mk-I : 30 720 EU/t, 25 s, démarrage 320 M",
+    "ligne": 626
+  },
+  "C9735": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Gold.getMolten(1 * INGOTS), Materials.Arsenic.getMolten(1 * INGOTS))",
+    "fait": "144 L de Gold + 144 L d’Arsenic donnent 144 L de plasma de Silver : 49 152 EU/t, 0,8 s, démarrage 350 M",
+    "ligne": 254
+  },
+  "C9736": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Tantalum.getMolten(1 * INGOTS), Materials.Zinc.getPlasma(72))",
+    "fait": "144 L de Tantalum + 72 L de plasma de Zinc donnent 144 L de plasma de Bismuth : 98 304 EU/t, 0,8 s, démarrage 350 M",
+    "ligne": 270
+  },
+  "C9737": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Silicon.getMolten(1 * NUGGETS), Materials.Magnesium.getMolten(1 * NUGGETS))",
+    "fait": "16 L de Silicon + 16 L de Magnesium donnent 144 L de plasma d’Iron : 7 680 EU/t, 1,6 s, démarrage 360 M",
+    "ligne": 69
+  },
+  "C9738": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Silver.getMolten(1 * NUGGETS), Materials.Lithium.getMolten(1 * NUGGETS))",
+    "fait": "16 L de Silver + 16 L de Lithium donnent 16 L d’Indium : 24 576 EU/t, 1,6 s, démarrage 380 M",
+    "ligne": 230
+  },
+  "C9739": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Iridium.getMolten(1 * INGOTS), Materials.Fluorine.getGas(500))",
+    "fait": "144 L d’Iridium + 500 L de Fluorine donnent 144 L de plasma de Radon : 98 304 EU/t, 1,6 s, démarrage 450 M",
+    "ligne": 278
+  },
+  "C9740": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Potassium.getMolten(1 * NUGGETS), Materials.Fluorine.getGas(1 * INGOTS))",
+    "fait": "16 L de Potassium + 144 L de Fluorine donnent 144 L de plasma de Nickel : 30 720 EU/t, 0,8 s, démarrage 480 M",
+    "ligne": 77
+  },
+  "C9742": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/processingLoaders/AdditionalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Plutonium.getMolten(3 * NUGGETS), Materials.Beryllium.getMolten(3 * NUGGETS))",
+    "fait": "48 L de Plutonium + 48 L de Beryllium donnent 48 L de Californium : 49 152 EU/t, 12 s, démarrage 480 M",
+    "ligne": 393
+  },
+  "C9743": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Plutonium241.getMolten(1 * INGOTS), Materials.Hydrogen.getGas(2_000))",
+    "fait": "144 L de Plutonium 241 + 2 000 L d’Hydrogen donnent 144 L de plasma d’Americium : 98 304 EU/t, 3,2 s, démarrage 500 M",
+    "ligne": 286
+  },
+  "C9744": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": "MaterialsElements.getInstance().NEON.getFluidStack(1 * INGOTS))",
+    "fait": "144 L de Cobalt + 144 L de Neon donnent 144 L de Rubidium : 98 304 EU/t, 1,2 s, démarrage 500 M",
+    "ligne": 296
+  },
+  "C9745": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderGTNH.java",
+    "extrait": ".fluidInputs(Materials.Plutonium241.getMolten(1 * INGOTS), Materials.Helium.getGas(1_000))",
+    "fait": "144 L de Plutonium 241 + 1 000 L d’Helium donnent 144 L de Curium : 98 304 EU/t, 4,8 s, démarrage 500 M",
+    "ligne": 35
+  },
+  "C9746": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderNuclear.java",
+    "extrait": "MaterialsElements.getInstance().CURIUM.getFluidStack(1 * INGOTS),",
+    "fait": "144 L de Curium + 144 L de plasma d’Americium donnent 144 L de plasma de Xenon : 491 520 EU/t, 0,8 s, démarrage 500 M",
+    "ligne": 498
+  },
+  "C9747": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderNuclear.java",
+    "extrait": "new FluidStack(MaterialsElements.getInstance().XENON.getPlasma(), 1 * INGOTS),",
+    "fait": "144 L de plasma de Xenon + 1 000 L de plasma de Runite donnent 1 000 L de plasma d’Advanced Nitinol : 491 520 EU/t, 0,8 s, démarrage 500 M",
+    "ligne": 508
+  },
+  "C9748": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderNuclear.java",
+    "extrait": "new FluidStack(MaterialsElements.STANDALONE.ADVANCED_NITINOL.getPlasma(), 72),",
+    "fait": "72 L de plasma d’Advanced Nitinol + 2 L de Tartarite donnent 1 000 L de plasma de Celestial Tungsten : 491 520 EU/t, 0,4 s, démarrage 500 M",
+    "ligne": 518
+  },
+  "C9749": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Americium.getMolten(1 * INGOTS), Materials.Naquadria.getMolten(1 * INGOTS))",
+    "fait": "144 L d’Americium + 144 L de Naquadria donnent 144 L de Neutronium : 122 880 EU/t, 12 s, démarrage 600 M",
+    "ligne": 133
+  },
+  "C9750": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/processingLoaders/AdditionalRecipes.java",
+    "extrait": "WerkstoffLoader.Californium.getMolten(2 * NUGGETS),",
+    "fait": "32 L de Californium + 720 L de Calcium donnent 720 L d’Oganesson : 49 152 EU/t, 24 s, démarrage 600 M",
+    "ligne": 402
+  },
+  "C9752": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderGTNH.java",
+    "extrait": "Materials.Fluorine.getGas(1_000),",
+    "fait": "1 000 L de Fluorine + 144 L de Selenium donnent 288 L de plasma de Technetium : 196 608 EU/t, 3,2 s, démarrage 800 M",
+    "ligne": 71
+  },
+  "C9753": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "GGMaterial.enrichedNaquadahAlloy.getMolten(1 * INGOTS),",
+    "fait": "144 L d’Enriched Naquadah Alloy + 250 L d’Oganesson donnent 36 L de Metastable Oganesson : 491 520 EU/t, 30 s, démarrage 1 G",
+    "ligne": 1507
+  },
+  "C9754": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": ".fluidInputs(Materials.Radon.getPlasma(100), Materials.Nitrogen.getPlasma(100))",
+    "fait": "100 L de plasma de Radon + 100 L de plasma de Nitrogen donnent 100 L de plasma de Neptunium : 1 966 080 EU/t, 30 s, démarrage 1 G",
+    "ligne": 410
+  },
+  "C9755": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": ".fluidInputs(Materials.Americium.getPlasma(100), Materials.Boron.getPlasma(100))",
+    "fait": "100 L de plasma d’Americium + 100 L de plasma de Boron donnent 100 L de plasma de Fermium : 1 966 080 EU/t, 30 s, démarrage 1 G",
+    "ligne": 418
+  },
+  "C9758": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": "MaterialsElements.STANDALONE.DRAGON_METAL.getFluidStack(1 * INGOTS),",
+    "fait": "144 L de Dragonblood + 288 L de Rhugnor donnent 36 L d’Hypogen : 1 966 080 EU/t, 6 min 49,6 s, démarrage 1,2 G",
+    "ligne": 306
+  },
+  "C9759": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": ".fluidInputs(Materials.Infinity.getMolten(1 * INGOTS), MaterialsAlloy.QUANTUM.getFluidStack(2 * INGOTS))",
+    "fait": "144 L d’Infinity + 288 L de Quantum donnent 144 L de Rhugnor : 491 520 EU/t, 25,6 s, démarrage 2 G",
+    "ligne": 316
+  },
+  "C9760": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": "Materials.QuarkGluonPlasma.getFluid(1 * HALF_INGOTS),",
+    "fait": "72 L de Quark Gluon Plasma + 576 L de Quantum donnent 576 L de Rhugnor : 7 864 320 EU/t, 2,5 s, démarrage 2 G",
+    "ligne": 326
+  },
+  "C9761": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Lutetium.getMolten(4 * INGOTS), Materials.Vanadium.getMolten(4 * INGOTS))",
+    "fait": "576 L de Lutetium + 576 L de Vanadium donnent 576 L de plasma de Plutonium 241 : 3 932 160 EU/t, 0,2 s, démarrage 6 G",
+    "ligne": 304
+  },
+  "C9762": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Tellurium.getMolten(4 * INGOTS), Materials.Zinc.getMolten(4 * INGOTS))",
+    "fait": "576 L de Tellurium + 576 L de Zinc donnent 576 L de plasma de Lead : 3 932 160 EU/t, 0,2 s, démarrage 6 G",
+    "ligne": 312
+  },
+  "C9763": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Osmium.getMolten(4 * INGOTS), Materials.Silicon.getMolten(4 * INGOTS))",
+    "fait": "576 L d’Osmium + 576 L de Silicon donnent 576 L de plasma de Thorium : 3 932 160 EU/t, 0,2 s, démarrage 6 G",
+    "ligne": 320
+  },
+  "C9764": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Redstone.getPlasma(4 * INGOTS), Materials.Ichorium.getMolten(4 * INGOTS))",
+    "fait": "576 L de plasma de Redstone + 576 L d’Ichorium donnent 576 L d’Unformed Hexanite : 3 932 160 EU/t, 1,6 s, démarrage 6 G",
+    "ligne": 328
+  },
+  "C9765": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": ".fluidInputs(Materials.Copper.getPlasma(4 * INGOTS), WerkstoffLoader.Oganesson.getFluidOrGas(1_000))",
+    "fait": "576 L de plasma de Copper + 1 000 L d’Oganesson donnent 576 L de Metastable Oganesson : 7 864 320 EU/t, 5 s, démarrage 6 G",
+    "ligne": 1517
+  },
+  "C9766": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": "new FluidStack(MaterialsElements.getInstance().XENON.getPlasma(), 4 * INGOTS),",
+    "fait": "576 L de plasma de Xenon + 576 L d’Yttrium donnent 576 L de plasma de Neptunium : 7 864 320 EU/t, 1,6 s, démarrage 6 G",
+    "ligne": 428
+  },
+  "C9767": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderChemicalSkips.java",
+    "extrait": "new FluidStack(MaterialsElements.STANDALONE.FORCE.getPlasma(), 4 * INGOTS),",
+    "fait": "576 L de plasma de Force + 576 L de Rubidium donnent 576 L de plasma de Fermium : 7 864 320 EU/t, 1,6 s, démarrage 6 G",
+    "ligne": 438
+  },
+  "Q9600": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/StartingFusion-AAAAAAAAAAAAAAAAAAAEvA==.json",
+    "extrait": "Using more fluid hatches means you need less fusion casings.",
+    "fait": "Plus de hatches à fluides, moins de casings",
+    "ligne": 28
+  },
+  "Q9601": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/StartingFusion-AAAAAAAAAAAAAAAAAAAEvA==.json",
+    "extrait": "capacity of 10M EU and draws up to 2048 EU/t",
+    "fait": "MK I : 10 M EU et 2 048 EU/t par Energy Hatch",
+    "ligne": 28
+  },
+  "Q9602": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/FusionReactorMKI-AAAAAAAAAAAAAAAAAAAErQ==.json",
+    "extrait": "capacity of 20M EU and draws up to 8192 EU/t",
+    "fait": "MK II : 20 M EU et 8 192 EU/t par Energy Hatch",
+    "ligne": 36
+  },
+  "Q9603": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/UpgradingtheReac-AAAAAAAAAAAAAAAAAAAErg==.json",
+    "extrait": "capacity of 40M EU and draws up to 32768 EU/t",
+    "fait": "MK III : 40 M EU et 32 768 EU/t par Energy Hatch",
+    "ligne": 28
+  },
+  "Q9604": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/OptionalTier1Fus-AAAAAAAAAAAAAAAAAAAMXA==.json",
+    "extrait": "Osmium from the platline is quite power-hungry",
+    "fait": "Osmium par fusion : utile pour son débit",
+    "ligne": 20
+  },
+  "Q9605": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/OptionalTier3Fus-AAAAAAAAAAAAAAAAAAAMeQ==.json",
+    "extrait": "this is a relatively popular, non-forced fusion recipe",
+    "fait": "Indium par fusion : facultatif mais répandu",
+    "ligne": 20
+  },
+  "Q9606": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/OptionalTier3Fus-AAAAAAAAAAAAAAAAAAAMeQ==.json",
+    "extrait": "Oganesson will save you power on EBF recipes",
+    "fait": "Oganesson : gaz pour l’EBF et les Void Miners",
+    "ligne": 20
+  },
+  "Q9607": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/FusingAmericiuma-AAAAAAAAAAAAAAAAAAAMdQ==.json",
+    "extrait": "batch craft both of these in your new t2 Fusion Reactor",
+    "fait": "Americium et Tritanium : à faire par gros lots",
+    "ligne": 20
+  },
+  "Q9608": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/BoronicFusion-Tfb8JzstRNuiSV6CKgTNRQ==.json",
+    "extrait": "You will need 3.75 reactors with this recipe to feed 1 reactor with the next step.",
+    "fait": "3,75 réacteurs de Boron pour un réacteur de Neon",
+    "ligne": 20
+  },
+  "Q9609": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/CalciumBottlenec-9j1Iwd3KRG6jqLI9m6YDKQ==.json",
+    "extrait": "You will need 2.13 reactors with this recipe to feed 1 reactor with the next step.",
+    "fait": "2,13 réacteurs de Calcium pour un réacteur de Neon",
+    "ligne": 20
+  },
+  "Q9610": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/ForcePlasmaTheMk-tSCw6KSbR8a4TCNWlrmkYQ==.json",
+    "extrait": "1 Neon reactor feeds nearly 7 Force reactors",
+    "fait": "Un réacteur de Neon nourrit presque 7 réacteurs de Force",
+    "ligne": 24
+  },
+  "Q9611": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/AMERICA-Qrjs7uh5TcSveEbaFnXFog==.json",
+    "extrait": "probably the best choice for XL Plasma Turbines as a 1-recipe powergen setup",
+    "fait": "Plasma d’Americium : le meilleur en une recette pour les XL",
+    "ligne": 20
+  },
+  "Q9612": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/SmallerFusionIsB-AAAAAAAAAAAAAAAAAAAMeg==.json",
+    "extrait": "covers a 3x3 chunk space",
+    "fait": "Compact Fusion : 3 × 3 chunks",
+    "ligne": 24
+  },
+  "Q9613": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/SmallerFusionIsB-AAAAAAAAAAAAAAAAAAAMeg==.json",
+    "extrait": "deep into MK3 fusion, perhaps even MK4",
+    "fait": "Compact Fusion : à construire vers le MK III ou IV",
+    "ligne": 24
+  },
+  "Q9614": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/EstablishmentofF-AAAAAAAAAAAAAAAAAAAMhg==.json",
+    "extrait": "They only become really useful later on, at the MK3 stage",
+    "fait": "Chaînes de plasma : utiles à partir du MK III",
+    "ligne": 24
+  },
+  "Q9615": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/FusionEuropium-AAAAAAAAAAAAAAAAAAAMWg==.json",
+    "extrait": "7,077,888 EU per ingot of Europium",
+    "fait": "Europium : 7 077 888 EU et 14,4 s par lingot",
+    "ligne": 20
+  },
+  "Q9616": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/TimeforAnotherRe-AAAAAAAAAAAAAAAAAAAEsw==.json",
+    "extrait": "putting it through a turbine, you will get americium in the liquid state",
+    "fait": "Plasma d’Americium : la turbine rend de l’Americium liquide",
+    "ligne": 20
+  },
+  "Q9617": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/HowMuchPowerFrom-AAAAAAAAAAAAAAAAAAAMWw==.json",
+    "extrait": "640,000 EU/t at 100% efficiency",
+    "fait": "MK I au plasma d’Helium : 640 000 EU/t",
+    "ligne": 20
+  },
+  "Q9618": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/TinPlasmaFromT2-AAAAAAAAAAAAAAAAAAAMcg==.json",
+    "extrait": "2,700,000 EU/t",
+    "fait": "MK II au plasma de Tin : 2 700 000 EU/t",
+    "ligne": 20
+  },
+  "Q9619": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/XLTurboPlasmaTur-dQ1k0UZVR8ObXotgcryKbw==.json",
+    "extrait": "huge penalty of 86.1%",
+    "fait": "XL Turbo Plasma Turbine : pénalité sur le plasma d’Helium",
+    "ligne": 25
+  },
+  "Q9620": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/OptionalTier1Fus-AAAAAAAAAAAAAAAAAAAMXA==.json",
+    "extrait": "you can try this for your Solar Panels and other things",
+    "fait": "Sunnarium par fusion : pour les Solar Panels",
+    "ligne": 20
+  }
+}

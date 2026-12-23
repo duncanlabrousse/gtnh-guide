@@ -1,0 +1,194 @@
+{
+  "fusion-forme": {
+    "alt": "Un anneau de 15 blocs sur 15 et 3 de haut. Les coils courent au milieu, le contrôleur est sur le bord intérieur, les Energy Hatches dans les courbes, les Input Hatches au-dessus et en dessous.",
+    "symboles": {
+      "c": "coil",
+      "i": "hatch-entree-fluide",
+      "x": "hatch-sortie-fluide",
+      "e": "hatch-energie",
+      "K": "controleur-multibloc:n"
+    },
+    "noms": {
+      "#": "LuV Machine Casing",
+      "c": "Superconducting Coil Block",
+      "K": "Fusion Control Computer Mk-I"
+    },
+    "vues": [
+      {
+        "titre": "L'anneau complet",
+        "etages": [
+          [
+            "...............",
+            "......i#i......",
+            "....##...##....",
+            "...#.......#...",
+            "..#.........#..",
+            "..#.........#..",
+            ".i...........i.",
+            ".#...........#.",
+            ".i...........i.",
+            "..#.........#..",
+            "..#.........#..",
+            "...#.......#...",
+            "....##...##....",
+            "......i#i......",
+            "..............."
+          ],
+          [
+            "......x#x......",
+            "....##ccc##....",
+            "...eccx#xcce...",
+            "..ece#...#ece..",
+            ".#ce.......ec#.",
+            ".#c#.......#c#.",
+            "xcx.........xcx",
+            "#c#.........#c#",
+            "xcx.........xcx",
+            ".#c#.......#c#.",
+            ".#ce.......ec#.",
+            "..ece#...#ece..",
+            "...eccxKxcce...",
+            "....##ccc##....",
+            "......x#x......"
+          ],
+          [
+            "...............",
+            "......i#i......",
+            "....##...##....",
+            "...#.......#...",
+            "..#.........#..",
+            "..#.........#..",
+            ".i...........i.",
+            ".#...........#.",
+            ".i...........i.",
+            "..#.........#..",
+            "..#.........#..",
+            "...#.......#...",
+            "....##...##....",
+            "......i#i......",
+            "..............."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 7,
+            "y": 2.6,
+            "z": 12,
+            "texte": "Contrôleur"
+          },
+          {
+            "x": 3,
+            "y": 2.6,
+            "z": 2,
+            "texte": "Énergie"
+          },
+          {
+            "x": 13,
+            "y": 3.4,
+            "z": 7,
+            "texte": "Entrées"
+          },
+          {
+            "x": 7,
+            "y": 2.2,
+            "z": 0,
+            "texte": "Sorties"
+          }
+        ],
+        "angle": [
+          -0.5,
+          0.8
+        ]
+      }
+    ]
+  },
+  "fusion-reseau": {
+    "alt": "Coupe du côté sud de l'anneau. Un câble vert pose deux Fluid Export Bus sur deux Input Hatches, redescend vers une Output Hatch ME, puis rejoint une ME Interface du réseau principal par un Fluid Storage Bus et une Quartz Fiber.",
+    "canaux": 1,
+    "symboles": {
+      "c": "coil",
+      "i": "hatch-entree-fluide",
+      "e": "hatch-energie",
+      "f": "cable-eu",
+      "K": "controleur-multibloc:n",
+      "o": "hatch-me-fluide:s@B",
+      "v": "smart@B+export-bus-fluide:b",
+      "t": "smart@B+storage-bus-fluide:e",
+      "q": "smart@B+fibre:e"
+    },
+    "noms": {
+      "#": "LuV Machine Casing",
+      "c": "Superconducting Coil Block",
+      "K": "Fusion Control Computer Mk-I"
+    },
+    "vues": [
+      {
+        "titre": "Le côté du contrôleur, vu du sud",
+        "etages": [
+          [
+            ".#.......#.",
+            "..##...##..",
+            "....###....",
+            "...........",
+            "...........",
+            "..........."
+          ],
+          [
+            "ec##...##ce",
+            "fecc#K#ccef",
+            "..##ccc##..",
+            "....##o....",
+            "......btI..",
+            ".......qSSS"
+          ],
+          [
+            ".#.......#.",
+            "..##...##..",
+            "....i#i....",
+            "...........",
+            "......b....",
+            "..........."
+          ],
+          [
+            "...........",
+            "...........",
+            "....vbv....",
+            "......b....",
+            "......b....",
+            "..........."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 5,
+            "y": 4.4,
+            "z": 2,
+            "texte": "Entrées"
+          },
+          {
+            "x": 6,
+            "y": 1.9,
+            "z": 4.6,
+            "texte": "Sortie ME"
+          },
+          {
+            "x": 9.6,
+            "y": 2.4,
+            "z": 4,
+            "texte": "Vers le réseau principal"
+          },
+          {
+            "x": 0,
+            "y": 2.4,
+            "z": 1,
+            "texte": "Courant EU"
+          }
+        ],
+        "angle": [
+          -0.5,
+          0.55
+        ]
+      }
+    ]
+  }
+}
