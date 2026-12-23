@@ -1,0 +1,366 @@
+{
+  "C5200": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/generators/MTESteamTurbine.java",
+    "extrait": "return 6 + this.mTier;",
+    "fait": "Steam Turbine : 6 + tier litres de vapeur par opération",
+    "ligne": 82
+  },
+  "C5201": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/generators/MTESteamTurbine.java",
+    "extrait": "return GTModHandler.isAnySteam(aLiquid) ? 3 : 0;",
+    "fait": "Steam Turbine : 3 EU par opération",
+    "ligne": 93
+  },
+  "C5202": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "\"Basic Combustion Generator\",",
+    "fait": "Combustion Generator LV : 95 % de rendement (lignes suivantes)",
+    "ligne": 9089
+  },
+  "C5203": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "\"Turbo Combustion Generator\",",
+    "fait": "Combustion Generator HV : 85 %, dernier tier de la famille (lignes suivantes)",
+    "ligne": 9103
+  },
+  "C5204": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "\"Basic Gas Turbine\", 1, 95)",
+    "fait": "Gas Turbine LV : 95 %",
+    "ligne": 9110
+  },
+  "C5205": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "\"Turbo Gas Turbine\", 3, 85)",
+    "fait": "Gas Turbine HV : 85 %",
+    "ligne": 9116
+  },
+  "C5206": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "\"Turbo Gas Turbine II\", 4, 60)",
+    "fait": "Turbo Gas Turbine II (EV) : 60 %",
+    "ligne": 9119
+  },
+  "C5207": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "\"Turbo Gas Turbine III\", 5, 50)",
+    "fait": "Turbo Gas Turbine III (IV) : 50 %",
+    "ligne": 9122
+  },
+  "C5208": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicGenerator.java",
+    "extrait": "isAllowedToWork() ? V[mTier] : 0L",
+    "fait": "Générateur simple : il sort la tension de son tier ; éteint au Soft Mallet, il ne sort rien",
+    "ligne": 163
+  },
+  "C5209": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicGenerator.java",
+    "extrait": "(maxEUStore() - aBaseMetaTileEntity.getUniversalEnergyStored()) / tFuelValue);",
+    "fait": "Générateur simple : il ne brûle que si sa réserve interne a de la place",
+    "ligne": 211
+  },
+  "C5210": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeBoilerBronze.java",
+    "extrait": "EUT_GENERATED = 480;",
+    "fait": "Large Bronze Boiler : vapeur équivalente à 480 EU/t",
+    "ligne": 11
+  },
+  "C5211": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeBoilerSteel.java",
+    "extrait": "EUT_GENERATED = 1200;",
+    "fait": "Large Steel Boiler : vapeur équivalente à 1 200 EU/t",
+    "ligne": 11
+  },
+  "C5213": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeBoilerTungstenSteel.java",
+    "extrait": "EUT_GENERATED = 19200;",
+    "fait": "Large Tungstensteel Boiler : équivalent de 19 200 EU/t, en vapeur surchauffée",
+    "ligne": 11
+  },
+  "C5214": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeCombustionEngine.java",
+    "extrait": "BOOSTED_OUTPUT_EU = 6144;",
+    "fait": "Large Combustion Engine : 6 144 EU/t avec oxygène",
+    "ligne": 65
+  },
+  "C5215": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEExtremeCombustionEngine.java",
+    "extrait": "DEFAULT_OUTPUT_EU = 10900;",
+    "fait": "Extreme Combustion Engine : 10 900 EU/t de base",
+    "ligne": 66
+  },
+  "C5216": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEExtremeCombustionEngine.java",
+    "extrait": "BOOSTED_OUTPUT_EU = 32700;",
+    "fait": "Extreme Combustion Engine : 32 700 EU/t avec oxygène liquide",
+    "ligne": 68
+  },
+  "C5217": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setFuel(MaterialBuilder.FuelType.Gas, 360)",
+    "fait": "Benzene : 360 EU par litre",
+    "ligne": 5816
+  },
+  "C5218": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/item/chemistry/RecipeLoaderGenericChem.java",
+    "extrait": "cellNitrobenzene",
+    "fait": "Nitrobenzene : 1 600 EU par litre (lignes suivantes du même bloc)",
+    "ligne": 172
+  },
+  "C5219": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setFuel(MaterialBuilder.FuelType.Diesel, 480)",
+    "fait": "Diesel : 480 EU par litre",
+    "ligne": 4878
+  },
+  "C5220": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setFuel(MaterialBuilder.FuelType.Diesel, 1_000)",
+    "fait": "Cetane-Boosted Diesel : 1 000 EU par litre",
+    "ligne": 11072
+  },
+  "C5223": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/tileentities/MTESOFuelCellMK1.java",
+    "extrait": "EU_PER_TICK = 2048;",
+    "fait": "SOFC Mk I : 2 048 EU/t",
+    "ligne": 60
+  },
+  "C5224": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.GasTurbine.get(1L),",
+    "fait": "Contrôleur de Large Gas Turbine : Hull EV et circuits EV (lignes suivantes)",
+    "ligne": 3615
+  },
+  "C5225": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.LargeCombustionEngine.get(1L),",
+    "fait": "Contrôleur de Large Combustion Engine : Hull EV, 1 circuit IV et 1 câble de Tungstensteel (lignes suivantes)",
+    "ligne": 3788
+  },
+  "C5226": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.ExtremeCombustionEngine.get(1L),",
+    "fait": "Contrôleur d’Extreme Combustion Engine : Hull IV et 1 circuit LuV (lignes suivantes)",
+    "ligne": 3800
+  },
+  "C5227": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/TurbineStatCalculator.java",
+    "extrait": "return 0.5F + (0.5F + turbine.getToolCombatDamage(item)) * 0.1F;",
+    "fait": "Le rendement d’une grande turbine vient du rotor",
+    "ligne": 37
+  },
+  "C5228": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbineGas.java",
+    "extrait": "if (tEU > getMaximumOutput()) {",
+    "fait": "Large Gas Turbine : puissance plafonnée par le Dynamo Hatch",
+    "ligne": 186
+  },
+  "C5229": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "if (totalOutput < aEU || (aFoundMixedDynamos && !aAllowMixedVoltageDynamos)) {",
+    "fait": "Un multibloc qui produit plus que ses Dynamo Hatches n’acceptent explose",
+    "ligne": 1625
+  },
+  "C5230": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "aMetaTileEntity instanceof MTEHatchDynamo hatch && hatch.maxAmperesOut() <= 4",
+    "fait": "Multibloc ordinaire : Dynamo Hatch de 4 A au plus",
+    "ligne": 2339
+  },
+  "C5231": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/recipeLoaders/Crafting.java",
+    "extrait": "GTModHandler.addCraftingRecipe(TileEntities.sofc1.getStackForm(1), mk1_recipe);",
+    "fait": "SOFC Mk I : contrôleur en circuits et Hull HV (lignes précédentes)",
+    "ligne": 34
+  },
+  "C5232": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/TurbineStatCalculator.java",
+    "extrait": "return tStats.getSpeedMultiplier() * tMaterial.mToolSpeed * 50F;",
+    "fait": "La puissance d’une grande turbine vient du rotor",
+    "ligne": 72
+  },
+  "C5233": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeCombustionEngine.java",
+    "extrait": "boostEu = depleteInput(getBooster(2L * getAdditiveFactor()));",
+    "fait": "Large Combustion Engine : 2 L d’oxygène par tick",
+    "ligne": 269
+  },
+  "Q5200": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ChoicesChoices-AAAAAAAAAAAAAAAAAAAIXw==.json",
+    "extrait": "You can use Steam up to IV, but beyond MV it gets pretty painful",
+    "fait": "La vapeur tient jusqu’en IV mais devient pénible après le MV ; liste des carburants par tier",
+    "ligne": 20
+  },
+  "Q5201": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/LightFuelPower-AAAAAAAAAAAAAAAAAAALsA==.json",
+    "extrait": "you will want 4 of these feeding it power",
+    "fait": "Light Fuel : quatre Combustion Generators LV pour le premier Electric Blast Furnace",
+    "ligne": 20
+  },
+  "Q5202": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/MVSteamTurbine-AAAAAAAAAAAAAAAAAAAAWQ==.json",
+    "extrait": "the Steam itself needs big pipes to carry it around",
+    "fait": "Vapeur en MV : rendement en baisse et gros tuyaux",
+    "ligne": 20
+  },
+  "Q5203": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/TheChurchofBenze-AAAAAAAAAAAAAAAAAAAHTQ==.json",
+    "extrait": "Benzene is renewable from trees",
+    "fait": "Benzene : renouvelable par les arbres, dès le MV",
+    "ligne": 20
+  },
+  "Q5204": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/Diesel-AAAAAAAAAAAAAAAAAAALtw==.json",
+    "extrait": "It should be automated as soon as possible",
+    "fait": "Diesel : à automatiser dès le MV",
+    "ligne": 20
+  },
+  "Q5205": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/HVSteamTurbine-AAAAAAAAAAAAAAAAAAAFew==.json",
+    "extrait": "is a nightmare",
+    "fait": "Vapeur seule en HV : déconseillée",
+    "ligne": 24
+  },
+  "Q5206": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/EvenBetterDiesel-AAAAAAAAAAAAAAAAAAAK4w==.json",
+    "extrait": "In HV, you unlock yet another generator, but also Cetane-Boosted Diesel",
+    "fait": "Cetane-Boosted Diesel : débloqué en HV",
+    "ligne": 20
+  },
+  "Q5207": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/HowManyForestsDi-AAAAAAAAAAAAAAAAAAAK4g==.json",
+    "extrait": "get upgraded in HV, only in EV",
+    "fait": "Le Benzene ne s’améliore qu’en EV, avec le Nitrobenzene",
+    "ligne": 20
+  },
+  "Q5208": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/GeneratorPower-AAAAAAAAAAAAAAAAAAALrg==.json",
+    "extrait": "your main generator options will almost always be multiblocks",
+    "fait": "À partir de l’EV, les générateurs principaux sont des multiblocs",
+    "ligne": 24
+  },
+  "Q5209": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BiofortheMasses-AAAAAAAAAAAAAAAAAAAAFQ==/UpgradingYourBen-AAAAAAAAAAAAAAAAAAAMNw==.json",
+    "extrait": "recommended that you automate your Titanium processing line before you attempt this",
+    "fait": "Titane automatisé avant la Chemical Plant",
+    "ligne": 24
+  },
+  "Q5211": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/ThePathofFusion-AAAAAAAAAAAAAAAAAAAMUA==.json",
+    "extrait": "The first Fusion Reactor can be built in late LuV",
+    "fait": "Premier Fusion Reactor en fin de LuV",
+    "ligne": 20
+  },
+  "Q5212": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/HowMuchPowerFrom-AAAAAAAAAAAAAAAAAAAMWw==.json",
+    "extrait": "that equates to 640,000 EU/t at 100% efficiency",
+    "fait": "Helium Plasma d’un réacteur Mark I : 640 000 EU/t à 100 %",
+    "ligne": 20
+  },
+  "Q5213": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/LargeNaquadahRea-AAAAAAAAAAAAAAAAAAALhA==.json",
+    "extrait": "It consumes 2400 L/s of liquid air while running",
+    "fait": "Large Naquadah Reactor : naquadah liquide et air liquide",
+    "ligne": 20
+  },
+  "Q5214": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/MoreAdvancedReac-AAAAAAAAAAAAAAAAAAALDQ==.json",
+    "extrait": "Fluid Nukes, Vac Nukes",
+    "fait": "Réacteurs nucléaires avancés : Fluid Nukes et Vac Nukes",
+    "ligne": 26
+  },
+  "Q5215": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/IncompleteCombus-AAAAAAAAAAAAAAAAAAALlw==.json",
+    "extrait": "The max efficiency is 150%",
+    "fait": "Universal Chemical Fuel Engine (LuV) : diesel, gaz et carburants de fusée, avec Combustion Promoter",
+    "ligne": 20
+  },
+  "Q5216": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/PoweroftheSunatE-AAAAAAAAAAAAAAAAAAAGiA==.json",
+    "extrait": "It generates 2048 EU/t",
+    "fait": "Solar Panel EV : 2 048 EU/t",
+    "ligne": 28
+  },
+  "Q5217": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/PoweroftheSunatI-AAAAAAAAAAAAAAAAAAAGuA==.json",
+    "extrait": "This is probably the last tier it",
+    "fait": "Solar Panel IV : 8 192 EU/t, dernier tier intéressant",
+    "ligne": 24
+  },
+  "Q5218": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/WelcometothePlas-bNiieqPgSFqwFpC2DZkj-g==.json",
+    "extrait": "scaled up your setup to a Compact Fusion Reactor and XL Plasma Turbines",
+    "fait": "Chaînes de plasma : Compact Fusion Reactor et XL Plasma Turbines",
+    "ligne": 20
+  },
+  "Q5219": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/StartingFusion-AAAAAAAAAAAAAAAAAAAEvA==.json",
+    "extrait": "Europium is what you will need first to make it to ZPM",
+    "fait": "La fusion est obligatoire pour passer en ZPM",
+    "ligne": 28
+  },
+  "Q5220": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/SolidOxideFuelCe-AAAAAAAAAAAAAAAAAAALCw==.json",
+    "extrait": "while also generating 0 pollution",
+    "fait": "SOFC Mk I : sans pollution",
+    "ligne": 24
+  },
+  "Q5221": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/XLTurboGasTurbin-Ko5ln-tKSFiZZWtAmSWv8w==.json",
+    "extrait": "you have to upgrade it to Nitrobenzene",
+    "fait": "XL Turbo Gas Turbine : Nitrobenzene plutôt que Benzene",
+    "ligne": 25
+  }
+}
