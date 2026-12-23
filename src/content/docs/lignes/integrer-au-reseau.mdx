@@ -1,0 +1,235 @@
+---
+title: Intégrer une ligne au réseau
+description: La méthode pour brancher n'importe quelle ligne de production au réseau principal par un sous-réseau, à la commande ou en continu, avec deux montages types et une fiche à remplir.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : ajouter une ligne sans remplir ton réseau principal de produits intermédiaires, et sans lui prendre plus de quelques canaux.
+- **Tier conseillé** : EV, dès que tu as AE2.<Ref id="Q17" />
+- **Prérequis** : avoir lu [Sous-réseaux](/ae2/sous-reseaux/) et [Autocraft avec GregTech](/ae2/autocraft-gregtech/).
+- **À retenir** : une ligne se construit seule, se teste seule, puis se raccorde par **deux points** : une entrée et une sortie.
+
+Cette page donne la méthode. Pour deux lignes déjà calculées, voir [Ligne de rutile](/lignes/rutile/) et [Ligne de titane](/montages/ligne-titane/).
+
+## Étape 1 : choisir le type de ligne
+
+| Type | Qui la démarre | Bon pour | Limite |
+|---|---|---|---|
+| **À la commande** | Un pattern du réseau principal | Produit demandé de temps en temps, en quantité connue | Occupe un Crafting CPU jusqu'au retour du produit<Ref id="G12 G501" /> |
+| **Passive** | Le stock : elle tourne tant qu'il est bas | Produit consommé tous les jours : poussières, plastiques, acides | Il lui faut un plafond<Ref id="G1004" /> |
+| **Continue, en tuyaux** | Rien : elle coule | Un fluide, une seule recette, des machines côte à côte | Aucun choix de recette, aucun suivi dans le terminal |
+
+Pose-toi ces questions, dans l'ordre : <Conseil />
+
+1. **La ligne ne traite-t-elle que des fluides, toujours les mêmes ?** Fais-la en tuyaux. Ne montre à AE2 que le tank final.
+2. **Une sortie est-elle à chance ?** Évite d'en faire un pattern : AE2 attendrait un produit qui ne vient pas toujours.<Ref id="Q603" /> Prends la ligne passive.
+3. **Consommes-tu ce produit en permanence ?** Ligne passive.
+4. **Sinon**, ligne à la commande.
+
+Une ligne à plusieurs étapes peut mélanger les deux : passive vue du principal, mais avec son propre CPU et ses propres patterns à l'intérieur. C'est le cas du [rutile](/lignes/rutile/).
+
+### La ligne continue en deux mots
+
+Colle les machines ou relie-les par des tuyaux, active l'éjection automatique,<Ref id="C615 C616" /> et finis dans un Super Tank verrouillé sur son fluide.<Ref id="C2117" />
+Un ME Fluid Storage Bus sur ce tank suffit pour la rendre visible, pour un canal.<Ref id="Q703 C27" /> Tank plein, la machine ne peut plus vider sa sortie et attend. Le détail des tanks est dans [Réserves de liquides](/montages/reserves-de-liquides/).
+
+## Étape 2 : compter les canaux
+
+Un canal par appareil : Interface, bus, ME Drive, Level Emitter, Level Maintainer, terminal, Crafting CPU entier.<Ref id="C27 C28 C29 C30 C31 C49" />
+La Quartz Fiber n'en transporte pas.<Ref id="Q907" />
+
+| Sous-réseau | Limite | Source |
+|---|---|---|
+| Sans contrôleur | 8 appareils en tout. Au 9ᵉ, plus rien ne marche. | <Ref id="C07 C08" /> |
+| Avec un ME Controller | 32 canaux par face, 8 par câble normal | <Ref id="C02 C01" /> |
+
+Compte avant de poser. À 7 ou 8, prévois tout de suite le contrôleur : tu voudras un terminal pour dépanner. <Conseil />
+Côté principal, réserve 2 canaux par ligne : l'entrée et la sortie.
+
+## Étape 3 : l'énergie
+
+Il y a deux courants, à ne pas confondre.
+
+- **Le courant AE2 du sous-réseau** : une Quartz Fiber entre un câble de chaque réseau. Elle puise l'énergie dans le réseau d'en face, sans rien consommer.<Ref id="Q24 C905 C906" />
+- **Le courant EU des machines** : AE2 ne le fournit pas. Tire un câble EU par tension. Voir [Alimentation](/montages/alimentation/).
+
+Si le principal s'éteint, le sous-réseau s'éteint avec lui. C'est normal, et souvent préférable. <Conseil />
+
+## Montage A : la ligne à la commande
+
+Exemple : la machine 1 change A en B, la machine 2 change B en C. Le réseau principal ne connaît qu'un pattern : « A vers C ».
+
+<Schema id="ligne-commande" legende="En cyan, le réseau principal ; en vert, le sous-réseau, avec 4 canaux et aucun ME Drive. A part de la Dual Interface de gauche et C revient par celle de droite. B ne sort jamais du sous-réseau. En orange, le câble EU." />
+
+1. **Pose les deux machines**, face avant libre. Rien n'entre par la face avant.<Ref id="C618" />
+2. **Tire le câble vert** et pose un **ME Storage Bus** contre chaque machine. Filtre le premier sur A, le second sur B. Règle-les sur **Insert Only**.<Ref id="C6003" /> Ils sont le seul stockage de ce réseau.<Ref id="G902" />
+3. **Pose une ME Dual Interface verte** contre la face de sortie de la machine 1, et active l'éjection automatique. B entre dans le sous-réseau, donc dans la machine 2.<Ref id="G606 C615" />
+4. **Pose une plaque ME Dual Interface verte** au bout du câble, tournée vers l'extérieur.
+5. **Côté principal, pose une ME Dual Interface en bloc** face à cette plaque. Mets-y le pattern « A vers C ». Ce qu'elle pousse entre directement dans le stockage du sous-réseau.<Ref id="C904" />
+6. **Pose une autre ME Dual Interface du principal** contre la face de sortie de la machine 2, éjection automatique active. C doit entrer dans le réseau qui a commandé.<Ref id="G12" />
+7. **Ajoute la Quartz Fiber**, puis le câble EU.
+
+**Tu dois voir** : une commande de C fait descendre A, la machine 1 puis la machine 2 démarrent, et le CPU se libère à l'arrivée de C.
+
+À savoir pour l'adapter :
+
+- **Un fluide en entrée** demande un ME Fluid Storage Bus de plus sur la machine : le ME Storage Bus ne traite que les objets.<Ref id="C717 C718" />
+- **Un multibloc** se branche pareil : un Storage Bus sur l'Input Bus, un Fluid Storage Bus sur l'Input Hatch, et un Output Bus (ME) câblé au principal à la place de l'Interface de retour.<Ref id="G905 Q800" />
+- **Le plafond est naturel.** Machines pleines, l'Interface garde le reste et refuse tout nouveau pattern.<Ref id="C623" /> Rien n'est perdu.
+- **Deux recettes différentes dans la même ligne** : ajoute une Advanced Blocking Card dans la plaque du sous-réseau, et le Blocking Mode dans l'Interface aux patterns.<Ref id="Q905 C917" /> La carte ne bloque que sur ce que les bus **montrent**. Remets donc les ME Storage Bus en **Bidirectional**, et règle **Report Inaccessible Items** sur **Yes** : sinon, les entrées d'une machine simple restent invisibles et rien n'est bloqué.<Ref id="C6005 C6006 C6007 C6008" />
+
+Pour garder un stock de C, ajoute une ligne à un ME Level Maintainer du réseau principal.<Ref id="C1000 C1001" />
+
+## Montage B : la ligne passive
+
+La ligne a son propre stock. Elle prend la matière première au principal, produit jusqu'à son plafond, puis s'arrête.
+
+<Schema id="ligne-passive" legende="À gauche, les deux points de contact : l'Export Bus cyan fait entrer la matière première, le Storage Bus cyan lit le produit. Les deux visent la même ME Interface verte. Le Level Emitter, à droite de la machine, coupe la production au seuil." />
+
+1. **Pose le ME Drive vert** avec une cellule par produit, partitionnée. Une cellule partitionnée n'accepte que les objets de sa liste.<Ref id="C412" />
+2. **Pose un ME Export Bus vert** contre la machine, filtré sur la matière première. Il sert la machine tant qu'elle a de la place. Pour un fluide : un ME Fluid Export Bus.<Ref id="C733 C719" />
+3. **Pose une ME Interface verte** contre la face de sortie, éjection automatique active.<Ref id="C615 G606" />
+4. **Pose un ME Level Emitter** face à la machine, réglé sur le produit et sur **Emit when levels are below the limit**.<Ref id="C1017 C1038" /> Ajoute sur cette face une Machine Controller Cover en **Enable with Redstone**.<Ref id="C1036 C1037" /> C'est le plafond.
+5. **Pose l'Interface de liaison** au bout du câble vert. Laisse-la vierge : réglée pour garder un stock, elle ne montrerait plus que ses cases.<Ref id="C901" />
+6. **Côté principal, l'entrée** : un ME Export Bus contre cette Interface, filtré sur la matière première. Un bus posé contre une Interface vise tout le réseau derrière elle.<Ref id="C6001 C904" />
+7. **Côté principal, la sortie** : un ME Storage Bus contre la même Interface, filtré sur les produits, en **Strict** et **Extract Only**.<Ref id="C2305 C6002" />
+8. **Ajoute la Quartz Fiber** et le câble EU.
+
+**Tu dois voir** : la matière première descend dans le stock vert jusqu'à remplir sa cellule, pas plus. Le produit apparaît dans ton terminal principal. Au seuil, la machine s'arrête.
+
+### Pourquoi un Export Bus à l'entrée
+
+Un Storage Bus prioritaire pourrait aussi envoyer la matière première dans le sous-réseau. Mais les priorités ne trient que ce qui **entre** : elles ne déplacent pas ce qui est déjà rangé.<Ref id="G402" /> Quand la cellule verte est pleine, le surplus part dans le stockage général et y reste.
+L'Export Bus, lui, repuise dans ce stock dès qu'une place se libère. <Conseil />
+
+### Pourquoi Extract Only à la sortie
+
+Si ce bus accepte l'insertion avec une priorité haute, tout objet filtré qui entre dans le principal part dans le sous-réseau.<Ref id="C37" /> Avec une Overflow Void Card au bout, ton fer finirait détruit.<Ref id="C408" />
+
+## Les sous-produits
+
+Une ligne s'arrête dès qu'**une seule** de ses sorties n'a plus de place. Décide pour chacune, avant de construire :
+
+| Sous-produit | Que faire |
+|---|---|
+| Utile ailleurs | Ajoute-le au filtre du Storage Bus de sortie |
+| Utile dans la ligne | Garde-le dans le sous-réseau, avec sa propre cellule |
+| Sans valeur, ou en excès | Cellule partitionnée avec une Overflow Void Card : le surplus est détruit<Ref id="C408 Q402" /> |
+| À chance | Une cellule pour lui, mais jamais dans un pattern<Ref id="Q603" /> |
+
+L'Overflow Void Card va aussi dans une Fluid Storage Cell 1k.<Ref id="C6231" />
+Donne une cellule à chaque produit. Dans une cellule partagée, le plus abondant prend toute la place. L'Equal Distribution Card évite aussi ce blocage.<Ref id="G15" />
+
+## Plafonds et stocks
+
+| Tu veux… | Outil | Où |
+|---|---|---|
+| Garder un minimum d'un objet commandable | ME Level Maintainer : un seuil, un lot, 5 lignes pour un canal<Ref id="C35 C49" /> | Le réseau qui possède le pattern et un CPU libre<Ref id="C1003" /> |
+| Arrêter une machine passive | Level Emitter et Machine Controller Cover | Le sous-réseau |
+| Borner un surplus | Overflow Void Card | La cellule du produit |
+| Borner une matière première | La taille de sa cellule | Le sous-réseau |
+
+**Le seuil** : au moins un lot complet de la ligne qui consomme, plus ce qu'elle mange pendant que tu refais le stock.
+**Le lot** : quelques minutes de production. Un gros lot demande plus de Crafting Storage et occupe le CPU plus longtemps.<Ref id="C1012" /> <Conseil />
+
+*Exemple : tu consommes 540 par heure et tu veux une heure d'avance. Seuil : 540 au moins. Prends 1 024 pour être large.*
+
+Tous les réglages sont dans [Stocks minimum](/ae2/stocks-minimum/).
+
+## Priorités
+
+- **À l'insertion, la priorité la plus haute passe d'abord.**<Ref id="C37" />
+- **Dans un sous-réseau sans ME Drive**, garde la même priorité partout et filtre chaque Storage Bus. Un filtre évite plus d'erreurs qu'une priorité. <Conseil />
+- **Un Storage Bus de sortie en Extract Only** ne reçoit rien : sa priorité d'insertion ne compte plus.
+
+## Boucles fermées : amorcer
+
+Certaines lignes rendent leur réactif : le chlore du titane, l'acide du rutile. AE2 ne peut pas créer la première charge.
+
+1. **Calcule la charge** : quantité par recette × recettes par lot.
+2. **Dépose-la dans le sous-réseau**, pas dans le principal, où une autre ligne la prendrait.
+3. **Vérifie le bilan sur un lot** : la charge doit revenir entière. Sinon il y a une fuite, et il faut un appoint.
+4. **Ne montre pas ce fluide au principal** : laisse-le hors du filtre de sortie, en mode Strict.<Ref id="C2305" />
+
+Une boucle vide se lit dans le ME Level Maintainer : « Can't Craft ».<Ref id="C1011" />
+
+## Plusieurs machines pour la même recette
+
+- **Une ME Dual Interface par machine.** Autour d'une Dual Interface partagée en Blocking Mode, une seule machine occupée arrête l'envoi à toutes les autres.<Ref id="C6000" />
+- **Active le Blocking Mode** sur ces Interfaces. Le CPU les essaie dans l'ordre et saute celles qui sont occupées.<Ref id="C6004 C600" /> Sans lui, la première prend presque tout.
+- **Ou ajoute des Co-Processing Units** : le travail se répartit entre les Interfaces qui ont le même pattern.<Ref id="Q504" />
+
+## Tester avant la mise en service
+
+Fais ces essais dans l'ordre, **avant** de poser l'entrée côté principal.
+
+1. **Isolement** : ouvre le Network Visualization Tool sur le sous-réseau. Le principal ne doit pas s'afficher.<Ref id="Q903" />
+2. **Canaux** : tous les câbles ME Smart Cable montrent un trait par appareil.<Ref id="Q22" />
+3. **Une recette à la main** : dépose les ingrédients d'une seule recette dans le sous-réseau. Compare ce qui sort avec NEI.
+4. **Un lot complet** : aucune machine ne garde un reste, aucun CPU n'attend.
+5. **La sortie pleine** : baisse le plafond. La ligne doit s'arrêter, puis repartir seule.
+6. **La coupure** : retire puis repose la Quartz Fiber. La ligne reprend sans ton aide.
+7. **Raccorde**, puis surveille une heure. Aucun intermédiaire ne doit apparaître dans le terminal principal.
+
+## La fiche à remplir
+
+Recopie-la pour chaque ligne, sur un panneau ou dans un livre. À droite, la [ligne de rutile](/lignes/rutile/) sert d'exemple.
+
+| Question | Ta ligne | Exemple : rutile |
+|---|---|---|
+| Produit et débit voulu | | 540 Rutile Dust par heure |
+| Type | | passive pour le principal, patterns à l'intérieur |
+| Étape la plus lente | | Electrolyzer HV |
+| Entrées prises au principal | | Crushed Ilmenite |
+| Sorties montrées au principal | | Rutile Dust, Iron Dust, Ilmenite Slag |
+| Intermédiaires gardés | | Sulfuric Acid, Green Vitriol, cellules |
+| Boucle à amorcer, charge | | 32 000 L d'acide |
+| Sorties à chance | | Ilmenite Slag, hors pattern |
+| Surplus détruits | | Oxygen, Iron, Ilmenite Slag |
+| Plafond : outil, seuil, lot | | Level Maintainer, 1 024, 64 |
+| Canaux du sous-réseau, contrôleur ? | | 9, oui |
+| Canaux pris au principal | | 2 |
+| Tensions et puissance | | 2 000 EU/t en EV, 480 EU/t en HV |
+| Couleur du câble | | Lime |
+
+## Recommandé
+
+<Recommande>
+- **Une ligne, un sous-réseau, une couleur.** Tu sais d'où vient une panne d'un coup d'œil. <Conseil />
+- **Deux points de contact seulement** : une entrée filtrée, une sortie filtrée. <Conseil />
+- **Un ME Terminal dans chaque sous-réseau à patterns.** Le tien ne montre pas les intermédiaires. <Conseil />
+- **Calcule les machines avant de les poser** : temps de recette ÷ temps voulu entre deux produits.
+- **Un nom de ligne sur chaque Interface**, pour t'y retrouver dans l'Interface Terminal. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Une ME Interface en bloc du principal collée à un bloc AE2 du sous-réseau.** Les deux réseaux fusionnent.<Ref id="G904 G10" />
+- **Un Storage Bus de sortie sans filtre ni Strict.** Le principal verrait l'acide de la boucle et s'en servirait.<Ref id="C2305 Q408" />
+- **Une ligne passive sans plafond.** Elle finit par saturer le réseau.<Ref id="G1004" />
+- **Le même pattern des deux côtés**, dans le sous-réseau et dans le principal. Tu ne sais plus qui fabrique quoi. <Conseil />
+- **Raccorder avant d'avoir testé.** Une erreur de filtre se propage à tout ton stockage. <Conseil />
+</AEviter>
+
+## Pièges et pannes
+
+- **Le CPU attend sans fin.** Le produit est revenu dans le sous-réseau, pas dans le réseau qui a commandé.<Ref id="G12" />
+- **L'Interface ne pousse rien.** Les deux Interfaces sont sur le même réseau.<Ref id="C903" />
+- **La ligne passive s'arrête sous son plafond.** Regarde les sous-produits : une de leurs cellules est pleine.
+- **Tout le sous-réseau est noir.** Un 9ᵉ appareil sans contrôleur, ou la Quartz Fiber manque.<Ref id="C08 Q24" />
+- **Plus aucun canal, partout.** Le sous-réseau a son contrôleur et touche le principal : conflit de contrôleurs.<Ref id="C06" />
+- **Le principal voit une ligne vide.** L'Interface de liaison garde un stock, ou un ME Security Terminal lui refuse l'accès.<Ref id="C901 C914" />
+- **La ligne dort quand tu pars.** Un chunk déchargé ne fait rien tourner.<Ref id="Q1116 C1112" />
+
+## Sources
+
+<Sources />

@@ -1,0 +1,65 @@
+{
+  "C6000": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "if (isFluidInterface) return false;",
+    "fait": "ME Dual Interface en Blocking Mode : une seule machine voisine occupée bloque l’envoi à toutes",
+    "ligne": 1307
+  },
+  "C6001": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/InventoryAdaptor.java",
+    "extrait": "return new AdaptorDualityInterface(new WrapperMCISidedInventory(sided, d), (IInterfaceHost) te);",
+    "fait": "Un bus posé contre une ME Interface vise le réseau de cette Interface, pas ses cases",
+    "ligne": 266
+  },
+  "C6002": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.Read=Extract Only",
+    "fait": "Storage Bus : réglage Extract Only",
+    "ligne": 614
+  },
+  "C6003": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.Write=Insert Only",
+    "fait": "Storage Bus : réglage Insert Only",
+    "ligne": 615
+  },
+  "C6004": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/CraftingCPUCluster.java",
+    "extrait": "if (medium.isBusy()) {",
+    "fait": "Le CPU essaie les Interfaces dans l’ordre et saute celles qui sont occupées",
+    "ligne": 891
+  },
+  "C6005": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.ReportInaccessibleItemsYes=",
+    "fait": "Storage Bus : Report Inaccessible Items sur Yes montre aussi ce qui ne peut pas être extrait",
+    "ligne": 669
+  },
+  "C6006": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/MEMonitorIInventory.java",
+    "extrait": "final ItemStack newIS = !is.isExtractable() && this.getMode() == StorageFilter.EXTRACTABLE_ONLY ? null",
+    "fait": "Par défaut, le Storage Bus ne montre pas les objets qu’il ne peut pas extraire",
+    "ligne": 137
+  },
+  "C6007": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "return side != mMainFacing && aIndex >= getOutputSlot() && aIndex < getOutputSlot() + mOutputItems.length;",
+    "fait": "Machine simple : seules les cases de sortie peuvent être vidées de l’extérieur",
+    "ligne": 988
+  },
+  "C6008": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/MEInventoryHandler.java",
+    "extrait": "if (!this.hasReadAccess && !isVisible()) {",
+    "fait": "Storage Bus en Insert Only : son contenu est caché au réseau, par défaut",
+    "ligne": 134
+  }
+}
