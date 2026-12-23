@@ -1,0 +1,299 @@
+---
+title: Automatiser l'Assembly Line
+description: "Data Sticks, Data Bank, ordre des bus et des fluides, sous-réseau AE2, composants LuV à UV, Advanced et Component Assembly Line en 2.9.3."
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : commander un moteur ou un Field Generator depuis le terminal, sans ranger les bus à la main.
+- **Tier conseillé** : prépare le montage en IV, avec ta première Assembly Line. Il sert ensuite jusqu'en UV.
+- **Prérequis** : une Assembly Line formée, voir [IV](/progression/iv/) pour sa forme et son coût. Un autocraft qui tourne et la méthode des [sous-réseaux](/ae2/sous-reseaux/).
+- **À retenir** : un objet par bus, dans l'ordre de NEI. Des Input Bus ULV et des priorités décroissantes font ce tri pour toutes les recettes. Le Crafting Input Bus (ME), lui, ne marche pas sur cette machine.
+
+| Quand | Ce que tu fais |
+|---|---|
+| EV | Tu lis, et tu gardes un exemplaire de chaque pièce IV pour le scan |
+| IV | Assembly Line, sous-réseau, patterns des pièces LuV |
+| LuV | Allonge à 12 tranches, Advanced Data Access Hatch, seconde ligne |
+| ZPM | Data Bank, troisième fluide pour les pièces UV |
+| UV | Component Assembly Line pour les gros volumes |
+
+## Les Data Sticks
+
+### Scanner
+
+Le Data Stick va dans l'emplacement spécial du Scanner, l'objet à étudier en entrée. L'objet est consommé.<Ref id="C8434" /> Le Scanner doit atteindre le tier du scan.<Ref id="C8433" />
+
+| Pièces visées | Objet scanné | Scan | Source |
+|---|---|---|---|
+| LuV | la même pièce en IV | 1 min, EV | <Ref id="C8435 C8438" /> |
+| ZPM | la même pièce en LuV | 1 min, IV | <Ref id="C8436 C8439" /> |
+| UV | la même pièce en ZPM | 1 min, LuV | <Ref id="C8437 C8440" /> |
+
+Pour ouvrir un tier, il te faut donc un exemplaire de chaque pièce du tier précédent, en plus de ta production.
+
+### Copier
+
+Pose l'original dans l'emplacement spécial et un autre Data Stick en entrée.<Ref id="C8432" /> La copie prend 6,4 s et l'original reste.<Ref id="C8431 C8430" /> Fais une copie de chaque stick et range-la dans un coffre. <Conseil />
+
+### Où les ranger
+
+La machine lit le stick du contrôleur et ceux du Data Access Hatch.<Ref id="C8407" /> Elle n'accepte qu'un seul Data Access Hatch.<Ref id="C8408" />
+
+| Hatch | Sticks | Coût principal | Verdict | Source |
+|---|---|---|---|---|
+| Data Access Hatch | 4 | 4 circuits IV, 4 Data Sticks | Pour démarrer | <Ref id="C8444 C8441" /> |
+| Advanced | 16 | 4 circuits ZPM, 4 Data Orbs | Le bon choix en LuV | <Ref id="C8444 C8442" /> |
+| Automatable | 16 | 4 circuits UHV, 2 Robot Arms UV, 2 Data Orbs | La quête conseille de le sauter | <Ref id="C8444 C8443 Q8400" /> |
+
+L'Automatable laisse entrer et sortir les sticks par bus ou tuyau, machine à l'arrêt seulement.<Ref id="C8445" />
+
+### La Data Bank
+
+La Data Bank est un multibloc TecTech qui partage ses sticks avec plusieurs Assembly Lines. Elle devient utile dès la deuxième ligne, ou au-delà de 16 recettes. <Conseil />
+
+- **Recette** : scanne un Data Access Hatch, 1 min 30 en LuV. L'assemblage est en LuV aussi.<Ref id="C8451 C8450 C8453" />
+- **Capacité** : 15 Data Access Hatches et connecteurs au total.<Ref id="Q8401" />
+- **Côté Data Bank** : un Data Bank Transmission Connector.<Ref id="C8457" />
+- **Côté Assembly Line** : un Assembly Line Reception Connector, à la place du Data Access Hatch.<Ref id="C8456 Q8402" />
+- **Liaison** : de l'Optical Fiber Cable. Peins les connecteurs et le câble de la même couleur.<Ref id="Q8403" />
+- **Consommation** : en tension EV, 1 A plus (connecteurs de sortie × Data Access Hatches).<Ref id="C8454 C8455" />
+
+*Calcul : 3 lignes et 2 hatches donnent 1 + 3 × 2 = 7 A, soit 7 × 2 048 = 14 336 EU/t.*
+
+La version sans fil relie plusieurs Data Banks à plusieurs lignes. Elle attend l'UEV.<Ref id="Q8404" />
+
+## L'ordre strict
+
+L'ingrédient numéro 1 est cherché dans le bus numéro 1, le numéro 2 dans le bus numéro 2.<Ref id="C8401" /> Les fluides suivent la même règle avec les Input Hatches.<Ref id="C8404" />
+
+- **Le bus numéro 1 est celui de la tranche du contrôleur.** On compte ensuite en s'éloignant.<Ref id="C8406 C8405" />
+- **Pour les fluides**, compte les Input Hatches dans le même sens. Mets-en une seule par tranche, pour ne pas hésiter. <Conseil />
+- **Seule la première pile d'un bus est lue.**<Ref id="C8402" /> Un reste oublié bloque la recette.
+- **Deux piles du même objet demandent deux bus.** Le moteur LuV prend ainsi ses fils de Ruridit dans les bus 3 et 4.<Ref id="C8471" />
+- **Trop de bus ne gêne pas.** Il en faut au moins un par objet, et au moins une hatch par fluide.<Ref id="C8400" /> Les bus en trop restent vides.
+
+## Choisir la méthode AE2
+
+| Méthode | Dès | Recettes | Limite | Source |
+|---|---|---|---|---|
+| Sous-réseau à priorités, bus ULV | IV | toutes | un lot à la fois | <Ref id="C8420 C37" /> |
+| Un Stocking Input Bus (ME) par tranche | EV | une par ligne | tourne sans commande, un canal par bus | <Ref id="C802 C806 C8403" /> |
+| Storage Bus filtré sous chaque bus | IV | une famille | filtres à refaire à chaque recette | <Conseil /> |
+| Une Interface par bus | | aucune | un pattern part en entier d'une seule Interface | <Ref id="C8423" /> |
+| Crafting Input Bus (ME) | | aucune | jamais lu par la machine | <Ref id="C8412 C8414" /> |
+
+**Pourquoi le Crafting Input Bus échoue.** Le jeu le range dans une liste à part, celle des hatches doubles.<Ref id="C8413 C8412" /> L'Assembly Line et l'Advanced Assembly Line ne lisent que la liste des Input Bus.<Ref id="C8414 C8415" /> Garde-le pour les autres [multiblocs](/ae2/multiblocs/).
+
+## Le montage conseillé
+
+<Schema id="assembly-line-sous-reseau" legende="Le sous-réseau vert passe sous la machine : un Storage Bus par Input Bus, un Fluid Storage Bus par Input Hatch. Le réseau principal, en cyan, porte les patterns et récupère les pièces." />
+
+### Pourquoi ça marche
+
+1. L'Interface livre les ingrédients un par un, dans l'ordre du pattern.<Ref id="C8423 C8424" />
+2. Ils entrent dans le stockage du sous-réseau, qui remplit d'abord la priorité la plus haute.<Ref id="C8425 C37" />
+3. Un Input Bus ULV n'a qu'une case.<Ref id="C8420" /> L'objet 1 occupe le bus 1. L'objet 2 y est refusé et tombe dans le bus 2, et ainsi de suite.
+4. La seconde pile de 64 d'un même objet déborde dans le bus suivant, là où la recette l'attend. Les Coolant Cells des Energy Hatches, qui ne s'empilent pas, se répartissent de la même façon.<Ref id="C8426" />
+
+La quête de l'Assembly Line donne d'ailleurs des bus ULV pour cette raison.<Ref id="Q8406" />
+
+### Les étapes
+
+1. **Construis la machine un bloc plus haut.** Les Input Bus et les Input Hatches regardent vers le bas, et ne se remplissent que par cette face.<Ref id="C8411 C8410 C8422" />
+2. **Pose des Input Bus ULV et des Input Hatches ULV.** Une hatch ULV contient 8 000 L, assez pour toutes les pièces du tableau plus bas.<Ref id="C8421" />
+3. **Tire un câble vert** sous la rangée de bus, avec un ME Storage Bus vers le haut sous chacun.
+4. **Règle les priorités en descendant** : 100 pour le bus 1, 99 pour le bus 2, 98 pour le bus 3. Aucun filtre.
+5. **Fais pareil pour les fluides** avec des ME Fluid Storage Bus : 100 pour la hatch 1, 99 pour la hatch 2.<Ref id="C918" />
+6. **Ne mets aucun autre stockage** sur le réseau vert. Un drive avalerait les ingrédients.
+7. **Colle une ME Dual Interface cyan** contre une plaque ME Interface verte. Il faut la version Dual, car les recettes ont des fluides.<Ref id="Q609" />
+8. **Bloque les lots** : Blocking Mode sur l'Interface cyan, Advanced Blocking Card dans la plaque verte.<Ref id="C600 Q605" /> Tant qu'il reste un objet ou un fluide dans les bus, rien d'autre ne part.<Ref id="C610" />
+9. **Amène l'énergie** au réseau vert par une Quartz Fiber.<Ref id="Q24" />
+10. **Mets un Output Bus (ME)** au bout de la ligne, relié au réseau cyan.
+11. **Exclus cette Interface de l'optimisation** : bouton Allow pattern optimization désactivé.<Ref id="C628 Q8407" />
+12. **Commande une seule pièce**, et regarde le contenu de chaque bus avant d'automatiser.
+
+### Compter les canaux
+
+Storage Bus, Fluid Storage Bus et Interface prennent un canal chacun.<Ref id="C27 C29" /> Un réseau sans contrôleur en a 8.<Ref id="C01" />
+
+| Longueur | Storage Bus | Fluid Storage Bus | Plaque | Total |
+|---|---|---|---|---|
+| 5 tranches, 2 fluides | 5 | 2 | 1 | **8**, sans contrôleur |
+| 12 tranches, 3 fluides | 12 | 3 | 1 | **16**, avec contrôleur |
+
+À 12 tranches, pose un ME Controller sur le réseau vert et sépare les bus en deux branches de 8 canaux :
+
+- branche 1 : les bus 1 à 8 ;
+- branche 2 : les bus 9 à 12, les 3 hatches et la plaque.
+
+Donne une couleur différente à chaque branche, sinon les câbles voisins se rejoignent.<Ref id="C36" /> *Calcul : 4 + 3 + 1 = 8.*
+
+### Encoder les patterns
+
+- Prends le Processing Pattern Terminal, qui a plus de cases.<Ref id="Q8405" />
+- Transfère la recette depuis NEI, puis **relis l'ordre** case par case. Les doublons de 64 doivent rester en deux piles.
+- Garde un pattern pour une pièce. Un pattern multiplié met plusieurs lots dans les mêmes bus et casse le tri.
+- Si une recette accepte plusieurs objets, comme les circuits d'un tier, choisis celui que ton réseau sait fabriquer. <Conseil />
+
+## Les composants LuV à UV
+
+Chaque recette dure 30 s et donne une pièce.<Ref id="C8509" /> Les pièces LuV sont des recettes IV, les ZPM des recettes LuV, les UV des recettes ZPM.<Ref id="C8506 C8507 C8508" />
+
+### Combien de tranches
+
+| Pièce | LuV | ZPM | UV | Moteurs par pièce LuV | Source |
+|---|---|---|---|---|---|
+| Electric Motor | 5 | 8 | 11 | | <Ref id="C8460 C8461 C8462" /> |
+| Conveyor Module | 6 | 6 | 6 | 2 | <Ref id="C8464 C8484" /> |
+| Electric Pump | 7 | 7 | 7 | 1 | <Ref id="C8463 C8483" /> |
+| Electric Piston | 8 | 8 | 8 | 1 | <Ref id="C8465 C8485" /> |
+| Robot Arm | 9 | 9 | 9 | 3, dont un dans le piston | <Ref id="C8466 C8486 C8487" /> |
+| Emitter | 9 | 9 | 9 | 1 | <Ref id="C8467 C8488" /> |
+| Sensor | 9 | 9 | 9 | 1 | <Ref id="C8468 C8489" /> |
+| Field Generator | 10 | 10 | 12 | 4, dans ses Emitters | <Ref id="C8469 C8470 C8490" /> |
+
+**Vise 12 tranches** : tout ce tableau passe, comme l'Energy Hatch UV avec ses 10 objets.<Ref id="C8511" /> La quête parle de 11 tranches pour 80 % des recettes.<Ref id="Q8408" />
+
+*Calcul : un Field Generator LuV demande 4 moteurs, 4 Emitters et lui-même, soit 9 recettes de 30 s, donc 4 min 30 sur une seule ligne.*
+
+### Ce qui change d'un tier à l'autre
+
+| | LuV | ZPM | UV | Source |
+|---|---|---|---|---|
+| Longues tiges du moteur | 2 HSS-S | 4 Naquadah Alloy | 4 Neutronium | <Ref id="C8474 C8475 C8476" /> |
+| Fils fins du moteur | 128 Ruridit | 192 Europium | 384 Americium | <Ref id="C8471 C8472 C8473" /> |
+| Étoile de l'Emitter | 1 Quantum Star | 2 Quantum Stars | 4 Gravistars | <Ref id="C8477 C8478 C8479" /> |
+| Foils de l'Emitter | 192 Gallium | 192 Trinium | 192 Naquadria | <Ref id="C8480 C8481 C8482" /> |
+| Circuits du Field Generator | 4 ZPM | 4 UV | 4 UHV | <Ref id="C8491 C8492 C8493" /> |
+
+*Calculs : 2 × 64 = 128, 3 × 64 = 192, 6 × 64 = 384.*
+
+- **Le Field Generator prend des circuits du tier au-dessus.** Ne le lance pas en automatique avant d'en produire en continu.
+- **Le Robot Arm LuV mélange trois tiers de circuits** : 2 LuV, 4 IV et 8 EV.<Ref id="C8494 C8495 C8496" />
+- **L'Emitter LuV** en prend 4 du même tier.<Ref id="C8497" />
+
+### Les fluides, dans l'ordre des hatches
+
+| Recette | Hatch 1 | Hatch 2 | Hatch 3 | Source |
+|---|---|---|---|---|
+| Moteur LuV | Indalloy 140, 1 lingot | Lubricant, 250 L | | <Ref id="C8498" /> |
+| Moteur ZPM | Indalloy 140, 2 lingots | Lubricant, 750 L | | <Ref id="C8499" /> |
+| Moteur UV | **Naquadria, 9 lingots** | Indalloy 140, 9 lingots | Lubricant, 2 000 L | <Ref id="C8500 C8501 C8502" /> |
+| Emitter LuV | Indalloy 140, 4 lingots | | | <Ref id="C8503" /> |
+| Emitter ZPM | Indalloy 140, 8 lingots | | | <Ref id="C8504" /> |
+| Emitter UV | Naquadria, 9 lingots | Indalloy 140, 16 lingots | | <Ref id="C8505" /> |
+| Energy Hatch LuV | IC2 Coolant, 2 000 L | Indalloy 140 | | <Ref id="C8510" /> |
+
+La hatch 1 change donc de fluide selon la recette. Avec un tuyau fixe d'Indalloy, les pièces UV et les Energy Hatches ne partiraient pas. Avec les priorités, rien à changer.
+
+## La ligne dédiée, sans pattern
+
+Quand une pièce part en continu, comme le moteur, une ligne passive évite les commandes.
+
+1. Remplace chaque Input Bus par un Stocking Input Bus (ME). C'est un bus EV.<Ref id="C802 C806" />
+2. Configure **un seul objet** par bus, dans la première case.<Ref id="Q803" /> Deux objets différents dans un même bus rendent la recette illisible.<Ref id="C8403" />
+3. Remplis chaque Input Hatch par un ME Fluid Export Bus filtré. Le Stocking Input Hatch (ME) n'arrive qu'en UV.<Ref id="C803 C808" />
+4. Coupe la machine quand le stock suffit : un ME Level Emitter réglé sur « en dessous » et une Machine Controller Cover.<Ref id="C1017 C1036 C1037" /> Le montage est dans [Stocks minimum](/ae2/stocks-minimum/).
+
+Compte un canal par bus. Sans l'arrêt de l'étape 4, la ligne vide ton stock de Ruridit. <Conseil />
+
+## Plusieurs lignes en parallèle
+
+1. **Un sous-réseau par ligne.** Deux machines sur le même réseau vert mélangeraient leurs bus.
+2. **Une ME Dual Interface par ligne**, avec les mêmes patterns. Le CPU saute les Interfaces occupées et sert la suivante.<Ref id="C6004" />
+3. **Les mêmes sticks partout** : copies dans chaque Data Access Hatch, puis Data Bank.
+4. **Spécialise** : une ligne courte pour les moteurs, une ligne de 12 tranches pour le reste. <Conseil /> Presque toutes les pièces demandent des moteurs, qui sinon bouchent la file.
+
+Avant de doubler la machine, regarde l'énergie. Une recette peut dépasser les hatches d'un tier, si la puissance totale suffit.<Ref id="C8416 C8417" /> Des hatches plus fortes accélèrent aussi la ligne que tu as déjà.
+
+## Advanced Assembly Line
+
+- **Tier** : recette LuV en Assembly Line, après un scan de 1 min 30 en IV.<Ref id="C8522 C8521" /> Tu scannes un contrôleur d'Assembly Line, et la recette en prend un second.<Ref id="C8520 C8527" />
+- **Intérêt** : chaque tranche travaille seule, puis passe la pièce à la suivante. Une tranche dure le temps de recette divisé par le nombre d'objets.<Ref id="Q8410" /> En régime continu, un moteur LuV sort ainsi toutes les 6 s. *Calcul : 30 s / 5 objets.*
+- **Puissance** : elle doit couvrir toutes les tranches à la fois.<Ref id="C8525" /> *Calcul : 5 × 7 680 = 38 400 EU/t pour le moteur LuV.*
+- **Tension** : aucune recette au-dessus de la hatch la plus faible.<Ref id="C8524 C8526" /> Le tier d'avance de l'Assembly Line normale disparaît.
+
+**Le sous-réseau à priorités ne lui convient pas.** En Blocking Mode, un lot attend que tous les bus soient vides : tu perds l'essentiel du gain. Sans Blocking Mode, un reste du lot suivant peut tomber dans le bus 1 qui vient de se vider, et la ligne se bloque. Donne-lui des Stocking Input Bus (ME) et une seule recette. <Conseil />
+
+Un voyant orange en façade signale une tranche bloquée, faute d'ingrédient.<Ref id="Q8411" />
+
+## Component Assembly Line
+
+Cette machine fabrique moteurs, pompes et autres composants par lots de 64. Son contrôleur demande 16 contrôleurs d'Assembly Line et une recette à une demi-tension UHV.<Ref id="C8530 C8531" /> Le scan est en ZPM, et la recette compte 12 objets.<Ref id="C8532 C8533" /> Vois-la comme un projet d'UV, voir [UV](/progression/uv/).
+
+- **Économie** : tu paies les ingrédients de 48 pièces et tu en reçois 64.<Ref id="C8536" /> *Calcul : 48 / 64 = 0,75, soit 25 % de moins.*
+- **Ingrédients** : les circuits passent en wraps, et les gros volumes de métal en fluide.<Ref id="C8537 C8538" />
+- **Casings** : leur tier limite les recettes. Chaque tier en trop divise la durée par deux.<Ref id="C8534 C8535" />
+- **Pas d'ordre à respecter** : un circuit programmé choisit la pièce.<Ref id="C8540" /> La structure prend de 1 à 8 Input Bus.<Ref id="C8545" />
+
+| 64 moteurs LuV | Quantité | Source |
+|---|---|---|
+| Longues tiges de Magnetic Samarium | 24 | <Ref id="C8541" /> |
+| Ruridit fondu | 12 piles de lingots, soit 768 lingots | <Ref id="C8542" /> |
+| Durée | 24 min, recette IV | <Ref id="C8543 C8544" /> |
+
+*Calcul : 24 min / 64 = 22,5 s par moteur, contre 30 s à l'Assembly Line, sans overclock dans les deux cas. Avec des casings ZPM, 11,25 s.*
+
+Elle n'accélère donc vraiment qu'avec des casings au-dessus du tier des pièces. Son premier intérêt est l'économie de matière.
+
+## Garder un stock
+
+Un ME Level Maintainer suit 5 objets par bloc et prend un canal.<Ref id="C35 C49" /> Il faut un Crafting CPU libre.<Ref id="C1003" /> Il commande un lot entier dès que le stock passe sous le seuil.<Ref id="C1000 C1001" />
+
+| Pièce | Seuil | Lot | Pourquoi |
+|---|---|---|---|
+| Electric Motor | 32 | 8 | Entre dans presque tout |
+| Electric Pump, Conveyor Module, Electric Piston | 8 | 4 | Contrôleurs et hatches |
+| Robot Arm, Emitter, Sensor | 8 | 2 | Circuits du tier à chaque pièce |
+| Field Generator | 2 | 1 | Circuits du tier au-dessus |
+
+Ces valeurs sont un point de départ. <Conseil /> Commence par les moteurs seuls, puis ajoute une ligne quand ses ingrédients sont eux-mêmes en stock. *Calcul : un lot de 8 moteurs LuV prend 8 × 128 = 1 024 fils fins de Ruridit et 4 minutes.*
+
+<Recommande>
+
+- Construis en IV le sous-réseau à priorités : il sert pour toutes les recettes.
+- Allonge la ligne à 12 tranches quand tu prépares l'UV.
+- Garde les Input Bus en ULV.
+- Passe à l'Advanced Data Access Hatch dès les premiers circuits ZPM.
+- Garde une copie de chaque Data Stick et un exemplaire de chaque pièce à scanner.
+- Réserve une seconde ligne aux moteurs.
+
+</Recommande>
+
+<AEviter>
+
+- Poser un Crafting Input Bus (ME) sur l'Assembly Line : elle ne le lit pas.
+- Remplacer les bus ULV par des bus à plusieurs cases dans ce montage : tout tomberait dans le bus 1.
+- Mettre un drive ou un coffre sur le réseau vert.
+- Activer Smart Blocking ici : un second lot entrerait avant la fin du premier.
+- Multiplier les patterns.
+- Lancer des Field Generators en automatique sans production de circuits du tier au-dessus.
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Remède |
+|---|---|---|
+| Rien ne démarre, bus remplis | Un objet n'est pas dans son bus | Compte depuis le contrôleur et compare à NEI<Ref id="C8401 C8405" /> |
+| Tous les objets sont dans le bus 1 | Le bus a plusieurs cases | Mets un Input Bus ULV<Ref id="C8420" /> |
+| Deux recettes mélangées dans les bus | Advanced Blocking Card absente, ou posée côté cyan | Carte dans la plaque verte, Blocking Mode côté cyan<Ref id="C610 Q605" /> |
+| Objets présents, fluides absents | ME Interface simple, ou aucun Fluid Storage Bus | ME Dual Interface et un Fluid Storage Bus par hatch<Ref id="Q609" /> |
+| Les pièces UV ne partent pas | Il manque une hatch, ou l'Indalloy est en premier | Trois hatches, Naquadria dans la première<Ref id="C8400 C8500" /> |
+| Plus rien ne part après une commande annulée | Un reste occupe un bus ou une hatch | Vide les bus et les hatches, puis relance |
+| La pièce sort, le CPU attend | Le produit n'entre pas dans le réseau cyan | Vérifie l'Output Bus (ME) et son canal |
+| La structure ne se forme plus | Deux Data Access Hatches | N'en garde qu'un<Ref id="C8408" /> |
+| Une recette d'un autre tier est refusée | Pas assez d'ampères, ou plus d'un tier d'écart | Ajoute une Energy Hatch<Ref id="C8416 C8417" /> |
+| Des bus du bout restent vides | Plus de 8 canaux sur la branche | Sépare en deux branches<Ref id="C01" /> |
+
+## Sources
+
+<Sources />

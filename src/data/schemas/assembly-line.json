@@ -1,0 +1,95 @@
+{
+  "assembly-line-sous-reseau": {
+    "alt": "Assembly Line de cinq tranches posée un bloc au-dessus du sol. Dessous, un câble vert porte un Storage Bus sous chaque Input Bus et un Fluid Storage Bus sous chaque Input Hatch. À l’ouest, une ME Dual Interface cyan touche une plaque verte. L’Output Bus (ME) rejoint le câble cyan.",
+    "canaux": 4,
+    "symboles": {
+      "s": "casing",
+      "b": "bus-entree:b",
+      "h": "hatch-entree-fluide:b",
+      "m": "maintenance:b",
+      "o": "hatch-me-sortie:b",
+      "v": "casing",
+      "a": "casing",
+      "K": "controleur-multibloc:s",
+      "g": "casing",
+      "l": "casing",
+      "d": "machine:n",
+      "n": "hatch-energie:h",
+      "x": "smart@B+interface:o",
+      "w": "smart@B+storage-bus:h",
+      "q": "smart@B+storage-bus-fluide:h",
+      "f": "smart+fibre:n",
+      "I": "interface",
+      "L": "level-maintainer",
+      "P": "cpu-stockage"
+    },
+    "noms": {
+      "s": "Solid Steel Machine Casing",
+      "v": "Verre au choix",
+      "a": "Assembly Line Casing",
+      "K": "Contrôleur de l'Assembly Line",
+      "g": "Grate Machine Casing",
+      "l": "Assembler Machine Casing",
+      "d": "Data Access Hatch",
+      "b": "Input Bus (ULV)",
+      "I": "ME Dual Interface aux patterns"
+    },
+    "vues": [
+      {
+        "titre": "5 tranches et leur sous-réseau",
+        "etages": [
+          [
+            "...qq..",
+            "Ixwwwww",
+            "SfSSSSS",
+            "..L.P.."
+          ],
+          [
+            "..shhss",
+            "..bbbbb",
+            "..mssso",
+            "......."
+          ],
+          [
+            "..vvvvv",
+            "..aaaaa",
+            "..vvvvv",
+            "......."
+          ],
+          [
+            "..gdggg",
+            "..lllll",
+            "..Kgggg",
+            "......."
+          ],
+          [
+            ".......",
+            "..nnsss",
+            ".......",
+            "......."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 0.5,
+            "y": 1.6,
+            "z": 1.5,
+            "texte": "Départ : patterns"
+          },
+          {
+            "x": 2.5,
+            "y": 4.4,
+            "z": 2.5,
+            "texte": "Tranche 1"
+          },
+          {
+            "x": 6.5,
+            "y": 4.4,
+            "z": 2.5,
+            "texte": "Dernière tranche"
+          }
+        ]
+      }
+    ]
+  }
+}

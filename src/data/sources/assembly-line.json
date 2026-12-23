@@ -1,0 +1,926 @@
+{
+  "C8400": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (mInputBusses.size() < tRecipe.mInputs.length || mInputHatches.size() < tRecipe.mFluidInputs.length) {",
+    "fait": "Il faut au moins un Input Bus par objet et un Input Hatch par fluide",
+    "ligne": 249
+  },
+  "C8401": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipe.java",
+    "extrait": "MTEHatchInputBus inputBus = inputBusses.get(i);",
+    "fait": "L’ingrédient numéro i est cherché dans le bus numéro i",
+    "ligne": 1244
+  },
+  "C8402": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipe.java",
+    "extrait": "slotStack = inputBus.getFirstStack();",
+    "fait": "Seule la première pile d’un bus ordinaire est lue",
+    "ligne": 1250
+  },
+  "C8403": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipe.java",
+    "extrait": "slotStack = meBus.getFirstValidStack(true);",
+    "fait": "Stocking Input Bus : premier objet valide, toutes les cases doivent porter le même objet",
+    "ligne": 1248
+  },
+  "C8404": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipe.java",
+    "extrait": "MTEHatchInput inputHatch = inputHatches.get(i);",
+    "fait": "Le fluide numéro i est cherché dans l’Input Hatch numéro i",
+    "ligne": 1341
+  },
+  "C8405": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (!checkPiece(STRUCTURE_PIECE_LATER, leftToRight ? -i : i, 1, 0, errors)) return i;",
+    "fait": "Les tranches sont lues une par une en s’éloignant du contrôleur",
+    "ligne": 441
+  },
+  "C8406": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (!checkPiece(STRUCTURE_PIECE_FIRST, 0, 1, 0, errors)) return;",
+    "fait": "La tranche du contrôleur est lue en premier",
+    "ligne": 417
+  },
+  "C8407": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "availableRecipes.addAll(dataAccess.getAssemblyLineRecipes());",
+    "fait": "Les recettes du Data Access Hatch s’ajoutent à celle du contrôleur",
+    "ligne": 225
+  },
+  "C8408": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (mDataAccessHatches.size() > 1) {",
+    "fait": "Un seul Data Access Hatch par Assembly Line",
+    "ligne": 444
+  },
+  "C8410": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": ".allowOnly(ForgeDirection.DOWN)",
+    "fait": "Les Input Hatches regardent vers le bas",
+    "ligne": 120
+  },
+  "C8411": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "InputBus.newAny(16, 2, ForgeDirection.DOWN)",
+    "fait": "Les Input Bus regardent vers le bas",
+    "ligne": 130
+  },
+  "C8412": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "return mDualInputHatches.add(hatch);",
+    "fait": "Un Crafting Input rejoint la liste des hatches doubles, pas celle des Input Bus",
+    "ligne": 2443
+  },
+  "C8413": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchCraftingInputME.java",
+    "extrait": "public class MTEHatchCraftingInputME extends MTEHatchInputBus implements",
+    "fait": "Le Crafting Input (ME) est un hatch double à patterns (IDualInputHatch)",
+    "ligne": 137
+  },
+  "C8414": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "getItemConsumptionAmountArray(mInputBusses, tRecipe);",
+    "fait": "L’Assembly Line ne lit que la liste des Input Bus",
+    "ligne": 290
+  },
+  "C8415": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/ggfab/mte/MTEAdvAssLine.java",
+    "extrait": "getItemConsumptionAmountArray(mInputBusses, tRecipe);",
+    "fait": "L’Advanced Assembly Line ne lit que la liste des Input Bus",
+    "ligne": 647
+  },
+  "C8416": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (tRecipe.mEUt > averageVoltage * 4) {",
+    "fait": "Une recette peut dépasser les hatches d’un tier",
+    "ligne": 327
+  },
+  "C8417": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (tRecipe.mEUt > maxAmp * averageVoltage) {",
+    "fait": "La puissance totale doit couvrir la recette",
+    "ligne": 333
+  },
+  "C8420": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatch.java",
+    "extrait": "return (aTier + 1) * (aTier + 1);",
+    "fait": "Input Bus : (tier + 1)² cases, donc une seule en ULV",
+    "ligne": 65
+  },
+  "C8421": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInput.java",
+    "extrait": "return 8000 * (1 << mTier);",
+    "fait": "Input Hatch : 8 000 L en ULV, doublés à chaque tier",
+    "ligne": 211
+  },
+  "C8422": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInputBus.java",
+    "extrait": "return side == getBaseMetaTileEntity().getFrontFacing()",
+    "fait": "Un Input Bus ne se remplit et ne se vide que par sa face avant",
+    "ligne": 249
+  },
+  "C8423": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "for (int x = 0; x < table.getSizeInventory(); x++) {",
+    "fait": "L’Interface pousse les ingrédients dans l’ordre des cases du pattern",
+    "ligne": 1238
+  },
+  "C8424": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "IAEStack<?> leftover = ad.addStack(aes, getInsertionMode());",
+    "fait": "Chaque ingrédient est livré l’un après l’autre",
+    "ligne": 1331
+  },
+  "C8425": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/inv/AdaptorDualityInterface.java",
+    "extrait": "return monitor.injectItems(aes, act, dual.getActionSource());",
+    "fait": "Une Interface qui en vise une autre livre dans le stockage du second réseau",
+    "ligne": 66
+  },
+  "C8426": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/ItemCoolantCell.java",
+    "extrait": "this.setMaxStackSize(1);",
+    "fait": "Les Coolant Cells ne s’empilent pas",
+    "ligne": 22
+  },
+  "C8430": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/ScannerHandlerLoader.java",
+    "extrait": "return new GTScannerResult(DATA_STICK_COPY_EUT, DATA_STICK_COPY_DURATION, 1, 0, 0, output);",
+    "fait": "Copie d’un Data Stick : le stick d’entrée est consommé, l’original reste",
+    "ligne": 190
+  },
+  "C8431": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/ScannerHandlerLoader.java",
+    "extrait": "DATA_STICK_COPY_DURATION = 6 * SECONDS + 8 * TICKS;",
+    "fait": "Copie d’un Data Stick : 6,4 s",
+    "ligne": 183
+  },
+  "C8432": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/ScannerHandlerLoader.java",
+    "extrait": "if (!ItemList.Tool_DataStick.isStackEqual(aSpecialSlot, false, true)) return null;",
+    "fait": "Copie : l’original va dans l’emplacement spécial",
+    "ligne": 187
+  },
+  "C8433": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEScanner.java",
+    "extrait": "if (alScannerResult.eut > V[mTier]) {",
+    "fait": "Le Scanner doit atteindre le tier du scan",
+    "ligne": 156
+  },
+  "C8434": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEScanner.java",
+    "extrait": "input.stackSize -= result.inputConsume;",
+    "fait": "L’objet scanné est consommé",
+    "ligne": 165
+  },
+  "C8435": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Scanning(1 * MINUTES, TierEU.RECIPE_EV)",
+    "fait": "Scan des pièces LuV : 1 min en EV",
+    "ligne": 63
+  },
+  "C8436": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Scanning(1 * MINUTES, TierEU.RECIPE_IV)",
+    "fait": "Scan des pièces ZPM : 1 min en IV",
+    "ligne": 79
+  },
+  "C8437": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Scanning(1 * MINUTES, TierEU.RECIPE_LuV)",
+    "fait": "Scan des pièces UV : 1 min en LuV",
+    "ligne": 98
+  },
+  "C8438": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "metadata(RESEARCH_ITEM, ItemList.Electric_Motor_IV.get(1))",
+    "fait": "Le moteur LuV se recherche avec un moteur IV",
+    "ligne": 62
+  },
+  "C8439": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "metadata(RESEARCH_ITEM, ItemList.Electric_Motor_LuV.get(1))",
+    "fait": "Le moteur ZPM se recherche avec un moteur LuV",
+    "ligne": 78
+  },
+  "C8440": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "metadata(RESEARCH_ITEM, ItemList.Electric_Motor_ZPM.get(1))",
+    "fait": "Le moteur UV se recherche avec un moteur ZPM",
+    "ligne": 97
+  },
+  "C8441": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "'M', ItemList.Hull_EV, 'O', ItemList.Tool_DataStick, 'C',",
+    "fait": "Data Access Hatch : EV Machine Hull, 4 Data Sticks, 4 circuits IV",
+    "ligne": 2712
+  },
+  "C8442": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "'M', ItemList.Hull_LuV, 'O', ItemList.Tool_DataOrb, 'C',",
+    "fait": "Advanced Data Access Hatch : LuV Machine Hull, 4 Data Orbs, 4 circuits ZPM",
+    "ligne": 2717
+  },
+  "C8443": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "'M', ItemList.Hull_UV, 'O', ItemList.Tool_DataOrb, 'C',",
+    "fait": "Automatable Data Access Hatch : UV Machine Hull, 2 Data Orbs, 4 circuits UHV, 2 Robot Arms UV",
+    "ligne": 2722
+  },
+  "C8444": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchDataAccess.java",
+    "extrait": "super(aName, aTier, aTier == 4 ? 4 : 16, aDescription, aTextures);",
+    "fait": "4 cases pour le Data Access Hatch de base, 16 pour les autres",
+    "ligne": 55
+  },
+  "C8445": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchDataAccess.java",
+    "extrait": "return mTier >= 8 && !aBaseMetaTileEntity.isActive();",
+    "fait": "Seule la version UV accepte l’automatisation, machine à l’arrêt",
+    "ligne": 97
+  },
+  "Q8400": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/DataAccessHatche-AAAAAAAAAAAAAAAAAAAG-w==.json",
+    "extrait": "Skip it.",
+    "fait": "La quête conseille de sauter la version automatisable",
+    "ligne": 20
+  },
+  "C8450": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/AssemblyLine.java",
+    "extrait": "new Scanning(1 * MINUTES + 30 * SECONDS, TierEU.RECIPE_LuV)",
+    "fait": "Data Bank : scan de 1 min 30 en LuV",
+    "ligne": 30
+  },
+  "C8451": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/AssemblyLine.java",
+    "extrait": "RESEARCH_ITEM, ItemList.Hatch_DataAccess_EV.get(1)",
+    "fait": "Data Bank : on scanne un Data Access Hatch",
+    "ligne": 29
+  },
+  "C8453": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/AssemblyLine.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV)",
+    "fait": "Data Bank : recette LuV",
+    "ligne": 38
+  },
+  "C8454": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEDataBank.java",
+    "extrait": "mEUt = -(int) V[slave ? 6 : 4];",
+    "fait": "Data Bank : consommation en tension EV, LuV si elle reçoit les données d’une autre",
+    "ligne": 160
+  },
+  "C8455": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEDataBank.java",
+    "extrait": "(eStacksDataOutputs.size() + eWirelessStacksDataOutputs.size()) * eDataAccessHatches.size();",
+    "fait": "Data Bank : 1 A plus le produit des sorties par les Data Access Hatches",
+    "ligne": 162
+  },
+  "C8456": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": "CustomItemList.dataIn_Hatch.get(1))",
+    "fait": "Assembly Line Reception Connector : Data Access Hatch et hatch de réception optique",
+    "ligne": 61
+  },
+  "C8457": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": "CustomItemList.dataOut_Hatch.get(1))",
+    "fait": "Data Bank Transmission Connector : Data Access Hatch et hatch d’envoi optique",
+    "ligne": 67
+  },
+  "Q8401": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/DataBank-AAAAAAAAAAAAAAAAAAAKbw==.json",
+    "extrait": "You can have a maximum of 15 combined.",
+    "fait": "Data Bank : 15 hatches de données et connecteurs au total",
+    "ligne": 20
+  },
+  "Q8402": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/DataBank-AAAAAAAAAAAAAAAAAAAKbw==.json",
+    "extrait": "replaces your old Data Access Hatch on the Assembly Line",
+    "fait": "Le connecteur de réception remplace le Data Access Hatch",
+    "ligne": 20
+  },
+  "Q8403": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/DataBank-AAAAAAAAAAAAAAAAAAAKbw==.json",
+    "extrait": "make sure to color the hatches and the cable",
+    "fait": "Peindre les connecteurs et la fibre de la même couleur",
+    "ligne": 20
+  },
+  "Q8404": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/WirelessDataforY-pLB6Sb0FSZ65cjWJ_Q4IIg==.json",
+    "extrait": "These Wireless Data Hatches are N:M (Many:Many)",
+    "fait": "Version sans fil : plusieurs Data Banks pour plusieurs lignes",
+    "ligne": 20
+  },
+  "Q8405": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/EasierALAutomati-AAAAAAAAAAAAAAAAAAAJ2A==.json",
+    "extrait": "Great for your Assembly Line patterns",
+    "fait": "Processing Pattern Terminal : plus de cases, conseillé pour l’Assembly Line",
+    "ligne": 20
+  },
+  "Q8406": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AssemblyLine-AAAAAAAAAAAAAAAAAAAFhA==.json",
+    "extrait": "the input buses are ULV to help with your automating",
+    "fait": "La quête donne des Input Bus ULV pour aider à automatiser",
+    "ligne": 24
+  },
+  "Q8407": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OptimizingPatter-opVg0YQ3RCiBbG62PozSLQ==.json",
+    "extrait": "Single Assembly Line interfaces",
+    "fait": "Les Interfaces d’une Assembly Line sont à exclure de l’optimisation",
+    "ligne": 24
+  },
+  "Q8408": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AssemblyLine-AAAAAAAAAAAAAAAAAAAFhA==.json",
+    "extrait": "A length of 11 blocks will fit 80 percent of all recipes",
+    "fait": "11 tranches couvrent 80 % des recettes",
+    "ligne": 24
+  },
+  "C8460": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "cableGt01, Materials.YttriumBariumCuprate, 2))",
+    "fait": "Moteur LuV : le câble est le 5e et dernier ingrédient",
+    "ligne": 69
+  },
+  "C8461": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "cableGt04, Materials.VanadiumGallium, 2))",
+    "fait": "Moteur ZPM : le câble est le 8e et dernier ingrédient",
+    "ligne": 88
+  },
+  "C8462": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "cableGt04, Materials.NaquadahAlloy, 2))",
+    "fait": "Moteur UV : le câble est le 11e et dernier ingrédient",
+    "ligne": 110
+  },
+  "C8463": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "cableGt01, Materials.YttriumBariumCuprate, 2))",
+    "fait": "Pompe LuV : le câble est le 7e et dernier ingrédient. Même nombre en ZPM et UV",
+    "ligne": 134
+  },
+  "C8464": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "AnySyntheticRubber), 10 })",
+    "fait": "Convoyeur LuV : le caoutchouc est le 6e et dernier ingrédient. Même nombre en ZPM et UV",
+    "ligne": 193
+  },
+  "C8465": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "cableGt01, Materials.YttriumBariumCuprate, 4))",
+    "fait": "Piston LuV : le câble est le 8e et dernier ingrédient. Même nombre en ZPM et UV",
+    "ligne": 252
+  },
+  "C8466": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "cableGt01, Materials.YttriumBariumCuprate, 6))",
+    "fait": "Robot Arm LuV : le câble est le 9e et dernier ingrédient. Même nombre en ZPM et UV",
+    "ligne": 316
+  },
+  "C8467": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "cableGt01, Materials.YttriumBariumCuprate, 7))",
+    "fait": "Emitter LuV : le câble est le 9e et dernier ingrédient. Même nombre en ZPM et UV",
+    "ligne": 382
+  },
+  "C8468": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "cableGt01, Materials.YttriumBariumCuprate, 7))",
+    "fait": "Sensor LuV : le câble est le 9e et dernier ingrédient. Même nombre en ZPM et UV",
+    "ligne": 447
+  },
+  "C8469": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "cableGt01, Materials.YttriumBariumCuprate, 8))",
+    "fait": "Field Generator LuV : le câble est le 10e et dernier ingrédient. Même nombre en ZPM",
+    "ligne": 513
+  },
+  "C8470": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "cableGt04, Materials.NaquadahAlloy, 8))",
+    "fait": "Field Generator UV : le câble est le 12e et dernier ingrédient",
+    "ligne": 557
+  },
+  "C8471": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.wireFine, LuVMat, 64)",
+    "fait": "Moteur LuV : 2 piles de 64 fils fins de Ruridit",
+    "ligne": 67
+  },
+  "C8472": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.wireFine, Materials.Europium, 64)",
+    "fait": "Moteur ZPM : 3 piles de 64 fils fins d’Europium",
+    "ligne": 85
+  },
+  "C8473": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.wireFine, Materials.Americium, 64)",
+    "fait": "Moteur UV : 6 piles de 64 fils fins d’Americium",
+    "ligne": 104
+  },
+  "C8474": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.stickLong, Materials.HSSS, 2)",
+    "fait": "Moteur LuV : 2 longues tiges de HSS-S",
+    "ligne": 66
+  },
+  "C8475": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.stickLong, Materials.NaquadahAlloy, 4)",
+    "fait": "Moteur ZPM : 4 longues tiges de Naquadah Alloy",
+    "ligne": 82
+  },
+  "C8476": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.stickLong, Materials.Neutronium, 4)",
+    "fait": "Moteur UV : 4 longues tiges de Neutronium",
+    "ligne": 101
+  },
+  "C8477": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.QuantumStar.get(1)",
+    "fait": "Emitter LuV : 1 Quantum Star",
+    "ligne": 377
+  },
+  "C8478": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.QuantumStar.get(2)",
+    "fait": "Emitter ZPM : 2 Quantum Stars",
+    "ligne": 397
+  },
+  "C8479": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Gravistar.get(4)",
+    "fait": "Emitter UV : 4 Gravistars",
+    "ligne": 417
+  },
+  "C8480": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.foil, Materials.Gallium, 64)",
+    "fait": "Emitter LuV : 3 piles de 64 foils de Gallium",
+    "ligne": 379
+  },
+  "C8481": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.foil, Materials.Trinium, 64)",
+    "fait": "Emitter ZPM : 3 piles de 64 foils de Trinium",
+    "ligne": 399
+  },
+  "C8482": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.foil, Materials.Naquadria, 64)",
+    "fait": "Emitter UV : 3 piles de 64 foils de Naquadria",
+    "ligne": 419
+  },
+  "C8483": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Electric_Motor_LuV.get(1)",
+    "fait": "Pompe LuV : 1 moteur",
+    "ligne": 128
+  },
+  "C8484": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Electric_Motor_LuV.get(2)",
+    "fait": "Convoyeur LuV : 2 moteurs",
+    "ligne": 188
+  },
+  "C8485": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Electric_Motor_LuV.get(1)",
+    "fait": "Piston LuV : 1 moteur",
+    "ligne": 245
+  },
+  "C8486": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Electric_Motor_LuV.get(2)",
+    "fait": "Robot Arm LuV : 2 moteurs",
+    "ligne": 311
+  },
+  "C8487": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Electric_Piston_LuV.get(1)",
+    "fait": "Robot Arm LuV : 1 piston",
+    "ligne": 312
+  },
+  "C8488": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Electric_Motor_LuV.get(1)",
+    "fait": "Emitter LuV : 1 moteur",
+    "ligne": 375
+  },
+  "C8489": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Electric_Motor_LuV.get(1)",
+    "fait": "Sensor LuV : 1 moteur",
+    "ligne": 440
+  },
+  "C8490": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Emitter_LuV.get(4)",
+    "fait": "Field Generator LuV : 4 Emitters LuV",
+    "ligne": 507
+  },
+  "C8491": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.ZPM), 4 }",
+    "fait": "Field Generator LuV : 4 circuits ZPM",
+    "ligne": 508
+  },
+  "C8492": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.UV), 4 }",
+    "fait": "Field Generator ZPM : 4 circuits UV",
+    "ligne": 529
+  },
+  "C8493": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.UHV), 4 }",
+    "fait": "Field Generator UV : 4 circuits UHV",
+    "ligne": 550
+  },
+  "C8494": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.LuV), 2 }",
+    "fait": "Robot Arm LuV : 2 circuits LuV",
+    "ligne": 313
+  },
+  "C8495": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.IV), 4 }",
+    "fait": "Robot Arm LuV : 4 circuits IV",
+    "ligne": 314
+  },
+  "C8496": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.EV), 8 }",
+    "fait": "Robot Arm LuV : 8 circuits EV",
+    "ligne": 315
+  },
+  "C8497": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.LuV), 4 }",
+    "fait": "Emitter LuV : 4 circuits LuV",
+    "ligne": 378
+  },
+  "C8498": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "getFluidStack(1 * INGOTS), Materials.Lubricant.getFluid(250)",
+    "fait": "Moteur LuV : Indalloy 140 (1 lingot) puis Lubricant (250 L)",
+    "ligne": 70
+  },
+  "C8499": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "getFluidStack(2 * INGOTS), Materials.Lubricant.getFluid(750)",
+    "fait": "Moteur ZPM : Indalloy 140 (2 lingots) puis Lubricant (750 L)",
+    "ligne": 89
+  },
+  "C8500": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "Materials.Naquadria.getMolten(9 * INGOTS)",
+    "fait": "Moteur UV : premier fluide, 9 lingots de Naquadria",
+    "ligne": 112
+  },
+  "C8501": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "INDALLOY_140.getFluidStack(9 * INGOTS)",
+    "fait": "Moteur UV : deuxième fluide, 9 lingots d’Indalloy 140",
+    "ligne": 113
+  },
+  "C8502": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "Materials.Lubricant.getFluid(2_000)",
+    "fait": "Moteur UV : troisième fluide, 2 000 L de Lubricant",
+    "ligne": 114
+  },
+  "C8503": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "INDALLOY_140.getFluidStack(4 * INGOTS))",
+    "fait": "Emitter LuV : 4 lingots d’Indalloy 140, un seul fluide",
+    "ligne": 384
+  },
+  "C8504": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "INDALLOY_140.getFluidStack(8 * INGOTS))",
+    "fait": "Emitter ZPM : 8 lingots d’Indalloy 140, un seul fluide",
+    "ligne": 404
+  },
+  "C8505": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "INDALLOY_140.getFluidStack(16 * INGOTS))",
+    "fait": "Emitter UV : deuxième et dernier fluide, 16 lingots d’Indalloy 140",
+    "ligne": 426
+  },
+  "C8506": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "Moteur LuV : recette IV",
+    "ligne": 72
+  },
+  "C8507": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV)",
+    "fait": "Moteur ZPM : recette LuV",
+    "ligne": 91
+  },
+  "C8508": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM)",
+    "fait": "Moteur UV : recette ZPM",
+    "ligne": 116
+  },
+  "C8509": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".duration(30 * SECONDS)",
+    "fait": "Moteur LuV : 30 s. Même durée pour les autres pièces LuV, ZPM et UV",
+    "ligne": 73
+  },
+  "C8510": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTModHandler.getIC2Coolant(2_000)",
+    "fait": "Energy Hatch LuV : premier fluide, 2 000 L d’IC2 Coolant",
+    "ligne": 585
+  },
+  "C8511": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Electric_Pump_UV.get(1))",
+    "fait": "Energy Hatch UV : la pompe est le 10e et dernier ingrédient",
+    "ligne": 629
+  },
+  "C8520": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/ggfab/ComponentRecipeLoader.java",
+    "extrait": "metadata(RESEARCH_ITEM, ItemList.Machine_Multi_Assemblyline.get(1L))",
+    "fait": "Advanced Assembly Line : on scanne un contrôleur d’Assembly Line",
+    "ligne": 26
+  },
+  "C8521": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/ggfab/ComponentRecipeLoader.java",
+    "extrait": "new Scanning(1 * MINUTES + 30 * SECONDS, TierEU.RECIPE_IV)",
+    "fait": "Advanced Assembly Line : scan de 1 min 30 en IV",
+    "ligne": 27
+  },
+  "C8522": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/ggfab/ComponentRecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV)",
+    "fait": "Advanced Assembly Line : recette LuV",
+    "ligne": 36
+  },
+  "C8524": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/ggfab/mte/MTEAdvAssLine.java",
+    "extrait": "if (recipe.mEUt > inputVoltage) {",
+    "fait": "Advanced Assembly Line : pas de recette au-dessus de la tension des hatches",
+    "ligne": 714
+  },
+  "C8525": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/ggfab/mte/MTEAdvAssLine.java",
+    "extrait": "if ((long) recipe.mInputs.length * recipe.mEUt > inputEUt) {",
+    "fait": "Advanced Assembly Line : la puissance doit couvrir toutes les tranches à la fois",
+    "ligne": 720
+  },
+  "C8526": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/ggfab/mte/MTEAdvAssLine.java",
+    "extrait": "inputVoltage = Math.min(inputVoltage, hatch.maxEUInput());",
+    "fait": "Advanced Assembly Line : la hatch la plus faible fixe la tension",
+    "ligne": 513
+  },
+  "Q8410": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/AdvancedAssembly-ZIotzqvnRiKu1_1Hb9i1dg==.json",
+    "extrait": "After (recipe time/number of inputs) time",
+    "fait": "Chaque tranche dure le temps de recette divisé par le nombre d’objets",
+    "ligne": 28
+  },
+  "Q8411": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/AdvancedAssembly-ZIotzqvnRiKu1_1Hb9i1dg==.json",
+    "extrait": "front face will have its status light turned orange",
+    "fait": "Voyant orange : une tranche est bloquée",
+    "ligne": 28
+  },
+  "C8527": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/ggfab/ComponentRecipeLoader.java",
+    "extrait": "ItemList.Machine_Multi_Assemblyline.get(1L),",
+    "fait": "Advanced Assembly Line : 1 contrôleur d’Assembly Line",
+    "ligne": 29
+  },
+  "C8530": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineMiscRecipes.java",
+    "extrait": "ItemList.Machine_Multi_Assemblyline.get(16L),",
+    "fait": "Component Assembly Line : 16 contrôleurs d’Assembly Line",
+    "ligne": 65
+  },
+  "C8531": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineMiscRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UHV / 2)",
+    "fait": "Component Assembly Line : recette à une demi-tension UHV",
+    "ligne": 85
+  },
+  "C8532": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineMiscRecipes.java",
+    "extrait": "new Scanning(2 * MINUTES + 30 * SECONDS, TierEU.RECIPE_ZPM)",
+    "fait": "Component Assembly Line : scan de 2 min 30 en ZPM",
+    "ligne": 63
+  },
+  "C8533": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineMiscRecipes.java",
+    "extrait": "getALCircuit(6, 24))",
+    "fait": "Component Assembly Line : 24 circuits LuV, 12e et dernier ingrédient",
+    "ligne": 79
+  },
+  "C8534": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEComponentAssemblyLine.java",
+    "extrait": "if (recipe.mSpecialValue > casingTier + 1) {",
+    "fait": "Le tier des casings limite les recettes",
+    "ligne": 293
+  },
+  "C8535": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEComponentAssemblyLine.java",
+    "extrait": "speedBonus = GTUtility.powInt(2, -(casingTier + 1 - recipe.mSpecialValue));",
+    "fait": "Durée divisée par deux pour chaque tier de casing en trop",
+    "ligne": 302
+  },
+  "C8536": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": "Multiply all inputs by 48x, but output 64 at a time.",
+    "fait": "Entrées pour 48 pièces, sortie de 64",
+    "ligne": 57
+  },
+  "C8537": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": "All circuits should convert to circuit wraps.",
+    "fait": "Les circuits passent en wraps",
+    "ligne": 63
+  },
+  "C8538": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": "Convert metal items to fluid IF the stack size exceeds 64.",
+    "fait": "Les métaux en grande quantité passent en fluide",
+    "ligne": 70
+  },
+  "C8540": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": "<li>1: Motor",
+    "fait": "Le circuit programmé choisit la pièce",
+    "ligne": 76
+  },
+  "C8541": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": "get(stickLong, SamariumMagnetic, 24)",
+    "fait": "64 moteurs LuV : 24 longues tiges de Magnetic Samarium",
+    "ligne": 726
+  },
+  "C8542": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": "Ruridit.getMolten(12 * STACKS)",
+    "fait": "64 moteurs LuV : 12 piles de lingots de Ruridit en fluide",
+    "ligne": 732
+  },
+  "C8543": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": ".duration(24 * MINUTES)",
+    "fait": "64 moteurs LuV : 24 min",
+    "ligne": 734
+  },
+  "C8544": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/ComponentAssemblyLineLoader.java",
+    "extrait": ".eut(RECIPE_IV)",
+    "fait": "64 moteurs LuV : recette IV",
+    "ligne": 735
+  },
+  "C8545": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEComponentAssemblyLine.java",
+    "extrait": ".addInputBus(\"1-8\"",
+    "fait": "Component Assembly Line : 1 à 8 Input Bus",
+    "ligne": 236
+  }
+}
