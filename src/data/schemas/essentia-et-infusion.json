@@ -1,0 +1,39 @@
+{
+  "thaum-altar": {
+    "alt": "Un Infusion Altar. Le piédestal central est au sol, la Runic Matrix flotte deux blocs plus haut, quatre piliers de deux blocs occupent les coins. Huit piédestaux et huit stabilisateurs entourent l’ensemble, tous par paires opposées. Cinq bocaux sont alignés sur un côté.",
+    "symboles": { "O": "coffre", "P": "coffre", "c": "coil", "R": "controleur-multibloc:s", "J": "tank" },
+    "noms": { "O": "Arcane Pedestal central", "P": "Arcane Pedestal extérieur", "#": "Pilier (Arcane Stone)", "c": "Stabilisateur (bougie, crâne…)", "R": "Runic Matrix", "J": "Warded Jar" },
+    "vues": [
+      {
+        "titre": "Altar symétrique",
+        "etages": [
+          ["cc.P.cc", ".P...P.", "..#.#..", "P..O..P", "..#.#..", ".P...P.", "cc.P.cc", ".JJJJJ."],
+          [".......", ".......", "..#.#..", ".......", "..#.#..", ".......", ".......", "......."],
+          [".......", ".......", ".......", "...R...", ".......", ".......", ".......", "......."]
+        ],
+        "etiquettes": [{ "x": 3.5, "y": 3.3, "z": 3.5, "texte": "Runic Matrix" }, { "x": 3.5, "y": 1.4, "z": 7.5, "texte": "Essentia" }]
+      },
+      {
+        "titre": "Erreur : un piédestal sans vis-à-vis",
+        "etages": [
+          ["cc.P.cc", ".P...P.", "..#.#..", "P..O...", "..#.#..", ".P...P.", "cc.P.cc", ".JJJJJ."],
+          [".......", ".......", "..#.#..", ".......", "..#.#..", ".......", ".......", "......."],
+          [".......", ".......", ".......", "...R...", ".......", ".......", ".......", "......."]
+        ],
+        "etiquettes": [{ "x": 6.5, "y": 1, "z": 3.5, "texte": "Manque ici" }]
+      }
+    ]
+  },
+  "thaum-distillation": {
+    "alt": "Un Alchemical Furnace porte trois Arcane Alembics empilés. Une colonne d’Essentia Buffers longe les alambics, puis une ligne de buffers passe au-dessus de trois bocaux. Un tube descend de chaque buffer vers son bocal.",
+    "symboles": { "F": "generateur:s", "A": "coil", "b": "transformateur", "t": "tuyau", "J": "tank" },
+    "noms": { "F": "Alchemical Furnace", "A": "Arcane Alembic avec label", "b": "Essentia Buffer", "t": "Essentia Tube", "J": "Warded Jar avec label" },
+    "vues": [
+      {
+        "titre": "Un four, trois aspects",
+        "etages": [["F.JJJ"], ["Abttt"], ["Abbbb"], ["Ab..."]],
+        "etiquettes": [{ "x": 0.5, "y": 4.3, "z": 0.5, "texte": "Alambics" }, { "x": 3.5, "y": 3.3, "z": 0.5, "texte": "Buffers" }]
+      }
+    ]
+  }
+}

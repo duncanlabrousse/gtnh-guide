@@ -1,0 +1,243 @@
+---
+title: Essentia et infusion
+description: Distiller et stocker l’essentia, bâtir un Infusion Altar symétrique, calculer sa stabilité et réussir ses infusions dans GTNH 2.9.3.
+---
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : l'**essentia** est un aspect sous forme liquide. L'**infusion** s'en sert pour transformer un objet, avec d'autres objets posés autour.
+- **Verdict** : **facultatif en EV.** L'infusion ouvre la Wand Focus: Maintenance et les Boots of the Traveller. Elle devient obligatoire bien plus tard, voir [Débuter Thaumcraft](/thaumcraft/debuter/).
+- **Tier conseillé** : MV au minimum. Les Arcane Stone Bricks se gravent au Precision Laser Engraver, en MV.<Ref id="C13418 C13419" />
+- **Prérequis** : une baguette d'au moins 50 vis, un Crucible, du Thaumium.<Ref id="C13410 C13402 C13403" />
+- **À retenir** :
+  - Chaque piédestal et chaque stabilisateur a son jumeau, de l'autre côté du centre.
+  - Toute l'essentia est prête avant le premier clic.
+  - Dix stabilisateurs bien placés compensent un point d'instabilité.
+
+## L'essentia
+
+<Flux id="flux-essentia-circuit" legende="De l’objet au bocal. Le Void Jar évite qu’un surplus bouche la ligne." />
+
+### Les blocs
+
+| Bloc | Rôle | Coût à noter |
+|---|---|---|
+| Alchemical Furnace | brûle un combustible et dissout les objets en essentia<Ref id="G13400" /> | 15 vis d'Ignis, 10 d'Aer, 5 d'Ordo ; 4 Arcane Stone Bricks, 2 Thaumium Plates, un Crucible<Ref id="C13400 C13401 C13402 C13403" /> |
+| Arcane Alembic | sépare un aspect ; 5 au plus sur un four<Ref id="G13401 Q13413" /> | Thaumium Plates, voir NEI |
+| Warded Jar | garde 64 points d'un aspect<Ref id="Q13404" /> | 2 vis d'Aqua, 7 vitres incolores, 1 plaque de caoutchouc<Ref id="C13404 C13405 C13406" /> |
+| Void Jar | comme le Warded Jar, mais détruit le surplus<Ref id="G13408" /> | infusion, voir NEI |
+| Essentia Tube | transporte un seul aspect à la fois<Ref id="G13404" /> | voir NEI |
+| Essentia Buffer | garde 8 points, tous aspects mêlés<Ref id="G13406" /> | voir NEI |
+| Essentia Reservoir | garde 256 points, tous aspects mêlés<Ref id="G13422" /> | Void Metal, plus tard |
+
+### Monter une première distillerie
+
+<Schema id="thaum-distillation" legende="Un montage d’exemple pour trois aspects. Les tubes arrivent aux bocaux par le dessus." />
+
+1. **Pose l'Alchemical Furnace**, puis empile les Arcane Alembics dessus. Prévois un alambic par aspect de l'objet que tu fonds.<Ref id="Q13403 G13401" />
+2. **Mets un label sur chaque alambic.** Sans label, il prend le premier aspect venu dès qu'il est vide, et l'essentia mélangée bouche les tubes.<Ref id="Q13403" />
+3. **Pose une ligne d'Essentia Buffers** contre les alambics, puis au-dessus des bocaux. Un buffer accepte les mélanges, un tube non.<Ref id="Q13406 G13406 G13404" />
+4. **Descends un Essentia Tube** de chaque buffer vers un bocal.<Ref id="Q13406" /> Un bocal n'accepte les tubes que d'un seul côté.<Ref id="G13426" />
+5. **Règle le sens** : accroupi, clique avec la baguette la sortie de chaque buffer, jusqu'à la bande rouge.<Ref id="Q13406 G13407" />
+6. **Mets un label sur chaque bocal**, puis lance le four.
+
+**Tu dois voir** : chaque bocal se remplit d'un seul aspect. Aucun gaz ne sort des tubes.
+
+| Bande sur le buffer | Succion de ce côté |
+|---|---|
+| bleue | 1<Ref id="G13407" /> |
+| rouge | 0<Ref id="G13407" /> |
+
+La **succion** est la force qui tire l'essentia. L'aspect le plus fortement tiré passe en premier.<Ref id="G13404" /> L'Essentia Resonator affiche la succion et le contenu d'un tube.<Ref id="G13405" />
+
+Pour tes premières infusions, tu peux te passer de tubes : clique l'alambic avec un bocal en main.<Ref id="G13403" />
+
+### Aller plus vite
+
+- **Brûle de l'Alumentum** au lieu du charbon : la distillation accélère nettement.<Ref id="G13402" /> D'après le wiki, elle passe de 2 s à 1 s par point.<Ref id="W13401" />
+- **Colle des Arcane Bellows** au four.<Ref id="G13412" />
+- **Choisis des objets à un seul aspect.** Moins d'alambics, moins de surplus. D'après le wiki : un Iron Ingot donne 4 Metallum, une bûche 4 Arbor, une torche 1 Lux, un bloc de terre 2 Terra.<Ref id="W13401" />
+- **Casse un aspect composé** à l'Alchemical Centrifuge. Elle ne rend qu'un des deux composants par point.<Ref id="G13411" />
+
+En jeu, survole un objet déjà scanné en tenant Maj pour lire ses aspects.<Ref id="G13427" />
+
+### Les autres moyens
+
+| Moyen | Quand le choisir |
+|---|---|
+| Crucible | au tout début, pour le Thaumium et le Salis Mundus. Ne laisse pas d'essentia dedans<Ref id="G13425" /> |
+| Thaumatorium | pour automatiser les recettes du Crucible<Ref id="Q13412" /> |
+| Essentia Mirror | pour servir un altar loin des bocaux. On n'y branche pas de tube<Ref id="G13410" /> |
+| Réseau AE2 | pour stocker et commander l'essentia, voir [Automatiser Thaumcraft](/thaumcraft/automatiser/) |
+
+Avec un réseau AE2 déjà en place, ne construis pas un mur de cinquante bocaux. Monte une petite distillerie, puis passe à Thaumic Energistics. <Conseil />
+
+## L'Infusion Altar
+
+### Les matériaux
+
+| Pièce | Recette |
+|---|---|
+| 8 Arcane Stone Blocks | 8 pierres, 1 cluster au choix, 8 vis de chaque aspect primaire<Ref id="C13415 C13416 C13417" /> |
+| 1 Arcane Stone Brick | 1 Arcane Stone Block au Precision Laser Engraver, 30 s en MV<Ref id="C13418 C13419" /> |
+| 1 Arcane Pedestal | 7 Arcane Stone Blocks, 20 vis d'Aer<Ref id="C13413 C13414" /> |
+| 1 Runic Matrix | 4 Arcane Stone Bricks, 4 Mixed Crystal Clusters, 1 Eye of Ender, 40 vis de chaque aspect primaire<Ref id="C13410 C13411 C13412 C13421" /> |
+
+La quête demande 7 piédestaux, 4 briques et 4 blocs en plus de la matrice.<Ref id="Q13400" />
+
+*Calcul : 7 piédestaux × 7 + 4 blocs + 4 briques + 4 briques dans la matrice = 61 Arcane Stone Blocks, soit 8 fabrications.*
+
+Prends plutôt 9 piédestaux : un au centre et 8 autour. Beaucoup de recettes demandent 8 objets. <Conseil />
+
+*Calcul : 9 × 7 + 12 = 75 blocs, soit 10 fabrications.*
+
+### Le construire pas à pas
+
+<Schema id="thaum-altar" legende="Un altar à huit piédestaux. La seconde vue montre l’erreur la plus fréquente." />
+
+1. **Pose le piédestal central** au sol, avec 8 blocs libres autour de lui. <Conseil />
+2. **Dresse quatre piliers** autour de lui, un par coin, de deux blocs chacun. Il faut en tout 4 Arcane Stone Bricks et 4 Arcane Stone Blocks.<Ref id="Q13400 W13400" /> L'ordre des deux blocs dans un pilier est à vérifier sur la page Infusion du Thaumonomicon.
+3. **Pose la Runic Matrix** deux blocs au-dessus du piédestal central, avec un bloc d'air entre les deux.<Ref id="C13427" />
+4. **Clique la matrice avec la baguette** pour activer l'altar. Cela coûte 25 vis de chaque aspect primaire, d'après le wiki.<Ref id="W13400" />
+5. **Pose les autres piédestaux par paires**, de part et d'autre du centre.<Ref id="G13419" />
+6. **Pose les stabilisateurs par paires**, de la même façon.<Ref id="G13420" />
+7. **Aligne les bocaux** à portée.
+
+| Élément | Portée horizontale | Hauteur |
+|---|---|---|
+| Piédestaux | 8 blocs au plus<Ref id="C13425" /> | plus bas que la matrice<Ref id="C13426" /> |
+| Stabilisateurs | 12 blocs, d'après le wiki<Ref id="W13400" /> | sur le même étage que leur jumeau<Ref id="C13433" /> |
+| Bocaux et Essentia Mirrors | 12 blocs, d'après le wiki<Ref id="W13400" /> | libre dans cette portée ; la symétrie ne compte pas |
+
+**Tu dois voir** : l'Arcane Abacus répond quand tu cliques la matrice, sans signaler de bloc sans jumeau.<Ref id="Q13408" />
+
+### La symétrie
+
+Le jumeau d'un bloc est de l'autre côté du centre, à la même distance et à la même hauteur.<Ref id="C13433" /> Un piédestal placé 3 blocs à l'est et 1 au nord a son jumeau 3 blocs à l'ouest et 1 au sud. Un simple miroir gauche-droite ne suffit pas toujours.
+
+Voici comment l'Arcane Abacus compte. L'instabilité baisse quand le total est négatif.
+
+| Élément | Avec jumeau | Sans jumeau |
+|---|---|---|
+| Piédestal | 0 | +2<Ref id="C13429" /> |
+| Objet posé dessus | 0 | +1<Ref id="C13430" /> |
+| Stabilisateur | −0,1 chacun<Ref id="C13431 C13432" /> | +0,1<Ref id="C13431" /> |
+
+*Calcul : un stabilisateur ajoute 0,1, puis son jumeau retire 0,2. Reste −0,1 par bloc, donc −1 pour 10 blocs.*
+
+Le total est tronqué : 9 stabilisateurs ne donnent encore rien.<Ref id="C13434" /> Compte donc par dizaines.
+
+:::note[Une différence avec le wiki]
+Le wiki annonce −0,1 par **paire**.<Ref id="W13400" /> Le code de l'Arcane Abacus compte −0,1 par **bloc**.<Ref id="C13431 C13432" /> Vérifie avec l'Abacus : c'est lui qui a le dernier mot sur ton altar.
+:::
+
+### Quels stabilisateurs
+
+Les crânes et tout bloc marqué « May work as an Infusion Stabilizer » dans son infobulle comptent.<Ref id="C13435 C13465" /> Le type ne change rien, d'après le wiki.<Ref id="W13400" />
+
+| Stabilisateur | Pourquoi |
+|---|---|
+| Tallow Candle | 3 vis d'Ignis et d'Aer, 1 d'Ordo et de Perditio : facile à produire en nombre<Ref id="C13440 G13420" /> |
+| Crânes de monstres | gratuits si tu as une ferme à monstres<Ref id="G13420 Q13415" /> |
+| Bloc de Quicksilver | cité par la quête et par le wiki<Ref id="Q13415 W13400" /> |
+
+## Stabilité et incidents
+
+Chaque recette a son **instabilité**. L'altar la compense avec ses stabilisateurs.<Ref id="W13400" />
+
+| Instabilité de la recette | Stabilisateurs pour revenir à 0 | Exemple |
+|---|---|---|
+| 2 | 20 | Boots of the Traveller<Ref id="C13441" /> |
+| 5 | 50 | Silverwood Rod<Ref id="C13445" /> |
+| 6 | 60 | Beacon<Ref id="C13462" /> |
+| 25 | 250 | Magical Maintenance Hatch<Ref id="C13455" /> |
+
+*Calcul : instabilité × 10, avec des piédestaux et des objets tous symétriques.*
+
+À 0, aucun incident n'arrive, d'après le wiki. Au-dessus, la matrice tire au sort toutes les 10 ticks. Le risque plafonne à environ 5,2 % par tirage, à 25 d'instabilité.<Ref id="W13400" />
+
+| Incident | Conséquence |
+|---|---|
+| Objet éjeté d'un piédestal | l'infusion attend l'objet, et le risque monte<Ref id="G13417 G13418" /> |
+| Flux | liquide ou gaz ; il peut finir en Taint<Ref id="G13417 G13421 C13460" /> |
+| Explosion, éclair | dégâts autour de l'altar, d'après le wiki<Ref id="W13400" /> |
+| Warp | pour un joueur proche, d'après le wiki<Ref id="W13400" /> |
+
+**Pendant l'incident**, remets l'objet tombé sur son piédestal et complète l'essentia. Ne retire pas l'objet central : d'après le wiki, tout ce qui est déjà consommé est perdu et du flux s'échappe.<Ref id="W13400" />
+
+Contre le Taint, plante des Ethereal Blooms : elles effacent les terres corrompues autour d'elles.<Ref id="Q13411" />
+
+## Préparer une infusion
+
+<Flux id="flux-infusion-deroule" legende="Contrôle d’abord, clique ensuite. Une fois lancée, l’infusion ne se met pas en pause." />
+
+1. **Lis la recette** dans NEI ou dans le Thaumonomicon : objet central, objets autour, essentia, instabilité.
+2. **Remplis les bocaux** avec un peu plus que le compte. <Conseil />
+3. **Pose l'objet à transformer** sur le piédestal central, et les autres autour.<Ref id="G13413" />
+4. **Équilibre les objets.** Avec 6 objets sur 8 piédestaux, laisse vides deux piédestaux jumeaux.<Ref id="G13419 C13430" />
+5. **Clique la matrice avec l'Arcane Abacus.** Il donne la stabilité, l'instabilité de la recette et les blocs sans jumeau, avec leurs coordonnées.<Ref id="Q13408" />
+6. **Corrige**, puis clique la matrice avec ta baguette.<Ref id="G13414" />
+7. **Reste à côté.** L'essentia part d'abord, les objets ensuite.<Ref id="G13416" />
+
+L'Arcane Abacus coûte 50 vis d'Ordo et un Sensor MV.<Ref id="C13436 C13437" /> La quête « 3 Plus 4, Carry the 2... » en échange un contre quelques stabilisateurs.<Ref id="Q13408" />
+
+## Les infusions utiles
+
+| Objet | Instabilité | Essentia | Intérêt |
+|---|---|---|---|
+| Boots of the Traveller | 2<Ref id="C13441" /> | 25 Volatus, 25 Aer, 25 Iter, 5 Aqua<Ref id="C13442" /> | bonne première infusion |
+| Wand Recharge Pedestal | 2<Ref id="C13443" /> | 10 Auram, 15 Permutatio, 20 Praecantatio, 5 Ordo<Ref id="C13444 C13466" /> | recharge la baguette près d'un node |
+| Thaumium Cap | 5<Ref id="C13448" /> | 25 Auram, 40 Potentia, 25 Praecantatio<Ref id="C13449" /> | baisse le coût en vis |
+| Silverwood Rod | 5<Ref id="C13445" /> | 48 de chaque aspect primaire et 48 Praecantatio<Ref id="C13446 C13467" /> | baguette de 100 vis |
+| Wand Focus: Maintenance | à vérifier dans NEI | à vérifier dans NEI | répare un multibloc<Ref id="Q13414" /> |
+
+Plus tard, trois infusions servent directement à ta base GregTech :
+
+| Objet | Instabilité | À savoir |
+|---|---|---|
+| Hellish Metal, en LuV | 1<Ref id="C13461" /> | 8 Ignis et 2 objets KAMI par bloc, contre 8 objets KAMI à l'Electrolyzer en ZPM<Ref id="C13451 C13452 C13463 C13464 C13453" /> |
+| Beacon, pour l'UIV | 6<Ref id="C13462" /> | 64 de six aspects<Ref id="C13450 C13468" /> |
+| Magical Maintenance Hatch | 25<Ref id="C13455" /> | 128 Auram et 64 Praecantatio, entre autres ; 2 500 centi-vis par aspect et par réparation<Ref id="C13454 C13456 C13457" /> |
+
+Le Hellish Metal est présenté dans [Progression LuV](/progression/luv/). Les objets KAMI et les besoins des hauts tiers sont dans [Thaumcraft en fin de partie](/thaumcraft/fin-de-partie/).
+
+## Recommandé
+
+<Recommande>
+- **Commence par les Boots of the Traveller.** Instabilité faible, ingrédients simples. <Conseil />
+- **Prévois 50 stabilisateurs dès le départ.** Ils couvrent les recettes jusqu'à 5. <Conseil />
+- **Prends l'Arcane Abacus avant la première infusion.** Il montre chaque défaut.<Ref id="Q13408" />
+- **Construis l'altar loin de tes machines** et de ton contrôleur AE2. <Conseil />
+- **Termine la ligne d'essentia par un Void Jar** pour l'aspect en surplus.<Ref id="G13408" />
+- **Garde deux objets de rechange** de chaque ingrédient rare à portée de main. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Lancer avec un bocal trop juste.** L'infusion s'arrête sur place et le risque monte.<Ref id="G13415 G13418" />
+- **Laisser le four se remplir.** Un Alchemical Furnace plein d'essentia peut faire chuter les TPS (la vitesse du serveur).<Ref id="Q13402" />
+- **Mélanger les aspects dans des tubes simples.** Ils n'en portent qu'un à la fois.<Ref id="G13404" />
+- **Vider un Crucible plein dans ta base.** L'essentia perdue devient du flux.<Ref id="Q13409" /> Vider un bocal n'en crée pas.<Ref id="Q13405" />
+- **Casser la Runic Matrix en marche.** Elle explose, d'après le wiki.<Ref id="W13400" />
+</AEviter>
+
+## Pièges et pannes
+
+- **La matrice ne réagit pas au clic.** L'altar n'est pas activé. Compare tes piliers à la page Infusion du Thaumonomicon.
+- **L'infusion ne démarre pas.** Un objet manque, ou n'est pas le bon. Si c'est la recherche, un message te le dit.<Ref id="C13458" />
+- **Elle s'arrête en plein milieu.** Un aspect manque, ou un objet est tombé.<Ref id="G13415 G13417" />
+- **Du gaz sort d'un tube.** Deux aspects se disputent le passage.<Ref id="G13428" /> Passe la ligne en Essentia Buffers.
+- **La ligne ne bouge plus.** Un bocal est plein.<Ref id="Q13407" /> Vide-le, ou ajoute un Void Jar.
+- **L'Abacus parle d'un bloc sans jumeau que tu ne vois pas.** Il regarde jusqu'à 12 blocs à l'horizontale.<Ref id="C13428" /> Cherche une bougie de décoration ou un crâne.
+
+## Sources
+
+<Sources />

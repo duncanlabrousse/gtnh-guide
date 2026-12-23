@@ -1,0 +1,256 @@
+---
+title: Débuter Thaumcraft
+description: Savoir si Thaumcraft vaut le détour, puis portail, shards, scans, aspects, Research Table, nodes, baguettes et warp dans GTNH 2.9.3.
+---
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : fabriquer des objets magiques avec deux énergies. Le **vis** se range dans une baguette. L'**essentia** se range dans des bocaux.
+- **Verdict** : **facultatif en EV, utile pour le confort, demandé en fin de partie.** Les deux recettes GregTech bloquantes citées ici arrivent après l'UV.
+- **Tier conseillé** : le LV suffit pour ouvrir le portail et faire la première baguette. L'infusion demande une machine MV.<Ref id="Q13224" />
+- **Prérequis** : une base stable, de l'aluminium, et de quoi battre un boss de la Twilight Forest.<Ref id="C13232 Q13202" />
+- **À retenir** :
+  - Lis les recettes de baguettes dans NEI (Not Enough Items, la liste des recettes en jeu), pas dans le livre du mod : il en contient de fausses.<Ref id="Q13201" />
+  - Aucune recherche ne s'achète directement : tout passe par la Research Table.<Ref id="C13210 C13211" />
+  - Le warp ne doit pas t'inquiéter au début, mais il se surveille.<Ref id="Q13215" />
+
+## Est-ce nécessaire ?
+
+Deux recettes GregTech tardives en dépendent, d'après le code du pack.
+
+| Quand | Ce qui demande Thaumcraft | Preuve |
+|---|---|---|
+| UHV et UEV | Le contrôleur du Draconic Evolution Fusion Crafter : recherche en UHV, recette en UEV, avec une Primordial Pearl | <Ref id="C13200 C13201 C13202 C13208" /> |
+| UIV | La Line-of-Sight Connector Hatch : sa recette contient un Beacon | <Ref id="C13203" /> |
+
+Le Beacon ne se fabrique plus normalement : c'est devenu une infusion.<Ref id="C13204 C13205" />
+
+En EV, tu peux donc repousser le mod. Commence-le si l'un de ces objets te tente :
+
+| Objet | Ce qu'il t'apporte en EV | Accès |
+|---|---|---|
+| Wand Focus: Maintenance | répare tous les défauts d'un multibloc, d'un clic sur sa Maintenance Hatch<Ref id="Q13222" /> | après l'infusion |
+| Boots of the Traveller | déplacement rapide, à pied et dans l'eau<Ref id="Q13223" /> | infusion |
+| Enchanting Table | sa recette normale est retirée ; elle coûte ici 45 vis de chaque aspect primaire<Ref id="C13206 C13207" /> | baguette de 50 vis |
+| Goggles of Revealing | voir les nodes en permanence, et 5 % de remise en vis<Ref id="Q13213" /> | baguette de 50 vis |
+| Magical Maintenance Hatch | entretien automatique, 2 500 centi-vis de chaque aspect primaire par réparation<Ref id="Q13226" /> | plus tard, recherche avancée |
+
+Les besoins des hauts tiers sont dans [Thaumcraft en fin de partie](/thaumcraft/fin-de-partie/).
+
+## Ce que GTNH change
+
+| Sujet | Dans GTNH 2.9.3 |
+|---|---|
+| Recherche | difficulté 1 : toutes les recherches passent par la table<Ref id="C13210 C13211" /> |
+| Infused Stones | Thaumcraft n'en génère pas ; ce sont des veines GregTech<Ref id="C13212 C13220" /> |
+| Baguettes | elles demandent des Screws GregTech et un objet de boss<Ref id="C13232 Q13202" /> |
+| Nodes | un pour 36 chunks en moyenne ; les nodes négatifs ont des effets plus durs<Ref id="C13213 C13214" /> |
+| Scans | depuis l'inventaire, en 20 ticks, soit 1 s<Ref id="C13260 C13261" /> |
+| Points de recherche | au-delà de 500 points dans un aspect, les scans sont freinés<Ref id="C13215 C13216" /> |
+
+## Démarrer, dans l'ordre
+
+<Flux id="flux-thaum-demarrage" legende="Le chemin complet. Les cases de verrou demandent un boss ou une machine." />
+
+1. **Ouvre le portail de la Twilight Forest.** Creuse un carré de 2 × 2, remplis-le d'eau, entoure-le de 12 fleurs, puis jette un Twilight Crystal dedans.<Ref id="Q13200" /> Un diamant ne marche pas.
+2. **Mine les trois veines d'Infused Stones.** Elles sont entre Y 5 et Y 20.<Ref id="C13223 C13224" />
+
+   | Veine | Aspects |
+   |---|---|
+   | 1 | Aqua et Ignis<Ref id="C13220" /> |
+   | 2 | Terra et Aer<Ref id="C13221" /> |
+   | 3 | Perditio et Ordo<Ref id="C13222" /> |
+
+   Passe le minerai brut au Forge Hammer pour obtenir les shards.<Ref id="Q13205" />
+3. **Bats le Naga** et garde ses Naga Scales et son trophée.
+4. **Fabrique la première baguette** : 2 Naga Scales, 2 Iron Caps, 4 Aluminium Screws et un bâton de chêne de Forestry.<Ref id="C13231 C13232 C13230" />
+5. **Clique un Bookshelf avec la baguette.** Tu obtiens le Thaumonomicon, le livre du mod.<Ref id="Q13204" />
+6. **Fabrique le Thaumometer** : un shard de chacun des six aspects, 2 Gold Item Casings et une Diamond Lens.<Ref id="C13235 C13233 C13234" />
+7. **Fabrique deux Tables** et des Scribing Tools. Pose les Tables côte à côte et clique-les avec les Scribing Tools : c'est ta Research Table.<Ref id="C13237 C13236 G13202" />
+8. **Fabrique l'Arcane Workbench** à partir d'une troisième Table. D'après le wiki, un clic de baguette sur la Table suffit.<Ref id="W13201" /> Il existe aussi une recette à 3 Salis Mundus et 2 vis d'Ordo, de Perditio et de Terra.<Ref id="C13239 C13238" />
+9. **Pose un Cauldron et clique-le avec la baguette** : il devient un Crucible.<Ref id="G13230" /> Il te donne les Balanced Shards. Broyés, ils deviennent du Salis Mundus, présent dans beaucoup de recettes.<Ref id="Q13227" />
+
+**Tu dois voir** : le Thaumonomicon ouvert, avec des icônes de recherche qui clignotent.
+
+## Scanner
+
+Tout objet contient des aspects. Il y en a six primaires : Aer, Terra, Ignis, Aqua, Ordo et Perditio. Les autres se composent de deux aspects.<Ref id="G13213" />
+
+- Un scan te donne des points de recherche dans les aspects de l'objet. La première découverte d'un aspect donne deux points de plus.<Ref id="G13201" />
+- Un scan échoue si tu ne connais ni l'aspect ni ses deux composants.<Ref id="G13200" /> Scanne donc les objets simples d'abord.
+- La quête « Just Tell Me What to Scan Already! » donne une liste à suivre dans l'ordre.<Ref id="Q13207" />
+- Dans l'inventaire, tiens le Thaumometer au curseur et survole l'objet.<Ref id="C13260" />
+- Pour scanner un coffre entier d'un coup, ouvre la recherche Container Scanning. Le chemin est : Research, Research Expertise, Deconstruction Table, Container Scanning.<Ref id="Q13206" />
+
+Tu as déjà des centaines d'objets différents en EV. Mets-en un de chaque dans des coffres, puis scanne les coffres. <Conseil />
+
+## Combiner les aspects
+
+Dans la Research Table, glisse un aspect sur un autre. S'ils vont ensemble, tu obtiens l'aspect composé. Sinon, les deux points sont perdus.<Ref id="G13203" />
+
+Les combinaisons les plus utiles, d'après le wiki :<Ref id="W13200" />
+
+| Aspect | Se compose de | Aspect | Se compose de |
+|---|---|---|---|
+| Lux | Aer + Ignis | Herba | Victus + Terra |
+| Motus | Aer + Ordo | Bestia | Motus + Victus |
+| Potentia | Ordo + Ignis | Metallum | Terra + Vitreus |
+| Vacuos | Aer + Perditio | Sano | Victus + Ordo |
+| Victus | Terra + Aqua | Humanus | Bestia + Cognitio |
+| Vitreus | Terra + Ordo | Instrumentum | Humanus + Ordo |
+| Permutatio | Ordo + Perditio | Fabrico | Humanus + Instrumentum |
+| Gelum | Ignis + Perditio | Machina | Motus + Instrumentum |
+
+Le livre du jeu confirme Victus.<Ref id="G13214" /> En jeu, la recherche Research Expertise affiche les composants de l'aspect que tu survoles.<Ref id="G13209" />
+
+Deux chaînes reviennent souvent. La première mène à Praecantatio, l'aspect de la magie :<Ref id="W13200" />
+
+<Flux id="flux-thaum-praecantatio" legende="Quatre aspects primaires suffisent pour Praecantatio. Un Aer de plus donne Auram." />
+
+La seconde mène à Cognitio :<Ref id="W13200" />
+
+<Flux id="flux-thaum-cognitio" legende="Victus sert deux fois : prévois-en le double." />
+
+## Réussir le mini-jeu de recherche
+
+1. **Prends du papier et des Scribing Tools** sur toi, puis clique une recherche dans le livre. Tu reçois une note.
+2. **Pose la note** dans la Research Table. Une grille d'hexagones apparaît, avec des aspects au bord.
+3. **Relie ces aspects.** Deux cases voisines vont ensemble si l'un des aspects est un composant de l'autre.<Ref id="G13204" />
+4. **Forme un seul ensemble.** Chaque aspect du bord doit toucher le réseau, pas forcément tous les autres.<Ref id="G13206" />
+
+Exemple pour relier Praecantatio à Terra :
+
+| Case | 1 (bord) | 2 | 3 | 4 | 5 (bord) |
+|---|---|---|---|---|---|
+| Aspect | Praecantatio | Potentia | Ordo | Vitreus | Terra |
+| Lien avec la case d'avant | | composant de Praecantatio | composant de Potentia | contient Ordo | composant de Vitreus |
+
+Une méthode simple :<Conseil />
+
+- Pars de l'aspect le plus complexe et descends vers ses composants, jusqu'à un aspect primaire.
+- Fais de même depuis l'autre bord. Les deux branches se rejoignent sur un aspect commun.
+- S'il reste des cases à remplir, fais un aller-retour : Ordo, Potentia, Ordo occupe trois cases.
+- Utilise d'abord les aspects dont tu as le plus de points.
+
+Poser un aspect coûte un point, et le retirer ne le rend pas.<Ref id="G13205" /> Chaque pose et chaque retrait use l'encre.<Ref id="G13207" /> Une icône « ? » au bord est un aspect que tu ne connais pas encore : découvre-le avant.<Ref id="G13215" />
+
+Trois recherches à prendre en premier :
+
+| Recherche | Effet |
+|---|---|
+| Research Expertise | 25 % de chance de récupérer un point retiré, et 10 combinaisons à la fois avec Ctrl<Ref id="G13208 G13210" /> |
+| Research Mastery | 50 % de chance, et fabrication d'un aspect par Maj + clic gauche<Ref id="G13211 G13212" /> |
+| Deconstruction Table | détruit un objet pour un point d'aspect primaire au mieux<Ref id="G13225" /> |
+
+### Ne plus jouer au mini-jeu
+
+Le Research Completer est un multibloc GregTech qui termine les notes à ta place. Il consomme 120 EU/t pendant 1 200 ticks par note, soit 60 s.<Ref id="C13280 C13281" />
+
+<Schema id="thaum-research-completer" legende="La forme la plus courte : un seul emplacement de node. Les hatches et les bus remplacent n’importe quel casing." />
+
+- La machine fait 3 × 3 de section et jusqu'à 13 blocs de long.<Ref id="C13285 C13286 C13287 C13288" /> Il faut au moins trois casings par bloc de longueur.<Ref id="C13289" />
+- Une note coûte en vis la somme de ses aspects, prise dans les nodes placés au centre.<Ref id="C13282" />
+- **Le node est mangé.** Une fois vidé, il disparaît.<Ref id="C13283" /> N'y mets pas ton meilleur node.
+- Dans une machine longue, place des Node Stabilizers sous les nodes.<Ref id="Q13228" />
+
+Il faut savoir déplacer un node avant de s'en servir.<Ref id="Q13228" /> C'est donc un confort, pas un départ.
+
+## Nodes et vis
+
+Un node est une source de vis qui flotte dans le monde. Garde le clic droit dessus avec ta baguette pour la remplir.<Ref id="G13216" />
+
+- **Note ceux que tu croises.** Scanne-les : TC Node Tracker les garde dans une liste, ouverte par défaut avec la touche I.<Ref id="C13262 Q13213" />
+- **Ne vide jamais un aspect jusqu'au bout.** Le node peut perdre cet aspect ou s'abîmer.<Ref id="G13217" />
+- **N'approche pas deux nodes.** Le plus gros vide le plus petit.<Ref id="G13218 Q13229" />
+- **Un node offert** : la quête « The Choice... » en donne un parmi six. Prends l'aspect qui te manque, souvent Ordo ou Ignis.<Ref id="Q13212" />
+- Une première recherche double la vitesse de tirage.<Ref id="G13226" />
+
+## Les baguettes, dans l'ordre
+
+Une baguette, c'est un rod (le manche) et deux caps (les embouts). Le rod fixe la capacité, les caps le coût. Le vis se compte **par aspect** : une baguette de 50 vis en tient 50 de chacun des six.
+
+| Étape | Baguette | Capacité | Ce qu'il faut |
+|---|---|---|---|
+| 1 | bois et Iron Caps | 25<Ref id="Q13208" /> | 2 Naga Scales |
+| 2 | Greatwood et Iron ou Copper Caps | 50<Ref id="G13220" /> | un rod : 20 vis de chaque aspect et 3 Greatwood Logs ; 2 Lich Bones<Ref id="C13242 C13243 Q13210" /> |
+| 3 | Greatwood et Gold Caps | 50 | par Gold Cap : 20 vis d'Ordo, d'Ignis et d'Aer<Ref id="C13241" /> |
+| 4 | Scepter Greatwood | 75<Ref id="Q13211" /> | un Primal Charm et 3 caps |
+| 5 | core élémentaire | un peu plus de 50<Ref id="G13223" /> | une infusion d'instabilité 2 ou 3<Ref id="C13249 C13252" /> |
+| 6 | Silverwood | 100<Ref id="G13221" /> | une infusion : 48 de sept aspects<Ref id="C13247 C13248" /> |
+
+*Calcul : le Scepter tient 150 % d'une baguette de même core, soit 50 × 1,5 = 75 vis.*
+
+- **Ne saute pas l'étape 2.** Une baguette Greatwood à Gold Caps coûte 30 vis, et la première n'en tient que 25.<Ref id="Q13208" /> Passe par les Iron Caps, puis échange les caps.
+- **L'échange de pièces garde le vis.** Tu peux changer les caps d'une baguette finie.<Ref id="C13251 C13250" />
+- **Les Gold Caps n'ont pas de pénalité**, contrairement au fer.<Ref id="G13219" /> Un Copper Cap ne coûte que 15 vis et peut dépanner.<Ref id="C13240" />
+- **Le Greatwood refuse les Aluminium Screws.** Il faut un meilleur métal, fait au blast furnace.<Ref id="Q13209" />
+- **Le Scepter ne porte pas de focus**, mais il ajoute 10 % de remise. C'est l'outil de fabrication.<Ref id="Q13211" />
+- **Une staff ne fabrique rien.** Garde-la pour les focus.<Ref id="G13222" />
+- **Un core élémentaire se recharge seul** dans son aspect, sous 10 %.<Ref id="G13223" />
+
+Pour les objets de boss, garde les trophées. L'Assembler refait une Naga Scale ou un Lich Bone avec du Salis Mundus, sans consommer le trophée.<Ref id="C13270 C13271 C13272 C13273 Q13203" />
+
+## Le warp
+
+Le warp mesure la corruption de ton personnage. Certaines recherches et certains objets en donnent. Le mod Warp Theory ajoute des effets par palier.
+
+| Warp total | Exemple d'effet |
+|---|---|
+| 5 | un simple message<Ref id="Q13225" /> |
+| 50 | insomnie, perte de vis<Ref id="Q13214" /> |
+| 125 | inventaire mélangé<Ref id="Q13214" /> |
+| 200 | un Wither peut apparaître<Ref id="C13265 Q13214" /> |
+
+<Flux id="flux-thaum-warp" legende="Un remède par type de warp. Le Sanity Checker affiche les trois barres." />
+
+- **Mesurer** : tiens un Sanity Checker en main. La barre est pleine à 100.<Ref id="Q13220" />
+- **Temporaire** : il s'efface avec le temps.<Ref id="G13224" />
+- **Normal** : le Relaxing Tobacco, fumé dans une Silverwood Smoking Pipe, en retire dans 10 % des cas.<Ref id="Q13217" />
+- **Permanent** : le dernier savon de la quête « The BEST Soap! » agit dans 10 % des cas, 25 % avec l'effet Warp Ward, 40 % dans le Purifying Fluid.<Ref id="Q13218" />
+- **Suspendre les effets** : jette des Bath Salts dans un trou d'eau et baigne-toi. Plus tu as de warp permanent, moins ça dure.<Ref id="Q13219" />
+- **À partir de 50 warp**, la petite larme de Warp Theory en retire 5.<Ref id="C13263 C13264" /> Le pack l'autorise à toucher le permanent.<Ref id="C13266" />
+
+Ne cherche pas à rester à zéro. Les recherches Eldritch demandent plus de 30, puis plus de 50 warp, sans compter le temporaire.<Ref id="Q13221" />
+
+## Recommandé
+
+<Recommande>
+- **Suis les quêtes de Novice Thaumaturgy dans l'ordre.** <Conseil />
+- **Fais tes scans avant tes recherches.** Les points manquent plus vite que les notes. <Conseil />
+- **Prends Research Expertise et Research Mastery d'abord.** Elles servent à toutes les recherches suivantes.
+- **Garde chaque trophée de boss.** Il évite de refaire le combat.<Ref id="Q13203" />
+- **Installe ta base magique près d'un node**, ou choisis un node de quête. <Conseil />
+- **Vise l'infusion, puis la Wand Focus: Maintenance.** Elle sert à tous tes multiblocs. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Suivre le Thaumonomicon pour les baguettes.** NEI donne la bonne recette.<Ref id="Q13201" />
+- **Combiner des aspects au hasard.** Une mauvaise paire détruit les deux points.<Ref id="G13203" />
+- **Ouvrir les recherches marquées « Forbidden Knowledge » sans plan.** Elles donnent du warp.<Ref id="Q13215" />
+- **Boire la Potion of Blissful Oblivion sans la lire.** Elle retire le warp, mais aussi toutes tes recherches, tes aspects et tes scans.<Ref id="Q13216" />
+- **Approcher de 200 warp dans ta base principale.** Un Wither peut y apparaître.<Ref id="C13265" />
+</AEviter>
+
+## Pièges et pannes
+
+- **Le scan ne donne rien.** Il te manque un aspect ou ses composants. Scanne un objet plus simple.<Ref id="G13200" />
+- **La note montre des « ? ».** Découvre d'abord l'aspect inconnu, par scan ou par combinaison.<Ref id="G13215" />
+- **Impossible de poser un aspect.** L'encre est vide : recharge les Scribing Tools.<Ref id="G13207" />
+- **La recette arcane ne sort pas.** Il manque du vis dans un seul des aspects, ou la baguette ne peut pas en tenir assez. Compare le coût à sa capacité.
+- **Un node a disparu.** Il a été vidé, ou un gros voisin a pris son vis.<Ref id="G13217 G13218" />
+- **Aucune Infused Stone dans l'Overworld.** C'est normal : cherche dans la Twilight Forest.<Ref id="C13212 C13224" />
+
+La suite : [Essentia et infusion](/thaumcraft/essentia-et-infusion/), puis [Automatiser Thaumcraft](/thaumcraft/automatiser/).
+
+## Sources
+
+<Sources />

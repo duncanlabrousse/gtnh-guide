@@ -1,0 +1,32 @@
+{
+  "flux-essentia-circuit": {
+    "titre": "Le circuit de l’essentia",
+    "alt": "Les objets fondent dans l’Alchemical Furnace. Les Arcane Alembics trient l’essentia, les Essentia Buffers la portent aux bocaux. Les bocaux servent l’Infusion Altar, et le Void Jar détruit le surplus.",
+    "noeuds": {
+      "objets": { "t": "Objets", "s": "riches en un aspect", "g": "entree" },
+      "alu": { "t": "Alumentum", "s": "combustible rapide", "g": "entree" },
+      "four": { "t": "Alchemical Furnace", "s": "dissout les objets" },
+      "alambic": { "t": "Arcane Alembic", "s": "un aspect chacun, 5 au plus" },
+      "buffer": { "t": "Essentia Buffer", "s": "8 points, types mêlés" },
+      "jar": { "t": "Warded Jar", "s": "64 points, avec label", "g": "produit" },
+      "vide": { "t": "Void Jar", "s": "détruit le surplus", "g": "sortie" },
+      "altar": { "t": "Infusion Altar", "s": "puise à distance", "g": "sortie" }
+    },
+    "liens": [["objets", "four"], ["alu", "four"], ["four", "alambic"], ["alambic", "buffer"], ["buffer", "jar"], ["buffer", "vide", "surplus"], ["jar", "altar"]]
+  },
+  "flux-infusion-deroule": {
+    "titre": "Une infusion, étape par étape",
+    "alt": "Après le contrôle à l’Arcane Abacus, un clic de baguette lance l’infusion. L’essentia passe d’abord, les objets ensuite. Un manque fait durer l’infusion et augmente le risque.",
+    "noeuds": {
+      "prepa": { "t": "Objets et bocaux prêts", "g": "entree" },
+      "abacus": { "t": "Altar stable ?", "s": "Arcane Abacus", "g": "choix" },
+      "stabil": { "t": "Ajouter des paires", "s": "ou corriger un défaut", "g": "verrou" },
+      "clic": { "t": "Clic de baguette", "s": "sur la Runic Matrix" },
+      "ess": { "t": "Essentia", "s": "aspirée en premier" },
+      "obj": { "t": "Objets", "s": "consommés ensuite" },
+      "manque": { "t": "Un manque", "s": "le risque monte", "g": "verrou" },
+      "fin": { "t": "Objet infusé", "s": "au piédestal central", "g": "sortie" }
+    },
+    "liens": [["prepa", "abacus"], ["abacus", "stabil", "non"], ["stabil", "abacus", "", "retour"], ["abacus", "clic", "oui"], ["clic", "ess"], ["ess", "obj"], ["ess", "manque", "bocal vide"], ["obj", "fin"], ["manque", "ess", "remplir", "retour"]]
+  }
+}

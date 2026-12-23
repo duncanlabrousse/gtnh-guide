@@ -1,0 +1,67 @@
+{
+  "flux-thaum-demarrage": {
+    "titre": "Du portail à l’infusion",
+    "alt": "La Twilight Forest donne les shards et l’objet de boss. Ils mènent au Thaumometer et à la première baguette, puis à la table de recherche, à la baguette Greatwood et à l’infusion.",
+    "noeuds": {
+      "portail": { "t": "Twilight Forest", "s": "portail, dès le LV", "g": "entree" },
+      "naga": { "t": "Naga", "s": "Naga Scales", "g": "verrou" },
+      "minerai": { "t": "Infused Stones", "s": "minerai au Forge Hammer" },
+      "baguette": { "t": "Première baguette", "s": "25 vis par aspect", "g": "produit" },
+      "shards": { "t": "Shards", "s": "les six aspects", "g": "produit" },
+      "livre": { "t": "Thaumonomicon", "s": "baguette sur Bookshelf" },
+      "scan": { "t": "Thaumometer", "s": "scanner tes coffres" },
+      "table": { "t": "Research Table", "s": "deux Tables, une encre" },
+      "lich": { "t": "Lich", "s": "Lich Bones", "g": "verrou" },
+      "great": { "t": "Baguette Greatwood", "s": "50 vis par aspect", "g": "produit" },
+      "laser": { "t": "Precision Laser Engraver", "s": "MV", "g": "verrou" },
+      "infusion": { "t": "Infusion Altar", "g": "sortie" }
+    },
+    "liens": [
+      ["portail", "naga"], ["portail", "minerai"], ["naga", "baguette"], ["minerai", "shards"],
+      ["baguette", "livre"], ["shards", "scan"], ["livre", "table"], ["scan", "table", "points"],
+      ["table", "great", "recherches"], ["lich", "great"], ["great", "infusion"], ["laser", "infusion"]
+    ]
+  },
+  "flux-thaum-praecantatio": {
+    "titre": "Fabriquer Praecantatio et Auram",
+    "alt": "Aer et Perditio donnent Vacuos, Ordo et Ignis donnent Potentia. Vacuos et Potentia donnent Praecantatio, qui donne Auram avec un second Aer.",
+    "noeuds": {
+      "aer": { "t": "Aer", "g": "entree" }, "perditio": { "t": "Perditio", "g": "entree" },
+      "ordo": { "t": "Ordo", "g": "entree" }, "ignis": { "t": "Ignis", "g": "entree" },
+      "vacuos": { "t": "Vacuos", "s": "Aer + Perditio", "g": "produit" },
+      "potentia": { "t": "Potentia", "s": "Ordo + Ignis", "g": "produit" },
+      "prae": { "t": "Praecantatio", "s": "Vacuos + Potentia", "g": "produit" },
+      "aer2": { "t": "Aer", "g": "entree" },
+      "auram": { "t": "Auram", "s": "Praecantatio + Aer", "g": "sortie" }
+    },
+    "liens": [["aer", "vacuos"], ["perditio", "vacuos"], ["ordo", "potentia"], ["ignis", "potentia"], ["vacuos", "prae"], ["potentia", "prae"], ["prae", "auram"], ["aer2", "auram"]]
+  },
+  "flux-thaum-cognitio": {
+    "titre": "Fabriquer Cognitio",
+    "alt": "Terra et Aqua donnent Victus. Victus et Perditio donnent Mortuus. Victus et Mortuus donnent Spiritus, qui donne Cognitio avec Ignis.",
+    "noeuds": {
+      "terra": { "t": "Terra", "g": "entree" }, "aqua": { "t": "Aqua", "g": "entree" },
+      "victus": { "t": "Victus", "s": "Terra + Aqua", "g": "produit" },
+      "perditio": { "t": "Perditio", "g": "entree" },
+      "mortuus": { "t": "Mortuus", "s": "Victus + Perditio", "g": "produit" },
+      "spiritus": { "t": "Spiritus", "s": "Victus + Mortuus", "g": "produit" },
+      "ignis": { "t": "Ignis", "g": "entree" },
+      "cognitio": { "t": "Cognitio", "s": "Ignis + Spiritus", "g": "sortie" }
+    },
+    "liens": [["terra", "victus"], ["aqua", "victus"], ["victus", "mortuus"], ["perditio", "mortuus"], ["victus", "spiritus"], ["mortuus", "spiritus"], ["spiritus", "cognitio"], ["ignis", "cognitio"]]
+  },
+  "flux-thaum-warp": {
+    "titre": "Que faire de ton warp",
+    "alt": "Le warp temporaire part seul ou au savon. Le warp normal part au tabac ou au savon. Le warp permanent demande un savon avancé.",
+    "noeuds": {
+      "type": { "t": "Quel warp ?", "s": "Sanity Checker", "g": "choix" },
+      "temp": { "t": "Temporaire", "s": "barre rose" },
+      "normal": { "t": "Normal", "s": "barre violet clair" },
+      "perm": { "t": "Permanent", "s": "barre violet foncé" },
+      "attendre": { "t": "Attendre", "s": "il s’efface seul", "g": "sortie" },
+      "tabac": { "t": "Relaxing Tobacco", "s": "10 % par dose", "g": "sortie" },
+      "savon": { "t": "Dernier savon", "s": "10 à 40 % par savon", "g": "sortie" }
+    },
+    "liens": [["type", "temp"], ["type", "normal"], ["type", "perm"], ["temp", "attendre"], ["normal", "tabac"], ["perm", "savon"]]
+  }
+}
