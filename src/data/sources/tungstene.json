@@ -1,0 +1,765 @@
+{
+  "C6400": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".itemInputs(Materials.Tungstate.getDust(7), Materials.Sodium.getDust(2))",
+    "fait": "Étape 1 : 7 Tungstate Dust et 2 Sodium Dust",
+    "ligne": 52
+  },
+  "C6401": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".itemOutputs(Materials.Lithium.getDust(2))",
+    "fait": "Étape 1 : rend 2 Lithium Dust",
+    "ligne": 53
+  },
+  "C6402": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".fluidInputs(Materials.Water.getFluid(4_000))",
+    "fait": "Étape 1 : 4 000 L d’eau",
+    "ligne": 54
+  },
+  "C6403": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": "FluidStack sodiumTungsten = SodiumTungstate.getFluidOrGas(1_000);",
+    "fait": "Sodium Tungstate : 1 000 L par recette",
+    "ligne": 47
+  },
+  "C6404": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".duration(5 * SECONDS)",
+    "fait": "Étape 1 : 5 secondes",
+    "ligne": 56
+  },
+  "C6405": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "Étape 1 : recette EV",
+    "ligne": 57
+  },
+  "C6406": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".addTo(autoclaveRecipes);",
+    "fait": "Étape 1 : à l’Autoclave",
+    "ligne": 58
+  },
+  "C6407": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": "ItemStack Ca2Cl = WerkstoffLoader.CalciumChloride.get(dust, 3);",
+    "fait": "3 Calcium Chloride Dust par recette",
+    "ligne": 81
+  },
+  "C6408": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".itemOutputs(scheelite, Materials.Salt.getDust(4))",
+    "fait": "Étape 2 : rend la Scheelite et 4 Salt",
+    "ligne": 84
+  },
+  "C6409": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".duration(5 * SECONDS)",
+    "fait": "Étape 2 : 5 secondes",
+    "ligne": 86
+  },
+  "C6410": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "Étape 2 : recette HV",
+    "ligne": 87
+  },
+  "C6411": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".addTo(UniversalChemical);",
+    "fait": "Étape 2 : Chemical Reactor simple ou Large Chemical Reactor",
+    "ligne": 88
+  },
+  "C6412": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": "ItemStack scheelite = Materials.Scheelite.getDust(6);",
+    "fait": "6 Scheelite Dust par recette",
+    "ligne": 48
+  },
+  "C6413": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": "ItemStack H2WO4 = TungsticAcid.get(dust, 7);",
+    "fait": "7 Tungstic Acid Dust par recette",
+    "ligne": 90
+  },
+  "C6414": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".itemOutputs(H2WO4, Ca2Cl)",
+    "fait": "Étape 3 : rend le Tungstic Acid et le Calcium Chloride",
+    "ligne": 94
+  },
+  "C6415": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".fluidInputs(Materials.HydrochloricAcid.getFluid(2_000))",
+    "fait": "Étape 3 : 2 000 L de Hydrochloric Acid",
+    "ligne": 95
+  },
+  "C6416": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".duration(2 * SECONDS + 10 * TICKS)",
+    "fait": "Étape 3 : 2,5 secondes",
+    "ligne": 96
+  },
+  "C6417": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "Étape 3 : recette EV",
+    "ligne": 97
+  },
+  "C6418": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": "ItemStack WO3 = TungstenTrioxide.get(dust, 4);",
+    "fait": "4 Tungsten Trioxide Dust par recette",
+    "ligne": 100
+  },
+  "C6419": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".duration(10 * SECONDS)",
+    "fait": "Étape 4 : 10 secondes",
+    "ligne": 105
+  },
+  "C6420": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "Étape 4 : recette HV",
+    "ligne": 106
+  },
+  "C6421": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 1200)",
+    "fait": "Étape 4 : 1 200 K",
+    "ligne": 107
+  },
+  "C6422": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".circuit(2)",
+    "fait": "Étape 5 : circuit 2",
+    "ligne": 113
+  },
+  "C6423": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".itemOutputs(Materials.Tungsten.getDust(1))",
+    "fait": "Étape 5 : 1 Tungsten Dust",
+    "ligne": 114
+  },
+  "C6424": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".fluidInputs(Materials.Hydrogen.getGas(6_000))",
+    "fait": "Étape 5 : 6 000 L d’Hydrogen",
+    "ligne": 115
+  },
+  "C6425": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Steam.getGas(3_000))",
+    "fait": "Étape 5 : rend 3 000 L de Steam",
+    "ligne": 116
+  },
+  "C6426": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".duration(5 * SECONDS)",
+    "fait": "Étape 5 : 5 secondes",
+    "ligne": 117
+  },
+  "C6427": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "Étape 5 : recette HV",
+    "ligne": 118
+  },
+  "C6428": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 1000)",
+    "fait": "Étape 5 : 1 000 K",
+    "ligne": 119
+  },
+  "C6429": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".itemInputs(TungstenTrioxide.get(dust, 8), Materials.Carbon.getDust(3))",
+    "fait": "Tungsten direct : 8 Tungsten Trioxide Dust et 3 Carbon Dust",
+    "ligne": 124
+  },
+  "C6430": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(ingotHot, Materials.Tungsten, 2L))",
+    "fait": "Tungsten direct : 2 Hot Tungsten Ingots",
+    "ligne": 125
+  },
+  "C6431": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".fluidOutputs(Materials.CarbonDioxide.getGas(3_000))",
+    "fait": "Tungsten direct : rend 3 000 L de Carbon Dioxide",
+    "ligne": 126
+  },
+  "C6432": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".duration(6 * MINUTES + 40 * SECONDS)",
+    "fait": "Tungsten direct : 400 secondes",
+    "ligne": 127
+  },
+  "C6433": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "Tungsten direct : recette EV",
+    "ligne": 128
+  },
+  "C6434": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/BotRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 3000)",
+    "fait": "Tungsten direct : 3 000 K",
+    "ligne": 129
+  },
+  "C6435": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Tungsten, 1),",
+    "fait": "Mélange : 1 Tungsten Dust",
+    "ligne": 390
+  },
+  "C6436": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Steel, 1))",
+    "fait": "Mélange : 1 Steel Dust",
+    "ligne": 391
+  },
+  "C6437": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.getDust(Materials.TungstenSteel, 2L * OrePrefixes.dust.getMaterialAmount()))",
+    "fait": "Mélange : rend 2 Tungstensteel Dust",
+    "ligne": 394
+  },
+  "C6438": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".duration(2 * SECONDS + 10 * TICKS)",
+    "fait": "Mélange : 2,5 secondes",
+    "ligne": 395
+  },
+  "C6439": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "Mélange : recette EV",
+    "ligne": 396
+  },
+  "C6440": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".circuit(1)",
+    "fait": "Mélange : circuit 1",
+    "ligne": 392
+  },
+  "C6452": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.getDust(Materials.TungstenCarbide, 2L * OrePrefixes.dust.getMaterialAmount()))",
+    "fait": "1 Tungsten Dust et 1 Carbon Dust donnent 2 Tungstencarbide Dust",
+    "ligne": 383
+  },
+  "C6453": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".duration(10 * SECONDS)",
+    "fait": "Tungstencarbide au Mixer : 10 secondes",
+    "ligne": 384
+  },
+  "C6454": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "Tungstencarbide au Mixer : recette HV",
+    "ligne": 385
+  },
+  "C6441": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".circuit(11).itemOutputs(GTOreDictUnificator.get(OrePrefixes.ingotHot, Materials.TungstenSteel, 1L))",
+    "fait": "Tungstensteel à l’EBF avec gaz : circuit 11, 1 Hot Tungstensteel Ingot",
+    "ligne": 584
+  },
+  "C6442": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(2 * MINUTES + 5 * SECONDS).eut(TierEU.RECIPE_EV).metadata(COIL_HEAT, 4000)",
+    "fait": "Tungstensteel à l’EBF : 125 secondes, EV, 4 000 K",
+    "ligne": 585
+  },
+  "C6443": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(ADDITIVE_AMOUNT, 1000).metadata(NO_GAS, true).metadata(NO_GAS_CIRCUIT_CONFIG, 1)",
+    "fait": "Tungstensteel : 1 000 L de gaz ; sans gaz, circuit 1",
+    "ligne": 586
+  },
+  "C6451": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(8 * MINUTES + 20 * SECONDS).eut(TierEU.RECIPE_EV).metadata(COIL_HEAT, 3000)",
+    "fait": "Tungsten Dust à l’EBF avec azote : 500 secondes, EV, 3 000 K",
+    "ligne": 568
+  },
+  "C6455": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 40 * SECONDS).eut(TierEU.RECIPE_EV).metadata(COIL_HEAT, 2460)",
+    "fait": "Tungstencarbide à l’EBF : 100 secondes, EV, 2 460 K",
+    "ligne": 591
+  },
+  "C6448": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/VacuumFreezerRecipes.java",
+    "extrait": ".duration(17 * SECONDS + 17 * TICKS).eut(TierEU.RECIPE_EV).addTo(vacuumFreezerRecipes);",
+    "fait": "Hot Tungstensteel Ingot au Vacuum Freezer : 17,85 secondes, EV",
+    "ligne": 100
+  },
+  "C6449": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/VacuumFreezerRecipes.java",
+    "extrait": ".duration(27 * SECONDS + 9 * TICKS).eut(TierEU.RECIPE_EV).addTo(vacuumFreezerRecipes);",
+    "fait": "Hot Tungsten Ingot au Vacuum Freezer : 27,45 secondes, EV",
+    "ligne": 80
+  },
+  "C6456": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/VacuumFreezerRecipes.java",
+    "extrait": ".duration(14 * SECONDS + 11 * TICKS).eut(TierEU.RECIPE_EV).addTo(vacuumFreezerRecipes);",
+    "fait": "Hot Tungstencarbide Ingot au Vacuum Freezer : 14,55 secondes, EV",
+    "ligne": 189
+  },
+  "C6444": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": ".duration((int) Math.max(baseDuration * 1.25, 1))",
+    "fait": "EBF sans gaz : durée multipliée par 1,25",
+    "ligne": 718
+  },
+  "C6480": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "convertCellToFluid(builder, false)",
+    "fait": "Version Large Chemical Reactor : les cellules deviennent des fluides",
+    "ligne": 397
+  },
+  "C6445": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/BlastFurnaceGasStat.java",
+    "extrait": "Nitrogen(Materials.Nitrogen.getGas(1L), 1.0, 1.0),",
+    "fait": "Azote à l’EBF : durée et quantité de base",
+    "ligne": 14
+  },
+  "C6446": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/BlastFurnaceGasStat.java",
+    "extrait": "Helium(Materials.Helium.getGas(1L), 0.9, 1.0),",
+    "fait": "Hélium à l’EBF : durée × 0,9",
+    "ligne": 15
+  },
+  "C6447": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/BlastFurnaceGasStat.java",
+    "extrait": "Argon(Materials.Argon.getGas(1L), 0.8, 0.85),",
+    "fait": "Argon à l’EBF : durée × 0,8, 850 L au lieu de 1 000",
+    "ligne": 16
+  },
+  "C6457": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "HV, // NICHROME 3601",
+    "fait": "Coils Nichrome : 3 601 K",
+    "ligne": 13
+  },
+  "C6458": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "EV, // TPVALLOY 4501",
+    "fait": "Coils TPV : 4 501 K",
+    "ligne": 14
+  },
+  "C6459": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "Mars,",
+    "fait": "Veine de Tungstate : Mars fait partie des dimensions listées",
+    "ligne": 357
+  },
+  "C6467": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "Deimos,",
+    "fait": "Veine de Tungstate : Deimos aussi",
+    "ligne": 359
+  },
+  "C6460": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(20, 60)",
+    "fait": "Veine de Tungstate : Y 20 à 60",
+    "ligne": 350
+  },
+  "C6461": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".primary(Materials.Scheelite)",
+    "fait": "Veine de Tungstate : le minerai principal est la Scheelite",
+    "ligne": 369
+  },
+  "C6462": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".inBetween(Materials.Tungstate)",
+    "fait": "Veine de Tungstate : Tungstate entre les couches",
+    "ligne": 371
+  },
+  "C6463": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(Anubis, Mars, Miranda)",
+    "fait": "Veine de Desh : Anubis, Mars et Miranda",
+    "ligne": 712
+  },
+  "C6464": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".inBetween(Materials.Scheelite)",
+    "fait": "Veine de Desh : Scheelite entre les couches",
+    "ligne": 715
+  },
+  "C6468": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(5, 40)",
+    "fait": "Veine de Desh : Y 5 à 40",
+    "ligne": 708
+  },
+  "C6465": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/SmallOres.java",
+    "extrait": "Phobos,",
+    "fait": "Petit minerai de Tungstate : présent sur Phobos",
+    "ligne": 422
+  },
+  "C6466": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/SmallOres.java",
+    "extrait": ".heightRange(20, 40)",
+    "fait": "Petit minerai de Tungstate : Y 20 à 40",
+    "ligne": 406
+  },
+  "C6469": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Tungstate, 3),",
+    "fait": "36 Endstone Dust à la Centrifuge : 3 Tungstate Dust",
+    "ligne": 537
+  },
+  "C6470": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".outputChances(3750, 2500, 9000)",
+    "fait": "Endstone Dust : Tungstate à 37,5 %",
+    "ligne": 540
+  },
+  "C6471": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CentrifugeRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Tungstate, 4L))",
+    "fait": "36 poudres de roche lunaire à la Centrifuge : 4 Tungstate Dust",
+    "ligne": 98
+  },
+  "C6472": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CentrifugeRecipes.java",
+    "extrait": ".outputChances(5000, 2000, 1000, 750, 500, 250).duration(2 * MINUTES + 42 * SECONDS)",
+    "fait": "Roche lunaire : Tungstate à 2,5 %, dernière chance de la liste",
+    "ligne": 99
+  },
+  "C6473": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setOreMultiplier(2)",
+    "fait": "Scheelite : multiplicateur de minerai 2",
+    "ligne": 7457
+  },
+  "C6474": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setOreMultiplier(2)",
+    "fait": "Tungstate : multiplicateur de minerai 2",
+    "ligne": 9560
+  },
+  "C6475": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingOre.java",
+    "extrait": ".itemOutputs(convertOre(aMaterial, GTUtility.mul(2, tCrushed), byproduct, stoneDust))",
+    "fait": "Macerator : le nombre de minerais broyés est encore doublé",
+    "ligne": 260
+  },
+  "C6476": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(Materials.Chlorine.getCells(1))",
+    "fait": "HCl : 1 cellule de Chlorine, 1 000 L en Large Chemical Reactor",
+    "ligne": 1693
+  },
+  "C6477": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Hydrogen.getGas(1_000))",
+    "fait": "HCl : 1 000 L d’Hydrogen",
+    "ligne": 1696
+  },
+  "C6478": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.HydrochloricAcid.getFluid(1_000))",
+    "fait": "HCl : 1 000 L produits",
+    "ligne": 1697
+  },
+  "C6479": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(3 * SECONDS)",
+    "fait": "HCl : 3 secondes",
+    "ligne": 1698
+  },
+  "C6482": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".circuit(1)",
+    "fait": "HCl : circuit 1",
+    "ligne": 1694
+  },
+  "C6481": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": "new Werkstoff.Stats().setElektrolysis(true),",
+    "fait": "Calcium Chloride : électrolyse déclarée",
+    "ligne": 1017
+  },
+  "C6483": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": "Pair.of(Materials.Chlorine, 2)",
+    "fait": "Calcium Chloride : 2 Chlorine pour 1 Calcium",
+    "ligne": 1025
+  },
+  "C6484": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "transpose(new String[][] { { \"ccc\", \"cxc\", \"ccc\" }, { \"c~c\", \"xPx\", \"cxc\" }, { \"ccc\", \"cxc\", \"ccc\" }, }))",
+    "fait": "Large Chemical Reactor : 3 × 3 × 3, contrôleur au milieu de la face avant, un bloc P au centre",
+    "ligne": 72
+  },
+  "C6485": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": ".addCasing(\"1\", Casings.PTFEPipeCasing.getLocalizedName(), false)",
+    "fait": "Large Chemical Reactor : 1 PTFE Pipe Casing",
+    "ligne": 118
+  },
+  "C6486": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": ".addCasing(\"1\", StatCollector.translateToLocal(\"GT5U.structure.heating_coil\"), false)",
+    "fait": "Large Chemical Reactor : exactement 1 coil",
+    "ligne": 119
+  },
+  "C6487": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": ".addCasing(\"8-22\", Casings.ChemicallyInertMachineCasing.getLocalizedName(), false)",
+    "fait": "Large Chemical Reactor : Chemically Inert Machine Casing, 8 au minimum",
+    "ligne": 117
+  },
+  "C6488": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "return new ProcessingLogic().enablePerfectOverclock();",
+    "fait": "Large Chemical Reactor : overclock parfait",
+    "ligne": 157
+  },
+  "C6489": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": ".addStructureFooter(StatCollector.translateToLocal(\"gt.mbtt.structure.heating_coil_any_tier_any_side\"))",
+    "fait": "Large Chemical Reactor : coil de tout tier, au centre d’une face",
+    "ligne": 125
+  },
+  "C6490": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/VoidingMode.java",
+    "extrait": "VOID_FLUID(true, false, GTGuiTextures.BUTTON_STANDARD_PRESSED, GTUITextures.BUTTON_STANDARD_PRESSED,",
+    "fait": "Voiding Mode : un réglage détruit les fluides en trop et protège les objets",
+    "ligne": 29
+  },
+  "C6491": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.plate.get(Materials.TungstenSteel) });",
+    "fait": "IV Machine Casing : des Tungstensteel Plates",
+    "ligne": 2237
+  },
+  "C6492": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.cableGt01.get(Materials.Tungsten), 'H', OrePrefixes.plate.get(Materials.TungstenSteel), 'P',",
+    "fait": "IV Machine Hull : câbles de Tungsten et Tungstensteel Plates",
+    "ligne": 2535
+  },
+  "C6493": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": "createOreDuplicationRecipe(MaterialLeafLoader.scheeliniumLeaf, Materials.Scheelite);",
+    "fait": "Feuille de Scheelinium : recette de multiplication de la Scheelite",
+    "ligne": 428
+  },
+  "C6494": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": ".setSlotsCount(2, 4)",
+    "fait": "Autoclave EV : 2 cases d’entrée, 4 de sortie",
+    "ligne": 3520
+  },
+  "C6495": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Hydrogen.getGas(2_000))",
+    "fait": "Électrolyse de l’eau : 2 000 L d’Hydrogen",
+    "ligne": 34
+  },
+  "C6496": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 40 * SECONDS)",
+    "fait": "Électrolyse de l’eau : 100 secondes",
+    "ligne": 35
+  },
+  "C6497": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LV)",
+    "fait": "Électrolyse de l’eau : recette LV",
+    "ligne": 36
+  },
+  "Q6400": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/CriticalMaterial-AAAAAAAAAAAAAAAAAAAHYw==.json",
+    "extrait": "want scheelite and tungstate",
+    "fait": "Mars : Scheelite et Tungstate pour le tungstène",
+    "ligne": 20
+  },
+  "Q6401": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/TungstateProcess-AAAAAAAAAAAAAAAAAAALSg==.json",
+    "extrait": "you got back all of the Calcium Chloride",
+    "fait": "Tout le Calcium Chloride revient ; traiter de la Scheelite demande un Electrolyzer",
+    "ligne": 20
+  },
+  "Q6402": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/TungstateProcess-AAAAAAAAAAAAAAAAAAALSQ==.json",
+    "extrait": "you can just skip this step",
+    "fait": "Avec du minerai de Scheelite, l’étape Tungstate vers Scheelite saute",
+    "ligne": 20
+  },
+  "Q6403": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/JustEnoughTungst-AAAAAAAAAAAAAAAAAAAJVg==.json",
+    "extrait": "Tungsten Trioxide to Tungsten Ingot has reduced smelt time",
+    "fait": "Le lingot de Tungsten direct depuis le trioxyde est plus rapide",
+    "ligne": 24
+  },
+  "Q6404": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/Tungstensteel-AAAAAAAAAAAAAAAAAAADXQ==.json",
+    "extrait": "Tungstensteel is needed in all machines for the next tier",
+    "fait": "Tungstensteel : toutes les machines du tier suivant",
+    "ligne": 29
+  },
+  "Q6405": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/PulverizethePlan-AAAAAAAAAAAAAAAAAAAA1A==.json",
+    "extrait": "need an EBF with TPV Coils to smelt Tungstensteel Dust",
+    "fait": "Tungstensteel : coils TPV obligatoires",
+    "ligne": 20
+  },
+  "Q6406": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/PulverizethePlan-AAAAAAAAAAAAAAAAAAAA1A==.json",
+    "extrait": "you can centrifuge previously macerated moon dust",
+    "fait": "Tungstate avant Mars : roche lunaire, end stone ou Endergoo",
+    "ligne": 20
+  },
+  "Q6407": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/PlayingWithDusti-AAAAAAAAAAAAAAAAAAALpA==.json",
+    "extrait": "The EV Autoclave is needed to process tungsten",
+    "fait": "Autoclave EV nécessaire pour le tungstène",
+    "ligne": 20
+  },
+  "Q6408": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/DimensionalGoalP-AAAAAAAAAAAAAAAAAAAAuw==.json",
+    "extrait": "Phobos has all the ores you need",
+    "fait": "Texte de quête : Phobos aurait tous les minerais",
+    "ligne": 20
+  },
+  "Q6409": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/Tier5IV-AAAAAAAAAAAAAAAAAAAA1Q==.json",
+    "extrait": "Make sure you have an Alloy Blast Smelter ready to go",
+    "fait": "Alloy Blast Smelter conseillé en IV",
+    "ligne": 32
+  },
+  "Q6410": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/JustEnoughTungst-AAAAAAAAAAAAAAAAAAAJVg==.json",
+    "extrait": "you will want to use it for HSS-G",
+    "fait": "Garder de la poudre de Tungstensteel pour le HSS-G",
+    "ligne": 24
+  },
+  "C6498": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "for (MTEHatchEnergy tHatch : validMTEList(mEnergyHatches)) rVoltage += tHatch.getBaseMetaTileEntity()",
+    "fait": "Multibloc : les tensions des Energy Hatches s’additionnent, et l’EBF en tire son bonus de chaleur",
+    "ligne": 1693
+  }
+}

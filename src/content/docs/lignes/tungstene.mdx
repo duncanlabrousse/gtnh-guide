@@ -1,0 +1,265 @@
+---
+title: Ligne de tungstène et tungstensteel
+description: De la Scheelite et de la Tungstate au Tungstensteel Ingot en 2.9.3, avec le chlore et le calcium recyclés, commandé par AE2.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : le Tungstensteel est le métal des machines IV.<Ref id="Q6404 C6491" /> Le Machine Hull IV demande aussi des câbles de Tungsten.<Ref id="C6492" />
+- **Tier conseillé** : EV. L'Autoclave, le Mixer et le four travaillent tous en EV.<Ref id="C6405 C6439 C6442" />
+- **Prérequis** : des **coils TPV** pour le four final,<Ref id="Q6405" /> un Vacuum Freezer, un réseau AE2 avec contrôleur. Voir [Intégrer une ligne au réseau](/lignes/integrer-au-reseau/).
+- **À retenir** : la chimie est rapide, le four est lent. Un seul poste de chimie nourrit une douzaine de fours. Tu ne consommes que du minerai, de l'hydrogène, de l'azote et du Steel.
+
+## Trouver le minerai
+
+| Source | Où | Ce que tu obtiens | Source |
+|---|---|---|---|
+| Veine de Tungstate | Mars, Deimos, Y 20 à 60 | surtout de la Scheelite, un peu de Tungstate | <Ref id="C6459 C6467 C6460 C6461 C6462" /> |
+| Veine de Desh | Mars, Y 5 à 40 | Scheelite entre les couches de Desh | <Ref id="C6463 C6464 C6468" /> |
+| Petits minerais | Phobos, entre autres, Y 20 à 40 | Tungstate | <Ref id="C6465 C6466" /> |
+| Endstone Dust, par 36 | Centrifuge | 3 Tungstate Dust, à 37,5 % | <Ref id="C6469 C6470" /> |
+| Poudre de roche lunaire, par 36 | Centrifuge | 4 Tungstate Dust, à 2,5 % | <Ref id="C6471 C6472" /> |
+| Culture Scheelinium | feuilles, avec un minerai broyé | multiplie la Scheelite | <Ref id="C6493" /> |
+
+- **Avant ta fusée**, l'End suffit : c'est la voie de la quête pour le premier lot.<Ref id="Q6406" />
+- **Ensuite, vise Mars.** Tu y ramasses aussi le Desh.<Ref id="Q6400" />
+- **Un minerai donne 4 minerais broyés** au Macerator, Scheelite comme Tungstate.<Ref id="C6473 C6474 C6475" /> *Calcul : 2 × 2.*
+- Pour la culture, voir [Graines](/cultures/graines/). Pour le broyage, voir [Minerais](/lignes/minerais/).
+
+:::caution[Phobos]
+La quête dit que Phobos a tous les minerais qu'il te faut.<Ref id="Q6408" /> Dans le code, il n'a pas la veine de Tungstate, seulement des petits minerais.<Ref id="C6459 C6465" /> Pour du volume, va sur Mars ou Deimos.
+:::
+
+## Les recettes de la ligne
+
+| Étape | Machine | Entrées | Sorties | Durée | EU/t | Source |
+|---|---|---|---|---|---|---|
+| 1. Sodium Tungstate | Autoclave | 7 Tungstate Dust, 2 Sodium Dust, 4 000 L d'eau | 1 000 L de Sodium Tungstate, 2 Lithium Dust | 5 s | 1 920 (EV) | <Ref id="C6400 C6401 C6402 C6403 C6404 C6405 C6406" /> |
+| 2. Scheelite | Chemical Reactor | 1 000 L de Sodium Tungstate, 3 Calcium Chloride Dust | 6 Scheelite Dust, 4 Salt | 5 s | 480 (HV) | <Ref id="C6407 C6408 C6409 C6410 C6411 C6412" /> |
+| 3. Tungstic Acid | Chemical Reactor | 6 Scheelite Dust, 2 000 L de Hydrochloric Acid | 7 Tungstic Acid Dust, 3 Calcium Chloride Dust | 2,5 s | 1 920 (EV) | <Ref id="C6412 C6413 C6414 C6415 C6416 C6417" /> |
+| 4. Trioxyde | EBF, 1 200 K | 7 Tungstic Acid Dust | 4 Tungsten Trioxide Dust | 10 s | 480 (HV) | <Ref id="C6418 C6419 C6420 C6421" /> |
+| 5. Tungsten | EBF, 1 000 K, circuit 2 | 4 Tungsten Trioxide Dust, 6 000 L d'Hydrogen | 1 Tungsten Dust, 3 000 L de Steam | 5 s | 480 (HV) | <Ref id="C6422 C6423 C6424 C6425 C6426 C6427 C6428" /> |
+| 6. Mélange | Mixer, circuit 1 | 1 Tungsten Dust, 1 Steel Dust | 2 Tungstensteel Dust | 2,5 s | 1 920 (EV) | <Ref id="C6435 C6436 C6437 C6438 C6439 C6440" /> |
+| 7. Fusion | EBF, **4 000 K**, circuit 11 | 1 Tungstensteel Dust, 1 000 L de Nitrogen | 1 Hot Tungstensteel Ingot | 125 s | 1 920 (EV) | <Ref id="C6441 C6442 C6443 C6445" /> |
+| 8. Refroidissement | Vacuum Freezer | 1 Hot Tungstensteel Ingot | 1 Tungstensteel Ingot | 17,85 s | 1 920 (EV) | <Ref id="C6448" /> |
+
+**Avec de la Scheelite, commence à l'étape 3.**<Ref id="Q6402" /> Les étapes 1 et 2 ne servent qu'à la Tungstate.
+
+Trois recettes d'appoint :
+
+| Recette | Machine | Entrées | Sorties | Durée | Source |
+|---|---|---|---|---|---|
+| Hydrochloric Acid | Large Chemical Reactor, circuit 1 | 1 000 L de Chlorine, 1 000 L d'Hydrogen | 1 000 L | 3 s | <Ref id="C6476 C6477 C6478 C6479 C6480 C6482" /> |
+| Chlorine | Electrolyzer LV | 2 Salt | 1 Sodium Dust, 1 000 L de Chlorine | 16 s | <Ref id="C2022 C2023 C2024 C2025 C2026" /> |
+| Calcium Chloride en trop | Electrolyzer | 3 Calcium Chloride Dust | 1 Calcium Dust, 2 000 L de Chlorine | à vérifier dans NEI | <Ref id="C6481 C6483" /> |
+
+### Quels coils pour quel four
+
+La chaleur du four vaut celle des coils, plus 100 K par tier de l'Energy Hatch au-dessus de MV.<Ref id="C2041 C2042 C2043" />
+
+| Coils, avec un Energy Hatch EV ou deux HV | Chaleur | Trioxyde et Tungsten Dust | Tungstencarbide, 2 460 K | Tungsten Ingot, 3 000 K | Tungstensteel, 4 000 K |
+|---|---|---|---|---|---|
+| Kanthal<Ref id="C2045" /> | 2 901 K | oui | oui | non | non |
+| Nichrome<Ref id="C6457" /> | 3 801 K | oui | oui | oui | non |
+| TPV<Ref id="C6458" /> | 4 701 K | oui | oui | oui | **oui** |
+
+*Calcul : coils + 100 × 2.* Les recettes du TPV et du Nichrome sont dans [Chrome et stainless steel](/lignes/chrome-et-inox/).
+
+### Le premier tungstène, sans Energy Hatch EV
+
+Un Energy Hatch EV demande 4 lingots de Tungstensteel : tu ne l'as donc pas encore.<Ref id="C4054 C4060 C4061" /> **Pose deux Energy Hatches HV** sur chaque multibloc de la ligne : réacteur, EBF et Vacuum Freezer.
+
+- **La puissance suffit** : avec plusieurs hatches, le multibloc compte tous les ampères, et il accepte une recette d'un tier au-dessus.<Ref id="C4066 C4068 C2227" /> *Calcul : 2 × 2 A × 512 = 2 048 EU/t, pour 1 920 demandés.*
+- **La chaleur est la même** : le four additionne la tension de ses hatches. *Calcul : 2 × 512 = 1 024, donc le tier EV et ses 200 K.*<Ref id="C6498 C2043" />
+- **Un seul Energy Hatch HV ne suffit pas** : le multibloc ne compte alors qu'un ampère.<Ref id="C4066" />
+
+Les durées et les nombres de machines de cette page ne changent pas. Seul le câblage change : voir plus bas. L'ordre complet est dans [Tier EV](/progression/ev/).
+
+### Le gaz du four
+
+Sans gaz, la fusion passe à 156 s, avec le circuit 1.<Ref id="C6443 C6444" /> *Calcul : 125 × 1,25.*
+L'hélium descend à 112,5 s. L'argon descend à 100 s, avec 850 L seulement.<Ref id="C6446 C6447" /> L'azote suffit pour commencer. <Conseil />
+
+## Bilan matière
+
+Pour **1 Tungsten Dust**, donc **2 Tungstensteel Ingots** :
+
+| Matière | Entre | Revient | Perdu |
+|---|---|---|---|
+| Tungstate Dust, ou Scheelite Dust | 7, ou 6 | 0 | 7, ou 6 |
+| Steel Dust | 1 | 0 | 1 |
+| Hydrogen | 8 000 L | 0 | 8 000 L |
+| Nitrogen | 2 000 L | 0 | 2 000 L |
+| Chlorine | 2 000 L | 2 000 L | 0 |
+| Calcium Chloride Dust, voie Tungstate | 3 | 3 | 0 |
+| Sodium Dust, voie Tungstate | 2 | 2 | 0 |
+
+*Calcul de l'hydrogène : 2 000 L pour l'acide de l'étape 3, 6 000 L pour l'étape 5.*
+
+**La voie Tungstate se referme seule.** L'étape 2 rend 4 Salt. Deux électrolyses en tirent les 2 Sodium Dust de l'étape 1 et les 2 000 L de Chlorine de l'acide. L'étape 3 rend les 3 Calcium Chloride Dust de l'étape 2.<Ref id="Q6401" />
+
+**La voie Scheelite accumule du Calcium Chloride** : 3 poudres par Tungsten. Passe-les à l'Electrolyzer, comme le dit la quête : le chlore revient aussi.<Ref id="Q6401 C6481 C6483" />
+
+Un stack de minerai de Scheelite donne au moins 256 poudres, donc 42 Tungsten Dust et 84 Tungstensteel. *Calcul : 64 × 4 ÷ 6 = 42, puis × 2.*
+
+## Combien de machines
+
+Un four sort un lingot en 125 s, soit 28 par heure. **Quatre fours** en sortent un toutes les 31 s : 115 par heure, un stack en 33 minutes.
+Le rythme de la chimie est alors d'un Tungsten Dust toutes les 62,5 s.
+
+| Machine | Temps par Tungsten Dust | Charge | Nombre |
+|---|---|---|---|
+| EBF TPV, Tungstensteel | 2 × 125 s | 400 % | **4** |
+| Vacuum Freezer | 2 × 17,85 s | 57 % | 1 |
+| EBF à poudre, étapes 4 et 5 | 15 s sans overclock | 24 % | 1 |
+| Large Chemical Reactor, étapes 2, 3 et acide | 13,5 s sans overclock | 22 % | 1 |
+| Electrolyzer EV, sel | 2 × 2 s | 6 % | 1 |
+| Autoclave EV | 5 s | 8 % | 1 |
+| Mixer EV | 2,5 s | 4 % | 1 |
+
+*Calcul : temps ÷ 62,5 s. Réacteur : 5 + 2,5 + 2 × 3. L'Electrolyzer EV a trois tiers d'avance : 16 s deviennent 2 s.*<Ref id="C2053" />
+
+- **Fluides pour quatre fours** : 460 000 L d'Hydrogen et 115 000 L de Nitrogen par heure, soit 128 et 32 L/s. *Calcul : 4 000 L et 1 000 L par lingot × 115.*
+- **Hydrogène** : un Electrolyzer EV sur l'eau en rend 160 L/s. *Calcul : 2 000 L en 100 s en LV, donc en 12,5 s en EV.*<Ref id="C6495 C6496 C6497 C2053" />
+- **Courant** : 19 200 EU/t si tout tourne ensemble, soit un peu moins de 10 A en EV. *Calcul : 10 machines à 1 920 au plus, sans compter les gaz.* Voir [Alimentation](/montages/alimentation/).
+- **Avec des Energy Hatches EV**, tout le poste tient sur un seul câble EV. N'y branche ni machine HV ni Energy Hatch HV : trop de tension, et ils explosent.<Ref id="C2214" />
+- **Avec des paires d'Energy Hatches HV**, tire deux câbles : un HV pour les multiblocs, un EV pour l'Autoclave, l'Electrolyzer et le Mixer. Un transformateur EV fait le lien.<Ref id="C4069" />
+
+**Commence avec un seul four TPV** et le poste de chimie complet. Tu ajoutes ensuite des fours sans toucher au reste. <Conseil />
+
+## Le poste de chimie
+
+<Schema id="tungstene-chimie" legende="En vert, le sous-réseau du Large Chemical Reactor : deux Input Hatches et un Input Bus. En magenta, celui de l'EBF. Les pièces blanches sont les Quartz Fibers. En orange, le câble EV, dans la version finale avec un Energy Hatch EV par multibloc. Le contrôleur dessiné est celui de ton réseau principal. Les fours TPV et le Vacuum Freezer ne sont pas dessinés." />
+
+**Pourquoi un seul réacteur pour trois recettes ?** Il est chargé au quart. Ses trois recettes n'ont aucun ingrédient en commun, et le circuit 1 posé à demeure ne gêne pas les deux autres. <Conseil />
+**Pourquoi un seul EBF pour les étapes 4 et 5 ?** Même raison : l'étape 4 n'a pas de circuit, l'étape 5 veut le circuit 2.<Ref id="C6422" /> Laisse-le en place.
+
+### Phase 1 : le réacteur
+
+1. **Pose le cube de 3 × 3 × 3**, contrôleur au milieu de la face avant.<Ref id="C6484" /> Il faut un PTFE Pipe Casing au centre du cube, et au moins 8 Chemically Inert Machine Casings.<Ref id="C6485 C6487" /> Ajoute un Maintenance Hatch et **deux Energy Hatches HV**, ou un seul EV quand tu en as : l'étape 3 est en EV.<Ref id="C6417" />
+2. **Remplace le centre d'une face par un coil**, un seul, de n'importe quel tier.<Ref id="C6486 C6489" /> Le schéma le met sur le dessus.
+3. **Aligne deux Input Hatches et un Input Bus** sur un flanc, au ras du sol. L'acide a besoin de deux gaz à la fois, donc de deux hatches.<Ref id="C6476 C6477" />
+4. **Mets le circuit 1** dans la case de circuit de l'Input Bus.<Ref id="C2049" />
+5. **Sors les produits** par un Output Bus (ME) et une Output Hatch (ME).<Ref id="Q800 C801" />
+6. **Tire le sous-réseau** : un ME Fluid Storage Bus par Input Hatch, un ME Storage Bus sur l'Input Bus, une ME Dual Interface en plaque, une Quartz Fiber.<Ref id="C918 Q24" /> Le détail est dans [Sous-réseaux](/ae2/sous-reseaux/).
+7. **Mets une Advanced Blocking Card** dans la Dual Interface en plaque, et active le Blocking Mode de celle du réseau principal. Une recette n'entre que si le réacteur a déjà pris les ingrédients de la précédente.<Ref id="Q905 C917" />
+
+**Tu dois voir** : 4 canaux sur le sous-réseau vert, et une structure complète.
+
+### Phase 2 : le four à poudre
+
+1. **Monte un EBF** comme dans [Ligne de titane](/montages/ligne-titane/), avec **deux Energy Hatches HV**, ou un seul EV. Du Kanthal suffit largement.
+2. **Mets le circuit 2** dans l'Input Bus.
+3. **Règle le Voiding Mode sur les fluides.** L'étape 5 rend de la vapeur : ce réglage la détruit et garde les objets.<Ref id="C6425 C6490" /> Tu économises un hatch et un canal.
+4. **Tire son sous-réseau** et pose un Output Bus (ME).
+
+**Tu dois voir** : l'infobulle du contrôleur annonce plus de 1 200 K.
+
+### Phase 3 : les machines simples
+
+1. **Autoclave, Electrolyzer et Mixer, tous en EV** : une ME Dual Interface contre la face de sortie de chacun.<Ref id="C617" /> Tourne la face avant ailleurs : rien n'entre par elle.<Ref id="C618" /> L'Autoclave a ses 2 cases d'entrée et sa cuve : il suffit.<Ref id="C6494 Q6407" />
+2. **Active l'éjection automatique** des objets et des fluides.<Ref id="C615 C616" />
+3. **Mets le circuit 1** dans la case fantôme du Mixer.<Ref id="C620 C6440" />
+
+**Tu dois voir** : 9 canaux pris par le poste, Level Maintainer compris.
+
+### Phase 4 : les fours TPV et le freezer
+
+1. **Copie l'EBF de la [Ligne de titane](/montages/ligne-titane/)**, avec 16 coils TPV et **deux Energy Hatches HV**, ou un seul EV.<Ref id="C2048 C6458" /> Un sous-réseau par four.
+2. **Mets le circuit 11** dans chaque Input Bus.<Ref id="C6441" /> L'azote arrive par le pattern, dans l'Input Hatch.
+3. **Ajoute un Vacuum Freezer** avec deux Energy Hatches HV, ou un seul EV, car sa recette est en EV :<Ref id="C6448" /> une ME Interface contre l'Input Bus, un Output Bus (ME) sur un autre casing.
+
+Compte 2 canaux par four et 2 pour le freezer. Avec quatre fours, la ligne entière en prend **19**. *Calcul : 9 + 4 × 2 + 2.* Il faut donc une dorsale dense, ou trois branches de câble normal.<Ref id="C01" />
+
+## Patterns et stocks
+
+Encode des Processing Patterns, fluides compris.<Ref id="Q600 Q709" />
+
+| Pattern | Entrées | Sorties, dans cet ordre | Où le ranger |
+|---|---|---|---|
+| Sodium Tungstate | 7 Tungstate Dust, 2 Sodium Dust, 4 000 L d'eau | 1 000 L de Sodium Tungstate, 2 Lithium Dust | Autoclave |
+| Scheelite | 1 000 L de Sodium Tungstate, 3 Calcium Chloride Dust | 6 Scheelite Dust, 4 Salt | réacteur |
+| Tungstic Acid | 6 Scheelite Dust, 2 000 L de Hydrochloric Acid | 7 Tungstic Acid Dust, 3 Calcium Chloride Dust | réacteur |
+| Hydrochloric Acid | 1 000 L de Chlorine, 1 000 L d'Hydrogen | 1 000 L de Hydrochloric Acid | réacteur |
+| Trioxyde | 7 Tungstic Acid Dust | 4 Tungsten Trioxide Dust | EBF à poudre |
+| Tungsten | 4 Tungsten Trioxide Dust, 6 000 L d'Hydrogen | 1 Tungsten Dust | EBF à poudre |
+| Mélange | 1 Tungsten Dust, 1 Steel Dust | 2 Tungstensteel Dust | Mixer |
+| Fusion | 1 Tungstensteel Dust, 1 000 L de Nitrogen | 1 Hot Tungstensteel Ingot | chaque EBF TPV |
+| Refroidissement | 1 Hot Tungstensteel Ingot | 1 Tungstensteel Ingot | Vacuum Freezer |
+| Chlore, voie Tungstate | 2 Salt | 1 000 L de Chlorine, 1 Sodium Dust | Electrolyzer |
+| Chlore, voie Scheelite | 3 Calcium Chloride Dust | 2 000 L de Chlorine, 1 Calcium Dust | Electrolyzer |
+
+**N'encode qu'un seul des deux patterns de chlore.** La voie Scheelite ne rend pas de Salt : son chlore revient par le Calcium Chloride.<Ref id="C6481 C6483" /> En voie Tungstate, ce pattern mangerait la poudre que réclame l'étape 2.
+
+La vapeur n'est dans aucun pattern : elle est détruite, AE2 l'attendrait pour rien. Les circuits non plus : ils restent dans les machines.
+AE2 prend la Scheelite en stock. S'il n'y en a pas, il la fabrique avec la Tungstate. Tu n'as rien à régler.
+
+| Ligne du ME Level Maintainer | Seuil | Lot | Pourquoi |
+|---|---|---|---|
+| Tungstensteel Ingot | 128 <Conseil /> | 16 | ton stock de sécurité |
+| Chlorine | 16 000 L | 4 000 L | 8 Tungsten Dust par lot de 16 |
+| Tungsten Dust | 32 <Conseil /> | 8 | câbles IV, HSS-G |
+
+*Calcul : 16 lingots prennent 8 Tungsten Dust, donc 8 × 2 000 L de Chlorine.*
+
+**Amorce la voie Tungstate** pour un lot de 16 : 24 Calcium Chloride Dust, 16 Sodium Dust et 16 000 L de Chlorine. Le plus simple est de traiter d'abord un peu de Scheelite : 48 poudres te laissent justement 24 Calcium Chloride Dust.
+**Prévois des Co-Processing Units.** Sans elles, AE2 ne remplit qu'un four à la fois.<Ref id="Q504" />
+
+## Le Tungsten pur
+
+Les câbles IV demandent du Tungsten, pas du Tungstensteel.<Ref id="C6492" /> Ne repasse pas par la poudre :
+
+| Voie | Entrées | Sortie | Durée par lingot | Source |
+|---|---|---|---|---|
+| Trioxyde et carbone | 8 Tungsten Trioxide Dust, 3 Carbon Dust | 2 Hot Tungsten Ingots, 3 000 L de Carbon Dioxide | **200 s** | <Ref id="C6429 C6430 C6431 C6432 C6433 C6434" /> |
+| Tungsten Dust, avec azote | 1 Tungsten Dust | 1 Hot Tungsten Ingot | 500 s | <Ref id="C6451" /> |
+
+Les deux demandent 3 000 K. La première va 2,5 fois plus vite et se passe d'hydrogène : la quête la conseille aussi.<Ref id="Q6403" />
+Range ce pattern dans un four TPV, avec le Voiding Mode sur les fluides pour le CO2. Le Vacuum Freezer refroidit ensuite le lingot en 27,45 s.<Ref id="C6449" />
+
+## Le Tungstencarbide
+
+C'est un détour, pas une étape vers l'IV. Prépare-le quand une recette le demande. <Conseil />
+
+1. **Mixer HV, circuit 1** : 1 Tungsten Dust et 1 Carbon Dust donnent 2 Tungstencarbide Dust en 10 s.<Ref id="C6452 C6453 C6454" />
+2. **EBF EV, 2 460 K** : 100 s par lingot, avec 1 000 L de Nitrogen. Du Kanthal suffit.<Ref id="C6455" />
+3. **Vacuum Freezer** : 14,55 s.<Ref id="C6456" />
+
+## Recommandé
+
+<Recommande>
+- **Deux postes séparés** : la chimie d'un côté, les fours TPV de l'autre. Tu agrandis les fours sans refaire la chimie. <Conseil />
+- **Garder de la poudre de Tungstensteel.** Le HSS-G la prend telle quelle.<Ref id="Q6410" />
+- **Traiter la Scheelite d'abord.** Deux étapes de moins, et elle amorce le Calcium Chloride.<Ref id="Q6402" />
+- **Un Large Chemical Reactor** : son overclock est parfait, et l'acide s'y fait sans cellules.<Ref id="C6488 C6480" />
+- **Un Alloy Blast Smelter** à préparer pour l'IV.<Ref id="Q6409" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Lancer le Tungstensteel sur du Nichrome.** Il plafonne à 3 801 K avec un hatch EV ou deux HV, la recette en veut 4 000.<Ref id="C6457 C6442" />
+- **Doubler la chimie avant les fours.** Elle attend déjà les trois quarts du temps.
+- **Fondre toute ta poudre de Tungsten en lingots.** 500 s par lingot, contre 200 s depuis le trioxyde.<Ref id="C6451 C6432" />
+- **Un réacteur à trois recettes sans Blocking Mode.** Un gaz peut occuper le hatch dont l'autre recette a besoin.
+</AEviter>
+
+## Pièges et pannes
+
+- **Le four à poudre s'arrête à l'étape 5.** Sa vapeur n'a pas de sortie. Règle le Voiding Mode, ou pose une Output Hatch.<Ref id="C6425 C6490" />
+- **Le Tungsten Dust ne sort pas, le trioxyde reste.** Il manque le circuit 2, ou l'hydrogène.<Ref id="C6422 C6424" />
+- **AE2 lance de la chimie alors que tu n'as commandé que du chlore.** Le Salt est aussi une sortie de l'étape 2, donc il est commandable.<Ref id="C2068" /> Garde une réserve de Salt.
+- **Le Calcium Chloride s'entasse.** Normal avec la Scheelite : électrolyse l'excédent.<Ref id="Q6401" />
+- **Un four TPV reste froid.** Compare la chaleur de l'infobulle à 4 000 K : il manque un tier de hatch ou de coils.<Ref id="C2044 C6442" />
+- **La commande échoue au calcul.** Il manque du chlore, du sodium ou du Calcium Chloride pour le lot entier. Baisse le lot ou amorce davantage.
+
+## Sources
+
+<Sources />

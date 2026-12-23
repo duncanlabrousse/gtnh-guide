@@ -1,0 +1,349 @@
+{
+  "tungstene-chimie": {
+    "alt": "Le poste de chimie du tungstène : un Large Chemical Reactor de 3 × 3 × 3 et un Electric Blast Furnace, chacun avec son sous-réseau, puis un Autoclave, un Electrolyzer et un Mixer alignés au sud du câble principal, un ME Level Maintainer et le câble EU.",
+    "canaux": 9,
+    "symboles": {
+      "k": "controleur-multibloc:s",
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "u": "muffler",
+      "n": "hatch-energie:n",
+      "w": "maintenance:o",
+      "m": "maintenance:e",
+      "1": "hatch-entree-fluide:e",
+      "2": "bus-entree:e",
+      "3": "hatch-entree-fluide:o",
+      "4": "bus-entree:o",
+      "O": "hatch-me-sortie:s",
+      "F": "hatch-me-fluide:s",
+      "x": "smart@B+storage-bus-fluide:o",
+      "y": "smart@B+storage-bus:o+fibre:e",
+      "z": "smart@B+interface:s",
+      "X": "smart@R+storage-bus-fluide:e",
+      "Y": "smart@R+storage-bus:e+fibre:o",
+      "Z": "smart@R+interface:s",
+      "G": "machine:o",
+      "H": "machine:o",
+      "J": "machine:o",
+      "a": "batterie",
+      "L": "level-maintainer",
+      "c": "casing",
+      "P": "casing"
+    },
+    "noms": {
+      "G": "Autoclave EV",
+      "H": "Electrolyzer EV",
+      "J": "Mixer EV",
+      "I": "ME Dual Interface",
+      "k": "Large Chemical Reactor",
+      "K": "Electric Blast Furnace",
+      "c": "Chemically Inert Machine Casing",
+      "P": "PTFE Pipe Casing",
+      "#": "Heat Proof Machine Casing",
+      "a": "Battery Buffer EV"
+    },
+    "vues": [
+      {
+        "titre": "Le poste de chimie : 9 canaux sur le réseau principal",
+        "etages": [
+          [
+            "eeeeeeeeeee",
+            "cn1x.X3n#.e",
+            "wc1xSY4#m.e",
+            "OF2ySZ#KO.e",
+            "SS.zSI..S.e",
+            "S..IS...S.e",
+            "SSSSCSSSS.e",
+            "I.I.E.I.L.e",
+            "G.H.e.J...e",
+            "eeeeeeeeeea"
+          ]
+        ],
+        "ajouts": [
+          {
+            "x": 0,
+            "y": 1,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 2,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 2,
+            "s": "P"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 2,
+            "s": "c"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 3,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 3,
+            "s": "k"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 3,
+            "s": "c"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "s": "c"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 2,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 2,
+            "s": "c"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 3,
+            "s": "c"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 3,
+            "s": "c"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 3,
+            "s": "c"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 8,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "z": 2,
+            "s": "u"
+          },
+          {
+            "x": 8,
+            "y": 3,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 8,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          }
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 3.6,
+            "z": 2.5,
+            "texte": "Large Chemical Reactor"
+          },
+          {
+            "x": 7.5,
+            "y": 4.6,
+            "z": 2.5,
+            "texte": "EBF : acide puis hydrogène"
+          },
+          {
+            "x": 2.5,
+            "y": 1.9,
+            "z": 8.5,
+            "texte": "Autoclave, Electrolyzer, Mixer"
+          }
+        ],
+        "angle": [
+          0.6,
+          0.75
+        ]
+      }
+    ]
+  }
+}
