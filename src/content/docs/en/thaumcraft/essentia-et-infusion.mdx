@@ -1,0 +1,243 @@
+---
+title: Essentia and infusion
+description: Distill and store essentia, build a symmetrical Infusion Altar, compute its stability and succeed at your infusions in GTNH 2.9.3.
+---
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: **essentia** is an aspect in liquid form. **Infusion** uses it to transform an item, with other items placed around it.
+- **Verdict**: **optional at EV.** Infusion opens up the Wand Focus: Maintenance and the Boots of the Traveller. It becomes mandatory much later, see [Getting started with Thaumcraft](/en/thaumcraft/debuter/).
+- **Recommended tier**: MV at least. Arcane Stone Bricks are engraved in the Precision Laser Engraver, at MV.<Ref id="C13418 C13419" />
+- **Requirements**: a wand of at least 50 vis, a Crucible, Thaumium.<Ref id="C13410 C13402 C13403" />
+- **Remember**:
+  - Every pedestal and every stabilizer has its twin, on the other side of the center.
+  - All the essentia is ready before the first click.
+  - Ten well placed stabilizers make up for one point of instability.
+
+## Essentia
+
+<Flux id="flux-essentia-circuit" legende="From item to jar. The Void Jar keeps a surplus from clogging the line." />
+
+### The blocks
+
+| Block | Role | Notable cost |
+|---|---|---|
+| Alchemical Furnace | burns fuel and dissolves items into essentia<Ref id="G13400" /> | 15 vis of Ignis, 10 of Aer, 5 of Ordo; 4 Arcane Stone Bricks, 2 Thaumium Plates, a Crucible<Ref id="C13400 C13401 C13402 C13403" /> |
+| Arcane Alembic | separates one aspect; 5 at most on a furnace<Ref id="G13401 Q13413" /> | Thaumium Plates, see NEI |
+| Warded Jar | holds 64 points of one aspect<Ref id="Q13404" /> | 2 vis of Aqua, 7 colourless panes, 1 rubber plate<Ref id="C13404 C13405 C13406" /> |
+| Void Jar | like the Warded Jar, but destroys the surplus<Ref id="G13408" /> | infusion, see NEI |
+| Essentia Tube | carries only one aspect at a time<Ref id="G13404" /> | see NEI |
+| Essentia Buffer | holds 8 points, all aspects mixed<Ref id="G13406" /> | see NEI |
+| Essentia Reservoir | holds 256 points, all aspects mixed<Ref id="G13422" /> | Void Metal, later |
+
+### Building a first distillery
+
+<Schema id="thaum-distillation" legende="An example build for three aspects. The tubes reach the jars from above." />
+
+1. **Place the Alchemical Furnace**, then stack the Arcane Alembics on top. Plan one alembic per aspect of the item you smelt.<Ref id="Q13403 G13401" />
+2. **Put a label on each alembic.** Without a label, it takes the first aspect that comes once it's empty, and mixed essentia clogs the tubes.<Ref id="Q13403" />
+3. **Place a line of Essentia Buffers** against the alembics, then above the jars. A buffer accepts mixes, a tube doesn't.<Ref id="Q13406 G13406 G13404" />
+4. **Run an Essentia Tube down** from each buffer to a jar.<Ref id="Q13406" /> A jar only accepts tubes from one side.<Ref id="G13426" />
+5. **Set the direction**: sneaking, click each buffer's output with the wand, until the band is red.<Ref id="Q13406 G13407" />
+6. **Put a label on each jar**, then start the furnace.
+
+**You should see**: each jar fills with a single aspect. No gas comes out of the tubes.
+
+| Band on the buffer | Suction on that side |
+|---|---|
+| blue | 1<Ref id="G13407" /> |
+| red | 0<Ref id="G13407" /> |
+
+**Suction** is the force that pulls essentia. The most strongly pulled aspect goes first.<Ref id="G13404" /> The Essentia Resonator shows the suction and content of a tube.<Ref id="G13405" />
+
+For your first infusions, you can do without tubes: click the alembic with a jar in hand.<Ref id="G13403" />
+
+### Going faster
+
+- **Burn Alumentum** instead of coal: distillation speeds up noticeably.<Ref id="G13402" /> According to the wiki, it goes from 2 s to 1 s per point.<Ref id="W13401" />
+- **Attach Arcane Bellows** to the furnace.<Ref id="G13412" />
+- **Pick items with a single aspect.** Fewer alembics, less surplus. According to the wiki: an Iron Ingot gives 4 Metallum, a log 4 Arbor, a torch 1 Lux, a dirt block 2 Terra.<Ref id="W13401" />
+- **Break a compound aspect** in the Alchemical Centrifuge. It only returns one of the two components per point.<Ref id="G13411" />
+
+In game, hover over an already scanned item while holding Shift to read its aspects.<Ref id="G13427" />
+
+### Other methods
+
+| Method | When to pick it |
+|---|---|
+| Crucible | at the very start, for Thaumium and Salis Mundus. Don't leave essentia in it<Ref id="G13425" /> |
+| Thaumatorium | to automate Crucible recipes<Ref id="Q13412" /> |
+| Essentia Mirror | to feed an altar far from the jars. You don't connect a tube to it<Ref id="G13410" /> |
+| AE2 network | to store and order essentia, see [Automating Thaumcraft](/en/thaumcraft/automatiser/) |
+
+With an AE2 network already in place, don't build a wall of fifty jars. Set up a small distillery, then move to Thaumic Energistics. <Conseil />
+
+## The Infusion Altar
+
+### Materials
+
+| Part | Recipe |
+|---|---|
+| 8 Arcane Stone Blocks | 8 stone, 1 cluster of your choice, 8 vis of each primal aspect<Ref id="C13415 C13416 C13417" /> |
+| 1 Arcane Stone Brick | 1 Arcane Stone Block in the Precision Laser Engraver, 30 s at MV<Ref id="C13418 C13419" /> |
+| 1 Arcane Pedestal | 7 Arcane Stone Blocks, 20 vis of Aer<Ref id="C13413 C13414" /> |
+| 1 Runic Matrix | 4 Arcane Stone Bricks, 4 Mixed Crystal Clusters, 1 Eye of Ender, 40 vis of each primal aspect<Ref id="C13410 C13411 C13412 C13421" /> |
+
+The quest asks for 7 pedestals, 4 bricks and 4 blocks on top of the matrix.<Ref id="Q13400" />
+
+*Math: 7 pedestals × 7 + 4 blocks + 4 bricks + 4 bricks in the matrix = 61 Arcane Stone Blocks, so 8 crafts.*
+
+Take 9 pedestals instead: one in the center and 8 around. Many recipes need 8 items. <Conseil />
+
+*Math: 9 × 7 + 12 = 75 blocks, so 10 crafts.*
+
+### Building it step by step
+
+<Schema id="thaum-altar" legende="An altar with eight pedestals. The second view shows the most common mistake." />
+
+1. **Place the central pedestal** on the ground, with 8 free blocks around it. <Conseil />
+2. **Raise four pillars** around it, one per corner, two blocks each. In total you need 4 Arcane Stone Bricks and 4 Arcane Stone Blocks.<Ref id="Q13400 W13400" /> Check the order of the two blocks in a pillar on the Infusion page of the Thaumonomicon.
+3. **Place the Runic Matrix** two blocks above the central pedestal, with an air block between them.<Ref id="C13427" />
+4. **Click the matrix with the wand** to activate the altar. It costs 25 vis of each primal aspect, according to the wiki.<Ref id="W13400" />
+5. **Place the other pedestals in pairs**, on either side of the center.<Ref id="G13419" />
+6. **Place the stabilizers in pairs**, the same way.<Ref id="G13420" />
+7. **Line up the jars** within range.
+
+| Element | Horizontal range | Height |
+|---|---|---|
+| Pedestals | 8 blocks at most<Ref id="C13425" /> | lower than the matrix<Ref id="C13426" /> |
+| Stabilizers | 12 blocks, according to the wiki<Ref id="W13400" /> | on the same layer as their twin<Ref id="C13433" /> |
+| Jars and Essentia Mirrors | 12 blocks, according to the wiki<Ref id="W13400" /> | free within that range; symmetry doesn't count |
+
+**You should see**: the Arcane Abacus answers when you click the matrix, without reporting any block without a twin.<Ref id="Q13408" />
+
+### Symmetry
+
+A block's twin is on the other side of the center, at the same distance and the same height.<Ref id="C13433" /> A pedestal placed 3 blocks east and 1 north has its twin 3 blocks west and 1 south. A simple left to right mirror isn't always enough.
+
+This is how the Arcane Abacus counts. Instability drops when the total is negative.
+
+| Element | With twin | Without twin |
+|---|---|---|
+| Pedestal | 0 | +2<Ref id="C13429" /> |
+| Item on it | 0 | +1<Ref id="C13430" /> |
+| Stabilizer | −0.1 each<Ref id="C13431 C13432" /> | +0.1<Ref id="C13431" /> |
+
+*Math: a stabilizer adds 0.1, then its twin removes 0.2. That leaves −0.1 per block, so −1 for 10 blocks.*
+
+The total is truncated: 9 stabilizers give nothing yet.<Ref id="C13434" /> So count in tens.
+
+:::note[A difference with the wiki]
+The wiki states −0.1 per **pair**.<Ref id="W13400" /> The Arcane Abacus code counts −0.1 per **block**.<Ref id="C13431 C13432" /> Check with the Abacus: it has the final say on your altar.
+:::
+
+### Which stabilizers
+
+Skulls and any block whose tooltip says "May work as an Infusion Stabilizer" count.<Ref id="C13435 C13465" /> The type makes no difference, according to the wiki.<Ref id="W13400" />
+
+| Stabilizer | Why |
+|---|---|
+| Tallow Candle | 3 vis of Ignis and Aer, 1 of Ordo and Perditio: easy to make in bulk<Ref id="C13440 G13420" /> |
+| Mob skulls | free if you have a mob farm<Ref id="G13420 Q13415" /> |
+| Block of Quicksilver | named by the quest and by the wiki<Ref id="Q13415 W13400" /> |
+
+## Stability and incidents
+
+Each recipe has its **instability**. The altar offsets it with its stabilizers.<Ref id="W13400" />
+
+| Recipe instability | Stabilizers to get back to 0 | Example |
+|---|---|---|
+| 2 | 20 | Boots of the Traveller<Ref id="C13441" /> |
+| 5 | 50 | Silverwood Rod<Ref id="C13445" /> |
+| 6 | 60 | Beacon<Ref id="C13462" /> |
+| 25 | 250 | Magical Maintenance Hatch<Ref id="C13455" /> |
+
+*Math: instability × 10, with pedestals and items all symmetrical.*
+
+At 0, no incident happens, according to the wiki. Above that, the matrix rolls every 10 ticks. The risk caps at about 5.2% per roll, at 25 instability.<Ref id="W13400" />
+
+| Incident | Consequence |
+|---|---|
+| Item thrown off a pedestal | the infusion waits for the item, and the risk goes up<Ref id="G13417 G13418" /> |
+| Flux | liquid or gas; it can end up as Taint<Ref id="G13417 G13421 C13460" /> |
+| Explosion, lightning | damage around the altar, according to the wiki<Ref id="W13400" /> |
+| Warp | for a nearby player, according to the wiki<Ref id="W13400" /> |
+
+**During an incident**, put the fallen item back on its pedestal and top up the essentia. Don't remove the central item: according to the wiki, everything already consumed is lost and flux escapes.<Ref id="W13400" />
+
+Against Taint, plant Ethereal Blooms: they clear the corrupted land around them.<Ref id="Q13411" />
+
+## Preparing an infusion
+
+<Flux id="flux-infusion-deroule" legende="Check first, click second. Once started, an infusion can't be paused." />
+
+1. **Read the recipe** in NEI or in the Thaumonomicon: central item, items around, essentia, instability.
+2. **Fill the jars** with a bit more than the count. <Conseil />
+3. **Place the item to transform** on the central pedestal, and the others around.<Ref id="G13413" />
+4. **Balance the items.** With 6 items on 8 pedestals, leave two twin pedestals empty.<Ref id="G13419 C13430" />
+5. **Click the matrix with the Arcane Abacus.** It gives the stability, the recipe instability and the blocks without a twin, with their coordinates.<Ref id="Q13408" />
+6. **Fix it**, then click the matrix with your wand.<Ref id="G13414" />
+7. **Stay next to it.** The essentia goes first, the items after.<Ref id="G13416" />
+
+The Arcane Abacus costs 50 vis of Ordo and an MV Sensor.<Ref id="C13436 C13437" /> The "3 Plus 4, Carry the 2..." quest trades one for a few stabilizers.<Ref id="Q13408" />
+
+## Useful infusions
+
+| Item | Instability | Essentia | Why |
+|---|---|---|---|
+| Boots of the Traveller | 2<Ref id="C13441" /> | 25 Volatus, 25 Aer, 25 Iter, 5 Aqua<Ref id="C13442" /> | good first infusion |
+| Wand Recharge Pedestal | 2<Ref id="C13443" /> | 10 Auram, 15 Permutatio, 20 Praecantatio, 5 Ordo<Ref id="C13444 C13466" /> | recharges the wand near a node |
+| Thaumium Cap | 5<Ref id="C13448" /> | 25 Auram, 40 Potentia, 25 Praecantatio<Ref id="C13449" /> | lowers the vis cost |
+| Silverwood Rod | 5<Ref id="C13445" /> | 48 of each primal aspect and 48 Praecantatio<Ref id="C13446 C13467" /> | 100 vis wand |
+| Wand Focus: Maintenance | check in NEI | check in NEI | repairs a multiblock<Ref id="Q13414" /> |
+
+Later on, three infusions serve your GregTech base directly:
+
+| Item | Instability | Good to know |
+|---|---|---|
+| Hellish Metal, at LuV | 1<Ref id="C13461" /> | 8 Ignis and 2 KAMI items per block, against 8 KAMI items in the Electrolyzer at ZPM<Ref id="C13451 C13452 C13463 C13464 C13453" /> |
+| Beacon, for UIV | 6<Ref id="C13462" /> | 64 of six aspects<Ref id="C13450 C13468" /> |
+| Magical Maintenance Hatch | 25<Ref id="C13455" /> | 128 Auram and 64 Praecantatio, among others; 2,500 centi-vis per aspect per repair<Ref id="C13454 C13456 C13457" /> |
+
+Hellish Metal is covered in [LuV progression](/en/progression/luv/). KAMI items and high tier needs are in [Thaumcraft endgame](/en/thaumcraft/fin-de-partie/).
+
+## Recommended
+
+<Recommande>
+- **Start with the Boots of the Traveller.** Low instability, simple ingredients. <Conseil />
+- **Plan on 50 stabilizers from the start.** They cover recipes up to 5. <Conseil />
+- **Get the Arcane Abacus before your first infusion.** It shows every flaw.<Ref id="Q13408" />
+- **Build the altar away from your machines** and your AE2 controller. <Conseil />
+- **End the essentia line with a Void Jar** for the surplus aspect.<Ref id="G13408" />
+- **Keep two spares** of each rare ingredient within reach. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Starting with a jar that barely covers it.** The infusion stalls and the risk goes up.<Ref id="G13415 G13418" />
+- **Letting the furnace fill up.** An Alchemical Furnace full of essentia can tank TPS (server speed).<Ref id="Q13402" />
+- **Mixing aspects in plain tubes.** They only carry one at a time.<Ref id="G13404" />
+- **Emptying a full Crucible in your base.** The lost essentia becomes flux.<Ref id="Q13409" /> Emptying a jar creates none.<Ref id="Q13405" />
+- **Breaking the Runic Matrix while it runs.** It explodes, according to the wiki.<Ref id="W13400" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The matrix doesn't react to the click.** The altar isn't activated. Compare your pillars with the Infusion page of the Thaumonomicon.
+- **The infusion doesn't start.** An item is missing, or isn't the right one. If it's the research, a message tells you.<Ref id="C13458" />
+- **It stops halfway.** An aspect is missing, or an item fell.<Ref id="G13415 G13417" />
+- **Gas comes out of a tube.** Two aspects are fighting for the path.<Ref id="G13428" /> Switch the line to Essentia Buffers.
+- **The line stopped moving.** A jar is full.<Ref id="Q13407" /> Empty it, or add a Void Jar.
+- **The Abacus mentions a block without a twin that you can't see.** It looks up to 12 blocks horizontally.<Ref id="C13428" /> Look for a decorative candle or a skull.
+
+## Sources
+
+<Sources />

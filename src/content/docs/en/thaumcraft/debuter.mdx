@@ -1,0 +1,256 @@
+---
+title: Getting started with Thaumcraft
+description: Find out if Thaumcraft is worth it, then the portal, shards, scans, aspects, Research Table, nodes, wands and warp in GTNH 2.9.3.
+---
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: making magic items with two energies. **Vis** is stored in a wand. **Essentia** is stored in jars.
+- **Verdict**: **optional at EV, useful for comfort, required in the endgame.** The two GregTech recipes it gates, listed here, come after UV.
+- **Recommended tier**: LV is enough to open the portal and make the first wand. Infusion needs an MV machine.<Ref id="Q13224" />
+- **Requirements**: a stable base, aluminium, and the means to beat a Twilight Forest boss.<Ref id="C13232 Q13202" />
+- **Remember**:
+  - Read wand recipes in NEI (Not Enough Items, the in game recipe list), not in the mod's book: it contains wrong ones.<Ref id="Q13201" />
+  - No research can be bought directly: everything goes through the Research Table.<Ref id="C13210 C13211" />
+  - Warp shouldn't worry you early on, but keep an eye on it.<Ref id="Q13215" />
+
+## Do you need it?
+
+Two late GregTech recipes depend on it, according to the pack's code.
+
+| When | What needs Thaumcraft | Proof |
+|---|---|---|
+| UHV and UEV | The Draconic Evolution Fusion Crafter controller: research at UHV, recipe at UEV, with a Primordial Pearl | <Ref id="C13200 C13201 C13202 C13208" /> |
+| UIV | The Line-of-Sight Connector Hatch: its recipe contains a Beacon | <Ref id="C13203" /> |
+
+The Beacon is no longer crafted the normal way: it became an infusion.<Ref id="C13204 C13205" />
+
+So at EV, you can put the mod off. Start it if one of these items tempts you:
+
+| Item | What it gives you at EV | Access |
+|---|---|---|
+| Wand Focus: Maintenance | repairs every fault of a multiblock, with one click on its Maintenance Hatch<Ref id="Q13222" /> | after infusion |
+| Boots of the Traveller | fast movement, on foot and in water<Ref id="Q13223" /> | infusion |
+| Enchanting Table | its normal recipe is removed; here it costs 45 vis of each primal aspect<Ref id="C13206 C13207" /> | 50 vis wand |
+| Goggles of Revealing | see nodes at all times, and 5% vis discount<Ref id="Q13213" /> | 50 vis wand |
+| Magical Maintenance Hatch | automatic maintenance, 2,500 centi-vis of each primal aspect per repair<Ref id="Q13226" /> | later, advanced research |
+
+What the high tiers need is in [Thaumcraft endgame](/en/thaumcraft/fin-de-partie/).
+
+## What GTNH changes
+
+| Topic | In GTNH 2.9.3 |
+|---|---|
+| Research | difficulty 1: all research goes through the table<Ref id="C13210 C13211" /> |
+| Infused Stones | Thaumcraft doesn't generate them; they are GregTech veins<Ref id="C13212 C13220" /> |
+| Wands | they need GregTech Screws and a boss item<Ref id="C13232 Q13202" /> |
+| Nodes | one per 36 chunks on average; negative nodes have harsher effects<Ref id="C13213 C13214" /> |
+| Scans | from the inventory, in 20 ticks, or 1 s<Ref id="C13260 C13261" /> |
+| Research points | above 500 points in an aspect, scans are slowed down<Ref id="C13215 C13216" /> |
+
+## Getting started, in order
+
+<Flux id="flux-thaum-demarrage" legende="The full path. The gate boxes need a boss or a machine." />
+
+1. **Open the Twilight Forest portal.** Dig a 2 × 2 square, fill it with water, surround it with 12 flowers, then throw a Twilight Crystal in.<Ref id="Q13200" /> A diamond doesn't work.
+2. **Mine the three Infused Stone veins.** They are between Y 5 and Y 20.<Ref id="C13223 C13224" />
+
+   | Vein | Aspects |
+   |---|---|
+   | 1 | Aqua and Ignis<Ref id="C13220" /> |
+   | 2 | Terra and Aer<Ref id="C13221" /> |
+   | 3 | Perditio and Ordo<Ref id="C13222" /> |
+
+   Run the raw ore through the Forge Hammer to get the shards.<Ref id="Q13205" />
+3. **Beat the Naga** and keep its Naga Scales and its trophy.
+4. **Craft the first wand**: 2 Naga Scales, 2 Iron Caps, 4 Aluminium Screws and a Forestry oak stick.<Ref id="C13231 C13232 C13230" />
+5. **Click a Bookshelf with the wand.** You get the Thaumonomicon, the mod's book.<Ref id="Q13204" />
+6. **Craft the Thaumometer**: one shard of each of the six aspects, 2 Gold Item Casings and a Diamond Lens.<Ref id="C13235 C13233 C13234" />
+7. **Craft two Tables** and Scribing Tools. Place the Tables side by side and click them with the Scribing Tools: that's your Research Table.<Ref id="C13237 C13236 G13202" />
+8. **Craft the Arcane Workbench** from a third Table. According to the wiki, a wand click on the Table is enough.<Ref id="W13201" /> There's also a recipe with 3 Salis Mundus and 2 vis of Ordo, Perditio and Terra.<Ref id="C13239 C13238" />
+9. **Place a Cauldron and click it with the wand**: it becomes a Crucible.<Ref id="G13230" /> It gives you Balanced Shards. Ground up, they become Salis Mundus, used in many recipes.<Ref id="Q13227" />
+
+**You should see**: the Thaumonomicon open, with research icons blinking.
+
+## Scanning
+
+Every item contains aspects. There are six primal ones: Aer, Terra, Ignis, Aqua, Ordo and Perditio. The others are made of two aspects.<Ref id="G13213" />
+
+- A scan gives you research points in the item's aspects. The first discovery of an aspect gives two more points.<Ref id="G13201" />
+- A scan fails if you know neither the aspect nor its two components.<Ref id="G13200" /> So scan simple items first.
+- The "Just Tell Me What to Scan Already!" quest gives a list to follow in order.<Ref id="Q13207" />
+- In the inventory, hold the Thaumometer on the cursor and hover over the item.<Ref id="C13260" />
+- To scan a whole chest at once, unlock the Container Scanning research. The path is: Research, Research Expertise, Deconstruction Table, Container Scanning.<Ref id="Q13206" />
+
+At EV you already have hundreds of different items. Put one of each in chests, then scan the chests. <Conseil />
+
+## Combining aspects
+
+In the Research Table, drag one aspect onto another. If they go together, you get the compound aspect. If not, both points are lost.<Ref id="G13203" />
+
+The most useful combinations, according to the wiki:<Ref id="W13200" />
+
+| Aspect | Made of | Aspect | Made of |
+|---|---|---|---|
+| Lux | Aer + Ignis | Herba | Victus + Terra |
+| Motus | Aer + Ordo | Bestia | Motus + Victus |
+| Potentia | Ordo + Ignis | Metallum | Terra + Vitreus |
+| Vacuos | Aer + Perditio | Sano | Victus + Ordo |
+| Victus | Terra + Aqua | Humanus | Bestia + Cognitio |
+| Vitreus | Terra + Ordo | Instrumentum | Humanus + Ordo |
+| Permutatio | Ordo + Perditio | Fabrico | Humanus + Instrumentum |
+| Gelum | Ignis + Perditio | Machina | Motus + Instrumentum |
+
+The in game book confirms Victus.<Ref id="G13214" /> In game, the Research Expertise research shows the components of the aspect you hover over.<Ref id="G13209" />
+
+Two chains come up often. The first leads to Praecantatio, the magic aspect:<Ref id="W13200" />
+
+<Flux id="flux-thaum-praecantatio" legende="Four primal aspects are enough for Praecantatio. One more Aer gives Auram." />
+
+The second leads to Cognitio:<Ref id="W13200" />
+
+<Flux id="flux-thaum-cognitio" legende="Victus is used twice: plan on double." />
+
+## Winning the research minigame
+
+1. **Carry paper and Scribing Tools**, then click a research in the book. You receive a note.
+2. **Place the note** in the Research Table. A hex grid appears, with aspects on the edge.
+3. **Link those aspects.** Two neighbouring cells go together if one of the aspects is a component of the other.<Ref id="G13204" />
+4. **Form a single group.** Every edge aspect must touch the network, not necessarily all the others.<Ref id="G13206" />
+
+Example to link Praecantatio to Terra:
+
+| Cell | 1 (edge) | 2 | 3 | 4 | 5 (edge) |
+|---|---|---|---|---|---|
+| Aspect | Praecantatio | Potentia | Ordo | Vitreus | Terra |
+| Link with the previous cell | | component of Praecantatio | component of Potentia | contains Ordo | component of Vitreus |
+
+A simple method:<Conseil />
+
+- Start from the most complex aspect and go down through its components, to a primal aspect.
+- Do the same from the other edge. The two branches meet on a common aspect.
+- If there are cells left to fill, go back and forth: Ordo, Potentia, Ordo takes three cells.
+- Use the aspects you have the most points in first.
+
+Placing an aspect costs one point, and removing it doesn't give it back.<Ref id="G13205" /> Each placement and each removal uses ink.<Ref id="G13207" /> A "?" icon on the edge is an aspect you don't know yet: discover it first.<Ref id="G13215" />
+
+Three researches to take first:
+
+| Research | Effect |
+|---|---|
+| Research Expertise | 25% chance to recover a removed point, and 10 combinations at once with Ctrl<Ref id="G13208 G13210" /> |
+| Research Mastery | 50% chance, and crafting an aspect with Shift + left click<Ref id="G13211 G13212" /> |
+| Deconstruction Table | destroys an item for at best one primal aspect point<Ref id="G13225" /> |
+
+### Skipping the minigame
+
+The Research Completer is a GregTech multiblock that finishes notes for you. It uses 120 EU/t for 1,200 ticks per note, or 60 s.<Ref id="C13280 C13281" />
+
+<Schema id="thaum-research-completer" legende="The shortest shape: a single node slot. Hatches and buses replace any casing." />
+
+- The machine is 3 × 3 in cross section and up to 13 blocks long.<Ref id="C13285 C13286 C13287 C13288" /> It needs at least three casings per block of length.<Ref id="C13289" />
+- A note costs in vis the sum of its aspects, taken from the nodes placed in the center.<Ref id="C13282" />
+- **The node gets eaten.** Once emptied, it disappears.<Ref id="C13283" /> Don't put your best node in it.
+- In a long machine, place Node Stabilizers under the nodes.<Ref id="Q13228" />
+
+You need to know how to move a node before using it.<Ref id="Q13228" /> So it's a comfort, not a starting point.
+
+## Nodes and vis
+
+A node is a vis source floating in the world. Hold right click on it with your wand to fill it.<Ref id="G13216" />
+
+- **Note the ones you come across.** Scan them: TC Node Tracker keeps them in a list, opened by default with the I key.<Ref id="C13262 Q13213" />
+- **Never drain an aspect all the way.** The node can lose that aspect or get damaged.<Ref id="G13217" />
+- **Don't bring two nodes close together.** The bigger one drains the smaller one.<Ref id="G13218 Q13229" />
+- **A free node**: the "The Choice..." quest gives one of six. Take the aspect you're missing, often Ordo or Ignis.<Ref id="Q13212" />
+- A first research doubles the draw speed.<Ref id="G13226" />
+
+## Wands, in order
+
+A wand is a rod (the handle) and two caps (the tips). The rod sets the capacity, the caps set the cost. Vis is counted **per aspect**: a 50 vis wand holds 50 of each of the six.
+
+| Step | Wand | Capacity | What you need |
+|---|---|---|---|
+| 1 | wood and Iron Caps | 25<Ref id="Q13208" /> | 2 Naga Scales |
+| 2 | Greatwood and Iron or Copper Caps | 50<Ref id="G13220" /> | a rod: 20 vis of each aspect and 3 Greatwood Logs; 2 Lich Bones<Ref id="C13242 C13243 Q13210" /> |
+| 3 | Greatwood and Gold Caps | 50 | per Gold Cap: 20 vis of Ordo, Ignis and Aer<Ref id="C13241" /> |
+| 4 | Greatwood Scepter | 75<Ref id="Q13211" /> | a Primal Charm and 3 caps |
+| 5 | elemental core | a bit more than 50<Ref id="G13223" /> | an infusion with instability 2 or 3<Ref id="C13249 C13252" /> |
+| 6 | Silverwood | 100<Ref id="G13221" /> | an infusion: 48 of seven aspects<Ref id="C13247 C13248" /> |
+
+*Math: the Scepter holds 150% of a wand with the same core, so 50 × 1.5 = 75 vis.*
+
+- **Don't skip step 2.** A Greatwood wand with Gold Caps costs 30 vis, and the first one only holds 25.<Ref id="Q13208" /> Go through Iron Caps, then swap the caps.
+- **Swapping parts keeps the vis.** You can change the caps of a finished wand.<Ref id="C13251 C13250" />
+- **Gold Caps have no penalty**, unlike iron.<Ref id="G13219" /> A Copper Cap only costs 15 vis and can help out.<Ref id="C13240" />
+- **Greatwood refuses Aluminium Screws.** You need a better metal, made in the blast furnace.<Ref id="Q13209" />
+- **The Scepter doesn't take a focus**, but it adds a 10% discount. It's the crafting tool.<Ref id="Q13211" />
+- **A staff can't craft anything.** Keep it for focuses.<Ref id="G13222" />
+- **An elemental core recharges itself** in its aspect, below 10%.<Ref id="G13223" />
+
+For boss items, keep the trophies. The Assembler remakes a Naga Scale or a Lich Bone with Salis Mundus, without consuming the trophy.<Ref id="C13270 C13271 C13272 C13273 Q13203" />
+
+## Warp
+
+Warp measures your character's corruption. Some research and some items give it. The Warp Theory mod adds effects in stages.
+
+| Total warp | Example effect |
+|---|---|
+| 5 | a simple message<Ref id="Q13225" /> |
+| 50 | insomnia, vis loss<Ref id="Q13214" /> |
+| 125 | shuffled inventory<Ref id="Q13214" /> |
+| 200 | a Wither can appear<Ref id="C13265 Q13214" /> |
+
+<Flux id="flux-thaum-warp" legende="One remedy per warp type. The Sanity Checker shows the three bars." />
+
+- **Measure**: hold a Sanity Checker. The bar is full at 100.<Ref id="Q13220" />
+- **Temporary**: it fades over time.<Ref id="G13224" />
+- **Normal**: Relaxing Tobacco, smoked in a Silverwood Smoking Pipe, removes some in 10% of cases.<Ref id="Q13217" />
+- **Permanent**: the last soap of the "The BEST Soap!" quest works in 10% of cases, 25% with the Warp Ward effect, 40% in Purifying Fluid.<Ref id="Q13218" />
+- **Suspend the effects**: throw Bath Salts in a water pool and bathe. The more permanent warp you have, the shorter it lasts.<Ref id="Q13219" />
+- **From 50 warp**, Warp Theory's small tear removes 5.<Ref id="C13263 C13264" /> The pack lets it affect permanent warp.<Ref id="C13266" />
+
+Don't try to stay at zero. Eldritch research needs more than 30, then more than 50 warp, not counting temporary.<Ref id="Q13221" />
+
+## Recommended
+
+<Recommande>
+- **Follow the Novice Thaumaturgy quests in order.** <Conseil />
+- **Do your scans before your research.** You run out of points faster than notes. <Conseil />
+- **Take Research Expertise and Research Mastery first.** They help with all later research.
+- **Keep every boss trophy.** It saves you from redoing the fight.<Ref id="Q13203" />
+- **Set up your magic base near a node**, or choose a quest node. <Conseil />
+- **Aim for infusion, then the Wand Focus: Maintenance.** It serves all your multiblocks. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Following the Thaumonomicon for wands.** NEI gives the right recipe.<Ref id="Q13201" />
+- **Combining aspects at random.** A bad pair destroys both points.<Ref id="G13203" />
+- **Opening research marked "Forbidden Knowledge" without a plan.** It gives warp.<Ref id="Q13215" />
+- **Drinking the Potion of Blissful Oblivion without reading it.** It removes warp, but also all your research, aspects and scans.<Ref id="Q13216" />
+- **Getting close to 200 warp in your main base.** A Wither can appear there.<Ref id="C13265" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The scan gives nothing.** You're missing an aspect or its components. Scan a simpler item.<Ref id="G13200" />
+- **The note shows "?".** Discover the unknown aspect first, by scanning or combining.<Ref id="G13215" />
+- **You can't place an aspect.** The ink is empty: refill the Scribing Tools.<Ref id="G13207" />
+- **The arcane recipe doesn't come out.** You're short of vis in just one aspect, or the wand can't hold enough. Compare the cost with its capacity.
+- **A node disappeared.** It was drained, or a big neighbour took its vis.<Ref id="G13217 G13218" />
+- **No Infused Stone in the Overworld.** That's normal: look in the Twilight Forest.<Ref id="C13212 C13224" />
+
+Next: [Essentia and infusion](/en/thaumcraft/essentia-et-infusion/), then [Automating Thaumcraft](/en/thaumcraft/automatiser/).
+
+## Sources
+
+<Sources />
