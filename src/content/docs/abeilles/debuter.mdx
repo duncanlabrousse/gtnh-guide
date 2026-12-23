@@ -1,0 +1,252 @@
+---
+title: Débuter les abeilles
+description: "À quoi servent les abeilles dans GTNH 2.9, avec quel matériel commencer, et comment lire une reine, ses traits et son climat."
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : une abeille produit des combs sans minerai et presque sans énergie. Une Centrifuge change ces combs en poudres.
+- **Verdict** : **facultatif**. Les abeilles sont un revenu passif, pas une étape obligée de la progression GregTech. <Conseil />
+- **Tier conseillé** : MV pour s'équiper, EV ou IV pour en tirer un vrai bénéfice. <Conseil />
+- **Prérequis** : un scoop, un Assembler MV ou un Carpenter, de la Seed Oil.
+- **À retenir** : un Apiary vide produit très peu. Ce sont les frames et les bons traits qui font le rendement.
+
+Pour croiser les espèces, lis [Croiser les abeilles](/abeilles/croisements/). Pour choisir quoi élever, lis [Quelles abeilles viser](/abeilles/lesquelles/). Pour les grosses productions, lis [Industrialiser](/abeilles/industrialiser/).
+
+## Est-ce que ça vaut le coup ?
+
+Le tier d'un comb est celui de la machine qui le traite. Le comb Copper se traite en LV, le comb Plutonium en EV, le comb Naquadah en IV.<Ref id="C12479 C12480 C12481" /> Élever une espèce plus haute que ton tier ne sert donc à rien tout de suite.
+
+| Tier | Intérêt | Que faire |
+| --- | --- | --- |
+| Steam et LV | Faible | Ramasse les ruches que tu croises et garde les princesses |
+| MV et HV | Faible à moyen | Monte un ou deux Apiary, croise jusqu'à Imperial |
+| **EV** | **Moyen** | Commence si tu aimes le sujet. Vise une ressource qui te manque vraiment |
+| IV et LuV | Bon | Prépare les abeilles qui ouvrent gendustry et les métaux rares |
+| ZPM et plus | Bon | Production industrielle en multibloc |
+
+La colonne Intérêt est un avis de joueur. <Conseil />
+
+Un seul verrou est certain : les machines de gendustry demandent des combs. Leur PowerModule contient un comb Naquadah.<Ref id="C12483" /> Si tu ne veux pas de gendustry, rien ne t'oblige à élever.
+
+En EV, avec un réseau AE2 qui tourne, tes multiblocs passent avant. <Conseil /> Les abeilles se lancent en parallèle : elles travaillent pendant que tu construis.
+
+## Matériel de départ
+
+<Flux id="flux-abeilles-depart" legende="L'ordre des étapes. Le détail de chaque recette est dans le tableau." />
+
+| Objet | Rôle | Fabrication |
+| --- | --- | --- |
+| Scoop | Récolte une ruche | Le scoop GregTech suffit <Ref id="Q12400" /> |
+| Bee House | Premiers combs, aucune mutation <Ref id="C12427" /> | Établi : Wooden Casing, 2 Untreated Frame, 2 combs, dalles <Ref id="C12464" /> |
+| Impregnated Frame | Composant et frame correcte | Assembler MV : 250 L de Seed Oil, 60 s <Ref id="C12468" /> |
+| Apiary | Croisements et production | Assembler MV : 2 Bee House, 1 Impregnated Frame, 1 000 L de Seed Oil, 60 s <Ref id="C12465 C12466 C12467" /> |
+| Beealyzer | Lit tous les traits | Carpenter : 576 L de Redstone fondue <Ref id="C12473" /> |
+| Habitat Locator | Lit le climat du lieu <Ref id="Q12406" /> | Carpenter, recette dans NEI |
+
+Trois raccourcis existent :
+
+- La Vending Machine échange 40 pièces d'abeilles contre un Apiary.<Ref id="C12485" /> Elle vend aussi des Impregnated Frame par 16.<Ref id="C12484" />
+- Elle vend des ruches Forestry de l'Overworld à 10 pièces.<Ref id="C12486" /> C'est utile si un biome est trop loin.
+- Un villageois Beekeeper vend parfois un Apiary.<Ref id="Q12407" />
+
+## Trouver des ruches sauvages
+
+La quête compte 11 abeilles sauvages, dont 8 dans l'Overworld.<Ref id="Q12401" /> Il t'en faut **deux espèces différentes** pour commencer les croisements.
+
+| Ruche | Espèce | Chance par essai | Où |
+| --- | --- | --- | --- |
+| Forest | Forest | 3 % | Contre un arbre <Ref id="C12443" /> |
+| Meadows | Meadows | 1 % | Au sol <Ref id="C12444" /> |
+| Désert | Modest | 1 % | Au sol, sur sable ou terre <Ref id="C12445" /> |
+| Jungle | Tropical | 4 % | Contre un arbre <Ref id="C12446" /> |
+| Neige | Wintry | 2 % | Au sol <Ref id="C12448" /> |
+| Marais | Marshy | 2 % | Au sol <Ref id="C12449" /> |
+| End | Ended | 4 % | Sur End Stone <Ref id="C12447" /> |
+| Curious | Mystical | 3 % | Contre un arbre <Ref id="C12455" /> |
+| Deep | Attuned | 5 % | Sous terre <Ref id="C12457" /> |
+| Infernal | Infernal | 50 % | Nether <Ref id="C12456" /> |
+
+Le jeu compare cette valeur à un tirage sur 100.<Ref id="C12494" /> Le biome doit aussi convenir à l'espèce. ExtraBees ajoute ses ruches d'eau et de roche.<Ref id="C12458 C12459" />
+
+### Pristine ou Ignoble
+
+Une princesse sauvage est **Pristine** ou **Ignoble**. Une Pristine ne se fatigue jamais.<Ref id="C12463" /> Une lignée Ignoble peut s'éteindre après 96 générations.<Ref id="C12460" /> Le risque est alors de 2 % à chaque mort, multiplié par le Genetic Decay du rucher.<Ref id="C12461" />
+
+- Forest : 70 % de princesses Ignoble.<Ref id="C12450" />
+- Wintry : 50 %.<Ref id="C12451" />
+- Marshy : 40 %.<Ref id="C12452" />
+- Ended : aucune.<Ref id="C12453" />
+
+Garde chaque princesse Pristine dans un coffre à part. Utilise les Ignoble pour tes essais. <Conseil />
+
+Une ruche ordinaire peut aussi donner l'espèce Valiant, avec un poids de 3 contre 80 pour l'espèce normale.<Ref id="C12454" /> Ne la jette pas : elle sert plus loin.
+
+## Le cycle de la reine
+
+<Flux id="flux-abeilles-cycle" legende="Une princesse vit sans fin de fille en fille. Les drones s'accumulent." />
+
+1. Pose une princesse et un drone dans le rucher. Ils deviennent une reine en 100 ticks, soit 5 s.<Ref id="C12412" />
+2. La reine travaille par cycles de 550 ticks, soit 27,5 s.<Ref id="C12401" /> Chaque cycle peut donner des combs.
+3. À sa mort, elle laisse une princesse et des drones. La configuration interdit la seconde princesse.<Ref id="C12403" />
+4. Remets la princesse avec un drone.
+
+La durée de vie dépend du trait Lifespan. GTNH utilise le mode HARD, qui la multiplie par 1,5.<Ref id="C12400 C12402" />
+
+| Lifespan | Cycles de base | Durée en Apiary |
+| --- | --- | --- |
+| Shortest | 10 <Ref id="C12404" /> | 6 min 52 |
+| Normal | 40 <Ref id="C12406" /> | 27 min 30 |
+| Longest | 70 <Ref id="C12405" /> | 48 min |
+
+*Calcul : 10 × 1,5 × 27,5 s = 412 s ; 40 × 1,5 × 27,5 s = 1 650 s ; 70 × 1,5 × 27,5 s = 2 887 s.*
+
+Une Bee House multiplie encore la durée par 3.<Ref id="C12429" />
+
+## Lire une abeille
+
+### Actif et inactif
+
+Chaque trait existe en deux exemplaires : un **actif**, qui agit, et un **inactif**, qui se transmet aussi. Chaque parent donne au hasard l'un de ses deux exemplaires.<Ref id="C12493" /> Une abeille est **pure** quand les deux sont identiques.<Ref id="Q12403" />
+
+Le premier kit d'analyse ne montre pas l'inactif.<Ref id="Q12410" /> Prends l'un de ces deux outils :
+
+- **Beealyzer** : dans la main, immédiat.
+- **Scanner GregTech** : 100 L de Honey, 25 s et 2 EU/t par abeille.<Ref id="C12474 C12475 C12476" /> Il s'automatise.
+
+### Les traits utiles
+
+| Trait | Effet | Ce que tu cherches |
+| --- | --- | --- |
+| Speed | Production, de 0,3 (Slowest) à 1,7 (Fastest) chez Forestry <Ref id="C12407 C12408" /> | Le plus haut |
+| Lifespan | Durée de la reine | Court pour croiser, long pour produire <Conseil /> |
+| Fertility | Drones par reine, de 1 à 4 <Ref id="C12409 C12410" /> | 4 pour croiser, 1 pour produire <Ref id="Q12404" /> |
+| Temperature Tolerance | Crans de température acceptés | 3 suffit depuis un climat Normal <Ref id="Q12405" /> |
+| Humidity Tolerance | Crans d'humidité acceptés | 2 couvre toute l'échelle <Ref id="C12417" /> |
+| Nocturnal, Tolerant Flyer, Cave Dwelling | Nuit, pluie, sans ciel | Les trois à la fin |
+| Flowers | Fleur exigée près du rucher | Une fleur facile à poser |
+| Effect | Aura autour du rucher | None, sauf besoin précis |
+
+Les mauvaises valeurs gagnent souvent. Slowest et Low sont **dominants**, Fastest et Maximum sont **récessifs**.<Ref id="C12407 C12408 C12409 C12410" /> Un trait récessif n'agit que s'il est présent en double.
+
+Deux bonnes bases : Forest donne 3 drones.<Ref id="C12487 C12492" /> Cultivated a Speed Fast et Lifespan Shortest.<Ref id="C12490 C12488" />
+
+## Le climat
+
+Le climat voulu vient de l'espèce active.<Ref id="C12416" /> La tolérance l'élargit.
+
+| Température | Valeur du biome | | Humidité | Valeur du biome |
+| --- | --- | --- | --- | --- |
+| Hot | plus de 1,00 <Ref id="C12418" /> | | Damp | plus de 0,85 <Ref id="C12422" /> |
+| Warm | plus de 0,85 <Ref id="C12419" /> | | Normal | 0,3 à 0,85 <Ref id="C12423" /> |
+| Normal | plus de 0,35 <Ref id="C12420" /> | | Arid | moins de 0,3 <Ref id="C12423" /> |
+| Cold ou Icy | jusqu'à 0,35, Icy à 0 et moins <Ref id="C12421" /> | | | |
+
+Installe ton rucher dans un biome **Normal / Normal**, comme une plaine. C'est le point de départ qui demande le moins de tolérance. <Conseil /> Dans une dimension personnelle, vérifie le biome avec le Habitat Locator avant de construire. <Conseil />
+
+## Choisir son rucher
+
+| Rucher | Production de base | Mutations | Frames | Automatisation |
+| --- | --- | --- | --- | --- |
+| Bee House | 0,25 <Ref id="C12428" /> | Aucune <Ref id="C12427" /> | Non | Non <Ref id="Q12402" /> |
+| Apiary | 0,1 <Ref id="C12430" /> | Oui | 3 <Ref id="C12435" /> | Oui, sauf les frames <Ref id="C12436" /> |
+| Alveary | 1, territoire × 2 <Ref id="C12491" /> | Oui | Par Frame Housing | Oui |
+
+### Les frames Forestry
+
+| Frame | Durabilité | Production |
+| --- | --- | --- |
+| Untreated | 80 <Ref id="C12431" /> | + 1 <Ref id="C12434" /> |
+| Impregnated | 240 <Ref id="C12432" /> | + 1 |
+| Proven | 720 <Ref id="C12433" /> | + 1 |
+
+Les bonus **s'additionnent**.<Ref id="C12495" /> Trois frames portent un Apiary de 0,1 à 3,1. La chance de comb suit ensuite cette valeur à la puissance 0,52.<Ref id="C12424" /> Le gain réel est donc de 6, pas de 8.
+
+*Calcul : 3,1 ^ 0,52 = 1,80 ; 0,1 ^ 0,52 = 0,30 ; 1,80 / 0,30 = 6.*
+
+Exemple avec une Cultivated pure (Honey Comb à 40 %, Speed 1,2) :<Ref id="C12489 C12490" />
+
+| Rucher | Chance par cycle | Combs par heure |
+| --- | --- | --- |
+| Apiary vide | 6,2 % | 8 |
+| Bee House | 9,9 % | 13 |
+| Alveary sans frame | 20,4 % | 27 |
+| Apiary, 3 frames | 36,7 % | 48 |
+
+*Calcul : 2,8 × 40 ^ 0,52 × P ^ 0,52 × 1,2 ^ 0,37, puis × 3 600 / 27,5. P est la production du rucher.*
+
+Au-dessus de 16 de production, la reine risque de devenir Ignoble à chaque cycle.<Ref id="C12462" /> Tu n'atteins pas ce seuil avec des frames Forestry.
+
+L'espèce inactive produit aussi, avec une chance divisée par deux.<Ref id="C12425" /> Les produits **Specialty** exigent que les deux espèces soient jubilantes, donc dans leurs conditions préférées.<Ref id="C12426" />
+
+## L'Alveary
+
+<Schema id="abeilles-alveary" legende="Les coins portent ici des blocs d'amélioration. Remplace-les par des blocs simples si tu n'en as pas." />
+
+Règles de construction :
+
+1. Pose un cube plein de 3 × 3 × 3, soit 27 blocs.<Ref id="C12437" />
+2. Garde un bloc simple au centre et neuf blocs simples à l'étage du haut.<Ref id="C12442 C12441" />
+3. Mets les améliorations dans les deux étages du bas.<Ref id="Q12409" />
+4. Couvre le dessus de 9 dalles en bois, en position basse.<Ref id="C12438 C12439" />
+5. Ne pose aucun bloc opaque autour de l'étage du haut.<Ref id="C12440" />
+
+Le coût est élevé. Chaque bloc prend 8 Scented Paneling.<Ref id="C12472" /> Chaque Scented Paneling prend 1 Royal Jelly, 2 Beeswax et 1 000 L de Honey, en 60 s.<Ref id="C12469 C12470 C12471" />
+
+*Calcul : 27 × 8 = 216 Scented Paneling, donc 216 Royal Jelly, 432 Beeswax et 216 000 L de Honey.*
+
+La Royal Jelly vient d'abord de l'abeille Imperial.<Ref id="Q12408" /> Un Frame Housing use 5 de durabilité par cycle, contre 1 dans un Apiary.<Ref id="Q12411" /> Avant d'investir ici, compare avec l'[Industrial Apiary](/abeilles/industrialiser/). <Conseil />
+
+## Tes premiers combs
+
+Le Honey Comb est le premier produit. À la centrifugation, il donne 1 Beeswax et 90 % de chance d'un Honey Drop.<Ref id="C12478" /> Une Centrifuge GregTech le traite pour 5 EU/t.<Ref id="C12477" />
+
+- **Beeswax** : garde-la pour les Scented Paneling.
+- **Honey Drop** : donne le Honey du Scanner et de l'Alveary.
+- **Combs GregTech** : ils viennent d'espèces croisées, pas des ruches.
+
+## Recommandé
+
+<Recommande>
+- Récolte au moins une ruche de chaque biome traversé, même sans projet immédiat. <Conseil />
+- Mets 3 Impregnated Frame dans chaque Apiary qui produit. <Conseil />
+- Place le rucher dehors, à ciel ouvert, dans un climat Normal.
+- Range les abeilles par espèce, et les Pristine à part. <Conseil />
+- Analyse tout avant de croiser.
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- Croiser dans une Bee House : aucune mutation n'y est possible.<Ref id="C12427" />
+- Laisser un Apiary de production sans frame.
+- Fabriquer un Alveary avant d'avoir une lignée Imperial stable. <Conseil />
+- Jeter les drones d'une espèce rare. Ce sont eux qui sauvent une lignée. <Conseil />
+</AEviter>
+
+## Pièges et pannes
+
+<Flux id="flux-abeilles-panne" legende="Contrôle dans cet ordre. L'interface du rucher affiche aussi l'erreur en cours." />
+
+| Symptôme | Cause | Remède |
+| --- | --- | --- |
+| Arrêt sous la pluie | Pas de Tolerant Flyer <Ref id="C12413" /> | Attends, ou ajoute le trait |
+| Arrêt de jour | Lumière de 11 ou moins <Ref id="C12411 C12414" /> | Dégage ou éclaire |
+| Arrêt sous un toit | Pas de vue du ciel <Ref id="C12415" /> | Retire le toit, ou Cave Dwelling |
+| Arrêt selon le biome | Climat hors tolérance <Ref id="C12416" /> | Change de biome ou de tolérance |
+| Aucune nouvelle espèce | Tu es en Bee House <Ref id="Q12412" /> | Passe en Apiary |
+| Aucun produit Specialty | Une des deux espèces n'est pas jubilante <Ref id="C12426" /> | Rends l'abeille pure et place-la dans son climat |
+
+Certains textes du livre de quêtes parlent encore de frames qui se multiplient entre elles. En 2.9.3, les bonus de production s'additionnent.<Ref id="C12495" />
+
+## Sources
+
+<Sources />

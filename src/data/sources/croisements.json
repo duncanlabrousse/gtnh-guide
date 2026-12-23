@@ -1,0 +1,835 @@
+{
+  "C12600": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeekeepingMode.java",
+    "extrait": "new BeekeepingMode(\"HARD\"",
+    "fait": "Mode HARD : mutation × 0,75, durée de vie × 1,5",
+    "ligne": 32
+  },
+  "C12601": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "mutateSpecies(housing, genome, mate)",
+    "fait": "Premier tirage de mutation de chaque descendant",
+    "ligne": 677
+  },
+  "C12602": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "mutateSpecies(housing, mate, genome)",
+    "fait": "Second tirage de mutation de chaque descendant",
+    "ligne": 681
+  },
+  "C12603": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "chance > world.rand.nextFloat() * 100",
+    "fait": "La chance finale est comparée à un tirage sur 100",
+    "ligne": 742
+  },
+  "C12604": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "templateAsChromosomes(mutation.getTemplate())",
+    "fait": "Une mutation remplace le parent par le modèle complet de la nouvelle espèce",
+    "ligne": 744
+  },
+  "C12605": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "Config.maxResearchMutationBoostPercent, mutationBoost",
+    "fait": "Le bonus de recherche est plafonné",
+    "ligne": 738
+  },
+  "C12606": {
+    "depot": "pack",
+    "fichier": "config/forestry/common.cfg",
+    "extrait": "S:multiplier=1.5",
+    "fait": "Mutation étudiée : chance × 1,5",
+    "ligne": 53
+  },
+  "C12607": {
+    "depot": "pack",
+    "fichier": "config/forestry/common.cfg",
+    "extrait": "S:max.percent=5.0",
+    "fait": "Mutation étudiée : 5 points de bonus au plus",
+    "ligne": 50
+  },
+  "C12608": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/Chromosome.java",
+    "extrait": "choice1 = parent1.getPrimaryAllele()",
+    "fait": "Chaque parent transmet un de ses deux allèles, au hasard",
+    "ligne": 166
+  },
+  "C12609": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(hiveBee0, hiveBee1, 15)",
+    "fait": "Common : deux abeilles de ruche différentes, 15 %",
+    "ligne": 95
+  },
+  "C12610": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(COMMON, hiveBee, 12)",
+    "fait": "Cultivated : Common et une abeille de ruche, 12 %",
+    "ligne": 117
+  },
+  "C12611": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(COMMON, CULTIVATED, 10)",
+    "fait": "Noble : Common et Cultivated, 10 %",
+    "ligne": 139
+  },
+  "C12612": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(COMMON, CULTIVATED, 10)",
+    "fait": "Diligent : Common et Cultivated, 10 %",
+    "ligne": 199
+  },
+  "C12613": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(NOBLE, CULTIVATED, 8)",
+    "fait": "Majestic : Noble et Cultivated, 8 %",
+    "ligne": 158
+  },
+  "C12614": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(NOBLE, MAJESTIC, 8)",
+    "fait": "Imperial : Noble et Majestic, 8 %",
+    "ligne": 178
+  },
+  "C12615": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(DILIGENT, CULTIVATED, 8)",
+    "fait": "Unweary : Diligent et Cultivated, 8 %",
+    "ligne": 217
+  },
+  "C12616": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(DILIGENT, UNWEARY, 8)",
+    "fait": "Industrious : Diligent et Unweary, 8 %",
+    "ligne": 238
+  },
+  "C12617": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": ".of(FOREST, MARSHY, MEADOWS, MODEST, TROPICAL, WINTRY)",
+    "fait": "Les six abeilles de ruche de l’Overworld",
+    "ligne": 942
+  },
+  "C12618": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(MEADOWS, DILIGENT, 12).restrictBiomeType(BiomeDictionary.Type.PLAINS)",
+    "fait": "Rural : Meadows et Diligent, 12 %, biome Plains",
+    "ligne": 782
+  },
+  "C12619": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(INDUSTRIOUS, WINTRY, 12).restrictTemperature",
+    "fait": "Icy : Industrious et Wintry, 12 %, climat Icy ou Cold",
+    "ligne": 595
+  },
+  "C12620": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(CULTIVATED, parent2, 60).restrictBiomeType(BiomeDictionary.Type.NETHER)",
+    "fait": "Sinister : 60 %, dans le Nether",
+    "ligne": 325
+  },
+  "C12621": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "registerMutation(STEADFAST, VALIANT, 6).restrictBiomeType(BiomeDictionary.Type.FOREST)",
+    "fait": "Heroic : Steadfast et Valiant, 6 %, biome Forest",
+    "ligne": 302
+  },
+  "C12622": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "EnumAllele.Fertility.MAXIMUM",
+    "fait": "Majestic : Fertility Maximum, 4 drones",
+    "ligne": 153
+  },
+  "C12623": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/utils/BlockUtil.java",
+    "extrait": "world.getTileEntity(x, y - depth, z)",
+    "fait": "Le bloc exigé est cherché sous le rucher",
+    "ligne": 267
+  },
+  "C12624": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "getSpecies(FORESTRY, \"Industrious\"), getSpecies(FORESTRY, \"Diligent\"), 10)",
+    "fait": "Clay : Industrious et Diligent, 10 %",
+    "ligne": 140
+  },
+  "C12625": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/misc/GTBeeDefinition.java",
+    "extrait": "tMutation.requireResource(Blocks.clay, 0)",
+    "fait": "Clay : bloc de Clay exigé sous le rucher",
+    "ligne": 141
+  },
+  "C12626": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/bees/GTBeeMutation.java",
+    "extrait": "beeHousingModifier.getMutationModifier(genome0, genome1, processedChance)",
+    "fait": "Abeilles GregTech : le rucher reçoit la chance en %, pas 1",
+    "ligne": 53
+  },
+  "C12627": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeMutation.java",
+    "extrait": "beeHousingModifier.getMutationModifier(genome0, genome1, 1.0F)",
+    "fait": "Abeilles Forestry : le rucher part de 1",
+    "ligne": 54
+  },
+  "C12628": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/core/genetics/BeeModifierLogic.java",
+    "extrait": "if (max <= currentModifier) {",
+    "fait": "ExtraBees : plus aucun bonus au-dessus du plafond",
+    "ligne": 41
+  },
+  "C12629": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/core/genetics/BeeModifierLogic.java",
+    "extrait": "return Math.min(max / currentModifier, mult);",
+    "fait": "ExtraBees : bonus réduit pour ne pas dépasser le plafond",
+    "ligne": 44
+  },
+  "C12630": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/apiary/EnumHiveFrame.java",
+    "extrait": "EnumHiveFrame.Soul.logic.setModifier(EnumBeeModifier.MUTATION, 1.5f, 5.0f)",
+    "fait": "Soul Frame : mutation × 1,5, plafond 5",
+    "ligne": 43
+  },
+  "C12631": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/apiary/EnumHiveFrame.java",
+    "extrait": "EnumHiveFrame.Soul.setMaxDamage(80)",
+    "fait": "Soul Frame : 80 de durabilité",
+    "ligne": 46
+  },
+  "C12632": {
+    "depot": "magicbees",
+    "fichier": "src/main/java/magicbees/item/types/HiveFrameType.java",
+    "extrait": "METABOLIC(\"Metabolic\", 130, 1f, 1.8f",
+    "fait": "Metabolic Frame : mutation × 1,8, 130 de durabilité",
+    "ligne": 12
+  },
+  "C12633": {
+    "depot": "magicbees",
+    "fichier": "src/main/java/magicbees/item/types/HiveFrameType.java",
+    "extrait": "OBLIVION(\"Oblivion\", 50, 1f, 1f, 0.0001f",
+    "fait": "Oblivion Frame : durée de vie presque nulle, 50 de durabilité",
+    "ligne": 15
+  },
+  "C12634": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/forestry/bees/items/MBFrameType.java",
+    "extrait": "ACCELERATED(\"Accelerated\", 175, 1f, 1.2f",
+    "fait": "Accelerated Frame : mutation × 1,2, 175 de durabilité",
+    "ligne": 18
+  },
+  "C12635": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/forestry/bees/items/MBFrameType.java",
+    "extrait": "MUTAGENIC(\"Mutagenic\", 20, 1f, 5f, 0.0001f",
+    "fait": "Mutagenic Frame : mutation × 5, 20 de durabilité",
+    "ligne": 20
+  },
+  "C12636": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/IndividualLiving.java",
+    "extrait": "lifespanModifier < 0.001f",
+    "fait": "Durée de vie presque nulle : la reine meurt au premier cycle",
+    "ligne": 79
+  },
+  "C12637": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/plugins/PluginApiculture.java",
+    "extrait": "ticksPerBeeWorkCycle = 550",
+    "fait": "Un cycle dure 550 ticks",
+    "ligne": 138
+  },
+  "C12638": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/config/Constants.java",
+    "extrait": "APIARY_BREEDING_TIME = 100",
+    "fait": "Accouplement en 100 ticks",
+    "ligne": 66
+  },
+  "C12639": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/BeehouseBeeModifier.java",
+    "extrait": "return 0.0f;",
+    "fait": "Bee House : aucune mutation",
+    "ligne": 28
+  },
+  "C12640": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/multiblock/TileAlvearyStabiliser.java",
+    "extrait": "return 0.0f;",
+    "fait": "Alveary Stabiliser : aucune mutation",
+    "ligne": 40
+  },
+  "C12641": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/apiary/machine/mutator/MutatorModifierComponent.java",
+    "extrait": "decreaseStack(AlvearyMutator.SLOT_MUTATOR, 1)",
+    "fait": "Mutator : un objet consommé à la mort de la reine",
+    "ligne": 26
+  },
+  "C12642": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTForestryCompat.java",
+    "extrait": "Materials.Uranium235, 1L), 10.0f",
+    "fait": "Mutator : Uranium 235 en lingot × 10",
+    "ligne": 188
+  },
+  "C12643": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTForestryCompat.java",
+    "extrait": "OrePrefixes.ingot, Materials.Plutonium, 1L), 15.0f",
+    "fait": "Mutator : Plutonium en lingot × 15",
+    "ligne": 190
+  },
+  "C12644": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/apiary/ModuleApiary.java",
+    "extrait": "new ItemStack(Items.ender_pearl), 2.0f",
+    "fait": "Mutator : Ender Pearl × 2",
+    "ligne": 44
+  },
+  "C12645": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/apiary/ModuleApiary.java",
+    "extrait": "new ItemStack(Items.ender_eye), 4.0f",
+    "fait": "Mutator : Eye of Ender × 4",
+    "ligne": 45
+  },
+  "C12646": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/extrabees/apiary/ModuleApiary.java",
+    "extrait": "new ItemStack(Items.nether_star), 50.0f",
+    "fait": "Mutator : Nether Star × 50",
+    "ligne": 43
+  },
+  "C12650": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.NAQUADAH)",
+    "fait": "PowerModule : un comb Naquadah",
+    "ligne": 127
+  },
+  "C12651": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "\"circuitMaster\"",
+    "fait": "PowerModule : un circuit LuV",
+    "ligne": 130
+  },
+  "C12652": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "ItemList.Electric_Motor_LuV.get(1L)",
+    "fait": "PowerModule : un moteur LuV",
+    "ligne": 133
+  },
+  "C12653": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.PLUTONIUM)",
+    "fait": "BeeReceptacle : un comb Plutonium",
+    "ligne": 116
+  },
+  "C12654": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "ItemList.Robot_Arm_LuV.get(1L)",
+    "fait": "Transposer : bras robot LuV",
+    "ligne": 93
+  },
+  "C12655": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "ItemList.Robot_Arm_LuV.get(1L)",
+    "fait": "Mutatron : bras robot LuV",
+    "ligne": 220
+  },
+  "C12656": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.NAQUADAH)",
+    "fait": "Mutatron : combs Naquadah",
+    "ligne": 218
+  },
+  "C12657": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.NEUTRONIUM)",
+    "fait": "Advanced Mutatron : un comb Neutronium",
+    "ligne": 259
+  },
+  "C12658": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "ItemList.Robot_Arm_ZPM.get(1L)",
+    "fait": "Advanced Mutatron : bras robot ZPM",
+    "ligne": 255
+  },
+  "C12659": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "getModItem(Gendustry.ID, \"Mutatron\", 1, 0)",
+    "fait": "Advanced Mutatron : contient un Mutatron",
+    "ligne": 261
+  },
+  "C12660": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "ItemList.Electric_Pump_ZPM.get(1L)",
+    "fait": "Mutagen Producer : pompes ZPM",
+    "ligne": 187
+  },
+  "C12661": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "MjPerItem = 2000000",
+    "fait": "Mutatron : 2 000 000 MJ par opération",
+    "ligne": 17
+  },
+  "C12662": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "MutagenPerItem = 5000",
+    "fait": "Mutatron : 5 000 L de mutagen par opération",
+    "ligne": 22
+  },
+  "C12663": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "MjPerItem = 200000",
+    "fait": "Advanced Mutatron : 200 000 MJ par opération",
+    "ligne": 35
+  },
+  "C12664": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "MutagenPerItem = 2500",
+    "fait": "Advanced Mutatron : 2 500 L de mutagen par opération",
+    "ligne": 40
+  },
+  "C12665": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "EU_MJ_Ratio = 2.5",
+    "fait": "gendustry : 5 EU valent 2 MJ",
+    "ligne": 152
+  },
+  "C12666": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "SinkTier = 4",
+    "fait": "gendustry : les machines acceptent jusqu’à l’EV",
+    "ligne": 158
+  },
+  "C12667": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "DegradeChanceNatural = 30",
+    "fait": "Mutatron : 30 % de risque qu’une Pristine devienne Ignoble",
+    "ligne": 24
+  },
+  "C12668": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "DeathChanceArtificial = 80",
+    "fait": "Mutatron : 80 % de risque de perdre une Ignoble",
+    "ligne": 25
+  },
+  "C12669": {
+    "depot": "gendustry",
+    "fichier": "src/main/scala/net/bdew/gendustry/forestry/GeneticsHelper.scala",
+    "extrait": "random.nextInt(100) < MachineMutatron.degradeChanceNatural",
+    "fait": "Les deux Mutatron lisent les risques du Mutatron simple",
+    "ligne": 196
+  },
+  "C12670": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "DeathChanceNatural = 20",
+    "fait": "Imprinter : 20 % de risque de perdre une Pristine",
+    "ligne": 70
+  },
+  "C12671": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "DeathChanceArtificial = 40",
+    "fait": "Imprinter : 40 % de risque de perdre une Ignoble",
+    "ligne": 71
+  },
+  "C12672": {
+    "depot": "gendustry",
+    "fichier": "src/main/scala/net/bdew/gendustry/machines/imprinter/TileImprinter.scala",
+    "extrait": "EnumBeeType.DRONE",
+    "fait": "Imprinter : les drones ne risquent rien",
+    "ligne": 65
+  },
+  "C12673": {
+    "depot": "gendustry",
+    "fichier": "src/main/scala/net/bdew/gendustry/machines/sampler/TileSampler.scala",
+    "extrait": "alleles(rand.nextInt(alleles.length))",
+    "fait": "Sampler : un allèle au hasard parmi tous",
+    "ligne": 55
+  },
+  "C12674": {
+    "depot": "gendustry",
+    "fichier": "src/main/scala/net/bdew/gendustry/machines/sampler/TileSampler.scala",
+    "extrait": "decrStackSize(slots.inIndividual, 1)",
+    "fait": "Sampler : l’abeille est détruite",
+    "ligne": 68
+  },
+  "C12675": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "LabwareConsumeChance = 20",
+    "fait": "Transposer : 20 % de chance de consommer la Labware",
+    "ligne": 113
+  },
+  "C12676": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "DNAPerItem = 5000",
+    "fait": "Replicator : 5 000 L de Liquid DNA",
+    "ligne": 125
+  },
+  "C12677": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "ProteinPerItem = 5000",
+    "fait": "Replicator : 5 000 L de Protein",
+    "ligne": 127
+  },
+  "C12678": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "MakePristineBees = False",
+    "fait": "Replicator : l’abeille produite est Ignoble",
+    "ligne": 129
+  },
+  "C12679": {
+    "depot": "gendustry",
+    "fichier": "src/main/scala/net/bdew/gendustry/machines/replicator/TileReplicator.scala",
+    "extrait": ".isComplete(stack)",
+    "fait": "Replicator : template complet exigé",
+    "ligne": 71
+  },
+  "C12680": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptCoreMod.java",
+    "extrait": ".fluidInputs(Materials.FermentedBacterialSludge.getFluid(10))",
+    "fait": "Distillery : 10 L de Fermented Bacterial Sludge pour 1 L de mutagen",
+    "ligne": 1042
+  },
+  "C12681": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptCoreMod.java",
+    "extrait": "FluidRegistry.getFluidStack(\"mutagen\", 1)).duration(3 * SECONDS).eut(TierEU.RECIPE_EV)",
+    "fait": "Mutagen à la Distillery : 1 L en 3 s, tier EV",
+    "ligne": 1043
+  },
+  "C12682": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "REQUIREMENTS will check normal breeding requirements",
+    "fait": "Mutatron : les conditions ne comptent que pour les espèces marquées REQUIREMENTS",
+    "ligne": 178
+  },
+  "C12683": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "\"gregtech.bee.speciesAmericium\" = REQUIREMENTS",
+    "fait": "Mutatron : Americium garde ses conditions",
+    "ligne": 188
+  },
+  "C12684": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "LabwareConsumeChance = 100",
+    "fait": "Mutatron : Labware toujours consommée",
+    "ligne": 23
+  },
+  "C12685": {
+    "depot": "gendustry",
+    "fichier": "src/main/scala/net/bdew/gendustry/machines/imprinter/TileImprinter.scala",
+    "extrait": "secondary(x.chromosome) = x.allele",
+    "fait": "Imprinter : écrit le trait en actif et en inactif",
+    "ligne": 88
+  },
+  "C12686": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "MjPerItem = 80000",
+    "fait": "Transposer : 80 000 MJ par opération",
+    "ligne": 109
+  },
+  "C12687": {
+    "depot": "pack",
+    "fichier": "config/gendustry/overrides/tuning.cfg",
+    "extrait": "MjPerItem = 350000",
+    "fait": "Replicator : 350 000 MJ par opération",
+    "ligne": 120
+  },
+  "C12688": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMagicBees.java",
+    "extrait": "\"METABOLICFRAME\"",
+    "fait": "Metabolic Frame : recette derrière une recherche Thaumcraft",
+    "ligne": 765
+  },
+  "C12689": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMagicBees.java",
+    "extrait": "getModItem(MagicBees.ID, \"frameMagic\", 1, 0)",
+    "fait": "Metabolic Frame : part d’une Magic Frame",
+    "ligne": 781
+  },
+  "C12690": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGenetics.java",
+    "extrait": "ItemList.Electric_Motor_MV.get(1L)",
+    "fait": "Machines Genetics : moteur MV",
+    "ligne": 69
+  },
+  "C12691": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGenetics.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.HV, 2)",
+    "fait": "Integrated Circuit de Genetics : 2 circuits HV",
+    "ligne": 276
+  },
+  "C12692": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGenetics.java",
+    "extrait": "ItemList.Electric_Motor_HV.get(1L)",
+    "fait": "Splicer : moteur HV",
+    "ligne": 168
+  },
+  "C12693": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/isolator/Isolator.java",
+    "extrait": "RF_COST = 192000",
+    "fait": "Isolator : 192 000 RF",
+    "ligne": 12
+  },
+  "C12694": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/isolator/Isolator.java",
+    "extrait": "TIME_PERIOD = 4800",
+    "fait": "Isolator : 4 800 ticks",
+    "ligne": 13
+  },
+  "C12695": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/sequencer/SequencerComponentLogic.java",
+    "extrait": "19200.0f * getSequenceStrength()",
+    "fait": "Sequencer : 19 200 ticks au plus",
+    "ligne": 34
+  },
+  "C12696": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/sequencer/SequencerComponentLogic.java",
+    "extrait": "getProcessLength() * 20",
+    "fait": "Sequencer : 20 RF par tick",
+    "ligne": 39
+  },
+  "C12697": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/inoculator/Inoculator.java",
+    "extrait": "RF_COST = 600000",
+    "fait": "Inoculator : 600 000 RF par gène",
+    "ligne": 22
+  },
+  "C12698": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/inoculator/Inoculator.java",
+    "extrait": "TIME_PERIOD = 12000",
+    "fait": "Inoculator : 12 000 ticks par gène",
+    "ligne": 23
+  },
+  "C12699": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/splicer/Splicer.java",
+    "extrait": "RF_COST = 12000000",
+    "fait": "Splicer : 12 000 000 RF pour un gène",
+    "ligne": 20
+  },
+  "C12700": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/splicer/Splicer.java",
+    "extrait": "TIME_PERIOD = 1200",
+    "fait": "Splicer : 1 200 ticks pour un gène",
+    "ligne": 21
+  },
+  "C12701": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/config/GeneticsConfig.java",
+    "extrait": "@Config.DefaultFloat(0.05f)",
+    "fait": "Isolator : 5 % de chance de consommer l’abeille, par défaut",
+    "ligne": 12
+  },
+  "C12702": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/polymeriser/Polymeriser.java",
+    "extrait": "RF_COST = 96000",
+    "fait": "Polymeriser : 96 000 RF par gène",
+    "ligne": 11
+  },
+  "C12703": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/polymeriser/Polymeriser.java",
+    "extrait": "TIME_PERIOD = 2400",
+    "fait": "Polymeriser : 2 400 ticks par gène",
+    "ligne": 12
+  },
+  "C12704": {
+    "depot": "binnie",
+    "fichier": "src/main/java/binnie/genetics/machine/isolator/IsolatorComponentLogic.java",
+    "extrait": "karyo[rand.nextInt(karyo.length)]",
+    "fait": "Isolator : un gène au hasard",
+    "ligne": 93
+  },
+  "Q12600": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BeeBreeding-AAAAAAAAAAAAAAAAAAAAEw==/Breedsomecommonb-AAAAAAAAAAAAAAAAAAAEXQ==.json",
+    "extrait": "You could start with two mundane bees, have the results loop back unattended",
+    "fait": "Une boucle sans surveillance traverse plusieurs espèces",
+    "ligne": 20
+  },
+  "Q12601": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/UpgradedHome-AAAAAAAAAAAAAAAAAAAB-w==.json",
+    "extrait": "The Bee House can be used to stabilize mutations",
+    "fait": "La Bee House sert à stabiliser une espèce",
+    "ligne": 20
+  },
+  "Q12602": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/BreedingBeesInto-AAAAAAAAAAAAAAAAAAAF7A==.json",
+    "extrait": "You can find Oblivion Frames in Stronghold libraries",
+    "fait": "Oblivion Frame : bibliothèques de Stronghold",
+    "ligne": 20
+  },
+  "Q12603": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/BreedingBeesInto-AAAAAAAAAAAAAAAAAAAF7A==.json",
+    "extrait": "A typical repair method is to use a Thaumic Restorer on them",
+    "fait": "L’Oblivion Frame se répare au Thaumic Restorer",
+    "ligne": 20
+  },
+  "Q12604": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/BreedingBeesInto-AAAAAAAAAAAAAAAAAAAF7A==.json",
+    "extrait": "You can accelerate the Apiary with a World Accelerator",
+    "fait": "Un World Accelerator accélère l’Apiary",
+    "ligne": 20
+  },
+  "Q12605": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/AStimaDayKeepsth-AAAAAAAAAAAAAAAAAAAILQ==.json",
+    "extrait": "you cannot use world accelerators in alvearies",
+    "fait": "Pas de World Accelerator sur un Alveary",
+    "ligne": 20
+  },
+  "Q12606": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/FastestWaytoGetT-AAAAAAAAAAAAAAAAAAAIKg==.json",
+    "extrait": "These will break in the alveary before they take effect since their durability is under 6",
+    "fait": "Les Mutagenic Frame cassent dans l’Alveary",
+    "ligne": 20
+  },
+  "Q12607": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/WelcometoBiology-AAAAAAAAAAAAAAAAAAAIIQ==.json",
+    "extrait": "provide power to an Ender IO capacitor and power these machines with RF",
+    "fait": "Alimenter les machines Genetics en RF par EnderIO",
+    "ligne": 20
+  },
+  "Q12608": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/WelcometoBiology-AAAAAAAAAAAAAAAAAAAIIQ==.json",
+    "extrait": "You will need an alveary with a hatchery to produce Larvae",
+    "fait": "Les larves viennent d’un Alveary avec Hatchery",
+    "ligne": 20
+  },
+  "Q12609": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/Sequencer-AAAAAAAAAAAAAAAAAAAIMQ==.json",
+    "extrait": "the discovery goes to the person who placed the machine",
+    "fait": "Le gène va au joueur qui a posé le Sequencer",
+    "ligne": 20
+  },
+  "Q12610": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/Alvearies-AAAAAAAAAAAAAAAAAAAEYw==.json",
+    "extrait": "you need to place the required block under the middle bottom",
+    "fait": "Alveary : bloc exigé sous le milieu du bas",
+    "ligne": 20
+  },
+  "Q12611": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/AdvancedMutatron-AAAAAAAAAAAAAAAAAAACAQ==.json",
+    "extrait": "you can select which mutation you want to have",
+    "fait": "Advanced Mutatron : choix de la mutation",
+    "ligne": 20
+  },
+  "Q12612": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/Mutatron-AAAAAAAAAAAAAAAAAAAB_A==.json",
+    "extrait": "the outcome is random",
+    "fait": "Mutatron : résultat au hasard entre plusieurs mutations",
+    "ligne": 24
+  },
+  "Q12613": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/Mutatron-AAAAAAAAAAAAAAAAAAAB_A==.json",
+    "extrait": "you will get a 100 percent pure bred mutation",
+    "fait": "Mutatron : la mutation sort pure",
+    "ligne": 24
+  },
+  "Q12614": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/GeneticSampler-AAAAAAAAAAAAAAAAAAAB_Q==.json",
+    "extrait": "make sure to recycle the extra gene samples",
+    "fait": "Les échantillons inutiles se recyclent",
+    "ligne": 20
+  },
+  "Q12615": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BeeBreeding-AAAAAAAAAAAAAAAAAAAAEw==/Monastic-AAAAAAAAAAAAAAAAAAAIiQ==.json",
+    "extrait": "you will need to find a Beekeeper villager and trade with them for it",
+    "fait": "Monastic : échange avec un Beekeeper",
+    "ligne": 21
+  },
+  "Q12616": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/MakingBeesMoreCo-AAAAAAAAAAAAAAAAAAAIIg==.json",
+    "extrait": "The Acclimatiser can widen the temperature tolerance of a bee",
+    "fait": "L’Acclimatiser élargit les tolérances",
+    "ligne": 20
+  }
+}

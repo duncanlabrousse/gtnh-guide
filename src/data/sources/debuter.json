@@ -1,0 +1,758 @@
+{
+  "C12400": {
+    "depot": "pack",
+    "fichier": "config/forestry/apiculture.cfg",
+    "extrait": "S:mode=HARD",
+    "fait": "GTNH règle les abeilles sur le mode HARD",
+    "ligne": 7
+  },
+  "C12401": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/plugins/PluginApiculture.java",
+    "extrait": "ticksPerBeeWorkCycle = 550",
+    "fait": "Un cycle d’abeille dure 550 ticks, soit 27,5 s",
+    "ligne": 138
+  },
+  "C12402": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeekeepingMode.java",
+    "extrait": "new BeekeepingMode(\"HARD\"",
+    "fait": "Mode HARD : mutation × 0,75, durée de vie × 1,5, production + 0",
+    "ligne": 32
+  },
+  "C12403": {
+    "depot": "pack",
+    "fichier": "config/forestry/apiculture.cfg",
+    "extrait": "second.princess=0.0",
+    "fait": "Aucune chance de seconde princesse",
+    "ligne": 10
+  },
+  "C12404": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/alleles/EnumAllele.java",
+    "extrait": "SHORTEST(10)",
+    "fait": "Lifespan Shortest : 10 cycles",
+    "ligne": 177
+  },
+  "C12405": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/alleles/EnumAllele.java",
+    "extrait": "LONGEST(70)",
+    "fait": "Lifespan Longest : 70 cycles",
+    "ligne": 185
+  },
+  "C12406": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/alleles/EnumAllele.java",
+    "extrait": "NORMAL(40)",
+    "fait": "Lifespan Normal : 40 cycles",
+    "ligne": 181
+  },
+  "C12407": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/alleles/EnumAllele.java",
+    "extrait": "SLOWEST(0.3f, true)",
+    "fait": "Speed Slowest : 0,3, allèle dominant",
+    "ligne": 344
+  },
+  "C12408": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/alleles/EnumAllele.java",
+    "extrait": "FASTEST(1.7f)",
+    "fait": "Speed Fastest : 1,7, allèle récessif",
+    "ligne": 350
+  },
+  "C12409": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/alleles/EnumAllele.java",
+    "extrait": "LOW(1, true)",
+    "fait": "Fertility Low : 1 drone, allèle dominant",
+    "ligne": 15
+  },
+  "C12410": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/alleles/EnumAllele.java",
+    "extrait": "MAXIMUM(4)",
+    "fait": "Fertility Maximum : 4 drones, allèle récessif",
+    "ligne": 18
+  },
+  "C12411": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/config/Constants.java",
+    "extrait": "APIARY_MIN_LEVEL_LIGHT = 11",
+    "fait": "Seuil de lumière du rucher : 11",
+    "ligne": 65
+  },
+  "C12412": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/config/Constants.java",
+    "extrait": "APIARY_BREEDING_TIME = 100",
+    "fait": "Accouplement en 100 ticks",
+    "ligne": 66
+  },
+  "C12413": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "canRainOrSnow(biome) && !canFlyInRain",
+    "fait": "La pluie arrête une abeille sans Tolerant Flyer",
+    "ligne": 263
+  },
+  "C12414": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "housing.getBlockLightValue() > Constants.APIARY_MIN_LEVEL_LIGHT",
+    "fait": "Le jour, il faut une lumière supérieure à 11",
+    "ligne": 278
+  },
+  "C12415": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "!housing.canBlockSeeTheSky() && !canWorkUnderground",
+    "fait": "Le rucher doit voir le ciel, sauf abeille Cave Dwelling",
+    "ligne": 290
+  },
+  "C12416": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "EnumTemperature beeBaseTemperature = species.getTemperature()",
+    "fait": "Le climat voulu vient de l’espèce",
+    "ligne": 299
+  },
+  "C12417": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/utils/ClimateUtil.java",
+    "extrait": "tolerated.add(EnumHumidity.VALUES[prefered.ordinal() + 2])",
+    "fait": "Une tolérance de 2 en humidité ajoute deux crans",
+    "ligne": 49
+  },
+  "C12418": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/api/core/EnumTemperature.java",
+    "extrait": "rawTemp > 1.00f",
+    "fait": "Température Hot au-dessus de 1,00",
+    "ligne": 60
+  },
+  "C12419": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/api/core/EnumTemperature.java",
+    "extrait": "rawTemp > 0.85f",
+    "fait": "Température Warm au-dessus de 0,85",
+    "ligne": 62
+  },
+  "C12420": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/api/core/EnumTemperature.java",
+    "extrait": "rawTemp > 0.35f",
+    "fait": "Température Normal au-dessus de 0,35",
+    "ligne": 64
+  },
+  "C12421": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/api/core/EnumTemperature.java",
+    "extrait": "rawTemp > 0.0f",
+    "fait": "Température Cold au-dessus de 0, Icy en dessous",
+    "ligne": 66
+  },
+  "C12422": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/api/core/EnumHumidity.java",
+    "extrait": "rawHumidity > 0.85f",
+    "fait": "Humidité Damp au-dessus de 0,85",
+    "ligne": 43
+  },
+  "C12423": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/api/core/EnumHumidity.java",
+    "extrait": "rawHumidity >= 0.3f",
+    "fait": "Humidité Normal à partir de 0,3, Arid en dessous",
+    "ligne": 45
+  },
+  "C12424": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "2.8 * Math.pow(chance, 0.52)",
+    "fait": "Formule de la chance de produit par cycle",
+    "ligne": 606
+  },
+  "C12425": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "getFinalChance(entry.getValue() / 2f",
+    "fait": "L’espèce inactive produit avec une chance divisée par deux",
+    "ligne": 576
+  },
+  "C12426": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/Bee.java",
+    "extrait": "primary.isJubilant(genome, housing) && secondary.isJubilant",
+    "fait": "Les Specialty exigent les deux espèces jubilantes",
+    "ligne": 582
+  },
+  "C12427": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/BeehouseBeeModifier.java",
+    "extrait": "return 0.0f;",
+    "fait": "Bee House : aucune mutation",
+    "ligne": 28
+  },
+  "C12428": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/BeehouseBeeModifier.java",
+    "extrait": "return -0.75f",
+    "fait": "Bee House : production à 0,25",
+    "ligne": 23
+  },
+  "C12429": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/BeehouseBeeModifier.java",
+    "extrait": "return 3.0f;",
+    "fait": "Bee House : durée de vie × 3",
+    "ligne": 33
+  },
+  "C12430": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/ApiaryBeeModifier.java",
+    "extrait": "return -0.9f",
+    "fait": "Apiary vide : production à 0,1",
+    "ligne": 18
+  },
+  "C12431": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/items/ItemRegistryApiculture.java",
+    "extrait": "new ItemHiveFrame(80, 0.9f)",
+    "fait": "Untreated Frame : 80 de durabilité",
+    "ligne": 66
+  },
+  "C12432": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/items/ItemRegistryApiculture.java",
+    "extrait": "new ItemHiveFrame(240, 0.4f)",
+    "fait": "Impregnated Frame : 240 de durabilité",
+    "ligne": 67
+  },
+  "C12433": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/items/ItemRegistryApiculture.java",
+    "extrait": "new ItemHiveFrame(720, 0.3f)",
+    "fait": "Proven Frame : 720 de durabilité",
+    "ligne": 68
+  },
+  "C12434": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/items/ItemHiveFrame.java",
+    "extrait": "(currentModifier < 10.0f) ? 1.0f : 0.0f",
+    "fait": "Chaque frame Forestry ajoute 1 à la production, jusqu’à 10",
+    "ligne": 59
+  },
+  "C12435": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/inventory/InventoryApiary.java",
+    "extrait": "SLOT_FRAMES_COUNT = 3",
+    "fait": "Apiary : 3 emplacements de frame",
+    "ligne": 29
+  },
+  "C12436": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/inventory/InventoryApiary.java",
+    "extrait": "// override for pipe automation",
+    "fait": "L’automatisation ne peut pas insérer de frame dans l’Apiary",
+    "ligne": 44
+  },
+  "C12437": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/multiblock/AlvearyMultiblockSizeLimits.java",
+    "extrait": "return 27;",
+    "fait": "Alveary : 27 blocs",
+    "ligne": 21
+  },
+  "C12438": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/multiblock/AlvearyController.java",
+    "extrait": "BlockUtil.isWoodSlabBlock(block)",
+    "fait": "Alveary : toit de dalles en bois",
+    "ligne": 185
+  },
+  "C12439": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/multiblock/AlvearyController.java",
+    "extrait": "(meta & 8) != 0",
+    "fait": "Alveary : la dalle doit être en position basse",
+    "ligne": 191
+  },
+  "C12440": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/multiblock/AlvearyController.java",
+    "extrait": "block.isOpaqueCube()",
+    "fait": "Alveary : pas de bloc opaque autour de l’étage du haut",
+    "ligne": 207
+  },
+  "C12441": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/multiblock/AlvearyController.java",
+    "extrait": "level == 2 && !(part instanceof TileAlvearyPlain)",
+    "fait": "Alveary : seulement des blocs simples à l’étage du haut",
+    "ligne": 217
+  },
+  "C12442": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/multiblock/AlvearyController.java",
+    "extrait": "alveary.error.needPlainInterior",
+    "fait": "Alveary : bloc simple au centre",
+    "ligne": 227
+  },
+  "C12443": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/worldgen/HiveDescription.java",
+    "extrait": "FOREST(1, 3.0f",
+    "fait": "Ruche Forest : 3, dans un arbre",
+    "ligne": 31
+  },
+  "C12444": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/worldgen/HiveDescription.java",
+    "extrait": "MEADOWS(2, 1.0f",
+    "fait": "Ruche Meadows : 1, au sol",
+    "ligne": 32
+  },
+  "C12445": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/worldgen/HiveDescription.java",
+    "extrait": "DESERT(3, 1.0f",
+    "fait": "Ruche Modest : 1, au sol",
+    "ligne": 33
+  },
+  "C12446": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/worldgen/HiveDescription.java",
+    "extrait": "JUNGLE(4, 4.0f",
+    "fait": "Ruche Tropical : 4, dans un arbre",
+    "ligne": 35
+  },
+  "C12447": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/worldgen/HiveDescription.java",
+    "extrait": "END(5, 4.0f",
+    "fait": "Ruche Ended : 4, sur End Stone",
+    "ligne": 36
+  },
+  "C12448": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/worldgen/HiveDescription.java",
+    "extrait": "SNOW(6, 2.0f",
+    "fait": "Ruche Wintry : 2, au sol",
+    "ligne": 43
+  },
+  "C12449": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/worldgen/HiveDescription.java",
+    "extrait": "SWAMP(7, 2.0f",
+    "fait": "Ruche Marshy : 2, au sol",
+    "ligne": 52
+  },
+  "C12450": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/plugins/PluginApiculture.java",
+    "extrait": "BeeDefinition.FOREST, honeyComb).setIgnobleShare(0.7f)",
+    "fait": "Forest : 70 % de princesses Ignoble",
+    "ligne": 972
+  },
+  "C12451": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/plugins/PluginApiculture.java",
+    "extrait": "BeeDefinition.WINTRY, frozenComb).setIgnobleShare(0.5f)",
+    "fait": "Wintry : 50 % de princesses Ignoble",
+    "ligne": 999
+  },
+  "C12452": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/plugins/PluginApiculture.java",
+    "extrait": "BeeDefinition.MARSHY, mossyComb).setIgnobleShare(0.4f)",
+    "fait": "Marshy : 40 % de princesses Ignoble",
+    "ligne": 1005
+  },
+  "C12453": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/plugins/PluginApiculture.java",
+    "extrait": "new HiveDrop(90, BeeDefinition.ENDED",
+    "fait": "Ended : pas de part Ignoble",
+    "ligne": 994
+  },
+  "C12454": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/plugins/PluginApiculture.java",
+    "extrait": "new HiveDrop(3, BeeDefinition.VALIANT, honeyComb)",
+    "fait": "Valiant : tirage rare d’une ruche ordinaire",
+    "ligne": 979
+  },
+  "C12455": {
+    "depot": "magicbees",
+    "fichier": "src/main/java/magicbees/bees/HiveDescription.java",
+    "extrait": "CURIOUS(HiveType.CURIOUS, 3.0f",
+    "fait": "Curious Hive : 3, dans un arbre",
+    "ligne": 30
+  },
+  "C12456": {
+    "depot": "magicbees",
+    "fichier": "src/main/java/magicbees/bees/HiveDescription.java",
+    "extrait": "INFERNAL(HiveType.INFERNAL, 50.0f",
+    "fait": "Infernal Hive : 50, dans le Nether",
+    "ligne": 53
+  },
+  "C12457": {
+    "depot": "magicbees",
+    "fichier": "src/main/java/magicbees/bees/HiveDescription.java",
+    "extrait": "DEEP(HiveType.DEEP, 5.0f",
+    "fait": "Deep Hive : 5, sous terre",
+    "ligne": 38
+  },
+  "C12458": {
+    "depot": "pack",
+    "fichier": "config/ExtraBees.cfg",
+    "extrait": "I:waterHiveRate=1",
+    "fait": "ExtraBees : une ruche d’eau par chunk au plus",
+    "ligne": 14
+  },
+  "C12459": {
+    "depot": "pack",
+    "fichier": "config/ExtraBees.cfg",
+    "extrait": "I:rockHiveRate=2",
+    "fait": "ExtraBees : deux ruches de roche par chunk au plus",
+    "ligne": 11
+  },
+  "C12460": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeekeepingMode.java",
+    "extrait": "queen.getGeneration() > 96",
+    "fait": "Une lignée Ignoble peut s’éteindre après 96 générations",
+    "ligne": 96
+  },
+  "C12461": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeekeepingMode.java",
+    "extrait": "rand.nextFloat() < 0.02f",
+    "fait": "Extinction : 2 % par mort, multipliés par le Genetic Decay",
+    "ligne": 97
+  },
+  "C12462": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeekeepingMode.java",
+    "extrait": "productionModifier > 16",
+    "fait": "Au-dessus de 16 de production, la reine peut devenir Ignoble",
+    "ligne": 105
+  },
+  "C12463": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeekeepingMode.java",
+    "extrait": "queen.isNatural()) {",
+    "fait": "Une abeille Pristine ne fatigue pas",
+    "ligne": 90
+  },
+  "C12464": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptForestry.java",
+    "extrait": "NHItemList.WoodenCasing.get(),",
+    "fait": "Bee House : recette à l’établi avec Wooden Casing et 2 Untreated Frame",
+    "ligne": 511
+  },
+  "C12465": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "getModItem(Forestry.ID, \"apiculture\", 2, 2),",
+    "fait": "Apiary à l’Assembler : 2 Bee House, 1 Impregnated Frame",
+    "ligne": 5180
+  },
+  "C12466": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "getModItem(Forestry.ID, \"apiculture\", 1, 0)).fluidInputs(Materials.SeedOil.getFluid(1000L))",
+    "fait": "Apiary à l’Assembler : 1 000 L de Seed Oil",
+    "ligne": 5182
+  },
+  "C12467": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".duration(60 * SECONDS).eut(TierEU.RECIPE_MV / 2).addTo(assemblerRecipes);",
+    "fait": "Apiary à l’Assembler : 60 s, tier MV",
+    "ligne": 5183
+  },
+  "C12468": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.SeedOil.getFluid(250L)).duration(60 * SECONDS).eut(TierEU.RECIPE_MV / 2)",
+    "fait": "Impregnated Frame : 250 L de Seed Oil, 60 s, tier MV",
+    "ligne": 5170
+  },
+  "C12469": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "getModItem(Forestry.ID, \"royalJelly\", 1, 0),",
+    "fait": "Scented Paneling : 1 Royal Jelly",
+    "ligne": 5190
+  },
+  "C12470": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "getModItem(Forestry.ID, \"beeswax\", 2, 0),",
+    "fait": "Scented Paneling : 2 Beeswax",
+    "ligne": 5192
+  },
+  "C12471": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Honey.getFluid(1000L)).duration(60 * SECONDS)",
+    "fait": "Scented Paneling : 1 000 L de Honey, 60 s",
+    "ligne": 5195
+  },
+  "C12472": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptForestry.java",
+    "extrait": "getModItem(Forestry.ID, \"craftingMaterial\", 8, 6))",
+    "fait": "Bloc d’Alveary : 8 Scented Paneling",
+    "ligne": 186
+  },
+  "C12473": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptForestry.java",
+    "extrait": "FluidRegistry.getFluidStack(\"molten.redstone\", 576),",
+    "fait": "Beealyzer au Carpenter : 576 L de Redstone fondue",
+    "ligne": 2922
+  },
+  "C12474": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/ScannerHandlerLoader.java",
+    "extrait": "FORESTRY_SCAN_HONEY_USAGE = 100",
+    "fait": "Scanner : 100 L de Honey par abeille",
+    "ligne": 93
+  },
+  "C12475": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/ScannerHandlerLoader.java",
+    "extrait": "FORESTRY_INDIVIDUAL_SCAN_DURATION = 25 * SECONDS",
+    "fait": "Scanner : 25 s par abeille",
+    "ligne": 92
+  },
+  "C12476": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/ScannerHandlerLoader.java",
+    "extrait": "FORESTRY_INDIVIDUAL_SCAN_EUT = 2",
+    "fait": "Scanner : 2 EU/t",
+    "ligne": 91
+  },
+  "C12477": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTForestryCompat.java",
+    "extrait": ".eut(5)",
+    "fait": "Combs Forestry à la Centrifuge : 5 EU/t",
+    "ligne": 161
+  },
+  "C12478": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/plugins/PluginApiculture.java",
+    "extrait": ".of(PluginCore.items.beeswax.getItemStack(), 1.0f, items.honeyDrop.getItemStack(), 0.9f)",
+    "fait": "Honey Comb : 1 Beeswax et 90 % de chance d’un Honey Drop",
+    "ligne": 778
+  },
+  "C12479": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.COPPER",
+    "fait": "Comb Copper : traitement LV",
+    "ligne": 519
+  },
+  "C12480": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.PLUTONIUM",
+    "fait": "Comb Plutonium : traitement EV",
+    "ligne": 638
+  },
+  "C12481": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/ItemComb.java",
+    "extrait": "addProcessGT(CombType.NAQUADAH, ",
+    "fait": "Comb Naquadah : traitement IV",
+    "ligne": 639
+  },
+  "C12483": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGendustry.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.NAQUADAH)",
+    "fait": "PowerModule de gendustry : un comb Naquadah",
+    "ligne": 127
+  },
+  "C12484": {
+    "depot": "pack",
+    "fichier": "config/vendingmachine/tradeDatabase.json",
+    "extrait": "\"id:8\": \"Forestry:frameImpregnated\"",
+    "fait": "Vending Machine : 16 Impregnated Frame",
+    "ligne": 961
+  },
+  "C12485": {
+    "depot": "pack",
+    "fichier": "config/vendingmachine/tradeDatabase.json",
+    "extrait": "\"value:3\": 40",
+    "fait": "Vending Machine : Apiary à 40 pièces d’abeilles",
+    "ligne": 2282
+  },
+  "C12486": {
+    "depot": "pack",
+    "fichier": "config/vendingmachine/tradeDatabase.json",
+    "extrait": "\"value:3\": 10",
+    "fait": "Vending Machine : ruche Forestry à 10 pièces d’abeilles",
+    "ligne": 827
+  },
+  "C12487": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "EnumAllele.Fertility.HIGH",
+    "fait": "Forest : Fertility High, 3 drones",
+    "ligne": 53
+  },
+  "C12488": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "EnumBeeChromosome.LIFESPAN, EnumAllele.Lifespan.SHORTEST",
+    "fait": "Cultivated : Lifespan Shortest",
+    "ligne": 111
+  },
+  "C12489": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "EnumHoneyComb.HONEY, 1), 0.40f",
+    "fait": "Cultivated : Honey Comb à 40 %",
+    "ligne": 105
+  },
+  "C12490": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/genetics/BeeDefinition.java",
+    "extrait": "EnumBeeChromosome.SPEED, EnumAllele.Speed.FAST)",
+    "fait": "Cultivated : Speed Fast",
+    "ligne": 110
+  },
+  "C12491": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/AlvearyBeeModifier.java",
+    "extrait": "return 2.0f",
+    "fait": "Alveary : territoire × 2",
+    "ligne": 18
+  },
+  "C12492": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/alleles/EnumAllele.java",
+    "extrait": "HIGH(3)",
+    "fait": "Fertility High : 3 drones",
+    "ligne": 17
+  },
+  "C12493": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/genetics/Chromosome.java",
+    "extrait": "rand.nextBoolean()",
+    "fait": "Chaque parent transmet un de ses deux allèles, au hasard",
+    "ligne": 165
+  },
+  "C12494": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/worldgen/HiveDecorator.java",
+    "extrait": "rand.nextFloat() * 100.0f",
+    "fait": "Ruche : la valeur est une chance en % à chaque essai",
+    "ligne": 60
+  },
+  "C12495": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/apiculture/BeeHousingModifier.java",
+    "extrait": "modifierValue += modifier.getProductionModifier",
+    "fait": "Les bonus de production s’additionnent",
+    "ligne": 55
+  },
+  "Q12400": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/FirstThingsFirst-AAAAAAAAAAAAAAAAAAAB9A==.json",
+    "extrait": "For this quest you want to make a GregTech scoop",
+    "fait": "La quête de départ demande un scoop GregTech",
+    "ligne": 20
+  },
+  "Q12401": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/GoFindSomeBees-AAAAAAAAAAAAAAAAAAAB9Q==.json",
+    "extrait": "There are 11 mundane bees that can be found, of which 8 are located in the Overworld",
+    "fait": "11 abeilles sauvages, dont 8 dans l’Overworld",
+    "ligne": 20
+  },
+  "Q12402": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/ANewHome-AAAAAAAAAAAAAAAAAAAB9g==.json",
+    "extrait": "but they cannot be automated",
+    "fait": "La Bee House ne s’automatise pas",
+    "ligne": 20
+  },
+  "Q12403": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/ToScanorNottoSca-AAAAAAAAAAAAAAAAAAAB-A==.json",
+    "extrait": "both \\\"Active\\\" and \\\"Inactive\\\" traits are identical",
+    "fait": "Une abeille pure a les mêmes traits actifs et inactifs",
+    "ligne": 20
+  },
+  "Q12404": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/OnlytheBestFerti-AAAAAAAAAAAAAAAAAAACCQ==.json",
+    "extrait": "F4 is great while breeding bees, but F1 is what you want to use when producing stuff",
+    "fait": "Fertility 4 pour croiser, 1 pour produire",
+    "ligne": 20
+  },
+  "Q12405": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/OnlytheBestTempe-AAAAAAAAAAAAAAAAAAACBw==.json",
+    "extrait": "You can hit all temp requirements with 3 if you work in a normal temp area",
+    "fait": "Une tolérance de 3 suffit depuis un climat Normal",
+    "ligne": 20
+  },
+  "Q12406": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/HumidandWarm-AAAAAAAAAAAAAAAAAAAF5w==.json",
+    "extrait": "Use the habitat locator to get a reading on your current climate",
+    "fait": "Le Habitat Locator lit le climat du lieu",
+    "ligne": 20
+  },
+  "Q12407": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/UpgradedHome-AAAAAAAAAAAAAAAAAAAB-w==.json",
+    "extrait": "if you\\u0027re lucky, you can find a beekeeper villager to trade with",
+    "fait": "Un villageois Beekeeper vend des Apiary",
+    "ligne": 20
+  },
+  "Q12408": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BeeBreeding-AAAAAAAAAAAAAAAAAAAAEw==/Breedsomeimperia-AAAAAAAAAAAAAAAAAAAEYQ==.json",
+    "extrait": "Royal jelly is needed in making scented paneling for an Alveary",
+    "fait": "La Royal Jelly des Imperial sert à l’Alveary",
+    "ligne": 20
+  },
+  "Q12409": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/UpgradingtheAlve-AAAAAAAAAAAAAAAAAAAIKw==.json",
+    "extrait": "Note that all upgrade blocks must be in the bottom 2 layers",
+    "fait": "Les blocs d’amélioration vont dans les deux étages du bas",
+    "ligne": 20
+  },
+  "Q12410": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/AnalyzeThemAll-AAAAAAAAAAAAAAAAAAAB9w==.json",
+    "extrait": "since it doesn\\u0027t give you information on their Inactive attributes",
+    "fait": "Le premier kit d’analyse ne montre pas les traits inactifs",
+    "ligne": 20
+  },
+  "Q12411": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/UpgradingtheAlve-AAAAAAAAAAAAAAAAAAAIKw==.json",
+    "extrait": "durability§r every bee tick",
+    "fait": "Frame Housing : 5 de durabilité par cycle",
+    "ligne": 20
+  },
+  "Q12412": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BeeBreeding-AAAAAAAAAAAAAAAAAAAAEw==/Breedsomecommonb-AAAAAAAAAAAAAAAAAAAEXQ==.json",
+    "extrait": "You need an Apiary to cross-breed them to a new species",
+    "fait": "Il faut un Apiary pour croiser",
+    "ligne": 20
+  }
+}

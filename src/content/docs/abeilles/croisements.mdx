@@ -1,0 +1,287 @@
+---
+title: Croiser les abeilles
+description: "Obtenir une nouvelle espèce d'abeille dans GTNH 2.9, la rendre pure, calculer ses chances et choisir ses machines génétiques."
+---
+
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : passer des abeilles de ruche aux espèces qui donnent des métaux.
+- **Tier conseillé** : MV avec un Apiary à la main. La génétique de Binnie arrive en HV, gendustry en LuV.
+- **Prérequis** : un Apiary, un Beealyzer ou un Scanner, deux espèces sauvages. Voir [Débuter les abeilles](/abeilles/debuter/).
+- **À retenir** : croise des parents purs, analyse chaque descendant, et stabilise l'espèce avant de passer à la suivante.
+
+Les chaînes complètes jusqu'aux espèces utiles sont dans [Quelles abeilles viser](/abeilles/lesquelles/).
+
+## Comment une mutation arrive
+
+À la mort de la reine, le jeu calcule chaque descendant à part, princesse et drones.
+
+1. Pour chaque descendant, il fait **deux tirages** de mutation, un par parent.<Ref id="C12601 C12602" />
+2. Si un tirage réussit, ce parent est remplacé par le modèle complet de la nouvelle espèce, traits compris.<Ref id="C12604" />
+3. Le descendant reçoit ensuite un allèle au hasard de chaque parent.<Ref id="C12608" />
+
+Un seul tirage réussi donne donc un **hybride**. Il faut deux réussites pour une abeille pure du premier coup. C'est rare sans bonus.
+
+### La formule
+
+Chance d'un tirage = chance de base × conditions × bonus du rucher × 0,75. Le facteur 0,75 vient du mode HARD de GTNH.<Ref id="C12600 C12603" />
+
+Une mutation étudiée à l'Escritoire gagne encore un facteur 1,5, avec 5 points de bonus au plus.<Ref id="C12605 C12606 C12607" />
+
+| Mutation | Base | Par tirage | Par descendant | Par génération |
+| --- | --- | --- | --- | --- |
+| Common | 15 % | 11,25 % | 21 % | 62 % |
+| Cultivated | 12 % | 9 % | 17 % | 53 % |
+| Noble, Diligent | 10 % | 7,5 % | 14 % | 46 % |
+| Majestic, Imperial | 8 % | 6 % | 12 % | 39 % |
+| Noble avec 3 Metabolic Frame | 10 % | 43,7 % | 68 % | 99 % |
+
+« Par génération » veut dire au moins un porteur parmi une princesse et 3 drones, avec des parents purs et sans autre mutation possible.
+
+*Calcul : par descendant, 1 − (1 − p)² ; par génération, 1 − (1 − p)⁸. Pour Noble : p = 10 × 0,75 = 7,5 %. Avec 3 Metabolic : 7,5 × 1,8³ = 43,7 %.*
+
+Le nombre de drones compte autant que la chance. Chaque drone est un essai de plus.
+
+## L'arbre des premières espèces
+
+<Flux id="flux-croisements-arbre" legende="Les pourcentages sont les chances de base, avant le facteur 0,75." />
+
+| Espèce | Parents | Base | Condition |
+| --- | --- | --- | --- |
+| Common | Deux abeilles de ruche différentes | 15 % | Aucune <Ref id="C12609" /> |
+| Cultivated | Common + abeille de ruche | 12 % | Aucune <Ref id="C12610" /> |
+| Noble | Common + Cultivated | 10 % | Aucune <Ref id="C12611" /> |
+| Majestic | Noble + Cultivated | 8 % | Aucune <Ref id="C12613" /> |
+| Imperial | Noble + Majestic | 8 % | Aucune <Ref id="C12614" /> |
+| Diligent | Common + Cultivated | 10 % | Aucune <Ref id="C12612" /> |
+| Unweary | Diligent + Cultivated | 8 % | Aucune <Ref id="C12615" /> |
+| Industrious | Diligent + Unweary | 8 % | Aucune <Ref id="C12616" /> |
+| Rural | Meadows + Diligent | 12 % | Biome Plains <Ref id="C12618" /> |
+| Icy | Industrious + Wintry | 12 % | Climat Icy ou Cold <Ref id="C12619" /> |
+| Sinister | Cultivated + Modest ou Tropical | 60 % | Nether <Ref id="C12620" /> |
+| Heroic | Steadfast + Valiant | 6 % | Biome Forest <Ref id="C12621" /> |
+
+« Abeille de ruche » veut dire Forest, Meadows, Modest, Tropical, Wintry ou Marshy.<Ref id="C12617" /> Monastic ne se croise pas : elle s'échange avec un villageois Beekeeper.<Ref id="Q12615" />
+
+Majestic donne 4 drones par reine.<Ref id="C12622" /> Garde cette lignée : elle accélère tous les croisements suivants. <Conseil />
+
+### Première espèce GregTech : Clay
+
+Clay demande Industrious et Diligent, à 10 %, avec un **bloc de Clay** sous le rucher.<Ref id="C12624 C12625" /> Beaucoup d'abeilles GregTech suivent ce modèle : deux parents et un bloc exigé.
+
+- **Apiary** : pose le bloc juste dessous.<Ref id="C12623" />
+- **Alveary** : pose le bloc sous le milieu de l'étage du bas. Ce milieu doit rester un bloc d'Alveary simple.<Ref id="Q12610" />
+
+NEI affiche les parents, la chance et la condition de chaque espèce. Vérifie toujours la condition avant de lancer. <Conseil />
+
+## Croiser pas à pas
+
+1. Rends les deux parents purs. Vérifie l'actif et l'inactif.
+2. Garde un coffre de drones purs pour chaque parent. Il t'en faut beaucoup. <Conseil />
+3. Pose l'Apiary dans le bon climat, avec le bloc exigé.
+4. Mets tes frames de mutation.
+5. Pose la princesse de l'espèce A et un drone de l'espèce B.
+6. À la mort de la reine, sors tout et analyse tout.
+7. Si la princesse porte la nouvelle espèce, passe à la stabilisation.
+8. Si seul un drone la porte, croise ce drone avec la princesse.
+9. S'il n'y a rien, croise la princesse avec un drone pur du parent qui lui manque.
+
+Ne laisse pas tourner la boucle sans surveillance. Common, Cultivated, Noble et Diligent s'enchaînent toutes seules, et tu perds l'espèce que tu voulais garder.<Ref id="Q12600" />
+
+## Stabiliser une lignée pure
+
+<Flux id="flux-croisements-purifier" legende="Répète la boucle jusqu'à obtenir une princesse et plusieurs drones purs." />
+
+| Princesse × drone | Descendants purs | Hybrides |
+| --- | --- | --- |
+| Hybride × hybride | 25 % | 50 % |
+| Hybride × pur | 50 % | 50 % |
+| Pur × pur | 100 % | 0 % |
+
+*Calcul : chaque parent transmet un allèle sur deux. Deux hybrides donnent 1/2 × 1/2 = 1/4 de purs.*
+
+Pendant cette phase, une nouvelle mutation peut encore tout gâcher. Deux ruchers l'empêchent :
+
+- La **Bee House** bloque toute mutation.<Ref id="C12639 Q12601" /> Elle est lente, mais sûre.
+- Un Alveary avec un **Alveary Stabiliser** bloque aussi les mutations.<Ref id="C12640" />
+
+Fixe l'espèce d'abord. Ajoute ensuite les bons traits un par un : Fertility, Lifespan, puis Speed. <Conseil />
+
+## Frames et bonus de mutation
+
+| Moyen | Mutation | Durabilité ou coût | À savoir |
+| --- | --- | --- | --- |
+| Soul Frame | × 1,5 <Ref id="C12630" /> | 80 <Ref id="C12631" /> | Plafond de 5, voir plus bas |
+| Metabolic Frame | × 1,8 | 130 <Ref id="C12632" /> | Frame MagicBees, sans plafond |
+| Accelerated Frame | × 1,2 | 175 <Ref id="C12634" /> | Sans plafond |
+| Mutagenic Frame | × 5 | 20 <Ref id="C12635" /> | La reine meurt au premier cycle |
+| Mutator, Ender Pearl | × 2 <Ref id="C12644" /> | 1 objet par reine <Ref id="C12641" /> | Alveary seulement |
+| Mutator, Eye of Ender | × 4 <Ref id="C12645" /> | 1 objet par reine | Alveary seulement |
+| Mutator, Uranium 235 | × 10 <Ref id="C12642" /> | 1 lingot par reine | Alveary seulement |
+| Mutator, Plutonium | × 15 <Ref id="C12643" /> | 1 lingot par reine | Alveary seulement |
+| Mutator, Nether Star | × 50 <Ref id="C12646" /> | 1 objet par reine | Alveary seulement |
+
+Les bonus de mutation se multiplient entre eux, contrairement à ceux de production.
+
+La Metabolic Frame demande une recherche Thaumcraft et une Magic Frame.<Ref id="C12688 C12689" /> Sans Thaumcraft, regarde les recettes des autres frames dans NEI. Pour t'y mettre, lis [Débuter Thaumcraft](/thaumcraft/debuter/).
+
+### Le piège de la Soul Frame
+
+La Soul Frame a un plafond de 5. Pour une abeille Forestry, ce plafond compare un multiplicateur, qui part de 1.<Ref id="C12627" /> Trois Soul Frame donnent alors × 3,4.
+
+Pour une abeille **GregTech**, le code passe la chance en pour cent à la place du multiplicateur.<Ref id="C12626" /> Dès que la chance atteint 5, la frame n'ajoute rien.<Ref id="C12628" /> En dessous, elle monte la chance jusqu'à 5 au plus.<Ref id="C12629" />
+
+- Clay, à 10 % : la Soul Frame est **sans effet**.
+- Une espèce à 3 % : une Soul Frame la porte à 4,5 %, et deux à 5 %. Le facteur 0,75 s'applique ensuite.
+
+*Calcul : 1,5³ = 3,375 ; 3 × 1,5 = 4,5 ; 4,5 × (5 / 4,5) = 5.*
+
+Pour les abeilles GregTech, prends donc Metabolic, Accelerated ou Mutagenic.
+
+### Raccourcir la vie de la reine
+
+L'**Oblivion Frame** réduit la vie à presque rien.<Ref id="C12633" /> La reine meurt alors dès son premier cycle.<Ref id="C12636" />
+
+| Cas | Durée d'une génération |
+| --- | --- |
+| Reine Normal, sans Oblivion | environ 27 min 35 |
+| Avec Oblivion Frame | 32,5 s |
+
+*Calcul : 5 s d'accouplement + 27,5 s de cycle = 32,5 s.* <Ref id="C12637 C12638" />
+
+Tu la trouves dans les bibliothèques des Stronghold.<Ref id="Q12602" /> Elle n'a que 50 de durabilité, soit 50 générations. Répare-la au Thaumic Restorer.<Ref id="Q12603" /> Un World Accelerator accélère encore l'Apiary.<Ref id="Q12604" /> Il ne marche pas sur un Alveary.<Ref id="Q12605" />
+
+Le meilleur montage en EV est donc un Apiary avec 1 Oblivion Frame et 2 Metabolic Frame. <Conseil />
+
+## La génétique de Binnie, dès HV
+
+Le mod Genetics copie un trait connu sur un drone. C'est la voie réaliste en EV. Ses machines demandent un moteur MV et des circuits HV.<Ref id="C12690 C12691" /> Seul le Splicer prend un moteur HV.<Ref id="C12692" />
+
+<Flux id="flux-croisements-genetics" legende="Le gène reste acquis une fois séquencé. Ensuite, seule la fin de la chaîne se répète." />
+
+| Machine | Rôle | Durée | Énergie |
+| --- | --- | --- | --- |
+| Isolator | Tire un gène au hasard <Ref id="C12704" /> | 4 min <Ref id="C12694" /> | 192 000 RF <Ref id="C12693" /> |
+| Sequencer | Identifie et enregistre le gène | 16 min au plus <Ref id="C12695" /> | 384 000 RF au plus <Ref id="C12696" /> |
+| Polymeriser | Prépare le Serum | 2 min par gène <Ref id="C12703" /> | 96 000 RF par gène <Ref id="C12702" /> |
+| Inoculator | Écrit le gène dans une larve | 10 min par gène <Ref id="C12698" /> | 600 000 RF par gène <Ref id="C12697" /> |
+| Splicer | Même rôle, plus rapide | 1 min pour un gène <Ref id="C12700" /> | 12 000 000 RF pour un gène <Ref id="C12699" /> |
+
+*Calcul : 4 800 ticks = 4 min ; 19 200 ticks × 20 RF = 384 000 RF ; 12 000 ticks = 10 min.*
+
+Points à connaître :
+
+- L'Isolator détruit l'abeille dans 5 % des cas, avec le réglage par défaut.<Ref id="C12701" />
+- Le gène appartient au joueur qui a **posé** le Sequencer.<Ref id="Q12609" /> C'est important sur un serveur.
+- Les larves viennent d'un Alveary avec une Hatchery.<Ref id="Q12608" /> Il te faut donc déjà la Royal Jelly.
+- Alimente ces machines en RF par un Capacitor Bank EnderIO, pas directement en EU.<Ref id="Q12607" />
+- Tu obtiens des drones. La princesse suit par croisement avec ces drones, comme pour une stabilisation.
+
+L'**Acclimatiser**, du même mod, élargit la tolérance au climat d'une abeille.<Ref id="Q12616" /> C'est souvent la première machine à fabriquer. <Conseil />
+
+## Les machines gendustry, à partir de LuV
+
+Ces machines ne sont **pas** accessibles en EV. Leur PowerModule demande un comb Naquadah, un circuit LuV et un moteur LuV.<Ref id="C12650 C12651 C12652" /> Le BeeReceptacle demande un comb Plutonium.<Ref id="C12653" /> Tu dois donc croiser ces deux espèces à la main d'abord.
+
+<Flux id="flux-croisements-gendustry" legende="Le Mutatron crée l'espèce, le reste de la chaîne règle ses traits." />
+
+| Machine | Rôle | Tier réel de fabrication |
+| --- | --- | --- |
+| Genetic Sampler | Détruit une abeille, rend un trait au hasard <Ref id="C12673 C12674" /> | LuV, par le PowerModule |
+| Genetic Imprinter | Écrit un template en actif et en inactif <Ref id="C12685" /> | LuV, par le PowerModule |
+| Genetic Transposer | Copie un échantillon ou un template | LuV, bras robot LuV <Ref id="C12654" /> |
+| Mutatron | Mutation pure à coup sûr <Ref id="Q12613" /> | LuV, bras robot LuV et combs Naquadah <Ref id="C12655 C12656" /> |
+| Replicator | Crée une abeille depuis un template complet <Ref id="C12679" /> | LuV, par le PowerModule |
+| Mutagen Producer | Fabrique le mutagen | ZPM, pompes ZPM <Ref id="C12660" /> |
+| Advanced Mutatron | Choix de la mutation <Ref id="Q12611" /> | ZPM au moins, plus un comb Neutronium <Ref id="C12657 C12658" /> |
+
+L'Advanced Mutatron contient aussi un Mutatron simple.<Ref id="C12659" /> Le comb Neutronium le repousse bien après ses autres composants. <Conseil />
+
+Les machines acceptent une tension jusqu'à l'EV.<Ref id="C12666" /> Une ligne EV suffit donc à les alimenter.
+
+### Consommation
+
+| Machine | Énergie par opération | Autres coûts |
+| --- | --- | --- |
+| Mutatron | 2 000 000 MJ, soit 5 000 000 EU <Ref id="C12661 C12665" /> | 5 000 L de mutagen, 1 Labware <Ref id="C12662 C12684" /> |
+| Advanced Mutatron | 200 000 MJ, soit 500 000 EU <Ref id="C12663" /> | 2 500 L de mutagen <Ref id="C12664" /> |
+| Genetic Transposer | 80 000 MJ, soit 200 000 EU <Ref id="C12686" /> | Labware consommée dans 20 % des cas <Ref id="C12675" /> |
+| Replicator | 350 000 MJ, soit 875 000 EU <Ref id="C12687" /> | 5 000 L de Liquid DNA et 5 000 L de Protein <Ref id="C12676 C12677" /> |
+
+*Calcul : 5 EU valent 2 MJ, donc 2 000 000 × 2,5 = 5 000 000 EU.*
+
+Le mutagen se fait aussi sans gendustry. Une Distillery EV tire 1 L de mutagen de 10 L de Fermented Bacterial Sludge, en 3 s.<Ref id="C12680 C12681" />
+
+*Calcul : une opération de Mutatron prend 5 000 L de mutagen, donc 50 000 L de sludge et 15 000 s sur une seule recette sans overclock.*
+
+### Les risques
+
+| Machine | Pristine | Ignoble |
+| --- | --- | --- |
+| Mutatron et Advanced Mutatron | 30 % de devenir Ignoble <Ref id="C12667" /> | 80 % d'être perdue <Ref id="C12668" /> |
+| Imprinter | 20 % d'être perdue <Ref id="C12670" /> | 40 % d'être perdue <Ref id="C12671" /> |
+
+Le fichier de configuration donne d'autres valeurs pour l'Advanced Mutatron, mais le code lit celles du Mutatron simple.<Ref id="C12669" /> Les **drones** ne risquent rien dans l'Imprinter.<Ref id="C12672" /> Le Replicator rend toujours une abeille Ignoble.<Ref id="C12678" />
+
+Autre avantage : le Mutatron ignore le bloc et le biome exigés, sauf pour quelques espèces listées, comme Americium.<Ref id="C12682 C12683" />
+
+## Démarche automatisée
+
+### Maintenant, en EV
+
+1. Fais les mutations à la main, avec l'Oblivion Frame. C'est court et ça se surveille.
+2. Envoie tous les descendants dans un Scanner GregTech, alimenté en Honey.
+3. Range les abeilles analysées dans un coffre, puis dans ton réseau AE2.
+4. Laisse la stabilisation tourner dans un second Apiary, sans frame de mutation. Le risque de mutation baisse, mais il reste.
+5. Coupe l'arrivée des drones dès que la princesse est pure.
+
+L'étape 3 encombre vite le réseau : chaque génome différent est un objet différent. Donne aux abeilles une cellule à part et détruis les hybrides. <Conseil />
+
+### Plus tard, en LuV et après
+
+1. Passe des drones en trop dans le Sampler jusqu'à obtenir chaque trait voulu. Recycle les échantillons inutiles.<Ref id="Q12614" />
+2. Réunis les bons traits dans un Gene Template, sans l'espèce.
+3. Copie ce template au Transposer et garde la copie dans un coffre.
+4. Crée l'espèce au Mutatron.
+5. Applique le template aux **drones** seulement, puis croise-les avec ta princesse Pristine. Elle ne court alors aucun risque.
+6. Multiplie la lignée finie, puis passe en production dans [un rucher industriel](/abeilles/industrialiser/).
+
+## Recommandé
+
+<Recommande>
+- Prends Majestic ou Forest pour leurs drones nombreux. <Conseil />
+- Utilise Metabolic plutôt que Soul pour les abeilles GregTech.
+- Garde au moins 16 drones purs de chaque espèce de l'arbre. <Conseil />
+- Étudie à l'Escritoire les mutations les plus rares. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- Mettre ta seule princesse Pristine dans un Mutatron ou un Imprinter.
+- Croiser des hybrides de plus de deux espèces : tu ne sais plus ce qui sort. <Conseil />
+- Mettre une Mutagenic Frame dans un Frame Housing. Elle casse avant d'agir.<Ref id="Q12606" />
+- Attendre gendustry pour commencer : il faut déjà des abeilles pour le fabriquer.
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause | Remède |
+| --- | --- | --- |
+| Jamais de mutation | Bee House ou Stabiliser <Ref id="C12639 C12640" /> | Passe en Apiary |
+| Jamais de mutation GregTech | Bloc exigé absent ou mal placé <Ref id="C12623" /> | Pose-le juste sous le rucher |
+| Mutation refusée malgré le bloc | Climat, biome ou dimension | Lis la condition dans NEI |
+| Une autre espèce apparaît | Plusieurs mutations possibles | Stabilise en Bee House |
+| Le Mutatron sort la mauvaise espèce | Plusieurs résultats, tirage au hasard <Ref id="Q12612" /> | Recommence, ou Advanced Mutatron |
+| La frame de mutation ne change rien | Soul Frame sur une abeille GregTech <Ref id="C12628" /> | Metabolic Frame |
+
+## Sources
+
+<Sources />

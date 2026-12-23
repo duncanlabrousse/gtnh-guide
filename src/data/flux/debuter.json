@@ -1,0 +1,53 @@
+{
+  "flux-abeilles-cycle": {
+    "titre": "Le cycle d’une reine",
+    "alt": "Une princesse et un drone donnent une reine, qui travaille un cycle toutes les 27,5 secondes. À sa mort, elle rend une princesse et des drones, et la princesse repart dans le rucher.",
+    "noeuds": {
+      "princesse": { "t": "Princesse", "s": "une seule", "g": "entree" },
+      "drone": { "t": "Drone", "s": "un consommé", "g": "entree" },
+      "reine": { "t": "Reine", "s": "après 5 s" },
+      "travail": { "t": "Cycles de travail", "s": "27,5 s chacun" },
+      "mort": { "t": "Mort de la reine", "s": "fin du Lifespan" },
+      "combs": { "t": "Combs", "g": "sortie" },
+      "p2": { "t": "Princesse fille", "s": "une seule", "g": "produit" },
+      "d2": { "t": "Drones", "s": "1 à 4, selon Fertility", "g": "sortie" }
+    },
+    "liens": [
+      ["princesse", "reine"], ["drone", "reine"], ["reine", "travail"], ["travail", "combs"], ["travail", "mort"],
+      ["mort", "p2"], ["mort", "d2"], ["p2", "princesse", "repart", "retour"]
+    ]
+  },
+  "flux-abeilles-depart": {
+    "titre": "Du scoop à l’Alveary",
+    "alt": "Le scoop récolte les ruches sauvages, puis la Bee House donne les premiers combs. L’Apiary permet les croisements, qui mènent à l’abeille Imperial, à sa Royal Jelly et enfin à l’Alveary.",
+    "noeuds": {
+      "scoop": { "t": "Scoop", "g": "entree" },
+      "ruches": { "t": "Ruches sauvages", "s": "deux espèces au moins" },
+      "house": { "t": "Bee House", "s": "combs, sans mutation" },
+      "analyse": { "t": "Beealyzer", "s": "ou Scanner GregTech" },
+      "apiary": { "t": "Apiary", "s": "croisements et frames" },
+      "imperial": { "t": "Imperial", "s": "Royal Jelly", "g": "produit" },
+      "alveary": { "t": "Alveary", "s": "216 Royal Jelly", "g": "sortie" }
+    },
+    "liens": [
+      ["scoop", "ruches"], ["ruches", "house"], ["ruches", "analyse"], ["house", "apiary"], ["analyse", "apiary"], ["apiary", "imperial"], ["imperial", "alveary"]
+    ]
+  },
+  "flux-abeilles-panne": {
+    "titre": "La reine ne travaille pas",
+    "alt": "Un arbre de contrôle pour une reine arrêtée. On vérifie la pluie, puis le ciel et la lumière, puis le climat, puis la fleur, et chaque cas a son remède.",
+    "noeuds": {
+      "stop": { "t": "Reine arrêtée", "g": "entree" },
+      "pluie": { "t": "Il pleut ?", "g": "choix" },
+      "ciel": { "t": "Ciel et lumière ?", "g": "choix" },
+      "climat": { "t": "Climat toléré ?", "g": "choix" },
+      "r1": { "t": "Tolerant Flyer", "s": "ou attendre", "g": "sortie" },
+      "r2": { "t": "Dégager le toit", "s": "lumière au-dessus de 11", "g": "sortie" },
+      "r3": { "t": "Changer de biome", "s": "ou de tolérance", "g": "sortie" },
+      "r4": { "t": "Poser la fleur", "s": "dans le territoire", "g": "sortie" }
+    },
+    "liens": [
+      ["stop", "pluie"], ["pluie", "r1", "oui"], ["pluie", "ciel", "non"], ["ciel", "r2", "non"], ["ciel", "climat", "oui"], ["climat", "r3", "non"], ["climat", "r4", "oui"]
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "flux-croisements-arbre": {
+    "titre": "Les premières espèces",
+    "alt": "Deux abeilles de ruche donnent Common, puis Common et une abeille de ruche donnent Cultivated. Common et Cultivated ouvrent deux branches : Noble, Majestic, Imperial d’un côté, Diligent, Unweary, Industrious de l’autre.",
+    "noeuds": {
+      "r1": { "t": "Abeille de ruche A", "g": "entree" },
+      "r2": { "t": "Abeille de ruche B", "g": "entree" },
+      "common": { "t": "Common", "s": "15 %" },
+      "cult": { "t": "Cultivated", "s": "12 %" },
+      "noble": { "t": "Noble", "s": "Common + Cultivated, 10 %" },
+      "dili": { "t": "Diligent", "s": "Common + Cultivated, 10 %" },
+      "maj": { "t": "Majestic", "s": "Noble + Cultivated, 8 %" },
+      "unw": { "t": "Unweary", "s": "Diligent + Cultivated, 8 %" },
+      "imp": { "t": "Imperial", "s": "Noble + Majestic, 8 %", "g": "sortie" },
+      "ind": { "t": "Industrious", "s": "Diligent + Unweary, 8 %", "g": "sortie" }
+    },
+    "liens": [
+      ["r1", "common"], ["r2", "common"], ["common", "cult"],
+      ["cult", "noble"], ["cult", "dili"], ["noble", "maj"], ["dili", "unw"], ["maj", "imp"], ["unw", "ind"]
+    ]
+  },
+  "flux-croisements-purifier": {
+    "titre": "Rendre une espèce pure",
+    "alt": "On analyse les descendants. Une abeille pure est gardée, une hybride est recroisée avec un drone de la nouvelle espèce, et sans aucune trace de la nouvelle espèce on refait le croisement de départ.",
+    "noeuds": {
+      "crois": { "t": "Croisement", "s": "deux parents purs", "g": "entree" },
+      "scan": { "t": "Analyse", "s": "actif et inactif" },
+      "q1": { "t": "Nouvelle espèce ?", "g": "choix" },
+      "q2": { "t": "En double ?", "g": "choix" },
+      "hyb": { "t": "Hybride", "s": "à recroiser entre eux", "g": "produit" },
+      "pure": { "t": "Lignée pure", "s": "princesse et drones", "g": "sortie" }
+    },
+    "liens": [
+      ["crois", "scan"], ["scan", "q1"], ["q1", "crois", "non", "retour"], ["q1", "q2", "oui"], ["q2", "pure", "oui"], ["q2", "hyb", "non"], ["hyb", "scan", "génération suivante", "retour"]
+    ]
+  },
+  "flux-croisements-genetics": {
+    "titre": "Copier un trait avec Genetics",
+    "alt": "Des drones en trop passent dans l’Isolator puis le Sequencer, qui enregistre le gène. Le Polymeriser prépare un Serum, l’Inoculator l’écrit dans une larve, et l’Incubator la change en drone.",
+    "noeuds": {
+      "drones": { "t": "Drones en trop", "g": "entree" },
+      "iso": { "t": "Isolator", "s": "un gène au hasard, 4 min" },
+      "seq": { "t": "Sequencer", "s": "16 min au plus" },
+      "db": { "t": "Gene Database", "s": "gène acquis", "g": "produit" },
+      "poly": { "t": "Polymeriser", "s": "Serum chargé, 2 min" },
+      "larve": { "t": "Larve", "s": "Alveary avec Hatchery", "g": "entree" },
+      "ino": { "t": "Inoculator", "s": "10 min par gène" },
+      "inc": { "t": "Incubator", "s": "fait éclore la larve" },
+      "fin": { "t": "Drone modifié", "g": "sortie" }
+    },
+    "liens": [["drones", "iso"], ["iso", "seq"], ["seq", "db"], ["db", "poly"], ["poly", "ino"], ["larve", "ino"], ["ino", "inc"], ["inc", "fin"]]
+  },
+  "flux-croisements-gendustry": {
+    "titre": "La chaîne gendustry",
+    "alt": "Le Mutatron crée une espèce pure. En parallèle, le Sampler tire des traits que l’on réunit dans un Gene Template. Le Transposer copie ce template et l’Imprinter l’écrit sur les abeilles.",
+    "noeuds": {
+      "parents": { "t": "Princesse et drone", "g": "entree" },
+      "mutagen": { "t": "Mutagen", "s": "5 000 L", "g": "entree" },
+      "muta": { "t": "Mutatron", "s": "LuV" },
+      "reine": { "t": "Reine pure", "g": "produit" },
+      "drones": { "t": "Drones à bons traits", "g": "entree" },
+      "sampler": { "t": "Genetic Sampler", "s": "un trait au hasard" },
+      "tpl": { "t": "Gene Template", "s": "les traits réunis", "g": "produit" },
+      "trans": { "t": "Genetic Transposer", "s": "copie de secours" },
+      "impr": { "t": "Genetic Imprinter", "s": "écrit actif et inactif" },
+      "fin": { "t": "Abeille finie", "g": "sortie" }
+    },
+    "liens": [["parents", "muta"], ["mutagen", "muta"], ["muta", "reine"], ["drones", "sampler"], ["sampler", "tpl"], ["tpl", "trans"], ["tpl", "impr"], ["reine", "impr"], ["impr", "fin"]]
+  }
+}
