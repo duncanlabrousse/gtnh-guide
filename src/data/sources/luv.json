@@ -1,0 +1,1043 @@
+{
+  "C4400": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Casing_LuV.get(1))",
+    "fait": "Machine Casing LuV : 8 plaques de Rhodium-Plated Palladium",
+    "ligne": 2638
+  },
+  "C4401": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Hull_LuV.get(1))",
+    "fait": "Coque LuV : 2 câbles 1x de Vanadium-Gallium et un Machine Casing LuV",
+    "ligne": 2908
+  },
+  "C4402": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Polybenzimidazole.getMolten(2 * INGOTS))",
+    "fait": "Coque ZPM : 288 L de Polybenzimidazole fondu",
+    "ligne": 2919
+  },
+  "C4403": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cableGt01, Materials.Naquadah, 2),",
+    "fait": "Coque ZPM : 2 câbles 1x de Naquadah",
+    "ligne": 2916
+  },
+  "C4404": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": ".beginVariableStructureBlock(5, 16, 4, 4, 3, 3, false)",
+    "fait": "Assembly Line : de 5 à 16 tranches, 4 de haut, 3 de large",
+    "ligne": 157
+  },
+  "C4405": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (tRecipe.mEUt > averageVoltage * 4) {",
+    "fait": "Assembly Line : une recette va au plus un tier au-dessus des Energy Hatches",
+    "ligne": 327
+  },
+  "C4406": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java",
+    "extrait": "if (tRecipe.mEUt > maxAmp * averageVoltage) {",
+    "fait": "Assembly Line : la puissance totale des hatches doit couvrir la recette",
+    "ligne": 333
+  },
+  "C4407": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchEnergy.java",
+    "extrait": "return 2;",
+    "fait": "Energy Hatch ordinaire : 2 A",
+    "ligne": 87
+  },
+  "C4408": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/assembly-line.md",
+    "extrait": "order, one per slice",
+    "fait": "Assembly Line : objets et fluides dans l’ordre de NEI, un par tranche",
+    "ligne": 2
+  },
+  "C4410": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Electric_Motor_LuV.get(1))",
+    "fait": "Electric Motor LuV : à l’Assembly Line",
+    "ligne": 71
+  },
+  "C4411": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".metadata(SCANNING, new Scanning(1 * MINUTES, TierEU.RECIPE_EV))",
+    "fait": "Composants LuV : scan de la version IV, 1 minute à un voltage EV",
+    "ligne": 63
+  },
+  "C4412": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "Electric Motor LuV : recette à voltage IV",
+    "ligne": 72
+  },
+  "C4413": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stickLong, Materials.HSSS, 2),",
+    "fait": "Electric Motor LuV : 2 longues tiges de HSS-S",
+    "ligne": 66
+  },
+  "C4414": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.LuV), 4 },",
+    "fait": "Emitter LuV : 4 circuits LuV",
+    "ligne": 378
+  },
+  "C4415": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.QuantumStar.get(2),",
+    "fait": "Field Generator LuV : 2 Quantum Stars",
+    "ligne": 506
+  },
+  "C4416": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Emitter_LuV.get(4),",
+    "fait": "Field Generator LuV : 4 Emitters LuV",
+    "ligne": 507
+  },
+  "C4417": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.ZPM), 4 },",
+    "fait": "Field Generator LuV : 4 circuits ZPM",
+    "ligne": 508
+  },
+  "C4418": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_UHPIC.get(2),",
+    "fait": "Energy Hatch LuV : 2 puces UHPIC",
+    "ligne": 576
+  },
+  "C4419": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt01, Materials.SuperconductorLuV, 2),",
+    "fait": "Energy Hatch LuV : 2 fils supraconducteurs LuV 1x",
+    "ligne": 575
+  },
+  "C4420": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.LuV), 2 },",
+    "fait": "Energy Hatch LuV : 2 circuits LuV",
+    "ligne": 577
+  },
+  "C4421": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut((int) TierEU.RECIPE_LuV)",
+    "fait": "Energy Hatch LuV : recette à voltage LuV",
+    "ligne": 587
+  },
+  "C4422": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(3 * MINUTES + 30 * SECONDS).eut(TierEU.RECIPE_IV).metadata(COIL_HEAT, 6000)",
+    "fait": "Base du supraconducteur LuV : 6000 K, voltage IV, 3 min 30 par lingot",
+    "ligne": 653
+  },
+  "C4423": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Electric_Pump_LuV.get(1))",
+    "fait": "15 fils supraconducteurs LuV : une Electric Pump LuV",
+    "ligne": 1905
+  },
+  "C4424": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.wireGt01, Materials.SuperconductorLuV, 15))",
+    "fait": "Supraconducteur LuV : 15 fils 1x par recette",
+    "ligne": 1907
+  },
+  "C4425": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Helium.getGas(12_000))",
+    "fait": "15 fils supraconducteurs LuV : 12 000 L d’Helium",
+    "ligne": 1908
+  },
+  "C4426": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.IndiumGalliumPhosphide, 8))",
+    "fait": "Wafer UHPIC : un wafer HPIC et 8 poussières d’Indium Gallium Phosphide",
+    "ligne": 249
+  },
+  "C4427": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Naquadah.getMolten(576L))",
+    "fait": "Wafer UHPIC : 576 L de Naquadah fondu",
+    "ligne": 250
+  },
+  "C4428": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_UHPIC.get(2L)).requiresCleanRoom()",
+    "fait": "Un wafer UHPIC donne 2 puces, en cleanroom",
+    "ligne": 77
+  },
+  "C4430": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidInputs(GGMaterial.fluoroantimonicAcid.getFluidOrGas(3_000))",
+    "fait": "2 Naquadah Oxide Mixture : 3000 L de Fluoroantimonic Acid",
+    "ligne": 143
+  },
+  "C4431": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(COIL_HEAT, 3000)",
+    "fait": "Attaque acide du Naquadah Oxide Mixture : 3000 K",
+    "ligne": 148
+  },
+  "C4432": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.naquadahAdamantiumSolution.getFluidOrGas(30_000))",
+    "fait": "Extraction au P-507 : 36 000 L de solution donnent 30 000 L de Naquadah Adamantium Solution",
+    "ligne": 202
+  },
+  "C4433": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(NKE_RANGE, computeRangeNKE(230, 200))",
+    "fait": "Neutron Activator : plage de 200 à 230 pour la solution de naquadah",
+    "ligne": 233
+  },
+  "C4434": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".itemOutputs(GGMaterial.naquadahine.get(OrePrefixes.dust, 30))",
+    "fait": "Autoclave : 30 Naquadahine par 5000 L de Naquadah Rich Solution",
+    "ligne": 239
+  },
+  "C4435": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".fluidOutputs(GGMaterial.P507.getFluidOrGas(1_000))",
+    "fait": "Autoclave du Naquadahine : rend 1000 L de P-507",
+    "ligne": 240
+  },
+  "C4436": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": ".metadata(COIL_HEAT, 5000)",
+    "fait": "Naquadahine et carbone : lingot de Naquadah à 5000 K",
+    "ligne": 254
+  },
+  "C4437": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/NaquadahRecipeLoader.java",
+    "extrait": "GGMaterial.naquadahine.get(OrePrefixes.dust, 3),",
+    "fait": "3 Naquadahine pour un lingot de Naquadah",
+    "ligne": 248
+  },
+  "C4438": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "ZPM, // NAQUADAH 7201",
+    "fait": "Coils de Naquadah : 7201 K",
+    "ligne": 17
+  },
+  "C4439": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/HeatingCoilLevel.java",
+    "extrait": "LuV, // HSSS 6301",
+    "fait": "Coils de HSS-S : 6301 K",
+    "ligne": 16
+  },
+  "C4440": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.HSSS.getMolten(144L)).duration(40 * SECONDS).eut(TierEU.RECIPE_LuV)",
+    "fait": "Coil de Naquadah : 144 L de HSS-S, Assembler LuV",
+    "ligne": 8336
+  },
+  "C4441": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt02, Materials.Naquadah, 8L)",
+    "fait": "Coil de Naquadah : 8 fils 2x de Naquadah",
+    "ligne": 8333
+  },
+  "C4442": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Trinium, 1L),",
+    "fait": "Naquadah Alloy : 2 Naquadah, 1 Trinium, 1 Carbon",
+    "ligne": 564
+  },
+  "C4443": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.getDust(Materials.NaquadahAlloy, 4L",
+    "fait": "Naquadah Alloy : 4 poussières par mélange",
+    "ligne": 568
+  },
+  "C4444": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM / 2).metadata(COIL_HEAT, 7200)",
+    "fait": "Naquadah Alloy : 7200 K, moitié du voltage ZPM",
+    "ligne": 289
+  },
+  "C4445": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV).metadata(COIL_HEAT, 7200)",
+    "fait": "Trinium : 7200 K, voltage LuV",
+    "ligne": 304
+  },
+  "C4446": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.ZPM), 2 },",
+    "fait": "Water Purification Plant : 2 circuits ZPM",
+    "ligne": 1207
+  },
+  "C4447": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.ZPM), 2 },",
+    "fait": "Clarifier : 2 circuits ZPM",
+    "ligne": 1224
+  },
+  "C4448": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "tectech.thing.CustomItemList.eM_energyMulti64_LuV.get(1),",
+    "fait": "Clarifier : une Energy Hatch LuV 64A",
+    "ligne": 1220
+  },
+  "C4449": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "Materials.Osmium.getMolten(8 * 144),",
+    "fait": "Clarifier : 1152 L d’Osmium fondu",
+    "ligne": 1227
+  },
+  "C4450": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "Materials.NefariousGas.getFluid(8_000),",
+    "fait": "Distillation de 100 000 L de Nether Semifluid : 8000 L de Nefarious Gas",
+    "ligne": 295
+  },
+  "C4451": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Heavy_Hellish_Mud.get(8))",
+    "fait": "Distillation de 100 000 L de Nether Semifluid : 8 Heavy Hellish Mud",
+    "ligne": 293
+  },
+  "C4452": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidOutputs(Materials.NetherSemiFluid.getFluid(100))",
+    "fait": "Vacuum Freezer : 1000 L de Nether Air donnent 100 L de Nether Semifluid",
+    "ligne": 286
+  },
+  "C4453": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidOutputs(Materials.RichNetherWaste.getFluid(16_000))",
+    "fait": "Mixer : 16 000 L de Rich Nether Waste",
+    "ligne": 325
+  },
+  "C4454": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM)",
+    "fait": "Rich Nether Waste : recette à voltage ZPM",
+    "ligne": 327
+  },
+  "C4455": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".outputChances(1000, 10000)",
+    "fait": "Netherite Scrap Seed : 10 % de chance, le scrap est rendu",
+    "ligne": 374
+  },
+  "C4456": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".outputChances(5000, 5000)",
+    "fait": "Brittle Netherite Scrap : 50 % de chance, et 50 % de garder la graine",
+    "ligne": 394
+  },
+  "C4457": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Brittle_Netherite_Scrap.get(3), ItemList.Netherite_Scrap_Seed.get(1))",
+    "fait": "Chemical Bath : 3 Brittle Netherite Scrap",
+    "ligne": 393
+  },
+  "C4458": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 7500)",
+    "fait": "Intensely Bonded Netherite Nanoparticles : 7500 K",
+    "ligne": 414
+  },
+  "C4459": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "ItemList.Intensely_Bonded_Netherite_Nanoparticles.get(36))",
+    "fait": "Dense Netherite Plate : 36 Intensely Bonded Netherite Nanoparticles",
+    "ligne": 503
+  },
+  "C4460": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 7600)",
+    "fait": "Dense Netherite Plate : 7600 K",
+    "ligne": 508
+  },
+  "C4461": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_ZPM)",
+    "fait": "Dense Netherite Plate : recette à voltage ZPM",
+    "ligne": 507
+  },
+  "C4462": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidInputs(new FluidStack(GTPPFluids.Pyrotheum, 128_000))",
+    "fait": "Dense Netherite Plate : 128 000 L de Pyrotheum",
+    "ligne": 505
+  },
+  "C4463": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidInputs(Materials.Boron.getPlasma(2L * inverseMultiplier))",
+    "fait": "Pièces en Netherite : Arc Furnace et plasma de Boron",
+    "ligne": 519
+  },
+  "C4464": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": "GTBees.combs.getStackForType(CombType.NETHERITE, 8))",
+    "fait": "Avec 8 combs de Netherite, 2 nanoparticules liées au lieu d’une",
+    "ligne": 421
+  },
+  "C4465": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer1.java",
+    "extrait": "return 160_000_000;",
+    "fait": "Fusion Reactor MK I : 160 millions d’EU de démarrage au plus",
+    "ligne": 44
+  },
+  "C4466": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "if (tHatch.mTier < tier()) return false;",
+    "fait": "Fusion Reactor : Energy Hatches du tier du réacteur ou plus",
+    "ligne": 251
+  },
+  "C4467": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": ".addCasing(\"79-123\"",
+    "fait": "Fusion Reactor : 79 à 123 casings",
+    "ligne": 198
+  },
+  "C4468": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": ".addCasing(\"32\"",
+    "fait": "Fusion Reactor : 32 coils",
+    "ligne": 199
+  },
+  "C4469": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEFusionComputer.java",
+    "extrait": "* (Math.min(((long) MAX_ENERGY_HATCHES), this.mEnergyHatches.size()))",
+    "fait": "Fusion Reactor : la réserve suit le nombre d’Energy Hatches, sur 16",
+    "ligne": 213
+  },
+  "C4470": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Circuit_Wafer_UHPIC.get(32),",
+    "fait": "Contrôleur MK I : 32 wafers UHPIC",
+    "ligne": 865
+  },
+  "C4471": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Field_Generator_LuV.get(2),",
+    "fait": "Contrôleur MK I : 2 Field Generators LuV",
+    "ligne": 864
+  },
+  "C4472": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plateDense, Materials.NaquadahAlloy, 4),",
+    "fait": "Contrôleur MK I : 4 plaques denses de Naquadah Alloy",
+    "ligne": 862
+  },
+  "C4473": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plateDense, Materials.Netherite, 1),",
+    "fait": "Contrôleur MK I : une plaque dense de Netherite",
+    "ligne": 863
+  },
+  "C4474": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.ZPM), 1 },",
+    "fait": "Contrôleur MK I : 4 emplacements d’un circuit ZPM",
+    "ligne": 858
+  },
+  "C4475": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt01, Materials.SuperconductorLuV, 32))",
+    "fait": "Contrôleur MK I : 32 fils supraconducteurs LuV",
+    "ligne": 866
+  },
+  "C4476": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt02, Materials.SuperconductorLuV, 64L),",
+    "fait": "Superconducting Coil Block : 64 fils supraconducteurs LuV 2x",
+    "ligne": 331
+  },
+  "C4477": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Trinium.getMolten(1440L)).duration(50 * SECONDS).eut(9001)",
+    "fait": "Superconducting Coil Block : 1440 L de Trinium fondu, 9001 EU/t",
+    "ligne": 334
+  },
+  "C4478": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"CTC\", \"FMF\", \"CTC\", 'M', ItemList.Casing_Coil_Superconductor, 'C',",
+    "fait": "Fusion Coil Block : un Superconducting Coil Block au centre, 4 circuits aux coins",
+    "ligne": 3578
+  },
+  "C4479": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.LuV), 'F', ItemList.Field_Generator_MV",
+    "fait": "Fusion Coil Block : circuits LuV et Field Generators MV",
+    "ligne": 3579
+  },
+  "C4480": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Deuterium.getGas(125), Materials.Tritium.getGas(125))",
+    "fait": "Plasma d’Helium : 125 L de Deuterium et 125 L de Tritium",
+    "ligne": 37
+  },
+  "C4481": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Deuterium.getGas(125), Materials.Helium3.getGas(125))",
+    "fait": "Plasma d’Helium : 125 L de Deuterium et 125 L d’Helium-3",
+    "ligne": 45
+  },
+  "C4482": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Neodymium.getMolten(1 * NUGGETS), Materials.Hydrogen.getGas(3 * NUGGETS))",
+    "fait": "Europium : 16 L de Neodymium et 48 L d’Hydrogen",
+    "ligne": 93
+  },
+  "C4483": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Tungsten.getMolten(1 * NUGGETS), Materials.Helium.getGas(1 * NUGGETS))",
+    "fait": "Osmium : 16 L de Tungsten et 16 L d’Helium",
+    "ligne": 150
+  },
+  "C4484": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.Glowstone.getMolten(1 * NUGGETS), Materials.Helium.getPlasma(4))",
+    "fait": "Sunnarium : 16 L de Glowstone et 4 L de plasma d’Helium",
+    "ligne": 141
+  },
+  "C4488": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_CrystalCPU.get(6),",
+    "fait": "Crystal Processor au Circuit Assembler : 6 Crystal CPU",
+    "ligne": 597
+  },
+  "C4489": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".eut(9600).addTo(circuitAssemblerRecipes);",
+    "fait": "Crystal Processor au Circuit Assembler : 9600 EU/t",
+    "ligne": 604
+  },
+  "C4490": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblyLineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Crystalprocessor.get(16))",
+    "fait": "Crystal Processor à la Circuit Assembly Line : 16 par recette",
+    "ligne": 723
+  },
+  "C4491": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblyLineRecipes.java",
+    "extrait": "ItemList.Wrap_CrystalProcessingUnits.get(1),",
+    "fait": "Crystal Processor à la Circuit Assembly Line : un wrap de Crystal CPU pour 16",
+    "ligne": 718
+  },
+  "C4492": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AutoclaveRecipes.java",
+    "extrait": ".fluidInputs(Materials.Europium.getMolten(16)).requiresCleanRoom().requiresLowGravity()",
+    "fait": "Premier Raw Crystal Chip : 16 L d’Europium fondu, cleanroom et faible gravité",
+    "ligne": 120
+  },
+  "C4493": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AutoclaveRecipes.java",
+    "extrait": ".fluidInputs(Materials.Europium.getMolten(16)).duration(10 * MINUTES).eut(TierEU.RECIPE_HV)",
+    "fait": "Raw Crystal Chip suivant : 16 L d’Europium, 10 minutes, voltage HV",
+    "ligne": 74
+  },
+  "C4494": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem03.java",
+    "extrait": "registerTieredTooltip(ItemList.Circuit_Crystalprocessor.get(1), IV);",
+    "fait": "Crystal Processor : circuit IV",
+    "ligne": 2148
+  },
+  "C4495": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem03.java",
+    "extrait": "registerTieredTooltip(ItemList.Circuit_Crystalmainframe.get(1), UV);",
+    "fait": "Crystal Mainframe : circuit UV",
+    "ligne": 2151
+  },
+  "C4500": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "getModItem(AppliedEnergistics2.ID, \"item.ItemMultiMaterial\", 1, 59),",
+    "fait": "Crafting Input Bus (ME) : un composant 4096k",
+    "ligne": 1012
+  },
+  "C4501": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Hatch_CraftingInput_Bus_ME_ItemOnly.get(1L)).eut(TierEU.RECIPE_LuV)",
+    "fait": "Crafting Input Bus (ME) : Assembly Line, voltage LuV",
+    "ligne": 1020
+  },
+  "C4502": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "getModItem(AppliedEnergistics2.ID, \"item.ItemMultiMaterial\", 3, 54))",
+    "fait": "Crafting Input Bus (ME) : 3 Pattern Capacity Cards",
+    "ligne": 1018
+  },
+  "C4503": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAppliedEnergistics2.java",
+    "extrait": "new Object[] { \"CPC\", \"PXP\", \"CPC\", 'C', \"circuitMaster\", 'P', components[1], 'X',",
+    "fait": "Composant 4096k à l’établi : 4 circuits LuV et 4 composants 1024k",
+    "ligne": 319
+  },
+  "C4504": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Hatch_Input_Bus_ME_Advanced.get(1L)).eut(TierEU.RECIPE_LuV)",
+    "fait": "Advanced Stocking Input Bus (ME) : Assembly Line, voltage LuV",
+    "ligne": 203
+  },
+  "C4505": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Emitter_LuV.get(1))",
+    "fait": "Wireless Hub : un Emitter LuV",
+    "ligne": 5050
+  },
+  "C4506": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAppliedEnergistics2.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.LuV), 2)",
+    "fait": "Co-Processing Unit 16x : un Crafting Unit et 2 circuits LuV",
+    "ligne": 220
+  },
+  "C4507": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAppliedEnergistics2.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.ZPM), 2)",
+    "fait": "Co-Processing Unit 64x : 2 circuits ZPM",
+    "ligne": 227
+  },
+  "Q4400": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/Tier6LuV-AAAAAAAAAAAAAAAAAAAF1Q==.json",
+    "extrait": "Venus and Mercury",
+    "fait": "Entrée en LuV : Io, Venus et Mercury conseillés, pièces à l’Assembly Line",
+    "ligne": 36
+  },
+  "Q4401": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AssemblyLine-AAAAAAAAAAAAAAAAAAAFhA==.json",
+    "extrait": "A length of 11 blocks will fit 80 percent",
+    "fait": "Assembly Line : 11 tranches couvrent 80 % des recettes",
+    "ligne": 24
+  },
+  "Q4402": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AssemblyLine-AAAAAAAAAAAAAAAAAAAFhA==.json",
+    "extrait": "replace the two IV energy hatches with 1 LuV energy hatch",
+    "fait": "Assembly Line : départ avec 2 Energy Hatches IV",
+    "ligne": 24
+  },
+  "Q4403": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/DataAccessHatche-AAAAAAAAAAAAAAAAAAAG-w==.json",
+    "extrait": "It holds 16 data sticks",
+    "fait": "Advanced Data Access Hatch : 16 data sticks",
+    "ligne": 20
+  },
+  "Q4404": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/AsslineQuestUpda-AAAAAAAAAAAAAAAAAAAH6A==.json",
+    "extrait": "they will update automatically if placed in the assembly line",
+    "fait": "Data sticks mis à jour tout seuls dans l’Assembly Line",
+    "ligne": 20
+  },
+  "Q4405": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/LuVEnergyHatch-AAAAAAAAAAAAAAAAAAAKJw==.json",
+    "extrait": "step up your Indium game",
+    "fait": "La fusion demande beaucoup de wafers, donc d’Indium",
+    "ligne": 24
+  },
+  "Q4406": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/QuantumMainframe-AAAAAAAAAAAAAAAAAAAGqw==.json",
+    "extrait": "is the first ZPM circuit you can make",
+    "fait": "Quantum Mainframe : premier circuit ZPM accessible",
+    "ligne": 20
+  },
+  "Q4407": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/YourFirstNaquada-AAAAAAAAAAAAAAAAAAAGgw==.json",
+    "extrait": "it is inefficient and you will lose the byproducts in it",
+    "fait": "Fondre directement le Naquadah Oxide Mixture gaspille",
+    "ligne": 20
+  },
+  "Q4408": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/P507-AAAAAAAAAAAAAAAAAAALdw==.json",
+    "extrait": "can be 100% recycled",
+    "fait": "P-507 recyclable à 100 % : pas besoin d’une ligne dédiée",
+    "ligne": 20
+  },
+  "Q4409": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/NeutronActivator-AAAAAAAAAAAAAAAAAAALeA==.json",
+    "extrait": "it will still consume your input material but output trash",
+    "fait": "Neutron Activator hors plage : entrées consommées, déchets en sortie",
+    "ligne": 20
+  },
+  "Q4410": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/NaquadahAlloy-AAAAAAAAAAAAAAAAAAAKLw==.json",
+    "extrait": "pop on by Mercury and collect some Deep Iron from small ores",
+    "fait": "Trinium : Deep Iron des small ores de Mercury",
+    "ligne": 28
+  },
+  "Q4411": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/BeholdTheNetheri-AlYEP7f4T-KHgH8vicSXdg==.json",
+    "extrait": "Grade 1 Purified Water§r and§5§l Naquadah Coils",
+    "fait": "Ligne de Netherite : eau Grade 1 et coils de Naquadah",
+    "ligne": 20
+  },
+  "Q4412": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/NetheriteScrap-SmLW-ht6TrKSmAUDyDoNqg==.json",
+    "extrait": "nonly need two§r pieces of scrap",
+    "fait": "Netherite Scrap : 2 pièces suffisent, elles tournent en boucle",
+    "ligne": 20
+  },
+  "Q4413": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/HellishMetal-JVZjTR4hRSaeaoXPvBcG9w==.json",
+    "extrait": "The Infusion recipe is much cheaper",
+    "fait": "Hellish Metal : infusion moins chère que l’Electrolyzer",
+    "ligne": 21
+  },
+  "Q4414": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/StartingFusion-AAAAAAAAAAAAAAAAAAAEvA==.json",
+    "extrait": "Europium is what you will need first to make it to ZPM",
+    "fait": "Fusion : l’Europium d’abord, pour le ZPM",
+    "ligne": 28
+  },
+  "Q4415": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/StartingFusion-AAAAAAAAAAAAAAAAAAAEvA==.json",
+    "extrait": "16 LuV+ energy hatches",
+    "fait": "Premier réacteur : 16 Energy Hatches LuV ou plus",
+    "ligne": 28
+  },
+  "Q4416": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/StartingFusion-AAAAAAAAAAAAAAAAAAAEvA==.json",
+    "extrait": "actually consuming this plasma fast enough at this early stage is difficult",
+    "fait": "Plasma d’Helium : difficile à consommer assez vite au début",
+    "ligne": 28
+  },
+  "Q4417": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/FusionEuropium-AAAAAAAAAAAAAAAAAAAMWg==.json",
+    "extrait": "7,077,888 EU per ingot",
+    "fait": "Europium : 150 millions d’EU au démarrage, puis 7 077 888 EU et 14,4 s par lingot",
+    "ligne": 20
+  },
+  "Q4418": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/OptionalTier1Fus-AAAAAAAAAAAAAAAAAAAMXA==.json",
+    "extrait": "Boron - from Lithium and Helium",
+    "fait": "Fusion MK I facultative : Boron à partir de Lithium et d’Helium",
+    "ligne": 20
+  },
+  "Q4419": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/NetheriteMateria-9dt9i3MYRa-NB6KROtAYFA==.json",
+    "extrait": "you finally have access to §5§lBoron Plasma",
+    "fait": "Plasma de Boron : après le Fusion Reactor MK I, pour les pièces en Netherite",
+    "ligne": 20
+  },
+  "Q4420": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/GettingEuropium-AAAAAAAAAAAAAAAAAAAEvQ==.json",
+    "extrait": "To make a mk2 reactor, ender quarry, T5 rocket, unlock ZPM",
+    "fait": "Europium : MK II, Ender Quarry, fusée T5 et ZPM",
+    "ligne": 20
+  },
+  "Q4421": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/LuVCircuitAssemb-AAAAAAAAAAAAAAAAAAAGkw==.json",
+    "extrait": "cost way more, 6x more",
+    "fait": "Circuits LuV et plus au Circuit Assembler : 6 fois plus de matériaux",
+    "ligne": 20
+  },
+  "Q4422": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/CircuitAssemblyL-AAAAAAAAAAAAAAAAAAAKKQ==.json",
+    "extrait": "one per circuit, the imprint is not removable",
+    "fait": "Une Circuit Assembly Line par circuit, imprint définitif",
+    "ligne": 36
+  },
+  "Q4423": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/CrystalChips-AAAAAAAAAAAAAAAAAAAGlw==.json",
+    "extrait": "you can use an Industrial Autoclave",
+    "fait": "Puces de cristal : faible gravité ou Industrial Autoclave",
+    "ligne": 28
+  },
+  "Q4424": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/IoDungeon-AAAAAAAAAAAAAAAAAAAGuw==.json",
+    "extrait": "Go get the schematics for tier 5 rockets",
+    "fait": "Donjon d’Io : schéma de la fusée T5",
+    "ligne": 20
+  },
+  "Q4425": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier5-AAAAAAAAAAAAAAAAAAAGvg==.json",
+    "extrait": "(Purple) Rocket Fuel or better",
+    "fait": "Fusée T5 : carburant CN3H7O3 ou mieux",
+    "ligne": 36
+  },
+  "Q4426": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/FusionRocketry-AAAAAAAAAAAAAAAAAAAKVQ==.json",
+    "extrait": "You can get the schematic for T6 on Enceladus",
+    "fait": "Fusée T5 : Enceladus, Miranda, Oberon, Titan, Ross128ba ; schéma T6 sur Enceladus",
+    "ligne": 24
+  },
+  "Q4427": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/AutomatedMining-AAAAAAAAAAAAAAAAAAAAyQ==.json",
+    "extrait": "best to place your quarry and markers on ore vein boundaries",
+    "fait": "Ender Quarry : à poser à la limite des veines",
+    "ligne": 24
+  },
+  "Q4428": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MakingPowerWithY-AAAAAAAAAAAAAAAAAAAEsA==.json",
+    "extrait": "you will want a 4A LuV Dynamo or above",
+    "fait": "Plasma d’Helium : Large Plasma Turbine et Dynamo Hatch LuV 4A",
+    "ligne": 20
+  },
+  "Q4429": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/GettingSamariumi-tu5Lk_jKQR-qgTYD1o3sLg==.json",
+    "extrait": "ZPM tier power (2 LuV energy hatches)",
+    "fait": "Un voltage ZPM s’obtient avec 2 Energy Hatches LuV",
+    "ligne": 24
+  },
+  "Q4430": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/NoItWontRepairYo-AAAAAAAAAAAAAAAAAAAKdQ==.json",
+    "extrait": "will correct maintenance problems immediately",
+    "fait": "Auto Maintenance Hatch : répare aussitôt, contre des matériaux",
+    "ligne": 20
+  },
+  "Q4431": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/NetherAirSemiflu-x79CeO4ORDWIbPLtdtp1wQ==.json",
+    "extrait": "Vacuum Freezer§r in the nether and attach an§2§l Air Intake Hatch",
+    "fait": "Nether Air : Vacuum Freezer avec Air Intake Hatch dans le Nether",
+    "ligne": 20
+  },
+  "Q4432": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/FetchQuests-AAAAAAAAAAAAAAAAAAAKKA==.json",
+    "extrait": "Prasiolite, Cubic Zirconia, and Tellurium",
+    "fait": "Imprints : Prasiolite, Cubic Zirconia et Tellurium",
+    "ligne": 20
+  },
+  "C4508": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".itemInputs(ItemList.Heavy_Hellish_Mud.get(32))",
+    "fait": "Rich Nether Waste : 32 Heavy Hellish Mud pour 16 000 L",
+    "ligne": 323
+  },
+  "C4509": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidInputs(Materials.RichNetherWaste.getFluid(2_000))",
+    "fait": "Netherite Scrap Seed : 2000 L de Rich Nether Waste par essai",
+    "ligne": 370
+  },
+  "C4510": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidInputs(Materials.PoorNetherWaste.getFluid(16_000))",
+    "fait": "Brittle Netherite Scrap : 16 000 L de Poor Nether Waste par essai",
+    "ligne": 392
+  },
+  "Q4433": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/StartingFusion-AAAAAAAAAAAAAAAAAAAEvA==.json",
+    "extrait": "draws up to 2048 EU/t",
+    "fait": "Fusion Reactor MK I : chaque Energy Hatch stocke 10 millions d’EU et tire 2048 EU/t",
+    "ligne": 28
+  },
+  "W4400": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
+    "titre": "Changelog du pack, de 2.8.4 à 2.9.0",
+    "consulte": "2026-12-23",
+    "fait": "Fusion Reactor sans tier minimal d’Input Hatch ; combs de Netherite de 32 à 8"
+  },
+  "W4401": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.9.0%20to%202.9.1.md",
+    "titre": "Changelog du pack, de 2.9.0 à 2.9.1",
+    "consulte": "2026-12-23",
+    "fait": "Compact Fusion Reactors sans hatches laser"
+  },
+  "C4511": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/NetheriteRecipes.java",
+    "extrait": ".fluidInputs(Materials.Grade1PurifiedWater.getFluid(4_000), Materials.NefariousGas.getFluid(16_000))",
+    "fait": "Oil Cracker : 4000 L d’eau Grade 1 pour 16 000 L de Nefarious Gas",
+    "ligne": 308
+  },
+  "C4512": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/item/chemistry/RecipeLoaderMilling.java",
+    "extrait": ".fluidOutputs(Materials.PoorNetherWaste.getFluid(16_000))",
+    "fait": "Vacuum Furnace : 3000 L de mousse de netherrack donnent 16 000 L de Poor Nether Waste",
+    "ligne": 228
+  },
+  "C4513": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/item/chemistry/RecipeLoaderMilling.java",
+    "extrait": ".metadata(COIL_HEAT, 7200)",
+    "fait": "Poor Nether Waste : Vacuum Furnace à 7200 K",
+    "ligne": 230
+  },
+  "Q4434": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/NowYoureReallyGo-AAAAAAAAAAAAAAAAAAAF0g==.json",
+    "extrait": "like the Scanner or the Circuit Assembler",
+    "fait": "Emitters et Sensors LuV : Scanner et Circuit Assembler",
+    "ligne": 20
+  },
+  "C4514": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".metadata(FUSION_THRESHOLD, 150_000_000L)",
+    "fait": "Europium : démarrage à 150 millions d’EU",
+    "ligne": 97
+  },
+  "C4515": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".metadata(FUSION_THRESHOLD, 40_000_000L)",
+    "fait": "Plasma d’Helium au Tritium : démarrage à 40 millions d’EU",
+    "ligne": 41
+  },
+  "C4516": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".metadata(FUSION_THRESHOLD, 60_000_000L)",
+    "fait": "Plasma d’Helium à l’Helium-3 : démarrage à 60 millions d’EU",
+    "ligne": 49
+  },
+  "C4517": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".metadata(FUSION_THRESHOLD, 150_000_000L)",
+    "fait": "Osmium : démarrage à 150 millions d’EU",
+    "ligne": 154
+  },
+  "C4518": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".metadata(FUSION_THRESHOLD, 40_000_000L)",
+    "fait": "Sunnarium : démarrage à 40 millions d’EU",
+    "ligne": 145
+  },
+  "C4519": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".metadata(FUSION_THRESHOLD, 300_000_000L)",
+    "fait": "Iridium : démarrage à 300 millions d’EU, hors de portée du MK I",
+    "ligne": 33
+  },
+  "C4520": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FusionReactorRecipes.java",
+    "extrait": ".metadata(FUSION_THRESHOLD, 200_000_000L)",
+    "fait": "Tritanium : démarrage à 200 millions d’EU, hors de portée du MK I",
+    "ligne": 218
+  }
+}
