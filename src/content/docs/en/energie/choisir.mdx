@@ -8,6 +8,7 @@ import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
+import Flux from '../../../../components/Flux.astro';
 
 ## In short
 
@@ -29,6 +30,10 @@ import Sources from '../../../../components/Sources.astro';
 | LuV | XL Turbo Gas Turbine, Universal Chemical Fuel Engine, reactors | Several LuV amps | The same, at scale | High | When the first Fusion Reactor is running |
 | ZPM, UV | Fusion and plasma turbines | 640,000 EU/t of plasma per Mark I reactor<Ref id="Q5212" /> | Helium Plasma | Very high | With the plasma chains |
 | After UV | Compact Fusion Reactor and XL Plasma Turbines<Ref id="Q5218" />, Large Naquadah Reactor<Ref id="Q5213" /> | Millions of EU/t | Heavy plasmas, liquid naquadah | Very high | |
+
+The same path, seen as two fuel lines. Left or right, pick one and stick with it:
+
+<Flux id="flux-energie-filieres" />
 
 The "when to leave it" thresholds are player benchmarks, not game rules. <Conseil />
 
@@ -81,6 +86,8 @@ A single block generator stops when its internal buffer is full.<Ref id="C5209" 
 ## Switching over without an outage
 
 The same method works for every transition. The Battery Buffer is the meeting point: it accepts 2 A per battery as input, on all its faces except the front one.<Ref id="C2221 C2222" />
+
+<Flux id="flux-energie-bascule" />
 
 1. **Place a Battery Buffer of the new tier** next to the old one, with its batteries. It will become the heart of the base.
 2. **Connect the old source to the new buffer** through a Transformer reversed with the Soft Mallet: 4 A of the old tier go in, 1 A of the new one comes out.<Ref id="C2215 C2217" />
@@ -176,7 +183,7 @@ The change is easy to sum up: single block generators stop here. The Combustion 
 
 | Criterion | Large Gas Turbine | Large Combustion Engine | Solid-Oxide Fuel Cell Mk I |
 |---|---|---|---|
-| Power | 2,160 to 7,440 EU/t depending on rotor | 6,144 EU/t with oxygen<Ref id="C5214" /> | 2,048 EU/t, plus steam<Ref id="C5223" /> |
+| Power | 2,048 EU/t with a 4 A HV Dynamo Hatch, up to 7,440 with a 4 A EV one | 6,144 EU/t with oxygen<Ref id="C5214" /> | 2,048 EU/t, plus steam<Ref id="C5223" /> |
 | Controller | EV hull and circuits<Ref id="C5224" /> | EV hull, **IV** circuit, Tungstensteel cable<Ref id="C5225" /> | HV hull and circuits<Ref id="C5231" /> |
 | Fuel | All gases | All diesels | All gases |
 | Also to supply | A spare rotor | Oxygen<Ref id="C5233" /> and Lubricant | Oxygen |
@@ -186,13 +193,15 @@ The change is easy to sum up: single block generators stop here. The Combustion 
 
 ### Recommended order
 
+<Flux id="flux-energie-ev" legende="In red, the two materials that unlock what comes next. Until you have Tungstensteel, each turbine caps at 2,048 EU/t." />
+
 1. **Count.** Add up the EU/t you want at the same time. A target of 8,192 EU/t, that is 4 A EV, keeps several Electric Blast Furnaces and the ME network alive. <Conseil />
 2. **Place the EV central battery** and switch your HV generators onto it, as explained above.
-3. **Build a first Large Gas Turbine** with a Vibrant Alloy Normal rotor and your Benzene. It gives 2,160 EU/t. Start with a 4 A HV Dynamo Hatch, no tungsten: it lets 2,048 EU/t through.<Ref id="C4063" /> Move to 4 A EV with your first Tungstensteel: the EV hatch takes 4 ingots of it.<Ref id="C4054 C4062 C4060 C4061" />
+3. **Build a first Large Gas Turbine** with a Vibrant Alloy Normal rotor and your Benzene. Start with a 4 A HV Dynamo Hatch, no tungsten: it lets through 2,048 of the rotor's 2,160 EU/t.<Ref id="C4063" /> Move to 4 A EV with your first Tungstensteel: the EV hatch takes 4 ingots of it.<Ref id="C4054 C4062 C4060 C4061" />
 4. **Put this power into [titanium](/en/montages/ligne-titane/).** It's what unlocks what comes next.
-5. **Change the rotor** to a Shadow Metal Normal. It only costs extra titanium, and gives 3,456 EU/t on Benzene.
-6. **Build the Chemical Plant**, then move to Nitrobenzene: 1,600 EU per liter instead of 360.<Ref id="C5217 C5218" /> The same rotor gives 3,840 EU/t for four times less fuel. Once you have Tungstensteel, a Shadow Metal Large goes up to 6,960 EU/t.
-7. **Double the turbine** before entering IV. The second one is a backup during maintenance. <Conseil />
+5. **Build the Chemical Plant**, then move to Nitrobenzene: 1,600 EU per liter instead of 360.<Ref id="C5217 C5218" /> Keep the Vibrant Alloy rotor: it gives 1,920 EU/t for five times less fuel. A better rotor is useless here, the 4 A HV hatch cuts at 2,048 EU/t.
+6. **Add identical turbines** to carry the Tungstensteel line: four give 7,680 EU/t. *Math: 4 × 1,920.*
+7. **With your first Tungstensteel**, build a 4 A EV Dynamo Hatch and a Shadow Metal Large rotor: a single turbine gives 6,960 EU/t. Then fit a second turbine before entering IV: it is a backup during maintenance. <Conseil />
 
 Every step has numbers in [Gas, benzene and turbines](/en/energie/gaz-et-turbines/): flow rates, logs per second, reserve size.
 

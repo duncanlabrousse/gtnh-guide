@@ -4,6 +4,7 @@ description: Monter le mur de tanks de la base en sous-réseau, le relier au ré
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -65,6 +66,10 @@ Un tank garde son contenu quand tu le démontes à la clé. Accroupi, la clé le
 Le livre de quêtes juge les cellules moins chères et te laisse choisir.<Ref id="Q2100" />
 Mon découpage : le mur de tanks pour la douzaine de fluides consommés en masse et tirés par tuyau, des cellules pour tout le reste. <Conseil />
 
+Le même découpage, en dessin :
+
+<Flux id="flux-liquides-contenant" legende="Le tank tampon s’ajoute au mur, il ne le remplace pas." />
+
 ### Les gros réservoirs multiblocs
 
 Deux existent en 2.9.3 :
@@ -81,7 +86,7 @@ Pour le mur de 16 tanks du plan :
 | Bloc | Quantité | Rôle |
 |---|---|---|
 | Super Tank ou Quantum Tank | 16 | Un par fluide, ou plusieurs pour un fluide très consommé |
-| ME Fluid Storage Bus<Ref id="C2119" /> | 17 | 16 sur les tanks, 1 côté réseau principal |
+| ME Fluid Storage Bus<Ref id="C2119 C2121" /> | 17 | 16 sur les tanks, 1 côté réseau principal |
 | ME Controller | 1 | Le sous-réseau dépasse 8 canaux<Ref id="C07" /> |
 | ME Dual Interface<Ref id="C2125" /> | 1 | La porte entre les deux réseaux |
 | ME Smart Cable, une couleur à part | 13 | Les deux lignes du sous-réseau |
@@ -90,6 +95,10 @@ Pour le mur de 16 tanks du plan :
 Le ME Dual Interface dépend du processeur de fluides de rang 1.<Ref id="Q2107" /> Recettes : à vérifier dans NEI.
 
 ## Plan d'ensemble
+
+Avant le plan en blocs, le trajet d’un fluide :
+
+<Flux id="flux-liquides-chemin" legende="Le bus prioritaire marche dans les deux sens : l’Export Bus puise dans le mur par le même chemin." />
 
 <Schema id="mur-de-tanks" legende="Trois niveaux : tanks, câbles, tanks. Chaque case de câble vert porte deux bus, l'un vers le tank du dessous, l'autre vers celui du dessus. La pièce blanche est la Quartz Fiber." />
 
@@ -177,6 +186,8 @@ En Overflow Voiding Mode, un tank plein déclare avoir tout accepté et détruit
 ## Débordement et seuils
 
 Quand tous les tanks d'un fluide sont pleins, le sous-réseau refuse le surplus. Il reste dans le réseau principal, ou bloque la machine qui le produit. Trois réponses :
+
+<Flux id="flux-liquides-surplus" />
 
 - **Une cellule de secours.** Une ME Fluid Storage Cell à priorité plus basse reçoit ce que le mur refuse.<Ref id="C37" />
 - **Détruire le surplus.** Active Overflow Voiding Mode sur le tank : plein, il détruit ce qui arrive en trop.<Ref id="C2115" /> À réserver aux sous-produits sans valeur.

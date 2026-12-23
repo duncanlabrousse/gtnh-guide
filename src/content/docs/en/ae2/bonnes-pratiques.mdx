@@ -4,6 +4,7 @@ description: The AE2 summary for GTNH 2.9. What to do, what to avoid, and why.
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -67,6 +68,10 @@ The details: [Power](/en/montages/alimentation/).
 </AEviter>
 
 ## Storage
+
+Before adding a resource, decide where it will live:
+
+<Flux id="flux-pratiques-stockage" />
 
 A standard cell accepts 63 item types, whatever its size.<Ref id="C40" />
 A bigger cell adds space, not types.
@@ -153,6 +158,8 @@ All the symptoms are in [Troubleshooting](/en/ae2/depannage/).
 - **The network drops during a big craft.** Add an Energy Cell, then look at your Pattern Capacity Cards.<Ref id="Q05 Q13" />
 
 ## Before expanding: the checklist
+
+<Flux id="flux-pratiques-agrandir" />
 
 - [ ] The target trunk still has free channels.
 - [ ] The new branch carries 8 devices at most.

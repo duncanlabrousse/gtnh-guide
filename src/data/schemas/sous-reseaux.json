@@ -116,5 +116,50 @@
         ]
       }
     ]
+  },
+  "sous-reseau-tri": {
+    "alt": "Une machine donne ses produits à une ME Interface du sous-réseau vert. Quatre Storage Bus, sur le même câble, visent chacun un coffre. Au bout, une Quartz Fiber prend l’énergie du réseau principal.",
+    "symboles": {
+      "J": "interface:o@B",
+      "u": "smart@B+storage-bus:s",
+      "f": "smart@B+fibre:e"
+    },
+    "vues": [
+      {
+        "titre": "Un tri sans tuyaux ni Drive",
+        "etages": [
+          [
+            "GJuuuufSC",
+            "..VVVV..."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1.2,
+            "y": 1.6,
+            "z": 0.5,
+            "texte": "Entrée"
+          },
+          {
+            "x": 3,
+            "y": 1.5,
+            "z": 1.8,
+            "texte": "Coffres filtrés"
+          },
+          {
+            "x": 5.5,
+            "y": 1.9,
+            "z": 1.5,
+            "texte": "Sans filtre"
+          },
+          {
+            "x": 7.3,
+            "y": 1.4,
+            "z": 0.3,
+            "texte": "Quartz Fiber"
+          }
+        ]
+      }
+    ]
   }
 }

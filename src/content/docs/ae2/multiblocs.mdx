@@ -4,6 +4,7 @@ description: Brancher un multibloc GregTech sur AE2 en 2.9 avec les bus et hatch
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -30,6 +31,10 @@ import Sources from '../../../components/Sources.astro';
 | Advanced Stocking Input Hatch (ME) | La même, avec remplissage automatique | UHV | <Ref id="C803 C809" /> |
 | Crafting Input Buffer (ME) | Patterns avec fluides | UEV | <Ref id="C804 C810 Q26" /> |
 | Crafting Input Proxy | Copie d'un Crafting Input | UIV | <Ref id="C805 C811 Q811" /> |
+
+Côté entrée, le choix dépend de ce que le multibloc reçoit :
+
+<Flux id="flux-multi-entree" />
 
 Le tier est celui du hatch dans le code. Le livre de quêtes concorde pour les blocs qu'il situe. Recettes : à vérifier dans NEI.
 
@@ -60,6 +65,8 @@ Le hatch reçoit les produits dans un cache, puis les verse dans le réseau.
 | Cache de l'Output Bus (ME) | 1 600 objets | <Ref id="C812" /> |
 | Cache de l'Output Hatch (ME) | 128 000 L | <Ref id="C813" /> |
 | Intervalle de vidage le plus court | 40 ticks, soit 2 secondes | <Ref id="C817" /> |
+
+<Flux id="flux-multi-sortie" legende="Cache de l’Output Bus (ME). Celui de l’Output Hatch (ME) contient 128 000 L." />
 
 - **Ordre de sortie.** À chaque vidage, le hatch propose au réseau toutes les piles de son cache. Ce que le réseau refuse reste en cache. Le reste part.<Ref id="C815 C816" />
 - **Cache plein.** Le hatch n'accepte plus rien : le multibloc s'arrête. Si le voiding est activé, il détruit le surplus.<Ref id="C818 Q802" />

@@ -3,6 +3,7 @@ title: Intégrer une ligne au réseau
 description: La méthode pour brancher n'importe quelle ligne de production au réseau principal par un sous-réseau, à la commande ou en continu, avec deux montages types et une fiche à remplir.
 ---
 
+import Flux from '../../../components/Flux.astro';
 import Schema from '../../../components/Schema.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
@@ -27,6 +28,8 @@ Cette page donne la méthode. Pour deux lignes déjà calculées, voir [Ligne de
 | **Passive** | Le stock : elle tourne tant qu'il est bas | Produit consommé tous les jours : poussières, plastiques, acides | Il lui faut un plafond<Ref id="G1004" /> |
 | **Continue, en tuyaux** | Rien : elle coule | Un fluide, une seule recette, des machines côte à côte | Aucun choix de recette, aucun suivi dans le terminal |
 
+<Flux id="flux-type-ligne" legende="Les questions détaillées juste après, dans le même ordre." />
+
 Pose-toi ces questions, dans l'ordre : <Conseil />
 
 1. **La ligne ne traite-t-elle que des fluides, toujours les mêmes ?** Fais-la en tuyaux. Ne montre à AE2 que le tank final.
@@ -37,6 +40,8 @@ Pose-toi ces questions, dans l'ordre : <Conseil />
 Une ligne à plusieurs étapes peut mélanger les deux : passive vue du principal, mais avec son propre CPU et ses propres patterns à l'intérieur. C'est le cas du [rutile](/lignes/rutile/).
 
 ### La ligne continue en deux mots
+
+<Schema id="ligne-continue" legende="En orange, le câble EU. Entre les machines et le tank, des Fluid Pipes. Le réseau principal, en cyan, ne touche que le tank." />
 
 Colle les machines ou relie-les par des tuyaux, active l'éjection automatique,<Ref id="C615 C616" /> et finis dans un Super Tank verrouillé sur son fluide.<Ref id="C2117" />
 Un ME Fluid Storage Bus sur ce tank suffit pour la rendre visible, pour un canal.<Ref id="Q703 C27" /> Tank plein, la machine ne peut plus vider sa sortie et attend. Le détail des tanks est dans [Réserves de liquides](/montages/reserves-de-liquides/).
@@ -117,6 +122,8 @@ Si ce bus accepte l'insertion avec une priorité haute, tout objet filtré qui e
 ## Les sous-produits
 
 Une ligne s'arrête dès qu'**une seule** de ses sorties n'a plus de place. Décide pour chacune, avant de construire :
+
+<Flux id="flux-sous-produits" legende="À refaire pour chaque sortie de la ligne." />
 
 | Sous-produit | Que faire |
 |---|---|

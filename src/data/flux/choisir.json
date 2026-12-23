@@ -1,0 +1,77 @@
+{
+  "flux-energie-filieres": {
+    "titre": "Deux filières, du LV à la fusion",
+    "alt": "La vapeur ouvre le LV. Le gaz mène à la Large Gas Turbine puis à la XL Turbo Gas Turbine ; le diesel mène aux moteurs multiblocs. Les deux se rejoignent à la fusion.",
+    "noeuds": {
+      "st": {"t":"Steam Turbine","s":"LV, vapeur","g":"entree"},
+      "g1": {"t":"Gas Turbine","s":"MV et HV, Benzene"},
+      "d1": {"t":"Combustion Generator","s":"MV et HV, Diesel"},
+      "g2": {"t":"Large Gas Turbine","s":"EV, Benzene"},
+      "d2": {"t":"Large Combustion Engine","s":"EV, Cetane-Boosted Diesel"},
+      "g3": {"t":"Plusieurs turbines","s":"IV, Nitrobenzene"},
+      "d3": {"t":"Extreme Combustion Engine","s":"IV, High Octane Gasoline"},
+      "g4": {"t":"XL Turbo Gas Turbine","s":"LuV, Nitrobenzene"},
+      "d4": {"t":"Universal Chemical Fuel Engine","s":"LuV"},
+      "f": {"t":"Fusion Reactor","s":"plasma, en ZPM et UV","g":"sortie"}
+    },
+    "liens": [
+      ["st","g1","bois"],
+      ["st","d1","pétrole"],
+      ["g1","g2"],
+      ["d1","d2"],
+      ["g2","g3"],
+      ["d2","d3"],
+      ["g3","g4"],
+      ["d3","d4"],
+      ["g4","f"],
+      ["d4","f"]
+    ]
+  },
+  "flux-energie-bascule": {
+    "titre": "Le câblage pendant la bascule",
+    "alt": "L’ancienne source monte en tension par un Transformer inversé et rejoint le nouveau Battery Buffer, avec la nouvelle source. Un second Transformer renvoie du courant vers l’ancien réseau.",
+    "noeuds": {
+      "a": {"t":"Ancienne source","s":"coupée à l’étape 5","g":"entree"},
+      "t": {"t":"Transformer inversé","s":"4 A entrent, 1 A sort"},
+      "n": {"t":"Nouvelle source","s":"étape 4","g":"entree"},
+      "b": {"t":"Nouveau Battery Buffer","s":"cœur de la base","g":"produit"},
+      "r": {"t":"Transformer normal","s":"1 A entre, 4 A sortent"},
+      "m": {"t":"Machines du nouveau tier","g":"sortie"},
+      "o": {"t":"Ancien réseau","s":"machines de l’ancien tier","g":"sortie"}
+    },
+    "liens": [
+      ["a","t"],
+      ["t","b"],
+      ["n","b"],
+      ["b","r"],
+      ["b","m"],
+      ["r","o"]
+    ]
+  },
+  "flux-energie-ev": {
+    "titre": "La montée en puissance en EV",
+    "alt": "La première turbine, bridée par son Dynamo Hatch HV, paie le titane, puis la Chemical Plant et le Nitrobenzene. Quatre turbines portent la ligne de Tungstensteel, qui donne le Dynamo Hatch EV et le rotor Large.",
+    "noeuds": {
+      "a": {"t":"Première turbine","s":"Benzene, hatch HV 4 A : 2 048 EU/t","g":"entree"},
+      "t": {"t":"Titane automatisé","g":"verrou"},
+      "c": {"t":"Chemical Plant","s":"casings de titane"},
+      "n": {"t":"Nitrobenzene","s":"même rotor : 1 920 EU/t"},
+      "m": {"t":"Quatre turbines","s":"7 680 EU/t"},
+      "w": {"t":"Tungstensteel","g":"verrou"},
+      "h": {"t":"Dynamo Hatch EV 4 A","s":"4 lingots"},
+      "l": {"t":"Rotor Shadow Metal Large","s":"tige en Tungstensteel"},
+      "s": {"t":"Une turbine suffit","s":"6 960 EU/t","g":"sortie"}
+    },
+    "liens": [
+      ["a","t"],
+      ["t","c"],
+      ["c","n"],
+      ["n","m"],
+      ["m","w"],
+      ["w","h"],
+      ["w","l"],
+      ["h","s"],
+      ["l","s"]
+    ]
+  }
+}

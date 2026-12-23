@@ -1,0 +1,153 @@
+---
+title: Botania
+description: What Botania brings to GregTech in GTNH 2.9.3, how to produce mana, and what you can ignore.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: cheap EV tier glass, Mana Diamonds for other mods, then a few endgame parts.
+- **Verdict**: useful in small doses. A Mana Pool and a few flowers are enough in EV.
+- **When it matters**: the Draconic Evolution Fusion Crafter controller asks for a dense plate of Gaia Spirit.<Ref id="C15428" />
+- **Requirements**: the Twilight Forest for the first mushrooms<Ref id="Q15400" /> and Thaumcraft for what follows.
+- **Remember**: the pack disables the original recipes<Ref id="C15400" /> and replaces them with the Botanic Horizons mod. Guides for classic Botania no longer apply. Trust NEI.
+
+## What GregTech and other mods ask of it
+
+<Flux id="flux-botania-usages" legende="A single chain, from the first mushroom to Gaia Spirit. To the right of each step, what it unlocks elsewhere." />
+
+| Item | Use | When | Verdict |
+| --- | --- | --- | --- |
+| Mana Glass | EV tier glass<Ref id="C15425" /> | HV-EV | **Useful now** |
+| Mana Diamond | Attuned Stone from [Witchery](/en/mods/witchery/),<Ref id="C15429" /> so [Blood Magic](/en/mods/blood-magic/) | If you want those mods | Useful |
+| Alfglass | IV tier glass<Ref id="C15426" /> | IV | Optional |
+| Elementium | Angel Ring screws<Ref id="C15430" /> | Endgame | Comfort |
+| Mana Diamond lens | One of the 9 lenses for grade 6 water<Ref id="C15427" /> | UV | Required if you make that water |
+| Gaia Spirit | DE Fusion Crafter<Ref id="C15428" /> | UHV | Required for this multiblock |
+
+Some bees also give Terrasteel and Gaia Spirit.<Ref id="C15431 C15432" /> For water, see [Water purification](/en/avance/purification-eau/).
+
+## First steps
+
+1. **Bring back Glimmering Mushrooms** from the deep caves of the Twilight Forest. They replace petals.<Ref id="Q15400" />
+2. **Craft the Petal Apothecary**, then a Pure Daisy.
+3. **Surround the Pure Daisy** with stone and wood. It converts the 8 neighboring spaces into Livingrock and Livingwood.<Ref id="Q15401" />
+4. **Place a Diluted Mana Pool.** It holds 10,000 mana.<Ref id="C15410" />
+5. **Plant your flowers near a Mana Spreader** and aim at the pool.<Ref id="Q15411" />
+6. **Upgrade to the regular Mana Pool**: 1,000,000 mana.<Ref id="C15409" /> It needs a Thaumcraft Crucible.<Ref id="C15411" />
+
+### What each infusion costs
+
+| Product | Ingredient | Mana |
+| --- | --- | --- |
+| Mana Glass | 1 glass block | 250<Ref id="C15407" /> |
+| Mana Powder | 1 Thaumium Dust | 250<Ref id="C15406" /> |
+| Manasteel | 1 Thaumium | 1,500<Ref id="C15403" /> |
+| Manasteel | 1 Steel | 3,000<Ref id="C15402" /> |
+| Mana Diamond | 1 Exquisite Diamond | 10,000<Ref id="C15404" /> |
+| Mana Pearl | 1 Ender Pearl | 15,000<Ref id="C15408" /> |
+| Mana Diamond | 1 Diamond | 40,000<Ref id="C15405" /> |
+
+*Math: a full Diluted Mana Pool gives 40 Mana Glass, so 10,000 ÷ 250.* It makes just one Mana Diamond, with an Exquisite Diamond. Manasteel is also a very good tool metal in LV.<Ref id="Q15402" />
+
+## Producing mana
+
+| Flower | Eats | Gives | Verdict |
+| --- | --- | --- | --- |
+| Endoflame | Fuel dropped on the ground | 3 mana every 2 ticks<Ref id="C15442 C15443" /> | **The first one to plant** |
+| Thermalily | Lava | 20 mana per tick, 900 ticks<Ref id="C15445 C15444" /> | Good if you pump lava |
+| Gourmaryllis | Food | Food value squared × 64<Ref id="C15447" /> | Good with an automatic kitchen |
+| Rosa Arcana | Experience | 50 mana per point<Ref id="C15449" /> | Impractical<Ref id="Q15404" /> |
+| Entropinnyum | TNT | 6,500 at most<Ref id="C15450" /> | Avoid at base |
+| Daybloom, Nightshade, Hydroangeas | Nothing or water | A trickle | Die after 1 hour<Ref id="C15401" /> |
+
+- **Endoflame**: fuel counts up to 32,000 ticks,<Ref id="C15440" /> and the flower burns half that time.<Ref id="C15441" /> *Math: 16,000 ticks × 3 ÷ 2 = 24,000 mana at most per item.* The quest says 64,000 ticks,<Ref id="Q15403" /> but the code says 32,000.
+- **Thermalily**: it then rests for 6,000 ticks.<Ref id="C15446" /> *Math: 900 × 20 = 18,000 mana per lava.* Use several, with a single source each.
+- **Gourmaryllis**: it rests 10 ticks per food point.<Ref id="C15448" /> One good dish beats ten small ones. *Math: one 8-point dish gives 4,096 mana, two 4-point dishes give 2,048.*
+
+## Runes and Runic Altar
+
+The Runic Altar comes from a Thaumcraft infusion.<Ref id="C15462" />
+
+| Runes | Mana per craft | Plate required | Tier |
+| --- | --- | --- | --- |
+| Water, fire, earth, air | 10,000<Ref id="C15412" /> | Stainless Steel<Ref id="C15415" /> | HV |
+| Seasons and mana | 15,000<Ref id="C15413" /> | Sterling Silver<Ref id="C15416" /> | HV |
+| Sins | 30,000<Ref id="C15414" /> | Titanium<Ref id="C15417" /> | EV |
+
+The first four open the Thermalily. The sins are only for advanced flowers: wait until you need them. <Conseil />
+
+## Terrasteel, Alfheim and Gaia
+
+### Terrasteel
+
+<Schema id="bo-plaque" quantites={true} legende="Five Livingrock in an X shape, four Lapis Blocks between them, the plate in the center." />
+
+The plate comes from a Thaumcraft infusion.<Ref id="C15463" /> It sits on 5 Livingrock and 4 Lapis Blocks.<Ref id="C15420 C15419" /> Place one Spark on it and another on the pool.<Ref id="Q15410" /> Then throw in a Manasteel, a Mana Pearl and a Mana Diamond.
+
+*Math per ingot: 500,000 mana for the plate,<Ref id="C15418" /> plus 3,000, 15,000 and 10,000 for the ingredients, so 528,000.* That is half a Mana Pool: automate mana before you start on it.
+
+### The Alfheim portal
+
+The elves trade GregTech parts, not ingots.
+
+| You give | You get |
+| --- | --- |
+| Small gear in TPV-Alloy | Elementium<Ref id="C15421" /> |
+| Sunnarium part | Pixie Dust<Ref id="C15422" /> |
+| IV circuit | Dragonstone<Ref id="C15423" /> |
+| EV tier glass | Alfglass<Ref id="C15424" /> |
+
+The Synthetic Elven Gateway does 32 trades at once.<Ref id="C15459" /> It needs 95,000 mana to light up.<Ref id="C15458" />
+
+### The Gaia Guardian
+
+<Schema id="bo-gaia" quantites={true} legende="Four Gaia Pylons 4 blocks from the beacon, one block higher than it." />
+
+Gaia Pylons open after Alfheim<Ref id="C15464" /> and need Naquadah plates.<Ref id="C15465" /> So this fight waits for IV at least.
+
+Place the pylons as in the view,<Ref id="C15452" /> then use a Terrasteel ingot on the beacon while sneaking.<Ref id="Q15406" /> The boss has 800 health points,<Ref id="C15453" /> multiplied by the number of players.<Ref id="C15454" /> It gives 8 Gaia Spirits, and 16 in the hard version.<Ref id="C15455" /> That version is summoned with a Gaia Spirit ingot.<Ref id="Q15407" />
+
+## Automating with AE2
+
+The **Mana Fountain** is a multiblock that replaces throwing items into the pool. It needs an HV Robot Arm.<Ref id="C15460" />
+
+- Items go in through any face and come out **only through the bottom**.<Ref id="Q15408" />
+- Place an ME Interface under the controller, with your patterns. It sends the items and takes them back.<Ref id="Q15409" />
+- The Fountain of Alchemy needs an EV Robot Arm.<Ref id="C15461" /> It does not do the ordinary recipes.<Ref id="Q15412" />
+
+<Recommande>
+
+- **Make Mana Glass** if a multiblock asks for EV glass.
+- **Plant about ten Endoflames** around a Mana Spreader: that is enough for EV.<Conseil />
+- **Keep a few Mana Diamonds** in stock for Witchery and Blood Magic.
+
+</Recommande>
+
+<AEviter>
+
+- **Building your production on passive flowers.** They die after an hour.<Ref id="C15401" />
+- **Aiming for Terrasteel in EV for no reason.** No project at this tier asks for it.<Conseil />
+- **Counting on the Gaia meteor.** It costs 1,000,000,001 LP.<Ref id="C15457" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | Fix |
+| --- | --- | --- |
+| A recipe from a guide doesn't work | Original recipes disabled<Ref id="C15400" /> | Look up the item in NEI |
+| The flower is gone | Passive flower reached its end<Ref id="C15401" /> | Replace it with an Endoflame |
+| The Gaia Guardian doesn't come | Peaceful mode<Ref id="C15456" /> or misplaced pylon | Compare with the 3D view |
+| Nothing comes out of the Mana Fountain | Interface on a side | Put it underneath<Ref id="Q15408" /> |
+
+## Sources
+
+<Sources />

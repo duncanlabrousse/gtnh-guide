@@ -1,0 +1,51 @@
+{
+  "flux-gt-aller-retour": {
+    "titre": "L’aller et le retour d’un lot",
+    "alt": "Le CPU envoie un lot complet par l’Interface. La machine le traite avec le circuit de sa Ghost Circuit Slot, puis rend le produit à la même Interface, ce qui libère le CPU.",
+    "noeuds": {
+      "c": {"t":"Crafting CPU","s":"attend le produit","g":"entree"},
+      "i": {"t":"ME Interface","s":"pousse un lot complet"},
+      "q": {"t":"Entrées vides ?","s":"Blocking Mode","g":"choix"},
+      "w": {"t":"Le lot attend","g":"verrou"},
+      "m": {"t":"Machine","s":"circuit en Ghost Slot"},
+      "o": {"t":"Item Auto-Output","s":"par la face de sortie"},
+      "r": {"t":"Même ME Interface","s":"le produit entre au réseau","g":"produit"},
+      "f": {"t":"Commande terminée","s":"le CPU se libère","g":"sortie"}
+    },
+    "liens": [
+      ["c","i"],
+      ["i","q"],
+      ["q","w","non"],
+      ["q","m","oui"],
+      ["m","o"],
+      ["o","r"],
+      ["r","f"],
+      ["w","q","","retour"]
+    ]
+  },
+  "flux-gt-blocage": {
+    "titre": "Quel réglage pour cette Interface ?",
+    "alt": "Deux circuits différents demandent deux machines. Une Interface à plusieurs recettes prend Blocking Mode, ou Smart Blocking pour de grandes séries, et Lock Crafting si le lot suivant doit attendre le produit.",
+    "noeuds": {
+      "q1": {"t":"Plusieurs circuits ou moules ?","g":"choix"},
+      "s1": {"t":"Une machine par circuit","s":"Blocking Mode les ignore","g":"verrou"},
+      "q2": {"t":"Plusieurs recettes ?","g":"choix"},
+      "s2": {"t":"Aucun blocage requis","g":"sortie"},
+      "q3": {"t":"Attendre le produit ?","g":"choix"},
+      "s3": {"t":"Lock Crafting","s":"jusqu’au retour du produit","g":"sortie"},
+      "q4": {"t":"Grandes séries ?","g":"choix"},
+      "s4": {"t":"Smart Blocking Mode","g":"sortie"},
+      "s5": {"t":"Blocking Mode","g":"sortie"}
+    },
+    "liens": [
+      ["q1","s1","oui"],
+      ["q1","q2","non"],
+      ["q2","s2","non"],
+      ["q2","q3","oui"],
+      ["q3","s3","oui"],
+      ["q3","q4","non"],
+      ["q4","s4","oui"],
+      ["q4","s5","non"]
+    ]
+  }
+}

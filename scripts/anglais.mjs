@@ -56,7 +56,7 @@ async function page(chemin) {
     if ((f.match(/<Conseil \/>/g) ?? []).length !== (e.match(/<Conseil \/>/g) ?? []).length) dire('<Conseil /> différent');
     if ((f.match(/(?<!\\)\|/g) ?? []).length !== (e.match(/(?<!\\)\|/g) ?? []).length) dire('nombre de colonnes différent');
     const liens = (s) => liste(s, /(?:\]\(|href=")([^)"#]*)/g);
-    const versAnglais = f.replace(/(\]\(|href=")\/(?!\/)/g, '$1/en/');
+    const versAnglais = f.replace(/(\]\(|href=")\/(?!\/|textures\/)/g, '$1/en/');
     if (liens(versAnglais) !== liens(e)) dire('liens différents (préfixe /en/ attendu)');
     const nu = (s) => s.replace(/<Ref[^>]*>/g, '').replace(/(\]\(|href=")[^)"]*/g, '');
     if (chiffres(nu(f)) !== chiffres(nu(e))) dire('chiffres différents');

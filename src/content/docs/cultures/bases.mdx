@@ -3,6 +3,7 @@ title: "CropsNH : les bases"
 description: Crop sticks, statistiques, nutriments, croisements, mauvaises herbes et première ferme avec les graines de GTNH 2.9.
 ---
 
+import Flux from '../../../components/Flux.astro';
 import Schema from '../../../components/Schema.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
@@ -124,6 +125,8 @@ Lis la fiche NEI de la graine avant de creuser. Une graine non analysée ne mont
 3. **Prépare le sol et le sub-soil de la plante visée** sous ce crop stick double. Sinon elle n'apparaît jamais.<Ref id="C7637 Q7619" />
 4. **Attends.** Les parents doivent être mûrs à 80 % au moins.<Ref id="Q7609 C7650" />
 
+<Flux id="flux-croisement" legende="Le sol trie toujours en dernier : une plante mal servie n’apparaît pas." />
+
 À chaque cycle, il y a une chance sur trois d'essayer.<Ref id="C7634" /> Le jeu tire alors au sort :
 
 - **Une fois sur deux, une copie** : l'espèce d'un voisin pris au hasard.<Ref id="C7635" />
@@ -151,6 +154,8 @@ La nouvelle graine prend la moyenne de ses parents, arrondie en dessous. Puis ch
 | 101 et plus | 0 à +4 | 0 à +4 | <Ref id="Q7610" /> |
 
 Au-delà de 100, tu ne peux plus que gagner. Seul le Crop Manager y arrive.<Ref id="Q7614" />
+
+<Flux id="flux-statistiques" legende="La boucle des étapes suivantes." />
 
 1. **Choisis une plante rapide.** La Berry de Biomes O' Plenty mûrit en 200 points.<Ref id="C7648 Q7622" /> La quête cite aussi les baies de Natura, le Cactus et le Brown Mushroom.<Ref id="Q7620" />
 2. **Pose un Crop Manager LV** et active l'eau et l'engrais. Voir [Automatiser les cultures](/cultures/automatiser/).
@@ -181,6 +186,8 @@ Un carré de 5 × 5 suffit. Vue de dessus : **P** une plante, **X** un crop stic
 | **C** | P | X | E | X | P |
 | **D** | X | P | X | P | X |
 | **E** | P | X | P | X | P |
+
+<Schema id="cultures-premiere-ferme" legende="Le même plan en volume. Les textures sont génériques : seules les positions comptent." />
 
 1. **Laboure** un carré de 5 × 5 et mets une source d'eau au centre. Elle humidifie la terre, pas les plantes. Couvre-la d'un nénuphar.
 2. **Pose des Crop Sticks sur les cases P** et plante ta meilleure espèce rapide.

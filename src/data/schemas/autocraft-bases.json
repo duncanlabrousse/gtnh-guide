@@ -37,5 +37,74 @@
         ]
       }
     ]
+  },
+  "cpu-refuses": {
+    "alt": "Un Crafting CPU auquel il manque un bloc, puis deux CPU collés l’un à l’autre, puis les mêmes CPU séparés par une case vide.",
+    "symboles": {
+      "P": "cpu-stockage",
+      "O": "cpu-coprocesseur"
+    },
+    "vues": [
+      {
+        "titre": "Refusé : un trou dans le pavé",
+        "etages": [
+          [
+            "CSPP",
+            "..PO"
+          ],
+          [
+            "..PO",
+            "..O."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3.5,
+            "y": 1.9,
+            "z": 1.7,
+            "texte": "Il manque ce bloc"
+          }
+        ]
+      },
+      {
+        "titre": "Refusé : deux CPU collés",
+        "etages": [
+          [
+            "CSPPP",
+            "..PP."
+          ],
+          [
+            "..PO.",
+            "..OP."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 4.5,
+            "y": 1.4,
+            "z": 0.5,
+            "texte": "Second CPU collé"
+          }
+        ]
+      },
+      {
+        "titre": "Accepté : une case d’écart",
+        "etages": [
+          [
+            "CSSSS.",
+            "..P.PP",
+            "..O.PO"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3.5,
+            "y": 1.3,
+            "z": 2,
+            "texte": "Case vide"
+          }
+        ]
+      }
+    ]
   }
 }

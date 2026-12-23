@@ -1,0 +1,31 @@
+{
+  "flux-base-phases": {
+    "titre": "L’ordre des huit phases",
+    "alt": "L’énergie, le contrôleur et les dorsales viennent d’abord. Le stockage rend la base utile, les CPU et l’autocraft suivent, puis l’atelier et les sous-réseaux.",
+    "noeuds": {
+      "p1": {"t":"1. Énergie","s":"Energy Acceptor, Energy Cell","g":"entree"},
+      "p2": {"t":"2. Contrôleur","s":"une colonne"},
+      "p3": {"t":"3. Dorsales","s":"une couleur chacune"},
+      "p4": {"t":"4. Stockage","s":"la base sert déjà","g":"sortie"},
+      "p5": {"t":"5. Crafting CPU","s":"4 canaux"},
+      "p6": {"t":"6. Autocraft","s":"16 canaux"},
+      "p8": {"t":"8. Sous-réseaux"},
+      "p7": {"t":"7. Atelier GregTech","s":"24 canaux"},
+      "a": {"t":"Ferme","s":"1 canal","g":"sortie"},
+      "b": {"t":"Liquides","s":"1 canal","g":"sortie"},
+      "c": {"t":"Ligne de titane","s":"11 canaux","g":"sortie"}
+    },
+    "liens": [
+      ["p1","p2"],
+      ["p2","p3"],
+      ["p3","p4"],
+      ["p4","p5"],
+      ["p5","p6"],
+      ["p6","p7"],
+      ["p7","p8"],
+      ["p8","a"],
+      ["p8","b"],
+      ["p8","c"]
+    ]
+  }
+}

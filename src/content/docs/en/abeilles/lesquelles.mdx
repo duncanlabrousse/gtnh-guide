@@ -1,0 +1,265 @@
+---
+title: Which bees to aim for
+description: Which bee species to breed in GTNH 2.9.3, at which tier, with the exact breeding chains, the required blocks and how they compare to mining, crops and chemistry.
+---
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: getting metals and oil without a mine, from combs.
+- **Recommended tier**: optional before UV. The first real gain is the UV recipe that replaces the platinum line.<Ref id="C12800 C12801 C12802" />
+- **Requirements**: you know how to breed and purify a species. See [Getting started](/en/abeilles/debuter/) and [Breeding](/en/abeilles/croisements/).
+- **Remember**: a bee almost always needs **a block of the metal it produces**, placed under the apiary. So it doesn't unlock a metal, it multiplies it.
+
+## Do you need it?
+
+**No, you can ignore bees until UV.** Every metal on this page has another source. <Conseil /> At EV, crops do better for oil and titanium, with fewer steps.
+
+| Need | Bee | Alternative | Verdict <Conseil /> |
+|---|---|---|---|
+| Oil at EV | Oil | Oil Berry [Industrial Farm](/en/cultures/automatiser/), or a pump | Crops first |
+| Titanium at EV | Titanium | [Titania](/en/cultures/graines/) or [Rutile](/en/lignes/rutile/) | Crops first |
+| Chrome at EV | Chrome | [Chrome and stainless](/en/lignes/chrome-et-inox/) | Skip the bee |
+| Tungsten at IV | Tungsten | Scheelinium or [Tungsten](/en/lignes/tungstene/) | Skip the bee |
+| Platinum, iridium, osmium, palladium | Platinum, Iridium, Osmium | [Platinum line](/en/lignes/platine/) | Line first, bees at UV |
+| Naquadah | Naquadah | [Naquadah line](/en/avance/naquadah/) | The bee doesn't skip the line<Ref id="Q12803" /> |
+| Indium | Indium | The usual lines | Useful: it triples every source<Ref id="Q12804" /> |
+| Kevlar | Kevlar | [Advanced polymers](/en/avance/polymeres-avances/) | Useful in the endgame |
+
+## How to read this page
+
+- **Percentage**: the base chance of the mutation. The pack runs in HARD mode,<Ref id="C12805" /> which multiplies this chance by 0.75.<Ref id="C12806" />
+- **Block**: the block to place under the apiary while breeding. You don't need it afterwards to produce. <Conseil />
+- **Product**: always drops.
+- **Specialty**: only drops if temperature **and** humidity are exactly those of the species.<Ref id="C13013 C13014" /> Climate tolerances are not enough.
+- **Mega**: the specialty only drops in the [Mega Apiary](/en/abeilles/industrialiser/).
+
+At equal percentage, prefer a bee whose useful comb is a **product**. You skip setting up the climate. <Conseil />
+
+## In what order
+
+| Tier | Species | What it gives | Comb | Usefulness <Conseil /> |
+|---|---|---|---|---|
+| EV | **Oil** | Oil | Oil, specialty 75%<Ref id="C12807" /> | Good first target |
+| EV | **Zinc** | Gallium | Gallium, specialty 5%<Ref id="C12808" /> | Step toward Aluminium |
+| EV and IV | **Titanium**, **Chrome**, **Tungsten** | The metal of the same name | Product, 15%<Ref id="C12809 C12810 C12811" /> | Mostly parents |
+| IV | **Platinum** | Platinum Concentrate | Product, 30%<Ref id="C12812" /> | Top-up for the line |
+| IV and LuV | **Iridium** | Iridium and Palladium | Iridium, product 30%; Palladium, specialty 30%<Ref id="C12813 C12814" /> | The best of the metal bees |
+| LuV | **Osmium** | Osmium | Specialty, 30%<Ref id="C12815" /> | For the UV recipe |
+| LuV | **Uranium** | Uranium Comb | Specialty, 15%<Ref id="C12816" /> | Used to craft the climate control |
+| LuV | **Indium** | Indium Comb | Product, 5%<Ref id="C12817" /> | Triples Indium<Ref id="Q12804" /> |
+| LuV | **Naquadah** | Naquadah Comb | Specialty, 15%<Ref id="C12818" /> | Required by the Mutatron |
+| ZPM | **Lutetium** | Lutetium | Product, 15%<Ref id="C12819" /> | Useful |
+| ZPM | **Trinium** | Trinium | Product, 75%<Ref id="C12820" /> | Very good output, long chain |
+| UV and later | **Neutronium** | Neutronium | Product, 2%<Ref id="C12821" /> | Required by the Advanced Mutatron |
+| UHV and later | **Americium**, **Cosmic Neutronium**, **Infinity Catalyst**, **Kevlar** | Endgame materials | Mega: 7.5%, 37.5%, 1.5%, 7.5%<Ref id="C12822 C12823 C12824 C12825 C12826 C12827 C12828 C12829" /> | With the Mega Apiary |
+
+The tier is the one where you can get the required block and process the comb. <Conseil />
+
+Four combs also unlock the gendustry machines:
+
+- **Plutonium**: the Bee Receptacle.<Ref id="C12830" />
+- **Naquadah**: the Power Module and the Mutatron.<Ref id="C12831 C12832" />
+- **Iridium and Uranium**: the Climate Control Module, and so every climate upgrade of the Industrial Apiary.<Ref id="C13042 C13043" />
+- **Neutronium**: the Advanced Mutatron.<Ref id="C12833" />
+
+## The common trunk
+
+Every chain starts from Industrious, Diligent and Majestic. Their tree, with the chances, is in [Breeding](/en/abeilles/croisements/).
+
+The first GregTech species is **Clay**: Industrious + Diligent, 10%, on a block of Clay.<Ref id="C12834 C12835" /> It is a parent of Peat, SlimeBall, Copper, Tin and Moon. Keep a stock of pure drones. <Conseil />
+
+## Oil: the Oil bee
+
+<Flux id="flux-abeilles-oil" legende="The Oil bee chain, from the common trunk." />
+
+| Species | Parents | Chance | Condition | Source |
+|---|---|---|---|---|
+| Rural | Meadows + Diligent | 12% | Plains biome | <Ref id="C12836" /> |
+| SlimeBall | Marshy + Clay | 7% | Congealed Slime | <Ref id="C12837 C12838" /> |
+| Peat | Rural + Clay | 10% | None | <Ref id="C12839" /> |
+| StickyResin | SlimeBall + Peat | 15% | Rubber Wood log | <Ref id="C12840 C12841" /> |
+| Coal | Industrious + Peat | 9% | Block of Coal | <Ref id="C12842 C12843" /> |
+| **Oil** | Coal + StickyResin | 4% | None | <Ref id="C12844" /> |
+
+**Climate to produce**: Damp humidity, Normal temperature.<Ref id="C12845 C12846" /> Set it up in a humid, temperate biome. At EV, you don't have the climate upgrades yet. <Conseil />
+
+**Processing**: a comb goes into the Centrifuge and returns 6 Oil Berry, 1 Oil Drop and wax one time in two.<Ref id="C13093 C13094" /> In the Fluid Extractor, a berry gives 100 L of Oil<Ref id="C13095" /> and the drop 100 L of Heavy Oil.<Ref id="C13096" />
+
+**Output**: one Industrial Apiary at EV, with an x16 acceleration, 6 Production Upgrades and the Blinding trait, puts out about 3,400 combs per hour. That makes 2 million litres of Oil and 340,000 L of Heavy Oil, for about 6,950 EU/t. The setup is detailed in [Industrializing](/en/abeilles/industrialiser/).
+*Math: production = 4 × 1.2^6 = 11.9; 2.8 × 75^0.52 × 19.9^0.52 × 2^0.37 = 162% per cycle; 3,600 ÷ 27.5 s × 16 × 1.62 = 3,390 combs; × 600 L = 2.03 million.*<Ref id="C13048 C13021 C13053 C13054" />
+
+**Comparison**: a single EV Industrial Farm of 31/31/31 Oil Berry puts out 46,800 berries per hour, according to the math in [Automating crops](/en/cultures/automatiser/), which is 4.7 million litres. **The crop gives more than double.** Pick the Oil bee if you want to get into bees anyway. <Conseil />
+
+:::note[What about the Refined bee from ExtraBees?]
+The quest book praises it. Its chain goes through Ancient, Primeval, Oily and Distilled,<Ref id="C12847 C12848 C12849 C12850 C12851" /> and Primeval needs Secluded.
+Its comb is a 10% product,<Ref id="C12852" /> which only gives its oil propolis 60% of the time.<Ref id="C12853" /> The GregTech Oil bee puts out a comb at 75%, worth 700 L. **Take Oil.** <Conseil />
+:::
+
+## Titanium: the metal chain
+
+<Flux id="flux-abeilles-titane" legende="The Titanium bee chain. Each metal needs its own block under the apiary." />
+
+| Species | Parents | Chance | Block | Source |
+|---|---|---|---|---|
+| Copper | Majestic + Clay | 13% | Copper | <Ref id="C12854 C12855" /> |
+| Tin | Clay + Diligent | 13% | Tin | <Ref id="C12856 C12857" /> |
+| Iron | Tin + Copper | 13% | Iron | <Ref id="C12858 C12859" /> |
+| Nickel | Iron + Copper | 13% | Nickel | <Ref id="C12860 C12861" /> |
+| Zinc | Iron + Tin | 13% | Zinc | <Ref id="C12862 C12863" /> |
+| Lead | Coal + Copper | 13% | Lead | <Ref id="C12864 C12865" /> |
+| Aluminium | Nickel + Zinc | 9% | Aluminium | <Ref id="C12866 C12867" /> |
+| Redstone | Industrious + Demonic | 10% | Redstone | <Ref id="C12868 C12869" /> |
+| **Titanium** | Redstone + Aluminium | 5% | Titanium | <Ref id="C12870 C12871" /> |
+
+Demonic is bred in the Nether: Sinister (60%), then Fiendish (40%), then both together (25%).<Ref id="C12872 C12873 C12874" />
+
+**Processing**: 4 combs and 1,536 L of Phthalic Acid give 4 purified titanium ores, at EV.<Ref id="C13066 C13055 C13056 C13068 C13078 C13079" />
+That is 384 L of Phthalic Acid per ore. Titania needs nothing of the sort: **don't aim for this bee for the titanium itself**, but for its descendants. <Conseil />
+*Math: 9 × (128 × 4) ÷ 3 = 1,536 L; ÷ 4 = 384 L.*
+
+## The platinum group
+
+This is the most profitable branch, to prepare between IV and UV. <Conseil />
+
+<Flux id="flux-abeilles-platine" legende="From Titanium to Iridium and Osmium. Iridium and Osmium have the same parents: the block decides." />
+
+| Species | Parents | Chance | Condition | Source |
+|---|---|---|---|---|
+| Lapis | Demonic + Imperial | 10% | Block of Lapis | <Ref id="C12875 C12876" /> |
+| CertusQuartz | Hermitic + Lapis | 10% | Block of Certus Quartz | <Ref id="C12877 C12878" /> |
+| Diamond | CertusQuartz + Coal | 3% | Block of Diamond | <Ref id="C12879 C12880" /> |
+| Ruby | Redstone + Diamond | 5% | Block of Ruby | <Ref id="C12881 C12882" /> |
+| Chrome | Titanium + Ruby | 5% | Block of Chrome | <Ref id="C12883 C12884" /> |
+| **Platinum** | Diamond + Chrome | 5% | Block of Platinum | <Ref id="C12885 C12886" /> |
+| Manganese | Titanium + Aluminium | 5% | Block of Manganese | <Ref id="C12887 C12888" /> |
+| Heroic | Steadfast + Valiant | 6% | Forest biome | <Ref id="C12889" /> |
+| Tungsten | Heroic + Manganese | 5% | Block of Tungsten | <Ref id="C12890 C12891" /> |
+| **Iridium** | Tungsten + Platinum | 5% | Block of Iridium | <Ref id="C12892 C12893" /> |
+| **Osmium** | Tungsten + Platinum | 5% | Block of Osmium | <Ref id="C12894 C12895" /> |
+
+- **Imperial**: Noble + Majestic, 8%.<Ref id="C12896" />
+- **Hermitic**: Monastic + Secluded, 8%. Secluded comes from Monastic + Austere, 12%.<Ref id="C12897 C12898" />
+- **Austere**: Modest + Frugal, 8%. **Frugal**: Modest + Sinister, 16%. Both need a hot and arid climate.<Ref id="C12899 C12900 C12901 C12902" />
+- **Steadfast**: drones found in chests, never a princess.<Ref id="Q12903" />
+
+**Climate to produce**: Platinum and Iridium give their main comb with no setup. The Palladium of the Iridium bee needs a Hellish and Arid climate.<Ref id="C12904 C12905" /> Osmium needs Cold and Arid.<Ref id="C12906 C12907" />
+
+| Comb | Per 4 combs, in the Chemical Reactor | Tier | Source |
+|---|---|---|---|
+| Platinum | 1 Platinum Nugget and 2,000 L of Platinum Concentrate | HV | <Ref id="C13063 C12908 C13082" /> |
+| Iridium | 1 Iridium Nugget and 1,000 L of Acidic Iridium Solution | IV | <Ref id="C13070 C13084" /> |
+| Osmium | 1 Osmium Nugget and 1,000 L of Acidic Osmium Solution | IV | <Ref id="C13071 C13086" /> |
+| Palladium | 4 purified ores | IV | <Ref id="C13072 C13056" /> |
+
+These fluids enter in the middle of the [platinum line](/en/lignes/platine/). So keep your line. 2,000 L of Platinum Concentrate give about 0.7 Platinum.
+*Math: the Platinum page gets 2.9 Platinum from 8,100 L; 2.9 × 2,000 ÷ 8,100 = 0.72.*
+
+### At UV: skip the platinum line
+
+The Quantum Force Transformer (QFT) takes 32 combs of each: Platinum, Palladium, Osmium and Iridium. It returns **4 stacks of each molten metal**, with a Platinum Group Catalyst, at UV.<Ref id="C12800 C12801 C12909 C12802" />
+That is 8 ingots of each metal per set of 4 combs.
+*Math: 4 × 64 = 256 ingots;<Ref id="C12910" /> 256 ÷ 32 = 8.*
+
+This is why you breed Platinum, Iridium and Osmium ahead of time: three species are enough, because Iridium also gives the Palladium. <Conseil />
+
+## The nuclear branch and naquadah
+
+<Flux id="flux-abeilles-naquadah" legende="From Platinum to Naquadah, Lutetium and Neutronium." />
+
+| Species | Parents | Chance | Condition | Source |
+|---|---|---|---|---|
+| Uranium | Avenging + Platinum | 3% | Block of Uranium | <Ref id="C12911 C12912" /> |
+| Emerald | Olivine + Diamond | 4% | Block of Emerald | <Ref id="C12913 C12914" /> |
+| Plutonium | Uranium + Emerald | 3% | Block of Plutonium | <Ref id="C12915 C12916" /> |
+| **Naquadah** | Plutonium + Iridium | 3% | Block of Naquadah | <Ref id="C12917 C12918" /> |
+| Naquadria | Plutonium + Iridium | 0.8% | Block of Naquadria | <Ref id="C12919 C12920" /> |
+| Thorium | Coal + Uranium | 3% | Block of Thorium | <Ref id="C12921 C12922" /> |
+| **Lutetium** | Thorium + Rotten | 1% | Block of Lutetium | <Ref id="C12923 C12924" /> |
+| Americium | Lutetium + Chrome | 1.25% | Block of Americium | <Ref id="C12925 C12926" /> |
+| **Neutronium** | Naquadria + Americium | 1% | Block of Neutronium | <Ref id="C12927 C12928" /> |
+
+- **Olivine**: CertusQuartz + Ended, 5%.<Ref id="C12929" />
+- **Avenging**: Vengeful + Vindictive, 4%. Vengeful comes from Monastic + Vindictive, 8%. Vindictive comes from Monastic + Demonic, 4%.<Ref id="C12930 C12931 C12932" />
+
+| Comb | Climate required to produce | Processing, 4 combs | Source |
+|---|---|---|---|
+| Uranium | Cold, Normal humidity | 4 purified ores, EV | <Ref id="C12933 C12934 C13067" /> |
+| Plutonium | Icy, Normal humidity | Keep the combs for the Bee Receptacle <Conseil /> | <Ref id="C12935 C12936" /> |
+| Naquadah | Icy and Arid | 4 purified ores, IV | <Ref id="C12937 C12938 C13073" /> |
+| Naquadria | Icy and Arid | 4 purified ores, LuV | <Ref id="C12939 C12940 C13075" /> |
+| Thorium | None, 75% product | 4 purified ores, MV | <Ref id="C12941 C13061" /> |
+| Lutetium | None, 15% product | 4 purified ores, IV | <Ref id="C12819 C13074" /> |
+| Neutronium | None, 2% product | 1 nugget and 4 molten ingots, UHV | <Ref id="C12821 C13077 C13088" /> |
+
+Breed Naquadah for the Mutatron, not to replace your line: the purified ore still has to go through it.<Ref id="Q12803" /> <Conseil />
+
+## Trinium: the space chain
+
+Each mutation is done on site, in the right dimension. Bring an apiary, power and the required block. <Conseil />
+
+<Flux id="flux-abeilles-trinium" legende="The space chain up to Trinium. The second parent is written on the arrow." />
+
+| Species | Parents | Chance | Where | Block | Source |
+|---|---|---|---|---|---|
+| Space | Industrious + Heroic | 10% | Icy climate | None | <Ref id="C12942 C12943" /> |
+| Moon | Space + Clay | 25% | Moon | Moon block | <Ref id="C12944 C12945" /> |
+| Mars | Moon + Iron | 20% | Mars | Mars block | <Ref id="C12946 C12947" /> |
+| Desh | Mars + Titanium | 9% | Mars | Desh | <Ref id="C12948 C12949 C12950" /> |
+| Jupiter | Mars + Desh | 15% | Asteroids | Ledox | <Ref id="C12951 C12952 C12953" /> |
+| Callisto | Jupiter + Artic | 15% | Callisto | Callisto block | <Ref id="C12954 C12955" /> |
+| Ledox | Callisto + Lead | 7% | Europa | Ledox | <Ref id="C12956 C12957 C12958" /> |
+| Saturn | Jupiter + Ledox | 12.5% | Asteroids | Quantium | <Ref id="C12959 C12960 C12961" /> |
+| Enceladus | Saturn + Chrome | 12.5% | Enceladus | Enceladus block | <Ref id="C12962 C12963" /> |
+| **Trinium** | Enceladus + Iridium | 4% | Enceladus | Trinium | <Ref id="C12964 C12965 C12966" /> |
+
+Check in NEI the exact variant of the Moon, Mars, Callisto and Enceladus blocks.
+A Trinium comb gives one purified ore, at ZPM.<Ref id="C13076 C13055 C13056" />
+
+## The other useful targets
+
+- **Indium**: Lead + Osmium, 1%, on Venus, with a block of Indium.<Ref id="C12967 C12968 C12969" /> The other route is Silver + Osmium, 1%, in the Bedrock dimension.<Ref id="C12970 C12971" /> The first opens at LuV, the second at IV.<Ref id="Q12972" />
+- **Netherite**: Demonic + Diamond, 3%. The comb is a 10% specialty.<Ref id="C12973 C12974" /> Its use is described in [LuV](/en/progression/luv/).
+- **Kevlar**: Oil + InfinityCatalyst, 4%, on a UHV Replicator.<Ref id="C12975 C12976" /> 24 combs feed a QFT recipe at UIV.<Ref id="C12977 C12978" />
+- **Cosmic Neutronium**: Neutronium + BarnardaF, 0.7%.<Ref id="C12979" /> **Infinity Catalyst**: DOB + CosmicNeutronium, 0.3%.<Ref id="C12980" /> Do these in the Mutatron or the Advanced Mutatron, not by hand. <Conseil />
+
+## Recommended
+
+<Recommande>
+
+- **Prepare the common trunk once and for all.** Keep a princess and a stack of pure drones of Industrious, Diligent, Majestic, Clay and Coal. <Conseil />
+- **Keep a block of each metal in a chest near the apiaries.** You reuse it on every new attempt. <Conseil />
+- **At EV, stop at Oil and Zinc**, then come back to bees at LuV. <Conseil />
+- **Between LuV and UV, do Platinum, Iridium and Osmium.** Their combs can be stored while waiting for the QFT. <Conseil />
+- **Copy the good traits first**, then start production. See [Industrializing](/en/abeilles/industrialiser/).
+
+</Recommande>
+
+## Avoid
+
+<AEviter>
+
+- **Breeding Titanium or Tungsten for the metal.** Each ore costs Phthalic Acid, while a crop needs none. <Conseil />
+- **Counting on the Naquadah bee to skip the line.** It can't.<Ref id="Q12803" />
+- **Aiming for Americium or Kevlar without a Mega Apiary.** Their comb drops nowhere else.<Ref id="C12823 C12829" />
+- **Following the Oily and Refined chain.** It is longer and yields less than the Oil bee.
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| The mutation never happens | Wrong block under the apiary, or wrong dimension | Reread the Condition column, then NEI |
+| You get Osmium instead of Iridium | Same parents, only the block changes<Ref id="C12893 C12895" /> | Place a block of Iridium |
+| The bee lives, but no useful comb | It's a specialty, and the climate isn't exact<Ref id="C13013" /> | Change biome or set the climate |
+| Combs pile up unprocessed | Missing acid or tier too low | See [Industrializing](/en/abeilles/industrialiser/) |
+
+## Sources
+
+<Sources />

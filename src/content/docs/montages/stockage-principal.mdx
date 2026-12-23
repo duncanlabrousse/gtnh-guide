@@ -4,6 +4,7 @@ description: Construire le stockage d'une base EV, puis IV. Combien de ME Drives
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -102,6 +103,8 @@ D'après le wiki, les Storage Bus sur stockage externe restent plus lourds pour 
 | Général | ME Drives, cellules 16k | 0 | aucun | aucune | |
 | Anciens coffres | Storage Bus | −10 | aucun | aucune | Extract Only |
 
+<Flux id="flux-mur-entree" legende="Un niveau plein compte comme un non : l’objet descend. Les anciens coffres, en Extract Only, ne reçoivent rien." />
+
 Ce qui entre va d'abord à la priorité la plus haute. Ce qui sort vient d'abord de la plus basse.<Ref id="C37 C38" />
 Les nombres sont un exemple : seul l'ordre compte. La Priority Card règle toute une rangée de bus d'un clic.<Ref id="Q409" />
 
@@ -144,6 +147,8 @@ Change les cellules sans rien perdre : pose les nouvelles, puis vide les ancienn
 - **Les fluides** ont leur page : [Réserves de liquides](/montages/reserves-de-liquides/).
 
 ## Migrer depuis tes coffres
+
+<Flux id="flux-mur-migration" />
 
 1. **Finis les phases 1 à 3** et teste-les. La migration ne commence qu'après.
 2. **Retire à la main les objets à NBT** : outils usés, armures, livres. Ils vont en quarantaine ou à la poubelle.

@@ -1,0 +1,44 @@
+{
+  "flux-fluides-interface": {
+    "titre": "La bonne et la mauvaise Interface",
+    "alt": "Dans une ME Dual Interface, le fluide arrive tel quel et le produit revient. Dans une ME Interface ordinaire, il devient un Fluid Packet que la machine ne sait pas lire.",
+    "noeuds": {
+      "p": {"t":"Pattern avec un fluide","g":"entree"},
+      "q": {"t":"Dans quel bloc ?","g":"choix"},
+      "i": {"t":"ME Interface","g":"verrou"},
+      "d": {"t":"ME Dual Interface"},
+      "k": {"t":"Fluid Packet","s":"un objet, pas un fluide","g":"produit"},
+      "m": {"t":"Machine","s":"objets et fluides reçus"},
+      "x": {"t":"Machine à l’arrêt","s":"décode avec le ME Fluid Packet Decoder","g":"verrou"},
+      "r": {"t":"Produit au réseau","s":"par la même Dual Interface","g":"sortie"}
+    },
+    "liens": [
+      ["p","q"],
+      ["q","i","ordinaire"],
+      ["q","d","Dual"],
+      ["i","k"],
+      ["d","m"],
+      ["k","x"],
+      ["m","r"]
+    ]
+  },
+  "flux-fluides-stock": {
+    "titre": "Où ranger ce fluide ?",
+    "alt": "Un tank déjà en place se lit avec un ME Fluid Storage Bus. Sinon, un gros volume prend une cellule simple et les petites quantités partagent une Multi-Fluid.",
+    "noeuds": {
+      "f": {"t":"Un fluide à garder","g":"entree"},
+      "a": {"t":"Tu as déjà un tank ?","g":"choix"},
+      "sa": {"t":"ME Fluid Storage Bus","s":"1 canal par tank","g":"sortie"},
+      "b": {"t":"Gros volume ?","g":"choix"},
+      "sb": {"t":"ME Fluid Storage Cell","s":"1 fluide","g":"sortie"},
+      "sc": {"t":"ME Multi-Fluid Cell","s":"5 fluides, tungstensteel","g":"sortie"}
+    },
+    "liens": [
+      ["f","a"],
+      ["a","sa","oui"],
+      ["a","b","non"],
+      ["b","sb","oui"],
+      ["b","sc","non"]
+    ]
+  }
+}

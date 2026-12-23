@@ -4,6 +4,7 @@ description: Build the base's tank wall as a subnet, link it to the ME network, 
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -65,6 +66,10 @@ A tank keeps its contents when you take it down with a wrench. While sneaking, t
 The quest book considers cells cheaper and lets you choose.<Ref id="Q2100" />
 My split: the tank wall for the dozen fluids consumed in bulk and drawn by pipe, cells for everything else. <Conseil />
 
+The same split, drawn:
+
+<Flux id="flux-liquides-contenant" legende="The buffer tank comes on top of the wall, it doesn't replace it." />
+
 ### The big multiblock reservoirs
 
 Two exist in 2.9.3:
@@ -81,7 +86,7 @@ For the 16 tank wall of the plan:
 | Block | Quantity | Role |
 |---|---|---|
 | Super Tank or Quantum Tank | 16 | One per fluid, or several for a heavily consumed fluid |
-| ME Fluid Storage Bus<Ref id="C2119" /> | 17 | 16 on the tanks, 1 on the main network side |
+| ME Fluid Storage Bus<Ref id="C2119 C2121" /> | 17 | 16 on the tanks, 1 on the main network side |
 | ME Controller | 1 | The subnet goes over 8 channels<Ref id="C07" /> |
 | ME Dual Interface<Ref id="C2125" /> | 1 | The door between the two networks |
 | ME Smart Cable, a separate color | 13 | The two lines of the subnet |
@@ -90,6 +95,10 @@ For the 16 tank wall of the plan:
 The ME Dual Interface depends on the rank 1 fluid processor.<Ref id="Q2107" /> Recipes: check in NEI.
 
 ## Overall plan
+
+Before the block plan, the path of a fluid:
+
+<Flux id="flux-liquides-chemin" legende="The priority bus works both ways: the Export Bus draws from the wall along the same path." />
 
 <Schema id="mur-de-tanks" legende="Three levels: tanks, cables, tanks. Each green cable block carries two buses, one towards the tank below, the other towards the one above. The white part is the Quartz Fiber." />
 
@@ -177,6 +186,8 @@ In Overflow Voiding Mode, a full tank reports that it accepted everything and de
 ## Overflow and thresholds
 
 When all the tanks of a fluid are full, the subnet refuses the surplus. It stays in the main network, or blocks the machine producing it. Three answers:
+
+<Flux id="flux-liquides-surplus" />
 
 - **A backup cell.** An ME Fluid Storage Cell at lower priority receives what the wall refuses.<Ref id="C37" />
 - **Destroy the surplus.** Turn on Overflow Voiding Mode on the tank: once full, it destroys what comes in excess.<Ref id="C2115" /> Keep it for worthless byproducts.

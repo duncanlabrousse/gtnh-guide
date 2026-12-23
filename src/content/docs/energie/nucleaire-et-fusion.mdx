@@ -4,6 +4,7 @@ description: Réacteurs IC2, LFTR, échangeurs de chaleur, Large Naquadah Reacto
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -80,6 +81,8 @@ AE2 garde des barres neuves en stock, remplit le réacteur, retire les barres é
 
 <Schema id="boucle-thorium" legende="Une des six Reactor Chambers va sous le réacteur : elle n'est pas dessinée." />
 
+<Flux id="flux-nuc-thorium" legende="Le vrai produit est le Lutetium : l’énergie paie le fonctionnement." />
+
 | Étape | Machine | Entrées | Sorties | Source |
 |---|---|---|---|---|
 | 1. Barre simple | Canning Machine | 1 barre vide (Fuel Rod), 3 Thorium Dust | 1 Fuel Rod (Thorium) | <Ref id="C5610" /> |
@@ -115,6 +118,8 @@ Le code d'IC2 n'est pas public. L'accès des bus aux emplacements du réacteur v
 ## Chaleur vers vapeur : fluid nuke et échangeurs
 
 Un réacteur à EU direct subit une pénalité de 50 %.<Ref id="Q5617" /> Entouré d'un cube 5 × 5 × 5 de Reactor Pressure Vessels, il devient un fluid nuke. Il ne sort alors aucun EU, seulement du Hot Coolant.<Ref id="Q5616" /> Un échangeur en fait de la vapeur pour des turbines.
+
+<Flux id="flux-nuc-vapeur" />
 
 | Échangeur | Accès | Hot Coolant par seconde | Sans eau distillée | Source |
 |---|---|---|---|---|
@@ -210,6 +215,8 @@ Le plasma d'Helium vaut 81 920 EU par litre, celui de Tin 150 000.<Ref id="C5684
 ### Le vrai goulot : le gaz et les turbines
 
 Le Deuterium et le Tritium viennent de la Centrifuge.
+
+<Flux id="flux-nuc-fusion" legende="Le calcul des débits est détaillé sous la liste." />
 
 - 160 L d'Hydrogen donnent 40 L de Deuterium en 8 s.<Ref id="C5688" />
 - 160 L de Deuterium donnent 40 L de Tritium en 8 s.<Ref id="C5689" />

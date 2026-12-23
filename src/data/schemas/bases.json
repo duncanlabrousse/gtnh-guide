@@ -1,7 +1,11 @@
 {
   "cultures-croisement": {
     "alt": "Trois étages de 3 × 3 blocs. En bas, un seul bloc de sub-soil au centre. Au milieu, une dalle de soil. En haut, un Crop Sticks double au centre, entouré de quatre Crop Sticks portant des plantes mûres au nord, au sud, à l’est et à l’ouest.",
-    "symboles": { "o": "coil", "P": "coffre:s", "X": "generateur:s" },
+    "symboles": {
+      "o": "coil",
+      "P": "coffre:s",
+      "X": "generateur:s"
+    },
     "noms": {
       "o": "Sub-soil : deux blocs sous les Crop Sticks",
       "#": "Soil : terre labourée, pierre… selon la plante",
@@ -12,14 +16,96 @@
       {
         "titre": "Un poste de croisement",
         "etages": [
-          ["...", ".o.", "..."],
-          ["###", "###", "###"],
-          [".P.", "PXP", ".P."]
+          [
+            "...",
+            ".o.",
+            "..."
+          ],
+          [
+            "###",
+            "###",
+            "###"
+          ],
+          [
+            ".P.",
+            "PXP",
+            ".P."
+          ]
         ],
         "etiquettes": [
-          { "x": 1, "y": 3.3, "z": 1, "texte": "Crop Sticks double" },
-          { "x": 2.6, "y": 2.9, "z": 1, "texte": "Parent" },
-          { "x": 1, "y": 0.3, "z": 2.2, "texte": "Sub-soil" }
+          {
+            "x": 1,
+            "y": 3.3,
+            "z": 1,
+            "texte": "Crop Sticks double"
+          },
+          {
+            "x": 2.6,
+            "y": 2.9,
+            "z": 1,
+            "texte": "Parent"
+          },
+          {
+            "x": 1,
+            "y": 0.3,
+            "z": 2.2,
+            "texte": "Sub-soil"
+          }
+        ]
+      }
+    ]
+  },
+  "cultures-premiere-ferme": {
+    "alt": "Un carré de 5 × 5 blocs de terre labourée avec une source d’eau au centre. Au-dessus, les plantes et les crop sticks doubles alternent comme sur un damier.",
+    "symboles": {
+      "P": "coffre:s",
+      "X": "generateur:s",
+      "o": "tank"
+    },
+    "noms": {
+      "#": "Terre labourée",
+      "o": "Source d’eau",
+      "P": "Crop Sticks avec une plante",
+      "X": "Crop Sticks double"
+    },
+    "vues": [
+      {
+        "titre": "La première ferme en damier",
+        "etages": [
+          [
+            "#####",
+            "#####",
+            "##o##",
+            "#####",
+            "#####"
+          ],
+          [
+            "PXPXP",
+            "XPXPX",
+            "PX.XP",
+            "XPXPX",
+            "PXPXP"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 1.9,
+            "z": 2.5,
+            "texte": "Eau"
+          },
+          {
+            "x": 0.5,
+            "y": 2.6,
+            "z": 0.5,
+            "texte": "Plante"
+          },
+          {
+            "x": 4.5,
+            "y": 2.6,
+            "z": 3.5,
+            "texte": "Crop stick double"
+          }
         ]
       }
     ]

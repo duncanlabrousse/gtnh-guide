@@ -4,6 +4,7 @@ description: Du terrain vide à la base qui tourne. Un réseau principal, ses do
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -97,6 +98,10 @@ Le pack multiplie par 10 les consommations d'AE2, et 1 EU vaut 2 AE.<Ref id="C12
 
 La ligne de titane n'est pas comptée ici. Ajoute aussi les canaux en transit dans les câbles et l'énergie des crafts.<Ref id="C10" /> Prévois le double : une ligne de 1 A en EV, soit 2 048 EU/t, couvre la base avec de la marge.<Ref id="C2304" /> <Conseil />
 Le Network Tool affiche la consommation réelle : c'est lui qui a le dernier mot.<Ref id="Q212" />
+
+Les huit phases s’enchaînent ainsi. Teste chacune avant la suivante :
+
+<Flux id="flux-base-phases" legende="Les canaux sont ceux du tableau des faces." />
 
 ## Phase 1 : l'énergie
 

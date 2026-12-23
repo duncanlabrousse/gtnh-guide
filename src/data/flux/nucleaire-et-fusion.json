@@ -1,0 +1,82 @@
+{
+  "flux-nuc-thorium": {
+    "titre": "La boucle de Thorium, pour un cycle",
+    "alt": "Le Thorium et des barres vides donnent 10 barres quad. Le réacteur les brûle en 13 h 53, puis la Thermal Centrifuge rend du Lutetium, du fer et un tiers du Thorium.",
+    "noeuds": {
+      "v": {"t":"40 barres vides","s":"à refaire à chaque cycle","g":"entree"},
+      "t": {"t":"120 Thorium Dust","s":"dont 80 neufs","g":"entree"},
+      "c": {"t":"Canning Machine","s":"40 barres simples"},
+      "l": {"t":"60 Long Steel Rods","g":"entree"},
+      "a": {"t":"Assembling Machine","s":"circuit 4, 10 barres quad"},
+      "r": {"t":"Réacteur IC2","s":"1 920 EU/t pendant 13 h 53"},
+      "q": {"t":"10 barres épuisées","g":"produit"},
+      "h": {"t":"Thermal Centrifuge"},
+      "lu": {"t":"20 Lutetium","g":"sortie"},
+      "fe": {"t":"60 Iron","g":"produit"},
+      "th": {"t":"40 Thorium","g":"produit"}
+    },
+    "liens": [
+      ["v","c"],
+      ["t","c"],
+      ["c","a"],
+      ["l","a"],
+      ["a","r"],
+      ["r","q"],
+      ["q","h"],
+      ["h","lu"],
+      ["h","fe"],
+      ["h","th"],
+      ["th","t","","retour"]
+    ]
+  },
+  "flux-nuc-vapeur": {
+    "titre": "De la chaleur aux turbines",
+    "alt": "Le fluid nuke chauffe le coolant, l’échangeur en tire de la Superheated Steam, qui passe dans deux turbines. Sans eau distillée, l’échangeur explose.",
+    "noeuds": {
+      "n": {"t":"Fluid nuke","s":"aucun EU direct","g":"entree"},
+      "h": {"t":"Hot Coolant","s":"1 600 L/s au plus par LHE","g":"produit"},
+      "w": {"t":"Eau distillée","s":"coupure : explosion","g":"verrou"},
+      "x": {"t":"Large Heat Exchanger"},
+      "s": {"t":"Superheated Steam","g":"produit"},
+      "a": {"t":"Large HP Steam Turbine","s":"1 EU par litre"},
+      "b": {"t":"Large Steam Turbine","s":"0,5 EU par litre"},
+      "e": {"t":"Courant","s":"fois le rendement du rotor","g":"sortie"}
+    },
+    "liens": [
+      ["n","h"],
+      ["h","x"],
+      ["w","x"],
+      ["x","s"],
+      ["s","a"],
+      ["a","b","vapeur"],
+      ["a","e"],
+      ["b","e"]
+    ]
+  },
+  "flux-nuc-fusion": {
+    "titre": "Nourrir un MK I au Deuterium-Tritium",
+    "alt": "Les Centrifuges tirent le Deuterium de l’Hydrogen, puis le Tritium d’une partie du Deuterium. Le réacteur en fait du plasma d’Helium, que les turbines changent en courant.",
+    "noeuds": {
+      "h": {"t":"Hydrogen","s":"3 125 L/s","g":"entree"},
+      "c1": {"t":"Centrifuge","s":"160 L donnent 40 L"},
+      "d": {"t":"Deuterium","s":"781 L/s","g":"produit"},
+      "c2": {"t":"Centrifuge","s":"160 L donnent 40 L"},
+      "t": {"t":"Tritium","s":"156 L/s","g":"produit"},
+      "s": {"t":"Energy Hatches","s":"40 M EU au démarrage","g":"verrou"},
+      "f": {"t":"Fusion Reactor MK I"},
+      "p": {"t":"Plasma d’Helium","s":"640 000 EU/t avant turbines","g":"produit"},
+      "u": {"t":"8 turbines à plasma","s":"en LuV, 960 000 EU/t à 150 %","g":"sortie"}
+    },
+    "liens": [
+      ["h","c1"],
+      ["c1","d"],
+      ["d","c2","625 L/s"],
+      ["c2","t"],
+      ["d","f","156 L/s"],
+      ["t","f"],
+      ["s","f"],
+      ["f","p"],
+      ["p","u"]
+    ]
+  }
+}

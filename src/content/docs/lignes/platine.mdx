@@ -3,6 +3,7 @@ title: "Platline : platine, palladium et métaux du groupe"
 description: La platline en 2.9.3, par étapes. D'abord la boucle de platine en EV, puis le palladium, puis rhodium, ruthénium, iridium et osmium, avec recettes, bilan et sous-réseaux AE2.
 ---
 
+import Flux from '../../../components/Flux.astro';
 import Schema from '../../../components/Schema.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
@@ -46,6 +47,8 @@ Les plants Platina multiplient les minerais de platine, mais laissent un surplus
 :::
 
 ## Étape 1 : la boucle de platine
+
+<Flux id="flux-platine" legende="Quantités pour un Platinum. En pointillés, les 7,6 poudres et les deux fluides qui refont l’Aqua Regia." />
 
 Sauf mention contraire, les recettes sont LV. Les circuits comptent : prends les grandes recettes, les petites sortent en Tiny Dust.<Ref id="C6831 C6841" />
 
@@ -109,6 +112,8 @@ Pour **60 Platinum par heure**, une machine HV par étape suffit. Le LCR divise 
 | H. Rallonge | LCR, circuit 1 | 1 Palladium Metallic Powder, 1 000 L d'Ammonia | 1 000 L de Palladium Enriched Ammonia | 12,5 s | <Ref id="C6866 C6865 C6867" /> |
 | I. Final | LCR | 4 Reprecipitated Palladium, 4 000 L de Formic Acid | 2 Palladium Dust, 4 000 L d'Ammonia, 1 000 L d'Ethylene, 1 000 L d'eau | 12,5 s | <Ref id="C6868 C6870 C6869 C6871 C6872" /> |
 
+<Flux id="flux-palladium" legende="Le régime normal, après l’amorçage au circuit 2. En pointillés, la poudre rendue à F et le liquide refait en H." />
+
 **La poudre se multiplie.** Chaque recette F prend 9 poudres et en rend 16 × 0,95 = 15,2. L'amorçage ne sert donc qu'une fois. Ensuite, le surplus part en H pour refaire du liquide.
 
 | Pour 1 Palladium | Quantité |
@@ -128,6 +133,8 @@ Le lingot de Palladium demande un EBF à 1 828 K.<Ref id="C6984" /> Mais la plus
 ## Étape 3 : rhodium, ruthénium, osmium, iridium
 
 Tout part du Platinum Residue. Une seule recette d'EBF ouvre deux voies : le Rhodium part en fluide, les trois autres restent en poudre.
+
+<Flux id="flux-platine-residu" legende="Vue d’ensemble du tableau suivant. Chaque branche y est détaillée recette par recette." />
 
 | Branche | Machine | Entrées | Sorties | Durée et tier | Réf. |
 |---|---|---|---|---|---|

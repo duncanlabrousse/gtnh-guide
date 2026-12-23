@@ -4,6 +4,7 @@ description: Isoler une ferme ou une machine dans son propre réseau AE2, et la 
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -39,12 +40,16 @@ Une Interface ne pousse rien dans une Interface de son propre réseau.<Ref id="C
 - **Un appareil ne doit pas tout voir.** L'Advanced Stocking Input Bus (ME), par exemple, aspire ce qu'il trouve.<Ref id="Q10" />
 - **Tu veux trier** sans tuyaux : voir plus bas.
 
+<Flux id="flux-sous-choix" />
+
 **Passe-t'en** quand un bus ou une hatch ME de GregTech fait déjà le travail,<Ref id="Q08" /> ou quand une ME Interface en bloc touche toutes les machines à servir.<Ref id="Q25" />
 Chaque sous-réseau est un montage de plus à dépanner. <Conseil />
 
 ## Montage : le stockage local d'une ferme
 
 <Schema id="sous-reseau-ferme" legende="En vert, le sous-réseau. Il ne touche le réseau principal, en cyan, que par le Storage Bus et la Quartz Fiber, la pièce blanche." />
+
+<Flux id="flux-sous-ferme" />
 
 1. **Pose le ME Drive du sous-réseau.** Partitionne ses cellules sur les produits de la ferme.<Ref id="G910" />
 2. **Colle une ME Interface à la sortie de la ferme**, sur le même câble vert. Ce qu'elle reçoit part dans le Drive.
@@ -76,6 +81,8 @@ Plus tard, le Crafting Input Bus (ME) remplace ce montage : voir [Multiblocs](/a
 ## Trier sans tuyaux
 
 Un sous-réseau de tri n'a aucun Drive. Ses seuls stockages sont des Storage Bus, chacun sur un coffre ou une machine.<Ref id="G902" />
+
+<Schema id="sous-reseau-tri" legende="En vert, le sous-réseau de tri : une ME Interface à l’entrée, quatre Storage Bus, un coffre par destination. Le dernier bus, sans filtre, reçoit ce que les autres refusent. La Quartz Fiber, la pièce blanche, prend l’énergie du réseau principal." />
 
 - **Entrée** : une ME Interface ou un Import Bus.
 - **Sorties** : un Storage Bus filtré par destination. La priorité la plus haute est servie d'abord.<Ref id="C37" />

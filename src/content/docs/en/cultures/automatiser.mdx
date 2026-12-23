@@ -3,6 +3,7 @@ title: Automating crops
 description: Crop Manager, Crop Breeder and Industrial Farm in GTNH 2.9, with the step by step build, the AE2 subnet, the stock cap and the flow rate math.
 ---
 
+import Flux from '../../../../components/Flux.astro';
 import Schema from '../../../../components/Schema.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
@@ -45,6 +46,8 @@ It sits in the field and works around itself. Its recipe needs Robot Arms, a Sen
 
 *Math: radius 3 + 2 × tier, so 11 for EV and 2 × 11 + 1 = 23.*<Ref id="C8000 C8001" />
 
+<Schema id="cultures-crop-manager" legende="Neither the roof nor the floor is drawn. The fertilizer goes in the machine's inventory." />
+
 1. **Place it in the center of the field**, under a roof: it hates rain.<Ref id="Q8010" />
 2. **Open the interface and turn on water, fertilizer and Weed-EX.** Only harvesting is on at first.<Ref id="C8004 C8005" />
 3. **Bring water** through a pipe, and fertilizer into its inventory.
@@ -69,6 +72,8 @@ Each harvest costs one eighth of the tier voltage, each care action one thirty-s
 **The cheapest option** is still a field with a Crop Manager, fertilizer above 100 and double crop sticks: two parents at 31 give children at 31, without Enriched Fertilizer. <Conseil />
 
 ## Enriched Fertilizer
+
+<Flux id="flux-engrais" legende="The magnesium recipe." />
 
 In the MV Mixer: 1,000 L of Fertilizer, 3 Magnesium Dust, 2 Calcium Dust, 1 Saltpeter Dust and 1 Sulfur Dust give 1,000 L.<Ref id="C8050" /> You can replace the magnesium with 3 Phosphate Dust.
 A solid Fertilizer gives 144 L in the Fluid Extractor.<Ref id="C8051" /> The enriched version is ten times stronger.<Ref id="C8052" />
@@ -176,6 +181,8 @@ The biome module goes in with the **machine off**.<Ref id="Q8007" /> The base mo
 ## Integrating it into AE2
 
 A farm does not know how to stop: the storage has to block it. The principle is that of [subnets](/en/ae2/sous-reseaux/).
+
+<Flux id="flux-ferme" legende="Quantities for a full EV farm. Dashed lines show what happens when the cell is full." />
 
 1. **Output Bus (ME)** at the back of the farm, connected to a cable of another color.<Ref id="C800" />
 2. **Local ME Drive** with a single 1k cell, partitioned to the leaf. It stops at 8,128 leaves.<Ref id="C400 C404 C412" />

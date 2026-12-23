@@ -3,6 +3,7 @@ title: Circuits et cleanroom
 description: Familles de circuits, Cleanroom, wafers, cartes et composants SMD en 2.9.3, puis un atelier de circuits en sous-réseau AE2 avec ses stocks minimum.
 ---
 
+import Flux from '../../../components/Flux.astro';
 import Schema from '../../../components/Schema.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
@@ -70,6 +71,8 @@ Une recette à 600 EU/t dépasse le HV (512) et une recette à 2 400 dépasse l'
 
 ## Dans quel ordre automatiser
 
+<Flux id="flux-circuits-ordre" legende="En rouge, le verrou : sans Mainframe, pas de Circuit Assembler EV, donc pas de Nano." />
+
 1. **Better Circuit Board, CPU et RAM.** Tout le reste en dépend.
 2. **Workstation, puis Mainframe.** Les recettes s'arrêtent au HV. Le Circuit Assembler EV demande des circuits IV : le Mainframe l'ouvre.<Ref id="C7230 C7233 Q7208" />
 3. **Composants SMD.** Ils deviennent obligatoires en EV.<Ref id="Q7214" />
@@ -83,6 +86,8 @@ Garde la chaîne Integrated en marche après l'étape 4. Elle fournit encore les
 ## La Cleanroom
 
 ### Construire
+
+<Schema id="cleanroom" legende="Utilise les boutons d’étage pour voir l’intérieur. Le câble du bas alimente les Circuit Assemblers à travers les Machine Hulls ; celui du haut, séparé, alimente l’Energy Hatch de la salle." />
 
 1. Vise une salle de **5 × 5 × 5** pour commencer.<Ref id="Q7202" /> Les limites vont de 3 × 4 × 3 à 15 × 15 × 15, en rectangle si tu veux.<Ref id="C7270" />
 2. Fais le plafond en **Filter Machine Casing**, sauf ses bords, en **Plascrete**. Le reste est en Plascrete.<Ref id="Q7200" />
@@ -125,6 +130,8 @@ Un hatch HV ou plus raccourcit cette durée.<Ref id="C7275 Q7218" />
 Une machine simple refuse une recette de Cleanroom si la salle est absente ou à 0 %.<Ref id="C7290" /> Un Large Chemical Reactor, lui, fait ces recettes dehors.<Ref id="Q7217" />
 
 ## Les wafers
+
+<Flux id="flux-wafers" legende="Exemple avec la boule au phosphore. Un wafer gravé de CPU va soit à la découpe, soit au NanoCPU Wafer." />
 
 ### 1. La boule, à l'EBF
 

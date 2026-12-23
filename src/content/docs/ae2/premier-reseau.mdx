@@ -4,6 +4,7 @@ description: Les prérequis du livre de quêtes, la liste de blocs et l'ordre de
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -31,6 +32,10 @@ Aucune recette n'est détaillée ici : elles sont à vérifier dans NEI. Voici l
 | 4. Fluix Crystal | Redstone, Nether Quartz et Charged Certus Quartz Crystal<Ref id="Q207" /> | Machine : à vérifier dans NEI |
 | 5. Processeurs | 8 Logic, 8 Calculation et 8 Engineering Processors<Ref id="Q209" /> | Inscriber, Advanced Inscriber ou Assembler GregTech<Ref id="Q208" /> |
 | 6. Cellules | Un composant de stockage et un ME Storage Housing<Ref id="Q216" /> | Le même processeur de rang 1 sert aux 1k et aux 4k<Ref id="Q215" /> |
+
+Deux chaînes avancent en parallèle. Les presses sont le verrou : sans elles, pas de processeur.
+
+<Flux id="flux-premier-prerequis" />
 
 ### Les météorites et les presses
 
@@ -82,6 +87,10 @@ Le livre de quêtes monte la même chose en plus petit : un Drive, un câble pos
 ## Passer au ME Controller
 
 Sans contrôleur, le 9ᵉ appareil à canal ne s'éteint pas seul : **tout le réseau perd ses canaux**.<Ref id="C08" /> Pose donc le ME Controller avant.
+
+Avant chaque ajout, pose-toi la question :
+
+<Flux id="flux-premier-controleur" />
 
 <Schema id="premier-avec-controleur" legende="Le même réseau. Le ME Controller s'est glissé entre l'Energy Acceptor et le câble. Sa face sud ouvre une deuxième branche : dix appareils servis, sur deux câbles de 8." />
 

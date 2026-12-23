@@ -3,6 +3,7 @@ title: Chrome et stainless steel
 description: Trouver du Chrome, produire du Stainless Steel en continu avec AE2, et préparer les alliages de l'EV et de l'IV en 2.9.3.
 ---
 
+import Flux from '../../../components/Flux.astro';
 import Schema from '../../../components/Schema.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
@@ -46,6 +47,10 @@ Tout se passe à l'Electrolyzer, sauf la Redstone.
 Les durées de la Chromite et de l'Uvarovite viennent de la formule générale de l'électrolyse. *Calcul pour la Chromite : 15 protons × 2 × 7 = 210 ticks.* Contrôle-les dans NEI.
 
 ## Le Stainless Steel
+
+La chaîne entière, avec la recette au Nickel :
+
+<Flux id="flux-inox" legende="Quantités pour 9 lingots à partir du Mixer. Les deux Electrolyzers sont la même machine." />
 
 ### Le mélange
 
@@ -156,6 +161,8 @@ Les circuits restent dans les machines : ne les encode pas.
 ### Les coils, dans l'ordre
 
 Chaque coil demande le métal fondu du coil précédent. Tu ne peux pas sauter d'étape.
+
+<Flux id="flux-coils" legende="Chaque étage a besoin du précédent deux fois : pour la chaleur du four et pour le métal fondu." />
 
 | Coil | Recette à l'Assembler | Tier | Ce qu'il débloque | Source |
 |---|---|---|---|---|

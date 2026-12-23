@@ -4,6 +4,7 @@ description: From symptom to fix, for an AE2 network in 2.9 that stops respondin
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -23,6 +24,8 @@ import Sources from '../../../../components/Sources.astro';
 3. **Does storage accept the item?** Green, there is space left. Orange, there is no free type left.<Ref id="Q223 Q214" />
 4. **Is a CPU free?** A busy CPU refuses any other order.<Ref id="C58" />
 
+<Flux id="flux-panne-ordre" />
+
 Stop at the first "no" answer. That is the one to fix.
 
 ## Nothing works
@@ -34,6 +37,10 @@ Stop at the first "no" answer. That is the one to fix.
 | The controller turned off after an expansion | A block is flanked on two axes<Ref id="C04 C05" /> | Go back to a column, a ring or a frame |
 | The network goes off in jolts | The power reserve is too small for the spikes<Ref id="G101" /> | Add an Energy Cell<Ref id="Q05" /> |
 | It takes time to turn back on | It waits for 30 stable ticks<Ref id="C121" /> | Normal. If it keeps happening, the power supply is too weak |
+
+The same table as a tree:
+
+<Flux id="flux-panne-tout-eteint" />
 
 ## A device stays off
 
@@ -64,6 +71,8 @@ Stop at the first "no" answer. That is the one to fix.
 Priorities and partitions are detailed in [Storage](/en/ae2/stockage/), links in [Subnets](/en/ae2/sous-reseaux/).
 
 ## Autocrafting gets stuck
+
+<Flux id="flux-panne-craft" />
 
 | Symptom | Likely cause | Fix |
 |---|---|---|

@@ -1,0 +1,65 @@
+{
+  "flux-liquides-contenant": {
+    "titre": "Tank, cellule ou tampon ?",
+    "alt": "Une machine gourmande reçoit son propre tank. Un fluide consommé en masse va sur le mur de tanks. Le reste vit dans des cellules.",
+    "noeuds": {
+      "f": {"t":"Un fluide","g":"entree"},
+      "a": {"t":"Une machine en boit beaucoup ?","g":"choix"},
+      "sa": {"t":"Tank tampon","s":"collé à la machine","g":"sortie"},
+      "b": {"t":"Consommé en masse ?","s":"ou tiré par tuyau","g":"choix"},
+      "sb": {"t":"Mur de tanks","s":"Super Tank IV en EV","g":"sortie"},
+      "sc": {"t":"Cellules de fluides","s":"petites quantités","g":"sortie"}
+    },
+    "liens": [
+      ["f","a"],
+      ["a","sa","oui, en plus"],
+      ["a","b"],
+      ["b","sb","oui"],
+      ["b","sc","non"]
+    ]
+  },
+  "flux-liquides-chemin": {
+    "titre": "Le trajet d’un fluide",
+    "alt": "Un fluide produit entre dans le réseau principal, passe par le bus prioritaire et la Dual Interface, puis se range dans son tank. Un Export Bus le renvoie vers le tampon d’une machine.",
+    "noeuds": {
+      "p": {"t":"Machine productrice","g":"entree"},
+      "r": {"t":"Réseau principal","g":"produit"},
+      "b": {"t":"ME Fluid Storage Bus","s":"priorité 100, 1 canal"},
+      "x": {"t":"ME Fluid Export Bus","s":"1 canal"},
+      "i": {"t":"ME Dual Interface","s":"configuration vide"},
+      "t": {"t":"Tank tampon","s":"Fluid Auto-Output","g":"produit"},
+      "s": {"t":"Bus filtrés du sous-réseau","s":"un par tank"},
+      "m": {"t":"Machine gourmande","g":"sortie"},
+      "k": {"t":"Mur de 16 tanks","s":"verrouillés","g":"sortie"}
+    },
+    "liens": [
+      ["p","r"],
+      ["r","b"],
+      ["r","x"],
+      ["b","i"],
+      ["x","t"],
+      ["i","s"],
+      ["t","m"],
+      ["s","k"]
+    ]
+  },
+  "flux-liquides-surplus": {
+    "titre": "Que faire du surplus ?",
+    "alt": "Un sous-produit sans valeur se détruit. Sinon, on arrête la machine si elle peut s’arrêter, ou on garde une cellule de secours.",
+    "noeuds": {
+      "a": {"t":"Tanks pleins","g":"entree"},
+      "q": {"t":"Le surplus a de la valeur ?","g":"choix"},
+      "v": {"t":"Overflow Voiding Mode","s":"jamais sur un tampon","g":"verrou"},
+      "c": {"t":"La machine peut s’arrêter ?","g":"choix"},
+      "d": {"t":"Fluid Detector Cover","s":"+ Machine Controller Cover","g":"sortie"},
+      "s": {"t":"Cellule de secours","s":"priorité plus basse","g":"sortie"}
+    },
+    "liens": [
+      ["a","q"],
+      ["q","v","non"],
+      ["q","c","oui"],
+      ["c","d","oui"],
+      ["c","s","non"]
+    ]
+  }
+}

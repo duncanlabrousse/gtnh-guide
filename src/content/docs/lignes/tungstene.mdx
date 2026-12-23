@@ -3,6 +3,7 @@ title: Ligne de tungstène et tungstensteel
 description: De la Scheelite et de la Tungstate au Tungstensteel Ingot en 2.9.3, avec le chlore et le calcium recyclés, commandé par AE2.
 ---
 
+import Flux from '../../../components/Flux.astro';
 import Schema from '../../../components/Schema.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
@@ -38,6 +39,8 @@ La quête dit que Phobos a tous les minerais qu'il te faut.<Ref id="Q6408" /> Da
 :::
 
 ## Les recettes de la ligne
+
+<Flux id="flux-tungstene-chimie" legende="Étapes 1 à 5. Avec de la Scheelite, entre à mi-hauteur : le chlore vient alors du Calcium Chloride en trop." />
 
 | Étape | Machine | Entrées | Sorties | Durée | EU/t | Source |
 |---|---|---|---|---|---|---|
@@ -176,6 +179,8 @@ Le rythme de la chimie est alors d'un Tungsten Dust toutes les 62,5 s.
 2. **Mets le circuit 11** dans chaque Input Bus.<Ref id="C6441" /> L'azote arrive par le pattern, dans l'Input Hatch.
 3. **Ajoute un Vacuum Freezer** avec deux Energy Hatches HV, ou un seul EV, car sa recette est en EV :<Ref id="C6448" /> une ME Interface contre l'Input Bus, un Output Bus (ME) sur un autre casing.
 
+<Schema id="tungstene-fours" legende="Deux des quatre fours, en forme réelle, et le Vacuum Freezer. En vert et en magenta, un sous-réseau par four. En orange, le câble EV, dans la version finale avec un Energy Hatch EV par multibloc. Pour quatre fours, répète la paire." />
+
 Compte 2 canaux par four et 2 pour le freezer. Avec quatre fours, la ligne entière en prend **19**. *Calcul : 9 + 4 × 2 + 2.* Il faut donc une dorsale dense, ou trois branches de câble normal.<Ref id="C01" />
 
 ## Patterns et stocks
@@ -213,6 +218,10 @@ AE2 prend la Scheelite en stock. S'il n'y en a pas, il la fabrique avec la Tungs
 **Prévois des Co-Processing Units.** Sans elles, AE2 ne remplit qu'un four à la fois.<Ref id="Q504" />
 
 ## Le Tungsten pur
+
+Le même poste de fours a trois sorties possibles :
+
+<Flux id="flux-tungstene-fours" legende="À gauche, le Tungstensteel des étapes 6 à 8. Au milieu, le Tungstencarbide. À droite, le Tungsten pur depuis le trioxyde." />
 
 Les câbles IV demandent du Tungsten, pas du Tungstensteel.<Ref id="C6492" /> Ne repasse pas par la poudre :
 

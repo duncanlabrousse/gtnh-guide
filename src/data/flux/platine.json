@@ -1,0 +1,312 @@
+{
+  "flux-platine": {
+    "titre": "La boucle de platine, pour un Platinum",
+    "alt": "La poudre se dissout dans l’Aqua Regia, puis précipite. Le Platinum Salt redevient de la poudre par le tamis et l’EBF, et seul le Reprecipitated Platinum devient du Platinum.",
+    "noeuds": {
+      "pou": {
+        "t": "Platinum Metallic Powder",
+        "s": "9, dont 7,6 reviennent",
+        "g": "entree"
+      },
+      "a": {
+        "t": "A. LCR, circuit 9",
+        "s": "18 000 L d’Aqua Regia"
+      },
+      "res": {
+        "t": "Platinum Residue",
+        "s": "1, pour l’étape 3",
+        "g": "sortie"
+      },
+      "b": {
+        "t": "B. LCR, circuit 3",
+        "s": "HV, 1 800 L d’Ammonium Chloride"
+      },
+      "pea": {
+        "t": "Palladium Enriched Ammonia",
+        "s": "1 800 L, pour l’étape 2",
+        "g": "sortie"
+      },
+      "e": {
+        "t": "E. Chemical Reactor",
+        "s": "plus 0,5 Calcium, rendu"
+      },
+      "c": {
+        "t": "C. Sifting Machine",
+        "s": "8 Platinum Salt"
+      },
+      "pt": {
+        "t": "Platinum Dust",
+        "s": "1",
+        "g": "sortie"
+      },
+      "d": {
+        "t": "D. EBF, 900 K",
+        "s": "circuit 1"
+      }
+    },
+    "liens": [
+      [
+        "pou",
+        "a"
+      ],
+      [
+        "a",
+        "res"
+      ],
+      [
+        "a",
+        "b",
+        "Platinum Concentrate"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "b",
+        "pea"
+      ],
+      [
+        "b",
+        "e",
+        "2 Reprecipitated"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "e",
+        "pt"
+      ],
+      [
+        "d",
+        "pou",
+        "7,6 poudres",
+        "retour"
+      ],
+      [
+        "b",
+        "a",
+        "acide, azote",
+        "retour"
+      ]
+    ]
+  },
+  "flux-palladium": {
+    "titre": "La boucle de palladium",
+    "alt": "La recette F change la poudre et le liquide en sel, que le tamis retransforme en poudre. Le surplus de poudre refait du liquide en H, avec l’Ammonia rendue par la recette finale.",
+    "noeuds": {
+      "pea": {
+        "t": "Palladium Enriched Ammonia",
+        "s": "9 000 L par recette F",
+        "g": "entree"
+      },
+      "fa": {
+        "t": "Formic Acid",
+        "s": "4 000 L",
+        "g": "entree"
+      },
+      "f": {
+        "t": "F. LCR, circuit 9",
+        "s": "9 Palladium Metallic Powder"
+      },
+      "i": {
+        "t": "I. LCR",
+        "s": "4 Reprecipitated Palladium"
+      },
+      "g": {
+        "t": "G. Sifting Machine",
+        "s": "15,2 poudres"
+      },
+      "pd": {
+        "t": "Palladium Dust",
+        "s": "2",
+        "g": "sortie"
+      },
+      "h": {
+        "t": "H. LCR, circuit 1",
+        "s": "refait le liquide"
+      }
+    },
+    "liens": [
+      [
+        "pea",
+        "f"
+      ],
+      [
+        "f",
+        "g",
+        "16 sels"
+      ],
+      [
+        "f",
+        "i",
+        "2 Reprecipitated"
+      ],
+      [
+        "fa",
+        "i"
+      ],
+      [
+        "g",
+        "h",
+        "surplus"
+      ],
+      [
+        "i",
+        "h",
+        "Ammonia"
+      ],
+      [
+        "i",
+        "pd"
+      ],
+      [
+        "g",
+        "f",
+        "",
+        "retour"
+      ],
+      [
+        "h",
+        "pea",
+        "",
+        "retour"
+      ]
+    ]
+  },
+  "flux-platine-residu": {
+    "titre": "Du résidu aux quatre métaux",
+    "alt": "Un premier four sépare le Rhodium, en fluide, et le Leach Residue, en poudre. Le Leach Residue donne le Ruthenium et la Rarest Metal Residue, d’où sortent l’Osmium puis l’Iridium.",
+    "noeuds": {
+      "dis": {
+        "t": "Potassium Disulfate",
+        "s": "360 L fondus",
+        "g": "produit"
+      },
+      "res": {
+        "t": "Platinum Residue",
+        "s": "1",
+        "g": "entree"
+      },
+      "tro": {
+        "t": "Tronc : EBF, 775 K",
+        "s": "circuit 11"
+      },
+      "rhb": {
+        "t": "Branche Rhodium",
+        "s": "LCR, EBF, Mixer, tamis"
+      },
+      "sal": {
+        "t": "Saltpeter",
+        "s": "1 par Leach Residue",
+        "g": "entree"
+      },
+      "rh": {
+        "t": "Rhodium Dust",
+        "g": "sortie"
+      },
+      "rue": {
+        "t": "EBF, 775 K",
+        "s": "10 Leach Residue"
+      },
+      "rub": {
+        "t": "Branche Ruthenium",
+        "s": "3 Sodium Ruthenate"
+      },
+      "ose": {
+        "t": "EBF, 775 K",
+        "s": "2 Rarest Metal Residue"
+      },
+      "ru": {
+        "t": "Ruthenium Dust",
+        "g": "sortie"
+      },
+      "osb": {
+        "t": "Branche Osmium",
+        "s": "distillation IV, puis LCR"
+      },
+      "irb": {
+        "t": "Branche Iridium",
+        "s": "EBF, puis LCR en EV"
+      },
+      "os": {
+        "t": "Osmium Dust",
+        "g": "sortie"
+      },
+      "ir": {
+        "t": "Iridium Dust",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "res",
+        "tro"
+      ],
+      [
+        "dis",
+        "tro"
+      ],
+      [
+        "tro",
+        "rhb",
+        "Rhodium Sulfate"
+      ],
+      [
+        "tro",
+        "rue",
+        "Leach Residue"
+      ],
+      [
+        "rhb",
+        "rh"
+      ],
+      [
+        "rhb",
+        "rue",
+        "Leach Residue"
+      ],
+      [
+        "rhb",
+        "dis",
+        "Potassium",
+        "retour"
+      ],
+      [
+        "sal",
+        "rue"
+      ],
+      [
+        "rue",
+        "rub"
+      ],
+      [
+        "rue",
+        "ose"
+      ],
+      [
+        "rub",
+        "ru"
+      ],
+      [
+        "ose",
+        "osb"
+      ],
+      [
+        "ose",
+        "irb",
+        "Iridium Metal Residue"
+      ],
+      [
+        "osb",
+        "os"
+      ],
+      [
+        "irb",
+        "ir"
+      ]
+    ]
+  }
+}

@@ -4,6 +4,7 @@ description: Alimenter la base et le réseau ME en EV. Câbles, Transformers, Ba
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -54,6 +55,10 @@ Exemple sur 50 blocs, pour 2 048 EU/t :
 
 Transporte donc à la tension la plus haute, et abaisse au plus près des machines.<Ref id="Q2205" />
 
+Avant de tirer une ligne, vérifie dans cet ordre :
+
+<Flux id="flux-alim-cable" />
+
 ### Transformers et Battery Buffers
 
 | Bloc | Entrée | Sortie | Source |
@@ -82,9 +87,13 @@ Pour le plan ci-dessous :
 | Energy Acceptor | 1 | Entrée du réseau ME |
 | Dense Energy Cell | 1 à 3 | Réserve du réseau ME |
 
-Recettes et capacité des batteries : à vérifier dans NEI.
+Recettes et capacité des batteries : voir [Stocker et transporter](/energie/stocker-et-transporter/).
 
 ## Plan d'ensemble
+
+D’abord le principe, puis le plan en blocs :
+
+<Flux id="flux-alim-chemin" />
 
 <Schema id="chaine-energie" legende="Rez-de-chaussée : quatre générateurs, la batterie centrale, puis le Transformer et l'atelier HV à l'est, les machines EV au sud. Étage : la branche du réseau ME, avec son propre Battery Buffer. Le dessin ne distingue pas le câble EV du câble HV : tout ce qui suit le Transformer est en HV. Formes simplifiées." />
 
@@ -183,7 +192,7 @@ Avec le montage de la phase 4, une panne de générateurs laisse au réseau ME :
 
 ## Agrandir ensuite
 
-Deux multiblocs de stockage acceptent des éléments EV. Tier et recette des contrôleurs : à vérifier dans NEI.
+Deux multiblocs de stockage acceptent des éléments EV. Leurs contrôleurs demandent des circuits LuV, que le Nano Mainframe fournit dès l'EV : voir [Stocker et transporter](/energie/stocker-et-transporter/).
 
 | | Lapotronic Supercapacitor<Ref id="C2231" /> | Power Sub-Station |
 |---|---|---|

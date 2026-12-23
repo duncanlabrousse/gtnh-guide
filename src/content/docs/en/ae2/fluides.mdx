@@ -4,6 +4,7 @@ description: Store, move and craft fluids in AE2 in 2.9. What AE2 does on its ow
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -57,6 +58,10 @@ They go in an ME Drive, with the others.<Ref id="C720" /> The priority rules are
 **In tanks.** Keeping your Super Tanks? Place an ME Fluid Storage Bus against each one: the network reads and fills the tank.<Ref id="Q703" />
 It takes 1 channel, like any bus.<Ref id="C27" />
 
+In short:
+
+<Flux id="flux-fluides-stock" />
+
 In the ME Terminal, a button picks the view: items, fluids or both.<Ref id="G700" />
 According to the in-game guide, right-clicking with a full bucket deposits the fluid, and left-clicking with an empty container withdraws it.<Ref id="G702" />
 
@@ -75,6 +80,8 @@ AE2's buses don't replace these versions: they only handle items.<Ref id="C718 C
 
 In an ordinary ME Interface, AE2 converts the fluid into a Fluid Packet item before sending it.<Ref id="C709" />
 Its tooltip says it: you used the wrong interface.<Ref id="C710" />
+
+<Flux id="flux-fluides-interface" />
 
 The ME Dual Interface is still an ME Interface: patterns, blocking mode, 1 channel.<Ref id="C716 C29" />
 It adds 6 tanks of 16,000 mB to keep fluids in reserve.<Ref id="C712 C713" />

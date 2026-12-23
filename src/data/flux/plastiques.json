@@ -1,0 +1,378 @@
+{
+  "flux-ethylene": {
+    "titre": "Du pétrole aux plastiques",
+    "alt": "Le Naphtha ou le Refinery Gas craqué passe à la Distillation Tower. L’Ethylene, le Methane, le Propene, le Benzene et le Butadiene alimentent chacun leurs plastiques ; l’Ethanol ne donne que de l’Ethylene.",
+    "noeuds": {
+      "nap": {
+        "t": "Naphtha",
+        "s": "donne les cinq",
+        "g": "entree"
+      },
+      "ref": {
+        "t": "Refinery Gas",
+        "s": "Ethylene et Methane",
+        "g": "entree"
+      },
+      "eth": {
+        "t": "Ethanol",
+        "s": "avec Sulfuric Acid",
+        "g": "entree"
+      },
+      "cra": {
+        "t": "Oil Cracker",
+        "s": "Severely Steam-Cracked"
+      },
+      "dis": {
+        "t": "Distillation Tower"
+      },
+      "ee": {
+        "t": "Chemical Reactor ou LCR",
+        "s": "circuit 1, 60 s"
+      },
+      "ety": {
+        "t": "Ethylene",
+        "g": "produit"
+      },
+      "met": {
+        "t": "Methane",
+        "g": "produit"
+      },
+      "pro": {
+        "t": "Propene",
+        "g": "produit"
+      },
+      "ben": {
+        "t": "Benzene, Butadiene",
+        "g": "produit"
+      },
+      "pe": {
+        "t": "Polyethylene, PVC",
+        "g": "sortie"
+      },
+      "pt": {
+        "t": "PTFE, Silicone",
+        "g": "sortie"
+      },
+      "ep": {
+        "t": "Epoxid",
+        "g": "sortie"
+      },
+      "sb": {
+        "t": "SBR",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "nap",
+        "cra"
+      ],
+      [
+        "ref",
+        "cra"
+      ],
+      [
+        "eth",
+        "ee"
+      ],
+      [
+        "cra",
+        "dis"
+      ],
+      [
+        "dis",
+        "met"
+      ],
+      [
+        "dis",
+        "ety"
+      ],
+      [
+        "ee",
+        "ety"
+      ],
+      [
+        "dis",
+        "pro"
+      ],
+      [
+        "dis",
+        "ben"
+      ],
+      [
+        "ety",
+        "pe"
+      ],
+      [
+        "met",
+        "pt"
+      ],
+      [
+        "pro",
+        "ep"
+      ],
+      [
+        "ben",
+        "ep",
+        "Benzene"
+      ],
+      [
+        "ben",
+        "sb"
+      ],
+      [
+        "ety",
+        "sb"
+      ]
+    ]
+  },
+  "flux-epoxid": {
+    "titre": "L’Epoxid et sa boucle de soude",
+    "alt": "Le Propene donne l’Epichlorohydrin d’un côté, le Phenol et l’Acetone de l’autre. Le dernier réacteur les réunit, et l’Electrolyzer rend la soude et le chlore du Salt Water.",
+    "noeuds": {
+      "prb": {
+        "t": "Propene, Benzene",
+        "s": "et Phosphoric Acid",
+        "g": "entree"
+      },
+      "hea": {
+        "t": "Heavy Fuel",
+        "s": "100 L pour 25 L",
+        "g": "entree"
+      },
+      "sou": {
+        "t": "Sodium Hydroxide, Chlorine",
+        "s": "12 Dust, en boucle",
+        "g": "produit"
+      },
+      "phe": {
+        "t": "LCR, circuit 24",
+        "s": "Phenol et Acetone"
+      },
+      "dis": {
+        "t": "Distillery, circuit 3",
+        "s": "Phenol d’appoint"
+      },
+      "epi": {
+        "t": "LCR, circuit 23",
+        "s": "Epichlorohydrin, 2 lots"
+      },
+      "epo": {
+        "t": "LCR, circuit 24",
+        "s": "Epoxid direct"
+      },
+      "out": {
+        "t": "Epoxid",
+        "s": "1 000 L",
+        "g": "sortie"
+      },
+      "sal": {
+        "t": "Salt Water",
+        "s": "4 000 L en tout",
+        "g": "produit"
+      },
+      "dil": {
+        "t": "Diluted Hydrochloric Acid",
+        "s": "2 000 L, à distiller",
+        "g": "sortie"
+      },
+      "ele": {
+        "t": "Electrolyzer, circuit 1",
+        "s": "4 fois"
+      }
+    },
+    "liens": [
+      [
+        "prb",
+        "phe"
+      ],
+      [
+        "hea",
+        "dis"
+      ],
+      [
+        "prb",
+        "epi",
+        "Propene"
+      ],
+      [
+        "sou",
+        "epi"
+      ],
+      [
+        "sou",
+        "epo"
+      ],
+      [
+        "phe",
+        "epo"
+      ],
+      [
+        "dis",
+        "epo"
+      ],
+      [
+        "epi",
+        "epo"
+      ],
+      [
+        "epo",
+        "out"
+      ],
+      [
+        "epo",
+        "sal"
+      ],
+      [
+        "epi",
+        "sal"
+      ],
+      [
+        "epo",
+        "dil"
+      ],
+      [
+        "sal",
+        "ele"
+      ],
+      [
+        "ele",
+        "sou",
+        "soude et chlore",
+        "retour"
+      ]
+    ]
+  },
+  "flux-ptfe": {
+    "titre": "La boucle du chlore dans la ligne PTFE",
+    "alt": "Le Fluorine et l’Hydrogen font l’acide, qui donne le Tetrafluoroethylene avec le Methane et le chlore. L’Electrolyzer rend le chlore et les cellules d’Hydrogen, et la Canning Machine vide les cellules en trop.",
+    "noeuds": {
+      "flu": {
+        "t": "Fluorine",
+        "s": "4 000 L",
+        "g": "entree"
+      },
+      "cel": {
+        "t": "Cellules d’Hydrogen",
+        "s": "4, en boucle",
+        "g": "produit"
+      },
+      "aci": {
+        "t": "Chemical Reactor",
+        "s": "Hydrofluoric Acid, 4 fois"
+      },
+      "met": {
+        "t": "Methane",
+        "s": "2 000 L",
+        "g": "entree"
+      },
+      "chl": {
+        "t": "Chlorine",
+        "s": "12 000 L, en boucle",
+        "g": "produit"
+      },
+      "oxy": {
+        "t": "Oxygen, TiCl4",
+        "g": "entree"
+      },
+      "tfe": {
+        "t": "LCR, circuit 24",
+        "s": "1 000 L de Tetrafluoroethylene"
+      },
+      "pol": {
+        "t": "LCR, circuit 2",
+        "s": "polymérisation"
+      },
+      "hcl": {
+        "t": "Hydrochloric Acid",
+        "s": "12 000 L",
+        "g": "produit"
+      },
+      "vid": {
+        "t": "Cellules vides",
+        "s": "12, dont 4 de l’acide",
+        "g": "produit"
+      },
+      "pt": {
+        "t": "PTFE fondu",
+        "g": "sortie"
+      },
+      "ele": {
+        "t": "Electrolyzer, circuit 1",
+        "s": "12 fois"
+      },
+      "can": {
+        "t": "Canning Machine",
+        "s": "8 cellules en trop"
+      }
+    },
+    "liens": [
+      [
+        "flu",
+        "aci"
+      ],
+      [
+        "cel",
+        "aci"
+      ],
+      [
+        "aci",
+        "tfe"
+      ],
+      [
+        "met",
+        "tfe"
+      ],
+      [
+        "chl",
+        "tfe"
+      ],
+      [
+        "tfe",
+        "hcl"
+      ],
+      [
+        "tfe",
+        "pol"
+      ],
+      [
+        "oxy",
+        "pol"
+      ],
+      [
+        "pol",
+        "pt"
+      ],
+      [
+        "hcl",
+        "ele"
+      ],
+      [
+        "vid",
+        "ele"
+      ],
+      [
+        "ele",
+        "can"
+      ],
+      [
+        "ele",
+        "chl",
+        "chlore",
+        "retour"
+      ],
+      [
+        "ele",
+        "cel",
+        "",
+        "retour"
+      ],
+      [
+        "can",
+        "vid",
+        "vides",
+        "retour"
+      ]
+    ]
+  }
+}

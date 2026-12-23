@@ -1,0 +1,266 @@
+{
+  "flux-minerais-chaines": {
+    "titre": "Les quatre chaînes, du minerai à la poussière",
+    "alt": "Le Raw Ore est broyé en Crushed Ore. Il passe ensuite au lavage, au bain ou au second broyage, puis finit en poussière ou en gemme.",
+    "noeuds": {
+      "raw": {
+        "t": "Raw Ore",
+        "s": "1",
+        "g": "entree"
+      },
+      "mac1": {
+        "t": "Macerator",
+        "s": "étape 1, n° 1"
+      },
+      "cru": {
+        "t": "Crushed Ore",
+        "s": "2",
+        "g": "produit"
+      },
+      "wash": {
+        "t": "Ore Washer",
+        "s": "chaînes A et C, n° 1"
+      },
+      "bath": {
+        "t": "Chemical Bath",
+        "s": "chaîne B, 70 ou 99 %"
+      },
+      "macd": {
+        "t": "Macerator",
+        "s": "chaîne D"
+      },
+      "pur": {
+        "t": "Purified Ore",
+        "g": "produit"
+      },
+      "imp": {
+        "t": "Impure Dust",
+        "g": "produit"
+      },
+      "sif": {
+        "t": "Sifter",
+        "s": "chaîne C"
+      },
+      "the": {
+        "t": "Thermal Centrifuge",
+        "s": "chaînes A et B, n° 2"
+      },
+      "cen": {
+        "t": "Centrifuge",
+        "s": "chaîne D, n° 1"
+      },
+      "gem": {
+        "t": "Gemmes",
+        "g": "sortie"
+      },
+      "mac2": {
+        "t": "Macerator",
+        "s": "étape 4a, n° 3"
+      },
+      "dust": {
+        "t": "Dust",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "raw",
+        "mac1"
+      ],
+      [
+        "mac1",
+        "cru"
+      ],
+      [
+        "cru",
+        "wash"
+      ],
+      [
+        "cru",
+        "bath"
+      ],
+      [
+        "cru",
+        "macd"
+      ],
+      [
+        "wash",
+        "pur"
+      ],
+      [
+        "bath",
+        "pur"
+      ],
+      [
+        "macd",
+        "imp"
+      ],
+      [
+        "pur",
+        "the"
+      ],
+      [
+        "pur",
+        "sif"
+      ],
+      [
+        "imp",
+        "cen"
+      ],
+      [
+        "the",
+        "mac2",
+        "Centrifuged Ore"
+      ],
+      [
+        "sif",
+        "gem"
+      ],
+      [
+        "mac2",
+        "dust"
+      ],
+      [
+        "cen",
+        "dust"
+      ]
+    ]
+  },
+  "flux-bauxite": {
+    "titre": "De la Bauxite à l’aluminium, pour 16 Raw Bauxite",
+    "alt": "La Bauxite devient un slurry chauffé, puis de l’Alumina et du slag. L’EBF tire l’aluminium de l’Alumina et rend le Carbon Dioxide ; la Centrifuge tire le Rutile du slag.",
+    "noeuds": {
+      "bau": {
+        "t": "Crushed Bauxite",
+        "s": "32",
+        "g": "entree"
+      },
+      "sou": {
+        "t": "Sodium Hydroxide",
+        "s": "9, et 5 000 L d’eau",
+        "g": "entree"
+      },
+      "qui": {
+        "t": "Quicklime",
+        "s": "4, en partie rendus",
+        "g": "produit"
+      },
+      "mix": {
+        "t": "Mixer, circuit 8",
+        "s": "8 000 L de Bauxite Slurry"
+      },
+      "co2": {
+        "t": "Carbon Dioxide",
+        "s": "5 000 L, en boucle",
+        "g": "produit"
+      },
+      "hea": {
+        "t": "Fluid Heater",
+        "s": "HV"
+      },
+      "lcr": {
+        "t": "Large Chemical Reactor",
+        "s": "plus 1 Aluminium Hydroxide"
+      },
+      "car": {
+        "t": "Carbon Dust",
+        "s": "24",
+        "g": "entree"
+      },
+      "alu": {
+        "t": "Alumina",
+        "s": "80",
+        "g": "produit"
+      },
+      "sla": {
+        "t": "Bauxite Slag",
+        "s": "16",
+        "g": "produit"
+      },
+      "ebf": {
+        "t": "Electric Blast Furnace",
+        "s": "2 054 K, 8 recettes"
+      },
+      "cen": {
+        "t": "Centrifuge",
+        "s": "MV"
+      },
+      "al": {
+        "t": "Aluminium Ingot",
+        "s": "32",
+        "g": "sortie"
+      },
+      "rut": {
+        "t": "Rutile Dust",
+        "s": "16, et 4,8 Gallium",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "bau",
+        "mix"
+      ],
+      [
+        "sou",
+        "mix"
+      ],
+      [
+        "qui",
+        "mix"
+      ],
+      [
+        "mix",
+        "hea"
+      ],
+      [
+        "hea",
+        "lcr"
+      ],
+      [
+        "co2",
+        "lcr"
+      ],
+      [
+        "lcr",
+        "alu"
+      ],
+      [
+        "lcr",
+        "sla"
+      ],
+      [
+        "car",
+        "ebf"
+      ],
+      [
+        "alu",
+        "ebf"
+      ],
+      [
+        "sla",
+        "cen"
+      ],
+      [
+        "ebf",
+        "al"
+      ],
+      [
+        "cen",
+        "rut"
+      ],
+      [
+        "ebf",
+        "co2",
+        "24 000 L",
+        "retour"
+      ],
+      [
+        "cen",
+        "qui",
+        "3,2",
+        "retour"
+      ]
+    ]
+  }
+}

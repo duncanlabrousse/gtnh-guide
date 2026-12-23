@@ -1,0 +1,48 @@
+{
+  "flux-sous-choix": {
+    "titre": "Faut-il un sous-réseau ?",
+    "alt": "Une ferme qui tourne sans arrêt, un multibloc à plusieurs entrées ou un appareil trop curieux méritent un sous-réseau. Un hatch ME ou une Interface en bloc suffisent pour le reste.",
+    "noeuds": {
+      "q1": {"t":"Une ferme sans arrêt ?","g":"choix"},
+      "s1": {"t":"Stockage local","s":"Drive partitionné","g":"sortie"},
+      "q2": {"t":"Un hatch ME ou une Interface en bloc suffit ?","g":"choix"},
+      "s2": {"t":"Pas de sous-réseau","g":"sortie"},
+      "q3": {"t":"Quel besoin ?","g":"choix"},
+      "a": {"t":"Sous-réseau de machine","s":"plusieurs entrées, 1 canal","g":"sortie"},
+      "b": {"t":"Sous-réseau de tri","s":"Storage Bus sans Drive","g":"sortie"},
+      "c": {"t":"Sous-réseau filtrant","s":"l’appareil ne voit pas tout","g":"sortie"}
+    },
+    "liens": [
+      ["q1","s1","oui"],
+      ["q1","q2","non"],
+      ["q2","s2","oui"],
+      ["q2","q3","non"],
+      ["q3","a","alimenter"],
+      ["q3","b","trier"],
+      ["q3","c","cacher"]
+    ]
+  },
+  "flux-sous-ferme": {
+    "titre": "Du champ au terminal principal",
+    "alt": "La ferme remplit une Interface, le Drive local garde les produits et le réseau principal les lit par un Storage Bus face à une Interface vierge. Drive plein, la ferme attend.",
+    "noeuds": {
+      "f": {"t":"Ferme","g":"entree"},
+      "i": {"t":"ME Interface","s":"collée à la sortie"},
+      "d": {"t":"ME Drive local","s":"cellules partitionnées","g":"produit"},
+      "q": {"t":"Drive plein ?","g":"choix"},
+      "v": {"t":"ME Interface vierge","s":"aucun stock réglé"},
+      "x": {"t":"La ferme attend","s":"ou Overflow Void Card","g":"verrou"},
+      "b": {"t":"ME Storage Bus","s":"du réseau principal"},
+      "t": {"t":"Terminal principal","s":"1 canal en tout","g":"sortie"}
+    },
+    "liens": [
+      ["f","i"],
+      ["i","q"],
+      ["q","d","non"],
+      ["q","x","oui"],
+      ["d","v"],
+      ["v","b"],
+      ["b","t"]
+    ]
+  }
+}

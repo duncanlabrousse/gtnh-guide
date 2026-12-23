@@ -1,0 +1,50 @@
+{
+  "flux-ae2-energie": {
+    "titre": "Le trajet de l’énergie",
+    "alt": "Les EU entrent par l’Energy Acceptor, deviennent des AE et remplissent la réserve commune. Tous les appareils y puisent ; réserve vide, le réseau s’éteint puis attend 30 ticks stables.",
+    "noeuds": {
+      "eu": {"t":"Câble EU","s":"1 EU","g":"entree"},
+      "acc": {"t":"Energy Acceptor","s":"1 EU devient 2 AE"},
+      "cell": {"t":"Energy Cell","s":"réserve de 2 000 000 AE","g":"produit"},
+      "app": {"t":"Appareils du réseau","s":"consommation permanente"},
+      "pic": {"t":"Pic de consommation","s":"dépôt massif, gros craft"},
+      "ok": {"t":"La réserve suffit ?","g":"choix"},
+      "on": {"t":"Réseau allumé","g":"sortie"},
+      "off": {"t":"Réseau éteint","s":"puis 30 ticks stables","g":"verrou"}
+    },
+    "liens": [
+      ["eu","acc"],
+      ["acc","cell"],
+      ["cell","app"],
+      ["cell","pic"],
+      ["app","ok"],
+      ["pic","ok"],
+      ["ok","on","oui"],
+      ["ok","off","non"]
+    ]
+  },
+  "flux-ae2-types": {
+    "titre": "Un objet arrive dans une cellule",
+    "alt": "La cellule regarde d’abord si le type est déjà connu, puis s’il lui reste un type libre et des octets. Un seul non, et l’objet est refusé par cette cellule.",
+    "noeuds": {
+      "o": {"t":"Objet déposé","g":"entree"},
+      "t": {"t":"Type déjà présent ?","g":"choix"},
+      "n": {"t":"Moins de 63 types ?","g":"choix"},
+      "r": {"t":"Coût d’entrée du type","s":"8 octets sur une 1k"},
+      "b": {"t":"Octets libres ?","g":"choix"},
+      "x": {"t":"Refusé","s":"plus de type : voyant orange","g":"verrou"},
+      "s": {"t":"Rangé","s":"8 objets par octet","g":"sortie"},
+      "y": {"t":"Refusé","s":"cellule pleine","g":"verrou"}
+    },
+    "liens": [
+      ["o","t"],
+      ["t","n","non"],
+      ["t","b","oui"],
+      ["n","r","oui"],
+      ["n","x","non"],
+      ["r","b"],
+      ["b","s","oui"],
+      ["b","y","non"]
+    ]
+  }
+}

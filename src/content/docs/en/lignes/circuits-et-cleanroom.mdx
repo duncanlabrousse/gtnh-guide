@@ -3,6 +3,7 @@ title: Circuits and cleanroom
 description: Circuit families, Cleanroom, wafers, boards and SMD components in 2.9.3, then a circuit workshop in an AE2 subnet with its minimum stock.
 ---
 
+import Flux from '../../../../components/Flux.astro';
 import Schema from '../../../../components/Schema.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
@@ -70,6 +71,8 @@ A 600 EU/t recipe is over HV (512) and a 2,400 recipe is over EV (2,048).<Ref id
 
 ## What to automate first
 
+<Flux id="flux-circuits-ordre" legende="In red, the lock: no Mainframe means no EV Circuit Assembler, so no Nano." />
+
 1. **Better Circuit Board, CPU and RAM.** Everything else depends on them.
 2. **Workstation, then Mainframe.** The recipes stop at HV. The EV Circuit Assembler needs IV circuits: the Mainframe unlocks it.<Ref id="C7230 C7233 Q7208" />
 3. **SMD components.** They become mandatory in EV.<Ref id="Q7214" />
@@ -83,6 +86,8 @@ Keep the Integrated chain running after step 4. It still supplies MV and HV circ
 ## The Cleanroom
 
 ### Building it
+
+<Schema id="cleanroom" legende="Use the layer buttons to see inside. The bottom cable powers the Circuit Assemblers through the Machine Hulls; the top one, separate, powers the room's Energy Hatch." />
 
 1. Aim for a **5 × 5 × 5** room to start with.<Ref id="Q7202" /> The limits go from 3 × 4 × 3 to 15 × 15 × 15, as a rectangle if you like.<Ref id="C7270" />
 2. Make the ceiling out of **Filter Machine Casing**, except its edges, out of **Plascrete**. The rest is Plascrete.<Ref id="Q7200" />
@@ -125,6 +130,8 @@ An HV or higher hatch shortens this time.<Ref id="C7275 Q7218" />
 A single block machine refuses a Cleanroom recipe if the room is missing or at 0%.<Ref id="C7290" /> A Large Chemical Reactor, however, does these recipes outside.<Ref id="Q7217" />
 
 ## Wafers
+
+<Flux id="flux-wafers" legende="Example with the phosphorus boule. An engraved CPU wafer goes either to cutting or to the NanoCPU Wafer." />
 
 ### 1. The boule, in the EBF
 

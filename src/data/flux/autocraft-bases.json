@@ -1,0 +1,51 @@
+{
+  "flux-craft-chemin": {
+    "titre": "Le chemin d’une commande",
+    "alt": "Le CPU calcule le plan. S’il est complet, il fait pousser les ingrédients par l’Interface vers le Molecular Assembler, et recommence à chaque étape jusqu’à l’objet demandé.",
+    "noeuds": {
+      "c": {"t":"Commande au terminal","g":"entree"},
+      "p": {"t":"Crafting Plan","s":"calcul des étapes"},
+      "q": {"t":"Plan complet et CPU libre ?","g":"choix"},
+      "m": {"t":"Start grisé","s":"lis la ligne Missing","g":"verrou"},
+      "cpu": {"t":"Crafting CPU","s":"garde les ingrédients"},
+      "i": {"t":"ME Interface","s":"pousse un lot"},
+      "a": {"t":"Molecular Assembler","s":"fabrique"},
+      "r": {"t":"Retour au réseau","s":"par l’Interface","g":"produit"},
+      "s": {"t":"Objet livré","s":"dernière étape finie","g":"sortie"}
+    },
+    "liens": [
+      ["c","p"],
+      ["p","q"],
+      ["q","m","non"],
+      ["q","cpu","oui"],
+      ["cpu","i"],
+      ["i","a"],
+      ["a","r"],
+      ["r","s"],
+      ["r","cpu","étape suivante","retour"]
+    ]
+  },
+  "flux-craft-pattern": {
+    "titre": "Quel pattern, dans quel bloc ?",
+    "alt": "Une recette d’établi s’encode en Crafting Pattern pour un Molecular Assembler. Une recette de machine s’encode en Processing Pattern, dans une Dual Interface si elle contient un fluide.",
+    "noeuds": {
+      "r": {"t":"Ta recette","g":"entree"},
+      "q": {"t":"Recette d’établi ?","g":"choix"},
+      "c": {"t":"Crafting Pattern","s":"le résultat se calcule seul"},
+      "p": {"t":"Processing Pattern","s":"entrées et sorties saisies"},
+      "f": {"t":"Contient un fluide ?","g":"choix"},
+      "a": {"t":"ME Interface","s":"+ Molecular Assembler","g":"sortie"},
+      "m": {"t":"ME Interface","s":"+ machine","g":"sortie"},
+      "d": {"t":"ME Dual Interface","s":"+ machine","g":"sortie"}
+    },
+    "liens": [
+      ["r","q"],
+      ["q","c","oui"],
+      ["q","p","non"],
+      ["c","a"],
+      ["p","f"],
+      ["f","m","non"],
+      ["f","d","oui"]
+    ]
+  }
+}

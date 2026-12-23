@@ -1,0 +1,47 @@
+{
+  "flux-multi-entree": {
+    "titre": "Quelle entrée pour ce multibloc ?",
+    "alt": "Pour des objets fixes, le Stocking Input Bus suffit dès EV. Pour des fluides, on garde un Input Hatch jusqu’en UV. Pour des patterns, le Crafting Input Bus arrive en LuV et le Buffer en UEV.",
+    "noeuds": {
+      "q": {"t":"Recettes à la commande ?","s":"avec des patterns","g":"choix"},
+      "a": {"t":"Objets ou fluides ?","s":"puisés en continu","g":"choix"},
+      "b": {"t":"Un fluide dans le pattern ?","g":"choix"},
+      "o": {"t":"Stocking Input Bus (ME)","s":"EV, 16 objets","g":"sortie"},
+      "f": {"t":"Stocking Input Hatch (ME)","s":"UV. Avant : Input Hatch","g":"sortie"},
+      "c": {"t":"Crafting Input Bus (ME)","s":"LuV, 36 patterns","g":"sortie"},
+      "d": {"t":"Crafting Input Buffer (ME)","s":"UEV. Avant : Dual Interface","g":"sortie"}
+    },
+    "liens": [
+      ["q","a","non"],
+      ["q","b","oui"],
+      ["a","o","objets"],
+      ["a","f","fluides"],
+      ["b","c","non"],
+      ["b","d","oui"]
+    ]
+  },
+  "flux-multi-sortie": {
+    "titre": "La vie d’un produit dans le hatch",
+    "alt": "Le produit entre dans le cache, puis le hatch le propose au réseau. Ce qui est refusé reste en cache ; cache plein, le multibloc s’arrête ou détruit le surplus.",
+    "noeuds": {
+      "m": {"t":"Multibloc","s":"fin de recette","g":"entree"},
+      "c": {"t":"Cache du hatch","s":"1 600 objets","g":"produit"},
+      "v": {"t":"Vidage","s":"toutes les 40 ticks au mieux"},
+      "q": {"t":"Le réseau accepte ?","g":"choix"},
+      "s": {"t":"Rangé dans le réseau","g":"sortie"},
+      "r": {"t":"Reste en cache","s":"le cache se remplit","g":"produit"},
+      "a": {"t":"Cache plein ?","g":"choix"},
+      "x": {"t":"Multibloc arrêté","s":"ou surplus détruit (voiding)","g":"verrou"}
+    },
+    "liens": [
+      ["m","c"],
+      ["c","v"],
+      ["v","q"],
+      ["q","s","oui"],
+      ["q","r","non"],
+      ["r","a"],
+      ["a","x","oui"],
+      ["a","v","non","retour"]
+    ]
+  }
+}

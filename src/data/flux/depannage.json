@@ -1,0 +1,71 @@
+{
+  "flux-panne-ordre": {
+    "titre": "L’ordre du diagnostic",
+    "alt": "On vérifie le courant, puis le canal, puis le stockage, puis les CPU. Le premier non désigne ce qu’il faut réparer.",
+    "noeuds": {
+      "a": {"t":"Du courant ?","s":"Network Tool","g":"choix"},
+      "xa": {"t":"Énergie","s":"production ou réserve","g":"verrou"},
+      "b": {"t":"Un canal ?","s":"traits du Smart Cable","g":"choix"},
+      "xb": {"t":"Canaux","s":"branche, dorsale, contrôleur","g":"verrou"},
+      "c": {"t":"Le stockage accepte ?","s":"voyants des cellules","g":"choix"},
+      "xc": {"t":"Stockage","s":"types, octets, filtres","g":"verrou"},
+      "e": {"t":"Un CPU libre ?","s":"écran du CPU","g":"choix"},
+      "xe": {"t":"Autocraft","s":"attends ou ajoute un CPU","g":"verrou"},
+      "s": {"t":"Regarde la machine","s":"circuit, face, sortie","g":"sortie"}
+    },
+    "liens": [
+      ["a","xa","non"],
+      ["a","b","oui"],
+      ["b","xb","non"],
+      ["b","c","oui"],
+      ["c","xc","non"],
+      ["c","e","oui"],
+      ["e","xe","non"],
+      ["e","s","oui"]
+    ]
+  },
+  "flux-panne-tout-eteint": {
+    "titre": "Tout le réseau est éteint",
+    "alt": "Si la panne suit un ajout, le coupable est un neuvième appareil sans contrôleur, un second contrôleur ou une mauvaise forme. Sinon, c’est l’énergie.",
+    "noeuds": {
+      "q": {"t":"Juste après un ajout ?","g":"choix"},
+      "w": {"t":"Qu’as-tu posé ?","g":"choix"},
+      "e1": {"t":"Énergie","s":"arrivée EU, Energy Cell","g":"sortie"},
+      "a": {"t":"Appareil, sans contrôleur","s":"9ᵉ canal : retire-le","g":"sortie"},
+      "b": {"t":"Pont ou contrôleur isolé","s":"garde un seul contrôleur","g":"sortie"},
+      "c": {"t":"Bloc collé au contrôleur","s":"reviens à une colonne","g":"sortie"}
+    },
+    "liens": [
+      ["q","e1","non"],
+      ["q","w","oui"],
+      ["w","a"],
+      ["w","b"],
+      ["w","c"]
+    ]
+  },
+  "flux-panne-craft": {
+    "titre": "Une commande n’avance pas",
+    "alt": "On regarde d’abord si Start est grisé, puis si les ingrédients sont partis, puis si la machine tourne, puis si le produit est rentré.",
+    "noeuds": {
+      "a": {"t":"Start est grisé ?","g":"choix"},
+      "xa": {"t":"Missing ou CPU","s":"ingrédient, CPU libre","g":"sortie"},
+      "b": {"t":"La machine a reçu le lot ?","g":"choix"},
+      "xb": {"t":"Lot bloqué","s":"vide la machine, lis le CPU","g":"sortie"},
+      "c": {"t":"Elle démarre ?","g":"choix"},
+      "xc": {"t":"Mauvais circuit","s":"Ghost Circuit Slot","g":"sortie"},
+      "e": {"t":"Le produit est rentré ?","g":"choix"},
+      "xe": {"t":"Retour manquant","s":"Interface ou Import Bus","g":"sortie"},
+      "s": {"t":"Étape suivante","s":"même contrôle","g":"sortie"}
+    },
+    "liens": [
+      ["a","xa","oui"],
+      ["a","b","non"],
+      ["b","xb","non"],
+      ["b","c","oui"],
+      ["c","xc","non"],
+      ["c","e","oui"],
+      ["e","xe","non"],
+      ["e","s","oui"]
+    ]
+  }
+}

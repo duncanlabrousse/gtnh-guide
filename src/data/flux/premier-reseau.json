@@ -1,0 +1,46 @@
+{
+  "flux-premier-prerequis": {
+    "titre": "Du minerai au premier réseau",
+    "alt": "Les presses des météorites servent aux processeurs, qui servent aux cellules. Le Certus Quartz chargé donne le Fluix. Le tout, avec le Titanium, mène au premier réseau.",
+    "noeuds": {
+      "met": {"t":"Météorites","s":"Sky Stone Chest","g":"entree"},
+      "cer": {"t":"Certus Quartz","s":"veines du Nether","g":"entree"},
+      "pre": {"t":"Les quatre presses","s":"ou fabrication en EV","g":"verrou"},
+      "chg": {"t":"Charged Certus Quartz","s":"Autoclave ou Charger","g":"produit"},
+      "pro": {"t":"Processeurs","s":"8 de chaque sorte"},
+      "flu": {"t":"Fluix Crystal","s":"avec Redstone et Nether Quartz","g":"produit"},
+      "cel": {"t":"Cellules 1k ou 4k","s":"composant + housing"},
+      "ti": {"t":"Titanium","s":"beaucoup","g":"entree"},
+      "net": {"t":"Premier réseau","s":"8 canaux","g":"sortie"}
+    },
+    "liens": [
+      ["met","pre"],
+      ["cer","chg"],
+      ["pre","pro"],
+      ["chg","flu"],
+      ["pro","cel"],
+      ["cel","net"],
+      ["flu","net"],
+      ["ti","net"]
+    ]
+  },
+  "flux-premier-controleur": {
+    "titre": "Faut-il déjà un contrôleur ?",
+    "alt": "Jusqu’à 8 appareils à canal, le réseau se passe de contrôleur. Au-delà, il en faut un, avec 8 appareils par branche et du câble dense pour aller plus loin.",
+    "noeuds": {
+      "q": {"t":"Appareils à canal ?","s":"compte le prochain","g":"choix"},
+      "a": {"t":"Sans contrôleur","s":"8 canaux pour tout","g":"sortie"},
+      "b": {"t":"ME Controller","s":"à poser avant le 9ᵉ"},
+      "r": {"t":"Plus de 8 sur une face ?","g":"choix"},
+      "n": {"t":"Câble normal","s":"8 appareils par branche","g":"sortie"},
+      "k": {"t":"Câble dense","s":"32 canaux par face","g":"sortie"}
+    },
+    "liens": [
+      ["q","a","8 ou moins"],
+      ["q","b","9 ou plus"],
+      ["b","r"],
+      ["r","n","non"],
+      ["r","k","oui"]
+    ]
+  }
+}

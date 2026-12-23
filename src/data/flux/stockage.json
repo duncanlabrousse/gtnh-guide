@@ -1,0 +1,44 @@
+{
+  "flux-stockage-choix": {
+    "titre": "Où ranger cet objet ?",
+    "alt": "Un équipement à NBT se trie avant le réseau. Un objet de masse va dans un Super Chest, une famille dans une cellule partitionnée, et le reste dans des cellules libres.",
+    "noeuds": {
+      "o": {"t":"Un objet à ranger","g":"entree"},
+      "a": {"t":"Usure ou enchantements ?","g":"choix"},
+      "sa": {"t":"Tri avant le réseau","s":"ou Void Cell partitionnée","g":"verrou"},
+      "b": {"t":"Un seul objet en masse ?","g":"choix"},
+      "sb": {"t":"Super Chest","s":"+ Storage Bus filtré","g":"sortie"},
+      "c": {"t":"Une famille suivie ?","s":"lingots, poussières…","g":"choix"},
+      "sc": {"t":"Cellule partitionnée","s":"+ Equal Distribution Card","g":"sortie"},
+      "d": {"t":"Petites cellules libres","s":"63 types chacune","g":"sortie"}
+    },
+    "liens": [
+      ["o","a"],
+      ["a","sa","oui"],
+      ["a","b","non"],
+      ["b","sb","oui"],
+      ["b","c","non"],
+      ["c","sc","oui"],
+      ["c","d","non"]
+    ]
+  },
+  "flux-stockage-priorites": {
+    "titre": "L’entrée descend, la sortie remonte",
+    "alt": "Un objet entrant remplit d’abord le vrac, puis les familles, puis le général. Un retrait vide le général d’abord et le vrac en dernier.",
+    "noeuds": {
+      "e": {"t":"Objet qui entre","g":"entree"},
+      "v": {"t":"Vrac","s":"priorité 100"},
+      "f": {"t":"Familles","s":"priorité 10"},
+      "g": {"t":"Général","s":"priorité 0"},
+      "s": {"t":"Objet qui sort","g":"sortie"}
+    },
+    "liens": [
+      ["e","v"],
+      ["v","f","sinon"],
+      ["f","g","sinon"],
+      ["g","s","1er"],
+      ["f","s","2e"],
+      ["v","s","3e"]
+    ]
+  }
+}

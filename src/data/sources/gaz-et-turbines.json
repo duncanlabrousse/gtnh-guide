@@ -866,5 +866,19 @@
     "extrait": "It can be easily made via the crucible and refined once you unlock the vacuum freezer",
     "fait": "Shadow Metal : Crucible puis Vacuum Freezer, recherche dans Maleficia",
     "ligne": 24
+  },
+  "C18000": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Electric_Pump_EV.get(1L)).duration(20 * TICKS).eut(TierEU.RECIPE_LV)",
+    "fait": "Electric Pump EV : moteur EV, rotor et vis Stainless Steel, câble Aluminium, tuyau Titanium, sans Tungstensteel (lignes précédentes)",
+    "ligne": 3560
+  },
+  "C18001": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.Titanium, 8)",
+    "fait": "Machine Casing EV : 8 plaques Titanium. Le Hull EV y ajoute 2 câbles Aluminium et du Polyethylene fondu",
+    "ligne": 2619
   }
 }

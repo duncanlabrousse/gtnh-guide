@@ -1,0 +1,303 @@
+---
+title: Industrializing bees
+description: Industrial Apiary, upgrades, comb processing, AE2 subnet and Mega Apiary in GTNH 2.9.3, with power draw and yield worked out.
+---
+import Flux from '../../../../components/Flux.astro';
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: turning a pure species into continuous production, then its combs into metal or fluid.
+- **Recommended tier**: Industrial Apiary from EV if you like bees. Mega Apiary at UHV. <Conseil />
+- **Requirements**: a pure princess and a pure drone, with good traits. See [Breeding](/en/abeilles/croisements/).
+- **Remember**: upgrades only have four slots.<Ref id="C13000" /> Anything the bee handles through its genes frees up a slot.
+
+## Do you need it?
+
+**Optional.** You can finish EV, IV and LuV without a single Industrial Apiary. <Conseil /> It gets interesting when you breed the platinum group species. The list is in [Which bees to aim for](/en/abeilles/lesquelles/).
+
+| Machine | When to build it <Conseil /> | Why |
+|---|---|---|
+| 1 Industrial Apiary | EV | Produce a first species, learn the build |
+| 4 to 8 Industrial Apiary | IV to ZPM | Platinum, Iridium, Osmium, Trinium |
+| Mega Apiary | UHV | Its recipe is UHV<Ref id="C13001" /> |
+
+## The Industrial Apiary
+
+It is a single-block GregTech machine. It accepts up to UV and 4 A, for a base 37 EU/t.<Ref id="C13002 C13003 C13004" /> World Accelerators no longer work on it.<Ref id="Q13005" /> To go faster, you need Acceleration Upgrades.
+
+**Recipe**, in the crafting table: 2 ExtraBees Frame Housings, 1 Enhanced Circuit Board, 2 HV Robot Arms, 1 Sturdy Casing, 2 Alveary Lighting and 1 Alveary Sieve.<Ref id="C13006 C13007 C13008 C13009 C13010 C13011" /> Nothing in it goes past HV. <Conseil />
+
+It follows the rules of an apiary:
+
+- it needs **the species' flower** in its territory;<Ref id="C13012" />
+- specialties require the **exact** temperature and humidity;<Ref id="C13013 C13014" />
+- products and offspring come out at the end of the queen's life.
+
+### The useful upgrades
+
+All of them start from an Upgrade Frame: 1 Plastic Circuit Board and 1 Integrated CPU.<Ref id="C13015" />
+
+| Upgrade | Effect | Power | What gates it | Source |
+|---|---|---|---|---|
+| **Acceleration** x2 to x256 | Only one at a time | See the next table | A World Accelerator of the same level, LV to UV, for 6 upgrades | <Ref id="C13016 C13017 C13018 C13019" /> |
+| **Production**, 8 at most | Base 4, then × 1.2 each | × 1.4 each | Sugar and Royal Jelly | <Ref id="C13020 C13021 C13022 C13023 C13024" /> |
+| **Automation** | Puts the princess and drone back in the apiary | × 1.1 | Nothing | <Ref id="C13025 C13026 C13027" /> |
+| **Genetic Stabilizer** | An Ignoble princess no longer wears out | × 2.5 | 2 gendustry Genetics Processors | <Ref id="C13028 C13029 C13030" /> |
+| **HELL, Winter, Desert** | Forces the Nether, Taiga or Desert biome | × 1.5 for HELL | Climate Control Module | <Ref id="C13031 C13032 C13033 C13034 C13035" /> |
+| **Heater, Cooler**, 16 at most | Temperature ± 0.125 each | Low | Climate Control Module | <Ref id="C13036 C13037 C13038 C13039" /> |
+| **Humidifier, Dryer** | Humidity ± 0.125 each | Low | Climate Control Module | <Ref id="C13040 C13041" /> |
+
+The Climate Control Module needs an Iridium comb and a Uranium comb.<Ref id="C13042 C13043" /> **No adjustable climate before you have those two bees**: until then, pick your biome.
+
+A stack of identical upgrades takes only one slot. So eight Production Upgrades take one.
+
+### The standard setup
+
+<Recommande>
+
+1. **Automation Upgrade**: the apiary runs without you.
+2. **Acceleration Upgrade** of your tier's level: the biggest gain.
+3. **Production Upgrades**: as many as your power allows.
+4. **Genetic Stabilizer** if your princess is Ignoble. Otherwise, a climate upgrade for specialties.
+
+</Recommande>
+
+An Ignoble line that gets too old can die without a princess.<Ref id="C13044" /> A Pristine line risks nothing: keep it for production. <Conseil />
+
+In a Forestry apiary, too much production can exhaust the queen.<Ref id="C13045" /> The Industrial Apiary computes its combs itself<Ref id="C13046" /> and doesn't go through that rule: 8 Production Upgrades do it no harm.
+
+Pick a bee with **fertility 1**.<Ref id="Q13047" /> The only drone produced goes back into the apiary, and nothing but combs comes out.
+
+### What it consumes
+
+Two rules come out of the math:
+
+- **Acceleration comes first.** It multiplies production by as much as its level: x16 gives 16 times more.
+- **Production Upgrades are there to use up your leftover power.** All eight together only give 62% more combs, and multiply the base power by 15.
+
+*Math: ((17.2 + 8) ÷ (2 + 8))^0.52 = 1.62; 1.4^8 = 14.8. Without upgrades, production is 2.*<Ref id="C13048 C13049 C13022" />
+
+Here is the best setup for 4 A at each voltage, with the Acceleration of the same level as your tier and an Automation Upgrade. Output is compared with 8 Production Upgrades and no acceleration.
+
+| Voltage | Acceleration | Production Upgrades | EU/t | Output | With Stabilizer: Production | EU/t | Output |
+|---|---|---|---|---|---|---|---|
+| HV | x8 | **4** | 1,760 | × 6.4 | **1** | 1,650 | × 5.6 |
+| EV | x16 | **6** | 6,950 | × 14.2 | **3** | 6,520 | × 12.2 |
+| IV | x32 | **8** | 27,400 | × 32 | **5** | 25,700 | × 26.8 |
+| LuV | x64 | **8** | 71,200 | × 64 | **7** | 101,000 | × 60.1 |
+| ZPM | x128 | **8** | 208,000 | × 128 | **8** | 323,000 | × 128 |
+| UV | x256 | **8** | 678,000 | × 256 | **8** | 909,000 | × 256 |
+
+*Math: 37 × power factor × acceleration, plus 32 × acceleration × 2 to the power (level - 2).<Ref id="C13050 C13051" /> Power factor: 1.1 × 1.4 to the power n, and × 2.5 with Stabilizer. 3% margin kept for losses.*
+
+**At EV: x16 and 6 Production Upgrades**, for about 6,950 EU/t. Acceleration is locked at maximum by default.<Ref id="C13052" /> Lower it in the interface if your power can't keep up.
+
+### What it yields
+
+Combs per hour per machine, with the Blinding trait<Ref id="C13053" /> and a pure species.
+
+| Comb | Examples | 8 Production, no acceleration | EV: x16 and 6 Production | LuV: x64 and 8 Production |
+|---|---|---|---|---|
+| Product, 15% | Titanium | 176 | 2,490 | 11,300 |
+| Product, 30% | Platinum, Iridium | 252 | 3,580 | 16,200 |
+| Product, 75% | Thorium, Trinium | 406 | 5,760 | 26,000 |
+| Specialty, 15% | Naquadah, Uranium | 104 | 1,470 | 6,640 |
+| Specialty, 30% | Osmium, Palladium | 149 | 2,110 | 9,520 |
+| Specialty, 75% | Oil | 239 | 3,390 | 15,300 |
+
+*Math: chance per cycle = 2.8 × b^0.52 × (production + 8)^0.52 × 2^0.37, in %; production = 4 × 1.2 to the power n, so 17.2 with eight upgrades and 11.9 with six;<Ref id="C13048" /> a cycle lasts 27.5 s.<Ref id="C13054" /> A product also counts the half chance from the inactive species.<Ref id="C13046" />*
+
+Yield is not proportional to the percentage: a 75% comb only drops 2.3 times more often than a 15% comb.
+*Math: (75 ÷ 15)^0.52 = 2.3.*
+
+## Processing the combs
+
+<Flux id="flux-abeilles-combs" legende="Which machine for which comb. Acids are given for 4 combs." />
+
+### Metal combs: Chemical Reactor
+
+Four combs and some acid give **four purified ores** of the metal.<Ref id="C13055 C13056" /> The acid depends on the recipe's tier.
+
+| Tier | Combs | Acid per 4 combs | Amount | EU/t | Duration | Source |
+|---|---|---|---|---|---|---|
+| LV | Copper, Nickel, Zinc, Gallium, Aluminium | Hydrochloric Acid | 384 L | 24 | 4.8 s | <Ref id="C13057 C13058 C13059" /> |
+| MV | Lithium, Thorium | Phosphoric Acid | 768 L | 96 | 6.4 s | <Ref id="C13060 C13061 C13062" /> |
+| HV | Platinum, Chrome | Hydrofluoric Acid | 1,152 L | 384 | 8.0 s | <Ref id="C13063 C13064 C13065" /> |
+| EV | Titanium, Uranium | Phthalic Acid | 1,536 L | 1,536 | 9.6 s | <Ref id="C13066 C13067 C13068" /> |
+| IV | Tungsten, Iridium, Osmium, Palladium, Naquadah, Lutetium | Phthalic Acid | 1,920 L | 6,144 | 11.2 s | <Ref id="C13069 C13070 C13071 C13072 C13073 C13074" /> |
+| LuV | Naquadria | Phthalic Acid | 2,304 L | 24,576 | 12.8 s | <Ref id="C13075" /> |
+| ZPM | Trinium | Phthalic Acid | 2,688 L | 98,304 | 14.4 s | <Ref id="C13076" /> |
+| UHV | Neutronium | Phthalic Acid | 3,456 L | 1,572,864 | 17.6 s | <Ref id="C13077" /> |
+
+*Math: amount = 9 × 128 × level ÷ 3; power = voltage × 3 ÷ 4; duration = 64 + 32 × level, in ticks; LV = level 1.<Ref id="C13078 C13079 C13080 C13081" />*
+
+Four combs are exceptions. They return a nugget and a fluid, and take longer:
+
+| Comb | Fluid output per 4 combs | Duration | Source |
+|---|---|---|---|
+| Platinum | 2,000 L of Platinum Concentrate | 80 s | <Ref id="C13082 C13083" /> |
+| Iridium | 1,000 L of Acidic Iridium Solution | 156.8 s | <Ref id="C13084 C13085" /> |
+| Osmium | 1,000 L of Acidic Osmium Solution | 190.4 s | <Ref id="C13086 C13087" /> |
+| Neutronium | 576 L of molten Neutronium | 299.2 s | <Ref id="C13088 C13089" /> |
+
+- In the single-block Chemical Reactor, LuV and higher recipes need a Cleanroom, and so does Iridium from IV.<Ref id="C13090 C13091" />
+- **The Large Chemical Reactor (LCR) never needs one.<Ref id="C13092" />** Get it from IV. <Conseil />
+- A purified ore joins your [ore line](/en/lignes/minerais/).
+
+### The other combs
+
+| Comb | Machine | Output per comb | Source |
+|---|---|---|---|
+| Oil | Centrifuge, then Fluid Extractor | 6 Oil Berry and 1 Oil Drop, so 600 L of Oil and 100 L of Heavy Oil | <Ref id="C13093 C13094 C13095 C13096" /> |
+| Salt | Centrifuge | 6 Salt and 6 Rock Salt | <Ref id="C13097 C13098" /> |
+| Phosphorus | Centrifuge | 1 Phosphorus and 2 Tricalcium Phosphate | <Ref id="C13099 C13100" /> |
+| Helium | Fluid Extractor | 250 L of Helium | <Ref id="C13101" /> |
+| Oxygen | Fluid Extractor | 500 L of Oxygen | <Ref id="C13102" /> |
+
+**Forget the Autoclave for metal combs.** The code keeps a recipe type for it, but no comb uses it in 2.9.3.<Ref id="C13103" /> Old tutorials still mention it. <Conseil />
+
+## The AE2 subnet
+
+Bees are a passive line that runs nonstop. Read [Integrating a line into the network](/en/lignes/integrer-au-reseau/) first.
+
+Two dangers:
+
+1. **Princesses and drones.** Every different genome is a different item. In the main network, they eat up your cells' types. <Conseil />
+2. **A blocked output.** If the apiary can't empty itself, it stops.<Ref id="C13104" />
+
+A small subnet fixes both:
+
+<Schema id="abeilles-atelier" legende="In green, the subnet: it receives the combs, keeps the good ones and throws away the rest. In cyan, the main network only sees the purified ores." />
+
+1. **Two Industrial Apiary** eject their combs into a green ME Interface. Turn on auto-output: it goes out through the output side, which must be different from the front face.<Ref id="C13105" />
+2. **An ME Drive** holds a cell partitioned to the useful combs. It refuses everything else.<Ref id="C412" />
+3. **A low-priority Storage Bus on a trash can** receives the wax, the Slag combs and the extra bees.<Ref id="G403" /> When the cell is full, it also destroys surplus combs: the apiary never blocks.
+4. **A filtered Export Bus** sends the combs to the Chemical Reactor.
+5. **A Super Tank** supplies the acid through a pipe. A normal Export Bus doesn't carry fluid.<Ref id="C733" />
+6. **The reactor** ejects the purified ores into an ME Interface on the main network. Its front face touches none of these blocks: nothing goes in through it.<Ref id="C618" />
+7. **A Quartz Fiber** passes power from one network to the other, without a channel.<Ref id="C905 Q907" />
+
+**Channel cost**: four on the green network (Interface, Drive, Storage Bus, Export Bus), only one on the main one.
+
+**You should see**: the comb stock rise in the green Drive, then drop in batches of four.
+
+<Conseil /> For Platinum, Iridium and Osmium, replace the reactor with an LCR and add an Output Hatch (ME): the metal mostly comes out as fluid. See [Platinum](/en/lignes/platine/).
+
+### Keeping a cap
+
+Purified ore arrives in the main network without limit. Place a Level Emitter set to "below", and a Machine Controller Cover on the reactor.<Ref id="C1017 C1036 C1037" /> With the reactor stopped, combs pile up, then the surplus goes to the trash.
+
+## The Mega Apiary
+
+Its full name is Industrial Apicultural Acclimatiser and Drone Domestication Station (IAADDS).
+
+### When to build it
+
+**At UHV.** It runs with a LuV Energy Hatch,<Ref id="C13106" /> but its controller is made in the Assembly Line at **UHV**, in 5 minutes.<Ref id="C13001 C13107" /> The research scan starts from an Industrial Apiary, at ZPM.<Ref id="C13108 C13109" />
+
+| For one controller | Amount | Source |
+|---|---|---|
+| Industrial Apiary | 64 | <Ref id="C13110" /> |
+| Upgraded Acceleration Upgrade x256 | 64 | <Ref id="C13111" /> |
+| Genetic Stabilizer Upgrade | 64 | <Ref id="C13112" /> |
+| UV Robot Arm | 16 | <Ref id="C13113" /> |
+| UV Circuit | 16 | <Ref id="C13114" /> |
+| Indalloy 140 | 28,800 L | <Ref id="C13115" /> |
+| Honey | 20,000 L | <Ref id="C13116" /> |
+
+The real cost is hidden in the upgrades: each Upgraded Acceleration eats 8 Production Upgrades and 1 Acceleration x256.<Ref id="C13117 C13118" /> So you need 512 Production Upgrades, 1,024 Royal Jelly and 11 UV World Accelerators.
+*Math: 64 × 8 = 512; 512 × 2 = 1,024; 64 ÷ 6 = 10.7, so 11.*
+
+### The structure
+
+15 blocks wide, 17 tall and 15 deep. The controller is at the front, in the center, on the 9th layer.<Ref id="C13119 C13120" />
+
+<Schema id="abeilles-mega-apiary" legende="Cutaway of the Mega Apiary: the east half is not drawn. Leave room for the flowers in the hollow." />
+
+| Block | Amount | Source |
+|---|---|---|
+| Dirt or grass | 455 | <Ref id="C13121" /> |
+| Bronze Plated Bricks | 190 to 200 | <Ref id="C13122 C13123" /> |
+| Wood Planks | 185 | <Ref id="C13124" /> |
+| Glass, one single tier | 121 | <Ref id="C13125" /> |
+| Water | 34, it places itself | <Ref id="C13126 C13127" /> |
+| Alveary Fan | 24 | <Ref id="C13128" /> |
+| Alveary Heater, Alveary Hygroregulator | 20 of each | <Ref id="C13129 C13130" /> |
+| Alveary | 18 | <Ref id="C13131" /> |
+| Alveary Stabiliser | 12 | <Ref id="C13132" /> |
+| Apiary, Wood Slab | 9 of each | <Ref id="C13133 C13134" /> |
+
+- Hatches go in place of Bronze Plated Bricks: at least one LuV Energy Hatch, one Output Bus and one Maintenance Hatch. The Input Bus is used to feed in queens and Royal Jelly.<Ref id="C13135 C13106" />
+- The glass must be at least the tier of the Energy Hatch.<Ref id="C13136" />
+- **The flowers of each species must grow inside.** One is missing: everything stops.<Ref id="C13137" />
+
+### The modes
+
+<Flux id="flux-abeilles-mega" legende="Starting up the Mega Apiary. The screwdriver changes mode, with the machine stopped." />
+
+- **Input**: it swallows the queens from the Input Bus. Only **queens**, not princesses.<Ref id="C13138" /> Mate them first.
+- **Operating, Normal**: it produces.
+- **Output**: it gives the queens back.
+- **Operating, Swarmer**: one queen and 100 Royal Jelly give an Ignoble princess, in a base 60 s.<Ref id="C13139 C13140 C13141" /> You switch to it with Shift and the screwdriver, with the machine empty.<Ref id="C13142" />
+
+### Power draw and yield
+
+- **1 A of LuV per queen**,<Ref id="Q13143" /> so 32,440 EU/t. *Math: 32,768 × 0.99.*<Ref id="C13144" />
+- The number of slots is the input power divided by 32,768.<Ref id="C13145" /> **You pay for every slot, even empty ones.<Ref id="C13144" />** Fill the machine or lower the input.
+- Too many queens for the available power: it refuses to run.<Ref id="C13146" />
+- Each cycle lasts 5 s, with an x64 acceleration and the equivalent of 8 Production Upgrades.<Ref id="C13147 C13148 C13149" />
+- **Climate no longer matters**: every specialty drops.<Ref id="C13150" />
+
+Combs per hour and **per queen**, Blinding trait, pure species, with 1 A of LuV input:
+
+| Comb | Examples | Without Royal Jelly | Royal Jelly at maximum |
+|---|---|---|---|
+| Product, 15% | Titanium | 10,800 | 32,400 |
+| Product, 30% | Platinum, Iridium | 15,500 | 46,400 |
+| Product, 75% | Thorium, Trinium | 24,900 | 74,800 |
+| Specialty, 15% | Naquadah, Uranium | 6,360 | 19,100 |
+| Specialty, 30% | Osmium, Palladium | 9,120 | 27,400 |
+| Specialty, 75% | Oil | 14,700 | 44,000 |
+| Specialty, 7.5% | Americium, Kevlar | 4,430 | 13,300 |
+| Specialty, 37.5% | Cosmic Neutronium | 10,200 | 30,700 |
+
+*Math: same formula, with 6 instead of 8;<Ref id="C13151" /> 64 × 100 ÷ 550 = 11.6 bee cycles per operation, 720 operations per hour.*
+
+Royal Jelly triples production, at 40 per queen per cycle.<Ref id="C13152 C13153" /> That is **28,800 per hour per queen**: save it for the rarest combs. <Conseil />
+*Math: 40 × 720.*
+
+**Against the Industrial Apiary**: at x64, an Industrial Apiary with 8 Production Upgrades and Stabilizer draws about 129,000 EU/t. A queen in the Mega Apiary gives almost as much for 32,440 EU/t, without setting the climate.
+
+## Avoid
+
+<AEviter>
+
+- **Sending raw apiary outputs into the main network.** Every different drone takes a type. <Conseil />
+- **Installing an Acceleration too high for your voltage.** The machine stalls instead of slowing down.<Ref id="C13154" />
+- **Putting Production Upgrades with the Upgraded Acceleration x256.** They exclude each other, and it is already worth 8 Production Upgrades.<Ref id="C13155 C13156" />
+- **Using Lifespan Upgrades in production.** They shorten the queen's life.<Ref id="C13157" /> That's useful for breeding, not for producing. <Conseil />
+- **Building the Mega Apiary for a single low-output species.** <Conseil />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| The apiary won't start | Not enough stored power: it needs 8 times the voltage of the acceleration level<Ref id="C13158" /> | Wait for it to charge, or lower the acceleration |
+| Flower error | The flower isn't in the territory<Ref id="C13012" /> | Plant it next to it |
+| Only Slag combs come out | The useful comb is a specialty and the climate is wrong<Ref id="C13013" /> | Set the climate exactly |
+| The apiary stops after one queen | No Automation, or output full<Ref id="C13025 C13104" /> | Add the upgrade, check the trash can |
+| The reactor won't take the combs | It needs 4,<Ref id="C13055" /> or the acid is wrong | Compare with the acid table |
+| The Mega Apiary swallows nothing | Those are princesses<Ref id="C13138" /> | Mate them first |
+| Mega Apiary: slot error | An Energy Hatch was removed<Ref id="C13146" /> | Put it back, or take queens out |
+
+## Sources
+
+<Sources />

@@ -1,0 +1,79 @@
+{
+  "flux-gaz-benzene": {
+    "titre": "Du bois au Benzene",
+    "alt": "Le Pyrolyse Oven tire du Charcoal et du Wood Tar de 16 bûches. Le Fluid Extractor récupère le goudron du Charcoal, et la Distillation Tower sépare le Benzene.",
+    "noeuds": {
+      "b": {"t":"16 bûches","g":"entree"},
+      "az": {"t":"1 000 L d’azote","s":"circuit 10 : deux fois plus vite","g":"entree"},
+      "p": {"t":"Pyrolyse Oven"},
+      "c": {"t":"20 Charcoal","g":"produit"},
+      "f": {"t":"Fluid Extractor","s":"100 L par Charcoal"},
+      "w": {"t":"Wood Tar","s":"1 500 + 2 000 = 3 500 L","g":"produit"},
+      "d": {"t":"Distillation Tower"},
+      "bz": {"t":"Benzene","s":"1 400 L","g":"sortie"},
+      "ch": {"t":"Phenol, Toluene","s":"à garder pour la chimie","g":"produit"},
+      "re": {"t":"Creosote, Dimethylbenzene","g":"produit"}
+    },
+    "liens": [
+      ["b","p"],
+      ["az","p"],
+      ["p","c"],
+      ["p","w","1 500 L"],
+      ["c","f"],
+      ["f","w","2 000 L"],
+      ["w","d"],
+      ["d","bz"],
+      ["d","ch"],
+      ["d","re"]
+    ]
+  },
+  "flux-gaz-nitro": {
+    "titre": "Le Nitrobenzene, des entrées au courant",
+    "alt": "Quatre fluides entrent dans la Chemical Plant pour donner 5 000 L de Nitrobenzene. Un Fluid Regulator dose ensuite la Large Gas Turbine.",
+    "noeuds": {
+      "b": {"t":"Benzene","s":"5 000 L","g":"entree"},
+      "n": {"t":"Nitric Acid","s":"5 000 L","g":"entree"},
+      "s": {"t":"Sulfuric Acid","s":"1 000 L","g":"entree"},
+      "e": {"t":"Eau distillée","s":"10 000 L","g":"entree"},
+      "c": {"t":"Chemical Plant","s":"circuit 12, 30 s, HV"},
+      "x": {"t":"Nitrobenzene","s":"5 000 L à 1 600 EU/L","g":"produit"},
+      "r": {"t":"Fluid Regulator","s":"débit optimal du rotor"},
+      "t": {"t":"Large Gas Turbine","g":"sortie"}
+    },
+    "liens": [
+      ["b","c"],
+      ["n","c"],
+      ["s","c"],
+      ["e","c"],
+      ["c","x"],
+      ["x","r"],
+      ["r","t"]
+    ]
+  },
+  "flux-gaz-reseau": {
+    "titre": "Le réseau remplit, le tuyau nourrit",
+    "alt": "La Chemical Plant remplit le Super Tank par un sous-réseau. Le tank alimente les turbines par un tuyau, sans passer par le réseau ME, et coupe la production quand il est plein.",
+    "noeuds": {
+      "c": {"t":"Chemical Plant","g":"entree"},
+      "h": {"t":"Output Hatch (ME)","s":"du sous-réseau"},
+      "b": {"t":"ME Fluid Storage Bus","s":"du sous-réseau"},
+      "t": {"t":"Super Tank","s":"la réserve","g":"produit"},
+      "r": {"t":"Tuyau","s":"+ Fluid Regulator"},
+      "v": {"t":"ME Dual Interface","s":"vierge, lue par le principal"},
+      "g": {"t":"Large Gas Turbines"},
+      "n": {"t":"Terminaux","s":"le stock est visible","g":"sortie"},
+      "e": {"t":"Batterie centrale","s":"puis le réseau ME","g":"sortie"}
+    },
+    "liens": [
+      ["c","h"],
+      ["h","b"],
+      ["b","t"],
+      ["t","r"],
+      ["t","v"],
+      ["r","g"],
+      ["v","n"],
+      ["g","e"],
+      ["t","c","tank plein : arrêt","retour"]
+    ]
+  }
+}

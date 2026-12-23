@@ -1,0 +1,167 @@
+---
+title: Blood Magic
+description: What Blood Magic is really for in GTNH 2.9.3, when to build each altar tier, and how to automate blood.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: comfort (sigils, rituals), ore meteors, and endgame items.
+- **Verdict**: optional in EV. You can ignore it until UHV.
+- **When it matters**: the Draconic Evolution Fusion Crafter controller asks for 8 Life Shards and 8 Soul Shards, in a UEV recipe.<Ref id="C15200 C15236 C15201" />
+- **Requirements**: Thaumcraft, an Attuned Stone from [Witchery](/en/mods/witchery/)<Ref id="C15205" /> and Mana Diamonds from [Botania](/en/mods/botania/).<Ref id="C15206" />
+- **Remember**: the pack's numbers differ from the original mod's. Each slate costs a lot of blood, so automation comes before runes.
+
+LP (Life Point) is the unit of blood. The altar stores it as a fluid, Life Essence. Your personal **network** stores it remotely, through an orb bound to you.
+
+## What GregTech asks of it
+
+| Item | Use | When | Verdict |
+| --- | --- | --- | --- |
+| Life Shard and Soul Shard | DE Fusion Crafter controller<Ref id="C15200 C15236 C15201" /> | UHV-UEV | Required for this multiblock |
+| Bound diamond from Blood Arsenal | Chaos Locator<Ref id="C15202" /> | Endgame | Optional |
+| Blood Stained Glass | EV tier glass for multiblocks<Ref id="C15203" /> | EV | Other glass works too |
+| Slates | Magic fuel: 8,000 for a Demonic Slate<Ref id="C15204" /> | EV and up | Not very profitable <Conseil /> |
+
+The Chaos Locator is covered in [Dimensions and bosses](/en/mods/dimensions-et-boss/).
+
+## What gates each tier
+
+<Flux id="flux-bm-tiers" legende="An orb needs the altar of its tier. The next altar needs the slates and items of the previous tier." />
+
+| Tier | Orb: cost | Network capacity | Slate: cost |
+| --- | --- | --- | --- |
+| 1 | 5,000 LP<Ref id="C15220" /> | 5,000<Ref id="C15240" /> | Blank, 1,000 LP<Ref id="C15226" /> |
+| 2 | 10,000 LP<Ref id="C15221" /> | 25,000<Ref id="C15241" /> | Reinforced, 2,500 LP<Ref id="C15227" /> |
+| 3 | 30,000 LP<Ref id="C15222" /> | 150,000<Ref id="C15242" /> | Imbued, 7,500 LP<Ref id="C15228" /> |
+| 4 | 60,000 LP<Ref id="C15223" /> | 1,000,000<Ref id="C15243" /> | Demonic, 20,000 LP<Ref id="C15229" /> |
+| 5 | 120,000 LP<Ref id="C15224" /> | 10,000,000<Ref id="C15244" /> | Ethereal, 60,000 LP<Ref id="C15230" /> |
+| 6 | 300,000 LP<Ref id="C15225" /> | 30,000,000<Ref id="C15245" /> | None |
+
+The highest orb you have bound sets your network's limit.<Ref id="Q15203" /> The quests place orb 1 in MV, orb 2 in HV, orb 3 after titanium, orb 4 after Tungstensteel, orb 5 in LuV.<Ref id="Q15220 Q15221 Q15222 Q15223 Q15224" /> So in EV you can aim for **tier 3**.
+
+## Building the altar
+
+<Schema id="bm-autel" quantites={true} legende="Switch views to go from tier 2 to tier 4. Each ring is one block lower than the previous one." />
+
+| Tier | Runes added | Total | Pillars and caps |
+| --- | --- | --- | --- |
+| 2 | 8<Ref id="C15250" /> | 8 | None |
+| 3 | 20<Ref id="C15253" /> | 28 | 4 pillars of 2 Bloody Thaumium<Ref id="C15251 C15257" />, Glowstone on top<Ref id="C15252 C15262" /> |
+| 4 | 28<Ref id="C15254" /> | 56 | 4 pillars of 4 Bloody Void<Ref id="C15263 C15259" />, Large Bloodstone Brick<Ref id="C15258" /> |
+| 5 | 52<Ref id="C15255" /> | 108 | 4 beacons<Ref id="Q15202" /> |
+| 6 | 76<Ref id="C15256" /> | 184 | 4 pillars of 7 Bloody Ichorium<Ref id="C15264 C15260" />, Crystal Cluster<Ref id="C15261" /> |
+
+*Math for the sides: 4 × 5, 4 × 7, 4 × 13 and 4 × 19 runes.* At tier 6, the footprint is 23 × 23 blocks. *Math: 11 + 1 + 11.* Leave that space free from the start.
+
+A Blood Rune is made in the Assembler: 4 Blank Slates, an orb that is not consumed<Ref id="C15210 C15211" /> and 1,152 L of Wet Concrete.<Ref id="C15212" /> The Blank Slate comes from an Arcane Slate, cut into 9 with 1,000 L of Life Essence.<Ref id="C15208 C15209" />
+
+*Math for tier 2: 8 runes × 4 slates × 1,000 LP = 32,000 LP, plus 4 cuts at 1,000 L, so 36,000.* For tier 3: 20 × 4 × 1,000 = 80,000 more LP, not counting the cutting.
+
+### In what order
+
+1. **Place the altar alone**, in the middle of a cleared area. Its tank holds 10,000 L, with a 1,000 L transfer buffer.<Ref id="Q15200" />
+2. **Craft the knife.** It needs a Botania dagger.<Ref id="C15207" /> Each use gives 125 LP.<Ref id="C15265" />
+3. **Move the blood out** to the Cutting Machine: pump, bucket or cells.<Ref id="Q15217" />
+4. **Bind the weak orb**, then craft the Divination Sigil. It shows the blood in the altar and in the network.<Ref id="Q15215" />
+5. **Build tier 2**, then the Dagger of Sacrifice, at 10,000 LP.<Ref id="C15231" /> It gives 600 LP per mob.<Ref id="C15266" />
+6. **Move to tier 3** with that mob blood.
+
+*Math: 36,000 LP is 288 knife cuts, or 60 mobs with the dagger.* Incense lets you give all your hearts but one in one go.<Ref id="Q15216" />
+
+## The useful runes
+
+| Rune | Effect | When |
+| --- | --- | --- |
+| Rune of Sacrifice | +12% LP per mob<Ref id="C15272" /> | Once a farm feeds the altar |
+| Rune of Augmented Capacity | +35% of the base tank<Ref id="C15274" /> | At tier 3 |
+| Rune of Dislocation | Transfer rate × 1.5<Ref id="C15275" /> | When you pump the blood |
+| Speed Rune | +25% speed<Ref id="C15270" /> | Only with plenty of blood |
+| Rune of Superior Capacity | Tank × 1.14<Ref id="C15273" /> | At tier 4 |
+
+The Speed Rune drains the altar faster. Without a reserve, it makes crafts harder.<Ref id="Q15205" /> At tier 2, only the 4 middle runes of each side accept an upgrade.<Ref id="C15250" />
+
+## The endgame shards
+
+Don't mix up two items. The **Demon Blood Shard** comes from a demon summoned with pedestals. **Life Shards** and **Soul Shards** come from the portal demons, with the portal opened by the Convocation of the Damned ritual.
+
+Each small portal demon drops one or the other, at random,<Ref id="C15237" /> with a 60% chance per roll. Looting adds one roll per level.<Ref id="C15238" /> *Math: with Looting III, 4 × 0.6 = 2.4 shards per demon on average.* You need 16 for the Fusion Crafter.
+
+The ritual costs 15,000,000 LP.<Ref id="C15294" /> That is more than orb 5 alone holds: add at least 13 Runes of the Orb.<Ref id="Q15218" /> It is forbidden in the Overworld<Ref id="C15297" /> and works poorly in a personal dimension.<Ref id="Q15209" /> Pick a space dimension. Tier 6 comes next: its Crystal Clusters also need these shards.<Ref id="Q15219" />
+
+## Automating blood
+
+<Flux id="flux-bm-sang" legende="The ritual takes a little from your network and returns a lot to the altar. The orb placed in the altar closes the loop." />
+
+The **Well of Suffering** ritual damages nearby mobs and fills the altar.
+
+- Activation: 50,000 LP.<Ref id="C15267" /> So you need at least orb 3.
+- Effect: 25 LP per mob,<Ref id="C15268" /> every 25 ticks,<Ref id="C15269" /> up to 10 blocks.<Ref id="C15271" />
+- Cost: 2 LP per mob per pass.<Ref id="C15285" />
+- It contains Dusk stones.<Ref id="C15276" /> Dusk chalk is made in the tier 4 altar.<Ref id="C15232 Q15213" />
+
+The proper GregTech version is the **Extreme Entity Crusher** (EEC), a multiblock made with circuits and an EV Hull.<Ref id="C15284" /> In ritual mode, it counts as 100 mobs,<Ref id="C15280" /> pays 100 times the cost<Ref id="C15283" /> and divides its EU consumption by 4.<Ref id="C15281" />
+
+*Math: 100 × 25 = 2,500 LP received and 200 LP paid every 25 ticks, so 92 net LP per tick before runes.*
+
+## The rituals worth it
+
+| Ritual | Activation | Use |
+| --- | --- | --- |
+| Ritual of the Green Grove | 1,000 LP<Ref id="C15290" /> | Speeds up crops<Ref id="C15235" /> |
+| Ritual of Magnetism | 5,000 LP<Ref id="C15291" /> | Pulls ores up from underground, check in NEI |
+| Reap of the Harvest Moon | 20,000 LP<Ref id="C15292" /> | Automatic harvesting, check in NEI |
+| Mark of the Falling Tower | 100,000 LP<Ref id="C15293" /> | Calls down an ore meteor |
+
+The Blood Arsenal Soul Compactor shrinks a ritual to a single block.<Ref id="Q15206" />
+
+### Meteors
+
+The catalyst thrown on the ritual picks the ore. The network must hold the whole cost.<Conseil />
+
+| Catalyst | Cost | Use |
+| --- | --- | --- |
+| Nether Star<Ref id="C15301" /> | 750,000 LP<Ref id="C15300" /> | Tungstate<Ref id="C15302" /> |
+| Emitter HV<Ref id="C15309 C15310" /> | 2,000,000 LP<Ref id="C15303" /> | Monazite<Ref id="C15304" /> |
+| Field Generator IV<Ref id="C15308 C15307" /> | 1,500,000 LP<Ref id="C15305" /> | Naquadah<Ref id="C15306" /> |
+
+The first one fits in orb 4, the other two need orb 5. The master stone must see the sky.<Ref id="Q15208" /> Meteors don't damage blocks.<Ref id="C15296" /> Once in IV, compare with your mining multiblocks: they need no blood. <Conseil />
+
+<Recommande>
+
+- **Wait until you have a reason.** In EV, tier 3 gives the useful sigils. The rest can wait.
+- **Keep 23 × 23 blocks free** around the altar.
+- **Automate before tier 4**, with an EEC in ritual mode.
+- **Prepare tier 5 in UHV**, for the demon portal.
+
+</Recommande>
+
+<AEviter>
+
+- **Placing Speed Runes at tier 2.** The craft then demands more blood than you give.
+- **Launching the Convocation of the Damned at home.** The demon town spreads very far around the portal.<Ref id="Q15209" />
+- **Looking for Rhythm of the Beating Anvil.** It is disabled in the pack.<Ref id="C15295" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | Fix |
+| --- | --- | --- |
+| The craft goes backwards | The altar is empty<Ref id="C15233" /> | Fill the tank before placing the item |
+| The altar stays at the previous tier | A pillar or a rune is missing | Compare with the 3D view above |
+| Nausea during a ritual | Network ran dry<Ref id="C15234" /> | Put the orb back in an altar of its tier |
+| No Demon Blood Shard | Drop not guaranteed<Ref id="Q15210" /> | Prepare several summonings |
+
+Quests sometimes quote old values, for example 100 LP per knife cut.<Ref id="Q15201" /> The pack configuration is what counts.
+
+## Sources
+
+<Sources />

@@ -1,0 +1,407 @@
+{
+  "flux-titania": {
+    "titre": "L’arbre jusqu’à Titania",
+    "alt": "La Stone Lily et la Nether Stone Lily donnent les autres lilies et les premières plantes à métal. Galvania et Nickelback donnent Bauxia, puis Bauxia et Redstraw donnent Titania.",
+    "noeuds": {
+      "sl": {
+        "t": "Stone Lily",
+        "s": "Vine + Pumpkin",
+        "g": "entree"
+      },
+      "nsl": {
+        "t": "Nether Stone Lily",
+        "s": "avec Nether Wart"
+      },
+      "tin": {
+        "t": "Tine",
+        "s": "avec Spruce Bonsai"
+      },
+      "bgl": {
+        "t": "Black Granite Lily",
+        "s": "par le groupe STONE"
+      },
+      "cop": {
+        "t": "Coppon"
+      },
+      "red": {
+        "t": "Redstraw",
+        "s": "avec Wheat, lumière 5 à 12"
+      },
+      "fer": {
+        "t": "Ferrofern"
+      },
+      "gal": {
+        "t": "Galvania"
+      },
+      "nic": {
+        "t": "Nickelback"
+      },
+      "bau": {
+        "t": "Bauxia",
+        "s": "Crop Breeder MV ou mieux"
+      },
+      "tit": {
+        "t": "Titania",
+        "s": "Crop Breeder EV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "sl",
+        "nsl"
+      ],
+      [
+        "sl",
+        "tin"
+      ],
+      [
+        "sl",
+        "bgl"
+      ],
+      [
+        "nsl",
+        "bgl"
+      ],
+      [
+        "sl",
+        "cop"
+      ],
+      [
+        "nsl",
+        "cop"
+      ],
+      [
+        "nsl",
+        "red"
+      ],
+      [
+        "sl",
+        "fer"
+      ],
+      [
+        "bgl",
+        "fer"
+      ],
+      [
+        "tin",
+        "gal"
+      ],
+      [
+        "fer",
+        "gal"
+      ],
+      [
+        "fer",
+        "nic"
+      ],
+      [
+        "cop",
+        "nic"
+      ],
+      [
+        "gal",
+        "bau"
+      ],
+      [
+        "nic",
+        "bau"
+      ],
+      [
+        "bau",
+        "tit"
+      ],
+      [
+        "red",
+        "tit"
+      ]
+    ]
+  },
+  "flux-platina": {
+    "titre": "L’arbre jusqu’à Platina",
+    "alt": "Quatre lilies donnent Withereed et Evil Ore. Ces deux plantes donnent Diareed, puis Rubyne avec Redstraw, et enfin Platina.",
+    "noeuds": {
+      "sl": {
+        "t": "Stone Lily",
+        "g": "entree"
+      },
+      "nsl": {
+        "t": "Nether Stone Lily",
+        "g": "entree"
+      },
+      "bas": {
+        "t": "Basalt Lily",
+        "s": "par le groupe STONE"
+      },
+      "san": {
+        "t": "Sand Lily",
+        "s": "avec Cactus"
+      },
+      "bgl": {
+        "t": "Black Granite Lily",
+        "g": "entree"
+      },
+      "sou": {
+        "t": "Soul Sand Lily"
+      },
+      "wit": {
+        "t": "Withereed"
+      },
+      "evi": {
+        "t": "Evil Ore"
+      },
+      "dia": {
+        "t": "Diareed",
+        "s": "tier 12, une heure"
+      },
+      "red": {
+        "t": "Redstraw",
+        "g": "entree"
+      },
+      "rub": {
+        "t": "Rubyne"
+      },
+      "pla": {
+        "t": "Platina",
+        "s": "Crop Breeder HV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "sl",
+        "bas"
+      ],
+      [
+        "nsl",
+        "bas"
+      ],
+      [
+        "sl",
+        "san"
+      ],
+      [
+        "nsl",
+        "sou"
+      ],
+      [
+        "san",
+        "sou"
+      ],
+      [
+        "bas",
+        "wit"
+      ],
+      [
+        "bgl",
+        "wit"
+      ],
+      [
+        "nsl",
+        "evi"
+      ],
+      [
+        "sou",
+        "evi"
+      ],
+      [
+        "wit",
+        "dia"
+      ],
+      [
+        "evi",
+        "dia"
+      ],
+      [
+        "dia",
+        "rub"
+      ],
+      [
+        "red",
+        "rub"
+      ],
+      [
+        "dia",
+        "pla"
+      ],
+      [
+        "rub",
+        "pla"
+      ]
+    ]
+  },
+  "flux-scheelinium": {
+    "titre": "Scheelinium, puis les fleurs d’IV",
+    "alt": "Nickelback et Bauxia donnent Pyrolusium, qui donne Scheelinium avec Titania et End Stone Lily. Scheelinium et Platina donnent ensuite Osmianth ou Iridine, selon le bloc placé dans le Crop Breeder.",
+    "noeuds": {
+      "nic": {
+        "t": "Nickelback",
+        "g": "entree"
+      },
+      "bau": {
+        "t": "Bauxia",
+        "g": "entree"
+      },
+      "tit": {
+        "t": "Titania",
+        "g": "entree"
+      },
+      "pyr": {
+        "t": "Pyrolusium",
+        "s": "tier 12"
+      },
+      "end": {
+        "t": "End Stone Lily",
+        "g": "entree"
+      },
+      "sch": {
+        "t": "Scheelinium",
+        "s": "Crop Breeder EV",
+        "g": "sortie"
+      },
+      "pla": {
+        "t": "Platina",
+        "g": "entree"
+      },
+      "bre": {
+        "t": "Crop Breeder IV",
+        "s": "quel bloc as-tu mis ?",
+        "g": "choix"
+      },
+      "osm": {
+        "t": "Osmianth",
+        "g": "sortie"
+      },
+      "iri": {
+        "t": "Iridine",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "nic",
+        "pyr"
+      ],
+      [
+        "bau",
+        "pyr"
+      ],
+      [
+        "tit",
+        "sch"
+      ],
+      [
+        "pyr",
+        "sch"
+      ],
+      [
+        "end",
+        "sch"
+      ],
+      [
+        "sch",
+        "bre"
+      ],
+      [
+        "pla",
+        "bre"
+      ],
+      [
+        "bre",
+        "osm",
+        "osmium"
+      ],
+      [
+        "bre",
+        "iri",
+        "iridium"
+      ]
+    ]
+  },
+  "flux-feuilles": {
+    "titre": "Que faire d’une feuille de Titania ?",
+    "alt": "S’il te reste du rutile broyé, la feuille le multiplie par quatre avec de l’eau. Sinon, le Forge Hammer convertit la feuille en minerai de titane, que tu fonds sans passer par le TiCl4.",
+    "noeuds": {
+      "feu": {
+        "t": "Feuilles de Titania",
+        "g": "entree"
+      },
+      "q": {
+        "t": "Du rutile broyé en stock ?",
+        "g": "choix"
+      },
+      "mul": {
+        "t": "Chemical Reactor LV",
+        "s": "1 feuille, 1 minerai, eau"
+      },
+      "con": {
+        "t": "Forge Hammer EV",
+        "s": "4 feuilles, Phthalic Acid"
+      },
+      "rut": {
+        "t": "4 minerais purifiés",
+        "s": "rutile",
+        "g": "produit"
+      },
+      "tit": {
+        "t": "4 minerais purifiés",
+        "s": "titane",
+        "g": "produit"
+      },
+      "ru": {
+        "t": "Ligne de titane",
+        "s": "par le TiCl4"
+      },
+      "ebf": {
+        "t": "Electric Blast Furnace",
+        "s": "1 Titanium Dust, 1 940 K"
+      },
+      "ti": {
+        "t": "Hot Titanium Ingot",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "feu",
+        "q"
+      ],
+      [
+        "q",
+        "mul",
+        "oui"
+      ],
+      [
+        "q",
+        "con",
+        "non"
+      ],
+      [
+        "mul",
+        "rut"
+      ],
+      [
+        "con",
+        "tit"
+      ],
+      [
+        "rut",
+        "ru",
+        "Rutile Dust"
+      ],
+      [
+        "tit",
+        "ebf",
+        "Titanium Dust"
+      ],
+      [
+        "ru",
+        "ti"
+      ],
+      [
+        "ebf",
+        "ti"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "flux-rutile": {
+    "titre": "La boucle de l’acide, pour un bain",
+    "alt": "Le bain change l’Ilmenite et l’acide en Rutile et en Green Vitriol. L’Electrolyzer rend tout l’acide, et la Canning Machine rend la cellule vide.",
+    "noeuds": {
+      "ilm": {
+        "t": "Crushed Ilmenite",
+        "s": "1",
+        "g": "entree"
+      },
+      "aci": {
+        "t": "Sulfuric Acid",
+        "s": "1 000 L, en boucle",
+        "g": "produit"
+      },
+      "bain": {
+        "t": "Chemical Bath EV",
+        "s": "21 s"
+      },
+      "rut": {
+        "t": "Rutile Dust",
+        "s": "2",
+        "g": "sortie"
+      },
+      "sla": {
+        "t": "Ilmenite Slag",
+        "s": "1, à 60 %",
+        "g": "produit"
+      },
+      "vit": {
+        "t": "Green Vitriol Water Solution",
+        "s": "2 000 L",
+        "g": "produit"
+      },
+      "vid": {
+        "t": "Empty Cell",
+        "s": "1, en boucle",
+        "g": "produit"
+      },
+      "cen": {
+        "t": "Centrifuge",
+        "s": "en option, MV"
+      },
+      "ele": {
+        "t": "Electrolyzer",
+        "s": "11,25 s en HV"
+      },
+      "sou": {
+        "t": "Fer, magnésium, manganèse…",
+        "s": "tous à chance",
+        "g": "sortie"
+      },
+      "fer": {
+        "t": "Iron Dust",
+        "s": "1",
+        "g": "sortie"
+      },
+      "can": {
+        "t": "Canning Machine",
+        "s": "0,8 s"
+      },
+      "oxy": {
+        "t": "Oxygen",
+        "s": "1 000 L",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ilm",
+        "bain"
+      ],
+      [
+        "aci",
+        "bain"
+      ],
+      [
+        "bain",
+        "rut"
+      ],
+      [
+        "bain",
+        "sla"
+      ],
+      [
+        "bain",
+        "vit"
+      ],
+      [
+        "sla",
+        "cen"
+      ],
+      [
+        "cen",
+        "sou"
+      ],
+      [
+        "vit",
+        "ele"
+      ],
+      [
+        "vid",
+        "ele"
+      ],
+      [
+        "ele",
+        "fer"
+      ],
+      [
+        "ele",
+        "can",
+        "1 Oxygen Cell"
+      ],
+      [
+        "can",
+        "oxy"
+      ],
+      [
+        "ele",
+        "aci",
+        "1 000 L",
+        "retour"
+      ],
+      [
+        "can",
+        "vid",
+        "cellule",
+        "retour"
+      ]
+    ]
+  },
+  "flux-rutile-bauxite": {
+    "titre": "Le Rutile de la Bauxite, pour 32 Crushed Bauxite",
+    "alt": "Un premier bain rend 16 Rutile Dust en moyenne. La Bauxite purifiée passe au Mixer, au Fluid Heater et au réacteur ; son slag rend 16 Rutile Dust de plus.",
+    "noeuds": {
+      "bau": {
+        "t": "Crushed Bauxite",
+        "s": "32",
+        "g": "entree"
+      },
+      "per": {
+        "t": "Sodium Persulfate",
+        "s": "100 L par minerai",
+        "g": "entree"
+      },
+      "bain": {
+        "t": "Chemical Bath",
+        "s": "32 fois"
+      },
+      "pur": {
+        "t": "Purified Bauxite",
+        "s": "32",
+        "g": "produit"
+      },
+      "rea": {
+        "t": "Soude, Quicklime, eau",
+        "s": "9, 4 et 5 000 L",
+        "g": "entree"
+      },
+      "mix": {
+        "t": "Mixer, circuit 8",
+        "s": "8 000 L de slurry"
+      },
+      "hea": {
+        "t": "Fluid Heater HV"
+      },
+      "co2": {
+        "t": "Carbon Dioxide",
+        "s": "5 000 L",
+        "g": "entree"
+      },
+      "lcr": {
+        "t": "Large Chemical Reactor",
+        "s": "plus 1 Aluminium Hydroxide"
+      },
+      "sla": {
+        "t": "Bauxite Slag",
+        "s": "16",
+        "g": "produit"
+      },
+      "alu": {
+        "t": "Alumina Dust",
+        "s": "80",
+        "g": "sortie"
+      },
+      "cen": {
+        "t": "Centrifuge MV"
+      },
+      "rut": {
+        "t": "Rutile Dust",
+        "s": "32 en moyenne",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "bau",
+        "bain"
+      ],
+      [
+        "per",
+        "bain"
+      ],
+      [
+        "bain",
+        "pur"
+      ],
+      [
+        "bain",
+        "rut",
+        "16, à 50 %"
+      ],
+      [
+        "pur",
+        "mix"
+      ],
+      [
+        "rea",
+        "mix"
+      ],
+      [
+        "mix",
+        "hea"
+      ],
+      [
+        "hea",
+        "lcr"
+      ],
+      [
+        "co2",
+        "lcr"
+      ],
+      [
+        "lcr",
+        "sla"
+      ],
+      [
+        "lcr",
+        "alu"
+      ],
+      [
+        "sla",
+        "cen"
+      ],
+      [
+        "cen",
+        "rut",
+        "16"
+      ]
+    ]
+  }
+}

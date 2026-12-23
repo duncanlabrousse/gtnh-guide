@@ -1,0 +1,263 @@
+{
+  "flux-tungstene-chimie": {
+    "titre": "La chimie, pour un Tungsten Dust",
+    "alt": "La Tungstate devient de la Scheelite, puis de l’acide tungstique, du trioxyde et du Tungsten Dust. Le Salt rend le sodium et le chlore, et le Calcium Chloride revient à l’étape 2.",
+    "noeuds": {
+      "tun": {
+        "t": "Tungstate Dust",
+        "s": "7, et 4 000 L d’eau",
+        "g": "entree"
+      },
+      "sod": {
+        "t": "Sodium Dust",
+        "s": "2, en boucle",
+        "g": "produit"
+      },
+      "aut": {
+        "t": "Autoclave",
+        "s": "étape 1"
+      },
+      "cac": {
+        "t": "Calcium Chloride",
+        "s": "3, en boucle",
+        "g": "produit"
+      },
+      "r2": {
+        "t": "Chemical Reactor",
+        "s": "étape 2"
+      },
+      "sch": {
+        "t": "Scheelite Dust",
+        "s": "6, ou ton minerai",
+        "g": "produit"
+      },
+      "ele": {
+        "t": "Electrolyzer",
+        "s": "4 Salt, en 2 fois"
+      },
+      "hcl": {
+        "t": "Hydrochloric Acid",
+        "s": "LCR, 2 000 L d’Hydrogen"
+      },
+      "r3": {
+        "t": "Chemical Reactor",
+        "s": "étape 3"
+      },
+      "tri": {
+        "t": "EBF, 1 200 K",
+        "s": "étape 4"
+      },
+      "red": {
+        "t": "EBF, 1 000 K",
+        "s": "étape 5, 6 000 L d’Hydrogen"
+      },
+      "w": {
+        "t": "Tungsten Dust",
+        "s": "1",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "tun",
+        "aut"
+      ],
+      [
+        "sod",
+        "aut"
+      ],
+      [
+        "aut",
+        "r2",
+        "1 000 L de Sodium Tungstate"
+      ],
+      [
+        "cac",
+        "r2"
+      ],
+      [
+        "r2",
+        "sch"
+      ],
+      [
+        "r2",
+        "ele",
+        "Salt"
+      ],
+      [
+        "ele",
+        "hcl",
+        "2 000 L de Chlorine"
+      ],
+      [
+        "ele",
+        "sod",
+        "",
+        "retour"
+      ],
+      [
+        "sch",
+        "r3"
+      ],
+      [
+        "hcl",
+        "r3"
+      ],
+      [
+        "r3",
+        "cac",
+        "",
+        "retour"
+      ],
+      [
+        "r3",
+        "tri",
+        "7 Tungstic Acid"
+      ],
+      [
+        "tri",
+        "red",
+        "4 Tungsten Trioxide"
+      ],
+      [
+        "red",
+        "w"
+      ]
+    ]
+  },
+  "flux-tungstene-fours": {
+    "titre": "Trois fins pour le tungstène",
+    "alt": "Avec du Steel, le Tungsten Dust donne le Tungstensteel. Avec du carbone, il donne le Tungstencarbide, et le trioxyde donne du Tungsten pur. Tout passe au Vacuum Freezer.",
+    "noeuds": {
+      "ste": {
+        "t": "Steel Dust",
+        "s": "1",
+        "g": "entree"
+      },
+      "w": {
+        "t": "Tungsten Dust",
+        "s": "1",
+        "g": "entree"
+      },
+      "car": {
+        "t": "Carbon Dust",
+        "s": "1, ou 3 au trioxyde",
+        "g": "entree"
+      },
+      "tri": {
+        "t": "Tungsten Trioxide",
+        "s": "8",
+        "g": "entree"
+      },
+      "mix": {
+        "t": "Mixer EV, circuit 1",
+        "s": "2 poudres"
+      },
+      "n2": {
+        "t": "Nitrogen",
+        "s": "1 000 L par lingot",
+        "g": "entree"
+      },
+      "mic": {
+        "t": "Mixer HV, circuit 1",
+        "s": "2 poudres"
+      },
+      "ew": {
+        "t": "EBF, 3 000 K",
+        "s": "200 s par lingot"
+      },
+      "ets": {
+        "t": "EBF, 4 000 K",
+        "s": "coils TPV, 125 s"
+      },
+      "ewc": {
+        "t": "EBF, 2 460 K",
+        "s": "100 s"
+      },
+      "fr": {
+        "t": "Vacuum Freezer"
+      },
+      "ts": {
+        "t": "Tungstensteel Ingot",
+        "s": "2",
+        "g": "sortie"
+      },
+      "wc": {
+        "t": "Tungstencarbide Ingot",
+        "s": "2",
+        "g": "sortie"
+      },
+      "wi": {
+        "t": "Tungsten Ingot",
+        "s": "2",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ste",
+        "mix"
+      ],
+      [
+        "w",
+        "mix"
+      ],
+      [
+        "w",
+        "mic"
+      ],
+      [
+        "car",
+        "mic"
+      ],
+      [
+        "car",
+        "ew"
+      ],
+      [
+        "tri",
+        "ew"
+      ],
+      [
+        "mix",
+        "ets"
+      ],
+      [
+        "n2",
+        "ets"
+      ],
+      [
+        "n2",
+        "ewc"
+      ],
+      [
+        "mic",
+        "ewc"
+      ],
+      [
+        "ets",
+        "fr"
+      ],
+      [
+        "ewc",
+        "fr"
+      ],
+      [
+        "ew",
+        "fr"
+      ],
+      [
+        "fr",
+        "ts"
+      ],
+      [
+        "fr",
+        "wc"
+      ],
+      [
+        "fr",
+        "wi"
+      ]
+    ]
+  }
+}

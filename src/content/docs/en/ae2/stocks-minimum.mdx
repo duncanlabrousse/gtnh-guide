@@ -4,6 +4,7 @@ description: Keep a stock with the ME Level Maintainer, stop a production with a
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -27,6 +28,10 @@ import Sources from '../../../../components/Sources.astro';
 | Fill a chest or a machine, crafting if needed | ME Export Bus + Crafting Card | 1<Ref id="C27" /> |
 | Keep a few items in an ME Interface | ME Interface + Crafting Card | 1<Ref id="Q1003 C29" /> |
 
+The two most common cases at a glance:
+
+<Flux id="flux-stocks-outil" />
+
 ## The ME Level Maintainer
 
 Each block tracks 5 lines. On each, you pick an item or a fluid, then two numbers.<Ref id="C35 Q23" />
@@ -44,6 +49,10 @@ What to know before you rely on it:
 - It calculates one line at a time, each in turn.<Ref id="C1006" />
 - At rest, it rechecks the stock every 120 ticks, which is 6 seconds.<Ref id="C1013" />
 - It does not read redstone. Each line has its own switch. A threshold or a batch of 0 also turns it off.<Ref id="C1007" />
+
+The full cycle, with the states you'll read:
+
+<Flux id="flux-stocks-maintainer" />
 
 ### Line states
 

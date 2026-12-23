@@ -4,6 +4,7 @@ description: Monter un ME Controller et son câblage en 2.9 sans jamais manquer 
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -81,6 +82,10 @@ La forme la plus simple est la colonne. Une colonne de N blocs offre 4 × N + 2 
 5. **Pose 8 appareils par branche**, quatre de chaque côté. Jamais neuf.
 6. **Contrôle les traits lumineux.** Sur un câble dense, un trait vaut 4 canaux : la dorsale pleine en montre huit.<Ref id="G11" />
 
+Quand la place manque, cherche toujours dans cet ordre :
+
+<Flux id="flux-canaux-ajouter" />
+
 Pour 32 appareils de plus, recommence sur une autre face du contrôleur.
 
 :::note[Vérification]
@@ -95,6 +100,10 @@ Une dorsale dense plafonne à 32 canaux. Un P2P Tunnel fait passer ces 32 canaux
 - Un câble porteur normal accepte donc 4 liaisons complètes, un câble dense 16.<Ref id="Q02" />
 - Une entrée peut avoir plusieurs sorties, mais elles se partagent les mêmes 32 canaux.<Ref id="G09 C47" />
 - Un P2P ME ne passe pas dans un autre P2P ME.<Ref id="C16 C17 Q02" />
+
+Le principe, pour une seule liaison :
+
+<Flux id="flux-canaux-p2p" />
 
 <Schema id="p2p-96" legende="En jaune, le réseau porteur. Chaque P2P Tunnel est la plaque grise : contre le contrôleur d'un côté, contre un câble dense de l'autre. La pièce blanche est la Quartz Fiber. 3 liaisons, soit 96 canaux dans un câble fin." />
 

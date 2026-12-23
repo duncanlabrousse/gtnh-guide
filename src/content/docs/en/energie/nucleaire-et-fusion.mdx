@@ -4,6 +4,7 @@ description: IC2 reactors, LFTR, heat exchangers, Large Naquadah Reactor and Fus
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -80,6 +81,8 @@ AE2 keeps new rods in stock, fills the reactor, pulls out depleted rods and recy
 
 <Schema id="boucle-thorium" legende="One of the six Reactor Chambers goes under the reactor: it isn't drawn." />
 
+<Flux id="flux-nuc-thorium" legende="The real product is Lutetium: the power pays for running it." />
+
 | Step | Machine | Inputs | Outputs | Source |
 |---|---|---|---|---|
 | 1. Single rod | Canning Machine | 1 empty rod (Fuel Rod), 3 Thorium Dust | 1 Fuel Rod (Thorium) | <Ref id="C5610" /> |
@@ -115,6 +118,8 @@ IC2's code isn't public. The buses' access to the reactor slots comes from the q
 ## Heat to steam: fluid nuke and exchangers
 
 A direct EU reactor takes a 50% penalty.<Ref id="Q5617" /> Surrounded by a 5 × 5 × 5 cube of Reactor Pressure Vessels, it becomes a fluid nuke. It then outputs no EU, only Hot Coolant.<Ref id="Q5616" /> An exchanger turns it into steam for turbines.
+
+<Flux id="flux-nuc-vapeur" />
 
 | Exchanger | Access | Hot Coolant per second | Without distilled water | Source |
 |---|---|---|---|---|
@@ -210,6 +215,8 @@ Helium plasma is worth 81,920 EU per liter, Tin plasma 150,000.<Ref id="C5684 C5
 ### The real bottleneck: gas and turbines
 
 Deuterium and Tritium come from the Centrifuge.
+
+<Flux id="flux-nuc-fusion" legende="The flow rate math is detailed below the list." />
 
 - 160 L of Hydrogen give 40 L of Deuterium in 8 s.<Ref id="C5688" />
 - 160 L of Deuterium give 40 L of Tritium in 8 s.<Ref id="C5689" />

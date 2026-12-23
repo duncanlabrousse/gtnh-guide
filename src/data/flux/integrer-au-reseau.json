@@ -1,0 +1,149 @@
+{
+  "flux-type-ligne": {
+    "titre": "Quel type de ligne ?",
+    "alt": "Trois questions dans l’ordre. Des fluides toujours identiques mènent aux tuyaux, une sortie à chance ou une consommation permanente à la ligne passive, le reste à la ligne à la commande.",
+    "noeuds": {
+      "q1": {
+        "t": "Que des fluides, toujours les mêmes ?",
+        "g": "choix"
+      },
+      "tuyau": {
+        "t": "Continue, en tuyaux",
+        "s": "AE2 ne voit que le tank",
+        "g": "sortie"
+      },
+      "q2": {
+        "t": "Une sortie est-elle à chance ?",
+        "g": "choix"
+      },
+      "q3": {
+        "t": "Consommé en permanence ?",
+        "g": "choix"
+      },
+      "passive": {
+        "t": "Ligne passive",
+        "s": "montage B, avec plafond",
+        "g": "sortie"
+      },
+      "com": {
+        "t": "Ligne à la commande",
+        "s": "montage A, un pattern",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "q1",
+        "tuyau",
+        "oui"
+      ],
+      [
+        "q1",
+        "q2",
+        "non"
+      ],
+      [
+        "q2",
+        "passive",
+        "oui"
+      ],
+      [
+        "q2",
+        "q3",
+        "non"
+      ],
+      [
+        "q3",
+        "passive",
+        "oui"
+      ],
+      [
+        "q3",
+        "com",
+        "non"
+      ]
+    ]
+  },
+  "flux-sous-produits": {
+    "titre": "Que faire de chaque sortie ?",
+    "alt": "Une sortie à chance ne va jamais dans un pattern. Ensuite, un produit utile sort vers le principal ou reste dans la ligne, et le reste est détruit par une carte.",
+    "noeuds": {
+      "p": {
+        "t": "Une sortie de la ligne",
+        "g": "entree"
+      },
+      "ch": {
+        "t": "Est-elle à chance ?",
+        "g": "choix"
+      },
+      "nop": {
+        "t": "Jamais dans un pattern",
+        "s": "une cellule pour elle",
+        "g": "verrou"
+      },
+      "ail": {
+        "t": "Utile ailleurs ?",
+        "g": "choix"
+      },
+      "fil": {
+        "t": "Filtre de sortie",
+        "s": "du Storage Bus principal",
+        "g": "sortie"
+      },
+      "lig": {
+        "t": "Utile dans la ligne ?",
+        "g": "choix"
+      },
+      "cel": {
+        "t": "Sa propre cellule",
+        "s": "dans le sous-réseau",
+        "g": "sortie"
+      },
+      "void": {
+        "t": "Overflow Void Card",
+        "s": "cellule partitionnée",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "p",
+        "ch"
+      ],
+      [
+        "ch",
+        "nop",
+        "oui"
+      ],
+      [
+        "ch",
+        "ail",
+        "non"
+      ],
+      [
+        "nop",
+        "ail"
+      ],
+      [
+        "ail",
+        "fil",
+        "oui"
+      ],
+      [
+        "ail",
+        "lig",
+        "non"
+      ],
+      [
+        "lig",
+        "cel",
+        "oui"
+      ],
+      [
+        "lig",
+        "void",
+        "non"
+      ]
+    ]
+  }
+}

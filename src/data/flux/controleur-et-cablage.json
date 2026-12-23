@@ -1,0 +1,50 @@
+{
+  "flux-canaux-ajouter": {
+    "titre": "Où brancher un appareil de plus ?",
+    "alt": "On cherche une place sur la branche, puis sur la dorsale, puis sur une face du contrôleur, puis en hauteur. Colonne pleine, on isole une zone dans un sous-réseau.",
+    "noeuds": {
+      "q": {"t":"Un appareil de plus","s":"1 canal","g":"entree"},
+      "a": {"t":"Moins de 8 sur la branche ?","g":"choix"},
+      "sa": {"t":"Pose-le","g":"sortie"},
+      "b": {"t":"Moins de 32 sur la dorsale ?","g":"choix"},
+      "sb": {"t":"Nouvelle branche","s":"câble normal","g":"sortie"},
+      "c": {"t":"Une face libre ?","g":"choix"},
+      "sc": {"t":"Nouvelle dorsale","s":"câble dense","g":"sortie"},
+      "e": {"t":"Colonne sous 7 blocs ?","g":"choix"},
+      "se": {"t":"Ajoute un bloc","s":"4 faces de plus","g":"sortie"},
+      "f": {"t":"Sous-réseau","s":"avec ses propres canaux","g":"sortie"}
+    },
+    "liens": [
+      ["q","a"],
+      ["a","sa","oui"],
+      ["a","b","non"],
+      ["b","sb","oui"],
+      ["b","c","non"],
+      ["c","sc","oui"],
+      ["c","e","non"],
+      ["e","se","oui"],
+      ["e","f","non"]
+    ]
+  },
+  "flux-canaux-p2p": {
+    "titre": "Le trajet de 32 canaux dans un P2P",
+    "alt": "Une face du contrôleur donne 32 canaux au P2P d’entrée. Ils traversent le porteur en n’y prenant qu’un canal par extrémité, puis ressortent dans un câble dense.",
+    "noeuds": {
+      "c": {"t":"Face du contrôleur","s":"32 canaux","g":"entree"},
+      "i": {"t":"P2P Tunnel, entrée","s":"1 canal du porteur"},
+      "n": {"t":"Réseau principal","s":"énergie","g":"entree"},
+      "q": {"t":"Quartz Fiber","s":"énergie, pas de canaux"},
+      "p": {"t":"Câble porteur","s":"4 liaisons, 16 en dense","g":"produit"},
+      "o": {"t":"P2P Tunnel, sortie","s":"1 canal du porteur"},
+      "d": {"t":"Câble dense neuf","s":"32 canaux","g":"sortie"}
+    },
+    "liens": [
+      ["c","i"],
+      ["n","q"],
+      ["i","p"],
+      ["q","p"],
+      ["p","o"],
+      ["o","d"]
+    ]
+  }
+}

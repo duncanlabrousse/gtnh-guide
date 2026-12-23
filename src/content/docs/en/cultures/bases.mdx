@@ -3,6 +3,7 @@ title: "CropsNH: the basics"
 description: Crop sticks, stats, nutrients, crossbreeding, weeds and a first farm with the seeds of GTNH 2.9.
 ---
 
+import Flux from '../../../../components/Flux.astro';
 import Schema from '../../../../components/Schema.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
@@ -124,6 +125,8 @@ Read the seed's NEI page before digging. An unanalysed seed does not show its so
 3. **Prepare the soil and sub-soil of the target crop** under this double crop stick. Otherwise it never appears.<Ref id="C7637 Q7619" />
 4. **Wait.** The parents must be at least 80% mature.<Ref id="Q7609 C7650" />
 
+<Flux id="flux-croisement" legende="The soil always filters last: a badly served plant does not appear." />
+
 At each cycle, there is a one in three chance to try.<Ref id="C7634" /> The game then rolls:
 
 - **Half the time, a copy**: the species of a random neighbor.<Ref id="C7635" />
@@ -151,6 +154,8 @@ The new seed takes the average of its parents, rounded down. Then each stat move
 | 101 and more | 0 to +4 | 0 to +4 | <Ref id="Q7610" /> |
 
 Above 100, you can only gain. Only the Crop Manager gets there.<Ref id="Q7614" />
+
+<Flux id="flux-statistiques" legende="The loop of the following steps." />
 
 1. **Pick a fast crop.** The Biomes O' Plenty Berry matures in 200 points.<Ref id="C7648 Q7622" /> The quest also names Natura berries, Cactus and Brown Mushroom.<Ref id="Q7620" />
 2. **Place an LV Crop Manager** and turn on water and fertilizer. See [Automating crops](/en/cultures/automatiser/).
@@ -181,6 +186,8 @@ A 5 × 5 square is enough. Seen from above: **P** a crop, **X** a double crop st
 | **C** | P | X | E | X | P |
 | **D** | X | P | X | P | X |
 | **E** | P | X | P | X | P |
+
+<Schema id="cultures-premiere-ferme" legende="The same plan, shown in blocks. The textures are generic: only the positions matter." />
 
 1. **Till** a 5 × 5 square and put a water source in the center. It moistens the dirt, not the crops. Cover it with a lily pad.
 2. **Place Crop Sticks on the P spots** and plant your best fast species.

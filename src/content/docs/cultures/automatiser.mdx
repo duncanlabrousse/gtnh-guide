@@ -3,6 +3,7 @@ title: Automatiser les cultures
 description: Crop Manager, Crop Breeder et Industrial Farm en GTNH 2.9, avec le montage pas à pas, le sous-réseau AE2, le plafond de stock et le calcul du débit.
 ---
 
+import Flux from '../../../components/Flux.astro';
 import Schema from '../../../components/Schema.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
@@ -45,6 +46,8 @@ Il se pose dans le champ et travaille autour de lui. Sa recette demande des Robo
 
 *Calcul : rayon 3 + 2 × tier, soit 11 pour EV et 2 × 11 + 1 = 23.*<Ref id="C8000 C8001" />
 
+<Schema id="cultures-crop-manager" legende="Ni le toit ni le sol ne sont dessinés. L’engrais va dans l’inventaire de la machine." />
+
 1. **Pose-le au centre du champ**, sous un toit : il craint la pluie.<Ref id="Q8010" />
 2. **Ouvre l'interface et active l'eau, l'engrais et le Weed-EX.** Seule la récolte est active au départ.<Ref id="C8004 C8005" />
 3. **Amène l'eau** par un tuyau, et l'engrais dans son inventaire.
@@ -69,6 +72,8 @@ Chaque récolte coûte un huitième de la tension du tier, chaque soin un trente
 **Le moins cher** reste un champ avec un Crop Manager, de l'engrais au-dessus de 100 et des crop sticks doubles : chaque parent en 31 donne des enfants en 31, sans Enriched Fertilizer. <Conseil />
 
 ## L'Enriched Fertilizer
+
+<Flux id="flux-engrais" legende="La recette au magnésium." />
 
 Au Mixer MV : 1 000 L de Fertilizer, 3 Magnesium Dust, 2 Calcium Dust, 1 Saltpeter Dust et 1 Sulfur Dust donnent 1 000 L.<Ref id="C8050" /> Tu peux remplacer le magnésium par 3 Phosphate Dust.
 Un Fertilizer solide donne 144 L au Fluid Extractor.<Ref id="C8051" /> La version enrichie est dix fois plus puissante.<Ref id="C8052" />
@@ -176,6 +181,8 @@ Le module de biome se met **machine éteinte**.<Ref id="Q8007" /> Le module de b
 ## L'intégrer à AE2
 
 Une ferme ne sait pas s'arrêter : c'est le stockage qui doit la bloquer. Le principe est celui des [sous-réseaux](/ae2/sous-reseaux/).
+
+<Flux id="flux-ferme" legende="Quantités d’une ferme EV pleine. En pointillés, ce qui se passe quand la cellule est pleine." />
 
 1. **Output Bus (ME)** à l'arrière de la ferme, relié à un câble d'une autre couleur.<Ref id="C800" />
 2. **ME Drive local** avec une seule cellule 1k, partitionnée sur la feuille. Elle s'arrête à 8 128 feuilles.<Ref id="C400 C404 C412" />

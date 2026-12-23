@@ -133,5 +133,52 @@
         ]
       }
     ]
+  },
+  "ligne-continue": {
+    "alt": "Deux machines en ligne reliées par des tuyaux, puis un Super Tank. Un ME Fluid Storage Bus du réseau principal, en cyan, lit ce tank. Un câble EU passe au-dessus des machines.",
+    "canaux": 1,
+    "symboles": {
+      "G": "machine:s",
+      "H": "machine:s",
+      "s": "smart+storage-bus-fluide:o"
+    },
+    "noms": {
+      "G": "Machine 1",
+      "H": "Machine 2",
+      "T": "Super Tank verrouillé"
+    },
+    "vues": [
+      {
+        "titre": "Des tuyaux, un tank, un seul canal",
+        "etages": [
+          [
+            "GfHfTsSSC"
+          ],
+          [
+            "eee......"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 2.5,
+            "z": 0.5,
+            "texte": "Câble EU"
+          },
+          {
+            "x": 4.5,
+            "y": 1.8,
+            "z": 0.5,
+            "texte": "Réserve"
+          },
+          {
+            "x": 7,
+            "y": 1.7,
+            "z": 0.5,
+            "texte": "Réseau principal"
+          }
+        ]
+      }
+    ]
   }
 }

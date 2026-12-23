@@ -1,0 +1,55 @@
+{
+  "flux-mur-entree": {
+    "titre": "La chute d’un objet dans le mur",
+    "alt": "Un objet entrant essaie le stock de ferme, le vrac, les familles, la quarantaine puis le général. Il s’arrête au premier niveau dont le filtre l’accepte et qui a de la place.",
+    "noeuds": {
+      "o": {"t":"Objet qui entre","g":"entree"},
+      "a": {"t":"Produit de ferme ?","s":"priorité 200","g":"choix"},
+      "sa": {"t":"Stock local","s":"Storage Bus","g":"sortie"},
+      "b": {"t":"Objet de vrac ?","s":"priorité 100","g":"choix"},
+      "sb": {"t":"Son Super Chest","s":"Storage Bus","g":"sortie"},
+      "c": {"t":"Dans une famille ?","s":"priorité 10","g":"choix"},
+      "sc": {"t":"Cellule 64k","s":"20 objets chacune","g":"sortie"},
+      "q": {"t":"Objet à variantes ?","s":"priorité 5","g":"choix"},
+      "sq": {"t":"Quarantaine","s":"Fuzzy Card","g":"sortie"},
+      "g": {"t":"Général","s":"priorité 0, cellules 16k","g":"sortie"}
+    },
+    "liens": [
+      ["o","a"],
+      ["a","sa","oui"],
+      ["a","b","non"],
+      ["b","sb","oui"],
+      ["b","c","non"],
+      ["c","sc","oui"],
+      ["c","q","non"],
+      ["q","sq","oui"],
+      ["q","g","non"]
+    ]
+  },
+  "flux-mur-migration": {
+    "titre": "Vider les anciens coffres",
+    "alt": "Les objets à NBT sortent d’abord à la main. Un coffre se lit ensuite en Extract Only ou se vide par Import Bus. Tout entre dans le réseau et descend au bon niveau.",
+    "noeuds": {
+      "c": {"t":"Anciens coffres","g":"entree"},
+      "k": {"t":"Cellules 1k et 4k","g":"entree"},
+      "n": {"t":"Tri à la main","s":"objets à NBT"},
+      "q": {"t":"Quarantaine","s":"ou poubelle","g":"sortie"},
+      "x": {"t":"Storage Bus","s":"Extract Only, priorité −10"},
+      "i": {"t":"ME Import Bus","s":"sans filtre"},
+      "p": {"t":"ME IO Port"},
+      "r": {"t":"Réseau","s":"niveaux et priorités","g":"produit"},
+      "f": {"t":"Démontage","s":"canaux récupérés","g":"sortie"}
+    },
+    "liens": [
+      ["c","n"],
+      ["n","q"],
+      ["n","x","garder l’accès"],
+      ["n","i","vider"],
+      ["k","p"],
+      ["x","r"],
+      ["i","r"],
+      ["p","r"],
+      ["r","f"]
+    ]
+  }
+}

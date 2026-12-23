@@ -3,6 +3,7 @@ title: Adding a line to your network
 description: How to plug any production line into your main network through a subnet, on demand or running nonstop, with two sample builds and a sheet to fill in.
 ---
 
+import Flux from '../../../../components/Flux.astro';
 import Schema from '../../../../components/Schema.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
@@ -27,6 +28,8 @@ This page gives the method. For two lines already worked out, see [Rutile line](
 | **Passive** | The stock: it runs while the stock is low | A product you use every day: dusts, plastics, acids | It needs a cap<Ref id="G1004" /> |
 | **Continuous, piped** | Nothing: it just flows | One fluid, one recipe, machines side by side | No recipe choice, no tracking in the terminal |
 
+<Flux id="flux-type-ligne" legende="The detailed questions just below, in the same order." />
+
 Ask yourself these questions, in order: <Conseil />
 
 1. **Does the line only handle fluids, always the same ones?** Pipe it. Only show AE2 the final tank.
@@ -37,6 +40,8 @@ Ask yourself these questions, in order: <Conseil />
 A multi-step line can mix both: passive as seen from the main network, but with its own CPU and patterns inside. That's how [rutile](/en/lignes/rutile/) works.
 
 ### The continuous line in short
+
+<Schema id="ligne-continue" legende="In orange, the EU cable. Between the machines and the tank, Fluid Pipes. The main network, in cyan, only touches the tank." />
 
 Put the machines against each other or connect them with pipes, turn on auto-output,<Ref id="C615 C616" /> and end in a Super Tank locked to its fluid.<Ref id="C2117" />
 One ME Fluid Storage Bus on that tank is enough to make it visible, for one channel.<Ref id="Q703 C27" /> Once the tank is full, the machine can't empty its output and waits. Tank details are in [Fluid storage](/en/montages/reserves-de-liquides/).
@@ -117,6 +122,8 @@ If this bus accepts insertion at a high priority, every filtered item entering t
 ## Byproducts
 
 A line stops as soon as **just one** of its outputs runs out of room. Decide for each one before you build:
+
+<Flux id="flux-sous-produits" legende="Do this again for each output of the line." />
 
 | Byproduct | What to do |
 |---|---|

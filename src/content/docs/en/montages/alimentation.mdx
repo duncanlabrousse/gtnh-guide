@@ -4,6 +4,7 @@ description: Powering the base and the ME network in EV. Cables, Transformers, B
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -54,6 +55,10 @@ Example over 50 blocks, for 2,048 EU/t:
 
 So transport at the highest voltage, and step down as close to the machines as possible.<Ref id="Q2205" />
 
+Before running a line, check in this order:
+
+<Flux id="flux-alim-cable" />
+
 ### Transformers and Battery Buffers
 
 | Block | Input | Output | Source |
@@ -82,9 +87,13 @@ For the plan below:
 | Energy Acceptor | 1 | Entry of the ME network |
 | Dense Energy Cell | 1 to 3 | Reserve of the ME network |
 
-Battery recipes and capacity: check in NEI.
+Recipes and battery capacity: see [Storing and moving power](/en/energie/stocker-et-transporter/).
 
 ## Overall plan
+
+First the principle, then the block plan:
+
+<Flux id="flux-alim-chemin" />
 
 <Schema id="chaine-energie" legende="Ground floor: four generators, the central battery, then the Transformer and the HV workshop to the east, the EV machines to the south. Upper layer: the ME network branch, with its own Battery Buffer. The drawing does not tell EV cable from HV cable: everything after the Transformer is HV. Simplified shapes." />
 
@@ -183,7 +192,7 @@ With the phase 4 build, a generator failure leaves the ME network: its Dense Ene
 
 ## Expanding later
 
-Two storage multiblocks accept EV elements. Controller tier and recipes: check in NEI.
+Two storage multiblocks accept EV components. Their controllers need LuV circuits, which the Nano Mainframe provides from EV: see [Storing and moving power](/en/energie/stocker-et-transporter/).
 
 | | Lapotronic Supercapacitor<Ref id="C2231" /> | Power Sub-Station |
 |---|---|---|

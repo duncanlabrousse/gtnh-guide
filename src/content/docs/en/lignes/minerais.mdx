@@ -3,6 +3,7 @@ title: Automated ore processing
 description: Processing chains, single-block machines, multiblocks and their real tier, mining and ore sorting with AE2 in 2.9.3, with Bauxite as a worked example.
 ---
 
+import Flux from '../../../../components/Flux.astro';
 import Schema from '../../../../components/Schema.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
@@ -37,6 +38,8 @@ Macerator values go up with some ores, which have their own multiplier. An ore b
 Washing takes **1,000 L of water or 200 L of distilled water**.<Ref id="C7411 C7413" /> So distilled water is faster and uses five times less.
 
 ## Which chain for which ore
+
+<Flux id="flux-minerais-chaines" legende="The numbers are the byproduct numbers. Follow a single letter from top to bottom." />
 
 | Chain | Steps | Byproducts | Good for |
 |---|---|---|---|
@@ -181,6 +184,8 @@ Watch out for the junk chest: when a machine is full, it also picks up that mach
 The Bauxite vein is on the Moon, between Y 10 and 80. It also carries Ilmenite and Aluminium ore.<Ref id="C7582 C7583 C7584 C7585 C7586 Q7418" />
 
 On chain A, Bauxite gives a little Rutile and Gallium.<Ref id="C7451 C7452" /> The chemical route returns far more.<Ref id="Q7415" />
+
+<Flux id="flux-bauxite" legende="Quantities for the full reaction. Dashed lines are the products returned to the line." />
 
 | Step | Machine | Inputs | Outputs | Duration, tier | Source |
 |---|---|---|---|---|---|

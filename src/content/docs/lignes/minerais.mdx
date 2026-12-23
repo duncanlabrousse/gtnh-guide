@@ -3,6 +3,7 @@ title: Traitement automatique des minerais
 description: Chaînes de traitement, machines simples, multiblocs et leur tier réel, extraction et tri des minerais avec AE2 en 2.9.3, avec la Bauxite en exemple chiffré.
 ---
 
+import Flux from '../../../components/Flux.astro';
 import Schema from '../../../components/Schema.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
@@ -37,6 +38,8 @@ Les valeurs du Macerator montent avec certains minerais, qui ont un multiplicate
 Le lavage prend **1 000 L d'eau ou 200 L d'eau distillée**.<Ref id="C7411 C7413" /> L'eau distillée est donc plus rapide et cinq fois plus économe.
 
 ## Quelle chaîne pour quel minerai
+
+<Flux id="flux-minerais-chaines" legende="Les numéros sont ceux des sous-produits. Suis une seule lettre du haut vers le bas." />
 
 | Chaîne | Étapes | Sous-produits | Bon pour |
 |---|---|---|---|
@@ -181,6 +184,8 @@ Attention au coffre de rebut : quand une machine est pleine, il ramasse aussi se
 La veine de Bauxite existe sur la Lune, entre Y 10 et 80. Elle porte aussi de l'Ilmenite et du minerai d'Aluminium.<Ref id="C7582 C7583 C7584 C7585 C7586 Q7418" />
 
 Dans la chaîne A, la Bauxite donne un peu de Rutile et de Gallium.<Ref id="C7451 C7452" /> La voie chimique en rend bien plus.<Ref id="Q7415" />
+
+<Flux id="flux-bauxite" legende="Quantités de la réaction complète. Les pointillés sont les produits rendus à la ligne." />
 
 | Étape | Machine | Entrées | Sorties | Durée, tier | Source |
 |---|---|---|---|---|---|

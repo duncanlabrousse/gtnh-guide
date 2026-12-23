@@ -1,0 +1,162 @@
+{
+  "flux-croisement": {
+    "titre": "Ce que fait un crop stick double à chaque cycle",
+    "alt": "Une fois sur trois, le jeu essaie un croisement : copie d’un voisin ou mutation. La plante tirée n’apparaît que si le sol et le sub-soil lui conviennent.",
+    "noeuds": {
+      "dep": {
+        "t": "Crop stick double",
+        "s": "parents mûrs à 80 %",
+        "g": "entree"
+      },
+      "ess": {
+        "t": "Essai ?",
+        "s": "une chance sur trois",
+        "g": "choix"
+      },
+      "tir": {
+        "t": "Copie ou mutation ?",
+        "s": "une chance sur deux",
+        "g": "choix"
+      },
+      "cop": {
+        "t": "Copie",
+        "s": "l’espèce d’un voisin"
+      },
+      "exa": {
+        "t": "Recette exacte ?",
+        "s": "deux parents au moins",
+        "g": "choix"
+      },
+      "rec": {
+        "t": "Plante de la recette"
+      },
+      "gro": {
+        "t": "Plante au hasard",
+        "s": "dans un groupe partagé"
+      },
+      "sol": {
+        "t": "Sol et sub-soil bons ?",
+        "s": "pour la plante tirée",
+        "g": "verrou"
+      },
+      "pla": {
+        "t": "Jeune plante",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "dep",
+        "ess"
+      ],
+      [
+        "ess",
+        "tir",
+        "oui"
+      ],
+      [
+        "tir",
+        "cop",
+        "copie"
+      ],
+      [
+        "tir",
+        "exa",
+        "mutation"
+      ],
+      [
+        "exa",
+        "rec",
+        "oui"
+      ],
+      [
+        "exa",
+        "gro",
+        "non"
+      ],
+      [
+        "cop",
+        "sol"
+      ],
+      [
+        "rec",
+        "sol"
+      ],
+      [
+        "gro",
+        "sol"
+      ],
+      [
+        "sol",
+        "pla",
+        "oui"
+      ],
+      [
+        "sol",
+        "dep",
+        "non",
+        "retour"
+      ]
+    ]
+  },
+  "flux-statistiques": {
+    "titre": "Monter à 31/31/31",
+    "alt": "Des parents engraissés au-dessus de 100 donnent des enfants au moins aussi bons que leur moyenne. Tu analyses chaque enfant, tu remplaces la pire plante, et tu recommences.",
+    "noeuds": {
+      "par": {
+        "t": "Deux parents ou plus",
+        "s": "une plante rapide",
+        "g": "entree"
+      },
+      "man": {
+        "t": "Crop Manager LV",
+        "s": "engrais au-dessus de 100"
+      },
+      "dou": {
+        "t": "Crop stick double",
+        "s": "moyenne, puis 0 à +4"
+      },
+      "ana": {
+        "t": "Analyser",
+        "s": "Plant Lens"
+      },
+      "q": {
+        "t": "31/31/31 ?",
+        "g": "choix"
+      },
+      "fin": {
+        "t": "Graine à mettre de côté",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "par",
+        "man"
+      ],
+      [
+        "man",
+        "dou"
+      ],
+      [
+        "dou",
+        "ana"
+      ],
+      [
+        "ana",
+        "q"
+      ],
+      [
+        "q",
+        "fin",
+        "oui"
+      ],
+      [
+        "q",
+        "par",
+        "non",
+        "retour"
+      ]
+    ]
+  }
+}

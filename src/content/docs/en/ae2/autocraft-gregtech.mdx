@@ -4,6 +4,7 @@ description: Processing patterns, Blocking Mode, programmed circuits and getting
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -35,6 +36,8 @@ Around a single block, only put identical machines, set the same way. They then 
 ## Build: one machine, one Interface
 
 <Schema id="machine-gt-retour" legende="First view, the recommended build: the machine's output face touches the Interface, which serves both ways. Second view, the variant with an ME Import Bus." />
+
+<Flux id="flux-gt-aller-retour" legende="If one link is missing, the order stays pending. Item Auto-Output is off by default." />
 
 1. **Turn the machine's output face** toward the Interface's spot. It can't be the front face: nothing goes in there, nothing comes out.<Ref id="C618 C631" />
 2. **Place an ME Interface** against that face. Input through the output face is allowed by default.<Ref id="C617" />
@@ -72,6 +75,10 @@ A mold left in the machine blocks nothing: that's intended.
 | Smart Blocking Mode | Same rule, but the pattern that just went through can go again right away | <Ref id="C44 C611" /> |
 | Advanced Blocking Card | For delivering to a subnet's Interface. The card goes on the subnet's Interface: all its storage is checked | <Ref id="Q21 Q605 C610" /> |
 | Lock Crafting, with a Locking Card | Locks the Interface based on redstone, or after each send | <Ref id="C612 C630" /> |
+
+For a single machine, choose in this order:
+
+<Flux id="flux-gt-blocage" />
 
 With the Advanced Blocking Card, the default setting still ignores circuits. Loose Mode blocks on any item.<Ref id="C608 C609" /> In front of a singleblock machine, the ME Storage Buses must also have Report Inaccessible Items set to Yes.<Ref id="C6005 C6006 C6007 C6008" /> The build is described in [Subnets](/en/ae2/sous-reseaux/).
 

@@ -4,6 +4,7 @@ description: Set up an ME Controller and its cabling in 2.9 without ever running
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -81,6 +82,10 @@ The simplest shape is the column. A column of N blocks offers 4 × N + 2 free fa
 5. **Place 8 devices per branch**, four on each side. Never nine.
 6. **Check the light lines.** On a dense cable, one line is worth 4 channels: a full trunk shows eight.<Ref id="G11" />
 
+When you run out of room, always look in this order:
+
+<Flux id="flux-canaux-ajouter" />
+
 For 32 more devices, start over on another face of the controller.
 
 :::note[Verification]
@@ -95,6 +100,10 @@ A dense trunk caps at 32 channels. A P2P Tunnel carries those 32 channels throug
 - So a normal carrier cable takes 4 full links, a dense cable 16.<Ref id="Q02" />
 - One input can have several outputs, but they share the same 32 channels.<Ref id="G09 C47" />
 - An ME P2P doesn't go through another ME P2P.<Ref id="C16 C17 Q02" />
+
+The principle, for a single link:
+
+<Flux id="flux-canaux-p2p" />
 
 <Schema id="p2p-96" legende="In yellow, the carrier network. Each P2P Tunnel is the grey flat part: against the controller on one side, against a dense cable on the other. The white piece is the Quartz Fiber. 3 links, which is 96 channels in a thin cable." />
 

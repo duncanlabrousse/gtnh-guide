@@ -4,6 +4,7 @@ description: Build the storage of an EV base, then IV. How many ME Drives, which
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -102,6 +103,8 @@ According to the wiki, Storage Buses on external storage are still heavier for t
 | General | ME Drives, 16k cells | 0 | none | none | |
 | Old chests | Storage Bus | −10 | none | none | Extract Only |
 
+<Flux id="flux-mur-entree" legende="A full level counts as a no: the item moves down. The old chests, in Extract Only, receive nothing." />
+
 What comes in goes to the highest priority first. What goes out comes from the lowest first.<Ref id="C37 C38" />
 The numbers are an example: only the order matters. The Priority Card sets a whole row of buses in one click.<Ref id="Q409" />
 
@@ -144,6 +147,8 @@ Change cells without losing anything: put in the new ones, then empty the old on
 - **Fluids** have their own page: [Fluid reserves](/en/montages/reserves-de-liquides/).
 
 ## Migrating from your chests
+
+<Flux id="flux-mur-migration" />
 
 1. **Finish phases 1 to 3** and test them. The migration only starts after that.
 2. **Remove NBT items by hand**: damaged tools, armor, books. They go to quarantine or in the bin.

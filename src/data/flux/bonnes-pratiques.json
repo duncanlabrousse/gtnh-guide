@@ -1,0 +1,50 @@
+{
+  "flux-pratiques-agrandir": {
+    "titre": "Avant de poser une nouvelle machine",
+    "alt": "Quatre questions dans l’ordre : canal, énergie, stockage, arrêt automatique. Chaque non a sa correction, à faire avant d’agrandir.",
+    "noeuds": {
+      "a": {"t":"Un canal libre sur la branche ?","g":"choix"},
+      "xa": {"t":"Nouvelle branche","s":"8 appareils au plus","g":"verrou"},
+      "b": {"t":"L’alimentation suit ?","s":"Network Tool","g":"choix"},
+      "xb": {"t":"Production ou réserve","s":"Energy Cell","g":"verrou"},
+      "c": {"t":"Le vrac a son stockage ?","s":"filtré et prioritaire","g":"choix"},
+      "xc": {"t":"Cellule partitionnée","s":"ou Storage Bus filtré","g":"verrou"},
+      "e": {"t":"Ça s’arrête tout seul ?","g":"choix"},
+      "xe": {"t":"Seuil et limite","s":"ou stockage local","g":"verrou"},
+      "s": {"t":"Agrandis","g":"sortie"}
+    },
+    "liens": [
+      ["a","xa","non"],
+      ["a","b","oui"],
+      ["b","xb","non"],
+      ["b","c","oui"],
+      ["c","xc","non"],
+      ["c","e","oui"],
+      ["e","xe","non"],
+      ["e","s","oui"]
+    ]
+  },
+  "flux-pratiques-stockage": {
+    "titre": "Ce qui entre, et par où",
+    "alt": "Le butin de monstre reste dehors, une ferme passe par son sous-réseau, le vrac va dans un stockage filtré et le reste dans les cellules ordinaires.",
+    "noeuds": {
+      "o": {"t":"Une nouvelle ressource","g":"entree"},
+      "a": {"t":"Butin de monstre ?","g":"choix"},
+      "xa": {"t":"Hors du réseau","s":"chaque variante est un type","g":"verrou"},
+      "b": {"t":"Production continue ?","g":"choix"},
+      "sb": {"t":"Sous-réseau","s":"1 canal côté principal","g":"sortie"},
+      "c": {"t":"Gros volume ?","g":"choix"},
+      "sc": {"t":"Stockage filtré","s":"priorité haute","g":"sortie"},
+      "sd": {"t":"Cellules ordinaires","s":"priorité basse","g":"sortie"}
+    },
+    "liens": [
+      ["o","a"],
+      ["a","xa","oui"],
+      ["a","b","non"],
+      ["b","sb","oui"],
+      ["b","c","non"],
+      ["c","sc","oui"],
+      ["c","sd","non"]
+    ]
+  }
+}

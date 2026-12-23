@@ -4,6 +4,7 @@ description: Cable, P2P, Wireless Connector or Quantum Bridge, which to pick to 
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -28,6 +29,8 @@ import Sources from '../../../../components/Sources.astro';
 | Quantum Bridge | 32, none for itself<Ref id="C1103" /> | Yes<Ref id="Q1100" /> | about 1,980 AE/t per ring<Ref id="C50 C12" /> |
 
 *d is the distance in blocks. P2P and the wireless details are in [Controller and cabling](/en/ae2/controleur-et-cablage/).*
+
+<Flux id="flux-relier-choix" legende="Power of both ends included." />
 
 ## What it costs
 
@@ -59,6 +62,8 @@ For several links in the same spot, take a Wireless Hub, for example against a c
 ## Build: the Quantum Bridge
 
 <Schema id="anneau-quantique" quantites={false} legende="Eight ME Quantum Rings around an ME Quantum Link Chamber. The ring is built flat or upright. The cable always comes in at the middle of a side." />
+
+<Flux id="flux-relier-singularite" />
 
 1. **Craft a Singularity.** Set the Matter Condenser to Singularity mode, with a 64k component or bigger. It needs 512,000 items.<Ref id="Q1107 C1109" />
 2. **Entangle it.** Throw the Singularity and an ender dust on the ground ("Enderpearl Dust" in the quest book), then blow up a Tiny TNT next to them.<Ref id="Q1105 C1116" /> You get two Quantum Entangled Singularities.<Ref id="C1110" />

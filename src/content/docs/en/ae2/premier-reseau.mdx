@@ -4,6 +4,7 @@ description: The quest book prerequisites, the block list and the placement orde
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -31,6 +32,10 @@ No recipe is detailed here: check them in NEI. Here's the path, in quest order.
 | 4. Fluix Crystal | Redstone, Nether Quartz and Charged Certus Quartz Crystal<Ref id="Q207" /> | Machine: check in NEI |
 | 5. Processors | 8 Logic, 8 Calculation and 8 Engineering Processors<Ref id="Q209" /> | Inscriber, Advanced Inscriber or GregTech Assembler<Ref id="Q208" /> |
 | 6. Cells | A storage component and an ME Storage Housing<Ref id="Q216" /> | The same tier 1 processor works for 1k and 4k<Ref id="Q215" /> |
+
+Two chains progress in parallel. The presses are the bottleneck: no presses, no processors.
+
+<Flux id="flux-premier-prerequis" />
 
 ### Meteorites and presses
 
@@ -82,6 +87,10 @@ What to expect: two ME Drives, four 4k cells and one ME Terminal draw (2 × 2 + 
 ## Moving to the ME Controller
 
 Without a controller, the 9th device using a channel doesn't just stay off: **the whole network loses its channels**.<Ref id="C08" /> So place the ME Controller first.
+
+Before each addition, ask yourself:
+
+<Flux id="flux-premier-controleur" />
 
 <Schema id="premier-avec-controleur" legende="The same network. The ME Controller has slid in between the Energy Acceptor and the cable. Its south face opens a second branch: ten devices served, on two cables of 8." />
 

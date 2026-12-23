@@ -4,6 +4,7 @@ description: Produire du Benzene et du Nitrobenzene, monter une Large Gas Turbin
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -47,6 +48,8 @@ Garde le Phenol et le Toluene pour la chimie : le livre de quêtes conseille de 
 
 ### Depuis le bois
 
+<Flux id="flux-gaz-benzene" legende="Sans le Fluid Extractor, plus de la moitié du goudron est perdue." />
+
 1. **Pyrolyse Oven** : circuit 9, 16 bûches donnent 20 Charcoal et 1 500 L de Wood Tar, en 32 s.<Ref id="C5462" /> Au circuit 10, avec 1 000 L d'azote, la même recette passe à 16 s, pour 96 EU/t.<Ref id="C5463" />
 2. **Fluid Extractor** : chaque Charcoal rend encore 100 L de Wood Tar, en 1,5 s.<Ref id="C5464" />
 3. **Distillation Tower** : 1 000 L de Wood Tar donnent 400 L de Benzene, 250 L de Creosote, 100 L de Phenol, 100 L de Toluene et 150 L de Dimethylbenzene.<Ref id="C5465" />
@@ -82,6 +85,8 @@ Il existe bien en 2.9.3, et c'est l'amélioration de l'EV. Même volume, 4,4 foi
 |---|---|---|---|
 | ExxonMobil Chemical Plant, circuit 12 | 5 000 L Benzene, 1 000 L Sulfuric Acid, 5 000 L Nitric Acid, 10 000 L eau distillée | 5 000 L | 30 s, HV<Ref id="C5472" /> |
 | Large Chemical Reactor, circuit 1 | Les mêmes, mais 3 000 L de Sulfuric Acid | 5 000 L, et l'acide revient dilué | 6 s, IV<Ref id="C5478" /> |
+
+<Flux id="flux-gaz-nitro" />
 
 En EV, c'est la Chemical Plant. Quatre points à savoir avant de la poser :
 
@@ -129,7 +134,9 @@ Le tout tient en 3 × 3 × 6<Ref id="C5425" />, avec 3 × 3 cases d'air devant l
 
 Un Dynamo Hatch EV ordinaire sort 1 A, soit 2 048 EU/t. Vise la version **4 A** : 8 192 EU/t. Elle se fabrique en Assembler HV à partir du Dynamo Hatch EV.<Ref id="C5458" /> Un multibloc ordinaire n'accepte pas plus de 4 A.<Ref id="C5457" />
 
-Le Dynamo Hatch EV prend 4 lingots de Tungstensteel.<Ref id="C4054 C4062 C4060 C4061" /> **Pas encore de tungstène ?** Monte un Dynamo Hatch HV 4 A : il s'en passe et laisse sortir 2 048 EU/t.<Ref id="C4063" /> Tu le remplaceras ensuite.
+Le Dynamo Hatch EV prend 4 lingots de Tungstensteel.<Ref id="C4054 C4062 C4060 C4061" /> Ils sont tous dans ses 2 Extreme Voltage Coils : la coque et la pompe EV n'en demandent pas.<Ref id="C18000 C18001" /> **Pas encore de tungstène ?** Monte un Dynamo Hatch HV 4 A : il s'en passe et laisse sortir 2 048 EU/t.<Ref id="C4063" /> Tu le remplaceras ensuite.
+
+La turbine n'a qu'une place de Dynamo Hatch.<Ref id="C5431" /> Avec un hatch HV 4 A, elle ne dépasse donc jamais 2 048 EU/t, quel que soit le rotor.<Ref id="C5438" /> *Calcul : 4 × 512.* Pour plus de puissance, il faut plus de turbines, ou le hatch EV.
 
 ### Le rotor
 
@@ -151,6 +158,8 @@ L'arrondi change le classement. Avec le Nitrobenzene, un rotor à 2 700 EU/t de 
 | Oriharukon, Large<Ref id="C5449" /> | 155 % | 13 L/t → 7 254 EU/t | 3 L/t → 7 440 EU/t |
 | HSS-S, Large<Ref id="C5450" /> | 185 % | 13 L/t → 8 658 EU/t | 3 L/t → 8 880 EU/t |
 
+Au-dessus de 2 048 EU/t, ces puissances demandent un Dynamo Hatch EV 4 A. Avec un hatch HV 4 A, garde le Vibrant Alloy Normal : avec le Benzene, il touche déjà le plafond avec 5 L/t, et un Shadow Metal Normal en boit 8 pour la même sortie. Avec le Nitrobenzene, il donne 1 920 EU/t pour 1 L/t.
+
 *Calcul, Shadow Metal Large : 50 × 32 × 3 = 4 800 ; 4 800 ÷ 1 600 = 3 L/t ; 3 × 1 600 × 1,45 = 6 960 EU/t.*
 
 Fabrication, en Assembler :
@@ -161,7 +170,7 @@ Fabrication, en Assembler :
 | Large | 12 | Long Tungstensteel Rod | <Ref id="C5452" /> |
 | Huge | 16 | Long Americium Rod | <Ref id="C5453" /> |
 
-Un rotor Large demande donc du Tungstensteel, qui cuit à 4 000 K en EV : il te faut d'abord des coils TPV.<Ref id="C5510" /> Avant cela, reste en taille Normal. La filière est dans [Tungstène](/lignes/tungstene/).
+Un rotor Large demande donc du Tungstensteel, qui cuit à 4 000 K en EV : il te faut d'abord des coils TPV.<Ref id="C5510" /> Avant cela, reste en Vibrant Alloy Normal. La filière est dans [Tungstène](/lignes/tungstene/).
 
 - **Premier rotor en EV** : Vibrant Alloy. Il passe à l'Electric Blast Furnace en MV, à 3 600 K, ou 3 000 K avec de l'hydrogène.<Ref id="C5454" /> En taille Normal, il ne demande que du titane.
 - **Rotor du Nitrobenzene** : le livre de quêtes cite Manyullyn et Shadow Metal.<Ref id="Q5403" /> Le tableau donne l'avantage au Shadow Metal. Il se fait au Crucible de Thaumcraft, puis passe au Vacuum Freezer ; la recherche est dans la section Maleficia du Thaumonomicon.<Ref id="Q5412" />
@@ -198,14 +207,20 @@ Pose donc un **Fluid Regulator** sur l'arrivée. La version LV passe 32 L par ti
 
 ### Dimensionner pour l'EV
 
-| Palier | Turbines | Puissance | Carburant | Bois |
-|---|---|---|---|---|
-| Démarrage | 1 Vibrant Alloy Normal, Benzene | 2 160 EU/t | 100 L/s | 1,1 bûche/s |
-| Confort au Benzene | 2 Shadow Metal Normal, Benzene | 6 912 EU/t | 320 L/s | 3,7 bûches/s |
-| Sans Tungstensteel | 2 Shadow Metal Normal, Nitrobenzene | 7 680 EU/t | 80 L/s | 0,9 bûche/s |
-| **Cible** | 1 Shadow Metal Large, Nitrobenzene | 6 960 EU/t | 60 L/s | 0,7 bûche/s |
+| Palier | Turbines | Dynamo Hatch, par turbine | Puissance | Carburant | Bois |
+|---|---|---|---|---|---|
+| Démarrage | 1 Vibrant Alloy Normal, Benzene | HV 4 A | 2 048 EU/t | 100 L/s | 1,1 bûche/s |
+| Sans Tungstensteel, Benzene | 4 Vibrant Alloy Normal, Benzene | HV 4 A | 8 192 EU/t | 400 L/s | 4,6 bûches/s |
+| **Sans Tungstensteel, Nitrobenzene** | 4 Vibrant Alloy Normal, Nitrobenzene | HV 4 A | 7 680 EU/t | 80 L/s | 0,9 bûche/s |
+| Confort au Benzene | 2 Shadow Metal Normal, Benzene | EV 4 A | 6 912 EU/t | 320 L/s | 3,7 bûches/s |
+| **Cible** | 1 Shadow Metal Large, Nitrobenzene | EV 4 A | 6 960 EU/t | 60 L/s | 0,7 bûche/s |
 
 *Calcul, bûches : litres de Benzene ÷ 1 400 × 16. Pour la cible : 60 ÷ 1 400 × 16 = 0,69.*
+*Calcul, sans Tungstensteel : 4 × 2 048 = 8 192 EU/t et 4 × 5 L/t × 20 = 400 L/s au Benzene ; 4 × 1 920 = 7 680 EU/t et 4 × 1 L/t × 20 = 80 L/s au Nitrobenzene.*
+
+**Sans Tungstensteel**, pose les turbines une par une et passe au Nitrobenzene dès que la Chemical Plant tourne. Quatre turbines au Benzene demandent cinq Pyrolyse Ovens en Kanthal ; au Nitrobenzene, un seul suffit. Tes Turbo Gas Turbines HV peuvent compléter : quatre donnent aussi 2 048 EU/t, mais boivent 134 L/s de Benzene au lieu de 100. *Calcul : 4 × 512 EU/t et 4 × 33,5 L/s.*
+
+**Dès ton premier Tungstensteel**, garde 4 lingots pour un Dynamo Hatch EV, passé ensuite en 4 A, et un Long Tungstensteel Rod pour un rotor Shadow Metal Large : cette seule turbine en remplace presque quatre. <Conseil />
 
 La cible tient avec un seul Pyrolyse Oven en Kanthal, de l'azote, deux Fluid Extractors, une Distillation Tower et une Chemical Plant. La cible demande cinq fois moins de bois que le confort au Benzene, pour la même puissance.
 
@@ -234,6 +249,8 @@ En LuV, la XL Turbo Gas Turbine prend le relais, mais elle **refuse le Benzene**
 
 La règle : le réseau ME **remplit** la réserve, le tuyau **nourrit** les turbines. Si une turbine dépendait d'un Export Bus, une panne du réseau couperait le courant, donc le réseau. <Conseil />
 
+<Flux id="flux-gaz-reseau" legende="Aucune flèche ne va du réseau ME vers les turbines : elles tournent même réseau éteint." />
+
 1. **Crée un sous-réseau pour la ligne de carburant.** La sortie de la Chemical Plant passe par un Output Hatch (ME) de ce sous-réseau.
 2. **Pose un ME Fluid Storage Bus** du sous-réseau contre le Super Tank, hors de sa face avant.<Ref id="C2119 C2111" /> C'est le seul stockage du sous-réseau : tout le carburant y va.
 3. **Pose une ME Dual Interface** sur le sous-réseau, sans rien y configurer. Un ME Fluid Storage Bus du réseau principal contre elle affiche le stock dans tes terminaux.<Ref id="C2124" />
@@ -247,6 +264,8 @@ Sous huit canaux, ce sous-réseau se passe de contrôleur.<Ref id="C07" /> Les p
 
 | Centrale | Consommation | Autonomie d'un Super Tank IV |
 |---|---|---|
+| EV au Benzene, sans Tungstensteel, 8 192 EU/t | 400 L/s | environ 22 heures |
+| EV au Nitrobenzene, sans Tungstensteel, 7 680 EU/t | 80 L/s | environ 4 jours et demi |
 | EV au Benzene, 6 912 EU/t | 320 L/s | environ 28 heures |
 | EV au Nitrobenzene, 6 960 EU/t | 60 L/s | environ 6 jours |
 | IV au Nitrobenzene, 34 800 EU/t | 300 L/s | environ 30 heures |
@@ -273,9 +292,9 @@ Sous huit canaux, ce sous-réseau se passe de contrôleur.<Ref id="C07" /> Les p
 
 <Recommande>
 - **Une Large Gas Turbine dès l'entrée en EV**, avec un rotor Vibrant Alloy Normal, sur ton Benzene actuel. <Conseil />
-- **Le titane, puis le rotor Shadow Metal Normal, puis la Chemical Plant.** Au Nitrobenzene, un rotor Vibrant Alloy Normal rend moins qu'au Benzene : change-le d'abord. Le titane en premier évite de rester bloqué sur les casings.<Ref id="Q5402" />
+- **Le titane, puis la Chemical Plant, puis le Tungstensteel.** Le titane en premier évite de rester bloqué sur les casings.<Ref id="Q5402" /> Garde le rotor Vibrant Alloy Normal tant que tu es en hatch HV 4 A : au Nitrobenzene, il perd 128 EU/t mais boit cinq fois moins. Le Shadow Metal vient avec le hatch EV 4 A.
 - **Un Fluid Extractor derrière chaque Pyrolyse Oven.** Le Charcoal porte 57 % du goudron.<Ref id="C5464" />
-- **Un Dynamo Hatch 4 A sur chaque turbine.** Un hatch 1 A coupe tout au-dessus de 2 048 EU/t.<Ref id="C5438" />
+- **Un Dynamo Hatch 4 A sur chaque turbine.** Un hatch EV 1 A coupe tout au-dessus de 2 048 EU/t, comme un HV 4 A.<Ref id="C5438" />
 - **Un seul carburant par turbine.** Elle ne brûle que le premier trouvé.<Ref id="C5439" />
 </Recommande>
 

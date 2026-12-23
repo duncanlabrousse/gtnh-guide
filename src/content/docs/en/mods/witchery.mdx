@@ -1,0 +1,126 @@
+---
+title: Witchery
+description: The Null Catalyst to multiply Nether Stars, the Attuned Stone for Blood Magic, and what you can ignore in Witchery.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: only one item matters to GregTech, the **Null Catalyst**. It multiplies Nether Stars.
+- **Verdict**: the Null Catalyst is very useful from HV. The rest of the mod is optional.
+- **Recommended tier**: HV for the Nether Star loop, MV for the first steps of the mod.
+- **Requirements**: a first Nether Star and a Mana Diamond from [Botania](/en/mods/botania/).
+- **Remember**: the loop needs no Witchery oven, cauldron or altar. So you can use it without playing the mod.
+
+Witchery's code is closed.<Ref id="C15627" /> So what happens in its own machines comes from the quests here. Recipes added by the pack come from the code.
+
+## Multiplying Nether Stars
+
+<Flux id="flux-nether-star" legende="The dust of a single star doubles 9 catalysts. Each catalyst becomes a star." />
+
+The NASA Workbench quest itself recommends this loop.<Ref id="Q15600" />
+
+### The first catalyst
+
+In the LV Mixer: 6 Magma Creams, 1 Nether Star, 1 Flint and 1 Mana Diamond give 2 Null Catalysts.<Ref id="C15600 C15601 C15602" /> Set a programmed circuit to 3.
+
+### The loop
+
+| Step | Machine | Input | Output |
+| --- | --- | --- | --- |
+| 1. Double | LV Mixer, circuit 4<Ref id="C15605" /> | 9 Null Catalysts, 9 Magma Creams, 9 Blaze Powders,<Ref id="C15609" /> 1 Nether Star Dust<Ref id="C15603" /> | 18 Null Catalysts in 2 s<Ref id="C15604" /> |
+| 2. Convert | HV Assembler<Ref id="C15608" /> | 1 Null Catalyst and 16 Salis Mundus<Ref id="C15606" /> | 1 Nether Star in 45 s<Ref id="C15607" /> |
+| 3. Loop back | Macerator | 1 Nether Star | 1 Nether Star Dust, check in NEI |
+
+*Math for one round: 18 − 9 = 9 catalysts gained, so 9 stars. One star goes into dust. 8 are left.* The cost is 144 Salis Mundus, 9 Magma Creams and 9 Blaze Powders. *Math: 9 × 16 = 144.*
+
+**Getting started.** With 2 catalysts, you don't have the 9 for the big recipe. The crafting table does the same thing one at a time, with a small pile of star dust.<Ref id="C15628" />
+
+1. Keep your first 2 catalysts. Don't convert either of them.
+2. Turn a second Nether Star into dust, then into 9 small piles.
+3. Double by hand: 2, then 4, then 8, then 9. *Math: 7 small piles are enough.*
+4. Then move to the Mixer.
+
+In your AE2 network, make a pattern for each step. Always keep at least 9 catalysts with an ME Level Maintainer. <Conseil />
+
+The real cost becomes Salis Mundus. Its production is set up on the [Thaumcraft](/en/thaumcraft/automatiser/) side. Stars go into the NASA Workbench and the Field Generators: see [EV progression](/en/progression/ev/).
+
+## What other mods ask of it
+
+| Item | Asked by | Verdict |
+| --- | --- | --- |
+| Null Catalyst | Nether Stars | **Make it now** |
+| Attuned Stone | Blood Altar from [Blood Magic](/en/mods/blood-magic/)<Ref id="C15612" /> | Required if you want that mod |
+| Infinity Egg | Dragonblood: 432 L per craft instead of 288, egg not consumed<Ref id="C15618 C15619 C15617" /> | Bonus in UHV<Ref id="C15620" /> |
+| Witchery saplings | Accepted by the Tree Growth Simulator<Ref id="C15621" /> | Comfort |
+
+*Math: 432 ÷ 288 = 1.5 times more Dragonblood.*
+
+## First steps to the Attuned Stone
+
+<Flux id="flux-attuned-stone" legende="The oven gives the fumes, the cauldron gives Mutandis, and Mutandis gives the Rowan sapling." />
+
+1. **Gather the seeds**: use a hoe on grass away from water.<Ref id="Q15601" /> Plant Mandrake, Belladonna, Snowbell and Water Artichoke.
+2. **Open the Witchery tab** of the Thaumonomicon. The rest of the mod depends on it.<Ref id="Q15602" />
+3. **Craft the Witches Oven** in the Arcane Workbench. It needs a Thaumium plate.<Ref id="C15613" />
+4. **Make Clay Jars** in the LV Forming Press.<Ref id="C15615" /> Without them, the oven gives no fumes.<Ref id="Q15603" />
+5. **Cook oak saplings** to get Exhale of the Horned One.<Ref id="Q15607" />
+6. **Make Anointing Paste** in the MV Mixer: the 4 seeds and 1,000 L of water.<Ref id="C15614" /> Use it on a cauldron placed on the ground.<Ref id="Q15609" />
+7. **Fill the cauldron** with 3 buckets of water<Ref id="Q15608" /> and light a fire under it, on Netherrack.<Ref id="Q15610" />
+8. **Make Mutandis**: Mandrake Root, Exhale of the Horned One and an egg.<Ref id="Q15611" />
+9. **Use it on saplings** until you get a Rowan. Cook those saplings: they give Whiff of Magic.<Ref id="Q15612" />
+10. **Assemble the Attuned Stone**: Whiff of Magic,<Ref id="C15610" /> Mana Diamond<Ref id="C15611" /> and a lava bucket. The research follows the oven's.<Ref id="C15616" />
+
+### The oven and the altar
+
+<Schema id="wi-base" quantites={true} legende="On the left, the 2 × 3 altar surrounded by plants. On the right, the oven with a Fume Funnel on each side." />
+
+- **Oven**: place one Fume Funnel on the left and one on the right.<Ref id="Q15604" /> Complete, it gives a fume 90% of the time.<Ref id="Q15605" />
+- **Altar**: 6 blocks in 2 × 3.<Ref id="Q15613" /> A red cloth appears when the shape is right. The Attuned Stone doesn't need it.
+- **Power**: it depends on the variety of plants around.<Ref id="Q15614" /> Stone and sand don't count.<Ref id="Q15621" />
+- **Distillery**: place it less than 14 blocks from the altar.<Ref id="Q15616" />
+
+## What else is handy
+
+- **Changing biomes.** The pack allows it.<Ref id="C15624" /> The simple way goes through the cauldron, with an altar at 5,450 power.<Ref id="Q15617" /> The maximum radius is 4 blocks.<Ref id="Q15618" /> It helps with a demanding beehive or flower.
+- **Death protection Poppet.** It is the first one the quests recommend.<Ref id="Q15620" />
+- **Wood Ash.** Any sapling cooked in a furnace gives some.<Ref id="C15623" />
+
+You can ignore vampires, werewolves, curses and the Spirit World: no GregTech project on this page depends on them.
+
+<Recommande>
+
+- **Start the Nether Star loop** from your first star, before hunting more Withers.
+- **Keep a reserve of 9 Null Catalysts** that your network never consumes.
+- **Stop at the Attuned Stone** if you are only here for Blood Magic.
+
+</Recommande>
+
+<AEviter>
+
+- **Converting all your catalysts into stars.** You would have to start over from a whole star and a Mana Diamond.
+- **Setting up a Poppet Shelf in a personal dimension.** The pack limits it to vanilla dimensions and the Spirit World.<Ref id="C15622" /> Place it in the Overworld: it keeps its chunk loaded.<Ref id="C15625" />
+- **Following the original wiki without checking.** The pack's recipes differ, and the Silver Vat is disabled.<Ref id="C15626" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | Fix |
+| --- | --- | --- |
+| The oven cooks without giving fumes | No Clay Jar | Fill the slot to the right of the fuel<Ref id="Q15603" /> |
+| Meat or wood give nothing | Known bug in this version | Cook saplings<Ref id="Q15606" /> |
+| The Mandrake screams and attacks | Harvested in daytime | Harvest at night<Ref id="Q15619" /> |
+| The Distillery stays idle | Altar too far or empty | Move it closer, plant around the altar |
+| The Mixer refuses the duplication | Wrong circuit | Circuit 4 to double, 3 for the first craft |
+
+## Sources
+
+<Sources />

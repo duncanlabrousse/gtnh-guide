@@ -4,6 +4,7 @@ description: Cellules, Storage Bus sur Super Chests, partitions et priorités po
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -46,6 +47,10 @@ Beaucoup d'objets différents : multiplie les petites cellules. Un seul objet en
 | Quantum ME Storage Cell | 1 | plus d'un milliard | <Ref id="C406 Q404" /> |
 | Digital Singularity ME Storage Cell | 1 | plus de 4 × 10¹⁸ | <Ref id="C407 Q410" /> |
 
+Pour choisir, trois questions suffisent :
+
+<Flux id="flux-stockage-choix" />
+
 Un Super Chest I contient déjà près de huit fois une cellule 64k remplie d'un seul objet.
 En échange, chaque Storage Bus prend un canal, pour un seul type.<Ref id="C27" />
 Le livre de quêtes conseille le Quantum Chest avec Storage Bus quand la plus grosse cellule ne suffit plus.<Ref id="Q405" />
@@ -63,6 +68,10 @@ Ce n'est pas le cas d'un grand coffre à nombreuses cases, mauvais pour les perf
 
 À la sortie, c'est l'inverse : la priorité la plus basse se vide d'abord.<Ref id="C38" />
 Ton stockage général s'use donc en premier, et le vrac glisse peu à peu vers les coffres.
+
+Avec les trois niveaux du montage plus bas :
+
+<Flux id="flux-stockage-priorites" legende="Un objet descend quand le niveau est plein ou que son filtre le refuse. Les valeurs 100, 10 et 0 sont un exemple." />
 
 Les priorités ne déplacent rien toutes seules. Pour vider une cellule vers le bon niveau, passe-la dans un ME IO Port.<Ref id="G402 Q406" />
 Le ME Storage Reshuffle range tout le stockage selon les priorités. Recette : à vérifier dans NEI.<Ref id="C429" />

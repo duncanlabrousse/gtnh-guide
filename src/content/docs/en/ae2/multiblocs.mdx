@@ -4,6 +4,7 @@ description: Connect a GregTech multiblock to AE2 in 2.9 with ME buses and hatch
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -30,6 +31,10 @@ import Sources from '../../../../components/Sources.astro';
 | Advanced Stocking Input Hatch (ME) | The same, with automatic filling | UHV | <Ref id="C803 C809" /> |
 | Crafting Input Buffer (ME) | Patterns with fluids | UEV | <Ref id="C804 C810 Q26" /> |
 | Crafting Input Proxy | Copy of a Crafting Input | UIV | <Ref id="C805 C811 Q811" /> |
+
+On the input side, the choice depends on what the multiblock receives:
+
+<Flux id="flux-multi-entree" />
 
 The tier is the hatch's tier in the code. The quest book agrees for the blocks it places. Recipes: check in NEI.
 
@@ -60,6 +65,8 @@ The hatch receives the products in a cache, then pours them into the network.
 | Output Bus (ME) cache | 1,600 items | <Ref id="C812" /> |
 | Output Hatch (ME) cache | 128,000 L | <Ref id="C813" /> |
 | Shortest flush interval | 40 ticks, which is 2 seconds | <Ref id="C817" /> |
+
+<Flux id="flux-multi-sortie" legende="Output Bus (ME) cache. The Output Hatch (ME) one holds 128,000 L." />
 
 - **Output order.** At each flush, the hatch offers the network every stack in its cache. What the network refuses stays in the cache. The rest leaves.<Ref id="C815 C816" />
 - **Full cache.** The hatch accepts nothing more: the multiblock stops. If voiding is on, it destroys the surplus.<Ref id="C818 Q802" />

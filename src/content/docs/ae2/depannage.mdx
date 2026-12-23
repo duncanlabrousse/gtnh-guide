@@ -4,6 +4,7 @@ description: Du symptôme à la solution, pour un réseau AE2 en 2.9 qui ne rép
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -23,6 +24,8 @@ import Sources from '../../../components/Sources.astro';
 3. **Le stockage accepte-t-il l'objet ?** Vert, il reste de la place. Orange, il n'y a plus de type libre.<Ref id="Q223 Q214" />
 4. **Un CPU est-il libre ?** Un CPU occupé refuse toute autre commande.<Ref id="C58" />
 
+<Flux id="flux-panne-ordre" />
+
 Arrête-toi à la première réponse « non ». C'est elle qu'il faut réparer.
 
 ## Rien ne marche
@@ -34,6 +37,10 @@ Arrête-toi à la première réponse « non ». C'est elle qu'il faut réparer.
 | Le contrôleur s'est coupé après un agrandissement | Un bloc est encadré sur deux axes<Ref id="C04 C05" /> | Reviens à une colonne, un anneau ou un cadre |
 | Le réseau s'éteint par à-coups | La réserve d'énergie est trop petite pour les pics<Ref id="G101" /> | Ajoute une Energy Cell<Ref id="Q05" /> |
 | Il met du temps à se rallumer | Il attend 30 ticks stables<Ref id="C121" /> | Normal. Si ça se répète, l'alimentation est trop faible |
+
+Le même tableau, sous forme d’arbre :
+
+<Flux id="flux-panne-tout-eteint" />
 
 ## Un appareil reste éteint
 
@@ -64,6 +71,8 @@ Arrête-toi à la première réponse « non ». C'est elle qu'il faut réparer.
 Les priorités et les partitions sont détaillées dans [Stockage](/ae2/stockage/), les liaisons dans [Sous-réseaux](/ae2/sous-reseaux/).
 
 ## L'autocraft se bloque
+
+<Flux id="flux-panne-craft" />
 
 | Symptôme | Cause probable | Solution |
 |---|---|---|

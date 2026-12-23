@@ -1,0 +1,54 @@
+{
+  "flux-relier-choix": {
+    "titre": "Câble, sans-fil ou pont ?",
+    "alt": "Une autre dimension impose un Quantum Bridge. Dans la même, le sans-fil convient jusqu’à 190 blocs environ, le pont au-delà, et le câble quand le passage est libre.",
+    "noeuds": {
+      "q1": {"t":"Autre dimension ?","g":"choix"},
+      "q2": {"t":"Passage libre et court ?","g":"choix"},
+      "b": {"t":"Quantum Bridge","s":"environ 1 980 EU/t","g":"sortie"},
+      "c": {"t":"Câble dense","s":"250 EU/t pour 100 blocs","g":"sortie"},
+      "q3": {"t":"Plus de 190 blocs ?","g":"choix"},
+      "w": {"t":"Wireless Connector","s":"environ 401 EU/t à 50 blocs","g":"sortie"},
+      "q4": {"t":"Plus de 32 canaux ?","g":"choix"},
+      "p": {"t":"P2P dans le pont","s":"ou plusieurs ponts","g":"sortie"}
+    },
+    "liens": [
+      ["q1","b","oui"],
+      ["q1","q2","non"],
+      ["q2","c","oui"],
+      ["q2","q3","non"],
+      ["q3","b","oui"],
+      ["q3","w","non"],
+      ["b","q4"],
+      ["q4","p","oui"]
+    ]
+  },
+  "flux-relier-singularite": {
+    "titre": "De la Singularity au pont ouvert",
+    "alt": "Le Matter Condenser produit une Singularity. L’explosion la change en deux Quantum Entangled Singularities, une par anneau. Le pont s’ouvre quand les deux côtés ont du courant.",
+    "noeuds": {
+      "o": {"t":"512 000 objets","g":"entree"},
+      "m": {"t":"Matter Condenser","s":"mode Singularity, composant 64k"},
+      "s": {"t":"Singularity","g":"produit"},
+      "e": {"t":"Poudre d’ender","g":"entree"},
+      "t": {"t":"Tiny TNT","g":"entree"},
+      "x": {"t":"Explosion","s":"le tout jeté au sol"},
+      "a": {"t":"Entangled Singularity","s":"anneau de départ","g":"produit"},
+      "b": {"t":"Entangled Singularity","s":"anneau distant","g":"produit"},
+      "c": {"t":"Energy Cell chargée","s":"côté distant","g":"entree"},
+      "p": {"t":"Pont ouvert","s":"32 canaux et l’énergie","g":"sortie"}
+    },
+    "liens": [
+      ["o","m"],
+      ["m","s"],
+      ["s","x"],
+      ["e","x"],
+      ["t","x"],
+      ["x","a"],
+      ["x","b"],
+      ["a","p"],
+      ["b","p"],
+      ["c","p"]
+    ]
+  }
+}

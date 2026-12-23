@@ -4,6 +4,7 @@ description: Cells, Storage Buses on Super Chests, partitions and priorities for
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -46,6 +47,10 @@ Lots of different items: use more small cells. A single item in bulk: get it out
 | Quantum ME Storage Cell | 1 | more than a billion | <Ref id="C406 Q404" /> |
 | Digital Singularity ME Storage Cell | 1 | more than 4 × 10¹⁸ | <Ref id="C407 Q410" /> |
 
+Three questions are enough to choose:
+
+<Flux id="flux-stockage-choix" />
+
 A Super Chest I already holds nearly eight times what a 64k cell filled with a single item does.
 In exchange, each Storage Bus takes a channel, for a single type.<Ref id="C27" />
 The quest book recommends a Quantum Chest with a Storage Bus when the biggest cell is no longer enough.<Ref id="Q405" />
@@ -63,6 +68,10 @@ On the way in, AE2 tries in this order:
 
 On the way out, it's the reverse: the lowest priority empties first.<Ref id="C38" />
 So your general storage gets used up first, and bulk gradually slides into the chests.
+
+With the three levels of the build further down:
+
+<Flux id="flux-stockage-priorites" legende="An item moves down when the level is full or its filter refuses it. The values 100, 10 and 0 are an example." />
 
 Priorities don't move anything on their own. To empty a cell into the right level, run it through an ME IO Port.<Ref id="G402 Q406" />
 The ME Storage Reshuffle sorts all your storage according to priorities. Recipe: check in NEI.<Ref id="C429" />

@@ -1,0 +1,196 @@
+{
+  "flux-inox": {
+    "titre": "Du minerai au Stainless Steel Ingot",
+    "alt": "L’Electrolyzer tire le Chrome de la Chromite et le Manganese de la Spessartine. Le Mixer ajoute l’Iron et le Nickel, puis l’EBF fond la poudre avec de l’oxygène.",
+    "noeuds": {
+      "chr": {
+        "t": "Chromite Dust",
+        "s": "7 pour 2 Chrome",
+        "g": "entree"
+      },
+      "spe": {
+        "t": "Spessartine Dust",
+        "s": "20 pour 3 Manganese",
+        "g": "entree"
+      },
+      "ec": {
+        "t": "Electrolyzer",
+        "s": "10,5 s, MV"
+      },
+      "em": {
+        "t": "Le même Electrolyzer",
+        "s": "22 s, MV"
+      },
+      "fer": {
+        "t": "Iron Dust",
+        "s": "6",
+        "g": "entree"
+      },
+      "nic": {
+        "t": "Nickel Dust",
+        "s": "1",
+        "g": "entree"
+      },
+      "mix": {
+        "t": "Mixer, circuit 2",
+        "s": "45 s, MV"
+      },
+      "oxy": {
+        "t": "Oxygen",
+        "s": "1 000 L par lingot",
+        "g": "entree"
+      },
+      "ebf": {
+        "t": "Electric Blast Furnace",
+        "s": "circuit 11, 1 700 K"
+      },
+      "ino": {
+        "t": "Stainless Steel Ingot",
+        "s": "9, sans Vacuum Freezer",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "chr",
+        "ec"
+      ],
+      [
+        "spe",
+        "em"
+      ],
+      [
+        "ec",
+        "mix",
+        "1 Chrome"
+      ],
+      [
+        "em",
+        "mix",
+        "1 Manganese"
+      ],
+      [
+        "fer",
+        "mix"
+      ],
+      [
+        "nic",
+        "mix"
+      ],
+      [
+        "mix",
+        "ebf",
+        "9 poudres"
+      ],
+      [
+        "oxy",
+        "ebf"
+      ],
+      [
+        "ebf",
+        "ino"
+      ]
+    ]
+  },
+  "flux-coils": {
+    "titre": "Quel coil ouvre quel alliage",
+    "alt": "Chaque four fond l’alliage du coil suivant. Le coil suivant demande aussi le métal fondu du coil précédent, et le HSS-G demande du Tungstensteel.",
+    "noeuds": {
+      "kan": {
+        "t": "Kanthal",
+        "s": "coils, puis métal fondu",
+        "g": "entree"
+      },
+      "nal": {
+        "t": "Nichrome à l’EBF",
+        "s": "2 700 K"
+      },
+      "nic": {
+        "t": "Nichrome",
+        "s": "coils, HV",
+        "g": "produit"
+      },
+      "tal": {
+        "t": "TPV à l’EBF",
+        "s": "3 000 K"
+      },
+      "tpv": {
+        "t": "TPV",
+        "s": "coils, EV",
+        "g": "produit"
+      },
+      "tun": {
+        "t": "Tungstensteel à l’EBF",
+        "s": "4 000 K"
+      },
+      "hal": {
+        "t": "HSS-G à l’EBF",
+        "s": "4 200 K"
+      },
+      "hss": {
+        "t": "HSS-G",
+        "s": "coils IV, 5 401 K",
+        "g": "produit"
+      },
+      "fin": {
+        "t": "HSS-E et HSS-S",
+        "s": "5 000 K",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "kan",
+        "nal"
+      ],
+      [
+        "nal",
+        "nic"
+      ],
+      [
+        "kan",
+        "nic",
+        "Kanthal fondu"
+      ],
+      [
+        "nic",
+        "tal"
+      ],
+      [
+        "tal",
+        "tpv"
+      ],
+      [
+        "nic",
+        "tpv",
+        "Nichrome fondu"
+      ],
+      [
+        "tpv",
+        "tun"
+      ],
+      [
+        "tpv",
+        "hal"
+      ],
+      [
+        "tun",
+        "hal",
+        "poudre"
+      ],
+      [
+        "hal",
+        "hss"
+      ],
+      [
+        "tpv",
+        "hss",
+        "TPV fondu"
+      ],
+      [
+        "hss",
+        "fin"
+      ]
+    ]
+  }
+}

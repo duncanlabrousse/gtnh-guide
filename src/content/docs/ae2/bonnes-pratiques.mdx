@@ -4,6 +4,7 @@ description: La synthèse AE2 pour GTNH 2.9. Ce qu'il faut faire, ce qu'il faut 
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -67,6 +68,10 @@ Le détail : [Alimentation](/montages/alimentation/).
 </AEviter>
 
 ## Stockage
+
+Avant d’ajouter une ressource, décide où elle va vivre :
+
+<Flux id="flux-pratiques-stockage" />
 
 Une cellule standard accepte 63 types d'objets, quelle que soit sa taille.<Ref id="C40" />
 Une grosse cellule ajoute de la place, pas des types.
@@ -153,6 +158,8 @@ Tous les symptômes sont dans [Dépannage](/ae2/depannage/).
 - **Le réseau coupe pendant un gros craft.** Ajoute une Energy Cell, puis regarde tes Pattern Capacity Cards.<Ref id="Q05 Q13" />
 
 ## Avant d'agrandir : la liste de contrôle
+
+<Flux id="flux-pratiques-agrandir" />
 
 - [ ] La dorsale visée a encore des canaux libres.
 - [ ] La nouvelle branche porte 8 appareils au plus.

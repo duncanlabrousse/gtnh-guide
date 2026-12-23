@@ -1,0 +1,50 @@
+{
+  "flux-alim-chemin": {
+    "titre": "Le trajet du courant",
+    "alt": "Les générateurs remplissent la batterie centrale, qui nourrit les machines EV, l’atelier HV par un Transformer et le réseau ME par son propre Battery Buffer.",
+    "noeuds": {
+      "g": {"t":"4 générateurs EV","g":"entree"},
+      "b": {"t":"Batterie centrale","s":"1 A par batterie, 16 au plus","g":"produit"},
+      "m": {"t":"Machines EV","s":"en direct","g":"sortie"},
+      "t": {"t":"High Voltage Transformer","s":"1 A EV vers 4 A HV"},
+      "r": {"t":"Battery Buffer réservé","s":"1 à 4 batteries","g":"produit"},
+      "h": {"t":"Atelier HV","g":"sortie"},
+      "e": {"t":"Energy Acceptor","s":"1 EU vaut 2 AE"},
+      "d": {"t":"Réseau ME","s":"Dense Energy Cells","g":"sortie"},
+      "q": {"t":"Quartz Fiber"},
+      "s": {"t":"Sous-réseau","g":"sortie"}
+    },
+    "liens": [
+      ["g","b"],
+      ["b","m"],
+      ["b","t"],
+      ["b","r"],
+      ["t","h"],
+      ["r","e"],
+      ["e","d"],
+      ["d","q"],
+      ["q","s"]
+    ]
+  },
+  "flux-alim-cable": {
+    "titre": "Ce câble va-t-il tenir ?",
+    "alt": "On compare d’abord la tension, puis les ampères de la source, puis la perte sur la longueur. Un non aux deux premières questions brûle le câble.",
+    "noeuds": {
+      "a": {"t":"Tension du câble suffisante ?","g":"choix"},
+      "xa": {"t":"Feu au premier tick","s":"change de câble","g":"verrou"},
+      "b": {"t":"Ampères au moins égaux à la source ?","s":"batteries ou Transformer","g":"choix"},
+      "xb": {"t":"Feu après quelques secondes","s":"câble plus épais","g":"verrou"},
+      "c": {"t":"Perte acceptable ?","s":"blocs × ampères × perte","g":"choix"},
+      "xc": {"t":"Transporte plus haut","s":"abaisse près des machines","g":"verrou"},
+      "s": {"t":"Le câble convient","g":"sortie"}
+    },
+    "liens": [
+      ["a","xa","non"],
+      ["a","b","oui"],
+      ["b","xb","non"],
+      ["b","c","oui"],
+      ["c","xc","non"],
+      ["c","s","oui"]
+    ]
+  }
+}

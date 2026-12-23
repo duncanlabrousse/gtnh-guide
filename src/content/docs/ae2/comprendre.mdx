@@ -4,6 +4,7 @@ description: Réseau ME, énergie, canaux, types et octets. Les bases d'Applied 
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -41,6 +42,10 @@ Le pas-à-pas complet est dans [Premier réseau](/ae2/premier-reseau/).
 AE2 compte en **AE**. Dans le pack, 1 EU donne 2 AE.<Ref id="C13" /> La conversion ne marche que dans ce sens.<Ref id="G102" />
 
 Le réseau accepte les EU de GregTech sans limite de voltage.<Ref id="C125" /> Il les prend par un Energy Acceptor ou par le ME Controller lui-même.<Ref id="Q102 Q219" />
+
+Tout passe par la réserve : c’est elle qui décide si le réseau reste allumé.
+
+<Flux id="flux-ae2-energie" legende="La réserve est commune : un seul gros consommateur peut éteindre tout le monde." />
 
 ### La consommation permanente (idle)
 
@@ -93,6 +98,10 @@ Deux règles suffisent pour tout calculer :
 2. **8 objets occupent 1 octet.** Un stack de 64 coûte donc 8 octets.<Ref id="C109 C112" />
 
 Pour les fluides, 1 octet contient 2 048 mB.<Ref id="C110" />
+
+Les deux limites se vérifient l’une après l’autre :
+
+<Flux id="flux-ae2-types" legende="Un refus ne perd rien : l’objet essaie la cellule suivante." />
 
 ### Exemple chiffré : la cellule 1k
 

@@ -1,0 +1,161 @@
+{
+  "flux-engrais": {
+    "titre": "L’Enriched Fertilizer, carburant des machines",
+    "alt": "Le Fertilizer solide devient liquide au Fluid Extractor, puis le Mixer l’enrichit avec quatre poudres. Le résultat nourrit les trois machines de culture.",
+    "noeuds": {
+      "fer": {
+        "t": "Fertilizer solide",
+        "s": "144 L pièce",
+        "g": "entree"
+      },
+      "ext": {
+        "t": "Fluid Extractor"
+      },
+      "mg": {
+        "t": "Magnesium, Calcium",
+        "s": "3 et 2 Dust",
+        "g": "entree"
+      },
+      "sal": {
+        "t": "Saltpeter, Sulfur",
+        "s": "1 et 1 Dust",
+        "g": "entree"
+      },
+      "mix": {
+        "t": "Mixer MV",
+        "s": "1 000 L de Fertilizer"
+      },
+      "enr": {
+        "t": "Enriched Fertilizer",
+        "s": "1 000 L",
+        "g": "produit"
+      },
+      "bre": {
+        "t": "Crop Breeder",
+        "g": "sortie"
+      },
+      "gen": {
+        "t": "Seed Generator",
+        "s": "3 348 L par copie parfaite",
+        "g": "sortie"
+      },
+      "ifa": {
+        "t": "Industrial Farm",
+        "s": "15 100 L par heure en EV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "fer",
+        "ext"
+      ],
+      [
+        "ext",
+        "mix"
+      ],
+      [
+        "mg",
+        "mix"
+      ],
+      [
+        "sal",
+        "mix"
+      ],
+      [
+        "mix",
+        "enr"
+      ],
+      [
+        "enr",
+        "bre"
+      ],
+      [
+        "enr",
+        "gen"
+      ],
+      [
+        "enr",
+        "ifa"
+      ]
+    ]
+  },
+  "flux-ferme": {
+    "titre": "Une ferme qui s’arrête seule",
+    "alt": "La ferme remplit une cellule du sous-réseau, que le réseau principal lit en lecture seule. Cellule pleine, la ferme s’arrête ; elle repart dès que tu consommes.",
+    "noeuds": {
+      "gra": {
+        "t": "Graines et sub-soil",
+        "s": "529 de chaque en EV",
+        "g": "entree"
+      },
+      "eau": {
+        "t": "Eau",
+        "s": "207 L par cycle",
+        "g": "entree"
+      },
+      "eng": {
+        "t": "Enriched Fertilizer",
+        "s": "21 L par cycle",
+        "g": "entree"
+      },
+      "far": {
+        "t": "Industrial Farm EV"
+      },
+      "bus": {
+        "t": "Output Bus (ME)",
+        "s": "sur le sous-réseau"
+      },
+      "cel": {
+        "t": "Cellule 1k partitionnée",
+        "s": "plafond : 8 128 feuilles",
+        "g": "verrou"
+      },
+      "int": {
+        "t": "ME Interface vierge",
+        "s": "lue par un Storage Bus"
+      },
+      "pri": {
+        "t": "Réseau principal",
+        "s": "un seul canal",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "gra",
+        "far"
+      ],
+      [
+        "eau",
+        "far"
+      ],
+      [
+        "eng",
+        "far"
+      ],
+      [
+        "far",
+        "bus"
+      ],
+      [
+        "bus",
+        "cel"
+      ],
+      [
+        "cel",
+        "int"
+      ],
+      [
+        "int",
+        "pri"
+      ],
+      [
+        "cel",
+        "far",
+        "pleine : arrêt",
+        "retour"
+      ]
+    ]
+  }
+}

@@ -3,6 +3,7 @@ title: "Platline: platinum, palladium and the platinum group metals"
 description: The platline in 2.9.3, in stages. First the platinum loop in EV, then palladium, then rhodium, ruthenium, iridium and osmium, with recipes, balance and AE2 subnets.
 ---
 
+import Flux from '../../../../components/Flux.astro';
 import Schema from '../../../../components/Schema.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
@@ -46,6 +47,8 @@ Platina crops multiply platinum ores, but leave you a surplus of Aqua Regia to g
 :::
 
 ## Stage 1: the platinum loop
+
+<Flux id="flux-platine" legende="Quantities for one Platinum. Dashed lines are the 7.6 dust and the two fluids that rebuild the Aqua Regia." />
 
 Unless stated otherwise, the recipes are LV. Circuits matter: take the big recipes, the small ones output Tiny Dust.<Ref id="C6831 C6841" />
 
@@ -109,6 +112,8 @@ For **60 Platinum per hour**, one HV machine per step is enough. The LCR divides
 | H. Top-up | LCR, circuit 1 | 1 Palladium Metallic Powder, 1,000 L of Ammonia | 1,000 L of Palladium Enriched Ammonia | 12.5 s | <Ref id="C6866 C6865 C6867" /> |
 | I. Final | LCR | 4 Reprecipitated Palladium, 4,000 L of Formic Acid | 2 Palladium Dust, 4,000 L of Ammonia, 1,000 L of Ethylene, 1,000 L of water | 12.5 s | <Ref id="C6868 C6870 C6869 C6871 C6872" /> |
 
+<Flux id="flux-palladium" legende="The normal cycle, after priming on circuit 2. Dashed lines are the dust returned to F and the liquid remade in H." />
+
 **The dust multiplies.** Each recipe F takes 9 dusts and gives back 16 × 0.95 = 15.2. So priming only happens once. After that, the surplus goes to H to remake the liquid.
 
 | For 1 Palladium | Quantity |
@@ -128,6 +133,8 @@ The Palladium ingot needs an EBF at 1,828 K.<Ref id="C6984" /> But the biggest d
 ## Stage 3: rhodium, ruthenium, osmium, iridium
 
 Everything starts from the Platinum Residue. A single EBF recipe opens two paths: Rhodium leaves as a fluid, the other three stay as dust.
+
+<Flux id="flux-platine-residu" legende="Overview of the next table. Each branch is detailed there recipe by recipe." />
 
 | Branch | Machine | Inputs | Outputs | Time and tier | Ref. |
 |---|---|---|---|---|---|

@@ -4,6 +4,7 @@ description: Build a Crafting CPU, encode patterns and put Molecular Assemblers 
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -28,6 +29,8 @@ import Sources from '../../../../components/Sources.astro';
 
 An order always follows the same path. The CPU calculates the steps. The Interface holding the right pattern pushes the ingredients into the neighboring block. The result comes back into the network.
 
+<Flux id="flux-craft-chemin" legende="The dotted arrow repeats as many times as the recipe has steps." />
+
 ## The Crafting CPU
 
 ### The required shape
@@ -40,6 +43,10 @@ The CPU is a **solid box**. Every spot in the box must contain a CPU block: one 
 - A single channel, whatever the size.<Ref id="C30" />
 
 <Schema id="cpu-valide" legende="First view, the minimal CPU. Second view, a box of 8 blocks: four Crafting Storage, three Co-Processing Units, one Crafting Monitor. The cable touches any block." />
+
+The two most common mistakes, to compare with the valid shapes:
+
+<Schema id="cpu-refuses" quantites={false} legende="First view, one block is missing from the box: nothing forms. Second view, two CPUs stuck together: the outline is no longer a box. Third view, one space apart and each one forms." />
 
 ### What you put in it
 
@@ -70,6 +77,8 @@ You encode a Blank Pattern in an ME Pattern Terminal: lay out the recipe, then c
 | Crafting Pattern | Crafting table | The 3 × 3 grid. The result is calculated on its own.<Ref id="Q508" /> | An ME Interface against a Molecular Assembler |
 | Processing Pattern | Furnace | All inputs and all outputs, quantities included.<Ref id="Q600 Q612" /> | An ME Interface against a machine |
 
+<Flux id="flux-craft-pattern" legende="The ME Dual Interface is described on the Fluids page." />
+
 The in-game names are Crafting Pattern and Processing Pattern.<Ref id="C517" />
 The ME Processing Pattern Terminal only encodes processing patterns, with more slots.<Ref id="C518 Q515" /> Machines are covered in [Autocrafting with GregTech](/en/ae2/autocraft-gregtech/).
 
@@ -88,7 +97,7 @@ Hence the checkerboard: each Interface touches several Assemblers, and each Asse
 
 ### Acceleration Cards
 
-A Molecular Assembler takes 5 Acceleration Cards.<Ref id="C511" />
+A Molecular Assembler takes 5 Acceleration Cards.<Ref id="C511" /> Each one makes it work faster.<Ref id="Q511" />
 
 | Cards | Progress per tick | Craft time | Power per craft |
 |---|---|---|---|

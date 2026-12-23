@@ -4,6 +4,7 @@ description: ME network, power, channels, types and bytes. The basics of Applied
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -41,6 +42,10 @@ The full walkthrough is in [First network](/en/ae2/premier-reseau/).
 AE2 counts in **AE**. In the pack, 1 EU gives 2 AE.<Ref id="C13" /> The conversion only works that way.<Ref id="G102" />
 
 The network accepts GregTech EU with no voltage limit.<Ref id="C125" /> It takes it through an Energy Acceptor or through the ME Controller itself.<Ref id="Q102 Q219" />
+
+Everything goes through stored power: it decides whether the network stays on.
+
+<Flux id="flux-ae2-energie" legende="Stored power is shared: a single big consumer can shut everyone down." />
 
 ### Constant (idle) power draw
 
@@ -93,6 +98,10 @@ Two rules are enough to work out everything:
 2. **8 items take up 1 byte.** So a stack of 64 costs 8 bytes.<Ref id="C109 C112" />
 
 For fluids, 1 byte holds 2,048 mB.<Ref id="C110" />
+
+The two limits are checked one after the other:
+
+<Flux id="flux-ae2-types" legende="A refusal loses nothing: the item tries the next cell." />
 
 ### Worked example: the 1k cell
 

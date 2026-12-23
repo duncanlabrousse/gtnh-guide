@@ -9,7 +9,9 @@
       "P": "cpu-stockage@B",
       "L": "level-maintainer@B"
     },
-    "noms": { "G": "Laser Engraver" },
+    "noms": {
+      "G": "Laser Engraver"
+    },
     "vues": [
       {
         "titre": "Une Interface par lentille",
@@ -22,10 +24,122 @@
           ]
         ],
         "etiquettes": [
-          { "x": 1.5, "y": 1.7, "z": 1.5, "texte": "Réseau principal" },
-          { "x": 4.3, "y": 1.9, "z": 1.4, "texte": "Storage Bus → Interface" },
-          { "x": 7.6, "y": 1.8, "z": 0.4, "texte": "CPU et Level Maintainer" },
-          { "x": 8.6, "y": 1.5, "z": 3.6, "texte": "Une lentille par machine" }
+          {
+            "x": 1.5,
+            "y": 1.7,
+            "z": 1.5,
+            "texte": "Réseau principal"
+          },
+          {
+            "x": 4.3,
+            "y": 1.9,
+            "z": 1.4,
+            "texte": "Storage Bus → Interface"
+          },
+          {
+            "x": 7.6,
+            "y": 1.8,
+            "z": 0.4,
+            "texte": "CPU et Level Maintainer"
+          },
+          {
+            "x": 8.6,
+            "y": 1.5,
+            "z": 3.6,
+            "texte": "Une lentille par machine"
+          }
+        ]
+      }
+    ]
+  },
+  "cleanroom": {
+    "alt": "Une Cleanroom de 5 blocs de côté : sol et murs en Plascrete, plafond en Filter Machine Casing bordé de Plascrete, contrôleur au centre du plafond. Une porte est au milieu du mur sud. Deux Circuit Assemblers touchent chacun un Machine Hull dans la paroi, et une paire de Wireless Connectors relie le réseau.",
+    "symboles": {
+      "K": "controleur-multibloc:h",
+      "F": "muffler",
+      "n": "hatch-energie:o",
+      "m": "maintenance:e",
+      "H": "batterie",
+      "D": "coffre:s",
+      "W": "wireless-connector",
+      "G": "machine:e",
+      "J": "machine:o"
+    },
+    "noms": {
+      "#": "Plascrete",
+      "F": "Filter Machine Casing",
+      "K": "Cleanroom",
+      "H": "Machine Hull",
+      "D": "Reinforced Door",
+      "G": "Circuit Assembler",
+      "J": "Circuit Assembler",
+      "I": "ME Interface ou ME Dual Interface"
+    },
+    "vues": [
+      {
+        "titre": "Une salle de 5 × 5 × 5, ouverte étage par étage",
+        "etages": [
+          [
+            ".#####.S",
+            ".#####.S",
+            ".#####..",
+            ".#####..",
+            ".#####.."
+          ],
+          [
+            ".#####.W",
+            ".#ISI#..",
+            "eHG.JHe.",
+            ".#...#..",
+            ".##D##.."
+          ],
+          [
+            ".#####..",
+            ".#.W.#..",
+            ".#...#..",
+            ".#...#..",
+            ".##D##.."
+          ],
+          [
+            ".#####..",
+            ".#...#..",
+            "en...m..",
+            ".#...#..",
+            ".#####.."
+          ],
+          [
+            ".#####..",
+            ".#FFF#..",
+            ".#FKF#..",
+            ".#FFF#..",
+            ".#####.."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3.5,
+            "y": 5.4,
+            "z": 2.5,
+            "texte": "Contrôleur au centre"
+          },
+          {
+            "x": 3.5,
+            "y": 2,
+            "z": 5.3,
+            "texte": "Porte"
+          },
+          {
+            "x": 0,
+            "y": 1.8,
+            "z": 3.2,
+            "texte": "Courant des machines"
+          },
+          {
+            "x": 7.5,
+            "y": 2.6,
+            "z": 0.5,
+            "texte": "Wireless Connector"
+          }
         ]
       }
     ]

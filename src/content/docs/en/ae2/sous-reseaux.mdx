@@ -4,6 +4,7 @@ description: Isolate a farm or a machine in its own AE2 network, and link it to 
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -39,12 +40,16 @@ An Interface pushes nothing into an Interface of its own network.<Ref id="C903" 
 - **A device must not see everything.** The Advanced Stocking Input Bus (ME), for example, pulls in whatever it finds.<Ref id="Q10" />
 - **You want to sort** without pipes: see below.
 
+<Flux id="flux-sous-choix" />
+
 **Skip it** when a GregTech ME bus or hatch already does the job,<Ref id="Q08" /> or when a block ME Interface touches all the machines to serve.<Ref id="Q25" />
 Every subnet is one more build to troubleshoot. <Conseil />
 
 ## Build: the local storage of a farm
 
 <Schema id="sous-reseau-ferme" legende="In green, the subnet. It only touches the main network, in cyan, through the Storage Bus and the Quartz Fiber, the white part." />
+
+<Flux id="flux-sous-ferme" />
 
 1. **Place the subnet's ME Drive.** Partition its cells to the farm's products.<Ref id="G910" />
 2. **Attach an ME Interface to the farm's output**, on the same green cable. What it receives goes into the Drive.
@@ -76,6 +81,8 @@ Later, the Crafting Input Bus (ME) replaces this build: see [Multiblocks](/en/ae
 ## Sorting without pipes
 
 A sorting subnet has no Drive. Its only storage is Storage Buses, each on a chest or a machine.<Ref id="G902" />
+
+<Schema id="sous-reseau-tri" legende="In green, the sorting subnet: a ME Interface at the input, four Storage Buses, one chest per destination. The last bus, with no filter, takes what the others refuse. The Quartz Fiber, the white part, takes power from the main network." />
 
 - **Input**: an ME Interface or an Import Bus.
 - **Outputs**: one filtered Storage Bus per destination. The highest priority is served first.<Ref id="C37" />

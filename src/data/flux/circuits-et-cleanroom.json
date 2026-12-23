@@ -1,0 +1,229 @@
+{
+  "flux-circuits-ordre": {
+    "titre": "L’ordre des circuits",
+    "alt": "La famille Integrated monte jusqu’au Mainframe avec des recettes MV et HV. Le Mainframe ouvre le Circuit Assembler EV, qui fait la famille Nano avec des composants SMD.",
+    "noeuds": {
+      "cpu": {
+        "t": "CPU",
+        "s": "1 par processeur",
+        "g": "entree"
+      },
+      "ip": {
+        "t": "Integrated Processor",
+        "s": "circuit MV"
+      },
+      "ram": {
+        "t": "RAM",
+        "g": "entree"
+      },
+      "pa": {
+        "t": "Processor Assembly",
+        "s": "circuit HV, prend 2"
+      },
+      "ws": {
+        "t": "Workstation",
+        "s": "circuit EV, prend 2"
+      },
+      "mf": {
+        "t": "Mainframe",
+        "s": "circuit IV, prend 2"
+      },
+      "ca": {
+        "t": "Circuit Assembler EV",
+        "s": "demande des circuits IV",
+        "g": "verrou"
+      },
+      "nc": {
+        "t": "Nanocomponent CPU",
+        "s": "1 par processeur",
+        "g": "entree"
+      },
+      "smd": {
+        "t": "Composants SMD",
+        "s": "obligatoires en EV",
+        "g": "entree"
+      },
+      "np": {
+        "t": "Nano Processor",
+        "s": "circuit HV"
+      },
+      "na": {
+        "t": "Nano Assembly",
+        "s": "circuit EV, prend 2"
+      },
+      "ns": {
+        "t": "Nano Supercomputer",
+        "s": "circuit IV, prend 2",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "cpu",
+        "ip"
+      ],
+      [
+        "ip",
+        "pa"
+      ],
+      [
+        "ram",
+        "pa"
+      ],
+      [
+        "pa",
+        "ws"
+      ],
+      [
+        "ws",
+        "mf"
+      ],
+      [
+        "mf",
+        "ca"
+      ],
+      [
+        "ca",
+        "np"
+      ],
+      [
+        "nc",
+        "np"
+      ],
+      [
+        "smd",
+        "np"
+      ],
+      [
+        "np",
+        "na"
+      ],
+      [
+        "na",
+        "ns"
+      ]
+    ]
+  },
+  "flux-wafers": {
+    "titre": "De la boule aux puces, au phosphore",
+    "alt": "La boule dopée au phosphore donne 32 wafers. Chaque lentille grave un produit différent, puis la Cutting Machine rend les puces ; le wafer de CPU peut d’abord devenir un NanoCPU Wafer.",
+    "noeuds": {
+      "sil": {
+        "t": "64 Silicon Dust",
+        "s": "2 cristaux, 8 Phosphorus",
+        "g": "entree"
+      },
+      "ebf": {
+        "t": "Electric Blast Furnace",
+        "s": "circuit 3, 2 484 K, azote"
+      },
+      "cut": {
+        "t": "Cutting Machine",
+        "s": "32 wafers, au Lubricant"
+      },
+      "lc": {
+        "t": "Lentille Cyan",
+        "s": "4 gravures"
+      },
+      "lb": {
+        "t": "Lentille Blanche",
+        "s": "4 gravures"
+      },
+      "le": {
+        "t": "Lentille Ender Eye",
+        "s": "1 gravure"
+      },
+      "cr": {
+        "t": "Cutting Machine",
+        "s": "hors Cleanroom"
+      },
+      "cc": {
+        "t": "Cutting Machine",
+        "s": "en Cleanroom"
+      },
+      "nan": {
+        "t": "NanoCPU Wafer",
+        "s": "Chemical Reactor, EV"
+      },
+      "cn": {
+        "t": "Cutting Machine",
+        "s": "en Cleanroom"
+      },
+      "ram": {
+        "t": "RAM",
+        "s": "32 par wafer gravé",
+        "g": "sortie"
+      },
+      "cpu": {
+        "t": "CPU",
+        "s": "8 par wafer gravé",
+        "g": "sortie"
+      },
+      "nc": {
+        "t": "Nanocomponent CPU",
+        "s": "8 par NanoCPU Wafer",
+        "g": "sortie"
+      },
+      "nor": {
+        "t": "NOR",
+        "s": "16 par wafer gravé",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "sil",
+        "ebf"
+      ],
+      [
+        "ebf",
+        "cut"
+      ],
+      [
+        "cut",
+        "lc"
+      ],
+      [
+        "cut",
+        "lb"
+      ],
+      [
+        "cut",
+        "le"
+      ],
+      [
+        "lc",
+        "cr"
+      ],
+      [
+        "lb",
+        "cc"
+      ],
+      [
+        "lb",
+        "nan"
+      ],
+      [
+        "le",
+        "cn"
+      ],
+      [
+        "cr",
+        "ram"
+      ],
+      [
+        "cc",
+        "cpu"
+      ],
+      [
+        "nan",
+        "nc",
+        "Cutting Machine"
+      ],
+      [
+        "cn",
+        "nor"
+      ]
+    ]
+  }
+}

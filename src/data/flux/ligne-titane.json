@@ -1,0 +1,241 @@
+{
+  "flux-titane": {
+    "titre": "La boucle du titane, pour un lingot",
+    "alt": "Le Rutile, le carbone et le chlore donnent du TiCl4, que le magnésium réduit en titane à l’EBF. Le Magnesiumchloride et le Salt rendent ensuite le magnésium, le sodium et le chlore.",
+    "noeuds": {
+      "rutile": {
+        "t": "Rutile Dust",
+        "s": "3",
+        "g": "entree"
+      },
+      "carbone": {
+        "t": "Carbon Dust",
+        "s": "2",
+        "g": "entree"
+      },
+      "chlore": {
+        "t": "Chlorine",
+        "s": "4 000 L, en boucle",
+        "g": "produit"
+      },
+      "cr": {
+        "t": "Chemical Reactor",
+        "s": "recette 1, 20 s"
+      },
+      "ticl4": {
+        "t": "TiCl4",
+        "s": "1 000 L",
+        "g": "produit"
+      },
+      "mg": {
+        "t": "Magnesium Dust",
+        "s": "2, en boucle",
+        "g": "produit"
+      },
+      "ebf": {
+        "t": "Electric Blast Furnace",
+        "s": "recette 2, 2 140 K, 40 s"
+      },
+      "fr": {
+        "t": "Vacuum Freezer",
+        "s": "recette 3, 7,2 s"
+      },
+      "mgcl": {
+        "t": "Magnesiumchloride Dust",
+        "s": "6",
+        "g": "produit"
+      },
+      "ti": {
+        "t": "Titanium Ingot",
+        "s": "1",
+        "g": "sortie"
+      },
+      "cr2": {
+        "t": "Chemical Reactor",
+        "s": "recette 4, 20 s"
+      },
+      "sel": {
+        "t": "Salt",
+        "s": "8",
+        "g": "produit"
+      },
+      "elec": {
+        "t": "Electrolyzer",
+        "s": "recette 5, 4 fois"
+      }
+    },
+    "liens": [
+      [
+        "rutile",
+        "cr"
+      ],
+      [
+        "carbone",
+        "cr"
+      ],
+      [
+        "chlore",
+        "cr"
+      ],
+      [
+        "cr",
+        "ticl4"
+      ],
+      [
+        "ticl4",
+        "ebf"
+      ],
+      [
+        "mg",
+        "ebf"
+      ],
+      [
+        "ebf",
+        "fr",
+        "1 Hot Titanium Ingot"
+      ],
+      [
+        "ebf",
+        "mgcl"
+      ],
+      [
+        "fr",
+        "ti"
+      ],
+      [
+        "mgcl",
+        "cr2"
+      ],
+      [
+        "cr2",
+        "mg",
+        "magnésium",
+        "retour"
+      ],
+      [
+        "cr2",
+        "sel"
+      ],
+      [
+        "sel",
+        "elec"
+      ],
+      [
+        "elec",
+        "cr2",
+        "",
+        "retour"
+      ],
+      [
+        "elec",
+        "chlore",
+        "chlore et 4 Sodium",
+        "retour"
+      ]
+    ]
+  },
+  "flux-titane-voies": {
+    "titre": "D’où vient ton titane",
+    "alt": "L’Ilmenite, la Bauxite et son slag donnent du Rutile Dust, qui passe par le TiCl4. Le Titanium Dust, lui, fond directement à l’EBF.",
+    "noeuds": {
+      "ilm": {
+        "t": "Crushed Ilmenite",
+        "s": "1, avec 1 000 L d’acide",
+        "g": "entree"
+      },
+      "bau": {
+        "t": "Crushed Bauxite",
+        "s": "avec Sodium Persulfate",
+        "g": "entree"
+      },
+      "slag": {
+        "t": "Bauxite Slag",
+        "g": "entree"
+      },
+      "tid": {
+        "t": "Titanium Dust",
+        "s": "1",
+        "g": "entree"
+      },
+      "bain": {
+        "t": "Chemical Bath EV",
+        "s": "21 s"
+      },
+      "bain2": {
+        "t": "Chemical Bath"
+      },
+      "cent": {
+        "t": "Centrifuge"
+      },
+      "direct": {
+        "t": "Electric Blast Furnace",
+        "s": "1 940 K, circuit 1"
+      },
+      "rut": {
+        "t": "Rutile Dust",
+        "s": "3 par lingot",
+        "g": "produit"
+      },
+      "ligne": {
+        "t": "Recettes 1 et 2",
+        "s": "TiCl4, puis EBF à 2 140 K"
+      },
+      "fr": {
+        "t": "Vacuum Freezer"
+      },
+      "ti": {
+        "t": "Titanium Ingot",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ilm",
+        "bain"
+      ],
+      [
+        "bau",
+        "bain2"
+      ],
+      [
+        "slag",
+        "cent"
+      ],
+      [
+        "tid",
+        "direct"
+      ],
+      [
+        "bain",
+        "rut",
+        "2"
+      ],
+      [
+        "bain2",
+        "rut",
+        "1, une fois sur 2"
+      ],
+      [
+        "cent",
+        "rut",
+        "1"
+      ],
+      [
+        "rut",
+        "ligne"
+      ],
+      [
+        "ligne",
+        "fr"
+      ],
+      [
+        "direct",
+        "fr"
+      ],
+      [
+        "fr",
+        "ti"
+      ]
+    ]
+  }
+}

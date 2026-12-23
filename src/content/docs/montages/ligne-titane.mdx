@@ -3,6 +3,7 @@ title: Ligne de titane
 description: Du Rutile au Titanium Ingot en 2.9.3, avec une boucle de chlore et de magnésium fermée, commandée par AE2 et tenue en stock par un Level Maintainer.
 ---
 
+import Flux from '../../../components/Flux.astro';
 import Schema from '../../../components/Schema.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
@@ -21,6 +22,8 @@ GregTech ne crée pas lui-même les recettes d'EBF et de Vacuum Freezer du Titan
 
 ## Trouver le Rutile
 
+<Flux id="flux-titane-voies" legende="Trois voies mènent au Rutile Dust. Le Titanium Dust, à droite, évite le TiCl4. Le Rutile de minage rejoint directement le Rutile Dust." />
+
 | Voie | Machine | Ce que tu obtiens | Source |
 |---|---|---|---|
 | Veine de Rutile | Minage sur Anubis, Titan ou Vénus | Minerai de Rutile | <Ref id="C2055 C2056" /> |
@@ -38,6 +41,10 @@ Tu peux aussi multiplier ton minerai par une culture : une feuille de **Titania*
 L'Ilmenite a sa propre veine,<Ref id="C2066" /> et la veine de Bauxite en contient aussi : les lieux sont dans [Ligne de rutile](/lignes/rutile/).
 
 ## Les recettes de la ligne
+
+Les pointillés sont les retours : ils ferment la boucle.
+
+<Flux id="flux-titane" legende="Quantités pour un lingot, avec les recettes 1 à 5 du tableau." />
 
 | Étape | Machine | Entrées | Sorties | Durée | EU/t | Source |
 |---|---|---|---|---|---|---|

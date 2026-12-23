@@ -4,6 +4,7 @@ description: Processing patterns, Blocking Mode, circuits programmés et retour 
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -35,6 +36,8 @@ Autour d'un même bloc, ne mets que des machines identiques, réglées pareil. E
 ## Montage : une machine, une Interface
 
 <Schema id="machine-gt-retour" legende="Première vue, le montage conseillé : la face de sortie de la machine touche l'Interface, qui sert à l'aller comme au retour. Seconde vue, la variante avec un ME Import Bus." />
+
+<Flux id="flux-gt-aller-retour" legende="Un maillon manque, et la commande reste en attente. Item Auto-Output est coupé par défaut." />
 
 1. **Tourne la face de sortie de la machine** vers l'emplacement de l'Interface. Ce ne peut pas être la face avant : rien n'y entre, rien n'en sort.<Ref id="C618 C631" />
 2. **Pose une ME Interface** contre cette face. L'entrée par la face de sortie est permise par défaut.<Ref id="C617" />
@@ -72,6 +75,10 @@ Un moule laissé dans la machine ne bloque rien : c'est voulu.
 | Smart Blocking Mode | Même règle, mais le pattern qui vient de passer peut repasser tout de suite | <Ref id="C44 C611" /> |
 | Advanced Blocking Card | Pour livrer à l'Interface d'un sous-réseau. La carte va sur l'Interface du sous-réseau : tout son stockage est examiné | <Ref id="Q21 Q605 C610" /> |
 | Lock Crafting, avec une Locking Card | Verrouille l'Interface selon la redstone, ou après chaque envoi | <Ref id="C612 C630" /> |
+
+Pour une machine simple, choisis dans cet ordre :
+
+<Flux id="flux-gt-blocage" />
 
 Avec l'Advanced Blocking Card, le réglage par défaut continue d'ignorer les circuits. Loose Mode bloque sur n'importe quel objet.<Ref id="C608 C609" /> Devant une machine simple, les ME Storage Bus doivent aussi avoir Report Inaccessible Items sur Yes.<Ref id="C6005 C6006 C6007 C6008" /> Le montage est décrit dans [Sous-réseaux](/ae2/sous-reseaux/).
 

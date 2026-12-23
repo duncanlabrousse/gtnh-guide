@@ -3,6 +3,7 @@ title: Titanium line
 description: From Rutile to Titanium Ingot in 2.9.3, with a closed chlorine and magnesium loop, ordered by AE2 and kept in stock by a Level Maintainer.
 ---
 
+import Flux from '../../../../components/Flux.astro';
 import Schema from '../../../../components/Schema.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
@@ -21,6 +22,8 @@ GregTech does not create the EBF and Vacuum Freezer recipes for Titanium itself.
 
 ## Finding Rutile
 
+<Flux id="flux-titane-voies" legende="Three routes lead to Rutile Dust. Titanium Dust, on the right, skips TiCl4. Mined Rutile goes straight to Rutile Dust." />
+
 | Route | Machine | What you get | Source |
 |---|---|---|---|
 | Rutile vein | Mining on Anubis, Titan or Venus | Rutile ore | <Ref id="C2055 C2056" /> |
@@ -38,6 +41,10 @@ You can also multiply your ore with a crop: a **Titania** leaf turns 1 Crushed R
 Ilmenite has its own vein,<Ref id="C2066" /> and the Bauxite vein contains some too: the locations are in [Rutile line](/en/lignes/rutile/).
 
 ## The recipes of the line
+
+Dashed lines are the returns: they close the loop.
+
+<Flux id="flux-titane" legende="Quantities for one ingot, with recipes 1 to 5 from the table." />
 
 | Step | Machine | Inputs | Outputs | Duration | EU/t | Source |
 |---|---|---|---|---|---|---|

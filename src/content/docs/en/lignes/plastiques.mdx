@@ -3,6 +3,7 @@ title: Plastics, rubbers and acids
 description: Polyethylene, PVC, PTFE, Epoxid, Silicone and SBR in 2.9.3, with the acids to keep in stock, the EV build order and a complete PTFE line in an AE2 subnet.
 ---
 
+import Flux from '../../../../components/Flux.astro';
 import Schema from '../../../../components/Schema.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
@@ -53,6 +54,8 @@ The Oxygen drops too: 7,500 L for 2,160 L of gas, against 15,000 L with the basi
 In the single block Chemical Reactor, the Air or Oxygen goes in as cells. The LCR takes the same recipe all in fluid.<Ref id="C7028" />
 
 ## The starting point: Ethylene
+
+<Flux id="flux-ethylene" legende="Refinery Gas only gives Ethylene and Methane. The wood route is not drawn." />
 
 | Route | Step | Result | Source |
 |---|---|---|---|
@@ -124,6 +127,8 @@ In the single block Chemical Reactor: 1 Ethylene cell and 2,000 L of Chlorine, c
 | Phenol and Acetone | 1,000 L of Propene, 1,000 L of Benzene, 100 L of Phosphoric Acid, 2,000 L of Oxygen | 1,000 L of Phenol, 1,000 L of Acetone | 24, 24 s, LV<Ref id="C7123 C7124 C7125 C7126 C7127" /> |
 | Direct Epoxid | 6 Sodium Hydroxide Dust, 1,000 L of Acetone, 2,000 L of Phenol, 1,000 L of Hydrochloric Acid, 2,000 L of Epichlorohydrin | 1,000 L of Epoxid, 2,000 L of Salt Water, 2,000 L of Diluted Hydrochloric Acid | 24, 24 s, LV<Ref id="C7128 C7129 C7130 C7131 C7132 C7133 C7134 C7135" /> |
 
+<Flux id="flux-epoxid" legende="Quantities for 1,000 L of Epoxid. Dashed lines are the soda and chlorine returned by the Electrolyzer." />
+
 The last recipe skips Bisphenol A. In the Chemical Reactor, it is still mandatory: 1 Acetone cell, 1 acid cell and 2,000 L of Phenol in 8 s, then the Epoxid in 10 s, LV.<Ref id="C7136 C7137 C7138 C7139 C7140" />
 
 **You run short of Phenol**: Epoxid wants two for one Acetone, and the recipe makes as much of one as of the other. Top up with Heavy Fuel: 100 L give 25 L of Phenol, in the Distillery, circuit 3.<Ref id="C7141 C7142" /> The quest considers this the simplest route.<Ref id="Q7012" /> For 1,000 L of Epoxid, count 4,000 L of Heavy Fuel.
@@ -172,6 +177,8 @@ This order is an opinion. <Conseil />
 ### Balance and sizing
 
 One Tetrafluoroethylene recipe returns all its chlorine as Hydrochloric Acid. Twelve electrolyses turn it back into 12,000 L of Chlorine and 12 Hydrogen cells. Four cells remake the 4,000 L of Hydrofluoric Acid. **You only consume Fluorine, Methane, Oxygen and a little TiCl4.**
+
+<Flux id="flux-ptfe" legende="Quantities for one Tetrafluoroethylene recipe. Dashed lines are the chlorine and cells that come back." />
 
 | For 4,320 L of PTFE (30 plates) | Average quantity |
 |---|---|

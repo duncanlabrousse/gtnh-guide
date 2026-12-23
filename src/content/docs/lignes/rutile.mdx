@@ -3,6 +3,7 @@ title: Ligne de rutile
 description: De l'Ilmenite au Rutile Dust en 2.9.3, avec un acide sulfurique recyclé en boucle fermée, dans un sous-réseau qui alimente la ligne de titane.
 ---
 
+import Flux from '../../../components/Flux.astro';
 import Schema from '../../../components/Schema.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
@@ -45,6 +46,8 @@ Recettes : bain<Ref id="C2061 C2062" />, EBF<Ref id="C2073" />, slag<Ref id="C20
 L'EBF garde un intérêt avant l'EV : 1 700 K, du carbone au lieu d'acide, et un Cast Iron Ingot en plus. Prévois une sortie pour ses 1 000 L de Carbon Monoxide.<Ref id="C2073 C6230" />
 
 ## Les recettes de la ligne
+
+<Flux id="flux-rutile" legende="Quantités pour un bain. Les pointillés sont les deux retours : l’acide et la cellule vide." />
 
 | Étape | Machine | Entrées | Sorties | Durée | EU/t | Source |
 |---|---|---|---|---|---|---|
@@ -216,6 +219,8 @@ N'ajoute pas de ligne pour l'acide ni pour les cellules : la commande de Rutile 
 ## En option : le Rutile de la Bauxite
 
 À faire si tu traites la Bauxite pour l'aluminium ou le gallium.
+
+<Flux id="flux-rutile-bauxite" legende="Le Rutile sort deux fois : au premier bain, puis à la Centrifuge." />
 
 | Étape | Machine | Entrées | Sorties | Source |
 |---|---|---|---|---|

@@ -1,0 +1,51 @@
+{
+  "flux-stocks-outil": {
+    "titre": "Seuil ou limite ?",
+    "alt": "Un objet qui a un pattern se tient avec un ME Level Maintainer. Un produit de ferme se limite : on coupe la machine si elle peut s’arrêter, sinon on détruit le surplus.",
+    "noeuds": {
+      "q1": {"t":"L’objet a un pattern ?","g":"choix"},
+      "s1": {"t":"ME Level Maintainer","s":"5 objets par canal","g":"sortie"},
+      "q2": {"t":"La machine peut s’arrêter ?","g":"choix"},
+      "s2": {"t":"ME Level Emitter","s":"+ Machine Controller Cover","g":"sortie"},
+      "q3": {"t":"Le surplus a de la valeur ?","g":"choix"},
+      "s3": {"t":"Overflow Void Card","s":"ou Overflow Voiding Mode","g":"sortie"},
+      "s4": {"t":"Agrandis le stockage","s":"puis isole la ferme","g":"verrou"}
+    },
+    "liens": [
+      ["q1","s1","oui"],
+      ["q1","q2","non"],
+      ["q2","s2","oui"],
+      ["q2","q3","non"],
+      ["q3","s3","non"],
+      ["q3","s4","oui"]
+    ]
+  },
+  "flux-stocks-maintainer": {
+    "titre": "Ce que fait une ligne du Maintainer",
+    "alt": "La ligne compare le stock au seuil. Sous le seuil, avec un CPU libre et les ingrédients, elle commande exactement un lot, puis recontrôle le stock.",
+    "noeuds": {
+      "t": {"t":"Contrôle du stock","s":"toutes les 120 ticks","g":"entree"},
+      "a": {"t":"Stock sous le seuil ?","g":"choix"},
+      "b": {"t":"Un CPU libre ?","g":"choix"},
+      "i": {"t":"Idling","s":"rien ne part","g":"sortie"},
+      "c": {"t":"Pattern et ingrédients ?","g":"choix"},
+      "x": {"t":"Not Found, Can’t Craft","s":"corrige la recette","g":"verrou"},
+      "k": {"t":"Crafting","s":"un lot, pas la différence"},
+      "r": {"t":"De la place au réseau ?","g":"choix"},
+      "e": {"t":"Exporting","s":"le produit ne rentre pas","g":"verrou"},
+      "s": {"t":"Stock remonté","g":"sortie"}
+    },
+    "liens": [
+      ["t","a"],
+      ["a","b","oui"],
+      ["a","i","non"],
+      ["b","i","non"],
+      ["b","c","oui"],
+      ["c","x","non"],
+      ["c","k","oui"],
+      ["k","r"],
+      ["r","e","non"],
+      ["r","s","oui"]
+    ]
+  }
+}
