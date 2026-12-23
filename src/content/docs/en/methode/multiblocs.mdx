@@ -1,0 +1,268 @@
+---
+title: Building and running a multiblock
+description: Read the tooltip, build with the hologram, place the hatches, choose the settings, maintain the machine and find out why it stops.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: a single method for every GregTech multiblock, from the Electric Blast Furnace (EBF) to IV machines.
+- **Recommended tier**: LV, from your first EBF.
+- **Prerequisites**: a Multiblock Structure Hologram Projector and the six maintenance tools.
+- **Remember**: place two Energy Hatches, repair before you switch on, and keep power in reserve. A power cut in the middle of a recipe destroys the ingredients.<Ref id="Q16813 C16802" />
+
+## Before building: read the tooltip
+
+Hover the controller in NEI and hold **Left Shift**. The structure appears.<Ref id="C16821" /> Read these lines in order:
+
+| Line | What it decides |
+|---|---|
+| Dimensions | The space to plan for, with the cables and access around it |
+| Casings, with a number | The minimum to place. A hatch takes the spot of a casing: too many hatches drop you below the minimum.<Ref id="C16822" /> |
+| Position of each hatch | "Any casing" or a specific layer |
+| "matching its average energy hatch tier" | No recipe above the tier of your hatches<Ref id="C16819" /> |
+| "Energy Hatch limited by Glass Tier" | The glass caps the hatch tier<Ref id="C16820" /> |
+
+## Building, step by step
+
+The projector shows a hologram and can place the blocks for you.
+
+1. **Place the controller**, then rotate the structure. A right-click with the Wrench in the center of its front face rotates it. Sneaking, it flips it.<Ref id="Q16800" /> Some multiblocks don't rotate.<Ref id="Q16803" />
+2. **Display the hologram** with the projector. The details are at the bottom left of the screen.<Ref id="Q16801" />
+3. **Choose the variant.** The number of projectors in your hand sets the tier or size shown.<Ref id="Q16802" />
+4. **Build by hand, or sneak and right-click the controller.** The projector then takes the blocks from your inventory.<Ref id="Q16804" /> The area must be empty.<Ref id="Q16805" />
+5. **Check the hatches.** Placed this way, they face you, not necessarily your cables.<Ref id="Q16806" /> If it places none, set the projector's `gt_hatch` subchannel.<Ref id="C16852" />
+6. **Open the controller** and click **Update Structure**.<Ref id="C16828" />
+
+The projector also draws from your ME network if you carry an AE2 wireless terminal.<Ref id="Q16807" /> Put the casings, coils and hatches in it before you start.
+
+### The Matter Manipulator
+
+| Version | Unlocked | Useful for | Source |
+|---|---|---|---|
+| Prototype | End of HV | Simple shapes, 32 block range, no block removal | <Ref id="C16849 C16850" /> |
+| MKI | IV | Cables, block swapping, link with AE2 | <Ref id="C16851 Q16821" /> |
+| MKII | LuV | Copying a multiblock with its settings, or moving it | <Ref id="C16853 Q16822" /> |
+
+Up to IV, the projector is enough for a multiblock. The Manipulator is for rooms and rows of machines. <Conseil />
+
+## Placing the hatches
+
+<Schema id="methode-ebf" legende="The Energy Hatch, the buses and maintenance go in the bottom layer. The roof only takes Output Hatches and the Muffler Hatch in the center." />
+
+The EBF shows the general rule well: each type of hatch has its own spots.<Ref id="C2038 C2039 C2040" /> It also needs 16 coils and an empty center.<Ref id="C2048 Q16817" />
+
+| Tier | Slots in a bus | Capacity of an Input or Output Hatch |
+|---|---|---|
+| LV | 4 | 16,000 L |
+| MV | 9 | 32,000 L |
+| HV | 16 | 64,000 L |
+| EV | 25 | 128,000 L |
+| IV | 36 | 256,000 L |
+
+<Ref id="C16814 C16815 C16816" /> *Math: slots = (tier + 1)², capacity = 8,000 × 2 to the power of the tier, with LV = 1.*
+
+- **The tier of the bus or fluid hatch sets its size.** It doesn't change the speed.
+- **An input bus pulls nothing** from the neighboring chest. An output bus does push into it.<Ref id="G16805" />
+- **A recipe that releases a gas** needs an Output Hatch, or fluid voiding. Otherwise the EBF won't start.<Ref id="Q16816" />
+- **ME hatches** have their own page: [Multiblocks and AE2](/en/ae2/multiblocs/).
+
+### Two Energy Hatches
+
+An ordinary Energy Hatch accepts 2 A.<Ref id="C2227" /> But if it's alone, the machine only counts one amp.<Ref id="C8200 C8201" /> With two, it counts them all.
+
+| Hatches | Power counted | Equivalent to |
+|---|---|---|
+| 1 LV | 32 EU/t | 1 A LV |
+| 2 LV | 128 EU/t | 1 A MV |
+| 2 MV | 512 EU/t | 1 A HV |
+| 2 HV | 2,048 EU/t | 1 A EV |
+
+<Ref id="C2200 C2227 C8201" /> *Math: 2 hatches × 2 A × 512 = 2,048.*
+
+That's why stainless needs two MV hatches, at 480 EU/t.<Ref id="Q16808" /> Some structures limit their number: two ordinary ones, or a single multi-amp one.<Ref id="C16846" /> Use the same tier everywhere.<Conseil />
+
+A hatch stores very little power: 16,896 EU at EV, or 4 ticks at 2 A.<Ref id="C16817" /> *Math: 512 + 8 × 2,048 = 16,896, divided by 4,096.* It doesn't replace a Battery Buffer.
+
+## What the machine does with your power
+
+<Flux id="flux-multibloc-puissance" legende="Voltage decides whether the recipe goes through. Power decides how many times and how fast." />
+
+1. **Is the recipe allowed?** The controller compares its voltage with the average of the hatches. Many machines tolerate one tier higher.<Ref id="C8203 C8207" />
+2. **How many at once?** A parallel repeats the same recipe in the same cycle.<Ref id="Q16827" /> The available power limits how many.<Ref id="C8204" />
+3. **How fast?** Overclock takes what's left.<Ref id="C8205 C8206" /> Each step asks for 4 times more EU/t and divides the duration by 2.<Ref id="C2052 C2053" />
+
+So one overclock step doubles the energy per recipe. *Math: 4 ÷ 2 = 2.* A second multiblock at the same tier doubles the throughput without that extra cost.<Ref id="G16814" /> Details are in [Understanding power](/en/energie/comprendre/), and the IV examples in [The IV factory](/en/avance/multiblocs-iv/).
+
+## Controller settings
+
+| Setting | Default | When to change it | Source |
+|---|---|---|---|
+| **Input Separation** | On if the machine supports it | Keep it if each bus holds its own recipe. Turn it off if the ingredients of one recipe are spread over several buses. | <Ref id="C16810 Q16814" /> |
+| **Batch Mode** | On if the machine supports it | Turn it off to test a small batch | <Ref id="C16808" /> |
+| **Lock Recipe** | Off | Turn it on for a single-recipe machine | <Ref id="G16803" /> |
+| **Voiding Mode** | Void Nothing | Only for a byproduct you accept to lose | <Ref id="C16811 C16812" /> |
+
+- **Input Separation** separates items, not fluids. Each bus then needs its own programmed circuit.<Ref id="G16802" />
+- **Colors** also separate fluids. Two inputs painted different colors never mix. An uncolored input goes with all of them.<Ref id="Q16819 Q16820" />
+- **Batch Mode** doesn't produce faster: it eases the load on the server.<Ref id="G16801" /> It groups up to 128 recipes, if a recipe lasts less than 128 ticks, or 6.4 s.<Ref id="C16806 C16807" />
+- **Lock Recipe** remembers the next recipe run.<Ref id="C16841" /> So run the right one first.
+- **Power Switch** turns the machine off, but lets the current recipe finish.<Ref id="G16804" />
+- **With the Wire Cutter**, sneaking, you change Batch Mode without opening the window.<Ref id="C16809" /> The Screwdriver depends on the machine: on the EBF, it changes Input Separation.<Ref id="C16842" />
+- **A Data Orb** copies hatch settings from one multiblock to another.<Ref id="C16844 C16845" />
+
+## Maintenance
+
+A new multiblock has **all six problems at once**: it refuses to start.<Ref id="C16800 C8353" /> Repair it before anything else.
+
+| Message | Tool |
+|---|---|
+| Pipe is loose | Wrench |
+| Screws are loose | Screwdriver |
+| Something is stuck | Soft Mallet |
+| Platings are dented | Hammer |
+| Circuitry burned out | Soldering Iron |
+| That doesn't belong there | Crowbar |
+
+<Ref id="G16806" />
+
+The machine runs with a problem, but it draws more. Its speed doesn't change.
+
+| Problems | Power draw |
+|---|---|
+| 1 | + 11% |
+| 2 | + 25% |
+| 3 | + 43% |
+| 5 | + 100% |
+| 6 | Stopped |
+
+<Ref id="C16801 Q16815 C8353" /> *Math: 1 ÷ (1 - 0.1 × count). For 3: 1 ÷ 0.7 = 1.43.*
+
+This extra cost can exceed what your hatches receive, and shut the machine down. A roll happens about every 50 s of running time, with a 1 in 6,000 chance.<Ref id="C8351 C8352" /> *Math: 6,000 × 50 s = 83 h of running time on average.* A stopped machine doesn't wear.<Ref id="G16807" />
+
+### Automating maintenance
+
+| Solution | When | What it needs | Source |
+|---|---|---|---|
+| Tool Box | LV | One right-click, all the tools inside | <Ref id="G16809" /> |
+| Duct Tape | MV | One roll, everything is repaired | <Ref id="Q16825" /> |
+| Wand Focus: Maintenance | HV | A Thaumcraft wand and vis | <Ref id="G16810" /> |
+| Drone Centre | IV | A drone, and one Drone Downlink Module per machine | <Ref id="C8358 Q8202 Q16823" /> |
+| Auto Maintenance Hatch | LuV | Consumables at each repair, including 4 Duct Tape | <Ref id="C8354 C16843" /> |
+| Auto-Taping Maintenance Hatch | UV | Nothing | <Ref id="G16820" /> |
+
+A T1 drone covers 128 blocks and breaks after about 8 h on average. The T2 covers 512 blocks and lasts about 48 h.<Ref id="Q16824" /> Keep spare drones in the Drone Centre's bus.<Conseil />
+
+Before IV, place a **Needs Maintenance cover**: it emits a redstone signal when a repair is needed.<Ref id="Q16812" /> Wire it to a lamp. A Nuclear Control panel also displays the state of a controller.<Ref id="Q16826" />
+
+## Sharing walls
+
+<Schema id="methode-murs" legende="Two EBFs side by side share a wall: a single Maintenance Hatch, a single Output Bus and 26 coils instead of 32." />
+
+Two multiblocks can use the same blocks.<Ref id="Q16809" /> *Math: 2 × 16 coils, minus 2 layers × 3 shared coils = 26.*
+
+| Element | Share it? |
+|---|---|
+| Casings and coils | Yes |
+| Output Bus and Output Hatch | Yes, if they empty fast enough <Conseil /> |
+| Maintenance Hatch | Yes, but each machine needs its own repair<Ref id="G16808" /> |
+| Input Bus | Yes, if both do the same thing <Conseil /> |
+| Energy Hatch | Not advised: the two machines split its amps<Ref id="Q16810 Q16818" /> |
+| Muffler Hatch | Depends on the shape. Two EBFs side by side can't: each one wants it in the center of its roof.<Ref id="C2040" /> |
+
+## Muffler and pollution
+
+- **Leave one block of air in front of the Muffler Hatch.** A pipe or a cable is enough to block it, and the machine stops.<Ref id="C8361 C8362" />
+- **Raise its tier** to pollute less: 12.5% less per tier above LV.<Ref id="C8360" />
+- **Keep your crops away.** Never an EBF in their chunk.<Ref id="Q16811" />
+- **Spread big machines** over several chunks. Smog starts at 550,000 pollution, poison at 750,000.<Ref id="C8369 C8370" />
+
+## The multiblock has stopped: diagnosis
+
+<Flux id="flux-multibloc-panne" legende="Look at the controller's message first, then follow the questions in order." />
+
+Since 2.9, the controller names what's missing and gives its position.<Ref id="G16816" />
+
+### The structure is incomplete
+
+1. **Read the error.** "Missing" names an absent hatch. "Not enough casings" gives the minimum and the current count. "Expects" gives the expected block and its coordinates.<Ref id="C16822 C16823 C16824" />
+2. **Click Highlight block in world.** The wrong block stays outlined for 10 s.<Ref id="C16826 C16827" />
+3. **Compare the exact block name.** Some casings look very much alike.<Ref id="G16817" />
+4. **Look for an intruder** in the hollow parts, even a Thaumcraft light.<Ref id="Q16817" />
+5. **"Not chunk loaded"**: part of the multiblock is in an unloaded chunk.<Ref id="C16825" /> Load the whole structure.<Ref id="G16813" />
+6. **Click Update Structure**, or wait 2.5 s after your fix.<Ref id="C16804" />
+
+### The other messages
+
+| Message | Cause | Fix | Source |
+|---|---|---|---|
+| Shut down due to power loss | Not enough power in the middle of a recipe | Buffer, cables, second hatch, then switch back on by hand | <Ref id="C16829 C16803" /> |
+| Shut down due to machine damage | Six maintenance problems | Repair, then switch back on | <Ref id="C16831" /> |
+| Shut down due to incomplete structure | A block removed or a chunk unloaded | See above | <Ref id="C16830" /> |
+| Failed to output the pollution | Muffler Hatch missing or blocked | Clear the block in front of it | <Ref id="C16832" /> |
+| Not enough item output space | Output bus full, often of a byproduct | Empty it, then handle its surplus | <Ref id="C16834" /> |
+| Not enough fluid output space | Output Hatch full or missing | Add one, or void that fluid | <Ref id="C16835" /> |
+| No valid recipe found | Ingredients, circuit or separation | See the list below | <Ref id="C16833" /> |
+| Recipe needs a higher voltage | Hatches of too low a tier | Raise their tier | <Ref id="C16837" /> |
+| Recipe needs more power to start | Not enough amps | Add an Energy Hatch | <Ref id="C16836" /> |
+| Recipe needs more heat to start | Coils too weak | Raise their tier | <Ref id="C16838" /> |
+| Machine doesn't match to locked recipe | Lock Recipe holds another recipe | Unlock it | <Ref id="C16839" /> |
+| Machine turned off due to crash | Game error | Tell the server admin | <Ref id="C16840" /> |
+
+### "No valid recipe found"
+
+1. Compare the quantities with NEI, programmed circuit included.
+2. Put the items together in **a single bus**, or turn off Input Separation.<Ref id="Q16814" />
+3. Check the **color** of the hatches.<Ref id="Q16819" />
+4. Remove leftovers from another recipe, then try a single recipe by hand. <Conseil />
+
+After a general outage, `/powerfails clear` clears the alerts.<Ref id="G16815" /> The machines stay off: switch them back on one by one, with their ingredients counted again.
+
+## When a multiblock beats single-block machines
+
+The in-game guide says a multiblock is always better than its single-block version.<Ref id="G16812" /> That's true for speed, not always for your time.
+
+| Situation | Recommended choice |
+|---|---|
+| A recipe repeated hundreds of times | Multiblock |
+| A multiblock-only recipe | Multiblock, no choice |
+| A few parts now and then | Single-block machine |
+| A power supply that's still unstable | Single-block machine: it resumes its recipe, a multiblock loses it<Ref id="G16819" /> |
+
+This sorting is an opinion.<Conseil /> At IV, follow the buying order in [The IV factory](/en/avance/multiblocs-iv/).
+
+## Recommended
+
+<Recommande>
+- **A Battery Buffer between the power grid and each big multiblock.** A cut in the middle of a recipe costs you the ingredients.<Ref id="Q16813" /> <Conseil />
+- **A first trial with a single recipe**, before you hook up automation. <Conseil />
+- **Lock Recipe** on a machine that only makes one product. <Conseil />
+- **Clear access** to the controller and the Maintenance Hatch. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **A single Energy Hatch.** It accepts 2 A, but the machine only counts one.<Ref id="C8201" />
+- **Switching on without repairing.** The controller stops right away.<Ref id="C16800 C8353" />
+- **Voiding everything by default.** The full mode can also throw away your main product.<Ref id="C16812" />
+- **A multiblock straddling an unloaded chunk.**<Ref id="G16813" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **It restarted, but the recipe is lost.** That's normal after a power cut: the shutdown erases the cycle.<Ref id="C16802 Q16813" />
+- **It runs too slowly.** Count your Energy Hatches, then check that they all receive their amps.
+- **It draws more than expected.** Look at the maintenance problems.<Ref id="Q16815" />
+- **It jams after hours of running.** A byproduct has filled its output. See [Automating](/en/methode/automatiser/).
+
+## Sources
+
+<Sources />

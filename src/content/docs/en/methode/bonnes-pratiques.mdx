@@ -1,0 +1,200 @@
+---
+title: "General good practices"
+description: "Good habits in GTNH 2.9.3, theme by theme: progression, crafting, power, storage, automation, safety, play time and multiplayer, with the reason and the mistake avoided."
+---
+
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Flux from '../../../../components/Flux.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: avoiding the mistakes that cost hours, at every tier.
+- **Recommended tier**: from LV. The safety rules apply from the first machine.
+- **Prerequisites**: none.
+- **Remember**: a roof over your machines, headroom on power, a threshold on every stock, and backups. <Conseil />
+
+Lines without a source are player habits, not game rules. <Conseil /> Acronyms: EBF (Electric Blast Furnace), AE2 (Applied Energistics 2), NEI (Not Enough Items), TPS (ticks per second).
+
+## Safety
+
+<Flux id="flux-explosion" legende="Break the chain as early as you can: a roof, thick enough cables, the right voltage." />
+
+| Practice | Why | Mistake avoided |
+|---|---|---|
+| Put every machine under a roof, generators included | Rain and storms can make it explode<Ref id="C16200 C16201" /> | Losing a workshop during a storm |
+| Keep flames away from machines | A neighbouring fire can make them explode<Ref id="C16202" /> | A chimney stuck against the workshop |
+| Check the voltage before plugging in | A voltage above the machine's tier makes it explode<Ref id="Q16200" /> | Plugging an LV machine into an MV line |
+| Dismantle with a wrench | Without it, the machine explodes<Ref id="C16203" /> | Breaking a machine with a pickaxe |
+| Space out your workshops | One explosion sets off others<Ref id="Q16201" /> | Losing everything at once |
+| Put Soulbound on your backpack | The bag and its contents stay with you on death<Ref id="Q16202" /> | Leaving everything in your grave |
+
+A machine that explodes does not give its contents back.<Ref id="C16204" /> To find the cause, open `logs/Explosion.log`.<Ref id="C16205" />
+
+### Backups
+
+By default, the pack backs up the world every 30 minutes and keeps 12 copies.<Ref id="C16206 C16207" /> *Math: 12 × 30 min = 6 h of play covered.* It does not back up when nobody is connected.<Ref id="C16208" />
+
+1. **Copy a backup somewhere else** every week. Six hours will not save you from a mistake spotted the next day. <Conseil />
+2. **Copy one before every update** of the pack and before every risky project. <Conseil />
+3. **If you change computers**, take all the files, not only the world.<Ref id="Q16203" /> The pack's backups also contain your maps and your spotted veins.<Ref id="Q16204" />
+
+On a server, ask the admin which settings are in place: they may differ.
+
+## Progression
+
+| Practice | Why | Mistake avoided |
+|---|---|---|
+| Set yourself small goals, tier by tier | The quest book advises it<Ref id="Q16205" /> | Starting ten projects, finishing none |
+| Work on the tier's gate first | The rest opens nothing | A nice base, stuck at the same tier |
+| Start slow things early | A cook moves forward while you do something else | Waiting in front of a furnace |
+| Keep the rare byproducts | EV Platinum Residue is used from IV<Ref id="Q16206" /> | Redoing a whole line for Iridium |
+| Stock every ore you come across | The quest book asks for it from the Stone Age<Ref id="Q16207" /> | Going back to mine for every recipe |
+
+Each tier's gate is in the [roadmap](/en/methode/feuille-de-route/).
+
+## Crafting and recipes
+
+| Practice | Why | Mistake avoided |
+|---|---|---|
+| Check in NEI any recipe you read elsewhere | The pack changes from one version to the next | Following an old guide |
+| Compare all the recipes for the same item | A machine often offers a cheaper route | Paying the crafting table price |
+| Make parts in batches | You change settings less often | One motor at a time |
+| Check the programmed circuit | It picks the recipe and is not consumed<Ref id="Q16208" /> | A silent machine, or the wrong recipe |
+| Keep a few hulls and motors in advance | Most machines use them | A long chain of crafts for a single block |
+
+To search well: [NEI and quests](/en/methode/nei-et-quetes/).
+
+## Power
+
+<Flux id="flux-demarrage-auto" legende="Two thresholds far apart avoid switching on and off nonstop." />
+
+| Practice | Why | Mistake avoided |
+|---|---|---|
+| Produce as close as possible to the big machines | Every cable block loses power<Ref id="C16209 Q16209" /> | A starved EBF at the end of the line |
+| Choose the cable by the amps | Too many amps burn it, but do nothing to the machine<Ref id="Q16210 Q16211" /> | A fire inside the walls |
+| Keep headroom over your peak consumption | A multiblock short of power loses the items of its recipe<Ref id="Q16212 Q16213" /> | Losing expensive ingots |
+| Avoid long chains of Battery Buffers | Every block that emits power loses some<Ref id="Q16214" /> | Paying the same loss several times |
+| Switch on at 30 %, off around 90 % | Generators have a warm-up time<Ref id="Q16215" /> | Burning fuel for nothing |
+| Do the math before overclocking | Four times the power for twice the speed<Ref id="Q16216" /> | Doubling your energy bill |
+
+*Math: 4 × the power for half the time, so 2 × the energy per item.*
+
+Details: [Understanding power](/en/energie/comprendre/) and [Storing and moving](/en/energie/stocker-et-transporter/).
+
+:::caution[The Machine Controller Cover on a multiblock]
+A multiblock short of power shuts down. This cover can switch it back on, and it then keeps losing items.<Ref id="Q16217" /> Its Safe Mode is meant to prevent that, but the quest book wonders whether it works.<Ref id="Q16218" /> Test it with a cheap recipe. <Conseil />
+:::
+
+## Storage
+
+| Practice | Why | Mistake avoided |
+|---|---|---|
+| A threshold **and** a limit per resource | The stock refills on its own, without overflowing | A line that drains all your iron |
+| An overflow cover on secondary fluids | It destroys the surplus above a chosen level<Ref id="Q16219" /> | A Distillation Tower blocked by a byproduct |
+| Never an overflow on an expensive fluid | What gets destroyed does not come back | Throwing away your Radon |
+| A default chest in every pipe network | The quest book strongly recommends it<Ref id="Q16220" /> | A line blocked by an item with nowhere to go |
+| Super Buffers almost empty | When full, they slow the game down<Ref id="Q16221" /> | A sorting room that tanks the TPS |
+
+## Automation
+
+<Flux id="flux-accelerer" legende="First find what the machine is missing, only then look for a faster machine." />
+
+| Practice | Why | Mistake avoided |
+|---|---|---|
+| Run a line by hand before automating it | You see every output and its amount | A loop that clogs while you are away |
+| Give high-throughput machines a single job | No mixing and no circuit changes | Ingredients stuck in the input |
+| Prefer parallels over overclocking | They are more efficient<Ref id="Q16222" /> | Raising the voltage for nothing |
+| Fix maintenance right away | Each problem raises consumption<Ref id="Q16223" /> | An EBF that costs twice as much as it should |
+| Put a Needs Maintenance cover on the cleanroom | Poorly maintained, it makes you lose materials<Ref id="Q16224" /> | Wafers destroyed without a sound |
+| Switch to drones when multiblocks pile up | The Drone Centre handles maintenance<Ref id="Q16225" /> | A daily round of your machines |
+
+*Math: with one problem, 1 ÷ (1 − 0.1) = 1.11 times the consumption. With five, 1 ÷ (1 − 0.5) = 2 times.*<Ref id="Q16223" />
+
+Tier 3 and 4 drones never break down.<Ref id="Q16226" /> The full methods are in [Automating](/en/methode/automatiser/) and [Multiblocks](/en/methode/multiblocs/).
+
+### AE2
+
+The [AE2 good practices](/en/ae2/bonnes-pratiques/) page covers the network in detail. Keep one principle here: AE2 stores and orders, it does not fix a badly balanced line. <Conseil />
+
+## Base and pollution
+
+| Practice | Why | Mistake avoided |
+|---|---|---|
+| Keep EBFs a few chunks away from fields | An EBF emits 400 pollution per second,<Ref id="C16210" /> and crops are sensitive to it<Ref id="Q16227" /> | Damaged fields |
+| Nothing polluting inside the cleanroom | It stops working<Ref id="Q16228" /> | A failure with no visible cause |
+| Leave room around every multiblock | You will add hatches | Tearing everything down for one bus |
+| Name and colour your lines | You will read them again in a month | Cutting the wrong cable |
+
+For layouts: [Organising your base](/en/methode/organiser-sa-base/).
+
+## Play time
+
+1. **Open a session with a short round**: power, alerts, low stocks.
+2. **Fill the slow machines** before building.
+3. **Run a single main project**, and one side project for the waiting.
+4. **Close the session with the machines**: start whatever can run without you.
+5. **Write down the next step** in one line. You will pick up without searching.
+
+This routine is advice. <Conseil /> Careful: an unloaded chunk is frozen. Nothing grows there, no machine runs there.<Ref id="Q16229" />
+
+| Way to load a chunk | Good to know |
+|---|---|
+| ServerUtilities | Off by default: claiming is disabled, and loading depends on it<Ref id="C16211 C16212" /> |
+| Railcraft Anchors | Craftable from LV<Ref id="Q16230" /> |
+| Passive Anchor | Active after your visit, until the server restarts<Ref id="Q16231" /> |
+| World Anchor | Always active, but disabled on official servers<Ref id="Q16232" /> |
+
+## Multiplayer
+
+| Practice | Why | Mistake avoided |
+|---|---|---|
+| Form a team with `/gtnhteam` | It shares the wallet and the shutdown alerts<Ref id="Q16233 Q16234" /> | Only one player warned |
+| Join the same quest party | A finished quest counts for everyone, except the ones that consume<Ref id="Q16235" /> | Redoing every quest |
+| Sync a player who joined later | They do not have the old quests<Ref id="Q16236" /> | Chapters closed to them |
+| Split up lines, not tiers | Everyone moves forward without waiting for the others | Two half-finished platlines |
+| Watch the TPS with `/xu_tps` | The ideal is 20; below 15, the game slows down<Ref id="Q16237" /> | Blaming your connection |
+
+### Going easy on the server
+
+- **Limit animals.** In large numbers, they slow the server down.<Ref id="Q16238" />
+- **Garden underground or under glass** with the Botany mod. Otherwise, butterflies spread and slow the game down.<Ref id="Q16239" />
+- **Limit Project Red automation** to the bare minimum.<Ref id="Q16240" />
+- **For long distances, take a Long Distance Pipeline**: its blocks slow nothing down. You need more than 64 blocks between the two ends.<Ref id="Q16241" />
+- **Prefer GregTech's ME buses and hatches** to link AE2 to machines: less lag.<Ref id="Q16242" />
+- **Ask before placing** a World Anchor or a risky reactor. A vacuum nuke is dangerous on a server without backups.<Ref id="Q16243" />
+
+<Recommande>
+
+- Write down the server's shared rules: who is allowed to load chunks, where shared stocks go.
+- After a pack update, reload the quests with `/bq_admin default load`.<Ref id="Q16244" /> It is an admin command.
+- Handle every shutdown alert the same day. It shows up in chat, on screen and on the map.<Ref id="Q16245" />
+
+</Recommande>
+
+<AEviter>
+
+- Testing an unknown machine in the middle of the base. Isolate it first.
+- Changing another player's line without telling them.
+- Leaving a new line running alone from the first night. Watch one full cycle.
+- Automating a resource you only need once.
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| A multiblock stops and the items are gone | Power cut during the recipe<Ref id="Q16213" /> | Add headroom or a reserve |
+| A machine has vanished, a hole is left | Rain, fire or too high a voltage<Ref id="C16200 C16202 Q16200" /> | Read `logs/Explosion.log` |
+| A cable burned | Too many amps or too much voltage<Ref id="Q16210" /> | Thicker cable, or a transformer |
+| Nothing progressed while you were away | Chunk not loaded<Ref id="Q16229" /> | Place an Anchor |
+| The game stutters, but TPS is at 20 | Your computer, not the server | Lower the video settings |
+| The EBF consumes more than expected | Maintenance needed<Ref id="Q16223" /> | Fix every problem |
+
+## Sources
+
+<Sources />

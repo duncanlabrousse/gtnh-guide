@@ -1,0 +1,287 @@
+---
+title: Breeding bees
+description: "Getting a new bee species in GTNH 2.9, making it pure, computing your odds and choosing your genetics machines."
+---
+
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: going from hive bees to the species that give metals.
+- **Recommended tier**: MV with an Apiary by hand. Binnie's genetics comes in HV, gendustry in LuV.
+- **Prerequisites**: an Apiary, a Beealyzer or a Scanner, two wild species. See [Getting started with bees](/en/abeilles/debuter/).
+- **Remember**: cross pure parents, analyse every offspring, and stabilise the species before moving to the next one.
+
+The full chains to the useful species are in [Which bees to aim for](/en/abeilles/lesquelles/).
+
+## How a mutation happens
+
+When the queen dies, the game computes each offspring separately, princess and drones.
+
+1. For each offspring, it makes **two mutation rolls**, one per parent.<Ref id="C12601 C12602" />
+2. If a roll succeeds, that parent is replaced by the full template of the new species, traits included.<Ref id="C12604" />
+3. The offspring then gets one random allele from each parent.<Ref id="C12608" />
+
+A single successful roll therefore gives a **hybrid**. You need two successes for a pure bee on the first try. That is rare without bonuses.
+
+### The formula
+
+Chance of one roll = base chance × conditions × hive bonus × 0.75. The 0.75 factor comes from GTNH's HARD mode.<Ref id="C12600 C12603" />
+
+A mutation researched in the Escritoire gains a further factor of 1.5, with a bonus of 5 points at most.<Ref id="C12605 C12606 C12607" />
+
+| Mutation | Base | Per roll | Per offspring | Per generation |
+| --- | --- | --- | --- | --- |
+| Common | 15 % | 11.25 % | 21 % | 62 % |
+| Cultivated | 12 % | 9 % | 17 % | 53 % |
+| Noble, Diligent | 10 % | 7.5 % | 14 % | 46 % |
+| Majestic, Imperial | 8 % | 6 % | 12 % | 39 % |
+| Noble with 3 Metabolic Frame | 10 % | 43.7 % | 68 % | 99 % |
+
+"Per generation" means at least one carrier among a princess and 3 drones, with pure parents and no other possible mutation.
+
+*Math: per offspring, 1 − (1 − p)²; per generation, 1 − (1 − p)⁸. For Noble: p = 10 × 0.75 = 7.5 %. With 3 Metabolic: 7.5 × 1.8³ = 43.7 %.*
+
+The number of drones matters as much as the chance. Each drone is one more try.
+
+## The tree of the first species
+
+<Flux id="flux-croisements-arbre" legende="The percentages are the base chances, before the 0.75 factor." />
+
+| Species | Parents | Base | Condition |
+| --- | --- | --- | --- |
+| Common | Two different hive bees | 15 % | None <Ref id="C12609" /> |
+| Cultivated | Common + hive bee | 12 % | None <Ref id="C12610" /> |
+| Noble | Common + Cultivated | 10 % | None <Ref id="C12611" /> |
+| Majestic | Noble + Cultivated | 8 % | None <Ref id="C12613" /> |
+| Imperial | Noble + Majestic | 8 % | None <Ref id="C12614" /> |
+| Diligent | Common + Cultivated | 10 % | None <Ref id="C12612" /> |
+| Unweary | Diligent + Cultivated | 8 % | None <Ref id="C12615" /> |
+| Industrious | Diligent + Unweary | 8 % | None <Ref id="C12616" /> |
+| Rural | Meadows + Diligent | 12 % | Plains biome <Ref id="C12618" /> |
+| Icy | Industrious + Wintry | 12 % | Icy or Cold climate <Ref id="C12619" /> |
+| Sinister | Cultivated + Modest or Tropical | 60 % | Nether <Ref id="C12620" /> |
+| Heroic | Steadfast + Valiant | 6 % | Forest biome <Ref id="C12621" /> |
+
+"Hive bee" means Forest, Meadows, Modest, Tropical, Wintry or Marshy.<Ref id="C12617" /> Monastic is not bred: it is traded with a Beekeeper villager.<Ref id="Q12615" />
+
+Majestic gives 4 drones per queen.<Ref id="C12622" /> Keep this line: it speeds up all the following crosses. <Conseil />
+
+### First GregTech species: Clay
+
+Clay needs Industrious and Diligent, at 10 %, with a **Clay block** under the hive.<Ref id="C12624 C12625" /> Many GregTech bees follow this pattern: two parents and a required block.
+
+- **Apiary**: place the block right below it.<Ref id="C12623" />
+- **Alveary**: place the block under the middle of the bottom layer. That middle must remain a plain Alveary block.<Ref id="Q12610" />
+
+NEI shows the parents, the chance and the condition of each species. Always check the condition before starting. <Conseil />
+
+## Breeding step by step
+
+1. Make both parents pure. Check the active and the inactive.
+2. Keep a chest of pure drones for each parent. You need many. <Conseil />
+3. Place the Apiary in the right climate, with the required block.
+4. Put in your mutation frames.
+5. Put in the princess of species A and a drone of species B.
+6. When the queen dies, take everything out and analyse everything.
+7. If the princess carries the new species, move on to stabilising.
+8. If only a drone carries it, cross that drone with the princess.
+9. If there is nothing, cross the princess with a pure drone of the parent she lacks.
+
+Do not leave the loop running unattended. Common, Cultivated, Noble and Diligent chain on their own, and you lose the species you wanted to keep.<Ref id="Q12600" />
+
+## Stabilising a pure line
+
+<Flux id="flux-croisements-purifier" legende="Repeat the loop until you get a pure princess and several pure drones." />
+
+| Princess × drone | Pure offspring | Hybrids |
+| --- | --- | --- |
+| Hybrid × hybrid | 25 % | 50 % |
+| Hybrid × pure | 50 % | 50 % |
+| Pure × pure | 100 % | 0 % |
+
+*Math: each parent passes on one of two alleles. Two hybrids give 1/2 × 1/2 = 1/4 pure.*
+
+During this phase, a new mutation can still ruin everything. Two hives prevent it:
+
+- The **Bee House** blocks all mutations.<Ref id="C12639 Q12601" /> It is slow, but safe.
+- An Alveary with an **Alveary Stabiliser** also blocks mutations.<Ref id="C12640" />
+
+Fix the species first. Then add the good traits one by one: Fertility, Lifespan, then Speed. <Conseil />
+
+## Mutation frames and bonuses
+
+| Means | Mutation | Durability or cost | Good to know |
+| --- | --- | --- | --- |
+| Soul Frame | × 1.5 <Ref id="C12630" /> | 80 <Ref id="C12631" /> | Cap of 5, see below |
+| Metabolic Frame | × 1.8 | 130 <Ref id="C12632" /> | MagicBees frame, no cap |
+| Accelerated Frame | × 1.2 | 175 <Ref id="C12634" /> | No cap |
+| Mutagenic Frame | × 5 | 20 <Ref id="C12635" /> | The queen dies on the first cycle |
+| Mutator, Ender Pearl | × 2 <Ref id="C12644" /> | 1 item per queen <Ref id="C12641" /> | Alveary only |
+| Mutator, Eye of Ender | × 4 <Ref id="C12645" /> | 1 item per queen | Alveary only |
+| Mutator, Uranium 235 | × 10 <Ref id="C12642" /> | 1 ingot per queen | Alveary only |
+| Mutator, Plutonium | × 15 <Ref id="C12643" /> | 1 ingot per queen | Alveary only |
+| Mutator, Nether Star | × 50 <Ref id="C12646" /> | 1 item per queen | Alveary only |
+
+Mutation bonuses multiply with each other, unlike production bonuses.
+
+The Metabolic Frame needs a Thaumcraft research and a Magic Frame.<Ref id="C12688 C12689" /> Without Thaumcraft, look at the recipes of the other frames in NEI. To get into it, read [Getting started with Thaumcraft](/en/thaumcraft/debuter/).
+
+### The Soul Frame trap
+
+The Soul Frame has a cap of 5. For a Forestry bee, this cap compares a multiplier, which starts at 1.<Ref id="C12627" /> Three Soul Frame then give × 3.4.
+
+For a **GregTech** bee, the code passes the percent chance instead of the multiplier.<Ref id="C12626" /> Once the chance reaches 5, the frame adds nothing.<Ref id="C12628" /> Below that, it raises the chance up to 5 at most.<Ref id="C12629" />
+
+- Clay, at 10 %: the Soul Frame has **no effect**.
+- A species at 3 %: one Soul Frame takes it to 4.5 %, and two to 5 %. The 0.75 factor applies afterwards.
+
+*Math: 1.5³ = 3.375; 3 × 1.5 = 4.5; 4.5 × (5 / 4.5) = 5.*
+
+For GregTech bees, take Metabolic, Accelerated or Mutagenic instead.
+
+### Shortening the queen's life
+
+The **Oblivion Frame** cuts the life to almost nothing.<Ref id="C12633" /> The queen then dies on her first cycle.<Ref id="C12636" />
+
+| Case | Duration of a generation |
+| --- | --- |
+| Normal queen, without Oblivion | about 27 min 35 |
+| With Oblivion Frame | 32.5 s |
+
+*Math: 5 s of mating + 27.5 s of cycle = 32.5 s.* <Ref id="C12637 C12638" />
+
+You find it in Stronghold libraries.<Ref id="Q12602" /> It only has 50 durability, so 50 generations. Repair it in the Thaumic Restorer.<Ref id="Q12603" /> A World Accelerator speeds up the Apiary further.<Ref id="Q12604" /> It does not work on an Alveary.<Ref id="Q12605" />
+
+The best build in EV is therefore an Apiary with 1 Oblivion Frame and 2 Metabolic Frame. <Conseil />
+
+## Binnie's genetics, from HV
+
+The Genetics mod copies a known trait onto a drone. It is the realistic route in EV. Its machines need an MV motor and HV circuits.<Ref id="C12690 C12691" /> Only the Splicer takes an HV motor.<Ref id="C12692" />
+
+<Flux id="flux-croisements-genetics" legende="The gene stays acquired once sequenced. After that, only the end of the chain repeats." />
+
+| Machine | Role | Duration | Energy |
+| --- | --- | --- | --- |
+| Isolator | Pulls a random gene <Ref id="C12704" /> | 4 min <Ref id="C12694" /> | 192,000 RF <Ref id="C12693" /> |
+| Sequencer | Identifies and records the gene | 16 min at most <Ref id="C12695" /> | 384,000 RF at most <Ref id="C12696" /> |
+| Polymeriser | Prepares the Serum | 2 min per gene <Ref id="C12703" /> | 96,000 RF per gene <Ref id="C12702" /> |
+| Inoculator | Writes the gene into a larva | 10 min per gene <Ref id="C12698" /> | 600,000 RF per gene <Ref id="C12697" /> |
+| Splicer | Same role, faster | 1 min for one gene <Ref id="C12700" /> | 12,000,000 RF for one gene <Ref id="C12699" /> |
+
+*Math: 4,800 ticks = 4 min; 19,200 ticks × 20 RF = 384,000 RF; 12,000 ticks = 10 min.*
+
+Points to know:
+
+- The Isolator destroys the bee in 5 % of cases, with the default setting.<Ref id="C12701" />
+- The gene belongs to the player who **placed** the Sequencer.<Ref id="Q12609" /> This matters on a server.
+- Larvae come from an Alveary with a Hatchery.<Ref id="Q12608" /> So you already need Royal Jelly.
+- Power these machines in RF through an EnderIO Capacitor Bank, not directly in EU.<Ref id="Q12607" />
+- You get drones. The princess follows by crossing with those drones, as for a stabilisation.
+
+The **Acclimatiser**, from the same mod, widens a bee's climate tolerance.<Ref id="Q12616" /> It is often the first machine to build. <Conseil />
+
+## Gendustry machines, from LuV
+
+These machines are **not** available in EV. Their PowerModule needs a Naquadah comb, a LuV circuit and a LuV motor.<Ref id="C12650 C12651 C12652" /> The BeeReceptacle needs a Plutonium comb.<Ref id="C12653" /> So you have to breed these two species by hand first.
+
+<Flux id="flux-croisements-gendustry" legende="The Mutatron creates the species, the rest of the chain sets its traits." />
+
+| Machine | Role | Real crafting tier |
+| --- | --- | --- |
+| Genetic Sampler | Destroys a bee, returns a random trait <Ref id="C12673 C12674" /> | LuV, because of the PowerModule |
+| Genetic Imprinter | Writes a template as active and inactive <Ref id="C12685" /> | LuV, because of the PowerModule |
+| Genetic Transposer | Copies a sample or a template | LuV, LuV robot arm <Ref id="C12654" /> |
+| Mutatron | Guaranteed pure mutation <Ref id="Q12613" /> | LuV, LuV robot arm and Naquadah combs <Ref id="C12655 C12656" /> |
+| Replicator | Creates a bee from a full template <Ref id="C12679" /> | LuV, because of the PowerModule |
+| Mutagen Producer | Makes mutagen | ZPM, ZPM pumps <Ref id="C12660" /> |
+| Advanced Mutatron | Choice of the mutation <Ref id="Q12611" /> | ZPM at least, plus a Neutronium comb <Ref id="C12657 C12658" /> |
+
+The Advanced Mutatron also contains a plain Mutatron.<Ref id="C12659" /> The Neutronium comb pushes it far beyond its other components. <Conseil />
+
+The machines accept a voltage up to EV.<Ref id="C12666" /> An EV line is therefore enough to power them.
+
+### Consumption
+
+| Machine | Energy per operation | Other costs |
+| --- | --- | --- |
+| Mutatron | 2,000,000 MJ, so 5,000,000 EU <Ref id="C12661 C12665" /> | 5,000 L of mutagen, 1 Labware <Ref id="C12662 C12684" /> |
+| Advanced Mutatron | 200,000 MJ, so 500,000 EU <Ref id="C12663" /> | 2,500 L of mutagen <Ref id="C12664" /> |
+| Genetic Transposer | 80,000 MJ, so 200,000 EU <Ref id="C12686" /> | Labware consumed in 20 % of cases <Ref id="C12675" /> |
+| Replicator | 350,000 MJ, so 875,000 EU <Ref id="C12687" /> | 5,000 L of Liquid DNA and 5,000 L of Protein <Ref id="C12676 C12677" /> |
+
+*Math: 5 EU are worth 2 MJ, so 2,000,000 × 2.5 = 5,000,000 EU.*
+
+Mutagen can also be made without gendustry. An EV Distillery draws 1 L of mutagen from 10 L of Fermented Bacterial Sludge, in 3 s.<Ref id="C12680 C12681" />
+
+*Math: one Mutatron operation takes 5,000 L of mutagen, so 50,000 L of sludge and 15,000 s on a single recipe without overclock.*
+
+### The risks
+
+| Machine | Pristine | Ignoble |
+| --- | --- | --- |
+| Mutatron and Advanced Mutatron | 30 % to turn Ignoble <Ref id="C12667" /> | 80 % to be lost <Ref id="C12668" /> |
+| Imprinter | 20 % to be lost <Ref id="C12670" /> | 40 % to be lost <Ref id="C12671" /> |
+
+The config file gives other values for the Advanced Mutatron, but the code reads those of the plain Mutatron.<Ref id="C12669" /> **Drones** risk nothing in the Imprinter.<Ref id="C12672" /> The Replicator always returns an Ignoble bee.<Ref id="C12678" />
+
+Another advantage: the Mutatron ignores the required block and biome, except for a few listed species, such as Americium.<Ref id="C12682 C12683" />
+
+## Automated approach
+
+### Now, in EV
+
+1. Do the mutations by hand, with the Oblivion Frame. It is short and easy to watch.
+2. Send all offspring into a GregTech Scanner, fed with Honey.
+3. Store the analysed bees in a chest, then in your AE2 network.
+4. Let stabilisation run in a second Apiary, without a mutation frame. The mutation risk drops, but remains.
+5. Cut the drone supply as soon as the princess is pure.
+
+Step 3 quickly clutters the network: each different genome is a different item. Give bees their own cell and destroy the hybrids. <Conseil />
+
+### Later, in LuV and after
+
+1. Run spare drones through the Sampler until you get each wanted trait. Recycle the useless samples.<Ref id="Q12614" />
+2. Gather the good traits in a Gene Template, without the species.
+3. Copy this template in the Transposer and keep the copy in a chest.
+4. Create the species in the Mutatron.
+5. Apply the template to the **drones** only, then cross them with your Pristine princess. She then runs no risk.
+6. Multiply the finished line, then move to production in [an industrial hive](/en/abeilles/industrialiser/).
+
+## Recommended
+
+<Recommande>
+- Take Majestic or Forest for their many drones. <Conseil />
+- Use Metabolic rather than Soul for GregTech bees.
+- Keep at least 16 pure drones of each species in the tree. <Conseil />
+- Research the rarest mutations in the Escritoire. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- Putting your only Pristine princess into a Mutatron or an Imprinter.
+- Crossing hybrids of more than two species: you no longer know what comes out. <Conseil />
+- Putting a Mutagenic Frame into a Frame Housing. It breaks before doing anything.<Ref id="Q12606" />
+- Waiting for gendustry to start: you already need bees to build it.
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Cause | Fix |
+| --- | --- | --- |
+| Never a mutation | Bee House or Stabiliser <Ref id="C12639 C12640" /> | Switch to an Apiary |
+| Never a GregTech mutation | Required block missing or misplaced <Ref id="C12623" /> | Place it right under the hive |
+| Mutation refused despite the block | Climate, biome or dimension | Read the condition in NEI |
+| Another species appears | Several mutations possible | Stabilise in a Bee House |
+| The Mutatron outputs the wrong species | Several results, random pick <Ref id="Q12612" /> | Try again, or Advanced Mutatron |
+| The mutation frame changes nothing | Soul Frame on a GregTech bee <Ref id="C12628" /> | Metabolic Frame |
+
+## Sources
+
+<Sources />

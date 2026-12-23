@@ -1,0 +1,231 @@
+---
+title: Automating Thaumcraft
+description: Essentia in the ME network, Infusion Provider, Arcane Assembler, automatic infusion altar and Large Essentia Smeltery in GTNH 2.9.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: storing essentia in your AE2 network, then running Thaumcraft recipes from a terminal.
+- **Recommended tier**: essentia in AE2 from EV, the automatic altar once you repeat infusions, the Large Essentia Smeltery (LES) at IV. <Conseil />
+- **Prerequisites**: knowing how to do an infusion by hand. See [Essentia and infusion](/en/thaumcraft/essentia-et-infusion/). You also need an AE2 network with patterns: [Autocrafting basics](/en/ae2/autocraft-bases/).
+- **Remember**: start with the Essentia Storage Cells and an Infusion Provider. That's **useful**. The automatic altar is **optional**: a rare infusion is done by hand. <Conseil />
+
+The bridge between the two mods is called **Thaumic Energistics**. Each device first needs its research in the Thaumonomicon.
+
+## Where to start
+
+<Flux id="flux-thaum-choix" legende="Start from your need. The automatic altar comes last: it needs the Infusion Provider." />
+
+| Device | Role | What the recipe asks for | Source |
+|---|---|---|---|
+| **Essentia Storage Cell** | Stores essentia in an ME Drive | LV Circuit Assembler for 1k and 4k | <Ref id="C13614" /> |
+| **Essentia Provider** | Exchanges essentia with the device it touches | Infusion, with an ME Interface in the center | <Ref id="Q13603 C13613" /> |
+| **Infusion Provider** | Gives essentia to the altar, remotely | Infusion, with an Essentia Provider | <Ref id="Q13604 C13610" /> |
+| **Infusion Intercepter** | Gives all the essentia at once | Check in NEI | <Ref id="Q13600" /> |
+| **Advanced Infusion Provider** | Same effect, for several altars | ZPM Emitter and Sensor, Infusion Intercepter | <Ref id="C13609 C13611 C13612" /> |
+| **Arcane Assembler** | Autocrafts Arcane Worktable recipes | Infusion on a Molecular Assembler | <Ref id="C13626" /> |
+
+## Essentia in the ME network
+
+<Flux id="flux-essentia-me" legende="The link going back up is the automatic order: it needs a pattern and a free Crafting CPU." />
+
+### Choosing the cells
+
+| Cell | Different aspects | Capacity with a single aspect | Circuit Assembler | Source |
+|---|---|---|---|---|
+| 1k | 12 | 2,048 | LV | <Ref id="C13617 Q13608 C13614" /> |
+| 64k | 12 | 131,072 | HV | <Ref id="C13618 Q13609 C13615" /> |
+| 256k | 24 | 524,288 | EV, in a cleanroom | <Ref id="C13619 Q13610 C13616 C13643" /> |
+
+The 16k is made at MV.<Ref id="C13642" /> Aim for three 64k cells or two 256k: you cover 36 or 48 aspects. <Conseil />
+*Math: 3 × 12 = 36 ; 2 × 24 = 48.*
+
+### Setting up the chain
+
+1. **Place the cells** in an ME Drive on your network.
+2. **Stick an Essentia Provider** on the output of the alchemical furnace or on an Alembic.<Ref id="Q13603" /> An Essentia Import Bus does the same job.<Ref id="Q13619" /> It moves 4 units per operation, and 8 more per Acceleration Card.<Ref id="C13620" />
+3. **Encode a distillation pattern** in the Distillation Pattern Encoder. The item must already be scanned.<Ref id="Q13601" />
+4. **Put this pattern in an ME Interface** facing the furnace.<Ref id="Q13601" />
+5. **Place the Infusion Provider** near the altar. It takes one channel and 5 AE/t when idle.<Ref id="C13603 C13600" />
+
+**You should see**: the essentia in your ME terminal, and the altar consuming it with no jar around at all.
+
+:::caution[The quest and the code contradict each other]
+The quest "Ordering Essentia" says the system can't make essentia on demand.<Ref id="Q13602" /> The 2.9.3 code does: if an aspect is missing, the Provider orders 32 of it.<Ref id="C13601 C13604" /> Without a pattern for that aspect, nothing starts.<Ref id="C13602" />
+:::
+
+### Voiding the surplus
+
+The furnace also puts out aspects you don't need. Place an Essentia Storage Bus on a Void Jar, at low priority.<Ref id="Q13611" /> Turn on the button that allows voiding.<Ref id="C13621" />
+
+## The automatic infusion altar
+
+<Schema id="infusion-automatique" legende="Cross-section of the altar, without the pillars or stabilizers. Three pedestals only: add one green Storage Bus per extra pedestal. Thaumcraft blocks have a generic texture." />
+
+The main network, in cyan, sends the recipe. A green subnet spreads it over the pedestals. The principle is explained in [Subnets](/en/ae2/sous-reseaux/).
+This build combines two wiki guides and the code. Test it with a cheap recipe. <Conseil />
+
+<Flux id="flux-infusion-cycle" legende="One full round. As long as an item stays on the altar, the Interface doesn't send the next recipe." />
+
+1. **Build a stable, symmetrical altar.** Test it by hand before any cabling.
+2. **Place a green Storage Bus against each pedestal.** The center one gets the highest priority.<Ref id="W13600" /> Set the others to fill the opposite pairs.
+3. **Link the two networks** with two ME Interfaces face to face.<Ref id="C904" /> A Quartz Fiber brings the power.<Ref id="Q24" />
+4. **Turn on blocking mode** on the main Interface. Put an Advanced Blocking Card in the subnet one: it counts everything left on the pedestals.<Ref id="C13636 W13601" />
+5. **Place the Infusion Claw on the matrix**, with a wand in it.<Ref id="C13634" />
+6. **Stick a green ME Level Emitter on the Claw.** Leave it without a filter, set to "2 or more".<Ref id="W13601" />
+7. **Place an ME Import Bus** from the main network on the central pedestal. Filter it to the **result** only.
+8. **Encode a processing pattern** with the central item **first**.<Ref id="W13601" /> The Infusion Provider takes the essentia from the network.
+
+The filter in step 7 is essential: without it, the bus takes back the central item before the infusion.
+The buses' access to the pedestals comes from the wiki: the Thaumcraft code is closed.<Ref id="W13600" />
+
+**You should see**: the items appear on the pedestals, the Claw animate, then the result come back into your terminal.
+
+### What the Claw requires
+
+| Point | Value | Source |
+|---|---|---|
+| Delay before the click | 14.5 s | <Ref id="C13627 C13628" /> |
+| Vis in the wand | 250 centivis of each primal | <Ref id="C13630" /> |
+| Recharge | From a nearby Vis Relay or energized node | <Ref id="C13633" /> |
+| Signal | A change from off to on, not a constant signal | <Ref id="C13629" /> |
+| Refused | A scepter, or a wand with a focus | <Ref id="C13631" /> |
+| Recipe | Void Rods and two Primal Foci | <Ref id="C13635" /> |
+
+*Math: (440 − 150) ÷ 20 = 14.5 s.*
+
+A **centivis** is a hundredth of a vis. The Claw adds instability to each infusion.<Ref id="C13632" /> The wiki advises against it for that reason and for its slowness.<Ref id="W13600" /> So keep some margin with stabilizers. <Conseil />
+
+### Speeding up essentia
+
+The basic Infusion Provider delivers slowly, one aspect at a time.<Ref id="W13600" /> Two devices deliver everything at once:
+
+- **Infusion Intercepter**: right under the central pedestal, with an Essentia Provider below it.<Ref id="Q13600" /> It takes the spot of the green cable: bring the central Storage Bus in from a side.
+- **Advanced Infusion Provider**: it links on its own to matrices at most 12 blocks away horizontally and 5 vertically.<Ref id="C13605 C13606" /> It orders the exact amount that's missing.<Ref id="C13608" /> It costs 50 AE/t when idle.<Ref id="C13607" />
+
+The Intercepter is enough up to ZPM. <Conseil />
+
+## The Arcane Assembler
+
+It crafts what you make at the Arcane Worktable. It's the Molecular Assembler of Thaumcraft.
+
+1. **Encode the recipes** onto a Knowledge Core, in the Knowledge Inscriber. One Core holds 21 patterns.<Ref id="C13625" />
+2. **Place the Core in the Arcane Assembler**, connected to the ME network. You need one Assembler per Core.<Ref id="Q13606" />
+3. **Place a Vis Relay Interface** with a Vis Relay on it.<Ref id="Q13605" />
+4. **Link it to the Assembler** with a Memory Card.<Ref id="Q13607" />
+
+| Acceleration Cards | Duration of one craft |
+|---|---|
+| 0 | 20 ticks |
+| 2 | 12 ticks |
+| 4, the maximum | 4 ticks |
+
+*Math: 20 − 4 × number of cards.*<Ref id="C13622 C13623 C13624" />
+
+It keeps 150 of each primal in reserve.<Ref id="C13662" /> **Useful** if you often craft Thaumcraft components, otherwise **optional**. <Conseil />
+
+**You should see**: the vis reserve fill up in its interface, and the recipe available in the terminal.
+
+## The Large Essentia Smeltery
+
+<Schema id="grande-fonderie-essentia" legende="Length 5, the shortest. The hatches on the front face can take the spot of another Magic Casing." />
+
+It's GregTech's large alchemical furnace, 5 × 5 and 5 to 9 blocks long.<Ref id="C13640" /> You build it at **IV**: its controller asks for an IV Electric Piston.<Ref id="C13649" />
+
+| Part | Length 5 | Source |
+|---|---|---|
+| Magic Casing | 24 minimum | <Ref id="C13645" /> |
+| Essentia Diffusion Cell | 12, all of the same tier | <Ref id="C13641" /> |
+| Warded Glass | 6 | <Ref id="C13641" /> |
+| Essentia Filter Casing | 3 | <Ref id="C13641" /> |
+| Advanced Alchemical Furnace | 3 | <Ref id="C13641" /> |
+| Muffler Hatch | 3, one per middle slice | <Ref id="C13647" /> |
+
+*Math: 3 middle slices, with 4 cells, 2 glass, 1 filter and 1 furnace each.*
+
+Add an HV or higher Energy Hatch, a Maintenance Hatch, an Input Bus and an Essentia Output Hatch.<Ref id="C13648 C13644" />
+
+### Parallels and power
+
+| Essentia Diffusion Cell | Length 5 | Length 9 | What gates its recipe | Source |
+|---|---|---|---|---|
+| Novice | 4 | 8 | Electric Pump EV | <Ref id="C13639 C13664" /> |
+| Adept | 8 | 16 | Electric Pump IV, Quantum Star | <Ref id="C13651" /> |
+| Master | 16 | 32 | Small Ichorium gear | <Ref id="C13650" /> |
+| Grandmaster | 32 | 64 | Emitter LuV | <Ref id="C13652" /> |
+
+*Math: 2^tier × (length − 1), with Novice = 0.*
+
+One unit of essentia costs 32 ticks at 480 EU/t, or 15,360 EU.<Ref id="C13637 C13638" /> The overclock is perfect: the machine goes faster without costing more EU per unit.<Ref id="C13646" />
+It also needs **Aqua** and **Ignis** centivis.<Ref id="C13656" /> **Ordo** centivis reduces its pollution.<Ref id="C13657" />
+
+:::caution[The cell tier]
+The quest ties Novice to EV, Adept to IV, Master to LuV and Grandmaster to ZPM.<Ref id="Q13613" /> The code doesn't check that: the cell only changes the parallels, and the Energy Hatch starts at HV.<Ref id="C13639 C13648" />
+:::
+
+### Getting the essentia out
+
+- **Essentia Output Hatch**: 256 units of storage.<Ref id="C13653" /> Stick an Essentia Provider on it.
+- **Essentia Output Hatch (ME)**: it sends everything into the network, for one channel.<Ref id="C13654" /> It has no storage: unplugged, it loses the essentia.<Ref id="C13655" />
+
+**Optional**: the mod's furnace is enough as long as you don't run short of essentia. <Conseil />
+
+:::note[There is no Large Essentia Generator]
+Old guides mention one. The 2.9.3 code only has the Smeltery under that name. For power, see [Which power at which tier](/en/energie/choisir/).
+:::
+
+## The other helpers
+
+| Item | What it does | Verdict |
+|---|---|---|
+| **Research Completer** | Finishes a research in 1 minute at 120 EU/t. It destroys nodes.<Ref id="C13660 C13661 Q13614" /> | Useful if research bores you <Conseil /> |
+| **Magical Maintenance Hatch** | Repairs a multiblock for 2,500 centivis of each primal<Ref id="Q13615" /> | Optional <Conseil /> |
+| **Essentia Locus** (Automagy) | Monitors the content of jars<Ref id="Q13616" />, or sends essentia with an Essentia Mirror<Ref id="Q13617" /> | Skip it if your essentia is in AE2 <Conseil /> |
+| **Golems** | Carry items and essentia. Thaumium is the best body.<Ref id="Q13618" /> | Skip them if you have AE2 <Conseil /> |
+| **Wireless Golem Backpack** | Links a golem to the network, near an ME Wireless Access Point<Ref id="Q13612" /> | Skip it <Conseil /> |
+
+*Math: 1,200 ticks ÷ 20 = 60 s.*
+
+## Recommended
+
+<Recommande>
+- **Essentia in AE2 from EV.** You see your stocks in the terminal. <Conseil />
+- **One distillation pattern per common aspect.** Automatic orders depend on it.<Ref id="C13602" />
+- **A free Crafting CPU** for essentia orders.<Ref id="C13604" />
+- **The Infusion Intercepter before the Advanced Infusion Provider.** It goes into its recipe.<Ref id="C13612" />
+- **A single automatic altar**, reserved for the recipes you repeat. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **An Import Bus without a filter** on the central pedestal.
+- **Automating an unstable infusion.** The Claw adds even more.<Ref id="C13632" />
+- **Running the first automatic infusion with a rare item.** <Conseil />
+- **Following a guide older than 2.9 on fake essentia items.** The wiki warns that 2.9 changes this build.<Ref id="W13601" />
+- **Smelting an item with no aspect in the LES.** It only gives Perditio.<Ref id="C13658" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The Claw doesn't start.** Empty wand, scepter, focus in place, or signal left on.<Ref id="C13630 C13631 C13629" />
+- **The Claw starts, the matrix doesn't.** The research must be done by the player who placed the Claw. Click it to become its owner.<Ref id="C13663" />
+- **The altar is waiting for an aspect.** Its pattern is missing, or all the Crafting CPUs are busy.<Ref id="C13602 C13604" />
+- **The Advanced Infusion Provider stays in normal mode.** No matrix is in range.<Ref id="C13605 C13606" />
+- **Two recipes get mixed.** Blocking mode or the Advanced Blocking Card is missing.<Ref id="C13636" />
+- **Essentia disappears in the LES.** The hatches are full: the rest is deleted. Switch to the ME version.<Ref id="C13659" />
+- **The smeltery doesn't run.** Check your Aqua and Ignis centivis.<Ref id="C13656" />
+
+What comes next, with KAMI and Ichorium: [Endgame Thaumcraft](/en/thaumcraft/fin-de-partie/).
+
+## Sources
+
+<Sources />

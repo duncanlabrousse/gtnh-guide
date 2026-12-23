@@ -1,0 +1,252 @@
+---
+title: Getting started with bees
+description: "What bees are for in GTNH 2.9, what gear to start with, and how to read a queen, its traits and its climate."
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: a bee produces combs with no ore and almost no power. A Centrifuge turns those combs into dusts.
+- **Verdict**: **optional**. Bees are passive income, not a required step of GregTech progression. <Conseil />
+- **Recommended tier**: MV to gear up, EV or IV to get a real benefit. <Conseil />
+- **Prerequisites**: a scoop, an MV Assembler or a Carpenter, Seed Oil.
+- **Remember**: an empty Apiary produces very little. Frames and good traits make the yield.
+
+To cross species, read [Breeding bees](/en/abeilles/croisements/). To pick what to breed, read [Which bees to aim for](/en/abeilles/lesquelles/). For large production, read [Industrialising](/en/abeilles/industrialiser/).
+
+## Is it worth it?
+
+A comb's tier is the tier of the machine that processes it. Copper comb is processed in LV, Plutonium comb in EV, Naquadah comb in IV.<Ref id="C12479 C12480 C12481" /> So breeding a species above your tier is useless right away.
+
+| Tier | Value | What to do |
+| --- | --- | --- |
+| Steam and LV | Low | Pick up the hives you come across and keep the princesses |
+| MV and HV | Low to medium | Set up one or two Apiaries, breed up to Imperial |
+| **EV** | **Medium** | Start if you like the topic. Aim for a resource you really lack |
+| IV and LuV | Good | Prepare the bees that open gendustry and rare metals |
+| ZPM and up | Good | Industrial production in multiblocks |
+
+The Value column is a player's opinion. <Conseil />
+
+Only one gate is certain: gendustry machines ask for combs. Their PowerModule contains a Naquadah comb.<Ref id="C12483" /> If you do not want gendustry, nothing forces you to breed.
+
+In EV, with an AE2 network running, your multiblocks come first. <Conseil /> Bees run on the side: they work while you build.
+
+## Starting gear
+
+<Flux id="flux-abeilles-depart" legende="The order of the steps. The detail of each recipe is in the table." />
+
+| Item | Role | Crafting |
+| --- | --- | --- |
+| Scoop | Harvests a hive | The GregTech scoop is enough <Ref id="Q12400" /> |
+| Bee House | First combs, no mutation <Ref id="C12427" /> | Crafting table: Wooden Casing, 2 Untreated Frame, 2 combs, slabs <Ref id="C12464" /> |
+| Impregnated Frame | Component and decent frame | MV Assembler: 250 L of Seed Oil, 60 s <Ref id="C12468" /> |
+| Apiary | Breeding and production | MV Assembler: 2 Bee House, 1 Impregnated Frame, 1,000 L of Seed Oil, 60 s <Ref id="C12465 C12466 C12467" /> |
+| Beealyzer | Reads all traits | Carpenter: 576 L of molten Redstone <Ref id="C12473" /> |
+| Habitat Locator | Reads the local climate <Ref id="Q12406" /> | Carpenter, recipe in NEI |
+
+There are three shortcuts:
+
+- The Vending Machine trades 40 bee coins for an Apiary.<Ref id="C12485" /> It also sells Impregnated Frame by 16.<Ref id="C12484" />
+- It sells Overworld Forestry hives for 10 coins.<Ref id="C12486" /> Useful if a biome is too far away.
+- A Beekeeper villager sometimes sells an Apiary.<Ref id="Q12407" />
+
+## Finding wild hives
+
+The quest lists 11 wild bees, 8 of them in the Overworld.<Ref id="Q12401" /> You need **two different species** to start breeding.
+
+| Hive | Species | Chance per attempt | Where |
+| --- | --- | --- | --- |
+| Forest | Forest | 3 % | Against a tree <Ref id="C12443" /> |
+| Meadows | Meadows | 1 % | On the ground <Ref id="C12444" /> |
+| Desert | Modest | 1 % | On the ground, on sand or dirt <Ref id="C12445" /> |
+| Jungle | Tropical | 4 % | Against a tree <Ref id="C12446" /> |
+| Snow | Wintry | 2 % | On the ground <Ref id="C12448" /> |
+| Swamp | Marshy | 2 % | On the ground <Ref id="C12449" /> |
+| End | Ended | 4 % | On End Stone <Ref id="C12447" /> |
+| Curious | Mystical | 3 % | Against a tree <Ref id="C12455" /> |
+| Deep | Attuned | 5 % | Underground <Ref id="C12457" /> |
+| Infernal | Infernal | 50 % | Nether <Ref id="C12456" /> |
+
+The game compares this value to a roll out of 100.<Ref id="C12494" /> The biome must also suit the species. ExtraBees adds its water and rock hives.<Ref id="C12458 C12459" />
+
+### Pristine or Ignoble
+
+A wild princess is **Pristine** or **Ignoble**. A Pristine one never tires.<Ref id="C12463" /> An Ignoble line can die out after 96 generations.<Ref id="C12460" /> The risk is then 2 % on each death, multiplied by the hive's Genetic Decay.<Ref id="C12461" />
+
+- Forest: 70 % of princesses are Ignoble.<Ref id="C12450" />
+- Wintry: 50 %.<Ref id="C12451" />
+- Marshy: 40 %.<Ref id="C12452" />
+- Ended: none.<Ref id="C12453" />
+
+Keep every Pristine princess in a separate chest. Use the Ignoble ones for your trials. <Conseil />
+
+An ordinary hive can also give the Valiant species, with a weight of 3 against 80 for the normal species.<Ref id="C12454" /> Do not throw it away: it is used later.
+
+## The queen cycle
+
+<Flux id="flux-abeilles-cycle" legende="A princess lives on forever from daughter to daughter. Drones pile up." />
+
+1. Put a princess and a drone in the hive. They become a queen in 100 ticks, so 5 s.<Ref id="C12412" />
+2. The queen works in cycles of 550 ticks, so 27.5 s.<Ref id="C12401" /> Each cycle can give combs.
+3. When she dies, she leaves a princess and drones. The config forbids a second princess.<Ref id="C12403" />
+4. Put the princess back with a drone.
+
+The lifetime depends on the Lifespan trait. GTNH uses HARD mode, which multiplies it by 1.5.<Ref id="C12400 C12402" />
+
+| Lifespan | Base cycles | Duration in an Apiary |
+| --- | --- | --- |
+| Shortest | 10 <Ref id="C12404" /> | 6 min 52 |
+| Normal | 40 <Ref id="C12406" /> | 27 min 30 |
+| Longest | 70 <Ref id="C12405" /> | 48 min |
+
+*Math: 10 × 1.5 × 27.5 s = 412 s; 40 × 1.5 × 27.5 s = 1,650 s; 70 × 1.5 × 27.5 s = 2,887 s.*
+
+A Bee House multiplies the duration again by 3.<Ref id="C12429" />
+
+## Reading a bee
+
+### Active and inactive
+
+Each trait exists in two copies: an **active** one, which works, and an **inactive** one, which is also passed on. Each parent gives one of its two copies at random.<Ref id="C12493" /> A bee is **pure** when both are identical.<Ref id="Q12403" />
+
+The first analysis kit does not show the inactive one.<Ref id="Q12410" /> Take one of these two tools:
+
+- **Beealyzer**: in hand, instant.
+- **GregTech Scanner**: 100 L of Honey, 25 s and 2 EU/t per bee.<Ref id="C12474 C12475 C12476" /> It can be automated.
+
+### The useful traits
+
+| Trait | Effect | What you want |
+| --- | --- | --- |
+| Speed | Production, from 0.3 (Slowest) to 1.7 (Fastest) in Forestry <Ref id="C12407 C12408" /> | The highest |
+| Lifespan | Queen's lifetime | Short to breed, long to produce <Conseil /> |
+| Fertility | Drones per queen, from 1 to 4 <Ref id="C12409 C12410" /> | 4 to breed, 1 to produce <Ref id="Q12404" /> |
+| Temperature Tolerance | Temperature steps accepted | 3 is enough from a Normal climate <Ref id="Q12405" /> |
+| Humidity Tolerance | Humidity steps accepted | 2 covers the whole scale <Ref id="C12417" /> |
+| Nocturnal, Tolerant Flyer, Cave Dwelling | Night, rain, no sky | All three in the end |
+| Flowers | Flower required near the hive | A flower that is easy to place |
+| Effect | Aura around the hive | None, unless you need one |
+
+Bad values often win. Slowest and Low are **dominant**, Fastest and Maximum are **recessive**.<Ref id="C12407 C12408 C12409 C12410" /> A recessive trait only works if it is present twice.
+
+Two good bases: Forest gives 3 drones.<Ref id="C12487 C12492" /> Cultivated has Speed Fast and Lifespan Shortest.<Ref id="C12490 C12488" />
+
+## Climate
+
+The required climate comes from the active species.<Ref id="C12416" /> Tolerance widens it.
+
+| Temperature | Biome value | | Humidity | Biome value |
+| --- | --- | --- | --- | --- |
+| Hot | above 1.00 <Ref id="C12418" /> | | Damp | above 0.85 <Ref id="C12422" /> |
+| Warm | above 0.85 <Ref id="C12419" /> | | Normal | 0.3 to 0.85 <Ref id="C12423" /> |
+| Normal | above 0.35 <Ref id="C12420" /> | | Arid | below 0.3 <Ref id="C12423" /> |
+| Cold or Icy | up to 0.35, Icy at 0 and below <Ref id="C12421" /> | | | |
+
+Set up your hive in a **Normal / Normal** biome, such as plains. It is the starting point that needs the least tolerance. <Conseil /> In a personal dimension, check the biome with the Habitat Locator before building. <Conseil />
+
+## Choosing your hive
+
+| Hive | Base production | Mutations | Frames | Automation |
+| --- | --- | --- | --- | --- |
+| Bee House | 0.25 <Ref id="C12428" /> | None <Ref id="C12427" /> | No | No <Ref id="Q12402" /> |
+| Apiary | 0.1 <Ref id="C12430" /> | Yes | 3 <Ref id="C12435" /> | Yes, except frames <Ref id="C12436" /> |
+| Alveary | 1, territory × 2 <Ref id="C12491" /> | Yes | Through Frame Housing | Yes |
+
+### Forestry frames
+
+| Frame | Durability | Production |
+| --- | --- | --- |
+| Untreated | 80 <Ref id="C12431" /> | + 1 <Ref id="C12434" /> |
+| Impregnated | 240 <Ref id="C12432" /> | + 1 |
+| Proven | 720 <Ref id="C12433" /> | + 1 |
+
+The bonuses **add up**.<Ref id="C12495" /> Three frames take an Apiary from 0.1 to 3.1. The comb chance then follows this value to the power of 0.52.<Ref id="C12424" /> So the real gain is 6, not 8.
+
+*Math: 3.1 ^ 0.52 = 1.80; 0.1 ^ 0.52 = 0.30; 1.80 / 0.30 = 6.*
+
+Example with a pure Cultivated (Honey Comb at 40 %, Speed 1.2):<Ref id="C12489 C12490" />
+
+| Hive | Chance per cycle | Combs per hour |
+| --- | --- | --- |
+| Empty Apiary | 6.2 % | 8 |
+| Bee House | 9.9 % | 13 |
+| Alveary, no frame | 20.4 % | 27 |
+| Apiary, 3 frames | 36.7 % | 48 |
+
+*Math: 2.8 × 40 ^ 0.52 × P ^ 0.52 × 1.2 ^ 0.37, then × 3,600 / 27.5. P is the hive's production.*
+
+Above 16 production, the queen may turn Ignoble on every cycle.<Ref id="C12462" /> You do not reach that threshold with Forestry frames.
+
+The inactive species also produces, with its chance halved.<Ref id="C12425" /> **Specialty** products require both species to be jubilant, so in their preferred conditions.<Ref id="C12426" />
+
+## The Alveary
+
+<Schema id="abeilles-alveary" legende="Here the corners hold upgrade blocks. Replace them with plain blocks if you have none." />
+
+Construction rules:
+
+1. Place a solid 3 × 3 × 3 cube, so 27 blocks.<Ref id="C12437" />
+2. Keep a plain block in the centre and nine plain blocks on the top layer.<Ref id="C12442 C12441" />
+3. Put the upgrades in the two bottom layers.<Ref id="Q12409" />
+4. Cover the top with 9 wooden slabs, in the lower position.<Ref id="C12438 C12439" />
+5. Place no opaque block around the top layer.<Ref id="C12440" />
+
+The cost is high. Each block takes 8 Scented Paneling.<Ref id="C12472" /> Each Scented Paneling takes 1 Royal Jelly, 2 Beeswax and 1,000 L of Honey, in 60 s.<Ref id="C12469 C12470 C12471" />
+
+*Math: 27 × 8 = 216 Scented Paneling, so 216 Royal Jelly, 432 Beeswax and 216,000 L of Honey.*
+
+Royal Jelly comes first from the Imperial bee.<Ref id="Q12408" /> A Frame Housing wears 5 durability per cycle, against 1 in an Apiary.<Ref id="Q12411" /> Before investing here, compare with the [Industrial Apiary](/en/abeilles/industrialiser/). <Conseil />
+
+## Your first combs
+
+Honey Comb is the first product. Centrifuged, it gives 1 Beeswax and a 90 % chance of a Honey Drop.<Ref id="C12478" /> A GregTech Centrifuge processes it for 5 EU/t.<Ref id="C12477" />
+
+- **Beeswax**: keep it for the Scented Paneling.
+- **Honey Drop**: gives the Honey for the Scanner and the Alveary.
+- **GregTech combs**: they come from bred species, not from hives.
+
+## Recommended
+
+<Recommande>
+- Harvest at least one hive from each biome you cross, even with no immediate project. <Conseil />
+- Put 3 Impregnated Frame in every producing Apiary. <Conseil />
+- Place the hive outside, under open sky, in a Normal climate.
+- Sort bees by species, and Pristine ones apart. <Conseil />
+- Analyse everything before breeding.
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- Breeding in a Bee House: no mutation is possible there.<Ref id="C12427" />
+- Leaving a production Apiary without frames.
+- Building an Alveary before you have a stable Imperial line. <Conseil />
+- Throwing away drones of a rare species. They are what saves a line. <Conseil />
+</AEviter>
+
+## Pitfalls and failures
+
+<Flux id="flux-abeilles-panne" legende="Check in this order. The hive interface also shows the current error." />
+
+| Symptom | Cause | Fix |
+| --- | --- | --- |
+| Stops in the rain | No Tolerant Flyer <Ref id="C12413" /> | Wait, or add the trait |
+| Stops during the day | Light of 11 or less <Ref id="C12411 C12414" /> | Clear or light it |
+| Stops under a roof | No view of the sky <Ref id="C12415" /> | Remove the roof, or Cave Dwelling |
+| Stops depending on the biome | Climate outside tolerance <Ref id="C12416" /> | Change biome or tolerance |
+| No new species | You are in a Bee House <Ref id="Q12412" /> | Switch to an Apiary |
+| No Specialty product | One of the two species is not jubilant <Ref id="C12426" /> | Make the bee pure and place it in its climate |
+
+Some quest book texts still talk about frames multiplying each other. In 2.9.3, production bonuses add up.<Ref id="C12495" />
+
+## Sources
+
+<Sources />

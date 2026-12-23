@@ -1,0 +1,262 @@
+---
+title: Survival, food and monsters
+description: How to eat, gain hearts, protect yourself from hazards and monsters, and automate a mob farm up to the Extreme Entity Crusher in GTNH 2.9.3.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: staying alive without thinking about it, and getting mob drops automatically.
+- **Suggested tier**: read food and protection from the start. In EV, go straight to the [Extreme Entity Crusher](#the-extreme-entity-crusher).
+- **Requirements**: for the Extreme Entity Crusher, EV components and an EnderIO Powered Spawner.
+- **Remember**: vary your meals. Each **new** food gives permanent health points.
+
+Food is **mandatory**, but never complicated. Extra hearts are **useful**. The mob farm is **optional** for machines, and pays off from EV.
+
+## Eating
+
+<Flux id="flux-repas" legende="Three needs, three ways of eating." />
+
+Four settings change Minecraft food.
+
+1. **Hunger restored is divided by 2.**<Ref id="C15011" />
+2. **Crops grow twice as slowly.**<Ref id="C15012" /> See [Crops](/en/cultures/bases/) to automate them.
+3. **You heal from 8 hunger points**, that is 4 drumsticks.<Ref id="C15010" /> Starvation deals damage.<Ref id="C15013" />
+4. **A repeated food gives less.** The game looks at your last 20 meals.<Ref id="C15001 C15006" />
+
+### Food fatigue
+
+As long as a food appears 4 times or fewer in your last 20 meals, it keeps its full value. After that, it loses one eighth per repeat.<Ref id="C15000 C15001" />
+
+| Times already present | 4 | 5 | 6 | 8 |
+|---|---|---|---|---|
+| Value restored | 100% | 87.5% | 75% | 50% |
+
+*Math: 1 − (5 − 4) ÷ 8 = 0.875.*
+
+**So five dishes in rotation are enough to never lose anything.** *Math: 20 meals ÷ 5 dishes = 4 times each.* Your first 10 meals suffer no reduction.<Ref id="C15002" />
+
+### Extra hearts
+
+- A food you have never eaten gives 1 point per half drumstick.<Ref id="Q15001" /> It only counts once.<Ref id="Q15000" />
+- 50 points give one heart.<Ref id="C15003" /> The price does not go up and there is no maximum.<Ref id="C15004 C15005" />
+- In NEI, search `not yet eaten` to list what you are missing.<Ref id="Q15002" />
+
+Taste everything you find: chests, villages, new crops. It is the best health gain of the early game. <Conseil />
+
+### The five nutrients
+
+The Nutrition mod tracks five families: fruits, vegetables, grains, proteins and dairy. The pack provides no setting: the default values apply. Each family starts at 50.<Ref id="C15020" />
+
+| Average of the five | Effect |
+|---|---|
+| 0 to 10 | Weakness <Ref id="C15023" /> |
+| 0 to 20 | Mining Fatigue <Ref id="C15022" /> |
+| 70 and up | Strength <Ref id="C15024" /> |
+| 80 and up | Resistance <Ref id="C15025" /> |
+| 90 and up | Haste <Ref id="C15026" /> |
+
+Each family above 90 adds 2 hearts, as long as it stays there.<Ref id="C15027 C15028" /> A death takes away part of each nutrient.<Ref id="C15021" />
+
+If you mine slower for no reason, open the Nutrition tab of the inventory.
+
+### Worthwhile meals
+
+| When | Meal | Why |
+|---|---|---|
+| Start | Chicken Pot Pie: chicken, potato, carrot, dough <Ref id="Q15013" /> | four simple ingredients |
+| Steam to MV | Hearty Breakfast <Ref id="Q15012" /> | full dish, meat and juice of your choice |
+| HV and later | canned food <Ref id="Q15011" /> | instant meal, no food fatigue <Ref id="Q15010" /> |
+| With Thaumcraft | Talisman of Nourishment <Ref id="Q15014" /> | 1,000 hunger points, eats for you |
+| ZPM | Personal Healing NanoBooster <Ref id="C15030" /> | no more meals at all |
+
+**In EV, go for cans.** Fill them with your surplus harvest in an HV or higher Canning Machine.
+
+## Gaining health another way
+
+Tinkers' Construct adds Heart Canisters. The empty canister comes out of an HV Assembler, in 2 minutes.<Ref id="C15031 C15032" /> The Red Heart that fills it is a Thaumcraft infusion.<Ref id="C15033" /> They stack up to 10.<Ref id="C15034" /> It is optional: start with food, which asks for nothing. <Conseil />
+
+## Hazards
+
+<Flux id="flux-dangers" legende="One full protection covers all four hazards." />
+
+| Hazard | Effect | Protection |
+|---|---|---|
+| Pollution, at 550,000 in the chunk <Ref id="C15046" /> | weakness, slowness, slowed mining | against gas <Ref id="C15045" /> |
+| Pollution, at 750,000 <Ref id="C15047" /> | nausea, poison, blindness, hunger | against gas <Ref id="C15045" /> |
+| Radioactivity | slowness, nausea, hunger, radiation; duration based on the number of items <Ref id="C15044" /> | against radioactivity <Ref id="C15043" /> |
+| Heat | damage | against heat, or Fire Resistance <Ref id="C15041 C15040" /> |
+| Electricity | tier × amps × 4 damage <Ref id="C15042" /> | against electricity, or insulated cable |
+| Thaumcraft Warp | worse and worse <Ref id="Q15020" /> | no armor |
+
+*Example: a bare EV cable at 1 A deals 4 × 1 × 4 = 16 damage, or 8 hearts.*
+
+The full Hazmat suit or the Protective Lining augment cover these four hazards, Warp excluded.<Ref id="C15132" /> Details are in [Tools and armor](/en/mods/outils-et-armures/). For Warp, see [Getting started with Thaumcraft](/en/thaumcraft/debuter/).
+
+Beyond that, pollution also attacks the terrain: vegetation dies at 1,000,000, and acid rain eats blocks at 2,000,000.<Ref id="C15048 C15049" /> Keep your crops away from polluting multiblocks.
+
+## Monsters
+
+### Infernals
+
+One monster in 20 becomes infernal, with at least 2 powers.<Ref id="C15050 C15051" /> Its health is multiplied.<Ref id="C15052" /> Some **always** are: Witch and Blaze for example.<Ref id="C15054 C15055" />
+
+Read the displayed powers before hitting. Vengeance sends back half the damage: don't use your strongest weapon.<Ref id="C15053" />
+
+### Variants
+
+Special Mobs replaces a large share of monsters. A creeper is ordinary only 3 times in 17.<Ref id="C15056 C15057" /> *Math: weight 3 for the ordinary one, 14 variants of weight 1.*
+
+| Variant | Danger | Reflex |
+|---|---|---|
+| Drowning Creeper | traps you in a ball of water and stone <Ref id="Q15021" /> | get out through the top or bottom |
+| Witch Spider | reflects arrows <Ref id="Q15022" /> | melee weapon |
+| Exploding animal | explodes on death | GregTech Knife or Butchery Knife <Ref id="Q15023" /> |
+
+### Preventing spawns
+
+The **Mob Repellator** blocks spawns around it, even without power.<Ref id="Q15024" /> The LV version is crafted with 3 LV Emitters.<Ref id="C15061" />
+
+| Tier | Without power | With power |
+|---|---|---|
+| LV | 16 blocks | 64 blocks |
+| MV | 28 blocks | 112 blocks |
+| EV | 52 blocks | 208 blocks |
+
+<Ref id="C15060" /> *Math, EV: 4 + 12 × 4 = 52. 16 + 48 × 4 = 208.*
+
+Place one at the center of the base as early as LV.
+
+## The mob farm
+
+<Flux id="flux-ferme-monstres" legende="The same Powered Spawner serves both farms." />
+
+### Preparing the Powered Spawner
+
+1. Make an empty Powered Spawner, with a Frank'N'Zombie head.<Ref id="C15070" />
+2. Find a spawner of the monster you want and break it. It always gives a Broken Spawner.<Ref id="C15071" />
+3. Combine the two in an Anvil. The operation costs 30 levels.<Ref id="C15072" />
+
+### The spike room
+
+<Schema id="survie-mob-farm" legende="A 7 × 7 room. Close it with a roof." />
+
+The Powered Spawner spawns monsters up to 4 blocks away, mostly close to it.<Ref id="C15073 C15131" /> So a small room is enough. It works in full light and with no player nearby.<Ref id="C15076 C15075" /> It stops when 6 monsters are already there: the spikes must kill fast.<Ref id="C15074" />
+
+- **Power**: 160 RF/t with the first capacitor.<Ref id="C15077" />
+- **Spikes**: 24 Diamond Spikes. One craft gives 2 and takes a diamond block.<Ref id="C15078 C15079" /> *Math: 5 × 5 − 1 = 24, or 12 crafts.*
+- **Collection**: the Vacuum Chest pulls within 6 blocks.<Ref id="C15130" />
+
+If you are already in EV, skip this step. <Conseil />
+
+### The Extreme Entity Crusher
+
+This multiblock simulates monsters: no entities, so no server slowdown.
+
+<Schema id="survie-eec" legende="Hatches go wherever you want in the base. The controller is in the middle of the front face." />
+
+| Part | Count |
+|---|---|
+| Size | 5 × 5, 7 high <Ref id="C15080" /> |
+| Solid Steel Machine Casing | 35 to 46 <Ref id="C15083" /> |
+| Tiered glass | 60 <Ref id="C15084" /> |
+| Steel Frame Box | 20 <Ref id="C15085" /> |
+| Diamond Spikes | 9, on the second layer <Ref id="C15086 C15081" /> |
+| Maintenance Hatch | 1 |
+| Energy Hatch, output | at least 1 of each |
+| Input Bus | optional, for weapons |
+
+**The controller** is crafted with 2 EV Robot Arms, 2 EV circuits and an EV Hull.<Ref id="C15088 C15089" /> **The glass** must be at least the tier of the Energy Hatch.<Ref id="C15087" />
+
+**Power.** A cycle requires 1,920 EU/t.<Ref id="C15090" /> So one EV Energy Hatch is enough. *Math: 1 A × 2,048 EU = 2,048.*
+
+An infernal multiplies the power by 8.<Ref id="C15091" /> *Math: 1,920 × 8 = 15,360 EU/t.* This changes two things:
+
+- With a single EV hatch, no ordinary monster becomes infernal: no surprise, but no infernal loot.<Ref id="C15092" />
+- Monsters that are always infernal, like the Witch or the Blaze, are refused below that power.<Ref id="C15093" /> You need two IV Energy Hatches, with IV glass.
+
+**Startup:**
+
+1. Build the tower, with the controller in the middle of the front face.<Ref id="C15082" />
+2. Place an Output Bus for items and an Output Hatch for liquid experience.
+3. Put the configured Powered Spawner in the controller.<Ref id="C15099" />
+4. Add a weapon if you have one. It is optional.<Ref id="Q15030" />
+5. Connect the outputs to your network, as in [Multiblocks and AE2](/en/ae2/multiblocs/).
+
+**Output.** A cycle lasts at least 55 ticks and gives 120 L of liquid experience.<Ref id="C15095 C15094" /> It gets longer with the monster's health and shorter with damage.<Ref id="C15096" /> The spikes alone count for 9.<Ref id="C15097" />
+
+*Math, monster with 100 health points, spikes alone: 100 ÷ 9 × 10 = 111 ticks. With a weapon at 11: 100 ÷ 20 × 10 = 50, so 55 ticks.*
+
+Looting counts up to level 4.<Ref id="C15098" /> Enchanting the spikes is useless.<Ref id="Q15031" /> More power cuts the duration down to 20 ticks, then multiplies the loot.<Ref id="C15100" />
+
+## The Vending Machine
+
+<Schema id="survie-vending" legende="The Vending Uplink Hatch replaces any casing." />
+
+This small multiblock trades the coins earned from quests for resources. It is 2 blocks wide and 3 high, controller on the right.<Ref id="C15110 C15111" /> Its casings only require iron: build it right away.<Ref id="C15113" />
+
+- Completing quests opens new trades.<Ref id="Q15040" />
+- A team can share its wallet.<Ref id="Q15041" />
+- The Uplink Hatch links the machine to your AE2 network and takes the coins from it.<Ref id="Q15042" /> It comes out of an MV Assembler, from an ME Interface.<Ref id="C15112" />
+
+Also keep your Lootbags: three bags give one bag of the higher level.<Ref id="Q15043" />
+
+## Backups and protection
+
+ServerUtilities handles backups and claims. Here are the settings shipped with the pack; your server may have changed them.
+
+| Setting | Shipped value | Consequence |
+|---|---|---|
+| Backup | every 30 min, 12 kept <Ref id="C15120 C15121" /> | 6 h of rollback |
+| No player connected | no backup <Ref id="C15126" /> | machines left alone are not covered |
+| Chunk claiming | off <Ref id="C15122" /> | no protection |
+| `/home` | off <Ref id="C15123" /> | plan another way back |
+| Keeping a chunk loaded | not possible <Ref id="Q15044" /> | you need anchors |
+
+*Math: 12 × 30 min = 6 h.*
+
+A mistake discovered the next day is therefore lost. Ask for a separate daily backup. <Conseil />
+
+If claiming is enabled, it protects your blocks from other players, up to 100 chunks.<Ref id="C15124 C15125" /> To keep your machines running, see [Linking bases](/en/ae2/relier-des-bases/).
+
+## Recommended
+
+<Recommande>
+- Rotate between five dishes, and taste every new food.
+- Take canned food on expeditions from HV.
+- Place a Mob Repellator at the center of the base.
+- Build the Extreme Entity Crusher in EV rather than a large spike room.
+- Check that your server keeps a backup older than 6 h.
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- Eating the same dish more than 4 times in 20.
+- Carrying radioactive items without protection.
+- Attacking a Vengeance infernal with a very strong weapon.
+- Putting a Witch or a Blaze in the Extreme Entity Crusher with a single EV hatch.
+- Believing your chunks are protected without having checked the claim.
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| Your health no longer regenerates | fewer than 8 hunger points | eat |
+| You mine slowly | nutrients too low, or pollution | vary your meals, change chunk |
+| "No powered spawner!" | controller slot empty | put a Powered Spawner in |
+| "Invalid spawner!" | spawner with no monster | run it through the Anvil with a Broken Spawner |
+| The tower won't form | glass of a lower tier than the Energy Hatch | change the glass or the hatch |
+| The room's spawner stops | 6 monsters already around | add spikes, check the collection |
+
+## Sources
+
+<Sources />

@@ -1,0 +1,221 @@
+---
+title: Computers and control
+description: OpenComputers, Steve's Factory Manager, Nuclear Control and GregTech covers in 2.9.3. The price of the first computer, its real uses, and what the ME Level Maintainer has replaced.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: monitoring your base and stopping or starting machines without walking to them.
+- **Suggested tier**: covers from LV, panels in HV or EV, a computer only if a precise need calls for it. <Conseil />
+- **Requirements**: an Advanced Circuit Assembler for the OpenComputers branch.<Ref id="Q14200" />
+- **Remember**: in EV, you can skip OpenComputers and Steve's Factory Manager. AE2 and covers handle almost everything. <Conseil />
+
+## Which tool for which need
+
+<Flux id="flux-ordinateurs-choix" legende="Always start with the simplest tool. The computer comes last." />
+
+| Need | Tool | Verdict in EV |
+|---|---|---|
+| Keep a stock of items or fluids | ME Level Maintainer. See [Minimum stock](/en/ae2/stocks-minimum/) | Essential <Conseil /> |
+| Stop a machine | Machine Controller Cover | Essential <Conseil /> |
+| Know that a multiblock is broken | Needs Maintenance Cover<Ref id="Q14209" /> | Very useful <Conseil /> |
+| Read the state of a distant machine | Metrics Transmitter Cover and panel<Ref id="Q14210" /> | Useful <Conseil /> |
+| Run logic with several steps | OpenComputers | Optional <Conseil /> |
+| Sort items with complex rules | Steve's Factory Manager | You can skip it <Conseil /> |
+
+## GregTech covers
+
+A cover is a plate you place on a face of a machine. The first ones cost next to nothing:
+
+| Cover | What it takes, with an iron or aluminium plate | Role |
+|---|---|---|
+| Machine Controller Cover | 1 lever<Ref id="C14240" /> | Turns on or off based on redstone |
+| Activity Detector Cover | 1 redstone torch<Ref id="C14241" /> | Signals that the machine is running |
+| Fluid Detector Cover | 1 iron pressure plate<Ref id="C14242" /> | Signals the level of a tank |
+| Item Detector Cover | 1 gold pressure plate<Ref id="C14243" /> | Signals how full of items it is |
+| Energy Detector Cover | 1 EU-Reader<Ref id="C14244" /> | Signals stored energy |
+| Needs Maintenance Cover | 1 MV Emitter<Ref id="C14245" /> | Signals a problem |
+
+The Machine Controller Cover has a **Safe Mode**. With it, a machine stopped by a critical incident stays off, instead of restarting at the next signal.<Ref id="C14250" />
+Turn it on for every expensive multiblock. <Conseil />
+
+For a boiler, one quest advises turning it on below 30% steam and off around 90%.<Ref id="Q14213" />
+
+### Wireless
+
+<Flux id="flux-ordinateurs-redstone" legende="The Transmitter and the Receiver share a frequency number. No cable between the two." />
+
+The Redstone Transmitter requires an EV Emitter,<Ref id="C14246" /> the Redstone Receiver an EV Sensor.<Ref id="C14247" /> So it is a tool of your tier.
+
+1. Place the detector on the machine to monitor.
+2. Place the Redstone Transmitter next to the signal and choose a frequency.
+3. Place the Redstone Receiver near the machine to control, on the same frequency.
+4. Place the Machine Controller Cover, then run a test.
+
+The Redstone Sniffer lists the frequencies already taken and lets you name them.<Ref id="Q14212" /> It costs two EV Sensors and two EV Emitters.<Ref id="C14252" /> On a server, it keeps you from landing on another player's frequency.
+
+The pack also contains the Wireless Redstone mod. GregTech covers do the same job without an extra block. <Conseil />
+
+## Nuclear Control panels
+
+Despite its name, this mod is useful for the whole base. An Industrial Information Panel displays what a card reads.
+It costs a Computer Monitor Cover, a glass pane, 2 LV circuits and an LV Machine Casing.<Ref id="C14260" />
+
+| Card | What it displays | Range |
+|---|---|---|
+| GregTech Sensor Kit<Ref id="C14249" /> | The state of a GregTech machine | Limited |
+| Metrics Transmitter Cover card | The same state, and the machine's position | Unlimited, across dimensions<Ref id="Q14210" /> |
+| Applied Energistics Monitor Kit | Bytes and types through an ME Network Monitor, or the ongoing craft<Ref id="W14210" /> | Same dimension<Ref id="W14210" /> |
+
+The normal range is 8 blocks. Each Range Upgrade doubles it, and the panel counts 7 at most.<Ref id="W14206" />
+*Math: 8 × 2⁷ = 1,024 blocks.*
+
+**For your base in a personal dimension**, the Metrics Transmitter Cover is the right solution: a panel at home can follow an Ore Drilling Plant left elsewhere.<Ref id="Q14210" /> It requires a Sensor Kit, an EV Emitter, a Titanium plate and an AE2 Acceleration Card.<Ref id="C14248" />
+
+For a Cleanroom, a panel or a simple Needs Maintenance Cover wired to a lamp is enough.<Ref id="Q14218" />
+
+## OpenComputers
+
+### What it really does
+
+OpenComputers adds real computers, programmed in Lua. One block, the Adapter, opens the machines it touches to them.<Ref id="Q14203" />
+
+| Block touched | What a program can do |
+|---|---|
+| ME Interface or ME Controller | Read stocks,<Ref id="C14220 C14221" /> follow the Crafting CPU,<Ref id="C14222" /> place an order<Ref id="C14223" /> |
+| ME Level Maintainer | Change the threshold and batch of a line<Ref id="C14225" /> |
+| GregTech machine | Read its state, stop it, restart it<Ref id="W14201" /> |
+| Lapotronic Supercapacitor | Read stored energy<Ref id="C14224" /> |
+
+### The price of the first computer
+
+<Flux id="flux-ordinateurs-pieces" legende="Memory is the heaviest item: the hard drive takes more of it than the computer itself." />
+
+Everything is made in MV, in an Assembler and a Circuit Assembler. The entry quest still asks for HV.<Ref id="Q14200" />
+
+| Part | Notable cost |
+|---|---|
+| Computer Case (Tier 1) | MV Machine Casing, 1 Microchip<Ref id="C14206" /> |
+| CPU (Tier 1) | 8 ALU, 1 Control Unit, 1 MV circuit<Ref id="C14202" /> |
+| 2 Memory (Tier 1) | 16 RAM chips and 2 Microchips each<Ref id="C14201" /> |
+| Hard Disk Drive (Tier 1) | 4 Memory, 2 Microchips<Ref id="C14204" /> |
+| Graphics Card (Tier 1) | 8 ALU, 1 Control Unit, 1 Microchip, 1 Memory<Ref id="C14203" /> |
+| EEPROM | 1 Microchip, 6 transistors<Ref id="C14205" /> |
+| Disk Drive | 3 Microchips, 1 MV motor<Ref id="C14209" /> |
+| Screen (Tier 1) | 2 MV circuits, Computer Monitor Cover<Ref id="C14207" /> |
+| Keyboard | 104 Stone Buttons, 1 LV circuit<Ref id="C14208" /> |
+| Power Converter | 1 HV to MV transformer, 2 Microchips<Ref id="C14210" /> |
+| Adapter | 1 Microchip, 2 cables<Ref id="C14211" /> |
+| OpenOS floppy | 1 floppy and the manual<Ref id="C14215" /> |
+
+Total, with 16 cables:
+
+| Resource | Quantity |
+|---|---|
+| MV circuits | 31 |
+| Plastic Circuit Board | 47 |
+| Random Access Memory Chip | 112 |
+| Integrated Logic Circuit | 128 |
+| Transistors | 120 |
+| Electrum Foil | 216 |
+
+*Math: 7 Memory (2 + 4 + 1) × 16 = 112 RAM chips. 26 Microchips, 2 Control Units, 1 CPU and 1 Screen give 26 + 2 + 1 + 2 = 31 MV circuits. 16 ALU × 8 = 128 logic chips. The 26 Microchips: 14 for memory, 3 for the Disk Drive, 2 for the hard drive, 2 for the Power Converter, 5 for the rest, manual included.*<Ref id="C14200 C14212 C14213" />
+
+You can also buy parts at the Vending Machine for Bitcoins, after the **Online Shopping?** quest.<Ref id="Q14202" />
+
+Power draw is negligible: 0.5 units per tick,<Ref id="C14216" /> and 1 EU is worth 0.4 of them.<Ref id="C14217" />
+*Math: 0.5 ÷ 0.4 = 1.25 EU/t, screen not included.*
+
+:::note[Useful programs need better]
+This first computer is for learning. Programs shared by players often want a tier 3 case and an Internet Card, so EV circuits.<Ref id="W14207 W14209" />
+:::
+
+### Build: a computer linked to the ME network
+
+<Schema id="ordinateurs-reseau-me" legende="The computer is not on the ME network. Only the ME Interface is, and it takes one channel." />
+
+1. **Place an ME Interface** at the end of an ME Smart Cable.
+2. **Put an Adapter** against it.
+3. **Put the Computer Case** against the Adapter, then the Disk Drive and the Power Converter against the case.
+4. **Place the screen** and the keyboard.
+5. **Fill the case**: 2 Memory, CPU, Hard Disk Drive, EEPROM,<Ref id="Q14201" /> and the Graphics Card. The EEPROM must carry the Lua BIOS, engraved in the Laser Engraver.<Ref id="C14214" />
+6. **Bring power** to the Power Converter and insert the OpenOS floppy.<Ref id="Q14205" />
+7. **Turn it on**, type `install` and follow the prompts.<Ref id="Q14204" />
+8. **Check**: type `lua`, then `component.list()`. You should see `me_interface` there.<Ref id="C14220" />
+
+An MFU upgrade in the Adapter removes the need for direct contact: it reaches a block up to 16 blocks away.<Ref id="C14219 W14200" />
+The CPU limits the number of components: 8, 12 or 16 depending on its tier.<Ref id="C14218" />
+
+### The uses worth it
+
+| Use | When | Opinion |
+|---|---|---|
+| Purified water, grades 3 to 8<Ref id="W14205" /> | When you build these grades | The best use of the mod <Conseil /> |
+| Energy display on glasses<Ref id="W14207" /> | As soon as you have a Lapotronic Supercapacitor | Comfort. Power Goggles are the other choice<Ref id="W14207" /> |
+| NIDAS: energy, maintenance, stocks<Ref id="W14202" /> | Preferably in EV<Ref id="W14202" /> | Pretty, but optional <Conseil /> |
+| Space Elevator pumps<Ref id="W14208" /> | As soon as you have the Space Elevator. See [Space](/en/progression/espace/) | Handy <Conseil /> |
+| Encoding patterns in series<Ref id="W14209" /> | Endgame | For very large catalogs <Conseil /> |
+
+**Purified water** requires a tier 3 server and Transposers upgraded to LuV at least. The 2.9 version is announced as beta.<Ref id="W14205" /> A Transposer is boosted with a Fluid Regulator of its tier.<Ref id="C14226" /> At LuV, its flow rate is 256 times the base one.<Ref id="C14227" /> *Math: 655,360 ÷ 2,560.* See [Water Purification Plant](/en/avance/purification-eau/).
+
+**Robots** are assembled in an Electronics Assembler, in HV.<Ref id="C14228" /> Their flagship use was crop breeding. According to the wiki, that program is incompatible with 2.9 and has had no use since CropsNH.<Ref id="W14204" />
+
+**Later**, OpenComputers parts become mandatory ingredients. See [Which mods should you do?](/en/mods/lesquels/).
+
+## Steve's Factory Manager
+
+SFM links inventories by cable and moves items according to a drawn program. Its central block, the Machine Inventory Manager, requires Stainless Steel and an HV motor.<Ref id="C14230" />
+
+**Verdict**: you can skip it. Its quests are optional, and the Machine Inventory Manager one states that it is not needed for the Assembly Line.<Ref id="Q14207" /> It also reports TPS drops caused by badly designed builds.<Ref id="Q14206" /> TPS means "ticks per second": it is the server's speed.
+
+## What the ME Level Maintainer has replaced
+
+| Before | Today |
+|---|---|
+| Item Stock Keeper Chip in Project Red pipes<Ref id="Q14216" /> | ME Level Maintainer: 5 lines per block, 1 channel<Ref id="C35 C49" /> |
+| OpenComputers stocking program, broken since 2.5.0<Ref id="W14203" /> | ME Level Maintainer |
+| SFM loop that counts a chest | ME Level Emitter and Machine Controller Cover |
+
+It does not replace the redstone of a boiler, nor watching for a breakdown.
+
+## And the Basic Automation chapter?
+
+It describes pre-AE2 automation: Project Red pipes and Steve's Carts. If your ME network is running, skip it. <Conseil />
+The book itself warns that Project Red slows down a server,<Ref id="Q14214" /> as does a heavily used Drawer Controller.<Ref id="Q14215" />
+
+## Recommended
+
+<Recommande>
+- **A Needs Maintenance Cover on every vital multiblock.** A maintenance problem then shows right away.<Ref id="Q14209" />
+- **Safe Mode on expensive machines.** They do not restart after an incident.<Ref id="C14250" />
+- **A Metrics Transmitter Cover on every distant drill.** You read its state and position from home.<Ref id="Q14210" />
+- **An existing program rather than your own** for purified water. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **A computer to keep stocks.** The ME Level Maintainer does it with no program. <Conseil />
+- **Removing a Metrics Transmitter Cover without thinking.** The linked card is destroyed.<Ref id="Q14211" />
+- **Regulating the Bacterial Vat with SFM.** The quest book advises covers, a Fluid Regulator or a computer.<Ref id="Q14208" />
+- **A Steve's Carts cart straddling two chunks.** It can disappear.<Ref id="Q14217" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The computer won't boot.** A basic part is missing: 2 Memory, EEPROM, CPU and disk.<Ref id="Q14201" /> Also check that the EEPROM carries the Lua BIOS.
+- **A machine is missing from `component.list()`.** The Adapter is not touching it, or the CPU has reached its component limit.<Ref id="C14218" />
+- **The panel shows a range error.** Add Range Upgrades,<Ref id="C14261" /> or switch to the Metrics Transmitter Cover.
+- **The machine restarts on its own.** You removed its Machine Controller Cover: that turns it back on.<Ref id="C14251" />
+
+## Sources
+
+<Sources />

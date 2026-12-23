@@ -1,0 +1,268 @@
+---
+title: NEI and the quest book
+description: Reading a GregTech recipe in NEI, searching, bookmarking and computing a chain, following quests and finding an ore in GTNH 2.9.
+---
+
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: finding a recipe, an ore or the next step yourself, without leaving the game.
+- **Recommended tier**: from day one. Crafting chains and the transfer to AE2 become useful with autocrafting.
+- **Prerequisites**: none. NEI (NotEnoughItems) is the item panel shown to the right of the inventory.
+- **Remember**: R shows how to make it, U shows what it is used for.<Ref id="Q16400" /> In a GregTech recipe, read the tier first, then the conditions.
+
+The keys on this page are the default ones. If you changed them, the Controls menu and the NEI options have the last word.
+
+## Keys to know
+
+| Action | Key |
+|---|---|
+| Recipes for the hovered item | R or left click<Ref id="Q16400" /> |
+| Uses of the hovered item | U or right click<Ref id="Q16400" /> |
+| Back to the previous recipe | Backspace<Ref id="Q16400" /> |
+| Change machine | up and down arrows<Ref id="W16400" /> |
+| Change recipe | left and right arrows<Ref id="W16400" /> |
+| Jump to the search bar | F<Ref id="W16400" /> |
+| Bookmark an item | A<Ref id="W16400" /> |
+| Hide bookmarks | B<Ref id="W16400" /> |
+| Hide NEI | O<Ref id="W16400" /> |
+| Copy the item name | Ctrl + C<Ref id="W16400" /> |
+| Show chunks and veins | F9<Ref id="W16400" /> |
+
+## Reading a GregTech recipe
+
+<Flux id="flux-lire-recette" legende="Check the points in this order before filling the machine." />
+
+| What you read | What it means |
+|---|---|
+| `Total` | Energy for the whole recipe, in EU<Ref id="C16400" /> |
+| `Usage` | EU consumed each tick, with the tier in brackets<Ref id="C16401" /> |
+| `Amperage` | Number of amps. The line only appears if it is not 1<Ref id="C16402" /> |
+| `Time` | Recipe duration, in seconds<Ref id="C16403" /> |
+| `Heat` | Heat required from the Electric Blast Furnace, in kelvins<Ref id="C16404" /> |
+| `Coil` | The weakest coil that works<Ref id="C16405" /> |
+| `Needs Cleanroom` | The machine must be inside a Cleanroom<Ref id="C16406" /> |
+| `Needs Low Gravity` | You need a low gravity dimension<Ref id="C16407" /> |
+| `NC` badge | The item is not consumed<Ref id="W16402" /> |
+| `NC(P)` badge | Not consumed, but counted for parallel recipes<Ref id="W16402" /> |
+| `Consume Chance` | Chance that the input is consumed<Ref id="W16402" /> |
+| `Output Chance` | Chance of getting the output<Ref id="W16402" /> |
+
+One second is 20 ticks.
+
+### An example
+
+Take the Drone DownLink Module, made in an Assembler. The recipe asks for circuit 3, 1,000 L of glue, 5 s and EV power.<Ref id="C16412" />
+NEI counts 1,920 EU/t for EV, not 2,048: a recipe uses 30/32 of the tier voltage.<Ref id="C16411" />
+
+*Math: 2,048 × 30 ÷ 32 = 1,920 EU/t. 5 s × 20 = 100 ticks. 1,920 × 100 = 192,000 EU in total.*
+
+### Tier and overclocking
+
+By default, NEI shows the recipe without overclock.<Ref id="C16408" /> Overclocking is the speed-up of a machine stronger than the recipe, in exchange for more energy.
+
+To see what your own machine will do:
+
+1. Hover the machine in NEI, at the tier you own.
+2. Press U.
+3. NEI only keeps the recipes up to its tier.<Ref id="C16409" /> The `(OC)` mark flags an overclocked value.<Ref id="C16410" />
+
+### The programmed circuit
+
+Many recipes share the same ingredients. The number on the Programmed Circuit tells the machine which one to pick, and it is never consumed.<Ref id="Q16405" />
+You almost never need the item: on single-block GregTech machines, click the icon at the bottom right, or scroll the wheel over it. Multiblock Input Buses have the same setting.<Ref id="Q16406" />
+
+### EBF heat
+
+Coils give the base heat. Each power tier above MV adds 100 K, each tier below removes 100.<Ref id="Q16407" />
+
+*Math: an EBF powered in EV is two tiers above MV, so coils + 200 K.*
+
+If your heat stays below the `Heat` line, the recipe does not start. Change the coils before looking for a fault elsewhere.
+The rest of the build is in [Multiblocks](/en/methode/multiblocs/).
+
+## Searching
+
+| You type | NEI searches for |
+|---|---|
+| `titanium dust` | both words at once<Ref id="Q16401" /> |
+| `@gregtech` | a mod<Ref id="Q16401 C16421" /> |
+| `wrench\|hammer` | one or the other<Ref id="Q16401" /> |
+| `dust -tiny` | the first word, without the second<Ref id="Q16401" /> |
+| `"stainless steel"` | the exact phrase<Ref id="Q16401" /> |
+| `%block` | a category of items<Ref id="Q16401" /> |
+
+Tooltip text is already searched without a prefix.<Ref id="C16422" />
+
+**Double-click the bar** to highlight the found items in open inventories.<Ref id="Q16402" />
+**In a recipe list**, the magnifier at the top filters the recipes shown. It saves you from scrolling through every material of the same tool.<Ref id="Q16404" />
+
+**In the world**, hover an item: T searches nearby inventories, Y searches for the placed machine.<Ref id="Q16403" /> The search reaches 16 blocks.<Ref id="C16424" /> For an item stored in AE2, go through your terminal.
+
+## Bookmarking and computing a chain
+
+<Flux id="flux-chaine-nei" legende="Bookmark first, compute next, encode only what will come back often." />
+
+| Key | What gets bookmarked |
+|---|---|
+| A | The item<Ref id="Q16401" /> |
+| Shift + A | The whole recipe<Ref id="Q16401" /> |
+| Ctrl + A | The item and its amount<Ref id="Q16401" /> |
+| Ctrl + Shift + A | The recipe and its amounts<Ref id="Q16401" /> |
+
+Without Ctrl, amounts are not saved: that is the pack setting.<Ref id="C16423" />
+
+1. **Open the final recipe** and bookmark it with Ctrl + Shift + A.
+2. **Do the same for each intermediate part**, in the same group. Drag along the bar to the left of the rows to join them.<Ref id="W16401" />
+3. **Right click that bar**: the group becomes a crafting chain.<Ref id="W16401" />
+4. **Set the amount** with Ctrl + scroll wheel on the final item.<Ref id="W16401" />
+5. **Read what is missing**: NEI separates ingredients, missing items and crafts to do.<Ref id="W16402" />
+
+On a group in crafting chain mode, T opens the craft tree.<Ref id="W16400" /> Shift + drag moves a group, Alt + click collapses it.<Ref id="W16401" />
+One group per project, deleted when the project is done, keeps the panel readable.<Conseil />
+
+## Diagrams
+
+Besides recipes, NEI shows summary charts for GregTech:<Ref id="W16403" />
+
+- **Ore Processing**: everything an ore can give, machine by machine. Start with it before setting up a line. See [Ores](/en/lignes/minerais/).
+- **Material Parts**: every part of a material.
+- **Circuits**: the circuit families and their tiers.
+- **Lenses**: the lenses and their colours.
+
+Press R or U on an ore, an ingot or a circuit, then look for the diagram tab. Its exact place in the bar: check in game.
+
+## Sending a recipe to an AE2 pattern
+
+The NotEnoughEnergistics mod fills the Pattern Terminal from NEI, even if you do not own the ingredients.<Ref id="C16416" />
+
+1. **Open the right terminal.** The Processing Pattern Terminal has no crafting mode, but it offers more slots.<Ref id="Q16424" />
+2. **Show the recipe** with R.
+3. **Shift + click the [?] button** of the recipe.<Ref id="C16416 C16425" />
+4. **Check the inputs.** Identical stacks are merged.<Ref id="C16414" /> Items that are not consumed, circuit included, are not copied.<Ref id="C16413" /> Set the circuit on the machine.
+5. **Check the outputs.** For GregTech, all outputs are copied, even the chance-based ones.<Ref id="C16415" /> Remove those.
+6. **Encode.**
+
+A pattern that promises an uncertain output leaves the craft waiting for an item that may never come. More in [GregTech autocrafting](/en/ae2/autocraft-gregtech/).
+
+## The quest book
+
+The key above Tab opens the book (GRAVE in the key list).<Ref id="Q16419" /> On a French keyboard, set it in Controls if it does not respond.
+
+| You see | It means |
+|---|---|
+| A jagged border and thick lines | Main quest, needed to move to the next tier<Ref id="Q16413" /> |
+| A plain border | Optional quest. It often introduces a useful item or process<Ref id="Q16414" /> |
+| A line that only appears on hover or with Shift | A prerequisite hidden from the default drawing<Ref id="W16408" /> |
+
+**A quest is locked?** Right click it: `View Dependencies` lists what to finish first, `View Dependents` what it opens. The same menu lets you bookmark or share it.<Ref id="W16407" />
+
+**Nothing moves forward anymore?** Go back to earlier tiers and look for a forgotten main quest.<Ref id="Q16413" /> The project order is in the [Roadmap](/en/methode/feuille-de-route/).
+
+**With others**: a finished quest counts for the whole team, except the ones that consume items. A player who joined later must be brought up to date with `/bq_copyquests`.<Ref id="Q16416" />
+
+**After a pack update**, an administrator runs `/bq_admin default load` to reload the quests.<Ref id="Q16415" />
+
+### Rewards and the Vending Machine
+
+The coins you earn are spent in the Vending Machine, a multiblock that trades them for resources. Trades unlock with quests.<Ref id="Q16417" />
+
+- The quest announces its trades under `Associated Vending Machine Exchanges`.<Ref id="Q16417" />
+- U on the Vending Machine in NEI lists them all, with the quest that opens them.<Ref id="Q16417" />
+- `/gtnhteam` creates a team, which can share a coin purse.<Ref id="Q16417" />
+- Some trades have a long wait between two purchases.<Ref id="Q16417" />
+- With AE2, a Vending Uplink Hatch takes items and coins from your network.<Ref id="Q16418" />
+
+Before a big craft, check whether the Vending Machine sells one of the parts.<Conseil />
+
+## Finding an ore
+
+<Flux id="flux-trouver-minerai" legende="NEI says where to look, the map remembers what you found." />
+
+R on an ore opens the generation tabs:
+
+| Tab | Content |
+|---|---|
+| `Vein Stats` | Veins: four ores (Primary, Secondary, Between, Sporadic), height, dimensions, chance per ore chunk<Ref id="C16417 C16427 C16420" /> |
+| `Small Ore Stats` | Isolated small ores<Ref id="C16418" /> |
+| `Asteroid Stats` | Asteroids<Ref id="C16426" /> |
+| `Underground Fluid Stats` | Fluids under the bedrock<Ref id="C16419" /> |
+
+1. **Note the dimension and height** of the vein.
+2. **Aim for a centre.** There is one spot every 3 chunks, at numbers of the form 3N + 1. F9 three times shows these areas.<Ref id="Q16408" />
+3. **Dig at the right height**, or scan with a prospector.
+4. **Right click a natural ore**: the vein is added to the GT Oreveins tab of the map (J).<Ref id="Q16409" /> An isolated small ore reveals nothing.<Ref id="Q16410" />
+5. **Vein exhausted**: hover it on the map and press Delete to mark it.<Ref id="W16404 W16409" />
+
+*Math: chunk 4, 7 is a centre, because 4 = 3 × 1 + 1 and 7 = 3 × 2 + 1.*
+
+Double-click the NEI bar, then press J: the map highlights the known veins that match your search.<Ref id="Q16409" />
+
+| Portable prospector | Material suggested by the quest | Area | Veins before wearing out, on average |
+|---|---|---|---|
+| HV | Vibrant Alloy | 5 × 5 | 299 |
+| EV | Shadow Metal | 7 × 7 | 1,080 |
+| IV | Oriharukon | 7 × 7 | 2,649 |
+
+*Values from the quest book.*<Ref id="Q16411" />
+
+The portable prospector's results go on the map.<Ref id="Q16411" /> For oil and gas, take a Seismic Prospector.<Ref id="Q16412" />
+
+## Other in-game tools
+
+| Tool | When to use it |
+|---|---|
+| WAILA | Seeing the targeted block. Numpad: 1 hides, 3 shows the recipe, 4 the uses<Ref id="Q16419" /> |
+| JourneyMap | J opens the map, B drops a waypoint<Ref id="Q16419" /> |
+| TaskNH | Keeping a team task list, with at most 5 tasks shown on screen<Ref id="W16405" /> |
+| Field Engineer's Toolbox | Fixing a Maintenance Hatch in one click, with all the tools inside<Ref id="Q16420" /> |
+| Multiblock Structure Hologram Projector | Seeing a multiblock before placing it. The number held in hand picks the tier shown<Ref id="Q16422" /> |
+| Conduit Probe | Diagnosing EnderIO conduits and copying their settings<Ref id="Q16423" /> |
+| Shutdown alert | Finding a multiblock stopped for lack of power: message, screen and map<Ref id="Q16421" /> |
+
+**TaskNH** has no default key: give it one in Controls.<Ref id="W16406" /> It creates a task from a quest's menu, or from a multiblock's structure page in NEI with the + button. It then counts the blocks for you, except hatches.<Ref id="W16405" />
+
+## Recommended
+
+<Recommande>
+
+- U on your machine, at your tier, before choosing a recipe.
+- A crafting chain for any project with more than three steps.
+- A bookmark on your current main quest.
+- A right click on every vein you come across, even a useless one today.
+- A look at the Vending Machine before a long craft.
+
+</Recommande>
+
+## Avoid
+
+<AEviter>
+
+- Keeping the first recipe shown: others may be easier at your tier.
+- Encoding a GregTech pattern without rereading its chance outputs.
+- Relying on the EU/t figure shown by default for an overclocked machine.
+- Ignoring a tier's optional quests: they often introduce the machine you are missing.
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | What to do |
+|---|---|---|
+| The machine does not start, everything is inside | Wrong circuit number | Compare with the item marked NC |
+| The EBF stays idle | Heat too low | Compare `Heat`, your coils and your power tier |
+| An item "not found" in NEI | A filter left in the bar | Clear the search |
+| The book does not open | Key in conflict or missing from the keyboard | Change it in Controls |
+| A quest's prerequisite is invisible | Hidden link | Hover the quest, or hold Shift<Ref id="W16408" /> |
+| The AE2 craft waits forever | Chance output in the pattern | Remove it and encode again |
+| The vein does not appear on the map | Isolated small ore | Find an ore from the vein<Ref id="Q16410" /> |
+
+## Sources
+
+<Sources />
