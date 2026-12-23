@@ -1,0 +1,237 @@
+{
+  "flux-tectech-recherche": {
+    "titre": "D'une recherche à l'Assembly Line",
+    "alt": "Le Quantum Computer envoie du calcul à la Research Station par une fibre. La station lit l'objet et écrit un data stick, que l'Assembly Line lit directement ou par la Data Bank.",
+    "noeuds": {
+      "ra": {
+        "t": "Computer Racks",
+        "s": "circuits et Cooling Cores",
+        "g": "entree"
+      },
+      "re": {
+        "t": "Uncertainty Resolver",
+        "s": "puzzle résolu",
+        "g": "verrou"
+      },
+      "qc": {
+        "t": "Quantum Computer",
+        "s": "calcul par seconde, sans stock"
+      },
+      "ob": {
+        "t": "Objet à étudier",
+        "s": "dans l'Object Holder",
+        "g": "entree"
+      },
+      "st": {
+        "t": "Data stick vierge",
+        "s": "dans le contrôleur",
+        "g": "entree"
+      },
+      "rs": {
+        "t": "Research Station"
+      },
+      "ds": {
+        "t": "Data stick écrit",
+        "s": "dans l'Output Bus",
+        "g": "produit"
+      },
+      "db": {
+        "t": "Data Bank",
+        "s": "dès deux lignes"
+      },
+      "al": {
+        "t": "Assembly Line",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ra",
+        "qc"
+      ],
+      [
+        "re",
+        "qc"
+      ],
+      [
+        "qc",
+        "rs",
+        "fibre"
+      ],
+      [
+        "ob",
+        "rs"
+      ],
+      [
+        "st",
+        "rs"
+      ],
+      [
+        "rs",
+        "ds"
+      ],
+      [
+        "ds",
+        "al",
+        "une ligne"
+      ],
+      [
+        "ds",
+        "db"
+      ],
+      [
+        "db",
+        "al",
+        "fibre"
+      ]
+    ]
+  },
+  "flux-tectech-ordre": {
+    "titre": "Ce qu'il faut fabriquer avant le calcul",
+    "alt": "L'Active Transformer en LuV donne le Static Network Switch en ZPM. Le Switch entre dans la Data Bank, le Quantum Computer et la Research Station, qui demandent aussi des circuits UV pour les deux derniers.",
+    "noeuds": {
+      "at": {
+        "t": "Active Transformer",
+        "s": "recette LuV",
+        "g": "entree"
+      },
+      "hp": {
+        "t": "High Power Casing",
+        "s": "recette LuV",
+        "g": "entree"
+      },
+      "sw": {
+        "t": "Static Network Switch With QoS",
+        "s": "recette ZPM"
+      },
+      "cc": {
+        "t": "Computer Casing",
+        "s": "1 circuit ZPM"
+      },
+      "ac": {
+        "t": "Advanced Computer Casing",
+        "s": "recette ZPM, Cleanroom"
+      },
+      "da": {
+        "t": "Data Bank",
+        "s": "recette LuV",
+        "g": "sortie"
+      },
+      "uv": {
+        "t": "Circuits UV",
+        "g": "verrou"
+      },
+      "qc": {
+        "t": "Quantum Computer",
+        "s": "2 circuits UV",
+        "g": "sortie"
+      },
+      "rs": {
+        "t": "Research Station",
+        "s": "4 circuits UV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "at",
+        "sw"
+      ],
+      [
+        "hp",
+        "cc"
+      ],
+      [
+        "cc",
+        "ac"
+      ],
+      [
+        "sw",
+        "da"
+      ],
+      [
+        "sw",
+        "qc"
+      ],
+      [
+        "sw",
+        "rs"
+      ],
+      [
+        "ac",
+        "qc"
+      ],
+      [
+        "ac",
+        "rs"
+      ],
+      [
+        "uv",
+        "qc"
+      ],
+      [
+        "uv",
+        "rs"
+      ]
+    ]
+  },
+  "flux-tectech-stock": {
+    "titre": "Quel stockage d'énergie",
+    "alt": "En EV, la Power Sub-Station stocke plus par bloc. Dès l'IV, le Lapotronic Supercapacitor prend l'avantage, et un condensateur UHV ouvre le réseau sans fil.",
+    "noeuds": {
+      "lu": {
+        "t": "Circuits LuV",
+        "s": "Nano Mainframe dès l'EV",
+        "g": "verrou"
+      },
+      "q1": {
+        "t": "Quels blocs peux-tu faire ?",
+        "g": "choix"
+      },
+      "ps": {
+        "t": "Power Sub-Station",
+        "s": "100 millions par bloc EV",
+        "g": "sortie"
+      },
+      "ls": {
+        "t": "Lapotronic Supercapacitor",
+        "s": "600 millions par bloc IV",
+        "g": "sortie"
+      },
+      "uh": {
+        "t": "Condensateur UHV",
+        "s": "recette UV"
+      },
+      "wi": {
+        "t": "Réseau sans fil",
+        "s": "garde 60 000 milliards d'EU",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "lu",
+        "q1"
+      ],
+      [
+        "q1",
+        "ps",
+        "EV"
+      ],
+      [
+        "q1",
+        "ls",
+        "IV et plus"
+      ],
+      [
+        "ls",
+        "uh",
+        "plus tard"
+      ],
+      [
+        "uh",
+        "wi"
+      ]
+    ]
+  }
+}

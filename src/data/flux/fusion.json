@@ -1,0 +1,347 @@
+{
+  "flux-fusion-demarrage": {
+    "titre": "Quand le démarrage se paie",
+    "alt": "À la fin d'un cycle, un réacteur alimenté enchaîne sans payer. S'il s'est arrêté, il paie le démarrage en entier, et une réserve trop basse fait perdre les entrées.",
+    "noeuds": {
+      "fc": {
+        "t": "Fin de cycle",
+        "g": "entree"
+      },
+      "q1": {
+        "t": "Entrées présentes, sortie libre ?",
+        "g": "choix"
+      },
+      "en": {
+        "t": "Cycle suivant",
+        "s": "aucun coût de démarrage",
+        "g": "sortie"
+      },
+      "ar": {
+        "t": "Arrêt",
+        "g": "verrou"
+      },
+      "q2": {
+        "t": "Réserve pleine à la reprise ?",
+        "s": "au moins le démarrage",
+        "g": "choix"
+      },
+      "pa": {
+        "t": "Démarrage payé",
+        "s": "en entier"
+      },
+      "pe": {
+        "t": "Entrées perdues",
+        "s": "réserve vidée, réacteur désactivé",
+        "g": "verrou"
+      }
+    },
+    "liens": [
+      [
+        "fc",
+        "q1"
+      ],
+      [
+        "q1",
+        "en",
+        "oui"
+      ],
+      [
+        "q1",
+        "ar",
+        "non"
+      ],
+      [
+        "ar",
+        "q2"
+      ],
+      [
+        "q2",
+        "pa",
+        "oui"
+      ],
+      [
+        "q2",
+        "pe",
+        "non"
+      ]
+    ]
+  },
+  "flux-fusion-gaz": {
+    "titre": "Un MK I au plasma d'Helium, du gaz au courant",
+    "alt": "L'Hydrogen devient du Deuterium, dont une grande partie devient du Tritium. Les deux gaz donnent du plasma d'Helium, que la turbine change en EU et en Helium froid.",
+    "noeuds": {
+      "hy": {
+        "t": "Hydrogen",
+        "s": "3 125 L/s",
+        "g": "entree"
+      },
+      "c1": {
+        "t": "Centrifuge multibloc",
+        "s": "781 L/s de Deuterium"
+      },
+      "c2": {
+        "t": "Centrifuge multibloc",
+        "s": "156 L/s de Tritium"
+      },
+      "eu": {
+        "t": "EU de démarrage",
+        "s": "40 M, une seule fois",
+        "g": "entree"
+      },
+      "fu": {
+        "t": "Fusion Reactor MK I",
+        "s": "156 L/s de plasma"
+      },
+      "rs": {
+        "t": "Réserve de plasma",
+        "s": "pour les autres recettes",
+        "g": "produit"
+      },
+      "tu": {
+        "t": "Large Plasma Turbine",
+        "s": "81 920 EU par litre"
+      },
+      "he": {
+        "t": "Helium",
+        "s": "à réutiliser",
+        "g": "sortie"
+      },
+      "el": {
+        "t": "640 000 EU/t",
+        "s": "avant turbines",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "hy",
+        "c1"
+      ],
+      [
+        "c1",
+        "c2",
+        "625 L/s"
+      ],
+      [
+        "c1",
+        "fu",
+        "156 L/s"
+      ],
+      [
+        "c2",
+        "fu"
+      ],
+      [
+        "eu",
+        "fu"
+      ],
+      [
+        "fu",
+        "rs"
+      ],
+      [
+        "fu",
+        "tu"
+      ],
+      [
+        "tu",
+        "el"
+      ],
+      [
+        "tu",
+        "he"
+      ]
+    ]
+  },
+  "flux-fusion-chaines": {
+    "titre": "Les chaînes de Force et de Runite",
+    "alt": "Au MK I, les plasmas de Boron et de Calcium donnent le Neon, puis le Force. Au MK II, le Force rejoint le plasma de Krypton pour donner l'Astral Titanium, puis le Runite.",
+    "noeuds": {
+      "he": {
+        "t": "Plasma d'Helium",
+        "s": "et Lithium",
+        "g": "entree"
+      },
+      "mg": {
+        "t": "Magnesium et Oxygen",
+        "g": "entree"
+      },
+      "bo": {
+        "t": "Plasma de Boron",
+        "s": "3,75 réacteurs MK I"
+      },
+      "ca": {
+        "t": "Plasma de Calcium",
+        "s": "2 réacteurs MK I"
+      },
+      "ne": {
+        "t": "Plasma de Neon",
+        "s": "1 réacteur MK I"
+      },
+      "fo": {
+        "t": "Plasma de Force",
+        "s": "avec de l'Arcanite, MK I"
+      },
+      "co": {
+        "t": "Cobalt et Silicon",
+        "g": "entree"
+      },
+      "cu": {
+        "t": "Copper et Tritium",
+        "g": "entree"
+      },
+      "nb": {
+        "t": "Plasma de Niobium",
+        "s": "MK II"
+      },
+      "zn": {
+        "t": "Plasma de Zinc",
+        "s": "MK II"
+      },
+      "kr": {
+        "t": "Plasma de Krypton",
+        "s": "MK II"
+      },
+      "at": {
+        "t": "Plasma d'Astral Titanium",
+        "s": "MK II"
+      },
+      "ru": {
+        "t": "Plasma de Runite",
+        "s": "avec du Titansteel, MK II",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "he",
+        "bo"
+      ],
+      [
+        "mg",
+        "ca"
+      ],
+      [
+        "bo",
+        "ne"
+      ],
+      [
+        "ca",
+        "ne"
+      ],
+      [
+        "ne",
+        "fo"
+      ],
+      [
+        "co",
+        "nb"
+      ],
+      [
+        "cu",
+        "zn"
+      ],
+      [
+        "nb",
+        "kr"
+      ],
+      [
+        "zn",
+        "kr"
+      ],
+      [
+        "kr",
+        "at"
+      ],
+      [
+        "fo",
+        "at"
+      ],
+      [
+        "at",
+        "ru"
+      ]
+    ]
+  },
+  "flux-fusion-celestial": {
+    "titre": "La chaîne du MK III",
+    "alt": "Le Plutonium 241 donne le Curium et le plasma d'Americium, qui donnent le Xenon. Avec le plasma de Runite, le Xenon mène à l'Advanced Nitinol, puis au Celestial Tungsten.",
+    "noeuds": {
+      "p1": {
+        "t": "Plutonium 241",
+        "s": "144 L, et Helium",
+        "g": "entree"
+      },
+      "p2": {
+        "t": "Plutonium 241",
+        "s": "144 L, et Hydrogen",
+        "g": "entree"
+      },
+      "cm": {
+        "t": "Curium",
+        "s": "MK III"
+      },
+      "am": {
+        "t": "Plasma d'Americium",
+        "s": "MK III"
+      },
+      "xe": {
+        "t": "Plasma de Xenon",
+        "s": "MK III"
+      },
+      "ru": {
+        "t": "Plasma de Runite",
+        "s": "1 000 L, de la chaîne MK II",
+        "g": "entree"
+      },
+      "an": {
+        "t": "Plasma d'Advanced Nitinol",
+        "s": "MK III"
+      },
+      "ta": {
+        "t": "Tartarite",
+        "s": "2 L",
+        "g": "entree"
+      },
+      "ce": {
+        "t": "Plasma de Celestial Tungsten",
+        "s": "1 000 L, MK III",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "p1",
+        "cm"
+      ],
+      [
+        "p2",
+        "am"
+      ],
+      [
+        "cm",
+        "xe"
+      ],
+      [
+        "am",
+        "xe"
+      ],
+      [
+        "xe",
+        "an"
+      ],
+      [
+        "ru",
+        "an"
+      ],
+      [
+        "an",
+        "ce"
+      ],
+      [
+        "ta",
+        "ce"
+      ]
+    ]
+  }
+}

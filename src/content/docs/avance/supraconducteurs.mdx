@@ -4,6 +4,7 @@ description: De MV à UMV en 2.9.3, la recette de chaque supraconducteur, le coi
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -22,6 +23,8 @@ En EV, lis l'échelle des coils et prépare le TPV puis le HSS-G. Reviens ici au
 ## Comment on fabrique un supraconducteur
 
 La chaîne est la même partout :
+
+<Flux id="flux-supra-chaine" legende="En rouge, la pompe : chaque lot en consomme une." />
 
 1. **Mixer** : la poudre de base.
 2. **EBF** : 1 poudre et 1 000 L de gaz, circuit 11, donnent 1 lingot chaud.<Ref id="C9468 C9467" />
@@ -76,6 +79,8 @@ Le Vacuum Freezer doit être au tier de la base, pas à celui du four : LuV pour
 *Calcul UHV : 9 901 + 6 × 100 = 10 501 K. Avec une énergie ZPM, 10 401 K ne suffisent pas.*
 
 **Les tensions des Energy Hatches s'additionnent.**<Ref id="C9571" /> Deux hatches ZPM donnent donc le tier UV, et les 100 K de plus.
+
+<Flux id="flux-supra-four" legende="Prends les questions dans l'ordre : la chaleur d'abord, le gaz ensuite." />
 
 **Le Volcanus ne connaît pas ce bonus** : la quête l'exclut pour la base UHV avec des coils Fluxed Electrum.<Ref id="Q9403" />
 
@@ -197,6 +202,8 @@ Les anciens coils se récupèrent et se recyclent.<Ref id="Q3607" /> Le Naquarit
 
 Fais les coils dans cet ordre. La colonne de droite dit pourquoi le palier est obligatoire.
 
+<Flux id="flux-supra-coils" legende="Une base peut avoir deux chemins : le palier facultatif sert à l'atteindre plus tôt." />
+
 | Ordre | Coils | Ce que rien d'autre ne permet |
 |---|---|---|
 | 1 | Kanthal | Nichrome (2 700 K), base MV |
@@ -305,7 +312,7 @@ Ajoute un second Assembler, circuit 3, avec trois entrées : fils 2x, feuilles, 
 
 ## Pièges et pannes
 
-- **L'EBF ne part pas alors que les coils semblent bons.** Il manque 1 K : 9 900 K demandent 9 901, pas les 9 001 du Trinium. Compte aussi le bonus d'énergie.
+- **L'EBF ne part pas alors que les coils semblent bons.** Une recette à 9 900 K demande les coils à 9 901 K : celles en Trinium s'arrêtent à 9 001 K. Compte aussi le bonus d'énergie.
 - **La base UHV refuse de cuire.** Tu es à 10 401 K, en énergie ZPM. Passe à deux Energy Hatches ZPM.
 - **Le four cuit, mais 25 % plus lentement.** Il tourne au circuit 1, sans gaz.<Ref id="C9469" />
 - **Le lingot chaud s'accumule.** Le Vacuum Freezer est d'un tier trop bas : il lui faut celui de la base.<Ref id="C9487" />

@@ -3,6 +3,8 @@ title: "Terres rares : Monazite, Bastnasite et Samarium"
 description: Quelles terres rares servent en 2.9.3, à quel tier, et comment les produire. Le premier lot de Samarium à la main en IV, la voie directe du Samarium Ore Concentrate, puis la ligne automatique avec bilan et sous-réseaux AE2.
 ---
 
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -70,6 +72,8 @@ L'Electromagnetic Separator travaille sur la poudre. Le Digester, lui, demande d
 | Blocs | 40 à 54 Robust Tungstensteel, 16 Heat Proof, 9 Clean Stainless Steel Machine Casings, 16 coils<Ref id="C8846 C8847 C8849 C8848" /> | 30 à 44 Clean Stainless Steel, 9 Heat Proof Machine Casings, 24 blocs de verre<Ref id="C8854 C8856 C8855" /> |
 | À savoir | Overclock parfait, 400 de pollution par seconde, Muffler Hatch obligatoire<Ref id="C8850 C8851 Q8804" /> | S'arrête si le rapport est faux<Ref id="C8857 C8858" /> |
 
+<Schema id="terres-multiblocs" legende="Les deux formes viennent du code. La place des hatches est un exemple : elles vont dans n'importe quel casing extérieur du même type. En vert, le sous-réseau de la Dissolution Tank : la ME Dual Interface donne les deux fluides, le bus d'export le Saltpeter, et les deux hatches ME reprennent les sorties. Le câble EU n'est pas dessiné." />
+
 Toutes les recettes de Digester de cette page demandent 800 K :<Ref id="C8915 C8930 C8916 C8852" /> les premiers coils que tu as en stock suffisent.
 
 :::danger[Le rapport de la Dissolution Tank]
@@ -79,6 +83,8 @@ La machine additionne ce que contiennent ses Input Hatches. Il faut **exactement
 ## Étape 1 : la ligne de Monazite, un lot à la main
 
 C'est la version minimale, à faire en IV. Le livre de quêtes la suit pas à pas.
+
+<Flux id="flux-monazite-debut" legende="Étapes 1 à 8 du tableau. Les produits sur le côté se gardent, ils servent plus tard." />
 
 | Étape | Machine | Entrées | Sorties | Durée | Réf. |
 |---|---|---|---|---|---|
@@ -101,6 +107,8 @@ C'est la version minimale, à faire en IV. Le livre de quêtes la suit pas à pa
 | 17. Centrifugation | Centrifuge | 4 Saturated Monazite Rare Earth | 3 Samaric Residue, 400 L de Chloromethane | 157,5 s, EV | <Ref id="C8903 C8904 C8905" /> |
 | 18. Fin | Sifting Machine | 3 Samaric Residue | **2 Samarium, 1 Gadolinium** | 6,7 s, EV | <Ref id="C8906 C8907" /> |
 
+<Flux id="flux-monazite-fin" legende="Étapes 9 à 18. Le livre de quêtes suit le même ordre." />
+
 Les noms du tableau sont abrégés : NEI ajoute souvent « Monazite » devant.
 
 ### Bilan du premier lot : 40 Crushed Monazite Ore
@@ -110,7 +118,7 @@ Les noms du tableau sont abrégés : NEI ajoute souvent « Monazite » devant.
 | Crushed Monazite Ore | 40 | **Samarium** | **67** |
 | Nitric Acid, Ammonium Nitrate compris | 253 000 L | Gadolinium | 34 |
 | Ammonia | 164 000 L | Europium III Oxide | 37 |
-| Eau | 555 000 L | Uranium Filtrate | 150 |
+| Eau, cellules de l'étape 11 comprises | 705 000 L | Uranium Filtrate | 150 |
 | Chlorine | 135 000 L | Thorium-Phosphate Cake | 129 |
 | Acetone | 135 000 L | Hafnia-Zirconia Blend | 3,6 |
 | Saltpeter, Salt | 8, 135 | Thorianite | 8 |
@@ -136,6 +144,8 @@ Ce lot demande près de 17 200 s de Sifting Machine au tier de base. Compte envi
 
 Elle part du Samarium Ore Concentrate et saute toute la Monazite. Avec une source stable de minerai, c'est la meilleure.<Ref id="Q8811" />
 
+<Flux id="flux-samarium-direct" legende="En pointillé, ce qui revient en arrière. Le Carbon Monoxide de l'étape E refait l'Oxalate." />
+
 | Étape | Machine | Entrées | Sorties | Durée | Réf. |
 |---|---|---|---|---|---|
 | A. Attaque | Digester, 800 K | 16 Samarium Ore Concentrate, 200 L de Nitric Acid | 800 L de Muddy Samarium Rare Earth Solution, 1 Thorium-Phosphate Concentrate | 10 s, EV | <Ref id="C8926 C8927 C8928 C8929 C8930" /> |
@@ -151,6 +161,8 @@ Si tu as du minerai de Samarium, 8 Crushed Samarium Ore donnent directement 1 20
 **En ZPM, remplace F et G.** Une Distillation Tower prend 9 Lanthanum et 5 184 L de Samarium(III)-Chloride fondu, l'équivalent de 36 poudres, et rend 16 lingots de Samarium fondu.<Ref id="C8958 C8959 C8960 C8961" /> L'électrolyse n'en tire que 9 des mêmes 36 poudres. Deux Energy Hatches LuV suffisent pour cette tension, selon la quête.<Ref id="Q8812" /> Le Lanthanum revient en Lanthanum Chloride, à électrolyser.<Ref id="C8962 C8963" />
 
 ### Combien rend chaque voie
+
+<Flux id="flux-samarium-voie" legende="Le chiffre est le Samarium tiré d'un seul concentré." />
 
 | Voie, à partir de Samarium Ore Concentrate | Samarium par concentré | Machines |
 |---|---|---|

@@ -4,6 +4,7 @@ description: "From IV to UIV in 2.9.3: circuit families, crystal chips, cell cul
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -58,6 +59,8 @@ You need a stock of them as soon as you enter [LuV](/en/progression/luv/). Build
 ### Multiplying chips
 You only need one success. After that, the chip is grown:
 
+<Flux id="flux-cristal-culture" legende="The top branch is only used once. After that, the loop lives on its own chips." />
+
 1. HV Forge Hammer: 1 Raw Crystal Chip gives 9 Raw Crystal Chip Parts.<Ref id="C8631" />
 2. HV Autoclave: 1 Part and 16 L of Europium give back 1 chip, guaranteed, in 10 min.<Ref id="C4493 C8632" />
 3. Send 1 chip in 9 back to the Forge Hammer. The other 8 go to production. *Math for one cycle: 9 × 16 L = 144 L, so 1 Europium ingot for 8 net chips and 90 min of HV Autoclave.*
@@ -66,6 +69,8 @@ The Autoclave is the bottleneck: the quest book recommends the Industrial Autocl
 Two liquids replace Europium: 250 L of Bacterial Sludge at 60%, or 250 L of Mutagen at 80%.<Ref id="C8633 C8634" /> The Wetware line produces them.
 
 ### From chip to processor
+<Flux id="flux-cristal-puces" legende="Stop the chain at the chip you need. In UV, the LuAG gem skips the first steps." />
+
 | Step | Machine | Input | Duration | EU/t | Source |
 |---|---|---|---|---|---|
 | Engraved Crystal Chip | EBF, 5,000 K, with gas | 1 chip, 1 Emerald or Olivine plate | 45 s | HV | <Ref id="C8635" /> |
@@ -96,6 +101,8 @@ The Bio Medium recipes also take TCetiE-Seaweed Extract, and the first two take 
 The three Growth Medium recipes keep the same culture, Ova Evolutionis.<Ref id="C8654" /> Bio Medium changes culture: the first starts from a Stemcell, the other two from a Biocell.<Ref id="C8655 C8656 C8657 C8658" /> Both only succeed 7.5% of the time in the Bio Lab.<Ref id="C8657 C8658" /> *Math: 1 ÷ 0.075 ≈ 13 attempts on average.*
 
 ### Stemcells and Biocells
+<Flux id="flux-wetware-cellules" legende="Both returned liquids go back to the Bacterial Vat and cut your Bacteria use." />
+
 | Product | Inputs | Extra output | Voltage | Source |
 |---|---|---|---|---|
 | 64 Stemcells | 4 Mysterious Crystals, 2 Osmiridium Dust, 1,000 L of Sterilized Growth Medium | **1,000 L of Bacterial Sludge** | LuV, 30 s | <Ref id="C8659 C8660" /> |
@@ -177,6 +184,7 @@ It takes 4 ZPM Circuit Assemblers and 32 Neutronium frames.<Ref id="C4870 C8705"
 | Transistor | 2 Vanadium-Gallium foils, 16 fine HSS-G wires | 15 s | <Ref id="C8723" /> |
 | Capacitor | 4 Polybenzimidazole foils, 2 HSS-S foils | 15 s | <Ref id="C8724" /> |
 | Inductor | 1 Samarium ring, 32 fine HSS-E wires | 8 s | <Ref id="C8725" /> |
+
 On an older circuit, they cut the SMD count to a quarter and the duration in half.<Ref id="Q8617" /> It pays off on the Quantum Mainframe as soon as the line runs. <Conseil />
 
 **Optical SMDs** need a ZPM Assembler and Xenoxene.<Ref id="C8726" /> On the Wetware Processor, they take the batch of 16 from 2 min down to 15 s, but the recipe goes up to 153,600 EU/t.<Ref id="C8665 C8727" /> They become mandatory past UEV.<Ref id="Q8618" />
@@ -208,6 +216,8 @@ The CAL is made in an Assembly Line: a LuV Circuit Assembler, 4 LuV Robot Arms, 
 5. Put **only one item per Input Bus, in the order NEI shows**. The controller is the starting point. One swapped bus, and the recipe no longer exists.<Ref id="C8760 C8761 Q8619" />
 
 ### Making an imprint
+<Flux id="flux-imprint" legende="The first copy is made at full price: that's the one you cut." />
+
 1. Cut one copy of the circuit in the Cutting Machine with a Slicer Blade, in a Cleanroom, 15 s.<Ref id="C8762" /> The blade stays.
 2. Make a Raw Imprint Supporting Board: 1 Magneto Resonatic Dust and 4 Circuit Compound MK3 Dust, in an HV Forming Press.<Ref id="C8763" />
 3. Engrave it with an EV laser with a yellow lens and 576 L of Soldering Alloy.<Ref id="C8764" />

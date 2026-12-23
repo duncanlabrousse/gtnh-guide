@@ -4,6 +4,7 @@ description: From MV to UMV in 2.9.3, each superconductor's recipe, the coil it 
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -22,6 +23,8 @@ In EV, read the coil ladder and prepare TPV then HSS-G. Come back here at the st
 ## How a superconductor is made
 
 The chain is the same everywhere:
+
+<Flux id="flux-supra-chaine" legende="In red, the pump: each batch consumes one." />
 
 1. **Mixer**: the base dust.
 2. **EBF**: 1 dust and 1,000 L of gas, circuit 11, give 1 hot ingot.<Ref id="C9468 C9467" />
@@ -76,6 +79,8 @@ The Vacuum Freezer must be at the base's tier, not the furnace's: LuV for the Lu
 *UHV math: 9,901 + 6 × 100 = 10,501 K. With ZPM power, 10,401 K aren't enough.*
 
 **Energy Hatch voltages add up.**<Ref id="C9571" /> So two ZPM hatches give the UV tier, and the extra 100 K.
+
+<Flux id="flux-supra-four" legende="Take the questions in order: heat first, then gas." />
 
 **The Volcanus doesn't get this bonus**: the quest rules it out for the UHV base with Fluxed Electrum coils.<Ref id="Q9403" />
 
@@ -197,6 +202,8 @@ Old coils can be recovered and recycled.<Ref id="Q3607" /> The Naquarite Univers
 
 Make the coils in this order. The right column says why the step is mandatory.
 
+<Flux id="flux-supra-coils" legende="A base can have two paths: the optional step gets you there earlier." />
+
 | Order | Coils | What nothing else allows |
 |---|---|---|
 | 1 | Kanthal | Nichrome (2,700 K), MV base |
@@ -305,7 +312,7 @@ Add a second Assembler, circuit 3, with three inputs: 2x wires, foils, previous 
 
 ## Pitfalls and failures
 
-- **The EBF won't start although the coils look right.** You're 1 K short: 9,900 K need 9,901, not Trinium's 9,001. Count the power bonus too.
+- **The EBF won't start although the coils look right.** A 9,900 K recipe needs 9,901 K coils: Trinium ones stop at 9,001 K. Count the power bonus too.
 - **The UHV base won't smelt.** You're at 10,401 K, on ZPM power. Switch to two ZPM Energy Hatches.
 - **The furnace smelts, but 25% slower.** It's running on circuit 1, without gas.<Ref id="C9469" />
 - **Hot ingots pile up.** The Vacuum Freezer is one tier too low: it needs the base's tier.<Ref id="C9487" />

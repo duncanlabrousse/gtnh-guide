@@ -4,6 +4,7 @@ description: La ligne de naquadah en 2.9.3, du minerai aux trois métaux et au T
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -45,6 +46,8 @@ En secours, 9 poudres de Naquadah à la Centrifuge donnent une fois sur deux 2 E
 
 ## Étape 1 : la ligne de Naquadah
 
+<Flux id="flux-naquadah-ligne" legende="En pointillé, ce qui revient. Les trois réactifs du côté se préparent avant le premier cycle." />
+
 | Étape | Machine | Entrées | Sorties | Durée, tier | Réf. |
 |---|---|---|---|---|---|
 | 1. Attaque | EBF, 3 000 K, circuit 1 | 2 Naquadah Oxide Mixture, 3 000 L de Fluoroantimonic Acid | 2 000 L de Low Quality Naquadah Emulsion, 4 Titanium Trifluoride | 5 s, HV | <Ref id="C9020 C9021 C9022 C9023 C9024" /> |
@@ -57,7 +60,7 @@ En secours, 9 poudres de Naquadah à la Centrifuge donnent une fois sur deux 2 E
 
 | Tu veux | Recette | Remarque |
 |---|---|---|
-| Un lingot | EBF : 3 Naquadahine, 1 Carbon, 2 s, IV, 5 000 K<Ref id="C9049 C9050" /> | Lingot chaud : 16 s de Vacuum Freezer IV<Ref id="C9051" /> |
+| Un lingot | EBF : 3 Naquadahine, 1 Carbon, 2 s, IV, 5 000 K<Ref id="C9049 C9050" /> | Lingot chaud : 16 s de Vacuum Freezer IV.<Ref id="C9051" /> Rend aussi 1 000 L de Carbon Dioxide : prévois un Output Hatch<Ref id="C17801" /> |
 | Une poudre | LCR : 3 Naquadahine, 4 Sodium, 5 s, EV. Rend aussi 6 Sodium Oxide<Ref id="C9052 C9053 C9054" /> | Ni four ni froid : prends-la pour le Naquadah Alloy <Conseil /> |
 | Une boule de silicium | EBF : 3 Naquadahine directement<Ref id="C9055" /> | Plus rapide qu'avec des lingots<Ref id="Q9008" /> |
 
@@ -85,6 +88,8 @@ C'est un solvant : il tourne en rond sans se perdre.<Ref id="Q9001" /> Fais-en 8
    *Pour 8 000 L : 16 Sodium, 48 000 L de Seed Oil, 128 cellules d'Hydrogen, 8 000 L de Phosphoric Acid, 16 000 L d'Ethanol.*
 
 ## Fermer les boucles
+
+<Flux id="flux-naquadah-acide" legende="HF est l'Hydrofluoric Acid, tiré du Titanium Trifluoride que rend la ligne. Les étapes a, b et c sont celles du tableau de l'acide." />
 
 | Sortie | Machine | Ce qui revient | Réf. |
 |---|---|---|---|
@@ -186,6 +191,8 @@ Le Graphite et le Beryllium en poudre font redescendre l'énergie de 10 MeV piè
 
 Une ligne nettement plus courte.<Ref id="Q9002" /> Elle réutilise le P-507.
 
+<Flux id="flux-naquadah-enriched" legende="Les boues gardées depuis le LuV entrent directement au Neutron Activator." />
+
 | Étape | Machine | Entrées | Sorties | Durée, tier | Réf. |
 |---|---|---|---|---|---|
 | 1 | LCR | 4 Enriched-Naquadah Oxide Mixture, 1 000 L de P-507, 18 000 L de Sulfuric Acid | 4 000 L d'Enriched-Naquadah-Rich Solution, 1 000 L de Waste Liquid, 1 Naquadah Oxide Mixture, 1 Trinium Sulphate | 20 s, EV | <Ref id="C9110 C9111 C9112 C9113 C9114 C9115 C9116" /> |
@@ -204,6 +211,8 @@ Les 512 poudres conseillées en [ZPM](/progression/zpm/) demandent 683 oxydes et
 ## Étape 3 : la Naquadria
 
 La seule des trois avec une vraie boucle sur elle-même.<Ref id="Q9011" />
+
+<Flux id="flux-naquadria" legende="En pointillé, la solution distillée qui retourne au Neutron Activator : sans elle, tu perds plus de la moitié du métal." />
 
 | Étape | Machine | Entrées | Sorties | Durée, tier | Réf. |
 |---|---|---|---|---|---|

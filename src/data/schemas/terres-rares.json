@@ -1,0 +1,123 @@
+{
+  "terres-multiblocs": {
+    "alt": "Deux multiblocs séparés en deux vues. Le Digester fait 7 blocs de large et 4 de haut : un sol de casings, un anneau de coils, puis un toit ouvert au centre qui porte le Muffler Hatch. La Dissolution Tank fait 5 blocs de côté, posée sur quatre pieds, avec deux étages de verre ; un câble vert passe derrière elle et relie une ME Dual Interface, un bus d'export et deux sorties ME.",
+    "symboles": {
+      "1": "bus-entree:o",
+      "2": "hatch-entree-fluide:o",
+      "3": "hatch-sortie-fluide:e",
+      "4": "bus-sortie:e",
+      "5": "hatch-entree-fluide:o",
+      "6": "hatch-me-fluide:e@B",
+      "7": "hatch-me-sortie:e@B",
+      "a": "casing",
+      "d": "casing",
+      "h": "casing",
+      "c": "coil",
+      "v": "verre",
+      "k": "controleur-multibloc:s",
+      "j": "controleur-multibloc:s",
+      "n": "hatch-energie:s",
+      "w": "maintenance:s",
+      "u": "muffler:h",
+      "i": "interface@B",
+      "x": "smart@B+export-bus:e"
+    },
+    "noms": {
+      "5": "Quadruple Input Hatch",
+      "a": "Robust Tungstensteel Machine Casing",
+      "d": "Clean Stainless Steel Machine Casing",
+      "h": "Heat Proof Machine Casing",
+      "k": "Digester",
+      "j": "Dissolution Tank",
+      "i": "ME Dual Interface"
+    },
+    "vues": [
+      {
+        "titre": "Digester",
+        "etages": [
+          [
+            ".aaaaa.",
+            "ahhhhha",
+            "1hdddh4",
+            "ahdddha",
+            "2hdddh3",
+            "ahhhhha",
+            ".ankwa."
+          ],
+          [
+            ".accca.",
+            "ac...ca",
+            "c.....c",
+            "c.....c",
+            "c.....c",
+            "ac...ca",
+            ".accca."
+          ],
+          [
+            "..aaa..",
+            ".a...a.",
+            "a.....a",
+            "a.....a",
+            "a.....a",
+            ".a...a.",
+            "..aaa.."
+          ],
+          [
+            ".......",
+            ".aauaa.",
+            ".a...a.",
+            ".a...a.",
+            ".a...a.",
+            ".aaaaa.",
+            "......."
+          ]
+        ]
+      },
+      {
+        "titre": "Dissolution Tank et son câblage",
+        "etages": [
+          [
+            ".........",
+            "..d...d..",
+            ".........",
+            ".........",
+            ".........",
+            "..d...d.."
+          ],
+          [
+            ".bbbbbbb.",
+            ".bdddddb.",
+            ".i5hhh6b.",
+            ".bdhhhdb.",
+            ".x1hhh7b.",
+            "..ndjdw.."
+          ],
+          [
+            ".........",
+            "..dvvvd..",
+            "..v...v..",
+            "..v...v..",
+            "..v...v..",
+            "..dvvvd.."
+          ],
+          [
+            ".........",
+            "..dvvvd..",
+            "..v...v..",
+            "..v...v..",
+            "..v...v..",
+            "..dvvvd.."
+          ],
+          [
+            ".........",
+            "...ddd...",
+            "..ddddd..",
+            "..ddddd..",
+            "..ddddd..",
+            "...ddd..."
+          ]
+        ]
+      }
+    ]
+  }
+}

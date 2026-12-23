@@ -4,6 +4,7 @@ description: "Data Sticks, Data Bank, ordre des bus et des fluides, sous-réseau
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -36,6 +37,8 @@ Le Data Stick va dans l'emplacement spécial du Scanner, l'objet à étudier en 
 | LuV | la même pièce en IV | 1 min, EV | <Ref id="C8435 C8438" /> |
 | ZPM | la même pièce en LuV | 1 min, IV | <Ref id="C8436 C8439" /> |
 | UV | la même pièce en ZPM | 1 min, LuV | <Ref id="C8437 C8440" /> |
+
+<Flux id="flux-al-scans" legende="Le tier du Scanner monte d'un cran à chaque fois. Le Data Stick va ensuite dans l'Assembly Line." />
 
 Pour ouvrir un tier, il te faut donc un exemplaire de chaque pièce du tier précédent, en plus de ta production.
 
@@ -82,6 +85,8 @@ L'ingrédient numéro 1 est cherché dans le bus numéro 1, le numéro 2 dans le
 
 ## Choisir la méthode AE2
 
+<Flux id="flux-al-methode" legende="Deux méthodes suffisent pour toute la partie, de l'IV à l'UV." />
+
 | Méthode | Dès | Recettes | Limite | Source |
 |---|---|---|---|---|
 | Sous-réseau à priorités, bus ULV | IV | toutes | un lot à la fois | <Ref id="C8420 C37" /> |
@@ -97,6 +102,8 @@ L'ingrédient numéro 1 est cherché dans le bus numéro 1, le numéro 2 dans le
 <Schema id="assembly-line-sous-reseau" legende="Le sous-réseau vert passe sous la machine : un Storage Bus par Input Bus, un Fluid Storage Bus par Input Hatch. Le réseau principal, en cyan, porte les patterns et récupère les pièces." />
 
 ### Pourquoi ça marche
+
+<Flux id="flux-al-priorites" legende="Trois bus et une hatch sont dessinés. Les suivants descendent de la même façon : 97, 96, 95." />
 
 1. L'Interface livre les ingrédients un par un, dans l'ordre du pattern.<Ref id="C8423 C8424" />
 2. Ils entrent dans le stockage du sous-réseau, qui remplit d'abord la priorité la plus haute.<Ref id="C8425 C37" />
@@ -163,6 +170,8 @@ Chaque recette dure 30 s et donne une pièce.<Ref id="C8509" /> Les pièces LuV 
 **Vise 12 tranches** : tout ce tableau passe, comme l'Energy Hatch UV avec ses 10 objets.<Ref id="C8511" /> La quête parle de 11 tranches pour 80 % des recettes.<Ref id="Q8408" />
 
 *Calcul : un Field Generator LuV demande 4 moteurs, 4 Emitters et lui-même, soit 9 recettes de 30 s, donc 4 min 30 sur une seule ligne.*
+
+<Flux id="flux-al-field" legende="Neuf recettes pour une seule pièce. Les circuits ZPM sont le vrai blocage." />
 
 ### Ce qui change d'un tier à l'autre
 

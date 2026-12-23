@@ -1,0 +1,282 @@
+{
+  "flux-supra-chaine": {
+    "titre": "Du métal au fil sans perte",
+    "alt": "La poudre de base est cuite avec du gaz, refroidie, puis tirée en fil. L'Assembler ajoute les petits tuyaux, l'Helium et une Electric Pump, qui est consommée.",
+    "noeuds": {
+      "me": {
+        "t": "Métaux du tier",
+        "s": "et Oxygen parfois",
+        "g": "entree"
+      },
+      "mi": {
+        "t": "Mixer",
+        "s": "poudre de base"
+      },
+      "ga": {
+        "t": "Gaz",
+        "s": "1 000 L de Nitrogen",
+        "g": "entree"
+      },
+      "eb": {
+        "t": "EBF, circuit 11",
+        "s": "lingot chaud"
+      },
+      "fr": {
+        "t": "Vacuum Freezer",
+        "s": "du tier de la base"
+      },
+      "wi": {
+        "t": "Wiremill, circuit 1",
+        "s": "1 lingot, 2 fils de base"
+      },
+      "pu": {
+        "t": "1 Electric Pump",
+        "s": "du tier, consommée",
+        "g": "verrou"
+      },
+      "he": {
+        "t": "Helium",
+        "s": "et petits tuyaux",
+        "g": "entree"
+      },
+      "as": {
+        "t": "Assembler, circuit 9"
+      },
+      "fi": {
+        "t": "Fil fini",
+        "s": "sans perte",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "me",
+        "mi"
+      ],
+      [
+        "mi",
+        "eb"
+      ],
+      [
+        "ga",
+        "eb"
+      ],
+      [
+        "eb",
+        "fr"
+      ],
+      [
+        "fr",
+        "wi"
+      ],
+      [
+        "wi",
+        "as"
+      ],
+      [
+        "pu",
+        "as"
+      ],
+      [
+        "he",
+        "as"
+      ],
+      [
+        "as",
+        "fi"
+      ]
+    ]
+  },
+  "flux-supra-four": {
+    "titre": "L'EBF ne cuit pas la base",
+    "alt": "Vérifie dans l'ordre la chaleur, le circuit avec son gaz, puis le tier du Vacuum Freezer. Il manque parfois seulement 100 K, qu'un tier d'énergie de plus apporte.",
+    "noeuds": {
+      "q1": {
+        "t": "Chaleur suffisante ?",
+        "s": "coils, plus 100 K par tier au-dessus de MV",
+        "g": "choix"
+      },
+      "q2": {
+        "t": "Manque-t-il 100 K ou moins ?",
+        "g": "choix"
+      },
+      "co": {
+        "t": "Coils suivantes",
+        "g": "sortie"
+      },
+      "hh": {
+        "t": "Deux Energy Hatches",
+        "s": "elles comptent un tier de plus",
+        "g": "sortie"
+      },
+      "q3": {
+        "t": "Circuit 11 et gaz en place ?",
+        "g": "choix"
+      },
+      "ga": {
+        "t": "Ajoute le gaz",
+        "s": "ou circuit 1, 25 % plus lent",
+        "g": "sortie"
+      },
+      "fr": {
+        "t": "Regarde le Vacuum Freezer",
+        "s": "au tier de la base",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "q1",
+        "q2",
+        "non"
+      ],
+      [
+        "q1",
+        "q3",
+        "oui"
+      ],
+      [
+        "q2",
+        "co",
+        "non"
+      ],
+      [
+        "q2",
+        "hh",
+        "oui"
+      ],
+      [
+        "q3",
+        "ga",
+        "non"
+      ],
+      [
+        "q3",
+        "fr",
+        "oui"
+      ]
+    ]
+  },
+  "flux-supra-coils": {
+    "titre": "Les coils obligatoires et ce qu'elles ouvrent",
+    "alt": "Du TPV à l'Infinity, chaque coil permet de fondre le métal suivant et une base de supraconducteur. HSS-S et Naquadah Alloy sont sur le côté, car on peut les sauter.",
+    "noeuds": {
+      "hg": {
+        "t": "Coils HSS-G",
+        "s": "5 401 K",
+        "g": "entree"
+      },
+      "iv": {
+        "t": "Base IV",
+        "s": "5 200 K",
+        "g": "sortie"
+      },
+      "hs": {
+        "t": "Coils HSS-S",
+        "s": "facultatif"
+      },
+      "nq": {
+        "t": "Coils Naquadah",
+        "s": "7 201 K"
+      },
+      "lu": {
+        "t": "Base LuV",
+        "s": "6 000 K",
+        "g": "sortie"
+      },
+      "al": {
+        "t": "Coils Naquadah Alloy",
+        "s": "facultatif"
+      },
+      "tr": {
+        "t": "Coils Trinium",
+        "s": "9 001 K"
+      },
+      "zp": {
+        "t": "Base ZPM",
+        "s": "8 100 K",
+        "g": "sortie"
+      },
+      "fe": {
+        "t": "Coils Fluxed Electrum",
+        "s": "9 901 K"
+      },
+      "uv": {
+        "t": "Bases UV et UHV",
+        "s": "UHV : avec une énergie UV",
+        "g": "sortie"
+      },
+      "ad": {
+        "t": "Coils Awakened Draconium",
+        "s": "10 801 K"
+      },
+      "in": {
+        "t": "Coils Infinity",
+        "s": "11 701 K"
+      },
+      "ue": {
+        "t": "Base UEV",
+        "s": "11 800 K",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "hg",
+        "iv"
+      ],
+      [
+        "hg",
+        "hs"
+      ],
+      [
+        "hg",
+        "nq"
+      ],
+      [
+        "hs",
+        "lu"
+      ],
+      [
+        "nq",
+        "lu"
+      ],
+      [
+        "nq",
+        "al"
+      ],
+      [
+        "nq",
+        "tr"
+      ],
+      [
+        "al",
+        "zp"
+      ],
+      [
+        "tr",
+        "zp"
+      ],
+      [
+        "tr",
+        "fe"
+      ],
+      [
+        "fe",
+        "uv"
+      ],
+      [
+        "fe",
+        "ad"
+      ],
+      [
+        "ad",
+        "in"
+      ],
+      [
+        "in",
+        "ue"
+      ]
+    ]
+  }
+}

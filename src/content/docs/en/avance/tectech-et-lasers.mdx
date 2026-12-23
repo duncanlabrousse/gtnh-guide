@@ -4,6 +4,7 @@ description: "Quantum Computer, Research Station, Data Bank, lasers, giant stora
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -13,7 +14,7 @@ import Sources from '../../../../components/Sources.astro';
 ## In short
 
 - **What it's for**: writing the Assembly Line recipes that need computation, then moving and storing late game power.
-- **Recommended tier**: storage from EV, Active Transformer in LuV, computation and lasers in UV, wireless in UIV.
+- **Recommended tier**: storage from EV with Nano Mainframes as LuV circuits, Active Transformer in LuV, computation and lasers in UV, wireless in UIV.
 - **Prerequisites**: an [Assembly Line](/en/avance/assembly-line/), a Cleanroom, [ZPM and UV circuits](/en/avance/circuits-avances/).
 - **Remember**: paint all the optical and laser parts of the same line the same color.<Ref id="C10036 C10095" />
 
@@ -31,6 +32,8 @@ EU/t: energy per tick. A: amp. One amp is 8,192 EU/t in IV, 32,768 in LuV, 131,0
 | UIV | Wireless hatches | Their recipe is UIV<Ref id="C10144" /> |
 
 In EV, only the [storage](#storing-at-scale) part concerns you. Keep the rest for the [ZPM](/en/progression/zpm/) and [UV](/en/progression/uv/) pages.
+
+<Flux id="flux-tectech-ordre" legende="Everything starts from two LuV recipes. In red, the UV circuits that block the end." />
 
 ## The Quantum Computer
 
@@ -57,12 +60,12 @@ Each rack has four slots and stays independent from the others. Where the compon
 | Component | Base | Heat | Limit |
 |---|---|---|---|
 | Crystal Mainframe<Ref id="C10022" /> | 120 | 50 | 2,000 |
-| APU (Tier 3)<Ref id="C10021" /> | 120 | 42 | 2,000 |
+| APU (Tier 3)<Ref id="C10021 C17562" /> | 240 | 40 | 2,000 |
 | Wetware Mainframe<Ref id="C10025" /> | 220 | 40 | 4,000 |
 | Advanced Heat Vent<Ref id="C10027" /> | 0 | cools, constant 160 | 8,000 |
 | Cooling Core<Ref id="C10026" /> | 0 | cools, constant 200 | 10,000 |
 
-The APU comes from OpenComputers. The Cooling Core is an HV recipe, but needs a Callisto Ice plate.<Ref id="C10028" />
+The APU comes from OpenComputers. Be sure to take the Tier 3: the APU (Tier 2) only has 120 base.<Ref id="C17561" /> The Cooling Core is an HV recipe, but needs a Callisto Ice plate.<Ref id="C10028" />
 
 ### Recommended racks
 
@@ -70,21 +73,21 @@ Two circuits and two Cooling Cores per rack, OC and OV at 1:
 
 | Rack circuits | Computation per rack | Stable heat | Limit |
 |---|---|---|---|
-| 2 APU (Tier 3) | 480/s | about 1,080 | 2,000 |
+| 2 APU (Tier 3) | 960/s | about 980 | 2,000 |
 | 2 Crystal Mainframe | 480/s | about 1,460 | 2,000 |
 | 2 Wetware Mainframe | 880/s | about 980 | 4,000 |
 
-*Math: 2 APU give 2 × 120 × 2 = 480/s. Stable heat: (2 × 42 − 2 × 10 − 20) ÷ (2 × 0.02 + 84 ÷ 100,000) ≈ 1,080.*
+*Math: 2 APU give 2 × 240 × 2 = 960/s. Stable heat: (2 × 40 − 2 × 10 − 20) ÷ (2 × 0.02 + 80 ÷ 100,000) ≈ 980.*
 
-With three APU or three Crystal Mainframes and a single Cooling Core, the rack passes 2,000 in under 30 seconds.
+With three APU or three Crystal Mainframes and a single Cooling Core, the rack passes 2,000 in 30 seconds at most.
 
-:::caution[Two quest numbers not to follow]
-The quest announces 1,920/s with two racks of APUs.<Ref id="Q10000" /> The code gives 960: the APU's base is 120, not 240.<Ref id="C10021 C10015" />
-It also recommends OC 1.44 and OV 1.03.<Ref id="Q10001" /> With 2 APU and 2 Cooling Cores, stable heat would pass 2,100, above the limit of 2,000: you lose the APUs.
-*Math: (84 × 1.44 × 1.03² − 40) ÷ (0.04 + 0.0013) ≈ 2,140.*
+:::caution[The quest setting only just holds]
+The quest announces 1,920/s with two racks of APUs.<Ref id="Q10000" /> The code confirms it: 2 × 960.<Ref id="C10021 C10015" />
+It also recommends OC 1.44 and OV 1.03.<Ref id="Q10001" /> You then go up to 2,526/s, but the heat settles around 1,995, for a limit of 2,000. The machine also asks for 583,217 EU/t: a single UV hatch is no longer enough.
+*Math: (80 × 1.44 × 1.03² − 40) ÷ (0.04 + 0.0012) ≈ 1,995. 131,072 × 1.44 × 1.03 × 3 A = 583,217.*
 :::
 
-To push an APU rack, raise OC alone to 1.2: 563/s and a heat of about 1,480. <Conseil />
+To push an APU rack, raise OC alone to 1.3: about 1,180/s and a heat of about 1,560. <Conseil /> One UV hatch is still enough. *Math: 131,072 × 1.3 × 3 A = 511,181 EU/t.*
 
 ### Power draw
 
@@ -107,6 +110,8 @@ The puzzle changes when the length crosses a step: 5 to 7 blocks, 8 to 10, 11 to
 
 It's 3 × 7 × 7.<Ref id="C10041" /> It needs 52 to 59 Computer Casing, 21 to 23 Advanced Computer Casing, 14 Computer Heat Vent and an Object Holder.<Ref id="C10042 C10043 C10044 C10078" /> Fiber and power come in at the center of the back face.<Ref id="C10045 C10103" />
 
+<Flux id="flux-tectech-recherche" legende="Nothing is stored between the two machines: the Quantum Computer must run for the whole research." />
+
 1. Put a blank data stick in the controller's slot.<Ref id="C10057" /> It's consumed at launch.<Ref id="C10047" />
 2. Put the item to study in the Object Holder. It's only consumed at the end.<Ref id="C10053" />
 3. Turn on the QC, then the station.
@@ -114,7 +119,7 @@ It's 3 × 7 × 7.<Ref id="C10041" /> It needs 52 to 59 Computer Casing, 21 to 23
 
 The Output Bus is mandatory.<Ref id="C10046" /> The quest still mentions the controller's interface.<Ref id="Q10005" />
 
-- **Duration.** Total computation ÷ computation received per second. The recipe's minimum rate must be met.<Ref id="C10051" /> Above it, every extra point speeds up the research. *With 960/s, the Mainframe takes 24,000 ÷ 960 = 25 seconds.*<Ref id="C4858" />
+- **Duration.** Total computation ÷ computation received per second. The recipe's minimum rate must be met.<Ref id="C10051" /> Above it, every extra point speeds up the research. *With 1,920/s, the Mainframe takes 24,000 ÷ 1,920 = 12.5, so 13 seconds.*<Ref id="C4858" />
 - **Power.** The research amperage multiplies its voltage.<Ref id="C10052" /> The Wetware Mainframe shows 50,000 EU/t at 4 A: plan for 200,000 EU/t.<Ref id="C4860 C10056" />
 - **Cut.** Without computation, the station holds for 20 ticks. Its progress then melts away over 80 ticks, then it stops.<Ref id="C10049 C10050" />
 - **Scanner mode.** A screwdriver click makes the station write the recipes of a regular Scanner. Computation equals the duration in ticks × 2^(tier − 1), with at least UV power.<Ref id="C10054 C10055" />
@@ -167,6 +172,10 @@ A 3 × 3 × 3 cube: a Superconducting Coil Block in the center, at least 5 High 
 
 ## Storing at scale
 
+The controllers need LuV circuits, even in EV: 2 for the LSC,<Ref id="C17805" /> 1 for the PSS, in its LFTR Control Circuit.<Ref id="C17806 C17807" /> The Nano Mainframe works. See [Storing and moving power](/en/energie/stocker-et-transporter/).
+
+<Flux id="flux-tectech-stock" legende="The choice depends on the blocks you can make, not on your voltage." />
+
 | | Lapotronic Supercapacitor (LSC) | Power Sub-Station (PSS) |
 |---|---|---|
 | Size | 5 × 5, 4 to 50 high<Ref id="C2233" /> | 5 × 5, 4 to 18 high<Ref id="C10121 C10122" /> |
@@ -190,7 +199,7 @@ There's one network per team.<Ref id="C10143" /> The rest is in [After UV](/en/p
 
 - **Receiving.** A simple hatch fills every 100 seconds, for the equivalent of 2 A continuous.<Ref id="C10140 C10141" /> If the network doesn't have the full amount requested, it receives nothing.<Ref id="C10142" />
 - **Sending.** Switch an LSC to wireless mode with a screwdriver. It takes a UHV capacitor or better, whose recipe is UV and needs Cosmic Neutronium.<Ref id="C10149 C10148" /> The Energized Wireless Dynamo Hatch comes much later, check its recipe in NEI.<Ref id="C10147" />
-- **Cost.** Even the ULV hatch is a UIV recipe: normal hatch, 2 SpaceTime wires, 1 dense Infinity plate, 1 Energised Tesseract and 4 circuits of the tier above.<Ref id="C10144" />
+- **Cost.** Even the ULV hatch is a UIV recipe: normal hatch, 1 Ameliorated Superconducting Coil, 2 SpaceTime wires, 1 dense Infinity plate, 1 Energised Tesseract, 4 circuits of the tier above and 500 L of Excited Dimensionally Transcendent Exotic Catalyst.<Ref id="C10144 C17802 C17803 C17804" />
 
 :::danger[The LSC threshold]
 Every 5 minutes, the LSC keeps 60,000 billion EU per UHV capacitor. It pours all the surplus into the network, or draws what it's missing from it.<Ref id="C10145 C10146" /> Each UHV capacitor also loses 1,000,000 EU/t.<Ref id="C10136" />
@@ -223,7 +232,7 @@ This total counts neither Energy Hatches nor buses. Put the casings on [autocraf
 ## Recommended
 
 <Recommande>
-- **A 5 long QC to start.** Its 960/s covers fifteen times the rate of the Wetware Mainframe, which asks for 64.<Ref id="C4859" />
+- **A 5 long QC to start.** With four APU, its 1,920/s covers thirty times the rate of the Wetware Mainframe, which asks for 64.<Ref id="C4859" />
 - **Racks with two circuits and two Cooling Cores**, OC and OV at 1. <Conseil />
 - **Turning the QC off between researches.** It draws power without storing anything.<Ref id="Q10003" />
 - **Laser amperage set to the real need.** The loss drops accordingly.<Ref id="C10096" />

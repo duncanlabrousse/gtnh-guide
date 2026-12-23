@@ -4,6 +4,7 @@ description: "Ce que chaque tier ouvre pour AE2, de l'IV à l'UMV, et comment ag
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -50,13 +51,15 @@ L'Artificial Universe ME Storage Cell vient après : module MK-III, tension UXV.
 
 Trois précisions :
 
-- **Fabriquer le module Space Assembler MK-I demande une tension UEV.**<Ref id="C10437" /> Ses recettes sont en UHV, mais tu ne les lances pas avant.
+- **Fabriquer le module Space Assembler MK-I demande une tension UEV.**<Ref id="C10437" /> Deux UHV Energy Hatches y suffisent, en fin d'UHV.<Ref id="C10612 C10613 C10614" />
 - **Le composant 16384k ne demande pas de carte bio à l'établi.** La recette de table prend 4 circuits UV et 4 composants 4096k.<Ref id="C10403" /> La carte bio ne sert que dans l'autre recette, au Circuit Assembler.<Ref id="C10466" />
 - **AE2 n'a pas de Quantum Computer dans ce pack.** Le bloc de ce nom sert au calcul des recherches : voir [TecTech et lasers](/avance/tectech-et-lasers/).
 
 ## Faire grandir la base, dans l'ordre
 
 La base complète utilise 89 canaux sur 384. Tu n'as rien à démonter : chaque étape s'ajoute à la précédente.
+
+<Flux id="flux-fin-etapes" legende="Deux branches avancent en parallèle : les canaux d'un côté, les machines de l'autre." />
 
 ### 1. IV : finis ton contrôleur
 
@@ -106,6 +109,8 @@ Ne pose pas aussi un Storage Bus du principal vers la zone. Chaque réseau verra
 Un sous-réseau devant un multibloc sert à ne pas mélanger deux recettes. Le Crafting Input fait ce tri seul : chaque pattern y est isolé des autres.<Ref id="C46" />
 
 <Schema id="fin-crafting-input" quantites={false} legende="Avant, le sous-réseau vert apporte objets et fluides. Après, un seul hatch reçoit les patterns. Crafting Input Bus en LuV pour les recettes sans fluide, Crafting Input Buffer en UEV pour les autres. Energy Hatch et maintenance ne sont pas dessinés." />
+
+<Flux id="flux-fin-remplacer" legende="Réponds pour chaque sous-réseau, une machine à la fois." />
 
 | Ton sous-réseau | Remplacement | Quand |
 |---|---|---|
@@ -170,6 +175,8 @@ Si tes machines sont toutes occupées, plus de cœurs ne change rien. <Conseil /
 ## Lancer de très gros crafts
 
 Une énorme commande passe quatre obstacles, dans cet ordre.
+
+<Flux id="flux-fin-commande" legende="Si la commande se fige, reprends les questions du haut vers le bas." />
 
 1. **Le calcul.** Le serveur y consacre 5 ms par tick, partagées entre toutes les commandes en calcul dans la dimension.<Ref id="C10450 C10451" /> Au-delà de 2 000 000 d'étapes, il abandonne.<Ref id="C10452 C10453" />
 2. **La place.** Le CPU doit avoir assez d'octets, et être libre.<Ref id="C58" />

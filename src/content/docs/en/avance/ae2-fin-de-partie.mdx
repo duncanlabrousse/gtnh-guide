@@ -4,6 +4,7 @@ description: "What each tier unlocks for AE2, from IV to UMV, and how to expand 
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -50,13 +51,15 @@ The Artificial Universe ME Storage Cell comes after: MK-III module, UXV voltage.
 
 Three details:
 
-- **Making the Space Assembler MK-I module takes UEV voltage.**<Ref id="C10437" /> Its recipes are in UHV, but you don't run them before that.
+- **Making the Space Assembler MK-I module takes UEV voltage.**<Ref id="C10437" /> Two UHV Energy Hatches are enough for it, at the end of UHV.<Ref id="C10612 C10613 C10614" />
 - **The 16384k component doesn't need a bio board in the crafting table.** The table recipe takes 4 UV circuits and 4 4096k components.<Ref id="C10403" /> The bio board is only used in the other recipe, in the Circuit Assembler.<Ref id="C10466" />
 - **AE2 has no Quantum Computer in this pack.** The block with that name is for research computation: see [TecTech and lasers](/en/avance/tectech-et-lasers/).
 
 ## Growing the base, in order
 
 The complete base uses 89 channels out of 384. You have nothing to tear down: each step adds to the previous one.
+
+<Flux id="flux-fin-etapes" legende="Two branches move forward in parallel: channels on one side, machines on the other." />
 
 ### 1. IV: finish your controller
 
@@ -106,6 +109,8 @@ Don't also place a Storage Bus from the main network toward the zone. Each netwo
 A subnet in front of a multiblock is there to avoid mixing two recipes. The Crafting Input does that sorting on its own: each pattern is isolated from the others in it.<Ref id="C46" />
 
 <Schema id="fin-crafting-input" quantites={false} legende="Before, the green subnet brings items and fluids. After, a single hatch receives the patterns. Crafting Input Bus in LuV for fluidless recipes, Crafting Input Buffer in UEV for the others. Energy Hatch and maintenance aren't drawn." />
+
+<Flux id="flux-fin-remplacer" legende="Answer for each subnet, one machine at a time." />
 
 | Your subnet | Replacement | When |
 |---|---|---|
@@ -170,6 +175,8 @@ If your machines are all busy, more cores change nothing. <Conseil /> Add machin
 ## Launching huge crafts
 
 A massive order goes through four obstacles, in this order.
+
+<Flux id="flux-fin-commande" legende="If the craft freezes, go through the questions again from top to bottom." />
 
 1. **The computation.** The server spends 5 ms per tick on it, shared between all the orders being computed in the dimension.<Ref id="C10450 C10451" /> Beyond 2,000,000 steps, it gives up.<Ref id="C10452 C10453" />
 2. **Room.** The CPU must have enough bytes, and be free.<Ref id="C58" />

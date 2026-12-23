@@ -29,6 +29,18 @@ export default defineConfig({
       sidebar: [
         { label: 'Accueil', translations: { en: 'Home' }, link: '/' },
         {
+          label: 'Méthode et bonnes pratiques',
+          translations: { en: 'Method and good practice' },
+          items: [
+            'methode/feuille-de-route',
+            'methode/bonnes-pratiques',
+            'methode/nei-et-quetes',
+            'methode/organiser-sa-base',
+            'methode/multiblocs',
+            'methode/automatiser',
+          ],
+        },
+        {
           label: 'Progression par phase', translations: { en: 'Progression by tier' },
           items: [
             'progression/age-de-pierre',
@@ -51,7 +63,7 @@ export default defineConfig({
         },
         {
           label: 'Énergie', translations: { en: 'Power' },
-          items: ['energie/choisir', 'energie/gaz-et-turbines', 'energie/nucleaire-et-fusion'],
+          items: ['energie/comprendre', 'energie/choisir', 'energie/stocker-et-transporter', 'energie/gaz-et-turbines', 'energie/nucleaire-et-fusion'],
         },
         {
           label: 'Lignes de production', translations: { en: 'Production lines' },
@@ -86,6 +98,31 @@ export default defineConfig({
         {
           label: 'Cultures (CropsNH)', translations: { en: 'Crops (CropsNH)' },
           items: ['cultures/bases', 'cultures/graines', 'cultures/automatiser'],
+        },
+        {
+          label: 'Abeilles',
+          translations: { en: 'Bees' },
+          items: ['abeilles/debuter', 'abeilles/croisements', 'abeilles/lesquelles', 'abeilles/industrialiser'],
+        },
+        {
+          label: 'Thaumcraft',
+          items: ['thaumcraft/debuter', 'thaumcraft/essentia-et-infusion', 'thaumcraft/automatiser', 'thaumcraft/fin-de-partie'],
+        },
+        {
+          label: 'Autres mods utiles',
+          translations: { en: 'Other useful mods' },
+          items: [
+            'mods/lesquels',
+            'mods/logistique',
+            'mods/outils-et-armures',
+            'mods/survie-et-nourriture',
+            'mods/forestry',
+            'mods/ordinateurs',
+            'mods/blood-magic',
+            'mods/botania',
+            'mods/witchery',
+            'mods/dimensions-et-boss',
+          ],
         },
         {
           label: 'Applied Energistics 2',

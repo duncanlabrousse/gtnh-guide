@@ -1,0 +1,413 @@
+{
+  "flux-pps": {
+    "titre": "Le PPS : le chlore tourne en rond",
+    "alt": "Le Benzene et le Chlorine donnent du Dichlorobenzene, qui réagit avec le Sodium Sulfide et l'Oxygen pour faire le PPS. L'acide et le sel rendus passent à l'électrolyse et redonnent le Chlorine et le Sodium.",
+    "noeuds": {
+      "bz": {
+        "t": "Benzene",
+        "s": "1 000 L",
+        "g": "entree"
+      },
+      "di": {
+        "t": "LCR, circuit 2",
+        "s": "1 000 L de Dichlorobenzene"
+      },
+      "su": {
+        "t": "Sulfur Dust",
+        "s": "1 poudre",
+        "g": "entree"
+      },
+      "ss": {
+        "t": "Chemical Reactor",
+        "s": "3 Sodium Sulfide, avec le sodium du sel"
+      },
+      "ox": {
+        "t": "Oxygen",
+        "s": "8 000 L",
+        "g": "entree"
+      },
+      "pp": {
+        "t": "LCR",
+        "s": "réaction du PPS"
+      },
+      "el": {
+        "t": "Electrolyzer",
+        "s": "sel et acide"
+      },
+      "so": {
+        "t": "PPS",
+        "s": "1 500 L",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "bz",
+        "di"
+      ],
+      [
+        "su",
+        "ss"
+      ],
+      [
+        "di",
+        "pp"
+      ],
+      [
+        "ss",
+        "pp"
+      ],
+      [
+        "ox",
+        "pp"
+      ],
+      [
+        "pp",
+        "so"
+      ],
+      [
+        "pp",
+        "el",
+        "4 Salt"
+      ],
+      [
+        "di",
+        "el",
+        "acide"
+      ],
+      [
+        "el",
+        "di",
+        "Chlorine",
+        "retour"
+      ]
+    ]
+  },
+  "flux-pbi": {
+    "titre": "Le PBI et ses boucles",
+    "alt": "Deux branches partent du Benzene et se rejoignent dans la dernière réaction. Le Phenol, le Chlorine et le Sulfuric Acid reviennent au départ de leur étape.",
+    "noeuds": {
+      "b1": {
+        "t": "Benzene",
+        "g": "entree"
+      },
+      "s1": {
+        "t": "1. Chlorobenzene"
+      },
+      "na": {
+        "t": "Nitric Acid",
+        "g": "entree"
+      },
+      "s2": {
+        "t": "2. Nitration Mixture",
+        "s": "Mixer, Sulfuric Acid rendu"
+      },
+      "s3": {
+        "t": "3. Nitrochlorobenzene"
+      },
+      "s4": {
+        "t": "4. Dichlorobenzidine",
+        "s": "1 Copper pour 9 000 L"
+      },
+      "am": {
+        "t": "Ammonia et Zinc",
+        "g": "entree"
+      },
+      "s5": {
+        "t": "5. Diaminobenzidine"
+      },
+      "b2": {
+        "t": "Benzene et Methane",
+        "g": "entree"
+      },
+      "s6": {
+        "t": "6. Dimethylbenzene"
+      },
+      "s7": {
+        "t": "7. Phthalic Acid",
+        "s": "Oxygen, Potassium Dichromate"
+      },
+      "s8": {
+        "t": "8. Diphenyl Isophtalate"
+      },
+      "s9": {
+        "t": "9. Réaction finale",
+        "s": "1 000 L de chaque"
+      },
+      "pb": {
+        "t": "PBI",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "b1",
+        "s1"
+      ],
+      [
+        "na",
+        "s2"
+      ],
+      [
+        "s1",
+        "s3"
+      ],
+      [
+        "s2",
+        "s3"
+      ],
+      [
+        "s3",
+        "s4"
+      ],
+      [
+        "s4",
+        "s5"
+      ],
+      [
+        "am",
+        "s5"
+      ],
+      [
+        "b2",
+        "s6"
+      ],
+      [
+        "s6",
+        "s7"
+      ],
+      [
+        "s7",
+        "s8"
+      ],
+      [
+        "s5",
+        "s9"
+      ],
+      [
+        "s8",
+        "s9"
+      ],
+      [
+        "s9",
+        "pb"
+      ],
+      [
+        "s9",
+        "s8",
+        "Phenol",
+        "retour"
+      ],
+      [
+        "s5",
+        "s1",
+        "Chlorine",
+        "retour"
+      ]
+    ]
+  },
+  "flux-kevlar": {
+    "titre": "La fin de la chaîne du Kevlar",
+    "alt": "Le cristal liquide devient des fibres, puis un tissu. Le tissu trempé dans la résine donne la plaque ; la résine est l'ingrédient le plus demandé.",
+    "noeuds": {
+      "pa": {
+        "t": "ParaPhenylenediamine",
+        "s": "9 poudres",
+        "g": "entree"
+      },
+      "te": {
+        "t": "Terephthaloyl Chloride",
+        "s": "9 poudres",
+        "g": "entree"
+      },
+      "me": {
+        "t": "N-Methyl-2-Pyrrolidone",
+        "s": "1 000 L, et 1 Calcium Chloride",
+        "g": "entree"
+      },
+      "lc": {
+        "t": "LCR UV, circuit 1",
+        "s": "9 000 L de cristal liquide"
+      },
+      "fs": {
+        "t": "Fluid Solidifier",
+        "s": "Spinneret, 144 L pour 8 fibres"
+      },
+      "as": {
+        "t": "Assembler",
+        "s": "1 Woven Kevlar"
+      },
+      "re": {
+        "t": "Polyurethane Resin",
+        "s": "1 000 L par plaque, LCR UV",
+        "g": "verrou"
+      },
+      "cb": {
+        "t": "Chemical Bath"
+      },
+      "pl": {
+        "t": "1 plaque de Kevlar",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "pa",
+        "lc"
+      ],
+      [
+        "te",
+        "lc"
+      ],
+      [
+        "me",
+        "lc"
+      ],
+      [
+        "lc",
+        "fs"
+      ],
+      [
+        "fs",
+        "as"
+      ],
+      [
+        "as",
+        "cb"
+      ],
+      [
+        "re",
+        "cb"
+      ],
+      [
+        "cb",
+        "pl"
+      ]
+    ]
+  },
+  "flux-radox": {
+    "titre": "Le Radox et ses coupes recyclées",
+    "alt": "Le Raw Radox est distillé en plusieurs coupes. Le Heavy redevient du Light et le Light redevient du Super Light, qui est craqué puis distillé en Radox Gas avant la réaction finale.",
+    "noeuds": {
+      "ba": {
+        "t": "Barnarda C Logs",
+        "s": "64, et 1 000 L de Xenoxene",
+        "g": "entree"
+      },
+      "py": {
+        "t": "Pyrolyse Oven",
+        "s": "1 000 L de Raw Radox"
+      },
+      "d1": {
+        "t": "Distillation Tower",
+        "s": "5 000 L par recette"
+      },
+      "hv": {
+        "t": "Heavy Radox",
+        "g": "produit"
+      },
+      "c1": {
+        "t": "Oil Cracker",
+        "s": "100 L donnent 20 L"
+      },
+      "li": {
+        "t": "Light Radox",
+        "g": "produit"
+      },
+      "c2": {
+        "t": "Oil Cracker",
+        "s": "100 L donnent 50 L"
+      },
+      "sl": {
+        "t": "Super Light Radox",
+        "g": "produit"
+      },
+      "c3": {
+        "t": "Oil Cracker",
+        "s": "plasma de Silver"
+      },
+      "d2": {
+        "t": "Distillation Tower",
+        "s": "1 000 L donnent 100 L"
+      },
+      "pl": {
+        "t": "Plasmas",
+        "s": "Oxygen et Titanium",
+        "g": "entree"
+      },
+      "re": {
+        "t": "LCR, circuit 2",
+        "s": "2 160 L de Radox Gas"
+      },
+      "po": {
+        "t": "Radox Polymer",
+        "s": "720 L",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ba",
+        "py"
+      ],
+      [
+        "py",
+        "d1"
+      ],
+      [
+        "d1",
+        "hv"
+      ],
+      [
+        "d1",
+        "li"
+      ],
+      [
+        "d1",
+        "sl"
+      ],
+      [
+        "hv",
+        "c1"
+      ],
+      [
+        "c1",
+        "li"
+      ],
+      [
+        "li",
+        "c2"
+      ],
+      [
+        "c2",
+        "sl"
+      ],
+      [
+        "sl",
+        "c3"
+      ],
+      [
+        "c3",
+        "d2"
+      ],
+      [
+        "d2",
+        "re"
+      ],
+      [
+        "pl",
+        "re"
+      ],
+      [
+        "re",
+        "po"
+      ],
+      [
+        "d2",
+        "li",
+        "200 L",
+        "retour"
+      ]
+    ]
+  }
+}

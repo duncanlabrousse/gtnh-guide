@@ -1,0 +1,242 @@
+{
+  "flux-iv-puissance": {
+    "titre": "Ce que comptent tes Energy Hatches",
+    "alt": "Les Energy Hatches donnent trois valeurs : la puissance, la somme des tensions et leur moyenne. La somme fixe le maximum de parallèles, la moyenne fixe le tier de recette accepté, et l'overclock prend la puissance qui reste.",
+    "noeuds": {
+      "h": {
+        "t": "Energy Hatches",
+        "s": "deux ordinaires au moins",
+        "g": "entree"
+      },
+      "p": {
+        "t": "Puissance comptée",
+        "s": "2 A par hatch"
+      },
+      "s": {
+        "t": "Somme des tensions"
+      },
+      "m": {
+        "t": "Moyenne des tensions"
+      },
+      "pa": {
+        "t": "Parallèles",
+        "s": "passent en premier"
+      },
+      "r": {
+        "t": "Tier de recette accepté",
+        "s": "un tier de tolérance",
+        "g": "verrou"
+      },
+      "o": {
+        "t": "Overclock",
+        "s": "× 4 en EU/t, durée ÷ 2",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "h",
+        "p"
+      ],
+      [
+        "h",
+        "s"
+      ],
+      [
+        "h",
+        "m"
+      ],
+      [
+        "p",
+        "pa",
+        "limite"
+      ],
+      [
+        "s",
+        "pa",
+        "maximum"
+      ],
+      [
+        "m",
+        "r"
+      ],
+      [
+        "pa",
+        "o",
+        "puissance restante"
+      ]
+    ]
+  },
+  "flux-iv-couple": {
+    "titre": "Le couple Volcanus et Cryogenic Freezer",
+    "alt": "Le Volcanus change les poudres en lingots chauds et consomme du Pyrotheum. Le Cryogenic Freezer les refroidit et consomme du Cryotheum.",
+    "noeuds": {
+      "po": {
+        "t": "Poudres d'alliage",
+        "s": "et gaz de l'EBF",
+        "g": "entree"
+      },
+      "py": {
+        "t": "Pyrotheum",
+        "s": "10 L/s",
+        "g": "entree"
+      },
+      "vo": {
+        "t": "Volcanus",
+        "s": "8 parallèles, ses 16 coils sans bonus"
+      },
+      "ch": {
+        "t": "Lingots chauds",
+        "g": "produit"
+      },
+      "cr": {
+        "t": "Cryotheum",
+        "s": "10 L/s, hatch dédiée",
+        "g": "entree"
+      },
+      "fr": {
+        "t": "Cryogenic Freezer",
+        "s": "16 parallèles"
+      },
+      "li": {
+        "t": "Lingots froids",
+        "s": "vers le réseau principal",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "po",
+        "vo"
+      ],
+      [
+        "py",
+        "vo"
+      ],
+      [
+        "vo",
+        "ch"
+      ],
+      [
+        "ch",
+        "fr"
+      ],
+      [
+        "cr",
+        "fr"
+      ],
+      [
+        "fr",
+        "li"
+      ]
+    ]
+  },
+  "flux-iv-achats": {
+    "titre": "Ce qui débloque quoi",
+    "alt": "L'Alloy Blast Smelter alimenté en EV donne l'Industrial Electrolyzer et l'Industrial Mixer. L'Iridium ouvre les hatches IV et le Laser Engraver, les circuits ZPM ouvrent le Volcanus et le Cryogenic Freezer, et l'Assembly Line ouvre les Mega.",
+    "noeuds": {
+      "ce": {
+        "t": "Industrial Centrifuge",
+        "s": "fin d'EV",
+        "g": "entree"
+      },
+      "ab": {
+        "t": "Alloy Blast Smelter",
+        "s": "deux Energy Hatches EV"
+      },
+      "el": {
+        "t": "Industrial Electrolyzer",
+        "s": "demande de la Stellite"
+      },
+      "mi": {
+        "t": "Industrial Mixer",
+        "s": "demande du Maraging Steel"
+      },
+      "ir": {
+        "t": "Iridium",
+        "g": "verrou"
+      },
+      "hi": {
+        "t": "Energy Hatches IV",
+        "s": "d'abord sur l'ABS"
+      },
+      "ni": {
+        "t": "Nitinol 60",
+        "s": "recette IV de l'ABS",
+        "g": "produit"
+      },
+      "la": {
+        "t": "Hyper-Intensity Laser Engraver"
+      },
+      "zp": {
+        "t": "Circuits ZPM",
+        "s": "un Computer Cube par machine",
+        "g": "verrou"
+      },
+      "vo": {
+        "t": "Volcanus et Cryogenic Freezer",
+        "s": "fin d'IV"
+      },
+      "as": {
+        "t": "Assembly Line",
+        "s": "recette LuV",
+        "g": "verrou"
+      },
+      "me": {
+        "t": "Mega Chemical Reactor",
+        "s": "64 Large Chemical Reactors",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ce",
+        "ab",
+        "puis"
+      ],
+      [
+        "ab",
+        "el"
+      ],
+      [
+        "ab",
+        "mi"
+      ],
+      [
+        "ab",
+        "hi",
+        "puis"
+      ],
+      [
+        "ir",
+        "hi"
+      ],
+      [
+        "hi",
+        "ni"
+      ],
+      [
+        "ni",
+        "la"
+      ],
+      [
+        "la",
+        "vo",
+        "puis"
+      ],
+      [
+        "zp",
+        "vo"
+      ],
+      [
+        "vo",
+        "me",
+        "puis"
+      ],
+      [
+        "as",
+        "me"
+      ]
+    ]
+  }
+}

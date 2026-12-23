@@ -4,6 +4,7 @@ description: "Data Sticks, Data Bank, bus and fluid order, AE2 subnet, LuV to UV
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -36,6 +37,8 @@ The Data Stick goes in the Scanner's special slot, the item to study in the inpu
 | LuV | the same part in IV | 1 min, EV | <Ref id="C8435 C8438" /> |
 | ZPM | the same part in LuV | 1 min, IV | <Ref id="C8436 C8439" /> |
 | UV | the same part in ZPM | 1 min, LuV | <Ref id="C8437 C8440" /> |
+
+<Flux id="flux-al-scans" legende="The Scanner tier goes up one step each time. The Data Stick then goes into the Assembly Line." />
 
 So to open up a tier, you need one of each part from the previous tier, on top of your production.
 
@@ -82,6 +85,8 @@ Ingredient number 1 is looked for in bus number 1, number 2 in bus number 2.<Ref
 
 ## Choosing the AE2 method
 
+<Flux id="flux-al-methode" legende="Two methods are enough for the whole game, from IV to UV." />
+
 | Method | From | Recipes | Limit | Source |
 |---|---|---|---|---|
 | Priority subnet, ULV buses | IV | all | one batch at a time | <Ref id="C8420 C37" /> |
@@ -97,6 +102,8 @@ Ingredient number 1 is looked for in bus number 1, number 2 in bus number 2.<Ref
 <Schema id="assembly-line-sous-reseau" legende="The green subnet runs under the machine: one Storage Bus per Input Bus, one Fluid Storage Bus per Input Hatch. The main network, in cyan, holds the patterns and collects the parts." />
 
 ### Why it works
+
+<Flux id="flux-al-priorites" legende="Three buses and one hatch are drawn. The next ones go down the same way: 97, 96, 95." />
 
 1. The Interface delivers the ingredients one by one, in pattern order.<Ref id="C8423 C8424" />
 2. They enter the subnet's storage, which fills the highest priority first.<Ref id="C8425 C37" />
@@ -163,6 +170,8 @@ Each recipe takes 30 s and gives one part.<Ref id="C8509" /> LuV parts are IV re
 **Aim for 12 slices**: this whole table fits, as does the UV Energy Hatch with its 10 items.<Ref id="C8511" /> The quest says 11 slices cover 80% of recipes.<Ref id="Q8408" />
 
 *Math: a LuV Field Generator takes 4 motors, 4 Emitters and itself, so 9 recipes of 30 s, which is 4 min 30 on a single line.*
+
+<Flux id="flux-al-field" legende="Nine recipes for a single part. ZPM circuits are the real blocker." />
 
 ### What changes from one tier to the next
 

@@ -4,6 +4,7 @@ description: The naquadah line in 2.9.3, from ore to the three metals and Triniu
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -45,6 +46,8 @@ As a fallback, 9 Naquadah dust in the Centrifuge give 2 Enriched-Naquadah Oxide 
 
 ## Step 1: the Naquadah line
 
+<Flux id="flux-naquadah-ligne" legende="Dotted, what comes back. Prepare the three side reagents before the first cycle." />
+
 | Step | Machine | Inputs | Outputs | Time, tier | Ref. |
 |---|---|---|---|---|---|
 | 1. Attack | EBF, 3,000 K, circuit 1 | 2 Naquadah Oxide Mixture, 3,000 L of Fluoroantimonic Acid | 2,000 L of Low Quality Naquadah Emulsion, 4 Titanium Trifluoride | 5 s, HV | <Ref id="C9020 C9021 C9022 C9023 C9024" /> |
@@ -57,7 +60,7 @@ As a fallback, 9 Naquadah dust in the Centrifuge give 2 Enriched-Naquadah Oxide 
 
 | You want | Recipe | Note |
 |---|---|---|
-| An ingot | EBF: 3 Naquadahine, 1 Carbon, 2 s, IV, 5,000 K<Ref id="C9049 C9050" /> | Hot ingot: 16 s of IV Vacuum Freezer<Ref id="C9051" /> |
+| An ingot | EBF: 3 Naquadahine, 1 Carbon, 2 s, IV, 5,000 K<Ref id="C9049 C9050" /> | Hot ingot: 16 s of IV Vacuum Freezer.<Ref id="C9051" /> Also gives 1,000 L of Carbon Dioxide: plan an Output Hatch<Ref id="C17801" /> |
 | A dust | LCR: 3 Naquadahine, 4 Sodium, 5 s, EV. Also returns 6 Sodium Oxide<Ref id="C9052 C9053 C9054" /> | No furnace, no freezing: take this one for Naquadah Alloy <Conseil /> |
 | A silicon boule | EBF: 3 Naquadahine directly<Ref id="C9055" /> | Faster than with ingots<Ref id="Q9008" /> |
 
@@ -85,6 +88,8 @@ It's a solvent: it goes round in circles without getting lost.<Ref id="Q9001" />
    *For 8,000 L: 16 Sodium, 48,000 L of Seed Oil, 128 Hydrogen cells, 8,000 L of Phosphoric Acid, 16,000 L of Ethanol.*
 
 ## Closing the loops
+
+<Flux id="flux-naquadah-acide" legende="HF is Hydrofluoric Acid, made from the Titanium Trifluoride the line gives back. Steps a, b and c are those of the acid table." />
 
 | Output | Machine | What comes back | Ref. |
 |---|---|---|---|
@@ -186,6 +191,8 @@ Graphite and Beryllium dust bring the energy down by 10 MeV apiece. The machine 
 
 A clearly shorter line.<Ref id="Q9002" /> It reuses the P-507.
 
+<Flux id="flux-naquadah-enriched" legende="The sludges kept since LuV go straight into the Neutron Activator." />
+
 | Step | Machine | Inputs | Outputs | Time, tier | Ref. |
 |---|---|---|---|---|---|
 | 1 | LCR | 4 Enriched-Naquadah Oxide Mixture, 1,000 L of P-507, 18,000 L of Sulfuric Acid | 4,000 L of Enriched-Naquadah-Rich Solution, 1,000 L of Waste Liquid, 1 Naquadah Oxide Mixture, 1 Trinium Sulphate | 20 s, EV | <Ref id="C9110 C9111 C9112 C9113 C9114 C9115 C9116" /> |
@@ -204,6 +211,8 @@ The 512 dust recommended in [ZPM](/en/progression/zpm/) need 683 oxides and 2 mi
 ## Step 3: Naquadria
 
 The only one of the three with a real loop back into itself.<Ref id="Q9011" />
+
+<Flux id="flux-naquadria" legende="Dotted, the distilled solution that returns to the Neutron Activator: without it, you lose more than half the metal." />
 
 | Step | Machine | Inputs | Outputs | Time, tier | Ref. |
 |---|---|---|---|---|---|

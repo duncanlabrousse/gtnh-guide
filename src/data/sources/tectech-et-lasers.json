@@ -149,9 +149,9 @@
   "C10021": {
     "depot": "gt5u",
     "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
-    "extrait": "new RackComponent(getModItem(OpenComputers.ID, \"item\", 1, 102), 120, 42, -1f, 2000, true); // APU T3",
-    "fait": "APU (Tier 3) : 120 de calcul, 42 de chaleur, limite 2 000",
-    "ligne": 300
+    "extrait": "new RackComponent(getModItem(OpenComputers.ID, \"item\", 1, 103), 240, 40, -1f, 2000, true); // APU Creative",
+    "fait": "Objet 103, nommé APU (Tier 3) en jeu : 240 de calcul, 40 de chaleur, limite 2 000",
+    "ligne": 301
   },
   "C10022": {
     "depot": "gt5u",
@@ -850,7 +850,7 @@
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/QuantumMechanics-AAAAAAAAAAAAAAAAAAAKiw==.json",
     "extrait": "adjust the overclock and overvolt values to 1.44 and 1.03",
-    "fait": "La quête conseille 1,44 et 1,03",
+    "fait": "La quête conseille 1,44 et 1,03, pour 2 526 de calcul par seconde et 583 217 EU/t",
     "ligne": 20
   },
   "Q10002": {
@@ -915,5 +915,47 @@
     "extrait": "Clicking on one button and then another will switch the states",
     "fait": "Puzzle : cliquer deux boutons échange deux cases",
     "ligne": 24
+  },
+  "C17802": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "new ItemStack(compactFusionCoil, 1),",
+    "fait": "Hatch sans fil : 1 bloc compactFusionCoil de variante 0",
+    "ligne": 7047
+  },
+  "C17803": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/goodgenerator/lang/en_US.lang",
+    "extrait": "compactFusionCoil.0.name=Ameliorated Superconducting Coil",
+    "fait": "La variante 0 se nomme Ameliorated Superconducting Coil",
+    "ligne": 58
+  },
+  "C17804": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.ExcitedDTEC.getFluid(500))",
+    "fait": "Hatch sans fil : 500 L d'Excited Dimensionally Transcendent Exotic Catalyst",
+    "ligne": 7052
+  },
+  "C17805": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/recipeLoaders/Crafting.java",
+    "extrait": "ItemList.Circuit_Chip_PIC.get(1L), 'C', OrePrefixes.circuit.get(Materials.LuV), 'B',",
+    "fait": "Contrôleur du Lapotronic Supercapacitor : 2 circuits LuV",
+    "ligne": 46
+  },
+  "C17806": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesCustom.java",
+    "extrait": "GregtechItemList.LFTRControlCircuit, 'C', GregtechItemList.Casing_Power_SubStation, 'D',",
+    "fait": "Contrôleur de la Power Sub-Station : 1 LFTR Control Circuit",
+    "ligne": 660
+  },
+  "C17807": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesCustom.java",
+    "extrait": ".itemOutputs(GregtechItemList.LFTRControlCircuit.get(1))",
+    "fait": "LFTR Control Circuit : 1 circuit LuV et 1 Field Generator HV, Assembler HV",
+    "ligne": 527
   }
 }

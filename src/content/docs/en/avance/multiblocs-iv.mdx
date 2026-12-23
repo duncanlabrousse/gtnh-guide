@@ -4,6 +4,7 @@ description: Which multiblocks replace your single block machines from late EV t
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -20,6 +21,8 @@ import Sources from '../../../../components/Sources.astro';
 ## Multiblock power
 
 Three rules explain everything else.
+
+<Flux id="flux-iv-puissance" legende="From top to bottom: parallels take their share first, overclock takes the rest." />
 
 1. **Hatches.** A single ordinary Energy Hatch: 1 A counted. Two or more: every amp counts, at 2 A per hatch.<Ref id="C8201 C2227" />
 2. **Parallels.** A parallel is one more recipe in the same cycle. Their maximum often depends on tier, and that tier is read from the **sum** of the hatch voltages.<Ref id="C8213 C8202" /> Available power can lower it.<Ref id="C8204" />
@@ -130,6 +133,8 @@ As a result: Nitinol 60 is an IV recipe.<Ref id="C8302 C8303" /> It needs a real
 
 They work as a pair: the first outputs hot ingots, the second cools them. Both take a Computer Cube, so 2 ZPM circuits each.<Ref id="C8316 C8325 C8318" />
 
+<Flux id="flux-iv-couple" legende="Each machine has its own fluid: if either one runs out, the chain stops." />
+
 | | Volcanus | Cryogenic Freezer |
 |---|---|---|
 | Maximum throughput against the base machine | 17.6 times | 48 times |
@@ -159,6 +164,8 @@ None of them is an IV purchase. All go through the [Assembly Line](/en/avance/as
 The Mega Chemical Reactor is the first one to aim for: LuV and ZPM run on chemistry.<Conseil /> It accepts multi-amp hatches; only laser hatches require UV glass there.<Ref id="C8345" />
 
 ## Buying order
+
+<Flux id="flux-iv-achats" legende="In red, what blocks you: Iridium, then ZPM circuits, then the Assembly Line." />
 
 1. **Late EV: the Industrial Centrifuge**, then the ore machines if your stock depends on them. Bending Machine when plates are the bottleneck.
 2. **Entering IV: the Alloy Blast Smelter**, with two EV Energy Hatches. Build the workshop below right away.

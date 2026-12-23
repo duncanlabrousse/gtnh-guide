@@ -1,0 +1,391 @@
+{
+  "flux-cristal-culture": {
+    "titre": "La culture des Raw Crystal Chips",
+    "alt": "Une première puce sort de l'Autoclave avec 10 % de chance. Le Forge Hammer la casse en neuf morceaux, l'Autoclave en refait neuf puces : huit partent en production et une retourne au Forge Hammer.",
+    "noeuds": {
+      "ge": {
+        "t": "Exquisite Emerald ou Olivine",
+        "s": "et 16 L d'Europium",
+        "g": "entree"
+      },
+      "a1": {
+        "t": "Autoclave HV",
+        "s": "10 % de réussite, 10 min"
+      },
+      "pu": {
+        "t": "1 Raw Crystal Chip",
+        "g": "produit"
+      },
+      "fh": {
+        "t": "Forge Hammer HV"
+      },
+      "pa": {
+        "t": "9 Raw Crystal Chip Parts",
+        "g": "produit"
+      },
+      "eu": {
+        "t": "Europium",
+        "s": "144 L, soit 1 lingot",
+        "g": "entree"
+      },
+      "a2": {
+        "t": "Autoclave HV",
+        "s": "9 × 10 min, réussite sûre"
+      },
+      "ne": {
+        "t": "9 Raw Crystal Chips",
+        "g": "produit"
+      },
+      "so": {
+        "t": "8 puces",
+        "s": "vers la production",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ge",
+        "a1",
+        "mise en route"
+      ],
+      [
+        "a1",
+        "pu"
+      ],
+      [
+        "pu",
+        "fh"
+      ],
+      [
+        "fh",
+        "pa"
+      ],
+      [
+        "pa",
+        "a2"
+      ],
+      [
+        "eu",
+        "a2"
+      ],
+      [
+        "a2",
+        "ne"
+      ],
+      [
+        "ne",
+        "so"
+      ],
+      [
+        "ne",
+        "fh",
+        "1 puce",
+        "retour"
+      ]
+    ]
+  },
+  "flux-cristal-puces": {
+    "titre": "De la puce au processeur : cinq gravures",
+    "alt": "La puce passe par un EBF puis par des lasers de plus en plus forts. Chaque étape donne une puce qui sert à un circuit différent.",
+    "noeuds": {
+      "ra": {
+        "t": "Raw Crystal Chip",
+        "g": "entree"
+      },
+      "en": {
+        "t": "EBF, 5 000 K",
+        "s": "Engraved Crystal Chip"
+      },
+      "cp": {
+        "t": "Laser LuV, lentille verte",
+        "s": "Crystal Processing Unit"
+      },
+      "p1": {
+        "t": "Crystal et Wetware Processors",
+        "g": "sortie"
+      },
+      "so": {
+        "t": "Laser ZPM, lentille bleue",
+        "s": "Crystal SoC"
+      },
+      "p2": {
+        "t": "Crystal Processor",
+        "s": "recette courte",
+        "g": "sortie"
+      },
+      "ad": {
+        "t": "Laser ZPM, lentille verte",
+        "s": "Raw Advanced Crystal Chip"
+      },
+      "p3": {
+        "t": "Bioware Processor",
+        "g": "sortie"
+      },
+      "li": {
+        "t": "Laser UV, lentille diamant",
+        "s": "Living Crystal Chip"
+      },
+      "p4": {
+        "t": "Wetware Processor",
+        "s": "recette courte",
+        "g": "sortie"
+      },
+      "lu": {
+        "t": "Gemme de LuAG au cérium",
+        "s": "en UV, 16 puces d'un coup",
+        "g": "entree"
+      }
+    },
+    "liens": [
+      [
+        "ra",
+        "en"
+      ],
+      [
+        "en",
+        "cp"
+      ],
+      [
+        "cp",
+        "so"
+      ],
+      [
+        "cp",
+        "p1"
+      ],
+      [
+        "so",
+        "ad"
+      ],
+      [
+        "so",
+        "p2"
+      ],
+      [
+        "ad",
+        "li"
+      ],
+      [
+        "ad",
+        "p3"
+      ],
+      [
+        "li",
+        "p4"
+      ],
+      [
+        "lu",
+        "so"
+      ],
+      [
+        "lu",
+        "ad"
+      ]
+    ]
+  },
+  "flux-wetware-cellules": {
+    "titre": "Les deux boucles de culture",
+    "alt": "Le Growth Medium stérile donne les Stemcells et rend du Bacterial Sludge, qui retourne au Bacterial Vat. Le Bio Medium stérile donne les Biocells et rend du Mutagen, qui y retourne aussi.",
+    "noeuds": {
+      "ba": {
+        "t": "Bacteria",
+        "s": "premier milieu",
+        "g": "entree"
+      },
+      "v1": {
+        "t": "Bacterial Vat",
+        "s": "Growth Medium"
+      },
+      "f1": {
+        "t": "Fluid Heater IV",
+        "s": "Growth Medium stérile"
+      },
+      "cr": {
+        "t": "Cristaux et Osmiridium",
+        "s": "4 et 2",
+        "g": "entree"
+      },
+      "r1": {
+        "t": "Réacteur LuV, 30 s",
+        "s": "1 000 L de milieu"
+      },
+      "st": {
+        "t": "64 Stemcells",
+        "g": "produit"
+      },
+      "nc": {
+        "t": "NeuroCPU",
+        "s": "16 Stemcells",
+        "g": "sortie"
+      },
+      "v2": {
+        "t": "Bacterial Vat",
+        "s": "Bio Medium"
+      },
+      "f2": {
+        "t": "Fluid Heater LuV",
+        "s": "Bio Medium stérile"
+      },
+      "co": {
+        "t": "Cosmic Neutronium Dust",
+        "s": "4",
+        "g": "entree"
+      },
+      "r2": {
+        "t": "Réacteur UV, 60 s",
+        "s": "32 Stemcells, 2 000 L"
+      },
+      "bi": {
+        "t": "32 Biocells",
+        "s": "vers le Bioware",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ba",
+        "v1"
+      ],
+      [
+        "v1",
+        "f1"
+      ],
+      [
+        "f1",
+        "r1"
+      ],
+      [
+        "cr",
+        "r1"
+      ],
+      [
+        "r1",
+        "st"
+      ],
+      [
+        "st",
+        "nc"
+      ],
+      [
+        "st",
+        "v2",
+        "culture"
+      ],
+      [
+        "v2",
+        "f2"
+      ],
+      [
+        "f2",
+        "r2"
+      ],
+      [
+        "co",
+        "r2"
+      ],
+      [
+        "r2",
+        "bi"
+      ],
+      [
+        "r1",
+        "v1",
+        "Sludge",
+        "retour"
+      ],
+      [
+        "r2",
+        "v1",
+        "Mutagen",
+        "retour"
+      ]
+    ]
+  },
+  "flux-imprint": {
+    "titre": "Fabriquer un imprint, puis la CAL",
+    "alt": "Un exemplaire du circuit est coupé au Cutting Machine. Deux plaques gravées au laser et deux Prasiolites l'entourent à l'établi pour donner l'imprint, que la CAL garde.",
+    "noeuds": {
+      "ci": {
+        "t": "Un exemplaire du circuit",
+        "s": "fait au Circuit Assembler",
+        "g": "entree"
+      },
+      "cu": {
+        "t": "Cutting Machine IV",
+        "s": "Slicer Blade gardée, 15 s"
+      },
+      "po": {
+        "t": "Poudres",
+        "s": "1 Magneto Resonatic, 4 Circuit Compound MK3",
+        "g": "entree"
+      },
+      "fp": {
+        "t": "Forming Press HV",
+        "s": "Raw Imprint Supporting Board"
+      },
+      "la": {
+        "t": "Laser EV, lentille jaune",
+        "s": "576 L de Soldering Alloy"
+      },
+      "pr": {
+        "t": "2 Exquisite Prasiolites",
+        "g": "entree"
+      },
+      "et": {
+        "t": "Établi",
+        "s": "circuit coupé et 2 plaques"
+      },
+      "im": {
+        "t": "Imprint",
+        "g": "produit"
+      },
+      "ca": {
+        "t": "Circuit Assembly Line",
+        "s": "imprint définitif"
+      },
+      "so": {
+        "t": "16 circuits par recette",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ci",
+        "cu"
+      ],
+      [
+        "cu",
+        "et"
+      ],
+      [
+        "po",
+        "fp"
+      ],
+      [
+        "fp",
+        "la"
+      ],
+      [
+        "la",
+        "et",
+        "2 plaques"
+      ],
+      [
+        "pr",
+        "et"
+      ],
+      [
+        "et",
+        "im"
+      ],
+      [
+        "im",
+        "ca"
+      ],
+      [
+        "ca",
+        "so"
+      ]
+    ]
+  }
+}

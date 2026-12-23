@@ -1,0 +1,433 @@
+{
+  "flux-monazite-debut": {
+    "titre": "Monazite, première moitié : du minerai au concentré",
+    "alt": "Le minerai est attaqué à l'acide, dilué, tamisé puis nitré. Trois passages au tamis et un bain mènent au Hydroxide Concentrate, avec des sous-produits à garder.",
+    "noeuds": {
+      "mi": {
+        "t": "Crushed Monazite Ore",
+        "s": "et Nitric Acid",
+        "g": "entree"
+      },
+      "di": {
+        "t": "Digester",
+        "s": "800 K"
+      },
+      "sa": {
+        "t": "Eau et Saltpeter",
+        "s": "eau : 10 pour 1",
+        "g": "entree"
+      },
+      "dt": {
+        "t": "Dissolution Tank",
+        "s": "circuit 1"
+      },
+      "s1": {
+        "t": "Tamis"
+      },
+      "mx": {
+        "t": "Mixer",
+        "s": "6 000 L d'eau"
+      },
+      "hz": {
+        "t": "Hafnia-Zirconia Blend",
+        "s": "à garder",
+        "g": "produit"
+      },
+      "lc": {
+        "t": "LCR, circuit 14"
+      },
+      "an": {
+        "t": "Ammonium Nitrate Solution",
+        "s": "1 800 L, puis 320 L par bain",
+        "g": "entree"
+      },
+      "s2": {
+        "t": "Tamis"
+      },
+      "cb": {
+        "t": "Chemical Bath"
+      },
+      "th": {
+        "t": "Thorium-Phosphate Cake",
+        "g": "produit"
+      },
+      "s3": {
+        "t": "Tamis"
+      },
+      "hc": {
+        "t": "Hydroxide Concentrate",
+        "s": "0,9 par bain",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "mi",
+        "di"
+      ],
+      [
+        "di",
+        "dt"
+      ],
+      [
+        "sa",
+        "dt"
+      ],
+      [
+        "dt",
+        "s1"
+      ],
+      [
+        "dt",
+        "hz"
+      ],
+      [
+        "s1",
+        "mx",
+        "sulfate"
+      ],
+      [
+        "mx",
+        "lc"
+      ],
+      [
+        "an",
+        "lc"
+      ],
+      [
+        "lc",
+        "s2"
+      ],
+      [
+        "s2",
+        "cb"
+      ],
+      [
+        "s2",
+        "th"
+      ],
+      [
+        "an",
+        "cb"
+      ],
+      [
+        "cb",
+        "s3"
+      ],
+      [
+        "s3",
+        "hc"
+      ]
+    ]
+  },
+  "flux-monazite-fin": {
+    "titre": "Monazite, seconde moitié : du concentré au Samarium",
+    "alt": "Le concentré est séché, dissous dans l'acide, mélangé à de l'eau, tamisé puis refroidi. L'aimant, le chlore, l'acétone et la centrifugeuse le mènent au Samarium et au Gadolinium.",
+    "noeuds": {
+      "hc": {
+        "t": "Hydroxide Concentrate",
+        "g": "entree"
+      },
+      "eb": {
+        "t": "EBF, 1 200 K",
+        "s": "séchage"
+      },
+      "cr": {
+        "t": "Chemical Reactor",
+        "s": "500 L de Nitric Acid"
+      },
+      "ce": {
+        "t": "Eau ou Cerium-Rich Mixture",
+        "s": "la poudre double la sortie",
+        "g": "entree"
+      },
+      "mx": {
+        "t": "Mixer"
+      },
+      "s1": {
+        "t": "Tamis",
+        "s": "0,11 Cerium Dioxide"
+      },
+      "vf": {
+        "t": "Vacuum Freezer"
+      },
+      "em": {
+        "t": "Electromagnetic Separator",
+        "s": "parfois 5 Europium III Oxide"
+      },
+      "cl": {
+        "t": "EBF, 1 200 K",
+        "s": "1 000 L de Chlorine"
+      },
+      "ac": {
+        "t": "Mixer",
+        "s": "1 Salt, 1 000 L d'Acetone"
+      },
+      "ct": {
+        "t": "Centrifuge",
+        "s": "par 4, rend du Chloromethane"
+      },
+      "s2": {
+        "t": "Tamis"
+      },
+      "sm": {
+        "t": "2 Samarium",
+        "g": "sortie"
+      },
+      "gd": {
+        "t": "1 Gadolinium",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "hc",
+        "eb"
+      ],
+      [
+        "eb",
+        "cr"
+      ],
+      [
+        "cr",
+        "mx"
+      ],
+      [
+        "ce",
+        "mx"
+      ],
+      [
+        "mx",
+        "s1"
+      ],
+      [
+        "s1",
+        "vf"
+      ],
+      [
+        "vf",
+        "em"
+      ],
+      [
+        "em",
+        "cl"
+      ],
+      [
+        "cl",
+        "ac"
+      ],
+      [
+        "ac",
+        "ct"
+      ],
+      [
+        "ct",
+        "s2"
+      ],
+      [
+        "s2",
+        "sm"
+      ],
+      [
+        "s2",
+        "gd"
+      ]
+    ]
+  },
+  "flux-samarium-direct": {
+    "titre": "La voie directe et ses boucles",
+    "alt": "Le concentré de Samarium passe par le Digester et deux Dissolution Tanks, puis devient un oxalate et un chlorure avant l'électrolyse. Le Carbon Monoxide refait l'Oxalate, le Chlorine refait l'Hydrochloric Acid.",
+    "noeuds": {
+      "co": {
+        "t": "16 Samarium Ore Concentrate",
+        "s": "et 200 L de Nitric Acid",
+        "g": "entree"
+      },
+      "di": {
+        "t": "Digester",
+        "s": "800 L de solution"
+      },
+      "d1": {
+        "t": "Dissolution Tank",
+        "s": "Nitric Acid, 1 pour 1"
+      },
+      "d2": {
+        "t": "Dissolution Tank",
+        "s": "eau, 9 pour 1"
+      },
+      "me": {
+        "t": "Methanol et Oxygen",
+        "g": "entree"
+      },
+      "ox": {
+        "t": "LCR, circuit 9",
+        "s": "Oxalate"
+      },
+      "pr": {
+        "t": "LCR, circuit 13",
+        "s": "5 Samarium(III) Oxalate"
+      },
+      "hc": {
+        "t": "Chemical Reactor",
+        "s": "Hydrochloric Acid"
+      },
+      "ch": {
+        "t": "LCR",
+        "s": "8 Samarium(III)-Chloride, rend du Carbon Monoxide"
+      },
+      "sa": {
+        "t": "Salt",
+        "g": "entree"
+      },
+      "mx": {
+        "t": "Mixer",
+        "s": "2 chlorures, 1 Salt"
+      },
+      "el": {
+        "t": "Electrolyzer IV",
+        "s": "6 Blend"
+      },
+      "sm": {
+        "t": "Samarium",
+        "s": "2 par concentré",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "co",
+        "di"
+      ],
+      [
+        "di",
+        "d1"
+      ],
+      [
+        "d1",
+        "d2"
+      ],
+      [
+        "d2",
+        "pr"
+      ],
+      [
+        "me",
+        "ox"
+      ],
+      [
+        "ox",
+        "pr"
+      ],
+      [
+        "pr",
+        "ch"
+      ],
+      [
+        "hc",
+        "ch"
+      ],
+      [
+        "ch",
+        "mx"
+      ],
+      [
+        "sa",
+        "mx"
+      ],
+      [
+        "mx",
+        "el"
+      ],
+      [
+        "el",
+        "sm"
+      ],
+      [
+        "pr",
+        "d1",
+        "50 L",
+        "retour"
+      ],
+      [
+        "ch",
+        "ox",
+        "",
+        "retour"
+      ],
+      [
+        "el",
+        "hc",
+        "Chlorine",
+        "retour"
+      ]
+    ]
+  },
+  "flux-samarium-voie": {
+    "titre": "Quelle voie pour le Samarium",
+    "alt": "Sans Samarium Ore Concentrate, tu passes par la Monazite. Avec un peu de concentré, tu le greffes sur cette ligne ; avec une source stable, tu montes la voie directe, dont la fin change en ZPM.",
+    "noeuds": {
+      "q1": {
+        "t": "Du Samarium Ore Concentrate ?",
+        "g": "choix"
+      },
+      "mo": {
+        "t": "Ligne de Monazite",
+        "s": "un lot à la main en IV"
+      },
+      "q2": {
+        "t": "En as-tu en continu ?",
+        "g": "choix"
+      },
+      "gr": {
+        "t": "Greffe sur la Monazite",
+        "s": "0,5 par concentré"
+      },
+      "q3": {
+        "t": "Es-tu en ZPM ?",
+        "g": "choix"
+      },
+      "el": {
+        "t": "Fin à l'électrolyse",
+        "s": "2 par concentré",
+        "g": "sortie"
+      },
+      "dt": {
+        "t": "Fin en Distillation Tower",
+        "s": "3,6 par concentré",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "q1",
+        "mo",
+        "non"
+      ],
+      [
+        "q1",
+        "q2",
+        "oui"
+      ],
+      [
+        "q2",
+        "gr",
+        "non"
+      ],
+      [
+        "q2",
+        "q3",
+        "oui"
+      ],
+      [
+        "q3",
+        "el",
+        "non"
+      ],
+      [
+        "q3",
+        "dt",
+        "oui"
+      ]
+    ]
+  }
+}

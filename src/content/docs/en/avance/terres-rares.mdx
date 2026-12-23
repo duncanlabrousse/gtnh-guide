@@ -3,6 +3,8 @@ title: "Rare earths: Monazite, Bastnasite and Samarium"
 description: Which rare earths matter in 2.9.3, at which tier, and how to make them. The first batch of Samarium by hand in IV, the direct route from Samarium Ore Concentrate, then the automatic line with balance and AE2 subnets.
 ---
 
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -70,6 +72,8 @@ The Electromagnetic Separator works on dust. The Digester needs **Crushed Monazi
 | Blocks | 40 to 54 Robust Tungstensteel, 16 Heat Proof, 9 Clean Stainless Steel Machine Casings, 16 coils<Ref id="C8846 C8847 C8849 C8848" /> | 30 to 44 Clean Stainless Steel, 9 Heat Proof Machine Casings, 24 glass blocks<Ref id="C8854 C8856 C8855" /> |
 | Good to know | Perfect overclock, 400 pollution per second, Muffler Hatch mandatory<Ref id="C8850 C8851 Q8804" /> | Stops if the ratio is wrong<Ref id="C8857 C8858" /> |
 
+<Schema id="terres-multiblocs" legende="Both shapes come from the code. Hatch placement is an example: they go in any outer casing of the same type. In green, the Dissolution Tank subnet: the ME Dual Interface supplies both fluids, the export bus the Saltpeter, and the two ME hatches take back the outputs. The EU cable is not drawn." />
+
 Every Digester recipe on this page needs 800 K:<Ref id="C8915 C8930 C8916 C8852" /> the first coils you have in stock are enough.
 
 :::danger[The Dissolution Tank ratio]
@@ -79,6 +83,8 @@ The machine adds up what its Input Hatches contain. You need **exactly** 10 to 1
 ## Step 1: the Monazite line, one batch by hand
 
 This is the minimal version, to do in IV. The quest book follows it step by step.
+
+<Flux id="flux-monazite-debut" legende="Steps 1 to 8 of the table. Keep the side products, they're used later." />
 
 | Step | Machine | Inputs | Outputs | Time | Ref. |
 |---|---|---|---|---|---|
@@ -101,6 +107,8 @@ This is the minimal version, to do in IV. The quest book follows it step by step
 | 17. Centrifuging | Centrifuge | 4 Saturated Monazite Rare Earth | 3 Samaric Residue, 400 L of Chloromethane | 157.5 s, EV | <Ref id="C8903 C8904 C8905" /> |
 | 18. Finish | Sifting Machine | 3 Samaric Residue | **2 Samarium, 1 Gadolinium** | 6.7 s, EV | <Ref id="C8906 C8907" /> |
 
+<Flux id="flux-monazite-fin" legende="Steps 9 to 18. The quest book follows the same order." />
+
 The names in the table are shortened: NEI often adds "Monazite" in front.
 
 ### Balance of the first batch: 40 Crushed Monazite Ore
@@ -110,7 +118,7 @@ The names in the table are shortened: NEI often adds "Monazite" in front.
 | Crushed Monazite Ore | 40 | **Samarium** | **67** |
 | Nitric Acid, Ammonium Nitrate included | 253,000 L | Gadolinium | 34 |
 | Ammonia | 164,000 L | Europium III Oxide | 37 |
-| Water | 555,000 L | Uranium Filtrate | 150 |
+| Water, step 11 cells included | 705,000 L | Uranium Filtrate | 150 |
 | Chlorine | 135,000 L | Thorium-Phosphate Cake | 129 |
 | Acetone | 135,000 L | Hafnia-Zirconia Blend | 3.6 |
 | Saltpeter, Salt | 8, 135 | Thorianite | 8 |
@@ -136,6 +144,8 @@ This batch takes close to 17,200 s of Sifting Machine time at base tier. Count a
 
 It starts from Samarium Ore Concentrate and skips all the Monazite. With a steady source of ore, it's the best one.<Ref id="Q8811" />
 
+<Flux id="flux-samarium-direct" legende="Dotted, what loops back. The Carbon Monoxide from step E remakes the Oxalate." />
+
 | Step | Machine | Inputs | Outputs | Time | Ref. |
 |---|---|---|---|---|---|
 | A. Attack | Digester, 800 K | 16 Samarium Ore Concentrate, 200 L of Nitric Acid | 800 L of Muddy Samarium Rare Earth Solution, 1 Thorium-Phosphate Concentrate | 10 s, EV | <Ref id="C8926 C8927 C8928 C8929 C8930" /> |
@@ -151,6 +161,8 @@ If you have Samarium ore, 8 Crushed Samarium Ore give 1,200 L straight away in s
 **In ZPM, replace F and G.** A Distillation Tower takes 9 Lanthanum and 5,184 L of molten Samarium(III)-Chloride, the equivalent of 36 dusts, and gives 16 ingots of molten Samarium.<Ref id="C8958 C8959 C8960 C8961" /> Electrolysis only gets 9 out of the same 36 dusts. Two LuV Energy Hatches are enough for that voltage, according to the quest.<Ref id="Q8812" /> The Lanthanum comes back as Lanthanum Chloride, to be electrolyzed.<Ref id="C8962 C8963" />
 
 ### How much each route yields
+
+<Flux id="flux-samarium-voie" legende="The number is the Samarium you get from a single concentrate." />
 
 | Route, starting from Samarium Ore Concentrate | Samarium per concentrate | Machines |
 |---|---|---|

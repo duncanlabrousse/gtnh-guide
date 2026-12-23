@@ -4,6 +4,7 @@ description: PPS and PBI recipe by recipe in 2.9.3, a complete PBI line as an AE
 ---
 
 import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
 import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
@@ -48,6 +49,8 @@ The PCB Factory also ranks its plastics: PTFE 3, fiber-reinforced Epoxid 5, PBI 
 
 LCR means Large Chemical Reactor. With Air instead of Oxygen, you only get 1,000 L.<Ref id="C7169" />
 
+<Flux id="flux-pps" legende="Dotted, the Chlorine that electrolysis sends back to the start." />
+
 **Salt and acid close the loop.** Electrolyzing the 4 Salt gives back 2,000 L of Chlorine, and so does the 2,000 L of acid.<Ref id="C2022 C2024 C7084 C7085" /> So you get your 4,000 L of Chlorine back. The sodium from the salt comes back the same way.
 
 *Balance of a 1,500 L batch, or 10.4 plates: 1,000 L of Benzene, 1 Sulfur Dust and 8,000 L of Oxygen consumed.*
@@ -72,11 +75,13 @@ All of them go through the LCR, except the Nitration Mixture. The "by 9" lines a
 | 8 | Diphenyl Isophtalate | 1,000 L of Phthalic Acid, 1,000 L of Sulfuric Acid, 2,000 L of Phenol | 1,000 L, 1,000 L of Diluted Sulfuric Acid | none, 5 s, IV<Ref id="C9237 C9238 C9239 C9240" /> |
 | 9 | **PBI** | 1,000 L of Diphenyl Isophtalate, 1,000 L of Diaminobenzidine | **1,000 L**, 2,000 L of Phenol | none, 5 s, IV<Ref id="C9241 C9243 C9242 C9244" /> |
 
+<Flux id="flux-pbi" legende="The numbers are those of the table. Dotted, the Phenol and Chlorine that come back. The diluted acid from steps 3 and 8 goes through reconcentration, then returns to steps 2 and 8." />
+
 ### Reagents to prepare
 
 - **Potassium Dichromate**: 10 Saltpeter and 8 Chromium Trioxide give 11 dusts in the LCR, with 2,000 L of Nitric Oxide and 3,000 L of Oxygen, 5 s, HV.<Ref id="C9253 C9254 C9255 C9256" /> One dust serves for 9,000 L of PBI. So a single batch gives you 99,000 L, or 687 plates: make it by hand.
 - **Chromium Trioxide**: 1 Chrome Dust and 2,000 L of Oxygen give 3 Chromium Dioxide, circuit 1, 40 s, LV.<Ref id="C9245 C9246 C9247 C9248" /> Then 3 Chromium Dioxide and 1,000 L of Oxygen give 4 Chromium Trioxide, circuit 1, 5 s, MV.<Ref id="C9249 C9250 C9251 C9252" />
-- **Phenol**: it's only a primer, PBI gives all of it back. 1,000 L of Chlorobenzene and 1,000 L of Water, circuit 1, give 1,000 L of it in 12 s, LV.<Ref id="C9257 C9258 C9259 C9260" />
+- **Phenol**: it's only a primer, PBI gives all of it back. 1,000 L of Chlorobenzene and 1,000 L of Water, circuit 1, give 1,000 L of it in 12 s, LV.<Ref id="C9257 C9258 C9259 C9260" /> You also get 1,000 L of Diluted Hydrochloric Acid.<Ref id="C17800" />
 - **Nitric Acid**: 1,000 L of Ammonia and 4,000 L of Oxygen in the LCR, circuit 24.<Ref id="C7067 C7068 C7069" />
 - **Dimethylbenzene**: it also comes out of Wood Tar distillation.<Ref id="Q9203" />
 
@@ -205,6 +210,8 @@ The quest counts 52 steps.<Ref id="Q9204" /> Start from the end, it tells you wh
 | **Kevlar plate** | 1 Woven Kevlar, 1,000 L of Polyurethane Resin | 1 plate | Chemical Bath, 60 s, LV<Ref id="C9299 C9300 C9301" /> |
 | Polyurethane Resin | 1 Kevlar Catalyst, 1 Pentaerythritol, 5 Diphenylmethane Diisocyanate, 4,000 L of Ethylene Glycol, 1,000 L of Silicon Oil, circuit 1 | 1,000 L | LCR, 10 s, UV<Ref id="C9302 C9303 C9304 C9305 C9306 C9307" /> |
 
+<Flux id="flux-kevlar" legende="In red, the resin: it sets the number of plates." />
+
 **The resin is the real cost.** A plate needs 144 L of Liquid Crystal Kevlar, but 1,000 L of resin. A 9,000 L batch of liquid crystal makes 62 plates, which drink 62 batches of resin.
 
 The two dusts of the liquid crystal:
@@ -233,6 +240,8 @@ Little chemistry, but very slow steps. The quest suggests a Mega multiblock.<Ref
 | Cracking | 100 L of Super Light, 1 L of Silver plasma, circuit 24 | 100 L of Cracked Radox | Oil Cracker, 25 s, UV<Ref id="C9345 C9346" /> |
 | Radox Gas | 1,000 L of Cracked Radox | 100 L, 200 L of Light | Distillation Tower, 30 s, UV<Ref id="C9349 C9350" /> |
 | **Radox Polymer** | 2,160 L of Radox Gas, 7,500 L of Oxygen plasma, 100 L of Titanium plasma, circuit 2 | 720 L | LCR only, 30 s, UV<Ref id="C9351 C9352 C9353 C9354" /> |
+
+<Flux id="flux-radox" legende="The heavy cuts go back down to Super Light, the only one that leads to Radox Gas." />
 
 **Recycle the fractions.** In the cracker, 100 L of Light give 50 L of Super Light, and 100 L of Heavy give 20 L of Light.<Ref id="C9347 C9348" />
 

@@ -1,0 +1,236 @@
+{
+  "flux-fin-etapes": {
+    "titre": "Faire grandir la base, tier par tier",
+    "alt": "La colonne de contrôleurs grandit en IV, puis un réseau de transport P2P sort les zones éloignées. Les Crafting Input remplacent les sous-réseaux en LuV puis en UEV, et le Proxy clone les machines en UIV.",
+    "noeuds": {
+      "ba": {
+        "t": "La base complète",
+        "s": "EV",
+        "g": "entree"
+      },
+      "co": {
+        "t": "Contrôleur de 7 blocs",
+        "s": "IV"
+      },
+      "p2": {
+        "t": "Transport P2P",
+        "s": "IV et LuV"
+      },
+      "zo": {
+        "t": "Un réseau par zone",
+        "s": "LuV à UV"
+      },
+      "bu": {
+        "t": "Crafting Input Bus (ME)",
+        "s": "LuV, sans fluide"
+      },
+      "pr": {
+        "t": "Pattern Repeaters",
+        "s": "UV, d'une zone à l'autre"
+      },
+      "bf": {
+        "t": "Crafting Input Buffer (ME)",
+        "s": "UEV, avec fluides"
+      },
+      "px": {
+        "t": "Crafting Input Proxy",
+        "s": "UIV, clone une machine",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ba",
+        "co"
+      ],
+      [
+        "co",
+        "p2"
+      ],
+      [
+        "p2",
+        "zo"
+      ],
+      [
+        "co",
+        "bu"
+      ],
+      [
+        "zo",
+        "pr"
+      ],
+      [
+        "bu",
+        "bf"
+      ],
+      [
+        "bf",
+        "px"
+      ]
+    ]
+  },
+  "flux-fin-remplacer": {
+    "titre": "Faut-il remplacer ce sous-réseau",
+    "alt": "Un sous-réseau qui stocke reste en place. Devant une machine, il laisse la place à un Crafting Input Bus sans fluide, ou à un Buffer avec des fluides en UEV.",
+    "noeuds": {
+      "q1": {
+        "t": "À quoi sert-il ?",
+        "g": "choix"
+      },
+      "ga": {
+        "t": "Garde-le",
+        "s": "ferme, réserve, boucle",
+        "g": "sortie"
+      },
+      "q2": {
+        "t": "La machine accepte les Crafting Input ?",
+        "g": "choix"
+      },
+      "nn": {
+        "t": "Garde-le",
+        "s": "Assembly Line, par exemple",
+        "g": "sortie"
+      },
+      "q3": {
+        "t": "Des fluides dans les patterns ?",
+        "g": "choix"
+      },
+      "bu": {
+        "t": "Crafting Input Bus (ME)",
+        "s": "LuV",
+        "g": "sortie"
+      },
+      "bf": {
+        "t": "Crafting Input Buffer (ME)",
+        "s": "UEV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "q1",
+        "ga",
+        "stocker à part"
+      ],
+      [
+        "q1",
+        "q2",
+        "trier des recettes"
+      ],
+      [
+        "q2",
+        "nn",
+        "non"
+      ],
+      [
+        "q2",
+        "q3",
+        "oui"
+      ],
+      [
+        "q3",
+        "bu",
+        "non"
+      ],
+      [
+        "q3",
+        "bf",
+        "oui"
+      ]
+    ]
+  },
+  "flux-fin-commande": {
+    "titre": "Une très grosse commande, obstacle par obstacle",
+    "alt": "La commande passe le calcul, la place dans le CPU, l'énergie du lot, puis les machines. Chaque blocage a son remède.",
+    "noeuds": {
+      "co": {
+        "t": "Grosse commande",
+        "g": "entree"
+      },
+      "q1": {
+        "t": "Le calcul aboutit ?",
+        "s": "2 000 000 d'étapes au plus",
+        "g": "choix"
+      },
+      "r1": {
+        "t": "Grossis les patterns",
+        "s": "Matrix en UEV"
+      },
+      "q2": {
+        "t": "Un CPU assez grand et libre ?",
+        "g": "choix"
+      },
+      "r2": {
+        "t": "Agrandis le CPU",
+        "s": "ou libère-le"
+      },
+      "q3": {
+        "t": "Assez d'AE pour un lot ?",
+        "s": "10 AE par objet",
+        "g": "choix"
+      },
+      "r3": {
+        "t": "Dense Energy Cells",
+        "s": "Creative Energy Cell en UHV"
+      },
+      "q4": {
+        "t": "Les produits reviennent ?",
+        "g": "choix"
+      },
+      "r4": {
+        "t": "Vérifie les sorties",
+        "s": "vers le réseau de la commande"
+      },
+      "ok": {
+        "t": "Commande finie",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "co",
+        "q1"
+      ],
+      [
+        "q1",
+        "r1",
+        "non"
+      ],
+      [
+        "q1",
+        "q2",
+        "oui"
+      ],
+      [
+        "q2",
+        "r2",
+        "non"
+      ],
+      [
+        "q2",
+        "q3",
+        "oui"
+      ],
+      [
+        "q3",
+        "r3",
+        "non"
+      ],
+      [
+        "q3",
+        "q4",
+        "oui"
+      ],
+      [
+        "q4",
+        "r4",
+        "non"
+      ],
+      [
+        "q4",
+        "ok",
+        "oui"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "flux-eau-cycle": {
+    "titre": "Un cycle de 120 s, vu par une unité",
+    "alt": "Au début du cycle, l'unité doit être allumée et contenir son eau. Elle reçoit ses consommables pendant le cycle ; à la fin, elle rend l'eau du grade, une eau dégradée ou rien.",
+    "noeuds": {
+      "de": {
+        "t": "Début du cycle",
+        "g": "entree"
+      },
+      "q1": {
+        "t": "Allumée, avec son eau ?",
+        "s": "1 000 L par parallèle",
+        "g": "choix"
+      },
+      "at": {
+        "t": "Attente",
+        "s": "jusqu'au cycle suivant"
+      },
+      "co": {
+        "t": "Consommables",
+        "s": "pendant le cycle, grades 3 à 8"
+      },
+      "q2": {
+        "t": "Tirage de réussite",
+        "g": "choix",
+        "s": "raté : une fois sur deux, rien ne sort"
+      },
+      "ok": {
+        "t": "900 L par parallèle",
+        "s": "eau du grade",
+        "g": "sortie"
+      },
+      "ba": {
+        "t": "Eau dégradée",
+        "s": "un grade de moins, ou plus",
+        "g": "produit"
+      },
+      "ri": {
+        "t": "Rien",
+        "g": "verrou"
+      }
+    },
+    "liens": [
+      [
+        "de",
+        "q1"
+      ],
+      [
+        "q1",
+        "at",
+        "non"
+      ],
+      [
+        "q1",
+        "co",
+        "oui"
+      ],
+      [
+        "co",
+        "q2"
+      ],
+      [
+        "q2",
+        "ok",
+        "réussi"
+      ],
+      [
+        "q2",
+        "ba",
+        "raté"
+      ],
+      [
+        "q2",
+        "ri",
+        "raté"
+      ]
+    ]
+  },
+  "flux-eau-grades": {
+    "titre": "Du grade 1 au grade 8",
+    "alt": "Chaque unité boit l'eau de la précédente. Les grades 1 à 4 servent aux wafers d'Europium, les grades 5 et 6 à ceux d'Americium, les grades 7 et 8 à l'optique.",
+    "noeuds": {
+      "ea": {
+        "t": "Eau ordinaire",
+        "g": "entree"
+      },
+      "g1": {
+        "t": "1. Clarifier",
+        "s": "contrôleur LuV"
+      },
+      "g2": {
+        "t": "2. Ozonation",
+        "s": "contrôleur LuV"
+      },
+      "g3": {
+        "t": "3. Flocculation",
+        "s": "contrôleur ZPM"
+      },
+      "eu": {
+        "t": "Wafers d'Europium",
+        "g": "sortie"
+      },
+      "g4": {
+        "t": "4. pH Neutralization",
+        "s": "contrôleur ZPM"
+      },
+      "g5": {
+        "t": "5. Extreme Temperature Fluctuation",
+        "s": "contrôleur UV"
+      },
+      "am": {
+        "t": "Wafers d'Americium",
+        "g": "sortie"
+      },
+      "g6": {
+        "t": "6. High Energy Laser",
+        "s": "contrôleur UV"
+      },
+      "g7": {
+        "t": "7. Degasser",
+        "s": "contrôleur UEV"
+      },
+      "op": {
+        "t": "Boules optiques",
+        "g": "sortie"
+      },
+      "g8": {
+        "t": "8. Absolute Baryonic Perfection",
+        "s": "contrôleur UIV"
+      }
+    },
+    "liens": [
+      [
+        "ea",
+        "g1"
+      ],
+      [
+        "g1",
+        "g2"
+      ],
+      [
+        "g2",
+        "g3"
+      ],
+      [
+        "g3",
+        "g4"
+      ],
+      [
+        "g3",
+        "eu"
+      ],
+      [
+        "g4",
+        "g5"
+      ],
+      [
+        "g5",
+        "g6"
+      ],
+      [
+        "g5",
+        "am"
+      ],
+      [
+        "g6",
+        "g7"
+      ],
+      [
+        "g7",
+        "g8"
+      ],
+      [
+        "g7",
+        "op"
+      ]
+    ]
+  },
+  "flux-eau-chlorure": {
+    "titre": "Grade 3 : la boucle du Polyaluminium Chloride",
+    "alt": "L'Aluminium Hydroxide et l'Hydrochloric Acid donnent le Polyaluminium Chloride, dosé par un Fluid Regulator. La Distillation Tower récupère l'acide et de l'Aluminium dans le liquide usé.",
+    "noeuds": {
+      "al": {
+        "t": "Aluminium Hydroxide",
+        "s": "7 200 poudres",
+        "g": "entree"
+      },
+      "hc": {
+        "t": "Hydrochloric Acid",
+        "s": "2 700 000 L",
+        "g": "entree"
+      },
+      "lc": {
+        "t": "Large Chemical Reactor",
+        "s": "900 recettes"
+      },
+      "ta": {
+        "t": "Super Tank",
+        "s": "plus de 1 000 000 L"
+      },
+      "re": {
+        "t": "Fluid Regulator LuV",
+        "s": "100 000 L toutes les 260 ticks"
+      },
+      "g2": {
+        "t": "Eau de grade 2",
+        "g": "entree"
+      },
+      "fl": {
+        "t": "Flocculation",
+        "s": "9 tranches pour 100 %"
+      },
+      "g3": {
+        "t": "Eau de grade 3",
+        "g": "sortie"
+      },
+      "di": {
+        "t": "Distillation Tower",
+        "s": "liquide usé"
+      },
+      "ad": {
+        "t": "Aluminium Dust",
+        "s": "1 800 poudres",
+        "g": "produit"
+      }
+    },
+    "liens": [
+      [
+        "al",
+        "lc"
+      ],
+      [
+        "hc",
+        "lc"
+      ],
+      [
+        "lc",
+        "ta"
+      ],
+      [
+        "ta",
+        "re"
+      ],
+      [
+        "re",
+        "fl"
+      ],
+      [
+        "g2",
+        "fl"
+      ],
+      [
+        "fl",
+        "g3"
+      ],
+      [
+        "fl",
+        "di"
+      ],
+      [
+        "di",
+        "ad"
+      ],
+      [
+        "di",
+        "lc",
+        "acide",
+        "retour"
+      ]
+    ]
+  },
+  "flux-eau-catalyseurs": {
+    "titre": "Grade 8 : les catalyseurs reviennent",
+    "alt": "Les catalyseurs entrent un par un avec de l'Infinity, jusqu'à la bonne paire. Le succès donne du Stabilised Baryonic Matter, qui réaligne au laser les deux catalyseurs utilisés.",
+    "noeuds": {
+      "ca": {
+        "t": "Quark Releasing Catalysts",
+        "s": "six sortes, un par un",
+        "g": "entree"
+      },
+      "in": {
+        "t": "Infinity fondu",
+        "s": "144 L, puis le double par répétition",
+        "g": "entree"
+      },
+      "g7": {
+        "t": "Eau de grade 7",
+        "g": "entree"
+      },
+      "un": {
+        "t": "Absolute Baryonic Perfection",
+        "s": "cherche 2 catalyseurs sur 6"
+      },
+      "g8": {
+        "t": "Eau de grade 8",
+        "g": "sortie"
+      },
+      "ma": {
+        "t": "Stabilised Baryonic Matter",
+        "s": "2 000 L",
+        "g": "produit"
+      },
+      "de": {
+        "t": "2 catalyseurs désalignés",
+        "g": "produit"
+      },
+      "la": {
+        "t": "Laser Engraver UHV",
+        "s": "1 000 L par catalyseur"
+      }
+    },
+    "liens": [
+      [
+        "ca",
+        "un"
+      ],
+      [
+        "in",
+        "un"
+      ],
+      [
+        "g7",
+        "un"
+      ],
+      [
+        "un",
+        "g8"
+      ],
+      [
+        "un",
+        "ma"
+      ],
+      [
+        "un",
+        "de"
+      ],
+      [
+        "ma",
+        "la"
+      ],
+      [
+        "de",
+        "la"
+      ],
+      [
+        "la",
+        "ca",
+        "réalignés",
+        "retour"
+      ]
+    ]
+  }
+}

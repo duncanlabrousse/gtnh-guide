@@ -1,0 +1,437 @@
+{
+  "flux-naquadah-ligne": {
+    "titre": "Du Naquadah Oxide Mixture au Naquadah",
+    "alt": "L'oxyde est attaqué à l'acide, neutralisé, extrait au P-507, activé aux neutrons puis cristallisé. Le Neutron Activator rend de l'oxyde et l'Autoclave rend le P-507.",
+    "noeuds": {
+      "ox": {
+        "t": "Naquadah Oxide Mixture",
+        "s": "2 poudres",
+        "g": "entree"
+      },
+      "ac": {
+        "t": "Fluoroantimonic Acid",
+        "s": "3 000 L",
+        "g": "entree"
+      },
+      "e1": {
+        "t": "EBF, 3 000 K",
+        "s": "rend du Titanium Trifluoride"
+      },
+      "so": {
+        "t": "Sodium Hydroxide",
+        "s": "27 poudres",
+        "g": "entree"
+      },
+      "e2": {
+        "t": "Centrifuge",
+        "s": "rend l'Antimony et du Gallium Hydroxide"
+      },
+      "p5": {
+        "t": "P-507",
+        "s": "4 000 L",
+        "g": "entree"
+      },
+      "e3": {
+        "t": "LCR, extraction",
+        "s": "36 000 L de solution"
+      },
+      "e4": {
+        "t": "Neutron Activator",
+        "s": "200 à 230 MeV"
+      },
+      "bo": {
+        "t": "Enriched Sludge et Adamantine",
+        "s": "à garder",
+        "g": "produit"
+      },
+      "e5": {
+        "t": "Autoclave",
+        "s": "30 Naquadahine"
+      },
+      "fi": {
+        "t": "EBF ou LCR",
+        "s": "3 Naquadahine"
+      },
+      "na": {
+        "t": "1 Naquadah",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ox",
+        "e1"
+      ],
+      [
+        "ac",
+        "e1"
+      ],
+      [
+        "e1",
+        "e2"
+      ],
+      [
+        "so",
+        "e2"
+      ],
+      [
+        "e2",
+        "e3"
+      ],
+      [
+        "p5",
+        "e3"
+      ],
+      [
+        "e3",
+        "e4"
+      ],
+      [
+        "e4",
+        "e5"
+      ],
+      [
+        "e4",
+        "bo"
+      ],
+      [
+        "e5",
+        "fi"
+      ],
+      [
+        "fi",
+        "na"
+      ],
+      [
+        "e4",
+        "e1",
+        "oxyde",
+        "retour"
+      ],
+      [
+        "e5",
+        "e3",
+        "P-507",
+        "retour"
+      ]
+    ]
+  },
+  "flux-naquadah-acide": {
+    "titre": "L'acide et ce qui le refait",
+    "alt": "L'Antimony, le Fluorine et l'Ether donnent l'Antimony Pentafluoride, puis le Fluoroantimonic Acid. La ligne rend l'Antimony, le Titanium Trifluoride et le Fluorine-Rich Waste Liquid, qui refont l'acide.",
+    "noeuds": {
+      "an": {
+        "t": "Antimony",
+        "s": "8 poudres",
+        "g": "entree"
+      },
+      "fl": {
+        "t": "Fluorine",
+        "s": "40 000 L",
+        "g": "entree"
+      },
+      "et": {
+        "t": "Ether",
+        "s": "1 000 L, et Ice fondue",
+        "g": "entree"
+      },
+      "a1": {
+        "t": "LCR IV, circuit 24",
+        "s": "étape a"
+      },
+      "b1": {
+        "t": "Distillation Tower",
+        "s": "étape b"
+      },
+      "hf": {
+        "t": "EBF, 2 000 K",
+        "s": "Titanium Trifluoride de la ligne, et Hydrogen"
+      },
+      "c1": {
+        "t": "LCR, circuit 1",
+        "s": "étape c"
+      },
+      "li": {
+        "t": "Ligne de Naquadah",
+        "s": "étapes 1 à 3"
+      },
+      "wa": {
+        "t": "LCR et Quicklime",
+        "s": "Fluorspar"
+      },
+      "el": {
+        "t": "Electrolyzer",
+        "s": "Fluorine et Calcium"
+      }
+    },
+    "liens": [
+      [
+        "an",
+        "a1"
+      ],
+      [
+        "fl",
+        "a1"
+      ],
+      [
+        "et",
+        "a1"
+      ],
+      [
+        "a1",
+        "b1"
+      ],
+      [
+        "b1",
+        "c1"
+      ],
+      [
+        "hf",
+        "c1",
+        "acide HF"
+      ],
+      [
+        "c1",
+        "li"
+      ],
+      [
+        "li",
+        "wa",
+        "liquide usé"
+      ],
+      [
+        "wa",
+        "el"
+      ],
+      [
+        "b1",
+        "a1",
+        "Ether",
+        "retour"
+      ],
+      [
+        "li",
+        "a1",
+        "Antimony",
+        "retour"
+      ],
+      [
+        "el",
+        "a1",
+        "Fluorine",
+        "retour"
+      ]
+    ]
+  },
+  "flux-naquadah-enriched": {
+    "titre": "La ligne d'Enriched Naquadah",
+    "alt": "L'oxyde enrichi donne une solution, puis des boues, puis des sulfates cuits avec du Zinc. Le P-507, le Zinc et une partie du Sulfuric Acid reviennent.",
+    "noeuds": {
+      "ox": {
+        "t": "Enriched-Naquadah Oxide Mixture",
+        "s": "4 poudres",
+        "g": "entree"
+      },
+      "su": {
+        "t": "Sulfuric Acid",
+        "s": "18 000 L",
+        "g": "entree"
+      },
+      "p5": {
+        "t": "P-507",
+        "s": "1 000 L",
+        "g": "entree"
+      },
+      "e1": {
+        "t": "LCR",
+        "s": "rend aussi 1 Trinium Sulphate"
+      },
+      "e2": {
+        "t": "Autoclave",
+        "s": "60 Sodium Hydroxide"
+      },
+      "bo": {
+        "t": "Boues de la ligne de Naquadah",
+        "g": "entree"
+      },
+      "e3": {
+        "t": "Neutron Activator",
+        "s": "460 à 480 MeV"
+      },
+      "e4": {
+        "t": "EBF, 7 500 K",
+        "s": "11 sulfates, 2 Zinc"
+      },
+      "na": {
+        "t": "1 Enriched Naquadah",
+        "g": "sortie"
+      },
+      "zn": {
+        "t": "Chemical Reactor",
+        "s": "6 Zinc Sulfate, rend le Zinc"
+      }
+    },
+    "liens": [
+      [
+        "ox",
+        "e1"
+      ],
+      [
+        "su",
+        "e1"
+      ],
+      [
+        "p5",
+        "e1"
+      ],
+      [
+        "e1",
+        "e2"
+      ],
+      [
+        "e2",
+        "e3"
+      ],
+      [
+        "bo",
+        "e3"
+      ],
+      [
+        "e3",
+        "e4"
+      ],
+      [
+        "e4",
+        "na"
+      ],
+      [
+        "e4",
+        "zn"
+      ],
+      [
+        "zn",
+        "e1",
+        "acide",
+        "retour"
+      ],
+      [
+        "e2",
+        "e1",
+        "P-507",
+        "retour"
+      ]
+    ]
+  },
+  "flux-naquadria": {
+    "titre": "La Naquadria et sa boucle",
+    "alt": "L'oxyde passe par la Centrifuge, un bain de Sulfuric Acid et le Neutron Activator. Les sulfates de basse qualité sont dissous puis distillés, et la solution retourne au Neutron Activator.",
+    "noeuds": {
+      "ox": {
+        "t": "Naquadria Oxide Mixture",
+        "s": "4 poudres",
+        "g": "entree"
+      },
+      "ph": {
+        "t": "Phosphoric Acid",
+        "s": "4 000 L",
+        "g": "entree"
+      },
+      "e1": {
+        "t": "Centrifuge ZPM"
+      },
+      "su": {
+        "t": "Sulfuric Acid",
+        "s": "30 cellules",
+        "g": "entree"
+      },
+      "e2": {
+        "t": "LCR",
+        "s": "9 000 L de solution"
+      },
+      "e3": {
+        "t": "Neutron Activator",
+        "s": "1 050 à 1 100 MeV"
+      },
+      "e4": {
+        "t": "LCR",
+        "s": "3 sulfates de basse qualité"
+      },
+      "p5": {
+        "t": "P-507",
+        "s": "500 L, rendu ensuite",
+        "g": "entree"
+      },
+      "e5": {
+        "t": "Distillation Tower",
+        "s": "5 400 L de solution et le P-507"
+      },
+      "eo": {
+        "t": "2 Enriched-Naquadah Oxide Mixture",
+        "s": "vers l'autre ligne",
+        "g": "sortie"
+      },
+      "e6": {
+        "t": "EBF, 9 100 K",
+        "s": "11 sulfates, 2 Magnesium"
+      },
+      "na": {
+        "t": "1 Naquadria",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ox",
+        "e1"
+      ],
+      [
+        "ph",
+        "e1"
+      ],
+      [
+        "e1",
+        "e2"
+      ],
+      [
+        "su",
+        "e2"
+      ],
+      [
+        "e2",
+        "e3"
+      ],
+      [
+        "e3",
+        "e6",
+        "44"
+      ],
+      [
+        "e3",
+        "e4",
+        "6"
+      ],
+      [
+        "p5",
+        "e4"
+      ],
+      [
+        "e4",
+        "e5"
+      ],
+      [
+        "e5",
+        "eo"
+      ],
+      [
+        "e6",
+        "na"
+      ],
+      [
+        "e5",
+        "e3",
+        "",
+        "retour"
+      ]
+    ]
+  }
+}

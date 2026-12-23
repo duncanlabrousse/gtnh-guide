@@ -4,6 +4,7 @@ description: "De l'IV à l'UIV en 2.9.3 : familles de circuits, puces de cristal
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -58,6 +59,8 @@ Il t'en faut un stock dès l'entrée en [LuV](/progression/luv/). Prends-y de l'
 ### Multiplier les puces
 Tu n'as besoin que d'une réussite. Ensuite, la puce se cultive :
 
+<Flux id="flux-cristal-culture" legende="La branche du haut ne sert qu'une fois. Ensuite, la boucle vit de ses propres puces." />
+
 1. Forge Hammer HV : 1 Raw Crystal Chip donne 9 Raw Crystal Chip Parts.<Ref id="C8631" />
 2. Autoclave HV : 1 Part et 16 L d'Europium redonnent 1 puce, à coup sûr, en 10 min.<Ref id="C4493 C8632" />
 3. Renvoie 1 puce sur 9 au Forge Hammer. Les 8 autres partent en production. *Calcul d'un tour : 9 × 16 L = 144 L, soit 1 lingot d'Europium pour 8 puces nettes et 90 min d'Autoclave HV.*
@@ -66,6 +69,8 @@ L'Autoclave est le goulot : le livre de quêtes conseille l'Industrial Autoclave
 Deux liquides remplacent l'Europium : 250 L de Bacterial Sludge à 60 %, ou 250 L de Mutagen à 80 %.<Ref id="C8633 C8634" /> La ligne Wetware en rend.
 
 ### De la puce au processeur
+<Flux id="flux-cristal-puces" legende="Arrête la chaîne à la puce dont tu as besoin. En UV, la gemme de LuAG saute les premières étapes." />
+
 | Étape | Machine | Entrée | Durée | EU/t | Source |
 |---|---|---|---|---|---|
 | Engraved Crystal Chip | EBF, 5 000 K, avec gaz | 1 puce, 1 plaque d'Emerald ou d'Olivine | 45 s | HV | <Ref id="C8635" /> |
@@ -96,6 +101,8 @@ Les recettes de Bio Medium prennent aussi du TCetiE-Seaweed Extract, et les deux
 Les trois recettes de Growth Medium gardent la même culture, Ova Evolutionis.<Ref id="C8654" /> Le Bio Medium change de culture : la première part d'une Stemcell, les deux autres d'une Biocell.<Ref id="C8655 C8656 C8657 C8658" /> Les deux ne réussissent qu'à 7,5 % au Bio Lab.<Ref id="C8657 C8658" /> *Calcul : 1 ÷ 0,075 ≈ 13 essais en moyenne.*
 
 ### Stemcells et Biocells
+<Flux id="flux-wetware-cellules" legende="Les deux liquides rendus repartent au Bacterial Vat et réduisent ta consommation de Bacteria." />
+
 | Produit | Entrées | Sortie en plus | Tension | Source |
 |---|---|---|---|---|
 | 64 Stemcells | 4 Mysterious Crystals, 2 Osmiridium Dust, 1 000 L de Sterilized Growth Medium | **1 000 L de Bacterial Sludge** | LuV, 30 s | <Ref id="C8659 C8660" /> |
@@ -177,6 +184,7 @@ Les **Advanced SMD** (ASMD) sont obligatoires à partir du cristal.<Ref id="Q861
 | Transistor | 2 feuilles de Vanadium-Gallium, 16 fils fins de HSS-G | 15 s | <Ref id="C8723" /> |
 | Capacitor | 4 feuilles de Polybenzimidazole, 2 feuilles de HSS-S | 15 s | <Ref id="C8724" /> |
 | Inductor | 1 anneau de Samarium, 32 fils fins de HSS-E | 8 s | <Ref id="C8725" /> |
+
 Sur un circuit plus ancien, ils divisent la quantité de SMD par quatre et la durée par deux.<Ref id="Q8617" /> C'est rentable sur le Quantum Mainframe dès que la ligne tourne. <Conseil />
 
 Les **Optical SMD** demandent un Assembler ZPM et du Xenoxene.<Ref id="C8726" /> Sur le Wetware Processor, ils font tomber le lot de 16 de 2 min à 15 s, mais la recette monte à 153 600 EU/t.<Ref id="C8665 C8727" /> Ils deviennent obligatoires au-delà de l'UEV.<Ref id="Q8618" />
@@ -208,6 +216,8 @@ La CAL se fabrique en Assembly Line : un Circuit Assembler LuV, 4 Robot Arms, 4 
 5. Mets **un seul objet par Input Bus, dans l'ordre affiché par NEI**. Le contrôleur est le point de départ. Un bus inversé, et la recette n'existe plus.<Ref id="C8760 C8761 Q8619" />
 
 ### Fabriquer un imprint
+<Flux id="flux-imprint" legende="Le premier exemplaire se fait au prix fort : c'est lui que tu coupes." />
+
 1. Coupe un exemplaire du circuit au Cutting Machine avec une Slicer Blade, en Cleanroom, 15 s.<Ref id="C8762" /> La lame reste.
 2. Fais un Raw Imprint Supporting Board : 1 Magneto Resonatic Dust et 4 Circuit Compound MK3 Dust, au Forming Press HV.<Ref id="C8763" />
 3. Grave-le au laser EV avec une lentille jaune et 576 L de Soldering Alloy.<Ref id="C8764" />

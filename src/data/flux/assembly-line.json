@@ -1,0 +1,290 @@
+{
+  "flux-al-scans": {
+    "titre": "Du scan des pièces IV aux pièces UV",
+    "alt": "Une pièce IV scannée donne le Data Stick de la pièce LuV. La pièce LuV donne celui de la pièce ZPM, qui donne à son tour celui de la pièce UV.",
+    "noeuds": {
+      "iv": {
+        "t": "Pièce IV",
+        "s": "un exemplaire de chaque",
+        "g": "entree"
+      },
+      "s1": {
+        "t": "Scanner EV",
+        "s": "1 min"
+      },
+      "lu": {
+        "t": "Pièce LuV",
+        "s": "recette IV, 30 s",
+        "g": "produit"
+      },
+      "s2": {
+        "t": "Scanner IV",
+        "s": "1 min"
+      },
+      "zp": {
+        "t": "Pièce ZPM",
+        "s": "recette LuV, 30 s",
+        "g": "produit"
+      },
+      "s3": {
+        "t": "Scanner LuV",
+        "s": "1 min"
+      },
+      "uv": {
+        "t": "Pièce UV",
+        "s": "recette ZPM, 30 s",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "iv",
+        "s1",
+        "consommée"
+      ],
+      [
+        "s1",
+        "lu",
+        "Data Stick"
+      ],
+      [
+        "lu",
+        "s2",
+        "un exemplaire"
+      ],
+      [
+        "s2",
+        "zp",
+        "Data Stick"
+      ],
+      [
+        "zp",
+        "s3",
+        "un exemplaire"
+      ],
+      [
+        "s3",
+        "uv",
+        "Data Stick"
+      ]
+    ]
+  },
+  "flux-al-methode": {
+    "titre": "Quelle méthode pour quelle ligne",
+    "alt": "Une Assembly Line qui change de recette prend le sous-réseau à priorités. Une ligne qui fait toujours la même pièce, ou une Advanced Assembly Line, prend un Stocking Input Bus par tranche.",
+    "noeuds": {
+      "q1": {
+        "t": "Quelle machine ?",
+        "g": "choix"
+      },
+      "al": {
+        "t": "Assembly Line"
+      },
+      "ad": {
+        "t": "Advanced Assembly Line"
+      },
+      "q2": {
+        "t": "Combien de recettes ?",
+        "g": "choix"
+      },
+      "pr": {
+        "t": "Sous-réseau à priorités",
+        "s": "Input Bus ULV, un lot à la fois",
+        "g": "sortie"
+      },
+      "st": {
+        "t": "Stocking Input Bus (ME)",
+        "s": "un objet par tranche",
+        "g": "sortie"
+      },
+      "le": {
+        "t": "Arrêt sur stock",
+        "s": "Level Emitter et Machine Controller Cover"
+      }
+    },
+    "liens": [
+      [
+        "q1",
+        "al"
+      ],
+      [
+        "q1",
+        "ad"
+      ],
+      [
+        "al",
+        "q2"
+      ],
+      [
+        "q2",
+        "pr",
+        "plusieurs"
+      ],
+      [
+        "q2",
+        "st",
+        "une seule"
+      ],
+      [
+        "ad",
+        "st",
+        "une seule"
+      ],
+      [
+        "st",
+        "le"
+      ]
+    ]
+  },
+  "flux-al-priorites": {
+    "titre": "Comment les priorités trient les ingrédients",
+    "alt": "Le pattern part de l'Interface du réseau principal et entre dans le sous-réseau. Chaque objet prend le premier bus libre dans l'ordre des priorités, et les fluides font de même avec les hatches.",
+    "noeuds": {
+      "pa": {
+        "t": "Pattern",
+        "s": "dans l'ordre de NEI",
+        "g": "entree"
+      },
+      "du": {
+        "t": "ME Dual Interface",
+        "s": "réseau principal, Blocking Mode"
+      },
+      "pl": {
+        "t": "Plaque ME Interface",
+        "s": "Advanced Blocking Card"
+      },
+      "b1": {
+        "t": "Bus 1",
+        "s": "priorité 100, objet 1"
+      },
+      "b2": {
+        "t": "Bus 2",
+        "s": "priorité 99, objet 2"
+      },
+      "b3": {
+        "t": "Bus 3",
+        "s": "priorité 98, objet 3"
+      },
+      "h1": {
+        "t": "Hatch 1",
+        "s": "priorité 100, fluide 1"
+      },
+      "al": {
+        "t": "Assembly Line"
+      },
+      "ou": {
+        "t": "Output Bus (ME)",
+        "s": "réseau principal",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "pa",
+        "du"
+      ],
+      [
+        "du",
+        "pl"
+      ],
+      [
+        "pl",
+        "b1"
+      ],
+      [
+        "pl",
+        "b2"
+      ],
+      [
+        "pl",
+        "b3"
+      ],
+      [
+        "pl",
+        "h1"
+      ],
+      [
+        "b1",
+        "al"
+      ],
+      [
+        "b2",
+        "al"
+      ],
+      [
+        "b3",
+        "al"
+      ],
+      [
+        "h1",
+        "al"
+      ],
+      [
+        "al",
+        "ou"
+      ],
+      [
+        "al",
+        "pl",
+        "vide : lot suivant",
+        "retour"
+      ]
+    ]
+  },
+  "flux-al-field": {
+    "titre": "Un Field Generator LuV, pièce par pièce",
+    "alt": "Quatre moteurs LuV entrent dans quatre Emitters LuV, qui entrent dans un Field Generator LuV. Les Emitters prennent des circuits LuV et le Field Generator des circuits ZPM.",
+    "noeuds": {
+      "mo": {
+        "t": "4 Electric Motors LuV",
+        "s": "4 recettes de 30 s"
+      },
+      "ci": {
+        "t": "Circuits LuV",
+        "s": "4 par Emitter",
+        "g": "entree"
+      },
+      "qs": {
+        "t": "Quantum Stars",
+        "s": "1 par Emitter",
+        "g": "entree"
+      },
+      "em": {
+        "t": "4 Emitters LuV",
+        "s": "4 recettes de 30 s"
+      },
+      "zp": {
+        "t": "4 circuits ZPM",
+        "s": "le tier au-dessus",
+        "g": "verrou"
+      },
+      "fg": {
+        "t": "Field Generator LuV",
+        "s": "1 recette de 30 s",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "mo",
+        "em"
+      ],
+      [
+        "ci",
+        "em"
+      ],
+      [
+        "qs",
+        "em"
+      ],
+      [
+        "em",
+        "fg"
+      ],
+      [
+        "zp",
+        "fg"
+      ]
+    ]
+  }
+}

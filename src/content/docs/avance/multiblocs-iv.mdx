@@ -4,6 +4,7 @@ description: Quels multiblocs remplacent tes machines simples entre la fin de l'
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -20,6 +21,8 @@ import Sources from '../../../components/Sources.astro';
 ## La puissance d'un multibloc
 
 Trois règles expliquent tout le reste.
+
+<Flux id="flux-iv-puissance" legende="De haut en bas : les parallèles se servent d'abord, l'overclock prend le reste." />
 
 1. **Les hatches.** Un seul Energy Hatch ordinaire : 1 A compté. Deux ou plus : tous les ampères comptent, à raison de 2 A par hatch.<Ref id="C8201 C2227" />
 2. **Les parallèles.** Un parallèle est une recette de plus dans le même cycle. Leur maximum dépend souvent du tier, et ce tier se lit sur la **somme** des tensions des hatches.<Ref id="C8213 C8202" /> La puissance disponible peut le réduire.<Ref id="C8204" />
@@ -130,6 +133,8 @@ Conséquence : le Nitinol 60 est une recette IV.<Ref id="C8302 C8303" /> Il lui 
 
 Ils forment un couple : le premier sort les lingots chauds, le second les refroidit. Tous deux prennent un Computer Cube, donc 2 circuits ZPM chacun.<Ref id="C8316 C8325 C8318" />
 
+<Flux id="flux-iv-couple" legende="Chaque machine a son fluide à elle : si l'un des deux manque, la chaîne s'arrête." />
+
 | | Volcanus | Cryogenic Freezer |
 |---|---|---|
 | Débit maximal face à la machine de base | 17,6 fois | 48 fois |
@@ -159,6 +164,8 @@ Aucun n'est un achat d'IV. Tous passent par l'[Assembly Line](/avance/assembly-l
 Le Mega Chemical Reactor est le premier à viser : le LuV et le ZPM tournent à la chimie.<Conseil /> Il accepte les hatches multi-ampères ; seuls les hatches laser y demandent du verre UV.<Ref id="C8345" />
 
 ## Ordre d'achat
+
+<Flux id="flux-iv-achats" legende="En rouge, ce qui te bloque : l'Iridium, puis les circuits ZPM, puis l'Assembly Line." />
 
 1. **Fin d'EV : l'Industrial Centrifuge**, puis les machines à minerai si ton stock en dépend. Bending Machine quand les plaques bloquent.
 2. **Entrée en IV : l'Alloy Blast Smelter**, avec deux Energy Hatches EV. Monte tout de suite l'atelier ci-dessous.

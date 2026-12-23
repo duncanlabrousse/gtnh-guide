@@ -4,6 +4,7 @@ description: "L'eau purifiée en 2.9.3 : cycle, parallèles, réussite, puis cha
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -28,6 +29,8 @@ Le Water Purification Plant ne fait aucune recette.<Ref id="Q9800" /> Il donne l
 L'unité doit être à 64 blocs au plus sur chaque axe.<Ref id="C9800" /> Beaucoup de tutoriels donnent encore 32.
 
 ### Le cycle
+
+<Flux id="flux-eau-cycle" legende="Une seule chose doit être prête avant le départ : l'eau du grade précédent." />
 
 Au début du cycle, l'usine cherche les unités formées et allumées, et lance celles qui ont leurs entrées.<Ref id="C9803" /> Trois conséquences :
 - L'eau du grade précédent doit **déjà être dans l'Input Hatch**. Une unité vide à cet instant attend le cycle suivant.
@@ -56,6 +59,8 @@ Il raccourcit le cycle à 30 s.<Ref id="C9802" /> Il ne prend pas l'eau de la re
 ## Les huit unités
 
 La cellule du grade précédent sert toujours d'objet de recherche à partir du grade 2.<Ref id="C9848" /> Le grade N doit donc tourner avant de viser le N + 1.
+
+<Flux id="flux-eau-grades" legende="Le tier est celui de la recette du contrôleur. Tu peux t'arrêter à la sortie dont tu as besoin." />
 
 | Grade | Unité | Recette du contrôleur | Circuits du plus haut tier | Taille | EU/t par parallèle |
 |---|---|---|---|---|---|
@@ -137,6 +142,8 @@ L'ozone coûte donc plus que quatre parallèles de l'unité. Monte les parallèl
 Utilise un hatch ordinaire de 128 000 L ou plus, donc EV au minimum. L'unité accepte trois Input Hatches au plus.<Ref id="C9897" />
 
 **Recycler.** Le liquide usé sort même si le lot échoue.<Ref id="C9888" />
+
+<Flux id="flux-eau-chlorure" legende="Les quantités sont celles d'un cycle à neuf tranches. En pointillé, l'acide qui revient." />
 
 Pour 900 000 L de Polyaluminium Chloride :
 - **Entrent** : 7 200 Aluminium Hydroxide Dust et 2 700 000 L de Hydrochloric Acid.<Ref id="C9889 C9890" />
@@ -252,6 +259,8 @@ La lentille de Dilithium demande le Mothership, toujours d'après le wiki.<Ref i
 2. Envoie les catalyseurs **un par un**, à plus d'une seconde d'écart, si l'ordre des cases n'est pas garanti. Un Input Bus se lit de la dernière case à la première,<Ref id="C9971" /> et son tri peut mélanger.
 3. Pas de Stocking Input Bus ici.<Ref id="C9968" />
 4. Prévois au moins **trois exemplaires de chaque** catalyseur. Les mauvais ne reviennent qu'en fin de cycle.<Ref id="C9970" />
+
+<Flux id="flux-eau-catalyseurs" legende="Les catalyseurs non choisis reviennent seuls en fin de cycle." />
 
 **Le recyclage.** Un succès désaligne deux catalyseurs.<Ref id="C9965" /> Chacun se réaligne au Laser Engraver, en tension UHV, avec 1 000 L de Stabilised Baryonic Matter.<Ref id="C9966 C9967" /> Les 2 000 L du succès paient donc tout. Le gain net est de 500 L par parallèle.<Ref id="C9964" />
 

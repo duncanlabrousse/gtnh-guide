@@ -4,6 +4,7 @@ description: "Le Fusion Reactor en GTNH 2.9.3 : forme et blocs du MK I au MK V, 
 ---
 
 import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
 import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
@@ -82,6 +83,8 @@ Une recette dont le démarrage dépasse la réserve maximale est refusée.<Ref i
 ### Quand le démarrage est débité
 
 L'infobulle dit que changer de recette reprend le coût.<Ref id="C9620" /> Le code est plus précis :
+
+<Flux id="flux-fusion-demarrage" legende="Reste sur la branche du oui : c'est tout l'enjeu du montage." />
 
 | Situation | Coût de démarrage |
 |---|---|
@@ -212,6 +215,8 @@ Pour un MK I au Deuterium et Tritium, sans pause :
 
 *Calcul : 125 L ÷ 0,8 s = 156,25 L/s. Tritium : 156,25 × 4 = 625 L/s de Deuterium. (156,25 + 625) × 4 = 3 125 L/s d'Hydrogen.* Il faut donc une centrifugeuse multibloc, pas des machines simples. <Conseil />
 
+<Flux id="flux-fusion-gaz" legende="Les quatre cinquièmes du Deuterium partent dans le Tritium." />
+
 L'Helium-3 par centrifugation ne suffit pas pour l'énergie. *Calcul : le plasma de Tin en brûle 375 L ÷ 0,8 s = 469 L/s, soit 7 500 L/s d'Helium.* D'autres voies existent :
 
 - **Mercury Stone Dust** en Centrifuge : 1 800 L par recette.<Ref id="C9658" />
@@ -260,8 +265,12 @@ Garde un tank de chacun **avant** les turbines, sinon elles brûlent tout. <Cons
 
 ### Les chaînes de plasma
 
+<Flux id="flux-fusion-chaines" legende="Chaque case est une recette de fusion. Le nombre de réacteurs vaut pour un seul réacteur de Neon." />
+
 Trois chaînes se suivent, une par niveau : Force au MK I, Runite au MK II, Celestial Tungsten au MK III. Elles ne deviennent utiles qu'au stade du MK III.<Ref id="Q9614" />
-Pour la première, compte 3,75 réacteurs de Boron<Ref id="Q9608" /> et 2,13 de Calcium<Ref id="Q9609" /> pour un de Neon. Ce dernier nourrit presque 7 réacteurs de Force.<Ref id="Q9610" />
+Pour la première, compte 3,75 réacteurs de Boron<Ref id="Q9608" /> et 2 de Calcium pour un de Neon.<Ref id="C9702 C9707 C9704" /> Ce dernier nourrit 3,5 réacteurs de Force.<Ref id="C9705" /> *Calcul : 12 ÷ 3,2 = 3,75 ; 6,4 ÷ 3,2 = 2 ; 1 000 L en 3,2 s contre 144 L en 1,6 s, soit 312 ÷ 90.* La quête annonce 2,13 et presque 7 : ses chiffres ne correspondent pas aux durées du code.<Ref id="Q9609 Q9610" />
+
+<Flux id="flux-fusion-celestial" legende="La suite, au MK III : elle consomme le Runite de la chaîne précédente." />
 
 ## Un réacteur par recette, ou un partagé
 
