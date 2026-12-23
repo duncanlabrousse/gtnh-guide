@@ -1,12 +1,18 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
+import prefixerLiens from './scripts/base.mjs';
+
+// Sous-dossier du site, par exemple BASE=/gtnh-guide sur GitHub Pages. Vide : le site est à la racine.
+const base = process.env.BASE;
 
 export default defineConfig({
   site: process.env.SITE_URL ?? 'http://localhost:8087',
+  base,
   integrations: [
     starlight({
       title: 'Guide GTNH',
+      logo: { src: './src/assets/logo.svg' },
       description: 'Tutoriels en français pour GregTech: New Horizons 2.9. Site non officiel.',
       locales: { root: { label: 'Français', lang: 'fr' } },
       customCss: ['./src/styles/guide.css'],
@@ -18,9 +24,48 @@ export default defineConfig({
             "try{localStorage.getItem('starlight-theme')??localStorage.setItem('starlight-theme','dark')}catch{}",
         },
       ],
-      plugins: [starlightLinksValidator()],
+      // Les liens se vérifient sur la version sans préfixe.
+      plugins: base ? [] : [starlightLinksValidator()],
       sidebar: [
         { label: 'Accueil', link: '/' },
+        {
+          label: 'Progression par phase',
+          items: [
+            'progression/age-de-pierre',
+            'progression/steam',
+            'progression/lv',
+            'progression/mv',
+            'progression/hv',
+            'progression/ev',
+            'progression/iv',
+            'progression/luv',
+            'progression/zpm',
+            'progression/uv',
+            'progression/apres-uv',
+          ],
+        },
+        {
+          label: 'Énergie',
+          items: ['energie/choisir', 'energie/gaz-et-turbines', 'energie/nucleaire-et-fusion'],
+        },
+        {
+          label: 'Lignes de production',
+          items: [
+            'lignes/integrer-au-reseau',
+            'lignes/minerais',
+            'lignes/rutile',
+            'montages/ligne-titane',
+            'lignes/chrome-et-inox',
+            'lignes/tungstene',
+            'lignes/platine',
+            'lignes/plastiques',
+            'lignes/circuits-et-cleanroom',
+          ],
+        },
+        {
+          label: 'Cultures (CropsNH)',
+          items: ['cultures/bases', 'cultures/graines', 'cultures/automatiser'],
+        },
         {
           label: 'Applied Energistics 2',
           items: [
@@ -47,11 +92,11 @@ export default defineConfig({
             'montages/alimentation',
             'montages/stockage-principal',
             'montages/reserves-de-liquides',
-            'montages/ligne-titane',
           ],
         },
         { label: 'Sources et licences', slug: 'sources-et-licences' },
       ],
     }),
+    ...(base ? [prefixerLiens(base)] : []),
   ],
 });
