@@ -1,0 +1,125 @@
+{
+  "platine-boucle": {
+    "alt": "Le sous-réseau de la boucle de platine : deux Large Chemical Reactors et un Electric Blast Furnace au nord d’un câble vert, un contrôleur au milieu, un Sifting Machine, un Chemical Reactor, un ME Drive et un Super Tank au sud. À l’est, deux ME Dual Interfaces font la liaison avec le réseau principal, en cyan.",
+    "canaux": 3,
+    "symboles": {
+      "1": "hatch-me-entree:s@B",
+      "2": "hatch-me-sortie:s@B",
+      "3": "hatch-me-fluide:s@B",
+      "4": "bus-entree:s",
+      "5": "hatch-me-fluide:e@B",
+      "n": "hatch-energie:n",
+      "m": "maintenance:n",
+      "w": "maintenance:o",
+      "u": "muffler",
+      "o": "coil",
+      "P": "casing",
+      "h": "casing",
+      "K": "controleur-multibloc:s",
+      "k": "controleur-multibloc:s",
+      "x": "hatch-entree-fluide:s",
+      "v": "smart@B+export-bus-fluide:n",
+      "b": "smart@B",
+      "c": "controleur@B",
+      "s": "smart@B+export-bus:s",
+      "t": "smart@B+storage-bus-fluide:s",
+      "i": "interface@B",
+      "d": "drive@B",
+      "f": "smart@B+storage-bus:s+fibre:o",
+      "g": "smart@B+storage-bus-fluide:o",
+      "y": "smart+storage-bus:n",
+      "z": "smart+storage-bus-fluide:o",
+      "G": "machine:e",
+      "H": "machine:e"
+    },
+    "noms": {
+      "#": "Chemically Inert Machine Casing",
+      "P": "PTFE Pipe Casing",
+      "h": "Heat Proof Machine Casing",
+      "K": "Large Chemical Reactor",
+      "k": "Electric Blast Furnace",
+      "G": "Sifting Machine",
+      "H": "Chemical Reactor : réduction au Calcium",
+      "T": "Super Tank de Palladium Enriched Ammonia",
+      "I": "ME Dual Interface",
+      "i": "ME Dual Interface"
+    },
+    "vues": [
+      {
+        "titre": "La boucle de platine : 20 canaux dans le sous-réseau, 3 sur le principal",
+        "etages": [
+          [
+            "nm#.nm#.nhh..",
+            "###.###.wh5b.",
+            "123.324.1k2b.",
+            "bbbbbbbcbbbbb",
+            ".......b.izfb",
+            "tsbbsbbb.ySIg",
+            "TGi.Hi.d..S..",
+            "..........C.."
+          ],
+          [
+            "###.###.ooo..",
+            "#P#.#P#.o.o..",
+            "xK#.xKx.ooo..",
+            "v...v.v......",
+            ".............",
+            ".............",
+            ".............",
+            "............."
+          ],
+          [
+            "###.###.ooo..",
+            "#o#.#o#.o.o..",
+            "###.###.ooo..",
+            ".............",
+            ".............",
+            ".............",
+            ".............",
+            "............."
+          ],
+          [
+            "........hhh..",
+            "........huh..",
+            "........hhh..",
+            ".............",
+            ".............",
+            ".............",
+            ".............",
+            "............."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 3.6,
+            "z": 1.5,
+            "texte": "Dissolution"
+          },
+          {
+            "x": 5.5,
+            "y": 3.6,
+            "z": 1.5,
+            "texte": "Précipitation"
+          },
+          {
+            "x": 9.5,
+            "y": 4.6,
+            "z": 1.5,
+            "texte": "EBF"
+          },
+          {
+            "x": 10.5,
+            "y": 1.8,
+            "z": 6.5,
+            "texte": "Vers le réseau principal"
+          }
+        ],
+        "angle": [
+          0.6,
+          0.7
+        ]
+      }
+    ]
+  }
+}

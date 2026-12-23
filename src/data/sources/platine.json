@@ -1,0 +1,1486 @@
+{
+  "C6800": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(Materials.NitricAcid.getCells(1))",
+    "fait": "Aqua Regia : 1 cellule de Nitric Acid",
+    "ligne": 189
+  },
+  "C6801": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".circuit(3)",
+    "fait": "Aqua Regia avec Hydrochloric Acid en fluide : circuit 3",
+    "ligne": 190
+  },
+  "C6802": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(Materials.HydrochloricAcid.getFluid(3_000))",
+    "fait": "Aqua Regia : 3 000 L d’Hydrochloric Acid",
+    "ligne": 192
+  },
+  "C6803": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(AquaRegia.getFluidOrGas(4_000))",
+    "fait": "Aqua Regia : 4 000 L",
+    "ligne": 193
+  },
+  "C6804": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(1 * SECONDS + 10 * TICKS)",
+    "fait": "Aqua Regia : 1,5 s ; recette LV à la ligne suivante",
+    "ligne": 194
+  },
+  "C6805": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(Materials.Ammonia.getGas(64_000), Materials.HydrochloricAcid.getFluid(64_000))",
+    "fait": "Ammonium Chloride au Large Chemical Reactor : 64 000 L d’Ammonia et 64 000 L d’Hydrochloric Acid",
+    "ligne": 228
+  },
+  "C6806": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(AmmoniumChloride.getFluidOrGas(64_000))",
+    "fait": "Ammonium Chloride : 64 000 L",
+    "ligne": 229
+  },
+  "C6807": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(3 * SECONDS)",
+    "fait": "Ammonium Chloride : 3 s ; recette HV à la ligne suivante",
+    "ligne": 230
+  },
+  "C6808": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(Materials.CarbonMonoxide.getCells(1), Materials.SodiumHydroxide.getDust(3))",
+    "fait": "Sodium Formate : 1 000 L de Carbon Monoxide et 3 Sodium Hydroxide Dust",
+    "ligne": 148
+  },
+  "C6809": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Sodiumformate.get(cell))",
+    "fait": "Sodium Formate : 1 cellule, soit 1 000 L",
+    "ligne": 149
+  },
+  "C6810": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(Sodiumformate.getFluidOrGas(2_000))",
+    "fait": "Formic Acid : 2 000 L de Sodium Formate",
+    "ligne": 166
+  },
+  "C6811": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(Materials.SulfuricAcid.getCells(1))",
+    "fait": "Formic Acid : 1 000 L de Sulfuric Acid",
+    "ligne": 163
+  },
+  "C6812": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(FormicAcid.getFluidOrGas(2_000))",
+    "fait": "Formic Acid : 2 000 L",
+    "ligne": 167
+  },
+  "C6813": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Materials.Empty.getCells(1), Sodiumsulfate.get(dust, 7))",
+    "fait": "Formic Acid : rend 7 Sodium Sulfate Dust",
+    "ligne": 165
+  },
+  "C6814": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(Sodiumsulfate.get(dust, 7), Materials.Hydrogen.getCells(2))",
+    "fait": "Sodium Sulfate : 7 poudres et 2 000 L d’Hydrogen",
+    "ligne": 468
+  },
+  "C6815": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Materials.Sodium.getDust(2), Materials.Empty.getCells(2))",
+    "fait": "Sodium Sulfate : rend 2 Sodium Dust",
+    "ligne": 469
+  },
+  "C6816": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.SulfuricAcid.getFluid(1_000))",
+    "fait": "Sodium Sulfate : rend 1 000 L de Sulfuric Acid",
+    "ligne": 470
+  },
+  "C6817": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(crushedPurified, material, 9))",
+    "fait": "9 minerais Crushed Purified, sans Platinum Metallic Powder",
+    "ligne": 282
+  },
+  "C6818": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(PTConcentrate.getFluidOrGas(2_700))",
+    "fait": "9 Crushed Purified : 2 700 L de Platinum Concentrate",
+    "ligne": 285
+  },
+  "C6819": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(AquaRegia.getFluidOrGas(2_700))",
+    "fait": "9 Crushed Purified : 2 700 L d’Aqua Regia",
+    "ligne": 284
+  },
+  "C6820": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": "registerConcentrateFeedRecipes(Materials.Chalcopyrite);",
+    "fait": "Minerais acceptés par l’Aqua Regia : Chalcopyrite, avec Cooperite (Sheldonite), Tetrahedrite et Pentlandite autour",
+    "ligne": 268
+  },
+  "C6821": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(PTMetallicPowder.get(dust, 3))",
+    "fait": "Fonte directe : 3 Platinum Metallic Powder",
+    "ligne": 302
+  },
+  "C6822": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Materials.Platinum.getNuggets(2))",
+    "fait": "Fonte directe : 2 Platinum Nuggets",
+    "ligne": 304
+  },
+  "C6823": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(30 * SECONDS)",
+    "fait": "Fonte directe : 30 s ; recette MV à la ligne suivante",
+    "ligne": 305
+  },
+  "C6824": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, Materials.Platinum.mMeltingPoint)",
+    "fait": "Fonte directe : chaleur égale au point de fusion du Platinum",
+    "ligne": 307
+  },
+  "C6825": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(PTMetallicPowder.get(dust, 9))",
+    "fait": "Dissolution : 9 Platinum Metallic Powder",
+    "ligne": 319
+  },
+  "C6826": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".circuit(9)",
+    "fait": "Dissolution par 9 : circuit 9",
+    "ligne": 320
+  },
+  "C6827": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(PTResidue.get(dust))",
+    "fait": "Dissolution par 9 : 1 Platinum Residue Dust",
+    "ligne": 321
+  },
+  "C6828": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(AquaRegia.getFluidOrGas(18_000))",
+    "fait": "Dissolution par 9 : 18 000 L d’Aqua Regia",
+    "ligne": 322
+  },
+  "C6829": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(PTConcentrate.getFluidOrGas(18_000))",
+    "fait": "Dissolution par 9 : 18 000 L de Platinum Concentrate",
+    "ligne": 323
+  },
+  "C6830": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 52 * SECONDS + 10 * TICKS)",
+    "fait": "Dissolution par 9 : 112,5 s ; recette LV à la ligne suivante",
+    "ligne": 324
+  },
+  "C6831": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(PTResidue.get(dustTiny))",
+    "fait": "Dissolution à l’unité : le résidu sort en Tiny Dust",
+    "ligne": 312
+  },
+  "C6832": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".circuit(3)",
+    "fait": "Précipitation, grande recette : circuit 3",
+    "ligne": 351
+  },
+  "C6833": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(PTSaltCrude.get(dust, 16), PTRawPowder.get(dust, 4))",
+    "fait": "Précipitation : 16 Platinum Salt et 4 Reprecipitated Platinum, en poudres entières",
+    "ligne": 352
+  },
+  "C6834": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(PTConcentrate.getFluidOrGas(36_000), AmmoniumChloride.getFluidOrGas(3_600))",
+    "fait": "Précipitation : 36 000 L de Platinum Concentrate et 3 600 L d’Ammonium Chloride",
+    "ligne": 353
+  },
+  "C6835": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": "PDAmmonia.getFluidOrGas(3_600),",
+    "fait": "Précipitation : 3 600 L de Palladium Enriched Ammonia",
+    "ligne": 355
+  },
+  "C6836": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": "Materials.NitrogenDioxide.getGas(9_000),",
+    "fait": "Précipitation : 9 000 L de Nitrogen Dioxide",
+    "ligne": 356
+  },
+  "C6837": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": "Materials.HydrochloricAcid.getFluid(27_000))",
+    "fait": "Précipitation : 27 000 L d’Hydrochloric Acid",
+    "ligne": 357
+  },
+  "C6838": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(700)",
+    "fait": "Précipitation : 700 ticks, soit 35 s",
+    "ligne": 358
+  },
+  "C6839": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "Précipitation, grande recette : HV",
+    "ligne": 359
+  },
+  "C6840": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".addTo(multiblockChemicalReactorRecipes);",
+    "fait": "La grande recette est réservée au Large Chemical Reactor",
+    "ligne": 360
+  },
+  "C6841": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(PTSaltCrude.get(dustTiny, 16), PTRawPowder.get(dustTiny, 4))",
+    "fait": "Petite précipitation : tout sort en Tiny Dust",
+    "ligne": 341
+  },
+  "C6842": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(PTSaltCrude.get(dust))",
+    "fait": "Tamisage : 1 Platinum Salt",
+    "ligne": 362
+  },
+  "C6843": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".outputChances(1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1500)",
+    "fait": "Tamisage du Platinum Salt : huit sorties à 10 % et une à 15 %",
+    "ligne": 373
+  },
+  "C6844": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(30 * SECONDS)",
+    "fait": "Tamisage : 30 s ; recette LV à la ligne suivante",
+    "ligne": 374
+  },
+  "C6845": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(PTSaltRefined.get(dust))",
+    "fait": "Cuisson : 1 Refined Platinum Salt",
+    "ligne": 378
+  },
+  "C6846": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".circuit(1)",
+    "fait": "Cuisson : circuit 1",
+    "ligne": 379
+  },
+  "C6847": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(PTMetallicPowder.get(dust))",
+    "fait": "Cuisson : 1 Platinum Metallic Powder",
+    "ligne": 380
+  },
+  "C6848": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Chlorine.getGas(87))",
+    "fait": "Cuisson : 87 L de Chlorine",
+    "ligne": 381
+  },
+  "C6849": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(10 * SECONDS)",
+    "fait": "Cuisson : 10 s ; recette MV à la ligne suivante",
+    "ligne": 382
+  },
+  "C6850": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 900)",
+    "fait": "Cuisson : 900 K",
+    "ligne": 384
+  },
+  "C6851": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(PTRawPowder.get(dust, 4), Materials.Calcium.getDust(1))",
+    "fait": "Réduction : 4 Reprecipitated Platinum et 1 Calcium Dust",
+    "ligne": 388
+  },
+  "C6852": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Materials.Platinum.getDust(2), CalciumChloride.get(dust, 3))",
+    "fait": "Réduction : 2 Platinum Dust et 3 Calcium Chloride Dust",
+    "ligne": 389
+  },
+  "C6853": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(1 * SECONDS + 10 * TICKS)",
+    "fait": "Réduction : 1,5 s ; recette LV à la ligne suivante",
+    "ligne": 390
+  },
+  "C6854": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".circuit(2)",
+    "fait": "Amorçage du palladium : circuit 2, sans poudre",
+    "ligne": 422
+  },
+  "C6855": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(PDSalt.get(dust))",
+    "fait": "Amorçage du palladium : 1 Palladium Salt",
+    "ligne": 423
+  },
+  "C6856": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(PDAmmonia.getFluidOrGas(1_000))",
+    "fait": "Amorçage du palladium : 1 000 L de Palladium Enriched Ammonia",
+    "ligne": 424
+  },
+  "C6857": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(PDMetallicPowder.get(dust, 9))",
+    "fait": "Palladium : 9 Palladium Metallic Powder",
+    "ligne": 414
+  },
+  "C6858": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".circuit(9)",
+    "fait": "Palladium par 9 : circuit 9",
+    "ligne": 415
+  },
+  "C6859": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(PDSalt.get(dust, 16), PDRawPowder.get(dust, 2))",
+    "fait": "Palladium par 9 : 16 Palladium Salt et 2 Reprecipitated Palladium",
+    "ligne": 416
+  },
+  "C6860": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(PDAmmonia.getFluidOrGas(9_000))",
+    "fait": "Palladium par 9 : 9 000 L de Palladium Enriched Ammonia",
+    "ligne": 417
+  },
+  "C6861": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 52 * SECONDS + 10 * TICKS)",
+    "fait": "Palladium par 9 : 112,5 s ; recette LV à la ligne suivante",
+    "ligne": 418
+  },
+  "C6862": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(PDSalt.get(dust))",
+    "fait": "Tamisage : 1 Palladium Salt",
+    "ligne": 429
+  },
+  "C6863": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".outputChances(1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1500)",
+    "fait": "Tamisage du Palladium Salt : huit sorties à 10 % et une à 15 %",
+    "ligne": 440
+  },
+  "C6864": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(30 * SECONDS)",
+    "fait": "Tamisage du Palladium Salt : 30 s ; recette LV à la ligne suivante",
+    "ligne": 441
+  },
+  "C6865": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(Materials.Ammonia.getGas(1_000))",
+    "fait": "Rallonge : 1 Palladium Metallic Powder et 1 000 L d’Ammonia",
+    "ligne": 400
+  },
+  "C6866": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".circuit(1)",
+    "fait": "Rallonge : circuit 1",
+    "ligne": 399
+  },
+  "C6867": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(PDAmmonia.getFluidOrGas(1_000))",
+    "fait": "Rallonge : 1 000 L de Palladium Enriched Ammonia",
+    "ligne": 401
+  },
+  "C6868": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(PDRawPowder.get(dust, 4))",
+    "fait": "Palladium final : 4 Reprecipitated Palladium",
+    "ligne": 453
+  },
+  "C6869": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Materials.Palladium.getDust(2))",
+    "fait": "Palladium final : 2 Palladium Dust",
+    "ligne": 454
+  },
+  "C6870": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(FormicAcid.getFluidOrGas(4_000))",
+    "fait": "Palladium final : 4 000 L de Formic Acid",
+    "ligne": 455
+  },
+  "C6871": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": "Materials.Ammonia.getGas(4_000),",
+    "fait": "Palladium final : rend 4 000 L d’Ammonia, puis de l’Ethylene et de l’eau",
+    "ligne": 457
+  },
+  "C6872": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(12 * SECONDS + 10 * TICKS)",
+    "fait": "Palladium final : 12,5 s ; recette LV à la ligne suivante",
+    "ligne": 460
+  },
+  "C6873": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(PTResidue.get(dust))",
+    "fait": "Résidu : 1 Platinum Residue Dust",
+    "ligne": 476
+  },
+  "C6874": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".circuit(11)",
+    "fait": "Résidu : circuit 11",
+    "ligne": 477
+  },
+  "C6875": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(LeachResidue.get(dust))",
+    "fait": "Résidu : 1 Leach Residue Dust",
+    "ligne": 478
+  },
+  "C6876": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(PotassiumDisulfate.getMolten(2 * INGOTS + 1 * HALF_INGOTS))",
+    "fait": "Résidu : 2,5 lingots de Potassium Disulfate fondu, soit 360 L",
+    "ligne": 479
+  },
+  "C6877": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(RHSulfate.getFluidOrGas(360))",
+    "fait": "Résidu : 360 L de Rhodium Sulfate",
+    "ligne": 480
+  },
+  "C6878": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(10 * SECONDS)",
+    "fait": "Résidu : 10 s ; recette MV à la ligne suivante",
+    "ligne": 481
+  },
+  "C6879": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 775)",
+    "fait": "Résidu : 775 K",
+    "ligne": 483
+  },
+  "C6880": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(LeachResidue.get(dust, 10), Materials.Saltpeter.getDust(10))",
+    "fait": "Ruthénium : 10 Leach Residue et 10 Saltpeter Dust",
+    "ligne": 487
+  },
+  "C6881": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(SodiumRuthenate.get(dust, 3), IrOsLeachResidue.get(dust, 6))",
+    "fait": "Ruthénium : 3 Sodium Ruthenate et 6 Rarest Metal Residue",
+    "ligne": 488
+  },
+  "C6882": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(Materials.SaltWater.getFluid(1_000))",
+    "fait": "Ruthénium : 1 000 L de Salt Water",
+    "ligne": 489
+  },
+  "C6883": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(10 * SECONDS)",
+    "fait": "Ruthénium, EBF : 10 s ; MV et 775 K aux lignes suivantes",
+    "ligne": 491
+  },
+  "C6884": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(SodiumRuthenate.get(dust, 6), Materials.Chlorine.getCells(3))",
+    "fait": "6 Sodium Ruthenate et 3 000 L de Chlorine",
+    "ligne": 496
+  },
+  "C6885": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(RutheniumTetroxideSollution.getFluidOrGas(9_000))",
+    "fait": "9 000 L de Ruthenium Tetroxide Solution",
+    "ligne": 498
+  },
+  "C6886": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(15 * SECONDS)",
+    "fait": "Ruthenium Tetroxide Solution : 15 s ; recette LV à la ligne suivante",
+    "ligne": 499
+  },
+  "C6887": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(RutheniumTetroxideSollution.getFluidOrGas(1_000))",
+    "fait": "Fluid Heater : 1 000 L de Ruthenium Tetroxide Solution",
+    "ligne": 503
+  },
+  "C6888": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(HotRutheniumTetroxideSollution.getFluidOrGas(2_000))",
+    "fait": "Fluid Heater : 2 000 L de solution chaude",
+    "ligne": 504
+  },
+  "C6889": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(15 * SECONDS)",
+    "fait": "Fluid Heater : 15 s ; recette HV à la ligne suivante",
+    "ligne": 505
+  },
+  "C6890": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(HotRutheniumTetroxideSollution.getFluidOrGas(9_000))",
+    "fait": "Distillation Tower : 9 000 L de solution chaude",
+    "ligne": 510
+  },
+  "C6891": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Water.getFluid(1_800), RutheniumTetroxide.getFluidOrGas(7_200))",
+    "fait": "Distillation Tower : 1 800 L d’eau et 7 200 L de Ruthenium Tetroxide",
+    "ligne": 511
+  },
+  "C6892": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Materials.Salt.getDust(6))",
+    "fait": "Distillation Tower : 6 Salt",
+    "ligne": 509
+  },
+  "C6893": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 15 * SECONDS)",
+    "fait": "Distillation Tower : 75 s ; recette HV à la ligne suivante",
+    "ligne": 512
+  },
+  "C6894": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(RutheniumTetroxide.get(dust, 1), Materials.HydrochloricAcid.getCells(6))",
+    "fait": "1 Ruthenium Tetroxide Dust et 6 000 L d’Hydrochloric Acid",
+    "ligne": 516
+  },
+  "C6895": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Ruthenium.get(dust), Materials.Chlorine.getCells(6))",
+    "fait": "1 Ruthenium Dust et 6 000 L de Chlorine",
+    "ligne": 517
+  },
+  "C6896": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(15 * SECONDS)",
+    "fait": "Ruthenium Dust : 15 s ; recette LV à la ligne suivante",
+    "ligne": 519
+  },
+  "C6897": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(IrOsLeachResidue.get(dust, 2))",
+    "fait": "Osmium : 2 Rarest Metal Residue",
+    "ligne": 527
+  },
+  "C6898": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".circuit(11)",
+    "fait": "Osmium, EBF : circuit 11",
+    "ligne": 528
+  },
+  "C6899": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(IrLeachResidue.get(dust, 1))",
+    "fait": "Osmium, EBF : 1 Iridium Metal Residue",
+    "ligne": 529
+  },
+  "C6900": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(Materials.HydrochloricAcid.getFluid(500))",
+    "fait": "Osmium, EBF : 500 L d’Hydrochloric Acid",
+    "ligne": 530
+  },
+  "C6901": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(AcidicOsmiumSolution.getFluidOrGas(1_000))",
+    "fait": "Osmium, EBF : 1 000 L d’Acidic Osmium Solution",
+    "ligne": 531
+  },
+  "C6902": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(5 * SECONDS)",
+    "fait": "Osmium, EBF : 5 s ; MV et 775 K aux lignes suivantes",
+    "ligne": 532
+  },
+  "C6903": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(AcidicOsmiumSolution.getFluidOrGas(1_000))",
+    "fait": "Distillation : 1 000 L d’Acidic Osmium Solution",
+    "ligne": 537
+  },
+  "C6904": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(OsmiumSolution.getFluidOrGas(100), Materials.Water.getFluid(900))",
+    "fait": "Distillation : 100 L d’Osmium Solution et 900 L d’eau",
+    "ligne": 538
+  },
+  "C6905": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(7 * SECONDS + 10 * TICKS)",
+    "fait": "Distillation de l’osmium : 7,5 s",
+    "ligne": 539
+  },
+  "C6906": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "Distillation de l’osmium : recette IV",
+    "ligne": 540
+  },
+  "C6907": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(OsmiumSolution.get(cell), Materials.HydrochloricAcid.getCells(6))",
+    "fait": "Osmium final : 1 000 L d’Osmium Solution et 6 000 L d’Hydrochloric Acid",
+    "ligne": 543
+  },
+  "C6908": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Materials.Osmium.getDust(1), Materials.Chlorine.getCells(7))",
+    "fait": "Osmium final : 1 Osmium Dust et 7 000 L de Chlorine",
+    "ligne": 544
+  },
+  "C6909": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(15 * SECONDS)",
+    "fait": "Osmium final : 15 s ; recette LV à la ligne suivante",
+    "ligne": 546
+  },
+  "C6910": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(IrLeachResidue.get(dust))",
+    "fait": "Iridium : 1 Iridium Metal Residue",
+    "ligne": 554
+  },
+  "C6911": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(PGSDResidue.get(dust), IridiumDioxide.get(dust))",
+    "fait": "Iridium : 1 Sludge Dust Residue et 1 Iridium Dioxide",
+    "ligne": 556
+  },
+  "C6912": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(10 * SECONDS)",
+    "fait": "Iridium, EBF : 10 s ; MV et 775 K aux lignes suivantes",
+    "ligne": 557
+  },
+  "C6913": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(IridiumDioxide.get(dust), Materials.HydrochloricAcid.getCells(1))",
+    "fait": "1 Iridium Dioxide et 1 000 L d’Hydrochloric Acid",
+    "ligne": 562
+  },
+  "C6914": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(AcidicIridiumSolution.getFluidOrGas(1_000))",
+    "fait": "1 000 L d’Acidic Iridium Solution",
+    "ligne": 564
+  },
+  "C6915": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(AcidicIridiumSolution.get(cell), AmmoniumChloride.get(cell, 3))",
+    "fait": "1 000 L d’Acidic Iridium Solution et 3 000 L d’Ammonium Chloride",
+    "ligne": 569
+  },
+  "C6916": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Materials.Empty.getCells(4), IridiumChloride.get(dust))",
+    "fait": "1 Iridium Chloride Dust",
+    "ligne": 570
+  },
+  "C6917": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Ammonia.getGas(3_000))",
+    "fait": "Iridium Chloride : rend 3 000 L d’Ammonia",
+    "ligne": 571
+  },
+  "C6918": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(IridiumChloride.get(dust), Materials.Calcium.getDust(1))",
+    "fait": "1 Iridium Chloride et 1 Calcium Dust",
+    "ligne": 576
+  },
+  "C6919": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(PGSDResidue2.get(dust), Materials.Iridium.getDust(1))",
+    "fait": "1 Iridium Dust et 1 Metallic Sludge Dust Residue",
+    "ligne": 577
+  },
+  "C6920": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(CalciumChloride.getFluidOrGas(3_000))",
+    "fait": "Iridium final : rend 3 000 L de Calcium Chloride",
+    "ligne": 578
+  },
+  "C6921": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_EV)",
+    "fait": "Iridium final : recette EV",
+    "ligne": 580
+  },
+  "C6922": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(LeachResidue.get(dust, 4))",
+    "fait": "Rhodium : 4 Leach Residue de plus",
+    "ligne": 597
+  },
+  "C6923": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(Materials.Water.getFluid(36_000), RHSulfate.getFluidOrGas(39_600))",
+    "fait": "Rhodium : 36 000 L d’eau et 39 600 L de Rhodium Sulfate",
+    "ligne": 598
+  },
+  "C6924": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Potassium.getMolten(50 * INGOTS), RHSulfateSolution.getFluidOrGas(39_600))",
+    "fait": "Rhodium : 50 lingots de Potassium fondu et 39 600 L de Rhodium Sulfate Solution",
+    "ligne": 599
+  },
+  "C6925": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(1 * MINUTES)",
+    "fait": "Rhodium Sulfate Solution : 60 s ; recette LV à la ligne suivante",
+    "ligne": 600
+  },
+  "C6926": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(Materials.Zinc.getDust(1))",
+    "fait": "Rhodium : 1 Zinc Dust",
+    "ligne": 604
+  },
+  "C6927": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(ZincSulfate.get(dust, 6), CrudeRhMetall.get(dust))",
+    "fait": "Rhodium : 6 Zinc Sulfate et 1 Crude Rhodium Metal",
+    "ligne": 605
+  },
+  "C6928": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(RHSulfateSolution.getFluidOrGas(1_000))",
+    "fait": "Rhodium : 1 000 L de Rhodium Sulfate Solution",
+    "ligne": 606
+  },
+  "C6929": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(CrudeRhMetall.get(dust), Materials.Salt.getDust(1))",
+    "fait": "1 Crude Rhodium Metal et 1 Salt",
+    "ligne": 611
+  },
+  "C6930": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(RHSalt.get(dust, 3))",
+    "fait": "3 Rhodium Salt",
+    "ligne": 612
+  },
+  "C6931": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(Materials.Chlorine.getGas(1_000))",
+    "fait": "Rhodium Salt : 1 000 L de Chlorine",
+    "ligne": 613
+  },
+  "C6932": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".duration(15 * SECONDS)",
+    "fait": "Rhodium Salt : 15 s ; MV et 600 K aux lignes suivantes",
+    "ligne": 614
+  },
+  "C6933": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(RHSaltSolution.getFluidOrGas(200))",
+    "fait": "Mixer : 1 Rhodium Salt donne 200 L de solution (200 L d’eau à la ligne précédente)",
+    "ligne": 621
+  },
+  "C6934": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(SodiumNitrate.get(dust, 5))",
+    "fait": "5 Sodium Nitrate Dust",
+    "ligne": 626
+  },
+  "C6935": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(RHNitrate.get(dust), Materials.Salt.getDust(2))",
+    "fait": "1 Rhodium Nitrate et 2 Salt",
+    "ligne": 628
+  },
+  "C6936": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(RHSaltSolution.getFluidOrGas(1_000))",
+    "fait": "1 000 L de Rhodium Salt Solution",
+    "ligne": 629
+  },
+  "C6937": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemInputs(Materials.SodiumHydroxide.getDust(3))",
+    "fait": "Sodium Nitrate : 3 Sodium Hydroxide Dust et 1 000 L de Nitric Acid donnent 5 poudres",
+    "ligne": 644
+  },
+  "C6938": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".outputChances(1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1500)",
+    "fait": "Tamisage du Rhodium Nitrate : huit sorties à 10 % et une à 15 %",
+    "ligne": 665
+  },
+  "C6939": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(RHFilterCakeSolution.getFluidOrGas(1_000))",
+    "fait": "Mixer : 1 Rhodium Filter Cake et 1 000 L d’eau donnent 1 000 L de solution",
+    "ligne": 672
+  },
+  "C6940": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(ReRh.get(dust))",
+    "fait": "1 000 L de Rhodium Filter Cake Solution donnent 1 Reprecipitated Rhodium",
+    "ligne": 677
+  },
+  "C6941": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidInputs(Materials.HydrochloricAcid.getFluid(1_000))",
+    "fait": "Rhodium final : 1 000 L d’Hydrochloric Acid",
+    "ligne": 685
+  },
+  "C6942": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".itemOutputs(Rhodium.get(dust), Materials.Ammonia.getCells(1))",
+    "fait": "Rhodium final : 1 Rhodium Dust et 1 000 L d’Ammonia",
+    "ligne": 684
+  },
+  "C6943": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Chlorine.getGas(1_000))",
+    "fait": "Rhodium final : rend 1 000 L de Chlorine",
+    "ligne": 686
+  },
+  "C6944": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.PlatinumGroupSludge, 3))",
+    "fait": "3 Platinum Group Sludge à la Centrifuge",
+    "ligne": 87
+  },
+  "C6945": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": "WerkstoffLoader.PTMetallicPowder.get(OrePrefixes.dust, 6),",
+    "fait": "Sludge : 6 Platinum Metallic Powder",
+    "ligne": 91
+  },
+  "C6946": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": "WerkstoffLoader.PDMetallicPowder.get(OrePrefixes.dust, 2),",
+    "fait": "Sludge : 2 Palladium Metallic Powder, puis 2 Iridium Metal Residue et 2 Rarest Metal Residue",
+    "ligne": 92
+  },
+  "C6947": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".outputChances(10000, 10000, 10000, 9500, 9000, 8500)",
+    "fait": "Sludge : chances de 100, 100, 100, 95, 90 et 85 %",
+    "ligne": 95
+  },
+  "C6948": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".duration(2 * MINUTES + 15 * SECONDS)",
+    "fait": "Sludge : 135 s ; recette LV à la ligne suivante",
+    "ligne": 96
+  },
+  "C6949": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Endstone, 36))",
+    "fait": "36 Endstone Dust à la Centrifuge",
+    "ligne": 535
+  },
+  "C6950": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".outputChances(3750, 2500, 9000)",
+    "fait": "Endstone Dust : 2 Platinum Metallic Powder à 25 %",
+    "ligne": 540
+  },
+  "C6951": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.crushedPurified, Materials.Chalcopyrite, 9))",
+    "fait": "9 Purified Chalcopyrite au Large Chemical Reactor",
+    "ligne": 4742
+  },
+  "C6952": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.PlatinumGroupSludge, 1))",
+    "fait": "9 Purified Chalcopyrite : 1 Platinum Group Sludge",
+    "ligne": 4744
+  },
+  "C6953": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.SulfuricAcid.getFluid(9_000))",
+    "fait": "9 Purified Chalcopyrite : 9 000 L de Sulfuric Acid",
+    "ligne": 4745
+  },
+  "C6954": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(1 * SECONDS + 5 * TICKS)",
+    "fait": "Platinum Group Sludge : 1,25 s ; recette HV à la ligne suivante",
+    "ligne": 4747
+  },
+  "C6955": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "// H + Cl = HCl",
+    "fait": "1 000 L d’Hydrogen et 1 000 L de Chlorine donnent 1 000 L d’Hydrochloric Acid, circuit 1 (lignes suivantes)",
+    "ligne": 1690
+  },
+  "C6956": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.NitrogenDioxide.getGas(27_000), Materials.Water.getFluid(9_000))",
+    "fait": "Recyclage : 27 000 L de Nitrogen Dioxide et 9 000 L d’eau",
+    "ligne": 5450
+  },
+  "C6957": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.NitricAcid.getFluid(18_000), Materials.NitricOxide.getGas(9_000))",
+    "fait": "Recyclage : 18 000 L de Nitric Acid et 9 000 L de Nitric Oxide",
+    "ligne": 5451
+  },
+  "C6958": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.NitricOxide.getGas(9_000), Materials.Oxygen.getGas(9_000))",
+    "fait": "Recyclage : le Nitric Oxide et autant d’Oxygen redonnent du Nitrogen Dioxide",
+    "ligne": 5442
+  },
+  "C6959": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidInputs(CalciumChloride.getFluidOrGas(3_000))",
+    "fait": "Electrolyzer : 3 000 L de Calcium Chloride",
+    "ligne": 865
+  },
+  "C6960": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Calcium, 1))",
+    "fait": "Electrolyzer : 1 Calcium Dust",
+    "ligne": 866
+  },
+  "C6961": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Chlorine.getGas(2_000))",
+    "fait": "Electrolyzer : 2 000 L de Chlorine",
+    "ligne": 867
+  },
+  "C6962": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/werkstoff_loaders/recipe/CellLoader.java",
+    "extrait": ".fluidOutputs(werkstoff.getFluidOrGas(1_000))",
+    "fait": "Fluid Extractor : 1 poudre donne 1 000 L pour les composés de la platline qui ont une cellule (Calcium Chloride)",
+    "ligne": 237
+  },
+  "C6963": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/werkstoff_loaders/recipe/CellLoader.java",
+    "extrait": ".fluidInputs(werkstoff.getFluidOrGas(1_000))",
+    "fait": "Fluid Solidifier, circuit 1 : 1 000 L redonnent 1 poudre (Ruthenium Tetroxide)",
+    "ligne": 252
+  },
+  "C6964": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/werkstoff_loaders/recipe/MoltenCellLoader.java",
+    "extrait": ".fluidOutputs(werkstoff.getMolten(1 * INGOTS))",
+    "fait": "Fluid Extractor : 1 poudre donne 144 L fondus (Potassium Disulfate)",
+    "ligne": 69
+  },
+  "C6965": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": "Pair.of(Materials.Potassium, 2),",
+    "fait": "Potassium Disulfate : 2 Potassium, 2 Sulfur, 7 Oxygen pour 11 poudres",
+    "ligne": 976
+  },
+  "C6966": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": ".addChemicalRecipes(),",
+    "fait": "Potassium Disulfate : recette de Chemical Reactor créée d’après sa composition",
+    "ligne": 972
+  },
+  "C6967": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": "Pair.of(Materials.Palladium, 3),",
+    "fait": "Rhodium-Plated Palladium : 3 Palladium pour 1 Rhodium",
+    "ligne": 1333
+  },
+  "C6968": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": "Pair.of(WerkstoffLoader.Ruthenium, 2),",
+    "fait": "Ruridit : 2 Ruthenium pour 1 Iridium",
+    "ligne": 1372
+  },
+  "C6969": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": ".setMeltingPoint(4500)",
+    "fait": "Ruridit : 4 500 K",
+    "ligne": 1356
+  },
+  "C6970": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/WerkstoffLoader.java",
+    "extrait": ".setMeltingPoint(4500)",
+    "fait": "Rhodium-Plated Palladium : 4 500 K",
+    "ligne": 1317
+  },
+  "C6971": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setMeltingPoint(2_041)",
+    "fait": "Platinum : point de fusion de 2 041 K, sans EBF obligatoire",
+    "ligne": 1418
+  },
+  "C6972": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Platinum)",
+    "fait": "Le Platinum est un sous-produit du minerai de Nickel",
+    "ligne": 1231
+  },
+  "C6973": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".outputChances(10000, 7000, 4000)",
+    "fait": "Chemical Bath au Mercury : sous-produit à 70 %",
+    "ligne": 152
+  },
+  "C6974": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".fluidInputs(Materials.Mercury.getFluid(1_000))",
+    "fait": "Chemical Bath : 1 000 L de Mercury",
+    "ligne": 153
+  },
+  "C6975": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeOutputs.java",
+    "extrait": "return replacement.get(prefix, output.stackSize * 2);",
+    "fait": "Une poudre de métal du groupe sort en 2 poudres intermédiaires",
+    "ligne": 86
+  },
+  "C6976": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeOutputs.java",
+    "extrait": "if (association.mMaterial.mMaterial == Materials.Platinum) replacement = PTMetallicPowder;",
+    "fait": "Platinum remplacé par Platinum Metallic Powder dans les sorties de recettes",
+    "ligne": 70
+  },
+  "C6977": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/gtenhancement/PlatinumSludgeOutputs.java",
+    "extrait": "if (inputMaterial == Materials.Platinum && (inputPrefix == dust || inputPrefix == dustTiny)) return output;",
+    "fait": "Le Platinum Dust pur garde sa cuisson normale en lingot",
+    "ligne": 41
+  },
+  "C6978": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(EndAsteroids, Asteroids, Maahes, MehenBelt)",
+    "fait": "Veine Platinum : astéroïdes de l’End, ceinture d’astéroïdes, Maahes, Mehen Belt",
+    "ligne": 305
+  },
+  "C6979": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".primary(Materials.Cooperite)",
+    "fait": "Veine Platinum : Sheldonite en premier, avec Palladium, Platinum et Iridium",
+    "ligne": 306
+  },
+  "C6980": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(Asteroids, MehenBelt, Seth, Callisto, Ceres, Ganymede, Io, KuiperBelt, Mercury, Oberon, Pluto)",
+    "fait": "Veine Platinum et Chrome : Callisto, Ceres, Ganymede, Io, Mercury…",
+    "ligne": 663
+  },
+  "C6981": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(OW, NETHER, THE_END)",
+    "fait": "Veine de Chalcopyrite : Overworld, Nether et End",
+    "ligne": 216
+  },
+  "C6982": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV).metadata(COIL_HEAT, 4500).metadata(ADDITIVE_AMOUNT, 1000).metadata(NO_GAS, true)",
+    "fait": "Osmium Ingot à l’EBF : LuV, 4 500 K",
+    "ligne": 309
+  },
+  "C6983": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(50 * SECONDS).eut(TierEU.RECIPE_IV).metadata(COIL_HEAT, 4500).metadata(ADDITIVE_AMOUNT, 1000)",
+    "fait": "Iridium Ingot à l’EBF : IV, 4 500 K",
+    "ligne": 314
+  },
+  "C6984": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setBlastFurnaceTemp(1_828)",
+    "fait": "Palladium : EBF à 1 828 K",
+    "ligne": 1380
+  },
+  "C6985": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "return new ProcessingLogic().enablePerfectOverclock();",
+    "fait": "Large Chemical Reactor : overclock parfait, durée divisée par 4 par tier",
+    "ligne": 157
+  },
+  "C6986": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "transpose(new String[][] { { \"ccc\", \"cxc\", \"ccc\" }, { \"c~c\", \"xPx\", \"cxc\" }, { \"ccc\", \"cxc\", \"ccc\" }, }))",
+    "fait": "Large Chemical Reactor : cube de 3 × 3 × 3, contrôleur au centre de la face avant",
+    "ligne": 72
+  },
+  "C6987": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "if (mCoilAmount != 1) {",
+    "fait": "Large Chemical Reactor : exactement un coil",
+    "ligne": 176
+  },
+  "C6988": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "convertCellToFluid(builder, false)",
+    "fait": "Au Large Chemical Reactor, les cellules d’une recette deviennent des fluides",
+    "ligne": 397
+  },
+  "C6989": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInput.java",
+    "extrait": "return 8000 * (1 << mTier);",
+    "fait": "Input Hatch : 8 000 L × 2 par tier, soit 64 000 L en HV et 128 000 L en EV",
+    "ligne": 211
+  },
+  "C6990": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/MTEHatchInputBusME.java",
+    "extrait": "public int getCircuitSlot() {",
+    "fait": "Le Stocking Input Bus (ME) a sa case de circuit",
+    "ligne": 583
+  },
+  "C6991": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/util/DualityFluidInterface.java",
+    "extrait": "return new InterfaceInventory(this);",
+    "fait": "ME Dual Interface réglée sur des fluides : elle n’expose plus que ses propres cuves",
+    "ligne": 255
+  },
+  "C6992": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/util/DualityFluidInterface.java",
+    "extrait": "public static final int NUMBER_OF_TANKS = 6;",
+    "fait": "ME Dual Interface : 6 cuves de fluide",
+    "ligne": 69
+  },
+  "C6993": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.Read=Extract Only",
+    "fait": "Réglage « Extract Only » d’un Storage Bus",
+    "ligne": 614
+  },
+  "Q6800": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/GettingYourFirst-AAAAAAAAAAAAAAAAAAAI9w==.json",
+    "extrait": "best source of Platinum is Nickel ores from the Twilight Forest",
+    "fait": "En HV, meilleure source de Platinum : le minerai de Nickel de la Twilight Forest",
+    "ligne": 24
+  },
+  "Q6801": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/SomeRareHighTier-AAAAAAAAAAAAAAAAAAAFgw==.json",
+    "extrait": "Proper Platinum processing is EV",
+    "fait": "Le traitement propre du Platinum est EV, le reste attend l’IV",
+    "ligne": 24
+  },
+  "Q6802": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/HigherTierCables-AAAAAAAAAAAAAAAAAAAJkg==.json",
+    "extrait": "need both Tungsten and Platinum in IV-tier",
+    "fait": "Tungsten et Platinum sont nécessaires en IV",
+    "ligne": 20
+  },
+  "Q6803": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/PlatinumProcessi-AAAAAAAAAAAAAAAAAAAI-w==.json",
+    "extrait": "so stockpile it!",
+    "fait": "Platinum Residue : à stocker pour l’IV",
+    "ligne": 20
+  },
+  "Q6804": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/PlatinumProcessi-AAAAAAAAAAAAAAAAAAAI-Q==.json",
+    "extrait": "Keep it like the Platinum Residue until IV",
+    "fait": "Palladium Enriched Ammonia : à garder jusqu’à l’IV",
+    "ligne": 24
+  },
+  "Q6805": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/PlatinumSaltRecy-AAAAAAAAAAAAAAAAAAAI-g==.json",
+    "extrait": "only have a 95% chance to get a dust",
+    "fait": "Tamisage : 95 % de chance",
+    "ligne": 20
+  },
+  "Q6806": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/BacktoStep1-AAAAAAAAAAAAAAAAAAAI_g==.json",
+    "extrait": "output hatch to the bottom layer of your EBF",
+    "fait": "Chlorine : Output Hatch dans la couche du bas de l’EBF",
+    "ligne": 24
+  },
+  "Q6807": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/PalladiumProcess-AAAAAAAAAAAAAAAAAAAI_w==.json",
+    "extrait": "necessary to make all machines in LuV",
+    "fait": "Palladium : nécessaire pour toutes les machines LuV",
+    "ligne": 20
+  },
+  "Q6808": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/RhodiumPlatedPal-AAAAAAAAAAAAAAAAAAAJGQ==.json",
+    "extrait": "is the LuV Tier Hull Material",
+    "fait": "Rhodium-Plated Palladium : matériau des coques LuV",
+    "ligne": 24
+  },
+  "Q6809": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/RuriRuridididi-AAAAAAAAAAAAAAAAAAAJGg==.json",
+    "extrait": "that is needed for LuV components",
+    "fait": "Ruridit : nécessaire aux composants LuV",
+    "ligne": 24
+  },
+  "Q6810": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/FirstSeparationR-AAAAAAAAAAAAAAAAAAAJAQ==.json",
+    "extrait": "you should have a processing line running all the time",
+    "fait": "La platline doit tourner en permanence",
+    "ligne": 20
+  },
+  "Q6811": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/FluidFromSulfurG-AAAAAAAAAAAAAAAAAAAJEg==.json",
+    "extrait": "macerate it to use it again",
+    "fait": "Le Potassium fondu se solidifie, se broie et repart",
+    "ligne": 20
+  },
+  "Q6812": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/ButThisisExpensi-AAAAAAAAAAAAAAAAAAAJEw==.json",
+    "extrait": "you get a Sulfur and 4000L Oxygen back too",
+    "fait": "Électrolyse du Zinc Sulfate : le Zinc revient, avec du Sulfur et 4 000 L d’Oxygen",
+    "ligne": 20
+  },
+  "Q6813": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/SecondSeparation-AAAAAAAAAAAAAAAAAAAJAg==.json",
+    "extrait": "you should probably automate making it",
+    "fait": "Saltpeter : à automatiser",
+    "ligne": 20
+  },
+  "Q6814": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/RemovingSludgeFr-AAAAAAAAAAAAAAAAAAAJCQ==.json",
+    "extrait": "The Sludge can be centrifuged into Gold and SiO2",
+    "fait": "Sludge Dust Residue : or et Silicon Dioxide à la Centrifuge",
+    "ligne": 20
+  },
+  "Q6815": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/ChemicalReaction-AAAAAAAAAAAAAAAAAAAGoA==.json",
+    "extrait": "two EV energy hatches or one IV energy hatch",
+    "fait": "Recettes IV : deux Energy Hatches EV ou une IV",
+    "ligne": 20
+  },
+  "Q6816": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/HighVoltageMulti-pKSx6HEUS0WkL6qkwo742g==.json",
+    "extrait": "which always perfectly overclocks",
+    "fait": "Large Chemical Reactor : disponible en HV, overclock parfait",
+    "ligne": 24
+  },
+  "Q6817": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/Platina-ExzkZigMSNafnvdI-5apjg==.json",
+    "extrait": "will create a surplus of Aqua Regia",
+    "fait": "Platina : crée un surplus d’Aqua Regia",
+    "ligne": 34
+  }
+}
