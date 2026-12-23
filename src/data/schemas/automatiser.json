@@ -1,0 +1,121 @@
+{
+  "cultures-industrial-farm": {
+    "alt": "Une Industrial Farm EV de 5 blocs de large, 4 de haut et 5 de long. À l’arrière, un Output Bus (ME) rejoint un sous-réseau vert avec un ME Drive et une ME Interface. Le réseau principal, en cyan, lit cette Interface par un Storage Bus. À l’avant, deux Super Tanks alimentent les Input Hatches en eau et en engrais.",
+    "canaux": 1,
+    "symboles": {
+      "s": "smart+storage-bus:e",
+      "J": "interface:o@B",
+      "M": "drive:s@B",
+      "f": "smart@B+fibre:s",
+      "O": "hatch-me-sortie:n@B",
+      "K": "controleur-multibloc:s",
+      "k": "coil",
+      "g": "muffler",
+      "u": "transformateur",
+      "1": "hatch-entree-fluide:s",
+      "2": "hatch-entree-fluide:s",
+      "i": "bus-entree:s",
+      "n": "hatch-energie:s",
+      "m": "maintenance:s",
+      "t": "tuyau",
+      "T": "tank",
+      "U": "tank"
+    },
+    "noms": {
+      "#": "Bricked Agricultural Casing",
+      "K": "Industrial Farm",
+      "k": "Seed Bed (EV)",
+      "g": "Verre de tier EV ou mieux",
+      "u": "Amélioration EV ou Wood Frame Box",
+      "T": "Super Tank d’eau",
+      "U": "Super Tank d’engrais"
+    },
+    "vues": [
+      {
+        "titre": "Une Industrial Farm EV et son sous-réseau",
+        "etages": [
+          [
+            ".........",
+            ".........",
+            ".........",
+            "....#...#",
+            ".........",
+            ".........",
+            ".........",
+            "....#...#",
+            ".........",
+            "........."
+          ],
+          [
+            "CDDsJbbM.",
+            "..S..fb..",
+            "..SSSSb..",
+            "....##O##",
+            "....#kkk#",
+            "....#kkk#",
+            "....#kkk#",
+            "....#1K2#",
+            ".....t.t.",
+            ".....T.U."
+          ],
+          [
+            ".........",
+            ".........",
+            ".........",
+            "....#####",
+            "....g...g",
+            "....g...g",
+            "....g...g",
+            "....#i#n#",
+            ".........",
+            "........."
+          ],
+          [
+            ".........",
+            ".........",
+            ".........",
+            ".....###.",
+            ".....gug.",
+            ".....gug.",
+            ".....gug.",
+            ".....#m#.",
+            ".........",
+            "........."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1,
+            "y": 2.7,
+            "z": 0,
+            "texte": "Réseau principal"
+          },
+          {
+            "x": 3.6,
+            "y": 2.9,
+            "z": 0,
+            "texte": "Storage Bus → Interface"
+          },
+          {
+            "x": 7,
+            "y": 2.7,
+            "z": 0,
+            "texte": "Drive local"
+          },
+          {
+            "x": 6,
+            "y": 4.5,
+            "z": 5,
+            "texte": "Améliorations"
+          },
+          {
+            "x": 6,
+            "y": 2.8,
+            "z": 8.6,
+            "texte": "Eau et engrais"
+          }
+        ]
+      }
+    ]
+  }
+}

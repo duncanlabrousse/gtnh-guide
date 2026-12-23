@@ -1,0 +1,583 @@
+{
+  "C8000": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropManager.java",
+    "extrait": "return 3 + Math.max(0, 2 * tier);",
+    "fait": "Crop Manager : rayon de 3 + 2 × tier",
+    "ligne": 284
+  },
+  "C8001": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropManager.java",
+    "extrait": "return 0.05d * this.mTier;",
+    "fait": "Crop Manager : +5 % de récolte par tier",
+    "ligne": 300
+  },
+  "C8002": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropManager.java",
+    "extrait": "return this.maxEUInput() / 8;",
+    "fait": "Crop Manager : un huitième de la tension par récolte",
+    "ligne": 272
+  },
+  "C8003": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropManager.java",
+    "extrait": "return this.maxEUInput() / 32;",
+    "fait": "Crop Manager : un trente-deuxième de la tension par action d’entretien",
+    "ligne": 276
+  },
+  "C8004": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropManager.java",
+    "extrait": "public boolean harvestEnabled = true;",
+    "fait": "Crop Manager : récolte active par défaut",
+    "ligne": 80
+  },
+  "C8005": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropManager.java",
+    "extrait": "public boolean waterEnabled = false;",
+    "fait": "Crop Manager : arrosage coupé par défaut, comme l’engrais et le Weed-EX",
+    "ligne": 86
+  },
+  "C8006": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropManager.java",
+    "extrait": "public final static int WATER_CAP = 200;",
+    "fait": "Crop Manager : eau remplie jusqu’à 200",
+    "ligne": 501
+  },
+  "C8007": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropManager.java",
+    "extrait": "if (!this.harvestEnabled || !doesInventoryHaveSpace()) return;",
+    "fait": "Crop Manager plein : plus de récolte",
+    "ligne": 381
+  },
+  "C8008": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropManager.java",
+    "extrait": "public static final int FERTILIZER_CAP = 200;",
+    "fait": "Crop Manager : engrais rempli jusqu’à 200",
+    "ligne": 568
+  },
+  "C8009": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "CROP_MANAGERS[i].get(1),",
+    "fait": "Recette des Crop Managers : Robot Arm, Sensor, plaques, Hull, câbles, Input Hatch (lignes voisines)",
+    "ligne": 178
+  },
+  "C8010": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTESeedGenerator.java",
+    "extrait": "public static final int FERTILIZER_PER_STAT = 36;",
+    "fait": "Seed Generator : 36 L par point de statistique",
+    "ligne": 63
+  },
+  "C8011": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTESeedGenerator.java",
+    "extrait": "return tier < VoltageIndex.IV ? getCapacityForTier(tier) / 10 : getCapacityForTier(tier);",
+    "fait": "Seed Generator : cuve réduite sous IV",
+    "ligne": 285
+  },
+  "C8012": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTESeedGenerator.java",
+    "extrait": "// don't replicate seeds that require the synthesizer in the seed generator",
+    "fait": "Seed Generator : certaines graines sont refusées",
+    "ligne": 183
+  },
+  "C8013": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropBreeder.java",
+    "extrait": "private static final int MIN_CHANCE = 40;",
+    "fait": "Crop Breeder : 40 % de réussite en LV",
+    "ligne": 73
+  },
+  "C8014": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropBreeder.java",
+    "extrait": "private static final int CHANCE_INCREASE_PER_TIER = 10;",
+    "fait": "Crop Breeder : +10 % par tier",
+    "ligne": 75
+  },
+  "C8015": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropBreeder.java",
+    "extrait": "return tier < VoltageIndex.IV ? getCapacityForTier(tier) / 5 : getCapacityForTier(tier);",
+    "fait": "Crop Breeder : cuve réduite sous IV",
+    "ligne": 350
+  },
+  "C8016": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropBreeder.java",
+    "extrait": "if (stats == null || !stats.isAnalyzed()) return null;",
+    "fait": "Crop Breeder : graines analysées seulement",
+    "ligne": 321
+  },
+  "C8020": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "public static final int CYCLE_DURATION = 5 * SECONDS;",
+    "fait": "Industrial Farm : cycle de 5 secondes",
+    "ligne": 122
+  },
+  "C8021": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "{ \"csssc\" },",
+    "fait": "Industrial Farm : 3 Seed Beds par tranche",
+    "ligne": 221
+  },
+  "C8022": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "{ \"cC~Cc\" },",
+    "fait": "Industrial Farm : contrôleur au centre de la face avant, 2ᵉ étage",
+    "ligne": 210
+  },
+  "C8023": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "private static final int MIN_CASING_TIER = VoltageIndex.MV;",
+    "fait": "Industrial Farm : MV au minimum",
+    "ligne": 197
+  },
+  "C8024": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": ".atLeast(InputBus, InputHatch, OutputBus, Maintenance, MultiAmpEnergy.or(Energy))",
+    "fait": "Industrial Farm : bus et hatches permis à l’avant et à l’arrière",
+    "ligne": 239
+  },
+  "C8025": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": ".addElement('g', chainAllGlasses(-1, (te, t) -> te.glassTier = t, te -> te.glassTier))",
+    "fait": "Industrial Farm : verre à tier",
+    "ligne": 254
+  },
+  "C8026": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockSeedBed.java",
+    "extrait": "return GTValues.VP[tier];",
+    "fait": "Industrial Farm : consommation de base égale à la tension utile du Seed Bed",
+    "ligne": 94
+  },
+  "C8027": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockSeedBed.java",
+    "extrait": "int ret = MTECropManager.getHorizontalRadius(tier) * 2 + 1;",
+    "fait": "Industrial Farm : autant de graines que le Crop Manager du même tier couvre de cases",
+    "ligne": 81
+  },
+  "C8028": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockSeedBed.java",
+    "extrait": ".ceil(BlockSeedBed.getCapacity(i + MIN_TIER) * MTEIndustrialFarm.CYCLE_TICK_RATE_SCALAR);",
+    "fait": "Industrial Farm : eau et engrais par cycle",
+    "ligne": 64
+  },
+  "C8029": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockSeedBed.java",
+    "extrait": "HARVEST_ROUND_BONUS = 0.2d;",
+    "fait": "Seed Bed : +20 % de récolte par tier",
+    "ligne": 29
+  },
+  "C8030": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "insertionMax = Math.min(insertionMax, subSoilStack.stackSize + SubSoilsToConsume);",
+    "fait": "Industrial Farm : un bloc de sub-soil par graine",
+    "ligne": 989
+  },
+  "C8031": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "// it's intended to just scale per capacity and not per how many seeds are in the machine.",
+    "fait": "Industrial Farm : l’eau et l’engrais dépendent de la capacité, pas du nombre de graines",
+    "ligne": 1260
+  },
+  "C8032": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "return growthPercentPerGrowthTick * CYCLE_TICK_RATE_SCALAR * getGrowthSpeedMultiplier();",
+    "fait": "Industrial Farm : part de croissance par cycle",
+    "ligne": 1450
+  },
+  "C8033": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "double unscaled = (stack.stackSize + avgDropIncrease) * chance * avgDropCount;",
+    "fait": "Industrial Farm : objets par récolte",
+    "ligne": 1499
+  },
+  "C8034": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "return VoidingMode.VOID_NONE;",
+    "fait": "Industrial Farm : par défaut, rien n’est détruit quand la sortie est pleine",
+    "ligne": 388
+  },
+  "C8035": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "if (drops.length != 0 && ejectionHelper.ejectItems(Arrays.asList(drops), 1) <= 0) {",
+    "fait": "Industrial Farm : sortie pleine, la machine s’arrête sans consommer",
+    "ligne": 1325
+  },
+  "C8036": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "if (waterPotencyMissing > 0) return NOT_ENOUGH_WATER;",
+    "fait": "Industrial Farm : sans eau, elle s’arrête",
+    "ligne": 1313
+  },
+  "C8037": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "this.hasFertilizer = fertilizerPotencyMissing <= 0;",
+    "fait": "Industrial Farm : l’engrais est facultatif",
+    "ligne": 1315
+  },
+  "C8038": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockGrowthAccelerationUnit.java",
+    "extrait": "GROWTH_SPEED_BONUS = 1.0f;",
+    "fait": "Growth Acceleration Unit : +100 % de croissance",
+    "ligne": 20
+  },
+  "C8039": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockGrowthAccelerationUnit.java",
+    "extrait": "BASE_POWER_INCREASE = 1.25f;",
+    "fait": "Growth Acceleration Unit : +125 % de consommation",
+    "ligne": 21
+  },
+  "C8040": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockAdvancedHarvestingUnit.java",
+    "extrait": "HARVEST_ROUND_MULTIPLIER = 0.2d;",
+    "fait": "Advanced Harvesting Unit : +20 % de récolte",
+    "ligne": 21
+  },
+  "C8041": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockEnvironmentalEnhancementUnit.java",
+    "extrait": "MAX_UPGRADE_COUNT = 2;",
+    "fait": "Environmental Enhancement Unit : 2 au plus",
+    "ligne": 20
+  },
+  "C8042": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockFertilizerUnit.java",
+    "extrait": "GROWTH_SPEED_MULTIPLIER = 0.5f;",
+    "fait": "Fertilization Unit : croissance × 1,5",
+    "ligne": 23
+  },
+  "C8043": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockOverclockedGrowthAccelerationUnit.java",
+    "extrait": "MIN_TIER = VoltageIndex.ZPM;",
+    "fait": "Overclocked Growth Acceleration Unit : ZPM au minimum",
+    "ligne": 20
+  },
+  "C8044": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": ".itemOutputs(CropsNHItemList.BrickedAgriculturalCasing.get(1))",
+    "fait": "Bricked Agricultural Casing : 1 Aluminium Frame Box, 4 Hemp Hurds, 1 Quicklime, 1 000 L d’eau, en MV (lignes voisines)",
+    "ligne": 1143
+  },
+  "C8045": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": ".itemOutputs(CropsNHItemList.hempHurd.get(1), ItemList.IC2_PlantballCompressed.get(1L))",
+    "fait": "Hemp Stem au Macerator : 1 Hemp Hurd",
+    "ligne": 1132
+  },
+  "C8046": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/MutationLoader.java",
+    "extrait": "new CropMutation(Hemp, Flax, Papyrus)",
+    "fait": "Hemp = Flax + Papyrus",
+    "ligne": 370
+  },
+  "C8047": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "CropsNHItemList.CropManager_MV.get(1),",
+    "fait": "Contrôleur de l’Industrial Farm : un Crop Manager MV au centre (lignes voisines)",
+    "ligne": 309
+  },
+  "C8048": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "\"DDD\", \"CHC\", \"PIP\", 'D', dirt, 'C', getCircuit(tier), 'H', getHull(tier), 'P', getPipe(tier), 'I',",
+    "fait": "Seed Bed : 3 Fertilized Dirt, 2 circuits, 1 Hull, 2 tuyaux, 1 Input Hatch",
+    "ligne": 329
+  },
+  "C8049": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": ".itemInputs(CropsNHItemList.environmentalModule_base.get(1), ItemList.Cell_Lava.get(8))",
+    "fait": "Module de biome HOT : module de base et 8 Lava Cells",
+    "ligne": 396
+  },
+  "C8050": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/FertilizerRecipes.java",
+    "extrait": ".fluidOutputs(new FluidStack(CropsNHFluids.enrichedFertilizer, 1000))",
+    "fait": "Enriched Fertilizer au Mixer MV : 3 Magnesium (ou Phosphate), 2 Calcium, 1 Saltpeter, 1 Sulfur et 1 000 L de Fertilizer (lignes voisines)",
+    "ligne": 66
+  },
+  "C8051": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/reference/Constants.java",
+    "extrait": "public static final int FERTILIZER_ITEM_FLUID_VALUE = 144;",
+    "fait": "1 Fertilizer = 144 L de Fertilizer liquide",
+    "ligne": 42
+  },
+  "C8052": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/PotencyLoader.java",
+    "extrait": "FertilizerRegistry.instance.register(CropsNHFluids.enrichedFertilizer, new PotencyData(10));",
+    "fait": "Enriched Fertilizer : dix fois plus puissant",
+    "ligne": 50
+  },
+  "C8053": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "// check if it's an analyzed crop",
+    "fait": "Industrial Farm : graines analysées seulement",
+    "ligne": 1008
+  },
+  "C8054": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "biomeTags.add(ItemEnvironmentalModule.getBiomeTag(CropsNHUtils.getItemMeta(stack)));",
+    "fait": "Environmental Module : ajoute une étiquette de biome",
+    "ligne": 1377
+  },
+  "C8055": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kubatech/tileentity/gregtech/multiblock/eigbuckets/EIGIC2Bucket.java",
+    "extrait": "// this will cause the EIG to auto-eject the seeds",
+    "fait": "Extreme Industrial Greenhouse : les anciennes graines IC2 sont éjectées",
+    "ligne": 58
+  },
+  "C8056": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/material/CropTitania.java",
+    "extrait": "return 1800;",
+    "fait": "Titania : 1 800 points de croissance",
+    "ligne": 57
+  },
+  "C8057": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": "createOreConversionRecipe(MaterialLeafLoader.titaniaLeaf, Voltage.EV, Materials.Titanium, TierAcid.t6);",
+    "fait": "4 feuilles de Titania donnent 4 Purified Crushed Titanium Ore, en EV",
+    "ligne": 616
+  },
+  "C8058": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": "createOreDuplicationRecipe(MaterialLeafLoader.titaniaLeaf, Materials.Rutile);",
+    "fait": "Une feuille de Titania multiplie le Crushed Rutile Ore",
+    "ligne": 426
+  },
+  "Q8000": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/MultiblockFarmin-nkcwXV0yRH-6xPEEeBWcDA==.json",
+    "extrait": "The IF has three modes:",
+    "fait": "Industrial Farm : modes Input, Farm et Output",
+    "ligne": 29
+  },
+  "Q8001": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/MultiblockFarmin-nkcwXV0yRH-6xPEEeBWcDA==.json",
+    "extrait": "be inserted into the farm unless a block of the sub-soil is also available to the machine.",
+    "fait": "Sans sub-soil, les graines n’entrent pas",
+    "ligne": 29
+  },
+  "Q8002": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/MultiblockFarmin-nkcwXV0yRH-6xPEEeBWcDA==.json",
+    "extrait": "there is no benefit to running the farm under capacity",
+    "fait": "Industrial Farm : la consommation est la même à moitié pleine",
+    "ligne": 29
+  },
+  "Q8003": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/MultiblockFarmin-nkcwXV0yRH-6xPEEeBWcDA==.json",
+    "extrait": "They have sky access (",
+    "fait": "Industrial Farm : ciel, eau et engrais comptés au maximum",
+    "ligne": 29
+  },
+  "Q8004": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/TheFertilization-poVTqaEOSh-OPgPjEjIfww==.json",
+    "extrait": "Only one Fertilization Unit is allowed per Industrial Farm",
+    "fait": "Fertilization Unit : une seule",
+    "ligne": 20
+  },
+  "Q8005": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/TheFertilization-poVTqaEOSh-OPgPjEjIfww==.json",
+    "extrait": "disables its 10x potency bonus",
+    "fait": "Fertilization Unit : Enriched Fertilizer obligatoire, sans bonus de puissance",
+    "ligne": 20
+  },
+  "Q8006": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/TheAdvancedHarve-iYoJw2SDRJODYwujhBz1zQ==.json",
+    "extrait": "Only two are allowed per Industrial Farm.",
+    "fait": "Advanced Harvesting Unit : deux au plus",
+    "ligne": 20
+  },
+  "Q8007": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/TheEnvironmental-3uJ9TqwJQ5K3UPUFmx06sQ==.json",
+    "extrait": "Environmental Modules can only be inserted while the machine is powered off.",
+    "fait": "Environmental Module : machine éteinte",
+    "ligne": 20
+  },
+  "Q8008": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/TheGrowthAcceler-xlp2LlfIRdWzOoE9G_Vf0w==.json",
+    "extrait": "the tier of the upgrade must match the tier of the seedbed",
+    "fait": "Amélioration : même tier que le Seed Bed",
+    "ligne": 20
+  },
+  "Q8009": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/SeedGenerator-8VW6FtZZRf6SAviHhNftWg==.json",
+    "extrait": "machine to replicate crops with maxed stats",
+    "fait": "Seed Generator : HV pour une graine 31/31/31",
+    "ligne": 20
+  },
+  "Q8010": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/BabiesFirstHarve-AAAAAAAAAAAAAAAAAAAGBg==.json",
+    "extrait": "Crop Managers are NOT rainproof",
+    "fait": "Crop Manager : craint la pluie",
+    "ligne": 20
+  },
+  "Q8011": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/GeneExtractor-ho__TwPPRhyUmCbuUGHlkg==.json",
+    "extrait": "allows you to create new seeds using UU-Matter and a few Data Orbs",
+    "fait": "Crop Gene Extractor et Crop Synthesizer : dès EV",
+    "ligne": 33
+  },
+  "Q8012": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/FasterBasicCrops-AAAAAAAAAAAAAAAAAAAMRg==.json",
+    "extrait": "can no longer farm CropsNH crops",
+    "fait": "Extreme Industrial Greenhouse : plus aucune plante CropsNH",
+    "ligne": 24
+  },
+  "Q8013": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/BreedingWithTech-Sel7hC1hT9ij2KcPa2g5ow==.json",
+    "extrait": "A failed breed will void the parent seeds used.",
+    "fait": "Crop Breeder : un échec détruit les parents",
+    "ligne": 20
+  },
+  "C8059": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTESeedGenerator.java",
+    "extrait": "// if a catalyst is required try to find a slot we can consume it from",
+    "fait": "Seed Generator : un catalyseur consommé par copie, si la plante en demande un",
+    "ligne": 198
+  },
+  "C8060": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/material/CropTitania.java",
+    "extrait": "this.addDuplicationCatalyst(\"dustTitanium\", 1);",
+    "fait": "Titania : catalyseur de copie, 1 Titanium Dust, 2 Rutile Dust ou 2 Ilmenite Dust (lignes voisines)",
+    "ligne": 26
+  },
+  "C8061": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "if (this.glassTier < VoltageIndex.UMV && hatch.getTierForStructure() > this.glassTier) {",
+    "fait": "Industrial Farm : Energy Hatch limité par le tier du verre",
+    "ligne": 544
+  },
+  "C8062": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GlassTier.java",
+    "extrait": "addCustomGlass(AppliedEnergistics2.ID, \"tile.BlockQuartzGlass\", 0, 4, 3);",
+    "fait": "Quartz Glass d’AE2 : verre de tier EV",
+    "ligne": 180
+  },
+  "C8063": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockEnvironmentalEnhancementUnit.java",
+    "extrait": "BASE_POWER_INCREASE = 0.5d;",
+    "fait": "Environmental Enhancement Unit : +50 % d’énergie",
+    "ligne": 21
+  },
+  "C8064": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarm.java",
+    "extrait": "{ \"cCCCc\" },",
+    "fait": "Industrial Farm : casings de la rangée avant (lignes voisines ; rangée arrière et tranches plus bas)",
+    "ligne": 209
+  },
+  "C8065": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchEnergy.java",
+    "extrait": "return 2;",
+    "fait": "Energy Hatch : 2 A",
+    "ligne": 87
+  },
+  "C8066": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": ".itemOutputs(CropsNHItemList.environmentalModule_SAVANNA.get(1))",
+    "fait": "Module de biome SAVANNA : module de base et 8 pousses d’acacia (lignes voisines)",
+    "ligne": 427
+  },
+  "C8067": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": ".itemOutputs(CropsNHItemList.environmentalModule_base.get(1))",
+    "fait": "Module de base : 4 Bricked Agricultural Casings et 1 circuit MV (lignes voisines)",
+    "ligne": 392
+  },
+  "C8068": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/FertilizerRecipes.java",
+    "extrait": "\"fertilizedDirt\", 1, 0))",
+    "fait": "Fertilized Dirt : 1 Dirt, 2 Fertilizer et 1 000 L d’eau, en LV (lignes voisines)",
+    "ligne": 189
+  },
+  "C8069": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/blocks/BlockFertilizerUnit.java",
+    "extrait": "HARVEST_ROUND_BONUS = 0.5f;",
+    "fait": "Fertilization Unit : +0,5 au multiplicateur de récolte",
+    "ligne": 24
+  },
+  "C8070": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GlassTier.java",
+    "extrait": "addCustomGlass(Blocks.glass, 0, 3, 1);",
+    "fait": "Verre ordinaire : tier HV",
+    "ligne": 168
+  },
+  "C8071": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/material/CropTitania.java",
+    "extrait": "BiomeDictionary.Type.HOT, BiomeDictionary.Type.SAVANNA",
+    "fait": "Titania : biomes aimés HOT et SAVANNA",
+    "ligne": 32
+  }
+}
