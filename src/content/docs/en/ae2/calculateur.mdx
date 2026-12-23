@@ -1,0 +1,29 @@
+---
+title: Channel calculator
+description: From the number of devices to the number of cables, controller faces and P2P Tunnels.
+---
+
+import Calculateur from '../../../../components/Calculateur.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+Count your devices, the calculator gives the cabling. To know what takes a channel, see [the table on the Controller and cabling page](/en/ae2/controleur-et-cablage/#what-uses-a-channel).
+
+<Calculateur />
+
+## How it is calculated
+
+- 8 devices per branch, 32 per dense trunk, 32 per controller face.<Ref id="C01 C02" />
+- A column of N controllers offers 4 × N + 2 faces, with 7 blocks at most.<Ref id="C03 C04" />
+- A P2P Tunnel at each end of a trunk, one channel each, 8 per carrier cable.<Ref id="C15 Q02" />
+- 30 AE/t per controller block.<Ref id="C11 C12" />
+- Every channel in transit costs power at every trunk block.<Ref id="C10 C12 C55" />
+
+Branches and devices add their own consumption, not counted here.
+
+The result is a minimum. Keep one or two faces free for later. <Conseil />
+
+## Sources
+
+<Sources />

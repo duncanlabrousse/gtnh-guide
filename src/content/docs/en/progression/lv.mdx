@@ -1,0 +1,287 @@
+---
+title: "LV: your first electric machines"
+description: From the first LV Steam Turbine to the first aluminium in GTNH 2.9. Machine order, cables, circuits, Electric Blast Furnace, automation and the criteria for moving to MV.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **Exit goal**: a running Electric Blast Furnace (EBF) and your first aluminium ingots. The MV Machine Hull needs it, like every MV part.<Ref id="Q3426" />
+- **Recommended tier**: LV, 32 EU per amp.<Ref id="C3400" />
+- **Prerequisites**: the [steam](/en/progression/steam/) stage finished, with steel and a stable steam supply.
+- **Remember**: Wiremill and Bending Machine first. For the EBF, two LV Energy Hatches, 4 A, and generators right against the furnace.
+
+## Suggested order
+
+1. **Power**: one or two LV Steam Turbines, under a roof. Keep your steam machines.
+2. **Wiremill**, then **Bending Machine**.
+3. **Polarizer**, **Assembler**, **Lathe**.
+4. **Chemical Reactor** and **Fluid Solidifier**, for rubber.
+5. **Twilight Forest**: Nickel and Cryolite, in a single trip.
+6. **Lubricant**: a few cells, for the Energy Hatches.
+7. **Coils, casings, hatches**, then the EBF.
+8. **Aluminium**, then Diodes and your first Good Electronic Circuits.
+9. **Move to MV**.
+
+Steps 2 to 4 follow the quests.<Ref id="Q3400 Q3401" /> After that, prepare step 5 as soon as the Assembler runs: it is what opens the Twilight Forest, together with the Silverwood quest.<Ref id="Q3406" />
+
+## Your first machines
+
+| Machine | What it changes | Priority |
+|---|---|---|
+| Wiremill | 2 wires per ingot<Ref id="Q3403" />, then 4 fine wires per wire<Ref id="C3456" /> | 1 |
+| Bending Machine | 1 ingot per plate, instead of 3 ingots for 2 plates<Ref id="Q3404" /> | 1 |
+| Assembler | Cheaper recipes, and others impossible by hand<Ref id="Q3405" /> | 2 |
+| Polarizer, Lathe | Motor and piston parts, for less<Ref id="Q3401" /> | 2 |
+| Chemical Reactor, Fluid Solidifier | Molten rubber<Ref id="Q3401" /> | 3 |
+| Compressor | Aluminium Dust to Raw Aluminum<Ref id="C3443" /> | Before the EBF |
+| Miner | Mines a 17 × 17 area on its own, for 8 EU/t<Ref id="Q3421 Q3420" /> | As soon as possible |
+| Thermal Centrifuge | Needs 2 A in LV<Ref id="Q3422" /> | Wait for MV |
+| Extruder | Of little use in LV<Ref id="Q3423" /> | Wait for MV |
+
+Over 60 plates, the Bending Machine saves 30 ingots. *Math: 60 × 3 ÷ 2 = 90 ingots by hand, against 60.*
+
+Make your parts in batches: a run of motors, then pistons, then arms. You change recipes less often. <Conseil />
+
+The programmed circuit number is picked at the bottom right of the machine's interface. No item to craft for that.<Ref id="Q3435" />
+
+## LV power in short
+
+The detailed choice is in [Picking your power](/en/energie/choisir/). Here is what matters at this point.
+
+| Source | Who it is for | Good to know |
+|---|---|---|
+| LV Steam Turbine | The start | 85 % efficiency, against 50 % for a steam machine<Ref id="Q3402" /> |
+| Semifluid Generator | You have Coke Ovens | Burns Creosote 6 times better than a Combustion Generator<Ref id="Q3428" /> |
+| Combustion Generator | You have oil | Light Fuel to desulfurize first; plan on 4 generators for the EBF<Ref id="Q3445 Q3429" /> |
+
+A simple generator outputs 1 A.<Ref id="C3458" /> So for 4 A you need four of them, or a **Battery Buffer**: 2 A in and 1 A out per battery.<Ref id="Q3432" />
+
+## Cables and losses
+
+| Cable 1x | Voltage | Amps | Loss per block, insulated | Loss per block, bare |
+|---|---|---|---|---|
+| Red Alloy<Ref id="C3402" /> | ULV | 1 | 0 | 1 |
+| Tin<Ref id="C3403" /> | LV | 1 | 1 | 2 |
+| Cobalt<Ref id="C3404" /> | LV | 2 | 1 | 2 |
+| Lead<Ref id="C3405" /> | LV | 2 | 2 | 4 |
+| Redstone Alloy<Ref id="C3407" /> | LV | 1 | 0 | 2 |
+| Copper<Ref id="C3406" /> | MV | 1 | 2 | 4 |
+| Annealed Copper<Ref id="C3408" /> | MV | 1 | 1 | 2 |
+
+The loss adds up with every block and the machine gets what is left.<Ref id="C2208 C2210" /> In LV, it weighs heavily:
+
+| Insulated Tin cable | Received per amp | Lost |
+|---|---|---|
+| 2 blocks | 30 EU | 6 % |
+| 10 blocks | 22 EU | 31 % |
+| 32 blocks | 0 EU | 100 % |
+
+*Math: 32 − 1 × number of blocks.*
+
+Three consequences:
+
+- Move the **steam or the fuel**, not the power. Place generators against the machines.
+- **Insulate** everything: a bare wire loses twice as much.
+- A 4x cable carries four times the amperage of the 1x, with the same loss per block.<Ref id="C2206" />
+
+**Redstone Alloy** removes the loss, but it needs the EBF.<Ref id="Q3418" /> Do not confuse it with Red Alloy, which is limited to ULV.
+
+2.9 adds the **Network Analyzer**.<Ref id="W3400" /> It draws the whole power network in the world and shows the cables that are going to burn.<Ref id="Q3424" /> It costs an LV Sensor, an LV Emitter, two Diodes and an LV circuit, among other things.<Ref id="C3461" /> Make it before hooking up the EBF. <Conseil />
+
+## Rubber and your first plastic
+
+Molten rubber insulates cables without Rubber Sheets:
+
+1. Run your Sticky Resin through the Extractor: 3 Raw Rubber Dust per resin.<Ref id="C3449" />
+2. In the Chemical Reactor: 9 Raw Rubber Dust and 1 Sulfur Dust give 1,296 L in 30 s.<Ref id="C3447" />
+3. In the Assembler, circuit 24: 1 1x wire and 144 L give 1 cable.<Ref id="C3448" />
+
+So 3 resins give 9 1x cables. *Math: 3 × 3 = 9 Raw Rubber Dust, and 1,296 ÷ 144 = 9.*
+
+Put the Chemical Reactor against the Assembler and turn on its fluid auto-output: no pipe to place.<Ref id="Q3419" /> In 2.9, macerating a cable no longer gives its rubber back.<Ref id="W3402" /> Only insulate what you are going to place.
+
+**Polyethylene** can already be made in LV: 144 L of Ethylene and one Oxygen cell give 216 L.<Ref id="C3450 C3451" /> The hardest part is the Ethylene, obtained from oil by steam cracking.<Ref id="Q3443" /> You can wait until MV. <Conseil /> The rest is in [Plastics](/en/lignes/plastiques/).
+
+## Circuits
+
+| Circuit | Parts in the Circuit Assembler | Duration |
+|---|---|---|
+| Electronic Circuit (LV) | 1 Circuit Board, 2 Resistor, 2 Vacuum Tube, 2 Red Alloy wires, 72 L of solder<Ref id="C3452" /> | 10 s |
+| Good Electronic Circuit (MV) | 1 Good Circuit Board, 2 LV circuits, 2 Diode, 2 Copper wires, 72 L of solder<Ref id="C3453" /> | 15 s |
+
+The Good Electronic Circuit goes into every MV machine.<Ref id="Q3425" /> It can also be crafted by hand; compare both recipes in NEI before a large batch.
+
+For Vacuum Tubes, the Assembler outputs 4 with molten Red Alloy, and 8 with Redstone Alloy, from the same parts.<Ref id="C3454 C3455" /> Rebuild your stock after the EBF.
+
+Diodes need a Gallium Arsenide Crystal, made in the EBF: 1 Gallium Dust and 1 Arsenic Dust, 60 s, 1,511 K.<Ref id="C3462" /> So the MV circuit comes after the furnace. Set aside any Gallium your ores give you. <Conseil /> See [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/) for what comes next.
+
+## The Electric Blast Furnace
+
+<Schema id="lv-ebf" />
+
+### What to craft
+
+| Part | Quantity | Recipe for one part |
+|---|---|---|
+| Controller | 1 | 3 Blast Furnace, 1 Heat Proof Machine Casing, 3 LV circuits, 2 Tin cables<Ref id="C3424" /> |
+| Cupronickel Coil Block | 16<Ref id="C2048" /> | 8 Cupronickel 2x wires, 8 Mica Insulator Foil, 144 L of molten Tin<Ref id="C3425" /> |
+| Heat Proof Machine Casing | 11, plus 1 for the controller | 6 Invar Plate, 1 Invar Frame Box<Ref id="C3430" /> |
+| LV Energy Hatch | 2 | 1 LV Machine Hull, 2 Tin cables, 1 LV circuit, 2 LV Coil, 2 Lubricant cells, 1 LV Electric Pump<Ref id="C3433" /> |
+| Maintenance Hatch | 1 | 1 LV Machine Hull and 8 tools<Ref id="C3434" /> |
+| Muffler Hatch | 1 | In the center of the roof<Ref id="C2040" />; recipe in NEI |
+| Input Bus, Output Bus | 1 of each | Recipe in NEI |
+
+*Casing math: 9 spots on the base and 9 on the roof, minus the controller, the Muffler Hatch and 5 hatches or buses, so 11.*
+
+All hatches go in the bottom layer.<Ref id="C2038" />
+
+### Nickel, to plan early
+
+| Need | Math | Nickel |
+|---|---|---|
+| Cupronickel for the 16 coils | 16 × 8 2x wires = 256 1x wires, so 128 ingots; half Copper, half Nickel<Ref id="C3431 C3467 Q3403" /> | 64 |
+| Invar plates for 12 casings | 12 × 6 = 72 ingots; one third Nickel<Ref id="C3432 Q3404" /> | 24 |
+
+So count **88 Nickel**, plus what goes into the Invar Frame Boxes. The vein is in the Twilight Forest, between Y 10 and 40.<Ref id="Q3411" />
+
+### Mica or wool?
+
+- **Mica**: 128 Mica Insulator Foil for the 16 coils. *Math: 16 × 8.* You need 32 Mica Insulator Sheet, at 4 Foil per Sheet.<Ref id="C3428" /> To find a vein, take a piece of Cassiterite Ore from the Twilight Forest and search with an Ore Finder Wand in the Overworld.<Ref id="Q3416" />
+- **Without mica**: 12 Alumino Silicate Wool and 288 L of Tin per coil.<Ref id="C3426" /> One Ruby Dust and one Silicon Dioxide Dust give 2 wool in 60 s; Sapphire and Green Sapphire work too.<Ref id="C3427" /> For 16 coils: 192 wool, 96 powdered gems, and 1 h 36 on a single LV Alloy Smelter. *Math: 192 ÷ 2 = 96 cycles of 60 s.*
+
+Take wool if you already have the gems. Otherwise, look for mica. <Conseil />
+
+### Power: 4 A, with no margin
+
+Recipes at this stage draw 120 EU/t.<Ref id="C3401 C3436" />
+
+| Build | What the furnace can use | Result |
+|---|---|---|
+| 1 LV Energy Hatch | 1 A, so 32 EU/t<Ref id="C3419" /> | No MV recipe |
+| 2 LV Energy Hatches | 2 A each, so 128 EU/t<Ref id="C3417" /> | MV recipes, 1,801 K<Ref id="Q3412 Q3414" /> |
+
+Two hatches add up their voltage: 64 EU, which ranks the furnace as MV.<Ref id="C3420" /> Without that, it loses 100 K.<Ref id="C3464 C2043" />
+
+The margin is 8 EU/t. With four amps and a Tin cable, it vanishes beyond **2 blocks**. *Math: 4 × (32 − 2) = 120 EU/t; at 3 blocks, 4 × 29 = 116.* A hatch's buffer, 768 EU, only covers a short shortfall.<Ref id="C3418" />
+
+- Put the generators right against the furnace, as in the diagram.
+- Or add a **third LV Energy Hatch**: 6 A possible, and the furnace stays in MV. *Math: 3 × 32 = 96 EU, below the 128 of MV.* You then need more generators.
+- Fix maintenance before starting. Each problem removes 10 % efficiency.<Ref id="C3422 C3421" /> With just one, the recipe goes to 133 EU/t, so more than your 128. *Math: 120 ÷ 0.9.*
+
+:::caution[A power cut eats the recipe]
+If power runs short, the furnace stops and the recipe in progress is lost, ingredients included.<Ref id="C3423 Q3413" /> Wait until the hatches are full, and run a cheap recipe first.
+:::
+
+### Aluminium: two possible routes
+
+With Cupronickel and two LV hatches, the furnace reaches 1,801 K.<Ref id="C2046 Q3414" /> It refuses any hotter recipe.<Ref id="C2044" />
+
+| Route | For 4 ingots | Duration | Heat | In LV |
+|---|---|---|---|---|
+| Alumina and Cryolite<Ref id="C3435 C3436" /> | 10 Alumina Dust, 5 Cryolite Dust | 80 s | 963 K | Yes |
+| Raw Aluminum, no gas, circuit 1<Ref id="C3439 C3440 C3441 C3442" /> | 4 Raw Aluminum | 300 s | 1,300 K | Yes |
+| Alumina and Carbon<Ref id="C3437" /> | 10 Alumina Dust, 3 Carbon Dust | 60 s | 2,054 K | No |
+| Direct Aluminium Dust<Ref id="C3438 Q3408" /> | 4 Aluminium Dust | HV recipe | 2,054 K | No |
+
+*Raw Aluminum math: 60 s × 1.25 = 75 s per ingot.*
+
+So Cryolite is almost four times faster, and costs that many times less energy. Keep Raw Aluminum to use up the aluminium dust you already have: run it through the Compressor, 5 s each.<Ref id="C3443" />
+
+- **Cryolite**: a Twilight Forest vein, between Y 5 and 40.<Ref id="Q3410" />
+- **Alumina**: centrifuge your impure dusts<Ref id="Q3409" />, or run 1 Ruby Dust with 1 Carbon Dust in the EBF, 30 s, 1,200 K. Sapphire and Green Sapphire work too.<Ref id="C3444" />
+
+For 64 ingots: 160 Alumina Dust, 80 Cryolite Dust, and a bit over 21 minutes. *Math: 16 cycles of 80 s = 1,280 s.*
+
+### Steel goes through the EBF too
+
+1 Iron Dust, 1 Carbon Dust and 1,000 L of Oxygen give 1 steel in 25 s.<Ref id="C3445" /> The Bricked Blast Furnace takes 6 minutes.<Ref id="C3446" /> Keep the old furnace anyway: it takes no time away from the EBF. <Conseil />
+
+## Automation that pays off
+
+| Automation | Why now |
+|---|---|
+| LV Miner | 8 EU/t, batteries are enough.<Ref id="Q3420" /> Protect it from rain. |
+| Coke Ovens in a row | They share their walls.<Ref id="Q3437" /> Coke for steel, Creosote for power. |
+| Chemical Reactor to Assembler | Direct rubber, no pipe.<Ref id="Q3419" /> |
+| Steam multiblocks | Up to 8 items at once.<Ref id="Q3439" /> The Steam Purifier does every ore washing step.<Ref id="Q3440" /> |
+| ProjectRed pipes | Heavy on a server: the bare minimum, until [AE2](/en/ae2/comprendre/).<Ref id="Q3438" /> |
+
+The Steam Grinder only returns the first product, with no byproducts.<Ref id="Q3441" /> Save it for the ores you want in bulk. Processing details are in [Ores](/en/lignes/minerais/).
+
+## Stocks to build
+
+These quantities are a ballpark, to adjust to your pace. <Conseil />
+
+| Resource | Target stock | Use |
+|---|---|---|
+| Steel | 4 stacks | Hulls, parts, tools |
+| Tin, Copper | 4 stacks of each | Cables, motors, wires |
+| Nickel | 3 stacks | Coils, Invar, then more Cupronickel in MV |
+| Cryolite | 2 stacks of dust | 100 aluminium ingots |
+| Electronic Circuits | 32 | Machines, hatches, MV circuits |
+| Aluminium | 1 stack before the first MV machine | MV hulls and parts |
+| Lubricant cells | 8 | Energy Hatches<Ref id="Q3417" /> |
+
+*Cryolite math: 128 ÷ 5 = 25 full cycles, at 4 ingots.*
+
+## You are ready for MV
+
+- [ ] The EBF runs several recipes in a row without a cut.
+- [ ] The network supplies 4 A of LV to the EBF, and your other machines have their own power.
+- [ ] You have completed the Raw Aluminum quest: 8 are enough.<Ref id="Q3446" />
+- [ ] You have a source of Alumina and Cryolite, not just leftovers in a chest.
+- [ ] You can make more Good Electronic Circuits, Diodes included.
+- [ ] Wiremill, Bending Machine, Assembler, Lathe and Chemical Reactor are in place.
+- [ ] Every machine is under a roof.
+
+Start MV with the Electrolyzer, the Extruder and the Miner.<Ref id="Q3427" /> Next is [MV](/en/progression/mv/).
+
+## Recommended
+
+<Recommande>
+
+- **Combine Nickel and Cryolite** into the same Twilight Forest expedition.
+- **Place the EBF in its final spot**, with room around it for more furnaces. <Conseil />
+- **Keep the EBF separate from the rest**: its generators serve only it. <Conseil />
+- **Put the maintenance tools in a Toolbox**: one click fixes everything.<Ref id="Q3436" />
+- **Add an LV Transformer** if an MV machine already tempts you: 4 A of LV give 1 A of MV.<Ref id="C3457" />
+
+</Recommande>
+
+## Avoid
+
+<AEviter>
+
+- **A single Energy Hatch on the EBF.** The furnace stays in LV and refuses aluminium.
+- **A long Tin line.** At 10 blocks, almost a third of the power is gone.
+- **Bare wire**, even "temporary".
+- **The Extruder and the Thermal Centrifuge** before MV.
+- **Waiting hours for mica** while you have gems in storage. <Conseil />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Cause | Remedy |
+|---|---|---|
+| An LV machine explodes when plugged in | It received MV<Ref id="C3409 Q3430" /> | A Transformer between the two, and check its direction |
+| A Transformer turned with the Wrench blows everything up | It was still holding power | Disconnect, break it and place it again<Ref id="Q3431" /> |
+| A machine catches fire or explodes in the rain | Roll every tick: 1 in 1,000, then 1 in 10 to explode, otherwise fire<Ref id="C3411 C3412 C3413" /> | A roof, sides included |
+| A machine explodes near a fire | Nearby fire is enough<Ref id="C3414 Q3433" /> | No wood or fire near machines |
+| A machine explodes when you break it | Dismantled without a Wrench<Ref id="C3416" /> | Always use the Wrench |
+| A cable burns | Too many amps or too much voltage<Ref id="C2211 C2212" /> | Thicker cable, Network Analyzer |
+| The EBF stops mid-recipe | Not enough power, or maintenance | Move the generators closer, repair |
+| The EBF does not start | Heat, circuit, or missing fluid output<Ref id="C2044 Q3415" /> | In 2.9, look at the furnace: the tooltip shows its heat<Ref id="W3401" /> |
+
+Thunderstorms add a roll: 1 chance in 3 of exploding on top.<Ref id="C3466 C3415" /> On the other hand, too many available amps never bother a machine: it takes what it needs.<Ref id="C3410 Q3434" /> A simple machine can draw up to 2 × EU/t ÷ voltage + 1 amps; factor it in when picking cable thickness.<Ref id="C3460" />
+
+## Sources
+
+<Sources />

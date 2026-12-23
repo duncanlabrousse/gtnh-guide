@@ -1,0 +1,326 @@
+---
+title: "Steam: the steam age"
+description: From the first boiler to the Basic Steam Turbine in 2.9.3. Which boiler to pick, which machines to build, how to make steel and what to stockpile before LV.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: replacing the mortar and the smeltery with machines, then making the steel that opens up electricity.
+- **Tier**: between the [Stone Age](/en/progression/age-de-pierre/) and [LV](/en/progression/lv/).
+- **Prerequisites**: bronze, a Tinkers smeltery and at least one Coke Oven.
+- **Exit goal**: a running LV Basic Steam Turbine. It is the last step the quest book asks for before LV.<Ref id="Q3228" />
+- **Remember**: the bottleneck is steel, not steam. Start the Bricked Blast Furnace (BBF) early and never let it run empty. <Conseil />
+
+## Suggested order
+
+1. **Water you never think about.** A Railcraft Water Tank is enough at first. Its refill rate depends on the biome humidity, and one of its blocks must see the sky.<Ref id="Q3233 Q3234" />
+2. **A Small Coal Boiler and a Steam Alloy Smelter.** Bronze costs less there than by hand.<Ref id="C3238 C3241" />
+3. **Two diamonds, then the Steam Macerator.** It doubles your ores. Look for a diamond vein between Y 5 and 20.<Ref id="Q3205 Q3212" />
+4. **Steam Compressor**, then an anvil and the **Steam Forge Hammer**.
+5. **The BBF.** Start collecting clay, gypsum and calcite from step 2.
+6. **The first 8 steel ingots**, then the flint and steel and the Nether.<Ref id="Q3214" />
+7. **Nether sulfur and the Steam Extractor**, for Rubber.<Ref id="Q3213" />
+8. **Better boilers**, then cables, the first circuit and the turbine.
+
+The critical path fits on one line: **BBF → steel → flint and steel → sulfur → Rubber → cables → motors → turbine**.
+Everything that is not on it can wait. <Conseil />
+
+## Picking your boiler
+
+| Boiler | Steam | What it consumes | Main material | Source |
+|---|---|---|---|---|
+| Small Coal Boiler | 120 L/s | Solid fuel | 5 bronze plates, 2 brick blocks, 1 Blast Furnace | <Ref id="C3200 C3231" /> |
+| Large Coal Boiler | 300 L/s | Solid fuel | The same recipe, in steel | <Ref id="C3205 C3232" /> |
+| Reinforced Lava Boiler | 600 L/s | 3 L of lava per second, once hot | 7 steel plates, 1 Steel Hull, 1 Tank | <Ref id="C3209 C3210 C3233" /> |
+| Simple Solar Boiler | 120 L/s, then 40 L/s once scaled | The sun | Silver | <Ref id="C3214 C3215 Q3220" /> |
+| Advanced Solar Boiler | 360 L/s, then 120 L/s once scaled | The sun | Silver, including a triple plate | <Ref id="C3216 C3217 C3234" /> |
+
+The "Blast Furnace" in these recipes is the improved furnace from Et Futurum, not the BBF.
+
+Whatever the model, 1 L of water gives 160 L of steam.<Ref id="C3224" /> So a Large Coal Boiler only drinks about 2 L of water per second.
+
+### How long a coal lasts
+
+A boiler produces at full power as soon as it is above 100 °C.<Ref id="C3220" /> It still keeps heating up to its maximum, and burns more in the meantime. After that, it only pays for its losses.
+
+| Boiler at maximum temperature | Duration of one Coal | Steam obtained | Source |
+|---|---|---|---|
+| Small Coal Boiler, 500 °C | about 6 min | about 44,000 L | <Ref id="C3201 C3202 C3203 C3204" /> |
+| Large Coal Boiler, 1,000 °C | about 2 min 45 | about 49,000 L | <Ref id="C3206 C3207 C3208" /> |
+
+*Math: a Coal worth 1,600 furnace ticks gives 160 units. Small: 160 × 46 ticks = 368 s, at 120 L/s. Large: 80 × 41 ticks = 164 s, at 300 L/s.*
+NEI shows the furnace duration of an item. Check it for your fuel.
+
+So the Large Coal Boiler is barely more efficient: you build it for the flow rate. Keep your boilers hot rather than relighting them for every craft.
+
+### The danger: a dry boiler
+
+A hot, empty boiler does not explode right away. **It explodes when the water comes back.**<Ref id="C3221 C3222 Q3200" />
+
+If you find a dry boiler:
+
+1. **Cut the water supply first**, before looking for the fault.
+2. Remove the fuel.
+3. Wait until its temperature falls back to 100 °C or less. The water shortage is then forgotten.<Ref id="C3223" /> The temperature shows when you look at the block.<Ref id="C3336" />
+4. Put the water back, then the fuel.
+
+The wait is long: about 15 min for a Small Coal Boiler at 500 °C, and 31 min for a Large at 1,000 °C, once the fire is out.<Ref id="C3201 C3202 C3206 C3207" />
+*Math: 400 degrees × 46 ticks = 920 s; 900 degrees × 41 ticks = 1,845 s.*
+
+### Hooking it up
+
+- **Water goes in from below.** A wooden pipe will do.<Ref id="Q3201" />
+- **Steam comes out of all the other faces, except the front.**<Ref id="C3226" /> It destroys wooden pipes and burns you if you walk on it.<Ref id="Q3202" />
+- **The Lava Boiler only outputs steam from the back.** Water goes in on the side and lava from the top.<Ref id="Q3219" />
+- **Use bronze for steam.** A medium pipe passes 120 L per tick, so 2,400 L/s. A small one passes a third of that, a large one twice as much.<Ref id="C3318 C3319 C3320" />
+
+### Automating coal
+
+The quest claims that this boiler cannot be automated.<Ref id="Q3223" /> The pack option is indeed disabled.<Ref id="C3230" />
+But in the 2.9.3 code, this option blocks neither fuel input nor ash output.<Ref id="C3227 C3228" /> Try with a hopper before building a heavier system.
+
+<Recommande>
+- **Two or three Small Coal Boilers to start**, then lava as soon as you have steel. <Conseil />
+- **The Reinforced Lava Boiler if you have access to lava.** One bucket lasts more than 5 min and gives about 200,000 L of steam.<Ref id="C3209 C3210" /> *Math: 1,000 / 3 = 333 s, × 600 L/s.*
+- **A steam buffer** between boilers and machines: a Tank, a 32,000 L ULV Fluid Tank or large pipes.<Ref id="Q3203 Q3251" />
+</Recommande>
+<AEviter>
+- **Solar as a first choice.** Silver is scarce at this stage.<Ref id="Q3220" /> Scale builds up after 15 h of production. Breaking and replacing the block removes it.<Ref id="C3218 C3219" /> *Math: 1,080,000 ticks / 20 / 3,600.*
+- **A big Railcraft boiler or a Large Bronze Boiler** for a few simple machines. They make sense when you want a lot of EU; the comparison is in [Picking your power](/en/energie/choisir/). <Conseil />
+</AEviter>
+
+## Machines: which ones, in what order
+
+A recipe costs 2 L of steam per EU.<Ref id="C3235" />
+The bronze version takes twice the recipe time. The High Pressure version is twice as fast, for the same total steam.<Ref id="C3236 C3237 Q3207" />
+
+| Machine | Verdict | Why |
+|---|---|---|
+| Steam Alloy Smelter | Essential, first | Bronze, Red Alloy, Rubber, glasses |
+| Steam Macerator | Essential | Doubled ores, BBF dusts |
+| Steam Compressor | Essential | BBF bricks, Cast Iron |
+| Steam Forge Hammer | Essential | 3 ingots give 2 plates, with no tool wear<Ref id="C3242 C3243" /> |
+| Steam Extractor | Essential, but later | Raw Rubber from Sticky Resin |
+| Steam Furnace | Skip it | Slow.<Ref id="Q3221" /> A Nether Furnace smelts everything.<Ref id="Q3222" /> |
+
+The only reason to build the Steam Furnace: its High Pressure version goes into the controller of the Steam Hearth.<Ref id="C3335" />
+
+### Sizing your steam
+
+| Machine | Bronze version | High Pressure version | Source |
+|---|---|---|---|
+| Alloy Smelter, bronze | 600 L/s, 4 ingots in 20 s | 1,200 L/s, 4 ingots in 10 s | <Ref id="C3239 C3240 C3330 C3235" /> |
+| Macerator, ore | 80 L/s, 40 s | 160 L/s, 20 s | <Ref id="C3244 C3245 C3235" /> |
+
+*Math: 15 EU/t × 2 L × 20 ticks = 600 L/s; 2 EU/t × 2 L × 20 ticks = 80 L/s. Double in High Pressure.*
+
+So a Steam Alloy Smelter running nonstop needs 5 Small Coal Boilers. That is why the buffer matters: it fills up while you do something else.
+
+<Recommande>
+- **Upgrade the Macerator and the Alloy Smelter to High Pressure** once you have enough steam. For the Macerator, the upgrade takes 1 steel plate and 5 Cast Iron plates.<Ref id="C3249" />
+- **A hopper under each machine** to empty it.<Ref id="Q3204" />
+</Recommande>
+<AEviter>
+- **Smelting ores directly** once you have a Macerator: you lose half the metal.<Ref id="Q3205" />
+- **Expecting byproducts.** The Macerator has a single output until HV.<Ref id="Q3206" />
+- **Upgrading everything to High Pressure.** The Extractor and the Compressor work too little to justify it. <Conseil />
+</AEviter>
+
+## Bronze
+
+| Method | Input | Output | Source |
+|---|---|---|---|
+| Steam Alloy Smelter | 3 copper + 1 tin | 4 Bronze Ingot | <Ref id="C3238" /> |
+| Hand mixing | 3 Copper Dust + 1 Tin Dust | 3 Bronze Dust | <Ref id="C3241" /> |
+
+So hand mixing loses a quarter of the metal. Limit it to the first boiler and the first Alloy Smelter.
+
+## Steel: the Bricked Blast Furnace
+
+<Schema id="steam-bbf" legende="The controller is in the middle of the front face, on the second layer. The inside stays empty and the top is open in the center." />
+
+The furnace measures 3 × 3 by 4 high, with 32 Firebricks around the controller.<Ref id="C3257 C3258" />
+Two furnaces can share a wall.<Ref id="Q3231" /> The second one then only costs 20 structure Firebricks instead of 32.
+
+### What to gather for the first one
+
+The controller takes 4 Firebricks and 4 Et Futurum Blast Furnaces.<Ref id="C3259" /> So count **36 Firebricks blocks**, plus 28 iron plates and 4 furnaces for the Blast Furnaces.<Ref id="C3338" />
+
+| Material | For 1 block | For 36 blocks | Source |
+|---|---|---|---|
+| Firebrick (the brick) | 6 | 216 | <Ref id="C3263" /> |
+| Gypsum Dust | 2 | 72 | <Ref id="C3263" /> |
+| Calcite Dust | 2 | 72 | <Ref id="C3264" /> |
+| Stone Dust | 1 | 36 | <Ref id="C3264" /> |
+| Quartz Sand Dust | 1 | 36 | <Ref id="C3264" /> |
+| Clay Dust, for the Concrete | 1 | 36 | <Ref id="C3264" /> |
+
+The 216 bricks are made like this: 1 Brick Dust + 1 Clay Dust give 2 Fireclay Dust. Run them one by one through the Compressor, then the furnace.<Ref id="C3265 C3266 C3267" /> So you need 108 more Brick Dust and 108 more Clay Dust.
+
+1. **Gypsum**: in the Overworld, between Y 50 and 60.<Ref id="Q3210" />
+2. **Calcite**: in lapis veins, between Y 20 and 50.<Ref id="Q3208 Q3209" /> Or in geodes: run the calcite blocks through the Forge Hammer.<Ref id="Q3211" />
+3. **Concrete buckets**: use a Forestry Worktable, which accepts all the buckets in one click.<Ref id="Q3232" />
+
+### Producing
+
+| Fuel, for 1 iron ingot | Quantity | Duration | Source |
+|---|---|---|---|
+| Coal or Charcoal | 4 | 6 min | <Ref id="C3250 C3251 C3252" /> |
+| Coal Coke | 2 | 4 min | <Ref id="C3253 C3254" /> |
+| Coal or Charcoal blocks, for 10 ingots | 4 blocks | 60 min | <Ref id="C3255 C3256" /> |
+
+The Coke Oven turns 1 Coal into 1 Coal Coke in 90 s, with 500 L of Creosote Oil.<Ref id="C3268 C3269 C3270" /> So going through Coal Coke halves the coal consumed, and saves a third of the time.
+
+The BBF is filled and emptied by hand, through the controller.<Ref id="C3260" /> The block recipe is ideal before a long absence.
+
+<Recommande>
+- **At least two BBFs, as soon as possible.** For 68 ingots with Coal Coke, one furnace takes 4 h 32, two furnaces 2 h 16. *Math: 68 × 4 min = 272 min.*
+- **Several Coke Ovens with Coke Oven Hatches.** They automate input, output and Creosote Oil.<Ref id="Q3248" />
+- **Keep the Creosote Oil.** In LV, it feeds a Semi-Fluid Generator.<Ref id="Q3247" />
+</Recommande>
+<AEviter>
+- **Putting BBFs right against your house or your crops.** Each one emits 200 pollution per second, against 10 for a Coke Oven.<Ref id="C3261 C3262" /> The effects on you range from headaches to nausea.<Ref id="Q3227" />
+- **Changing the mode of a full Coke Oven Hatch.** The fluid is lost.<Ref id="Q3249" />
+</AEviter>
+
+## Steam multiblocks
+
+They do exist in 2.9.3. All of them process 8 recipes at once, at 125 % of the speed of a bronze machine, with 62.5 % of the steam flow rate per recipe in progress.<Ref id="C3272 C3273 C3276 C3279 C3282 C3285 C3288 C3291 C3294" />
+Overall, a recipe therefore costs half as much steam there.<Ref id="C3333 C3334" /> *Math: 0.625 / 1.25 = 0.5.*
+Built in steel, they double both speed and consumption.<Ref id="C3297" />
+
+| Multiblock | Role | Size (W × H × D) | Bronze Plated Bricks | Opinion | Source |
+|---|---|---|---|---|---|
+| Steam Grinder | Macerator | 3 × 4 × 3 | 14 to 17 | **The first one to build**, useful until HV | <Ref id="C3274 C3275 Q3239" /> |
+| Steam Fuser | Alloy Smelter | 3 × 3 × 4 | 25 to 26 | **The second**; regular glass works | <Ref id="C3277 C3278 Q3240" /> |
+| Steam Hearth | Furnace, 8 at once | 3 × 3 × 3 | 2 to 6 | Cheap, comfortable | <Ref id="C3280 C3281 Q3243" /> |
+| Steam Squasher | Compressor | 3 × 3 × 7 | 14 to 27 | Only for large volumes | <Ref id="C3283 C3284" /> |
+| Steam Presser | Forge Hammer | 5 × 7 × 5 | 35 to 39 | Skip it | <Ref id="C3286 C3287" /> |
+| Steam Purifier | Ore washing | 9 × 6 × 5 | 55 to 59 | If you process a lot of ore | <Ref id="C3289 C3290 Q3242" /> |
+| Steam Separator | Centrifuge, no fluid input | 5 × 5 × 5 | 60 to 65 | Expensive, compare with an LV Centrifuge | <Ref id="C3292 C3293 Q3241" /> |
+| Steam Blender | Mixer | 5 × 4 × 5 | 25 to 37 | Can wait | <Ref id="C3295 C3296" /> |
+
+The "Opinion" column gives a player's point of view, except for the sourced uses. <Conseil />
+
+Three points before you start:
+
+- **You need gold.** The Steam Grinder controller takes a Tumbaga Frame Box.<Ref id="C3298" /> 10 Tumbaga Dust take 7 Gold Dust and 3 Copper Dust.<Ref id="C3299 C3300" />
+- **You need their own hatches and buses**, the ones marked "Steam".<Ref id="Q3238" /> The Steam Hatch contains a ULV Fluid Tank.<Ref id="C3301" />
+- **You need flow rate.** A full Steam Grinder draws 400 L/s, a full Steam Fuser 3,000 L/s, in bronze. *Math: 8 × 80 × 0.625 and 8 × 600 × 0.625.* So the Fuser needs 5 Lava Boilers to run without pausing. If steam runs short, the multiblock stops dead.<Ref id="C3332" />
+
+The Steam Water Pump is a special case. It consumes 1,500 L of steam per second, and its flow rate depends on the biome humidity.<Ref id="C3302 Q3235" /> Save it for a base in a dry biome.
+
+## Preparing for electricity
+
+### Rubber and cables
+
+1. Harvest Sticky Resin and run it through the Steam Extractor: 1 resin gives 3 Raw Rubber Dust.<Ref id="C3337" />
+2. Make Rubber Bars in the Alloy Smelter: 3 Raw Rubber Dust and 1 Sulfur Dust.<Ref id="C3326" />
+3. Make the steel molds.<Ref id="Q3217" /> The plate mold is for Rubber Sheets.
+4. Insulate your cables by hand with these sheets. It is faster and cheaper than the Alloy Smelter recipe.<Ref id="Q3216" />
+
+Tin cable carries 1 A and loses 1 EU per block.<Ref id="C3316 C3317" /> Plan a short run between the turbine and the machines.
+
+### The first circuit
+
+The Electronic Circuit uses vacuum tubes. Here is the full list for a single one:<Ref id="C3309" />
+
+| Part | Count | For each | Source |
+|---|---|---|---|
+| Vacuum Tube | 2 | 1 glass tube, 3 copper wires, 2 fine copper wires, 2 Steel Rods, 1 Red Alloy Bolt | <Ref id="C3310 C3311" /> |
+| Resistor | 2 | 2 Sticky Resin, 2 copper wires, 2 fine wires, 1 coal dust | <Ref id="C3312" /> |
+| Circuit Board | 1 | 1 board (wood plate), 2 Sticky Resin, 8 copper wires | <Ref id="C3313 C3314" /> |
+| Red Alloy cable | 3 | Red Alloy: 1 copper + 4 redstone in the Alloy Smelter | <Ref id="C3325" /> |
+| Steel casing (Steel Item Casing) | 1 | | <Ref id="C3309" /> |
+
+In total, one circuit takes 18 copper wires and 6 Sticky Resin. *Math: 2 × 3 + 2 × 2 + 8 wires; 2 × 2 + 2 resins.*
+
+### The Basic Steam Turbine
+
+It takes 1 LV Machine Hull, 2 LV Electric Motors, 2 Tin Rotors, 2 medium bronze pipes, 1 LV circuit and 1 tin cable.<Ref id="C3306" />
+
+- **LV Machine Hull**: 9 steel plates in all, 2 Cast Iron plates and 2 tin cables.<Ref id="C3307 C3308" />
+- **LV Electric Motor**: 1 magnetic iron rod, 2 iron rods, 4 copper wires and 2 tin cables.<Ref id="C3315" /> Redstone is enough to magnetize the rod.<Ref id="Q3226" />
+
+A turbine turns 7 L of steam into 3 EU.<Ref id="C3303 C3304" /> At full load, it swallows about 1,550 L/s.<Ref id="C3305" /> *Math: 4,000 × 33 / 85 = 1,552.*
+
+| For one turbine at full load | Count |
+|---|---|
+| Small Coal Boiler | 13 |
+| Large Coal Boiler | 6 |
+| Reinforced Lava Boiler | 3 |
+
+Other generators also complete this step.<Ref id="Q3229" /> Before investing further in steam, read [Picking your power](/en/energie/choisir/).
+
+## Stocks to build before LV
+
+These quantities are a comfortable target, not a game minimum. <Conseil />
+
+| Stock | Target | What for |
+|---|---|---|
+| Steel Ingot | 128 | 5 hulls already take 68 |
+| Cast Iron Ingot | 32 | Hull plates, High Pressure machines |
+| Bronze Ingot | 128 | Pipes, multiblocks |
+| Copper | 4 stacks | Circuit and motor wires |
+| Tin | 2 stacks | Cables, rotors |
+| Redstone | 2 stacks | Red Alloy |
+| Rubber Sheets | 64 | Cables |
+| Sticky Resin | 64 | Circuits, Rubber |
+| Coal Coke | 128 | Nonstop steel |
+
+*Math: 5 hulls × 9 plates = 45 plates, at 3 ingots for 2 plates = 67.5 ingots.*
+
+Cast Iron is made without steel: iron nuggets smelted in a furnace, then compressed into ingots.<Ref id="Q3218" /> Older tutorials call it Wrought Iron: it is the same material.<Ref id="C3324" />
+
+## You are ready for LV
+
+- [ ] A Basic Steam Turbine is placed and producing.
+- [ ] Your boilers supply at least 1,550 L/s, or a buffer covers the peaks.
+- [ ] Water arrives on its own, and you know what to do if a boiler runs dry.
+- [ ] Two BBFs run nonstop.
+- [ ] You have steel for 4 or 5 LV Machine Hulls.
+- [ ] Tin cables and Rubber no longer hold you back.
+- [ ] You have enough to make about ten Electronic Circuits.
+- [ ] Your future electric machines are sheltered from rain. They handle it badly.<Ref id="Q3230" />
+
+Next: [LV](/en/progression/lv/). The quest book advises starting there with the Wiremill and the Bender.<Ref id="Q3245" /> Keep your steam machines, they stay useful for a while.<Ref id="Q3244" />
+If you stay on steam, the GT++ LV Advanced Boiler gives 750 L/s and does not explode when dry.<Ref id="C3321 Q3246" />
+
+## What changed in 2.9
+
+- **The Coke Oven is now a GregTech multiblock.** The Railcraft one is deprecated, and the block is made with 4 bricks in 2 × 2.<Ref id="W3200" />
+- **The Steam Hearth is new**, and several steam multiblocks changed shape. An older plan is worthless: follow the NEI preview.<Ref id="W3200" />
+- **The Water Tank has a new recipe.** One craft gives 1 block with iron rods and a Sticky Resin, but 4 blocks with Cast Iron rods and a Rubber dust.<Ref id="W3200 C3322 C3323" />
+- **2.9.2**: the Steam Macerator can grind bones.<Ref id="W3201" />
+- **2.9.3**: manual filling of the Lava Boiler and the Coke Oven hatches were fixed.<Ref id="W3202" />
+
+## Pitfalls and failures
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| The boiler explodes when water returns | It was hot and empty<Ref id="C3221" /> | Let it cool below 100 °C before putting water back |
+| A machine holds its recipe without progressing | Its steam exhaust is blocked<Ref id="C3246 Q3203" /> | Clear the face, or turn it with a wrench |
+| The Lava Boiler cools down although there is lava left | Its obsidian slot is full<Ref id="C3211 C3212" /> | Empty it. One comes out every 1,000 L of lava<Ref id="C3213" /> |
+| The boiler hisses and loses steam | Its tank is full: it vents a quarter<Ref id="C3229" /> | Add a Tank, or turn off a boiler |
+| A steam multiblock stops mid-recipe | Its steam tank is empty<Ref id="C3332" /> | Add a buffer or a boiler, then restart it |
+| A steam multiblock does not form | Regular hatch, or more than one Steam Hatch<Ref id="Q3238 C3329" /> | A single Steam Hatch, and the "Steam" buses |
+| An item pipe cannot be removed | You need a steel wrench<Ref id="Q3224" /> | Wait for steel before placing your pipes |
+
+## What wastes time
+
+- **Delaying the BBF.** Each ingot takes at least 4 min: the furnace has to run while you explore.
+- **Going to the Nether unprepared.** Its monsters are buffed.<Ref id="Q3215" /> One well-equipped trip is better than three deaths. <Conseil />
+- **Building every steam multiblock.** The Grinder and the Fuser are enough to reach LV. <Conseil />
+- **Running a single small boiler.** You spend your time waiting for steam.
+- **Crafting circuits one at a time.** Prepare tubes, resistors and boards in batches of 8 or 16. <Conseil />
+
+## Sources
+
+<Sources />

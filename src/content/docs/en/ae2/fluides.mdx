@@ -1,0 +1,145 @@
+---
+title: Fluids
+description: Store, move and craft fluids in AE2 in 2.9. What AE2 does on its own, what AE2FluidCraft still adds.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: storing your fluids in the network, seeing them in the terminal, and sending them to machines along with a recipe's items.
+- **Recommended tier**: EV to start, like the rest of AE2.<Ref id="Q17" /> Big cells wait for IV.<Ref id="Q705 Q706" />
+- **Prerequisites**: a network with a [controller](/en/ae2/controleur-et-cablage/) and [autocrafting on GregTech machines](/en/ae2/autocraft-gregtech/).
+- **Remember**: a pattern containing a fluid goes in an **ME Dual Interface**. In an ordinary ME Interface, the fluid arrives as a Fluid Packet and the machine does nothing with it.
+
+## What does what in 2.9.3
+
+Many tutorials still mention the Fluid Terminal or the Fluid Pattern Terminal. They no longer exist.
+AE2 now treats fluid as a content type, alongside items.<Ref id="C704 C706" />
+AE2FluidCraft keeps the blocks that deal with tanks.
+
+| You want to… | You use | Mod | Source |
+|---|---|---|---|
+| See, deposit, withdraw a fluid | ME Terminal | AE2 | <Ref id="C701 G700" /> |
+| Encode a pattern with fluid | ME Pattern Terminal | AE2 | <Ref id="C702 Q709" /> |
+| Emit a signal based on a level | ME Level Emitter | AE2 | <Ref id="C703 C726" /> |
+| Store | ME Fluid Storage Cell, ME Multi-Fluid Storage Cell | AE2FluidCraft | <Ref id="C720" /> |
+| Read a tank | ME Fluid Storage Bus | AE2FluidCraft | <Ref id="C717 C718" /> |
+| Fill or empty a tank | ME Fluid Export Bus, ME Fluid Import Bus | AE2FluidCraft | <Ref id="C719 C733" /> |
+| Push items and fluids into a machine | ME Dual Interface | AE2FluidCraft | <Ref id="C708 C716" /> |
+| Keep a stock | ME Level Maintainer | AE2FluidCraft | <Ref id="C727" /> |
+
+Old objects placed in a world are converted to the AE2 ones automatically.<Ref id="C700 C701" />
+The pack disables AE2FluidCraft's original recipes.<Ref id="C731" /> Recipes and quantities: check in NEI.
+
+## Storing
+
+**In cells.** An ME Fluid Storage Cell holds only one fluid.<Ref id="Q700 C732" />
+The ME Multi-Fluid Storage Cell takes 5, but requires tungstensteel.<Ref id="C725 Q701" />
+A byte is worth 2,048 mB, and the cell reserves 8 for its type.<Ref id="C721 C724" />
+
+| Cell | Capacity, a single fluid |
+|---|---|
+| 1k | 2,080,768 mB |
+| 64k | 134,201,344 mB |
+| 256k | 536,854,528 mB |
+| 16384k | 34,359,721,984 mB |
+
+*Math: (bytes − 8) × 2,048.*<Ref id="C722 C723" />
+
+They go in an ME Drive, with the others.<Ref id="C720" /> The priority rules are those on the [Storage](/en/ae2/stockage/) page.
+
+**In tanks.** Keeping your Super Tanks? Place an ME Fluid Storage Bus against each one: the network reads and fills the tank.<Ref id="Q703" />
+It takes 1 channel, like any bus.<Ref id="C27" />
+
+In the ME Terminal, a button picks the view: items, fluids or both.<Ref id="G700" />
+According to the in-game guide, right-clicking with a full bucket deposits the fluid, and left-clicking with an empty container withdraws it.<Ref id="G702" />
+
+## Moving
+
+- **ME Fluid Export Bus**: pushes a filtered fluid into a tank or a machine, 1,000 mB per operation without a card.<Ref id="C719" />
+- **ME Fluid Import Bus**: sucks in what the target block holds.
+- **ME Level Emitter** and **ME Level Maintainer**: they watch fluids too.<Ref id="C726 C727" /> The settings are on [Stock levels](/en/ae2/stocks-minimum/).
+
+AE2's buses don't replace these versions: they only handle items.<Ref id="C718 C733" />
+
+## Patterns with fluids
+
+1. **Encode in the ME Pattern Terminal**, in processing mode. Right-click a slot with a full container: the fluid becomes the ingredient.<Ref id="G701 C707" /> You get a Processing Pattern.<Ref id="C705" />
+2. **Put the pattern in an ME Dual Interface.** Only it pushes fluid as is.<Ref id="C708 Q707" />
+
+In an ordinary ME Interface, AE2 converts the fluid into a Fluid Packet item before sending it.<Ref id="C709" />
+Its tooltip says it: you used the wrong interface.<Ref id="C710" />
+
+The ME Dual Interface is still an ME Interface: patterns, blocking mode, 1 channel.<Ref id="C716 C29" />
+It adds 6 tanks of 16,000 mB to keep fluids in reserve.<Ref id="C712 C713" />
+It exists as a block and as a flat part.
+
+## Build: one machine, items and fluids, with return
+
+<Schema id="machine-objets-fluides" legende="The block against the machine is an ME Dual Interface. An ME Fluid Storage Bus reads the Super Tank. The machine turns its output face toward the Dual Interface." />
+
+1. **Place the machine**, then the ME Dual Interface against it. Connect the interface to the network.
+2. **Turn the machine's output face toward the interface**, with the wrench.
+3. **Turn on both auto-outputs** in the machine's window: items and fluids. They're off by default.<Ref id="C728" />
+4. **Leave input through the output face allowed.** That's the default setting. A screwdriver right-click on the front face toggles it.<Ref id="C728 C729" />
+5. **Put the pattern in the interface** and turn on blocking mode, as on [GregTech autocrafting](/en/ae2/autocraft-gregtech/).
+6. **Place an order.** Ingredients go in through the interface. Products come back to it: a fluid pushed into a Dual Interface goes straight into the network.<Ref id="C714" />
+
+A single block and a single channel handle both ways.
+With a Dual Interface, blocking mode also waits for the machine's tanks to be empty.<Ref id="C715" />
+
+On a multiblock, put the block Dual Interface against the Input Bus **and** the Input Hatch: it offers each ingredient to all its neighbors.<Ref id="C730 Q25" />
+The ME hatches that replace it are on [Multiblocks](/en/ae2/multiblocs/).
+
+## What opens at each tier
+
+| Tier | New for fluids | Source |
+|---|---|---|
+| EV | Start of AE2. First fluid processor: 1k to 64k cells, ME Dual Interface, ME Level Maintainer. Output Hatch (ME). | <Ref id="Q17 Q702 C801 C806" /> |
+| IV | Second fluid processor: 256k to 16384k cells, with the advanced housing | <Ref id="Q704 Q705 Q706 Q710" /> |
+| UV | Stocking Input Hatch (ME). Advanced version in UHV. | <Ref id="C803 C808 C809 Q808 Q809" /> |
+| UEV | Crafting Input Buffer (ME): patterns with fluids in the multiblock | <Ref id="C804 C810 Q26" /> |
+
+The quest book doesn't give the exact tier of the first fluid processor or of the buses: check in NEI.
+
+## Recommended
+
+<Recommande>
+- **An ME Dual Interface as soon as a pattern contains a fluid.** It's the only block that delivers it as a fluid.<Ref id="C708 C709" />
+- **The machine's output face against the Dual Interface.** Both ways fit in one channel. <Conseil />
+- **An ME Fluid Storage Bus on the tanks you already have.** The quest book suggests this instead of transferring everything.<Ref id="Q703" />
+- **One simple cell per high-volume fluid.** Keep the Multi-Fluid ones for small, varied quantities. <Conseil />
+- **A cap on every fluid production.** A full cell refuses the rest and jams the machine. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **A fluid pattern in an ordinary ME Interface.** The fluid leaves as Fluid Packets.<Ref id="C709 C710" />
+- **An ordinary ME Storage Bus or ME Export Bus on a tank.** They only handle items.<Ref id="C718 C733" />
+- **An ME Fluid Void Cell without a strict filter.** It destroys everything it receives.<Ref id="Q708" />
+- **Several ME Fluid Storage Buses on the same tank.** A Stocking Input Hatch (ME) may then fail to draw from it.<Ref id="C836" />
+- **Looking for the Fluid Terminal in NEI.** The ME Terminal replaces it.<Ref id="C701" />
+</AEviter>
+
+## Common pitfalls
+
+- **Fluid Packets are lying around in the network.** A fluid pattern went through an ordinary ME Interface. Replace it with a Dual Interface. The ME Fluid Packet Decoder turns packets back into fluid.<Ref id="C710 C711" />
+- **Products don't come back.** Check both auto-outputs and the machine's output face.<Ref id="C728" />
+- **The order waits forever in blocking mode.** One of the machine's tanks still holds a fluid. Turn on its fluid auto-output.<Ref id="C715" />
+- **The cell refuses a second fluid.** It's a simple cell: a single type.<Ref id="Q700" />
+- **You come across a Fluid Processing Pattern.** That's AE2FluidCraft's old format. The ME Pattern Terminal now encodes fluids itself, in a Processing Pattern.<Ref id="C705 C706" />
+
+:::caution[A number not to copy from the in-game guide]
+Its December 2026 version says nine fluids in the Dual Interface.<Ref id="G703" /> The code at tag 1.6.3 provides for six.<Ref id="C712" />
+:::
+
+## Sources
+
+<Sources />

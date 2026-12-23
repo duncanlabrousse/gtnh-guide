@@ -1,0 +1,227 @@
+---
+title: "CropsNH: the basics"
+description: Crop sticks, stats, nutrients, crossbreeding, weeds and a first farm with the seeds of GTNH 2.9.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it does**: grows materials. A crop gives stone, redstone, oil or leaves that multiply your ores.
+- **Recommended tier**: start by hand as soon as you have wood. The real start is in LV, with the Crop Manager. <Conseil />
+- **Requirements**: Crop Sticks, water, fertilizer.
+- **Remember**: a crop needs nutrients, a soil and often a specific block **two blocks below it**. The rest is three stats to push to 31.
+
+## What changes in 2.9
+
+CropsNH replaces IC2 crops and their addons. Tutorials from before 2.9 describe a different mod: keep neither their numbers nor their crossbreeding recipes.
+
+- **Your old crops are converted** when the world loads.<Ref id="C7600" />
+- **A seed with no equivalent becomes a Carrot**, but keeps its stats.<Ref id="C7601" /> Do not throw it away: it can be used as a parent.
+- **Yield is read in NEI.** Each seed shows its soil, sub-soil, biomes and crosses there.
+
+## The gear
+
+| Item | What it is for | Recipe | Source |
+|---|---|---|---|
+| Crop Sticks | Holding a crop | By hand, 4 Long Wood Sticks give 4 Crop Sticks. In the Assembler, circuit 2, 8 give 16 | <Ref id="C7602 C7603 C7657" /> |
+| Plant Lens | Analysing the crop: species, stats, tier, requirements | A glass lens and two Sticks, with tools | <Ref id="C7604 Q7603" /> |
+| Portable Scanner | The same, with the nutrient score | Check in NEI | <Ref id="Q7604" /> |
+| Spade | Pulling weeds, tilling, getting seeds | 3 Triple Steel Plates, 1 Iron Shovel and 1 Long Wood Stick, with a file and a hammer | <Ref id="C7653 C7654 Q7615 Q7617" /> |
+| Reinforced Spade | Getting up to 4 seeds per harvest | 1 Spade, 3 Dense Steel Plates, 2 rubber plates and 1 Long Wood Stick, with a file and a hammer | <Ref id="C7647 C7649 Q7618" /> |
+| Weed-EX | Blocking weeds | In the Brewing Machine, 1 Poison Powder and 750 L of water give 750 L of fluid, enough to fill 1 Empty Spray Can | <Ref id="C7645 C7656" /> |
+| Plant Cure | Curing a sick crop, by hand, 100 times | Shapeless: 1 Empty Spray Can, 1 cell of liquid Fertilizer, 1 Fertilizer and 1 Bone Meal | <Ref id="C7655 C7658 Q7616" /> |
+
+Poison Powder comes from a Red Mushroom or a Spider Eye run through the Macerator.<Ref id="C7646 C7660" />
+
+## Planting and harvesting
+
+1. **Place Crop Sticks** on the right soil.
+2. **Plant.** Most vanilla plants go in directly: wheat seeds, carrot, potato, sapling.<Ref id="Q7602" />
+3. **Water** with the watering can and add fertilizer.<Ref id="Q7626" />
+4. **Right click** on a mature crop: you harvest, it grows back.
+5. **Left click**: you harvest and pull it up. Sometimes you get the seed back.<Ref id="Q7601" />
+
+## The three stats
+
+Each one goes from 1 to 31.<Ref id="C7605 C7606" /> They are written in the order Growth / Gain / Resistance.
+
+| Stat | Real effect | Source |
+|---|---|---|
+| **Growth** | Base speed = 6 + Growth. From 7 to 37 points per cycle. | <Ref id="C7608" /> |
+| **Gain** | Harvest × 1.03 to the power of Gain, so × 2.5 at 31. Each roll also has a (Gain + 1)% chance to give one more item. | <Ref id="C7623 C7624" /> |
+| **Resistance** | Chance to get the seed back. At 31: guaranteed seed, no disease, no weeds. | <Ref id="Q7617 Q7608 C7628" /> |
+
+*Math: 1.03³¹ = 2.50.*
+
+## Nutrients: what makes crops grow
+
+A crop advances once every 256 ticks, or 12.8 seconds.<Ref id="C7607" /> At each cycle, the game computes a score:
+
+| Input | Points | Source |
+|---|---|---|
+| Base | 5 | <Ref id="C7613" /> |
+| Water, full effect from 91 stored | 0 to 10 | <Ref id="C7614" /> |
+| Fertilizer, full effect from 91 stored | 0 to 10 | <Ref id="C7615" /> |
+| Sky access | 2 | <Ref id="C7616" /> |
+| Liked biome, per tag, two at most | 14 or 28 | <Ref id="C7617 C7618" /> |
+| Humidity, from 50 to 80% | 0 to 14 | <Ref id="Q7606" /> |
+
+Biome and humidity do not add up: only the better of the two counts.<Ref id="C7619" />
+
+Then two numbers are compared: **score × 5** against **tier × 10**.<Ref id="C7611 C7612" />
+
+- **Above**: +1% speed per extra point.<Ref id="C7609" />
+- **Below**: -4% per missing point. At 25 points short, speed is zero.<Ref id="C7610" />
+- **Zero speed**: the crop gets sick.<Ref id="C7631" />
+
+| What you provide | Score × 5 | Full speed up to tier | Still grows at tier |
+|---|---|---|---|
+| Nothing | 25 | 2 | 4 |
+| Water | 75 | 7 | 9 |
+| Water and fertilizer | 125 | 12 | 14 |
+| Water, fertilizer and sky | 135 | 13 | 15 |
+
+*Math: full speed if tier × 10 ≤ score × 5; grows if tier × 10 &lt; score × 5 + 25.*
+
+The Crop Nutrients quest says tier 4 is the last one to grow everywhere.<Ref id="Q7605" /> That is true **without water or fertilizer**. With both, almost everything grows everywhere.
+
+**Example.** A Stone Lily, tier 1, needs 600 points. At 31/31/31 with water and fertilizer: 37 × 215% = 79 points per cycle, so 8 cycles, or 1 min 42 s.
+
+### Water and fertilizer
+
+Both drop by 1 at each cycle.<Ref id="C7620 C7621" /> So a full 100 lasts 21 minutes. Rain refills the water of crops open to the sky.<Ref id="C7622" />
+
+| Fertilizer | Points | Source |
+|---|---|---|
+| Fertilizer (CropsNH) | 100 | <Ref id="C7643" /> |
+| Compost (Forestry) | 50 | <Ref id="Q7613" /> |
+| Diluted Fertilizer | 25 | <Ref id="Q7613" /> |
+| Bone Meal | 5, without going over 30 | <Ref id="Q7613" /> |
+
+By hand, a crop stick only takes 100 points. The Crop Manager goes up to 200.<Ref id="C7640 C7639 Q7614" /> That difference matters for stats, further down.
+
+Simple recipe in the LV Mixer: 1 Dirt, 2 Wood Dust, 4 Sand and 1,000 L of water give 4 Fertilizer.<Ref id="C7644" />
+
+## Soil and sub-soil
+
+- **Soil**: the block right under the Crop Sticks. Tilled dirt, stone, sand… depending on the crop.
+- **Sub-soil**: the block **below that**, so two blocks under the Crop Sticks.<Ref id="C7625" /> Metal crops require one, for example an iron block.
+
+Read the seed's NEI page before digging. An unanalysed seed does not show its soil: run the crop through the Plant Lens.
+
+## Crossbreeding
+
+<Schema id="cultures-croisement" legende="A crossbreeding station. The textures are generic: only the positions matter." />
+
+1. **Place the parents** to the north, south, east or west of an empty spot.
+2. **Place Crop Sticks in that spot, then a second one** with a right click: that is a double crop stick.<Ref id="Q7600" />
+3. **Prepare the soil and sub-soil of the target crop** under this double crop stick. Otherwise it never appears.<Ref id="C7637 Q7619" />
+4. **Wait.** The parents must be at least 80% mature.<Ref id="Q7609 C7650" />
+
+At each cycle, there is a one in three chance to try.<Ref id="C7634" /> The game then rolls:
+
+- **Half the time, a copy**: the species of a random neighbor.<Ref id="C7635" />
+- **Otherwise, a mutation**, with at least two parents.<Ref id="C7636" /> The exact recipe goes first.<Ref id="Q7625" /> Failing that, the game picks a random crop from a group the parents share.<Ref id="C7638" />
+
+**The trick that changes everything**: two crops of the same species share their groups.<Ref id="Q7621" /> Chance proposes, but soil and sub-soil filter. Prepare a spot where only one crop of the group can grow, and you get it.
+
+Your first two exact recipes:
+
+| Crop | Parents | Source |
+|---|---|---|
+| Sugar Cane | Carrot + Potato | <Ref id="C7641" /> |
+| Stone Lily | Vine + Pumpkin | <Ref id="C7642" /> |
+
+Stone Lily grows on stone, with stone as sub-soil.<Ref id="C7651 C7652" /> It is the mother of all metal crops.
+
+## Raising stats
+
+The new seed takes the average of its parents, rounded down. Then each stat moves according to the fertilizer of the **least fertilized** parent.
+
+| Parents' fertilizer | A single parent | Several parents | Source |
+|---|---|---|---|
+| 0 to 49 | -1 or 0 | -1 to +1 | <Ref id="Q7612 Q7627" /> |
+| 50 to 100 | exact copy | -2 to +2 | <Ref id="Q7612 Q7611" /> |
+| 101 and more | 0 to +4 | 0 to +4 | <Ref id="Q7610" /> |
+
+Above 100, you can only gain. Only the Crop Manager gets there.<Ref id="Q7614" />
+
+1. **Pick a fast crop.** The Biomes O' Plenty Berry matures in 200 points.<Ref id="C7648 Q7622" /> The quest also names Natura berries, Cactus and Brown Mushroom.<Ref id="Q7620" />
+2. **Place an LV Crop Manager** and turn on water and fertilizer. See [Automating crops](/en/cultures/automatiser/).
+3. **Alternate** a crop and a double crop stick.
+4. **Analyse every new crop.** Keep the best, replace the worst.
+5. **Repeat** until 31/31/31. <Conseil /> Aim for Resistance first: you lose fewer seeds.
+6. **Set perfect seeds aside.** You will not redo this work: two 31 parents give a 31 crop if the fertilizer is above 100.<Ref id="Q7621" />
+
+## Weeds and diseases
+
+- **An empty crop stick** catches a weed one time in 100 per cycle.<Ref id="C7626" /> So does a failed double crop stick.
+- **A weed spreads** and makes neighboring crops sick.
+- **A sick crop** stops growing and infects its neighbors.<Ref id="C7630" /> Cure it with Plant Cure.<Ref id="Q7616" />
+- **Weed-EX** protects the spot it is in, against weeds and against disease.<Ref id="C7629" />
+
+:::caution[High Growth: the crop seeds weeds itself]
+A mature crop with high Growth spreads weeds if its Resistance is lower than its Growth. The quest puts the threshold above 23.<Ref id="Q7607" /> The code requires strictly more than 24, so 25.<Ref id="C7627 C7659" /> Either way, keep **Resistance ≥ Growth**: the risk disappears.
+:::
+
+## Your first farm
+
+A 5 × 5 square is enough. Seen from above: **P** a crop, **X** a double crop stick, **E** water.
+
+| | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| **A** | P | X | P | X | P |
+| **B** | X | P | X | P | X |
+| **C** | P | X | E | X | P |
+| **D** | X | P | X | P | X |
+| **E** | P | X | P | X | P |
+
+1. **Till** a 5 × 5 square and put a water source in the center. It moistens the dirt, not the crops. Cover it with a lily pad.
+2. **Place Crop Sticks on the P spots** and plant your best fast species.
+3. **Water and add 1 Fertilizer** per crop.
+4. **Leave the X spots empty** until the crops are mature: an empty crop stick catches weeds.
+5. **Place the double crop sticks** when the P crops are mature.
+6. **Check in every few minutes.** Pull weeds, analyse, replace.
+7. **Fence the field** and walk crouched. <Conseil />
+
+**You should see**: a young crop on an X spot, with stats close to its parents.
+
+## Recommended
+
+<Recommande>
+- **The Crop Manager from LV.** Only it pushes fertilizer above 100.<Ref id="Q7614" />
+- **Small fields** as long as you have no Weed-EX. A lapse only costs one or two seeds. <Conseil />
+- **A Reinforced Spade** to multiply a good seed: 3 guaranteed seeds at Resistance 31.<Ref id="Q7618" />
+- **Rubber boots**: some crops hurt when you walk on them.<Ref id="Q7624" />
+- **Keep one of each species.** A useless crop can be the parent of a very good one. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Following an IC2 crop guide.** Parents, soils and stats have changed.
+- **Leaving empty Crop Sticks** in the middle of a field.<Ref id="C7626" />
+- **Running or jumping in the field.** You break crop sticks and lose crops.<Ref id="C7632 C7633" />
+- **Crossbreeding without fertilizer.** Below 50 points, stats go down.<Ref id="Q7612" />
+- **Raising Growth alone.** Above 24, the crop infests its neighbors.<Ref id="C7627 C7659" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **Nothing appears on the double crop stick.** Parents not mature enough, or wrong soil and sub-soil for the target crop.<Ref id="Q7609 C7637" />
+- **The crop is always a copy.** That is normal half the time. With a single parent, it is every time.<Ref id="C7635 C7636" />
+- **"It stopped growing."** Look with the Plant Lens: sick, too few nutrients or wrong soil.<Ref id="Q7603" />
+- **The whole field gets sick at once.** Water or fertilizer ran dry on a high tier crop. Refill, then cure.<Ref id="C7631 C7630" />
+- **Tilled soil turns back into dirt.** The Crop Manager waters the crop, not the soil. Keep a water source.<Ref id="Q7623" />
+
+Next: [Which seeds to grow](/en/cultures/graines/).
+
+## Sources
+
+<Sources />

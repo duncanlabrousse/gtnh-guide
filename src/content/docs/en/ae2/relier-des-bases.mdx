@@ -1,0 +1,136 @@
+---
+title: Linking bases
+description: Cable, P2P, Wireless Connector or Quantum Bridge, which to pick to link two bases or a personal dimension in GTNH 2.9.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: bring your AE2 network to another room, another base or another dimension.
+- **Recommended tier**: wireless as soon as a wall is in your way, the Quantum Bridge when you change dimension. Recipe tiers: check in NEI.
+- **Requirements**: a network with a controller, and power in reserve. See [Controller and cabling](/en/ae2/controleur-et-cablage/).
+- **Remember**: same dimension → Wireless Connector. Other dimension → Quantum Bridge. In both cases, 32 channels per link.
+
+## Choosing
+
+| Method | Channels | Other dimension | Ongoing cost |
+|---|---|---|---|
+| Dense cable | 32<Ref id="C01" /> | No | about 5 AE/t per block, full cable<Ref id="C10 C12 C55" /> |
+| P2P Tunnel | 32 per link<Ref id="Q02" /> | Only if its carrier goes there | 1 carrier channel per end<Ref id="C15" /> |
+| Wireless Connector | 32 per pair, none for itself<Ref id="C18 Q03" /> | No<Ref id="C20" /> | 10 + d × ln(d² + 3) AE/t per block<Ref id="C21 Q03" /> |
+| Wireless Hub | 32 in total, for 32 links<Ref id="Q04 C19" /> | No<Ref id="C20" /> | the same formula, for each link<Ref id="C1115" /> |
+| Quantum Bridge | 32, none for itself<Ref id="C1103" /> | Yes<Ref id="Q1100" /> | about 1,980 AE/t per ring<Ref id="C50 C12" /> |
+
+*d is the distance in blocks. P2P and the wireless details are in [Controller and cabling](/en/ae2/controleur-et-cablage/).*
+
+## What it costs
+
+A ring has 9 blocks at 22 AE/t, multiplied by 10 in the pack.<Ref id="C50 C1102 C12" /> You need two.
+
+| Distance | Full dense cable | Pair of Wireless Connectors | Quantum Bridge, both rings |
+|---|---|---|---|
+| 20 blocks | 50 EU/t | about 130 EU/t | about 1,980 EU/t |
+| 50 blocks | 125 EU/t | about 401 EU/t | about 1,980 EU/t |
+| 100 blocks | 250 EU/t | about 931 EU/t | about 1,980 EU/t |
+| 190 blocks | 475 EU/t | about 2,004 EU/t | about 1,980 EU/t |
+
+*Math uses 1 EU = 2 AE.*<Ref id="C13" />
+
+Around 190 blocks, the wireless pair costs as much as the bridge. Beyond that, the Quantum Bridge is cheaper, even without changing dimension.
+Cable stays the least hungry, but the quest book considers long dense cable chains heavier on TPS.<Ref id="Q03" />
+
+## Build: a pair of Wireless Connectors
+
+<Schema id="paire-wireless" quantites={false} legende="Each Wireless Connector plugs into a dense cable. Nothing goes through the wall." />
+
+1. **Place a Wireless Connector on each side**, directly against a dense cable.<Ref id="Q1111" />
+2. **Link them with the Wireless Kit**: in Simple mode, right-click the first one, then the second.<Ref id="Q1110" />
+3. **Power only one side.** It is the same network: power follows.<Ref id="Q1108" />
+
+The link goes directly between the two blocks, whatever is between them.<Ref id="C1113" /> A Wireless Connector has only one partner.<Ref id="Q1109" />
+For several links in the same spot, take a Wireless Hub, for example against a controller face: its links share 32 channels.<Ref id="Q04" />
+
+## Build: the Quantum Bridge
+
+<Schema id="anneau-quantique" quantites={false} legende="Eight ME Quantum Rings around an ME Quantum Link Chamber. The ring is built flat or upright. The cable always comes in at the middle of a side." />
+
+1. **Craft a Singularity.** Set the Matter Condenser to Singularity mode, with a 64k component or bigger. It needs 512,000 items.<Ref id="Q1107 C1109" />
+2. **Entangle it.** Throw the Singularity and an ender dust on the ground ("Enderpearl Dust" in the quest book), then blow up a Tiny TNT next to them.<Ref id="Q1105 C1116" /> You get two Quantum Entangled Singularities.<Ref id="C1110" />
+3. **Build a ring in each base**: 8 ME Quantum Rings around an ME Quantum Link Chamber, in a 3 × 3 square one block thick.<Ref id="C1100 C1101 C1102" />
+4. **Put a singularity in each Link Chamber.** It only holds one.<Ref id="C1114" />
+5. **Plug the cable into the middle of a side.** The corners and the center only connect to the ring.<Ref id="C1104 G1100 Q1101" /> Use dense cable to keep all 32 channels.<Ref id="C1103 C01" />
+6. **Start the remote side with a charged Energy Cell.** Each side needs power and its singularity for the bridge to open.<Ref id="Q1102 C1106" /> After that, power goes through the bridge.<Ref id="Q1102" />
+
+Two singularities only work with their twin.<Ref id="Q1106" /> With several bridges, rename them.<Ref id="Q1104" />
+
+:::note[No card to add]
+The ring needs no card. The Quantum Bridge Card from AE2FluidCraft is a wireless terminal upgrade: it gives the terminal unlimited range.<Ref id="C1111" />
+:::
+
+## Personal dimension and chunks
+
+The quest book offers the personal dimension in the HV chapter.<Ref id="Q1112" />
+It is a separate dimension.<Ref id="C1112" /> So a Wireless Connector cannot reach it from the Overworld: you need a Quantum Bridge.<Ref id="C20 Q1100" />
+
+The bridge drops as soon as a ring's chunk unloads, or its whole dimension.<Ref id="C1105 C1108" /> Wireless behaves the same way.<Ref id="C23" />
+So keep both ends loaded:<Ref id="G1102" />
+
+- a **Personal Anchor** loads its chunks as long as you are online;<Ref id="Q1115" />
+- a **World Anchor** loads them permanently, but it is disabled on official servers.<Ref id="Q1113 Q1114" />
+
+Chunkloading rules vary from one server to another: check yours. Anchor duration and fuel: check in NEI.
+
+## One controller or two
+
+The bridge connects its two sides directly: it is **a single network**.<Ref id="C1107" /> So it only takes one controller.<Ref id="Q20" />
+A second controller at the far end causes a conflict, and no channel gets assigned at all.<Ref id="C06" />
+
+With a single controller, you have 32 channels at the far end. To get more:
+
+- **Several bridges**, each on a controller face.<Ref id="C02" />
+- **P2P through the bridge.**<Ref id="Q1103" /> The bridge then acts as a dense carrier cable: 16 links at most, so 512 channels.<Ref id="Q02" /> A carrier without a controller stops at 4 links.<Ref id="C07" />
+
+**Two controllers are still possible if the remote base is a separate network.** The bridge belongs to the main network. At the far end, its cable carries a Storage Bus facing an ME Interface of the remote base: see [Subnets](/en/ae2/sous-reseaux/).
+Each base then keeps running when the bridge drops. <Conseil />
+
+## Recommended
+
+<Recommande>
+- **The Wireless Connector for short distances** in the same dimension: a neighboring room, a cleanroom.<Ref id="Q03" />
+- **A permanent Energy Cell near the remote ring.** The in-game guide advises its own power supply on that side.<Ref id="G1103" />
+- **Both rings in chunks that you load yourself.**<Ref id="G1102" />
+- **Renamed singularities**, from the second bridge on.<Ref id="Q1104" />
+- **A self-sufficient remote base**, with its own controller, linked like a subnet. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Two controllers on a network extended by a bridge.** Conflict: no channels at all.<Ref id="C06 Q20" />
+- **A wireless pair over several hundred blocks.** Past about 190 blocks, it costs more than two rings.<Ref id="C21 C50" />
+- **Linking two Wireless Hubs together.** The link is refused.<Ref id="C24" />
+- **Counting on a singularity taken from creative mode.** Without a twin, it links nothing.<Ref id="G1104" />
+- **A remote ring powered only by the bridge.** If it loses power, it does not restart on its own.<Ref id="Q1102 C1106" />
+</AEviter>
+
+## Common pitfalls
+
+- **The ring is built but stays off.** Power is missing on the remote side, or the two singularities are not from the same pair.<Ref id="C1106 Q1106" />
+- **The cable does not connect to the ring.** You are aiming at a corner. Aim at the middle of a side.<Ref id="C1104" />
+- **Everything goes dark when the bridge opens.** You just joined two controllers.<Ref id="C06" />
+- **The remote base stops when you leave it.** Its chunks unload: nothing runs there and the bridge drops.<Ref id="Q1116 C1105" />
+- **The Wireless Connectors refuse to link.** They are not in the same dimension.<Ref id="C20" />
+
+:::caution[A figure not to take from the in-game guide]
+Its December 2026 version announces about 1,000 EU/t for a pair of rings.<Ref id="G1101" /> The code gives that cost for **each** ring, like the quest book.<Ref id="C50 C12 Q20" />
+:::
+
+## Sources
+
+<Sources />

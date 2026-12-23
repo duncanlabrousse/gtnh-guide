@@ -1,0 +1,171 @@
+---
+title: Best practices
+description: The AE2 summary for GTNH 2.9. What to do, what to avoid, and why.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: keep a network readable, frugal and easy to expand.
+- **Recommended tier**: from your first network in EV.<Ref id="Q17" /> Fixing things afterwards costs more.
+- **Requirements**: know what a channel is. If not, start with [Controller and cabling](/en/ae2/controleur-et-cablage/).
+
+### The 8 habits
+
+1. A single controller group, with one face per use.
+2. Branches of 8 devices, never 9.
+3. An Energy Cell on every important network.
+4. Bulk in filtered, high priority storage, the rest in ordinary cells.
+5. No mob equipment in the network.
+6. ME buses and hatches on multiblocks, rather than Import Buses.
+7. A subnet as soon as a farm or a machine needs its own sorting.
+8. A threshold **and** a limit for every automatic production.
+
+## Build: a reference network
+
+<Schema id="reseau-reference" quantites={false} legende="Three controllers stacked in the center, powered from the top. Each arm starts from a different face and carries up to 32 channels." />
+
+1. **Build a column of controllers** in the center. Three blocks give 14 free faces.
+2. **Power it, for example from the top**: Energy Acceptor, then Energy Cell.
+3. **Storage**: one branch for ME Drives, another for Storage Buses.
+4. **Autocrafting**: the Crafting CPUs, then the ME Interfaces and their Molecular Assemblers.
+5. **Machines**: one 8 channel branch per GregTech workshop.
+6. **Spare**: leave this arm empty. It will serve the first P2P or Wireless Connector.
+
+This layout is a starting point, not a rule of the game. <Conseil />
+The full plan, phase by phase, is in [The complete base](/en/montages/base-complete/).
+
+## Channels and cabling
+
+<Recommande>
+- **Think in trees**: controller, dense trunk, branches of 8.<Ref id="G01 C01" />
+- **Use the block ME Interface** when several machines surround it. It takes only one channel for all of them.<Ref id="Q25 C29" />
+- **Color your trunks.** Two different colors do not connect.<Ref id="C36" />
+</Recommande>
+<AEviter>
+- **Linking two controllers.** The conflict cuts every channel of the network.<Ref id="C06" />
+- **Putting Drives or Interfaces of two groups side by side.** They connect to each other.<Ref id="C56 G13" />
+</AEviter>
+
+## Power
+
+The details: [Power](/en/montages/alimentation/).
+
+<Recommande>
+- **Place an Energy Cell early.** It stores 2,000,000 AE, absorbs spikes and takes no channel.<Ref id="Q05 C32 C12" />
+- **Move to the Dense Energy Cell for big crafts.** It stores 16,000,000 AE.<Ref id="C33 C12" />
+- **Power your subnets with a Quartz Fiber.** No need for another Energy Acceptor.<Ref id="Q24" />
+</Recommande>
+<AEviter>
+- **Filling an ME Interface with Pattern Capacity Cards without thinking.** Each card adds 9 patterns, but multiplies the crafting power by 4. Three cards: 64 times more.<Ref id="Q13 C42" />
+</AEviter>
+
+## Storage
+
+A standard cell accepts 63 item types, whatever its size.<Ref id="C40" />
+A bigger cell adds space, not types.
+The details: [Storage](/en/ae2/stockage/), and the [Main storage](/en/montages/stockage-principal/) build.
+
+<Recommande>
+- **Keep cells for the odds and ends.** The quest book considers them very efficient.<Ref id="Q11" />
+- **Take bulk out of that storage**: cobble, ores, ingots. Give it a big partitioned cell or a filtered Storage Bus, with a higher priority.<Ref id="G06" />
+- **Remember which way priorities go.** On the way in, the highest is served first. On the way out, it is the lowest.<Ref id="C37 C38" />
+- **Add an Equal Distribution Card** to a shared bulk cell. Cobble will not take iron's space.<Ref id="G15" />
+- **Keep big cells for big volumes.** With a single type, a cell holds twice as much as with 63.<Ref id="G05" />
+</Recommande>
+<AEviter>
+- **Dumping the loot of a mob farm.** Each mix of durability and enchantments counts as a type.<Ref id="G04" />
+- **Putting Sticky Cards everywhere.** The item then only goes into the sticky storage. If it is full, the item is refused and the chain jams.<Ref id="C39 Q15" />
+- **Hooking large flow rates to a Drawer Controller.** The quest book warns that TPS collapses, with a risk of sanction on a server.<Ref id="Q09" />
+- **Putting a Storage Bus on a huge chest with many slots.** It is very bad for performance.<Ref id="G14" />
+- **Pointing several Storage Buses at the same inventory.** A multiblock fed by a Stocking Input Bus (ME) can then fail.<Ref id="C45" />
+</AEviter>
+
+## Autocrafting
+
+The details: [the basics](/en/ae2/autocraft-bases/), then [with GregTech](/en/ae2/autocraft-gregtech/).
+
+<Recommande>
+- **Several Crafting CPUs**: one or two big ones, a few small ones. A busy CPU refuses another order.<Ref id="G07 C58" />
+- **Co-Processing Units in the big CPU.** They let it send more batches at once. The basic model counts as 1, the next ones as 4, 16… up to 4096.<Ref id="C43 C53" />
+- **A product return through an Import Bus or an ME Interface.** A chest read by a Storage Bus is not enough: the order stays waiting.<Ref id="G12" />
+- **Blocking mode** when a machine must not mix two recipes. **Smart Blocking** lets the same recipe go through back to back.<Ref id="C44" />
+- **An ME Interface on the output of fast machines**, rather than an Import Bus. The transfer is immediate.<Ref id="Q14" />
+</Recommande>
+<AEviter>
+- **Turning on oredict substitution by mistake.** The quest book advises leaving it off almost always.<Ref id="Q27" />
+- **A single huge CPU.** A long order then blocks all the others. <Conseil />
+- **Leaving blocking mode off on a shared machine.** The ingredients of two recipes can mix in it. <Conseil />
+</AEviter>
+
+## GregTech machines
+
+The details: [Multiblocks](/en/ae2/multiblocs/) and [Fluids](/en/ae2/fluides/).
+
+<Recommande>
+- **Replace the GregTech bus + ME bus pair with an ME bus or hatch.** Same channel, much less lag. The quest book asks you to do it as early as possible on a server.<Ref id="Q08" />
+- **Later, use a Crafting Input Bus (ME) on multiblocks with varied recipes.** It handles each pattern separately and ignores the other buses. It requires the Assembly Line and refuses fluids; the Crafting Input Buffer (ME), which accepts them, comes in UEV.<Ref id="C46 Q26" />
+</Recommande>
+<AEviter>
+- **Letting an Output Bus (ME) back up.** A product the network refuses stays in its cache. When the cache is full, the multiblock stops.<Ref id="C815 C816 C818" />
+- **An Advanced Stocking Input Bus (ME) on the main network.** It pulls in the first 16 item types on its own. Put it on a subnet.<Ref id="Q10" />
+</AEviter>
+
+## Subnets
+
+The builds: [Subnets](/en/ae2/sous-reseaux/).
+
+<Recommande>
+- **Isolate farms and ore processing.** A subnet keeps its products to itself, and the main network sees them for a single channel.<Ref id="G08" />
+- **Link them with the ME Interface + Storage Bus build**: the Interface on the subnet side, the Storage Bus on the main side.<Ref id="G08" />
+</Recommande>
+<AEviter>
+- **A subnet still connected to the main network.** A single shared AE2 block is enough to merge the two.<Ref id="G10" />
+- **Counting on color alone to separate two networks.** A Fluix cable joins all colors.<Ref id="Q07" />
+</AEviter>
+
+## Minimum stock
+
+The settings: [Minimum stock](/en/ae2/stocks-minimum/).
+
+<Recommande>
+- **ME Level Maintainer for common components.** It watches 5 items per block and takes only one channel.<Ref id="C35 C49" />
+- **Batches suited to your CPU.** You set the size of each order.<Ref id="Q23" />
+- **Keep a CPU free for these requests.** Otherwise, they compete for the ones your orders use. <Conseil />
+</Recommande>
+<AEviter>
+- **A passive production with no cap.** It fills your cells and blocks the rest. Set a threshold or a local storage. <Conseil />
+</AEviter>
+
+## Common pitfalls
+
+All the symptoms are in [Troubleshooting](/en/ae2/depannage/).
+
+- **Everything goes dark at once.** Look for a second controller, or a network without a controller that reached 9 devices.<Ref id="C06 C08" />
+- **An ME Drive shows an orange light.** There is space left, but no free type. Red means a full cell.<Ref id="Q12" />
+- **Ore goes into the wrong cell.** Priorities only act on input and output. They do not move what is already stored.<Ref id="G06" />
+- **The network drops during a big craft.** Add an Energy Cell, then look at your Pattern Capacity Cards.<Ref id="Q05 Q13" />
+
+## Before expanding: the checklist
+
+- [ ] The target trunk still has free channels.
+- [ ] The new branch carries 8 devices at most.
+- [ ] Nothing touches a neighboring branch.
+- [ ] The Network Tool confirms the power supply keeps up.<Ref id="Q19" />
+- [ ] The bulk you produce has filtered, high priority storage.
+- [ ] Production stops on its own.
+
+:::caution[Two figures not to take from the in-game guide]
+Its December 2026 version announces 200,000 AE for an Energy Cell.<Ref id="G03" /> With the pack config, it is 2,000,000 AE.<Ref id="C32 C12 Q05" />
+It announces 6 AE/t per controller block.<Ref id="G02" /> It is 30 AE/t.<Ref id="C11 C12" />
+:::
+
+## Sources
+
+<Sources />

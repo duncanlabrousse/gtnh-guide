@@ -1,0 +1,163 @@
+---
+title: Understanding AE2
+description: ME network, power, channels, types and bytes. The basics of Applied Energistics 2 in GTNH 2.9, no prerequisites.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: AE2 stores your items and fluids in a network, then moves and crafts them on demand. It's the main logistics mod of the pack.<Ref id="Q17" />
+- **Recommended tier**: EV. The AE2 chapter of the quest book opens after the "Tier 4 (EV)" quest.<Ref id="Q17 Q200" />
+- **Prerequisites**: none. This page is the entry point.
+- **Remember**: a network needs three things. **Power**, **channels** and **space**, counted in types and bytes.
+
+References like <Ref id="C01" /> lead to the source at the bottom of the page. The <Conseil /> label marks a player opinion.
+
+## What is an ME network?
+
+An ME network is the set of AE2 blocks that touch or connect through cable: storage, terminals, buses, interfaces.
+
+- **Storage** is shared. An ME Terminal placed anywhere gives access to everything in the network.<Ref id="Q100" />
+- **Power** is shared too. The whole network draws from a single reserve.<Ref id="G100" />
+- **Channels** are counted. By default, each device takes one.<Ref id="Q107" />
+
+<Schema id="reseau-minimal" legende="The starting build from the quest book, plus an Energy Cell. Power comes in through the Energy Acceptor, items live in the ME Drive, you access them through the ME Terminal." />
+
+1. **Energy Acceptor**: it takes your EU and converts it for the network.<Ref id="Q102" />
+2. **Energy Cell**: the reserve. It doesn't plug into your EU cable, it sits against the network.<Ref id="Q101" />
+3. **ME Drive**: it holds up to 10 storage cells.<Ref id="Q12" />
+4. **ME Terminal**: your window into storage. It goes on a cable.<Ref id="Q210" />
+
+The full walkthrough is in [First network](/en/ae2/premier-reseau/).
+
+## Power: AE and EU
+
+AE2 counts in **AE**. In the pack, 1 EU gives 2 AE.<Ref id="C13" /> The conversion only works that way.<Ref id="G102" />
+
+The network accepts GregTech EU with no voltage limit.<Ref id="C125" /> It takes it through an Energy Acceptor or through the ME Controller itself.<Ref id="Q102 Q219" />
+
+### Constant (idle) power draw
+
+Each connected device draws power continuously, even if you do nothing. The pack multiplies these values by 10.<Ref id="C12 C14" /> The table accounts for that.
+
+| Element | Idle draw | Source |
+|---|---|---|
+| Empty ME Drive | 20 AE/t, which is 10 EU/t | <Ref id="C115" /> |
+| 1k cell in a Drive | 5 AE/t | <Ref id="C113 C116" /> |
+| 64k cell in a Drive | 20 AE/t | <Ref id="C114 C116" /> |
+| ME Terminal | 5 AE/t | <Ref id="C117" /> |
+| One ME Controller block | 30 AE/t, which is 15 EU/t | <Ref id="C11" /> |
+| Energy Acceptor, Energy Cell, bare cable | 0 | <Ref id="C118 C119 C124" /> |
+
+**Example.** One ME Drive filled with ten 1k cells and one ME Terminal: (2 + 10 × 0.5 + 0.5) × 10 = 75 AE/t, which is 37.5 EU/t. The quest book says "about 38 EU" for this build.<Ref id="Q103" />
+
+Channels running through your cables also cost a bit of power. Details are in [Controller and cabling](/en/ae2/controleur-et-cablage/).
+
+### The Energy Cell
+
+It stores 2,000,000 AE, which is 1,000,000 EU.<Ref id="Q05 C32 C120" /> It draws nothing and takes no channel.<Ref id="C119 Q05" />
+
+It does two things:
+
+- **Absorbs spikes.** A network can't spend more in one tick than it stores. Without a reserve, a big item deposit can knock it offline.<Ref id="G101 G105" />
+- **Carries you through an outage.** The example network lasts about 22 minutes on a full Energy Cell (2,000,000 ÷ 75 = 26,666 ticks).
+
+When power returns, the network waits for 30 stable ticks before turning back on.<Ref id="C121" />
+
+## Channels in one minute
+
+A channel is a slot on the network for one device.
+
+- **Without an ME Controller**: 8 channels for the whole network.<Ref id="C07" />
+- **With an ME Controller**: 32 channels per controller face, 8 per normal cable, 32 per dense cable.<Ref id="C01 C02" />
+- Some blocks don't take any: cables, Energy Cell, Molecular Assembler.<Ref id="Q05 Q16" />
+
+A device without a channel doesn't work, even if it has power.<Ref id="Q107" /> The full list and cabling layouts are in [Controller and cabling](/en/ae2/controleur-et-cablage/).
+
+## Types and bytes
+
+A cell has two limits at once.
+
+- **Types**: the number of *different* items. A standard cell accepts 63, whatever its size.<Ref id="C40 C108" />
+- **Bytes**: the total quantity. A "1k" cell holds 1,024 bytes, a "64k" holds 65,536.<Ref id="C100" />
+
+Two rules are enough to work out everything:
+
+1. **Each type reserves bytes on entry**, before even the first item. This cost grows with the cell.<Ref id="C101 C41 C111" />
+2. **8 items take up 1 byte.** So a stack of 64 costs 8 bytes.<Ref id="C109 C112" />
+
+For fluids, 1 byte holds 2,048 mB.<Ref id="C110" />
+
+### Worked example: the 1k cell
+
+- **A single type**: 1,024 − 8 = 1,016 free bytes. 1,016 × 8 = 8,128 items, which is 127 stacks.
+- **63 types**: 63 × 8 = 504 bytes reserved. 520 are left. 520 × 8 = 4,160 items, which is 65 stacks in total.
+
+The quest book gives the same numbers.<Ref id="Q104" /> So a cell full of types holds about half as much as a cell with a single type.<Ref id="G05" />
+
+### All sizes
+
+| Cell | Bytes | Bytes per type | Items, 1 type | Items, 63 types | Tier according to the quests |
+|---|---|---|---|---|---|
+| 1k | 1,024 | 8 | 8,128 | 4,160 | EV<Ref id="Q215 Q200" /> |
+| 4k | 4,096 | 32 | 32,512 | 16,640 | EV<Ref id="Q215 Q200" /> |
+| 16k | 16,384 | 128 | 130,048 | 66,560 | EV, after the EV Assembler<Ref id="Q108 Q222" /> |
+| 64k | 65,536 | 512 | 520,192 | 266,240 | EV, after the EV Assembler<Ref id="Q108 Q222" /> |
+| 256k | 262,144 | 2,048 | 2,080,768 | 1,064,960 | IV<Ref id="Q105" /> |
+| 1024k | 1,048,576 | 8,192 | 8,323,072 | 4,259,840 | IV<Ref id="Q105" /> |
+| 4096k | 4,194,304 | 32,768 | 33,292,288 | 17,039,360 | LuV<Ref id="Q106" /> |
+| 16384k | 16,777,216 | 131,072 | 133,169,152 | 68,157,440 | LuV<Ref id="Q106" /> |
+
+Bytes per type: see the code.<Ref id="C101 C102 C103 C41 C104 C105 C106 C107" /> The "Items" columns are calculated: (bytes − types × bytes per type) × 8. Recipes: check in NEI.
+
+Beyond that, the pack adds special cells. The Quantum ME Storage Cell keeps only one type, the Artificial Universe ME Storage Cell keeps 63.<Ref id="C122 C123" /> They're covered in [Storage](/en/ae2/stockage/).
+
+## Recommended
+
+<Recommande>
+- **An Energy Cell from your very first network.** It costs no channel and no idle power, and it prevents reboots.<Ref id="C119 Q05 G101" />
+- **Several small cells rather than one big one**, early on. Types run out first: ten 1k cells offer 630 types, a single 64k offers 63.<Ref id="C40" /> <Conseil />
+- **Count your power draw before expanding.** Each Drive, each cell and each terminal adds up, day and night.<Ref id="C116" />
+- **Keep the Network Tool in hand.** It shows the network's actual power draw.<Ref id="Q212" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Going straight for the biggest cell.** It costs more and gives you no extra types.<Ref id="G104 C108" />
+- **Storing items that are all different**: enchanted or damaged weapons and armor. Each variant takes a whole type.<Ref id="G103 G04" />
+- **A network with no power reserve.** At the first spike, it shuts down, then waits 30 ticks to restart.<Ref id="G101 C121" />
+- **Copying power numbers from a tutorial without checking them.** The pack multiplies power draw by 10.<Ref id="C12" />
+</AEviter>
+
+## Common pitfalls
+
+- **"My cell shows free space but refuses a new item."** All 63 types are taken. The light on the ME Drive turns orange.<Ref id="Q214" />
+- **"A single item ate tons of bytes."** That's the type's entry cost: 8 bytes on a 1k, 512 on a 64k.<Ref id="C101 C41" />
+- **"Everything is connected, nothing turns on."** Black light: power or a channel is missing.<Ref id="Q213" />
+- **"The in-game guide says 200,000 AE per Energy Cell."** Its value ignores the pack setting: it really is 2,000,000 AE.<Ref id="G03 C120 C12" />
+
+## Quick glossary
+
+| Word | Meaning |
+|---|---|
+| **ME** | The prefix of almost every AE2 block: ME Drive, ME Terminal, ME Controller. |
+| **AE** | AE2's power unit. 1 EU = 2 AE.<Ref id="C13" /> |
+| **AE/t** | AE per tick. There are 20 ticks per second. |
+| **Idle** | The constant draw of a connected device. |
+| **Channel** | The slot a device takes on the network. |
+| **Ad hoc network** | A network without an ME Controller, limited to 8 channels.<Ref id="C07" /> |
+| **Type** | A unique item. 4,096 cobblestone make 1 type.<Ref id="G103" /> |
+| **Byte** | A cell's unit of space. 8 items per byte.<Ref id="C109" /> |
+| **Cell** | The item that stores. It goes into an ME Drive. |
+| **Subnet** | A small network separate from the main one, with its own channels. See [Subnets](/en/ae2/sous-reseaux/). |
+
+## Sources
+
+<Sources />

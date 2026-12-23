@@ -1,0 +1,306 @@
+---
+title: "MV: oil, aluminium and automation"
+description: The MV tier in 2.9.3, step by step. Aluminium, circuits, oil, Diesel, stainless steel, logistics before AE2 and the criteria for moving to HV.
+---
+
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: going from a hand-fed workshop to a base that produces its own fuel, plastic and metals.
+- **Recommended tier**: MV, so 128 EU/t. It all starts with aluminium.
+- **Prerequisites**: a running EBF and MV circuits. See [LV](/en/progression/lv/).
+- **Exit goal**: Stainless Steel in bulk, Kanthal coils, Advanced Circuits, and automatic Diesel.
+- **Remember**: Kanthal coils unlock the end of the tier. Aim for them from your first two MV Energy Hatches.
+
+Already further along? Use the [exit checklist](#you-are-ready-for-hv) to spot what is not automated yet.
+
+## Suggested order
+
+Each step unlocks the next. The order between 2 and 4 is a choice; the rest follows from the recipes.
+
+1. **Aluminium** for your first hulls.
+2. **MV Electrolyzer, then MV Extruder.** The first makes aluminium easier, the second lowers the cost of parts.<Ref id="Q3600" />
+3. **A liquid fuel.** Steam alone gets hard to sustain.<Ref id="Q3612" />
+4. **Assembler, Mixer, Cutting Machine and Chemical Bath in MV.**
+5. **Two MV Energy Hatches**: the EBF then accepts 480 EU/t recipes.<Ref id="Q3602" />
+6. **Kanthal, then 16 Kanthal coils.**<Ref id="Q3607" />
+7. **Silicon Solar Grade**, transistors, then Advanced Circuits.
+8. **Stainless Steel**, nonstop, in the background.
+9. **Automatic Diesel and plastic**, before placing your first HV hull.
+
+## Aluminium
+
+An MV Machine Casing takes 8 aluminium plates. The MV Machine Hull made at the table takes one more.<Ref id="C3618 C3619" /> In the Assembler, this ninth plate is gone, but you need Molten Polyethylene.<Ref id="C3620" />
+
+### Finding Alumina
+
+| Input | Machine | Useful output | Source |
+|---|---|---|---|
+| 16 Clay Dust | Electrolyzer, 8 s, MV | 5 Alumina Dust, with sodium, lithium and Silicon Dioxide | <Ref id="C3600 C3601 C3602" /> |
+| 6 Ruby Dust | Electrolyzer, 7.2 s at 60 EU/t | 5 Alumina Dust and **1 Chrome Dust** | <Ref id="C3603 C3604 C3605 C3606" /> |
+| 1 Ruby Dust + 1 Carbon Dust | EBF | 1 Alumina Dust, chrome lost | <Ref id="C3616 C3617" /> |
+
+A biome rich in Terracotta settles the matter: Terracotta gets ground, then electrolyzed.<Ref id="Q3645" />
+
+### Smelting it
+
+| EBF recipe | Output | Temperature | Duration and tier | Source |
+|---|---|---|---|---|
+| 10 Alumina Dust + 5 Cryolite Dust | 4 Aluminium Ingot | 963 K | 80 s, MV | <Ref id="C3607 C3608 C3609 C3610" /> |
+| 10 Alumina Dust + 3 Carbon Dust | 4 Aluminium Ingot | 2,054 K | 60 s, MV | <Ref id="C3607 C3611 C3612 C3613 C3614" /> |
+| 1 Aluminium Dust | 1 Aluminium Ingot | 2,054 K | 60 s, HV | <Ref id="C3615" /> |
+
+*Math: 32 Clay Dust give 10 Alumina Dust, so 4 ingots.*
+
+Cupronickel coils top out at 1,801 K.<Ref id="C2046" /> So you start with Cryolite. Kanthal, at 2,701 K, frees you from that purchase.<Ref id="C2045" />
+
+## The machines that matter
+
+| MV machine | Why in MV | Priority |
+|---|---|---|
+| Electrolyzer | Clay to Alumina.<Ref id="C3602" /> Hydrogen for oil.<Ref id="Q3616" /> | First |
+| Extruder | Cheaper parts.<Ref id="Q3600" /> | First |
+| Mixer | Stainless Steel and Diesel.<Ref id="C3626 C3673" /> | High |
+| Cutting Machine | Cutting Ultra Low Power IC, needed for the hatches.<Ref id="C3638 C3637" /> | High |
+| Chemical Bath | Cools Kanthal and silicon.<Ref id="C3631 Q3608" /> | High |
+| Assembler | Kanthal coils, Fluid Drilling Rig.<Ref id="C3706 C3708" /> | High |
+| Precision Laser Engraver | ILC and RAM chips for Advanced Circuits.<Ref id="Q3609 C3650 C3651" /> | Before HV circuits |
+| Miner | 16-block radius, against 8 in LV.<Ref id="C3703" /> | Depends on your veins |
+| Macerator, Compressor, Wiremill, Lathe | Speed only. | Low |
+
+An MV machine on an LV recipe is 2 times faster, but draws 4 times more power.<Ref id="Q3601" /> *Math: 4 ÷ 2 = 2 times the energy per item.* Keep your LV machines for what is not urgent.
+
+## Two hatches, then Kanthal
+
+1. **Make a silicon boule**: 32 Silicon Solar Grade Dust and a small Gallium Arsenide crystal, 450 s in the EBF, at 1,784 K. Cupronickel is enough.<Ref id="C3657 C3707 C3658 C3659 C2046" />
+2. **Cut it into 16 Wafer.**<Ref id="C3660" />
+3. **Engrave a Wafer into ULPIC.** You get 2 engraved wafers, so 12 chips.<Ref id="C3639 C3638" />
+4. **Assemble two MV Energy Hatches**, at 2 chips each.<Ref id="C3637" /> A 480 EU/t recipe needs 3.75 A in MV. *Math: 480 ÷ 128.*
+5. **Prepare Coolant**: 1 Lapis Dust treats 1,000 L of distilled water, but only 125 L of regular water.<Ref id="C3635 C3636" />
+6. **Smelt Kanthal** at 1,800 K, one degree from the Cupronickel limit. Cool each ingot with 250 L of Coolant.<Ref id="C3629 C2046 C3630" />
+7. **Replace the 16 coils.** One block takes 8 Kanthal 2x wires and 12 Mica Insulator Foil.<Ref id="Q3607 C3632 C3633" />
+
+*Math for one EBF: 16 × 8 = 128 2x wires and 16 × 12 = 192 mica foils.*
+
+Kanthal Dust needs as much chrome as aluminium and iron.<Ref id="C3634" /> Put your first chrome there, before Stainless Steel. <Conseil />
+The old coils can be reused in a Pyrolyse Oven.<Ref id="Q3607" />
+
+## Circuits
+
+| Circuit | Tier | Key ingredients | Source |
+|---|---|---|---|
+| Good Electronic Circuit | MV | 2 Electronic Circuit | <Ref id="C3640 C3641" /> |
+| Good Integrated Circuit | MV | 2 Integrated Logic Circuit, 4 fine gold wires | <Ref id="C3642 C3643" /> |
+| Advanced Circuit | HV | 1 Good Integrated Circuit, 2 ILC chips, 2 RAM chips, 4 transistors | <Ref id="C3644 C3645 C3646 C3647" /> |
+
+The first one is to get started. Then move to the Good Integrated Circuit: it is the one the Advanced Circuit requires.<Ref id="C3644" />
+
+Transistors need Silicon Solar Grade plates, which are smelted at 2,273 K.<Ref id="C3655 C3656" /> **No Kanthal coils, no Advanced Circuit** by this route.
+
+For 16 Advanced Circuits, you need:
+
+- 64 ILC chips: 32 directly, and 32 inside the Integrated Logic Circuit.<Ref id="C3645 C3642 C3648" /> That is 8 ILC wafers.<Ref id="C3652" />
+- 32 RAM chips, so 1 wafer.<Ref id="C3646 C3653" />
+- 64 transistors, so 11 batches of 6.<Ref id="C3647 C3654" />
+
+So a boule of 16 Wafer covers the batch, with 7 left over. *Math: 16 − 8 − 1.* The rest is in [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/).
+
+## Oil and your first refining
+
+### Finding and pumping
+
+1. **Look for a deposit** with a Seismic Prospector.<Ref id="Q3621" /> A deposit covers 8 × 8 chunks.<Ref id="C3693" />
+2. **Build the Fluid Drilling Rig.** Plan 4 Cobalt gears for the controller.<Ref id="C3692" />
+3. **Assemble the structure**: 15 steel frames, 7 to 8 Solid Steel Machine Casings, and a single Energy Hatch.<Ref id="C3685 C3686 C3687" />
+4. **Shelter it from rain**, generators included.<Ref id="Q3620" />
+
+The basic rig only pumps one chunk.<Ref id="C3691" /> It draws 112 EU/t in MV.<Ref id="C3688" />
+Later, an HV Energy Hatch triples its flow rate. *Math: 0.75 ÷ 0.5 per cycle, and cycles 2 times shorter.*<Ref id="C3689 C3690" />
+
+### Distilling
+
+The Distillery only outputs one fraction at a time.<Ref id="Q3617" /> The programmed circuit chooses which.<Ref id="C3663" />
+
+| 1,000 L of Oil give, your choice | Circuit | Once desulfurized |
+|---|---|---|
+| 300 L of Sulfuric Heavy Fuel | 1 | 240 EU/L<Ref id="C3677" /> |
+| 1,000 L of Sulfuric Light Fuel | 2 | 305 EU/L<Ref id="C3675" /> |
+| 400 L of Sulfuric Naphtha | 3 | keep for chemistry |
+| 1,200 L of Sulfuric Gas | 4 | 160 EU/L<Ref id="C3676" /> |
+
+Quantities taken from the recipes for 100 L.<Ref id="C3661 C3662" /> Heavy Oil is a separate case: it returns as much Sulfuric Heavy Fuel as goes in, but its recipe draws 72 EU/t and needs an MV Distillery.<Ref id="C3665 C3666 C3664" />
+
+### Desulfurizing, then mixing
+
+- **Light Fuel**: 2 Hydrogen cells clean 12,000 L.<Ref id="C3667 C3669" />
+- **Heavy Fuel**: 2 cells for 8,000 L.<Ref id="C3668" />
+- **Diesel**: 5,000 L of Light Fuel and 1,000 L of Heavy Fuel make 6,000 L, in the MV Mixer.<Ref id="C3671 C3672 C3673" />
+
+Desulfurization is LV: your current Chemical Reactors are enough.<Ref id="C3670" />
+
+For 6,000 L of Diesel from regular Oil:
+
+| Need | Quantity | Math |
+|---|---|---|
+| Oil for the Light Fuel | 5,000 L | *5,000 × 100 ÷ 100* |
+| Oil for the Heavy Fuel | 3,333 L | *1,000 × 100 ÷ 30* |
+| Hydrogen | 1,083 L | *5,000 ÷ 6 + 1,000 ÷ 4* |
+
+Diesel is worth 480 EU/L.<Ref id="C3674" /> For the same amount of oil, it only yields 13 % more than Light Fuel alone. *Math: 6,000 × 480 against 8,333 × 305.* Its value lies elsewhere: less volume to move, and a more sustained power output. With Heavy Oil nearby, the gain becomes clear.
+
+Hydrogen comes from water: 2,000 L in 100 s, per LV recipe.<Ref id="C3678 C3679" /> It is slow, so start it early.
+Keep the Hydrogen Sulfide too: with water, it gives Diluted Sulfuric Acid, to be distilled.<Ref id="Q3615" />
+
+### Plastic
+
+1. Distill Oil into Sulfuric Gas, then desulfurize it into Refinery Gas. A sulfuric fuel cannot be cracked.<Ref id="Q3613" />
+2. Steam-crack it, severely: Chemical Reactor, circuit 3. You get 800 L back for 1,000 L.<Ref id="Q3614 C3681 C3680" />
+3. Distill the product. 1,000 L give 300 L of Ethylene, the third product in the list, so circuit 3.<Ref id="C3682 C3663" />
+4. Polymerize with **Oxygen** rather than air: 144 L of Ethylene make 216 L of Molten Polyethylene.<Ref id="C3683 C3684" />
+
+*Math: 1,000 L of Refinery Gas → 800 L cracked → 240 L of Ethylene → 360 L of plastic.* The rest is in [Plastics](/en/lignes/plastiques/).
+
+## Stainless steel, start it early
+
+Mix 6 Iron, 1 Nickel, 1 Manganese and 1 Chrome Dust, circuit 2. You get 9 dusts in 45 s.<Ref id="C3621 C3622 C3623 C3624 C3625 C3626" />
+
+| EBF, 1,700 K, HV | Duration per ingot | For 64 ingots |
+|---|---|---|
+| No gas | 85 s<Ref id="C3627" /> | 91 min |
+| With 1,000 L of Oxygen | 60 s<Ref id="C3628" /> | 64 min |
+
+For those 64 ingots, count 8 mixes, so 8 Chrome Dust and **48 Ruby Dust**. *Math: 64 ÷ 9, rounded to 8, then 8 × 6.*
+
+- **Chrome**: electrolysis of Ruby. You get Ruby from Redstone by centrifuging.<Ref id="C3604 Q3605" />
+- **Manganese**: Spessartine, Pyrolusite and Tantalite.<Ref id="Q3604" /> Tantalite is found at Y 20-30, in the Overworld and the Nether.<Ref id="Q3644" />
+
+The automated line: [Chrome and stainless](/en/lignes/chrome-et-inox/).
+
+## Power in short
+
+| Source | When to choose it |
+|---|---|
+| Light Fuel | You have oil, but no MV Mixer yet. |
+| Diesel | The recommended choice. It lasts until EV.<Ref id="Q3618" /> |
+| Benzene, made from wood | You have a tree farm and little oil.<Ref id="Q3622" /> |
+| Steam | Possible, but the quest book advises against staying on it.<Ref id="Q3646" /> |
+
+**How many generators?** An EBF at 480 EU/t keeps 4 MV Combustion Generators busy. At 90 % efficiency, 64 Stainless Steel Ingot cost about 85,000 L of Diesel.<Ref id="C3705" /> *Math: 64 × 1,200 ticks × 480 ÷ (480 × 0.9), cable losses not counted.*
+
+Details are in [Picking your power](/en/energie/choisir/) and [Gas and turbines](/en/energie/gaz-et-turbines/).
+
+## Logistics before AE2
+
+AE2 only arrives in EV.<Ref id="Q17" /> Until then, keep it simple: one corner per product, and little transport.
+
+| Tool | What for | Good to know |
+|---|---|---|
+| EnderIO conduits | Items, fluids, energy and redstone in the same block | Optional filters and speed upgrades.<Ref id="Q3624" /> |
+| Fluid Conduit | Linking Distillery and Chemical Reactor | 200 L/t per connection, 400 L/t for Pressurized.<Ref id="C3700 C3701" /> |
+| Restrictive Item Pipe | Sorting the overflow | Items prefer the other path.<Ref id="Q3625" /> |
+| Storage Drawers | Ingots, dusts, plates | 64 stacks in a single drawer.<Ref id="C3699" /> By hand, access from the front; automation works through every face.<Ref id="Q3626" /> |
+| Super Chest I | A single item, in bulk | 3 aluminium plates.<Ref id="C3704" /> |
+| Super Tank I | Oil, Diesel, Oxygen | 4,000,000 L.<Ref id="C2100" /> A wrench moves it without emptying it.<Ref id="Q2103" /> |
+| Logistics Pipes | Crafting on demand | Meant for MV.<Ref id="Q3630 Q3633" /> |
+
+The Drawer Controller waits for Stainless Steel.<Ref id="Q3627" /> Place it last, so it sees every drawer.<Ref id="Q3628" />
+
+**Should you set up Logistics Pipes?** Yes if you expect to stay a long time between MV and HV. No if you are racing to EV: you would tear it all down for AE2. <Conseil />
+If you go for it, turn off machine auto-output, and make no crossings in Unrouted Transport Pipe.<Ref id="Q3632 Q3631" />
+
+## Useful multiblocks
+
+| Multiblock | Opinion | Why |
+|---|---|---|
+| Second EBF | Build it | Stainless Steel keeps the first one busy nonstop.<Ref id="Q3610" /> |
+| Fluid Drilling Rig | Build it | Oil without babysitting a pump. |
+| Pyrolyse Oven | If you take the wood route | Benzene through Wood Tar.<Ref id="Q3622" /> |
+| Large Chemical Reactor | Not yet | Its pipes are PTFE.<Ref id="C3694" /> |
+| Distillation Tower | Not yet | Its controller takes EV circuits.<Ref id="C3695" /> |
+| Cleanroom | Not yet | Its controller starts from an HV hull.<Ref id="C3696" /> |
+
+Two EBFs pollute a lot: keep them away from your crops.<Ref id="Q3611" />
+
+## Tools and travel
+
+- **Hammer**: Vanadiumsteel head, Damascus Steel handle, thanks to the MV Extruder.<Ref id="Q3634" />
+- **Piston Boots**: they step up a block without jumping while you run.<Ref id="Q3638" /> Make them right away.
+- **Adventure Backpack**: available from MV.<Ref id="Q3635" />
+- **Copterpack**: hovering flight, on Diesel for example, up to Y 200.<Ref id="Q3637" /> It needs an MV motor.<Ref id="C3697" /> It takes the same slot as the Adventure Backpack.<Ref id="Q3636" />
+- **Electric Jetpack**: it is an HV item, with an HV circuit and motors.<Ref id="C3698" />
+- **Conduit Probe**: it copies the settings of one conduit to another.<Ref id="Q3623" />
+- **Dislocator Inhibitor**: it stops your magnet from emptying your builds, up to 16 blocks.<Ref id="Q3639" />
+- **Passive Anchor**: keeps 3 × 3 chunks loaded, one hour per ender pearl.<Ref id="Q3640" /> Check your server rules first.
+
+## Stocks to aim for
+
+Ballpark figures so you do not stall at the start of HV. <Conseil />
+
+| Product | Reserve | Why |
+|---|---|---|
+| Stainless Steel | 4 to 5 stacks, then nonstop | HV multiblocks take whole stacks of it.<Ref id="Q3603" /> |
+| Aluminium | 2 stacks | MV hulls and components |
+| Molten Polyethylene | A partly filled Super Tank | Transistors, hulls, conduits |
+| Gold | Everything you find | HV needs a lot of it.<Ref id="Q3606" /> |
+| Chrome and Manganese | 1 stack each | Stainless Steel stops without them |
+| Diesel | 500,000 L | *5 to 6 batches of 64 Stainless Steel* |
+
+## What changes in 2.9
+
+- Drawers can also be placed facing up and down.<Ref id="W3600" />
+- ULV, LV and MV Dynamo Hatches have an Assembler recipe.<Ref id="W3600" />
+- The Raw Silicon EBF recipe was nerfed: review your line if it dates from 2.8.<Ref id="W3600" />
+- Item Conduits react to a redstone signal.<Ref id="W3600" />
+- Crops now go through CropsNH.<Ref id="W3600" /> The Oilberry is still a renewable source of oil.<Ref id="Q3619" /> See [Crops: the basics](/en/cultures/bases/).
+
+## Recommended
+
+<Recommande>
+- **Electrolyze your Ruby.** The EBF also turns it into Alumina, but destroys the chrome.<Ref id="C3604 C3617" />
+- **Add Oxygen to Stainless Steel.** Almost 30 % less time and energy in the EBF. *Math: 60 ÷ 85.*<Ref id="C3627 C3628" />
+- **Automate fuel before anything else.** Every other line depends on it. <Conseil />
+- **A Void Upgrade on byproducts.** The surplus is destroyed and the machine no longer jams.<Ref id="Q3629" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Moving everything to MV.** Each overclock doubles the energy per item. On a fuel line, it can push it into a net loss.<Ref id="Q3601 Q3641" />
+- **Putting off Kanthal coils.** Without them, transistors are blocked, so HV circuits are too.<Ref id="C3656 Q3608" />
+- **Expanding steam.** The same effort put into oil will serve you until EV.<Ref id="Q3618" /> <Conseil />
+- **Building a big sorting network.** You will redo it with AE2. <Conseil />
+- **Hammering parts by hand.** The Extruder and the Assembler make them cheaper or without you. <Conseil />
+</AEviter>
+
+## Pitfalls and failures
+
+- **An LV machine explodes.** It received MV. An LV cable also melts under that voltage.<Ref id="Q3647" /> Go through a transformer.
+- **The EBF loses its ingredients.** It ran out of energy mid-recipe, and the recipe is then lost.<Ref id="Q3643" /> Put a Battery Buffer in front of it.
+- **The EBF refuses Kanthal or Stainless Steel.** It is missing a second MV Energy Hatch.<Ref id="Q3602" />
+- **The EBF refuses the carbon route for aluminium.** It releases CO2 and needs 2,054 K: you need Kanthal, and an Output Hatch or fluid voiding enabled.<Ref id="C3613 C3614 Q3648" />
+- **Fire after a shower.** GregTech machines do not like rain.<Ref id="Q3642" />
+- **The Distillery outputs the wrong fuel.** Check its programmed circuit.<Ref id="C3663" />
+
+## You are ready for HV
+
+- [ ] Diesel, or an equivalent, is produced without you.
+- [ ] Your base supplies 4 A of MV continuously, without draining the buffer.
+- [ ] An EBF has two MV Energy Hatches and 16 Kanthal coils.
+- [ ] A second EBF is running, or its block list is ready.
+- [ ] You have at least 64 Stainless Steel Ingot, and more is on the way.
+- [ ] A chrome source and a manganese source are secured.
+- [ ] You can make Advanced Circuits in batches of 16.
+- [ ] Polyethylene and Oxygen are automatic.
+- [ ] Sulfuric Acid piles up instead of being voided.
+- [ ] Your ingots and dusts are sorted and easy to find.
+
+All ticked? Carry on with [HV](/en/progression/hv/).
+
+## Sources
+
+<Sources />

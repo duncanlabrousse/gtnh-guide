@@ -1,0 +1,149 @@
+---
+title: Storage
+description: Cells, Storage Buses on Super Chests, partitions and priorities for AE2 storage that doesn't fill up in 2.9.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: putting each item in the right place, without running out of types or space.
+- **Recommended tier**: EV, from your first cells.<Ref id="Q17" /> Recipes for Super Chests and big cells: check in NEI.
+- **Prerequisites**: a network with free channels. See [Controller and cabling](/en/ae2/controleur-et-cablage/).
+- **Remember**: bulk in filtered, high-priority chests, item families in partitioned cells, the rest in free cells.
+
+## Types versus bytes
+
+A standard cell accepts 63 types, whatever its size.<Ref id="C40" />
+Each type reserves bytes from the first item. After that, one byte holds 8 items.<Ref id="C404 C405" />
+
+| Cell | Bytes reserved per type | With 1 type | With 63 types | Source |
+|---|---|---|---|---|
+| 1k | 8 | 8,128 items | 4,160 items | <Ref id="C400" /> |
+| 4k | 32 | 32,512 | 16,640 | <Ref id="C401" /> |
+| 16k | 128 | 130,048 | 66,560 | <Ref id="C402" /> |
+| 64k | 512 | 520,192 | 266,240 | <Ref id="C41" /> |
+| 256k | 2,048 | 2,080,768 | 1,064,960 | <Ref id="C403" /> |
+
+*Math: (cell bytes − types × reserved bytes) × 8.*
+
+A bigger cell adds space, never types.<Ref id="G405" />
+An ME Drive holds 10 cells, so 630 types for one channel.<Ref id="Q12 C28" />
+Lots of different items: use more small cells. A single item in bulk: get it out of the cells.
+
+## Cell or Storage Bus?
+
+| Solution | Types | Capacity | Source |
+|---|---|---|---|
+| ME Storage Cell, in an ME Drive | 63 per cell | see the table | <Ref id="C40" /> |
+| Storage Bus on a Super Chest I to V | 1 per chest | 4,000,000 to 64,000,000 | <Ref id="C419 C420 C433" /> |
+| Storage Bus on a Quantum Chest I to V | 1 per chest | 128,000,000 to 2,147,483,640 | <Ref id="C421 C422 C423 C433" /> |
+| Quantum ME Storage Cell | 1 | more than a billion | <Ref id="C406 Q404" /> |
+| Digital Singularity ME Storage Cell | 1 | more than 4 × 10¹⁸ | <Ref id="C407 Q410" /> |
+
+A Super Chest I already holds nearly eight times what a 64k cell filled with a single item does.
+In exchange, each Storage Bus takes a channel, for a single type.<Ref id="C27" />
+The quest book recommends a Quantum Chest with a Storage Bus when the biggest cell is no longer enough.<Ref id="Q405" />
+
+GregTech chests expose their contents to AE2 themselves.<Ref id="C426" />
+That's not the case for a large chest with many slots, which is bad for performance.<Ref id="G14" />
+
+## Priorities
+
+On the way in, AE2 tries in this order:
+
+1. Sticky storages that accept the item;<Ref id="C413" />
+2. the highest priority;<Ref id="C37" />
+3. at equal priority, the storage filtered for that item or already holding some.<Ref id="C414 G400" />
+
+On the way out, it's the reverse: the lowest priority empties first.<Ref id="C38" />
+So your general storage gets used up first, and bulk gradually slides into the chests.
+
+Priorities don't move anything on their own. To empty a cell into the right level, run it through an ME IO Port.<Ref id="G402 Q406" />
+The ME Storage Reshuffle sorts all your storage according to priorities. Recipe: check in NEI.<Ref id="C429" />
+
+Priority is set on the ME Drive, for all its cells, and on each Storage Bus.<Ref id="Q12" />
+The Priority Card applies the same value to a whole row of buses.<Ref id="Q409" />
+
+## Partitioning with the Cell Workbench
+
+The Cell Workbench doesn't connect to the network and takes no channel.<Ref id="Q406" />
+
+1. **Put the cell** in the Cell Workbench.
+2. **Fill the filter slots**, by hand or from NEI. The **Partition Storage** button copies what the cell already holds.<Ref id="C427" />
+3. **Add the cards** you need.
+4. **Cap it if needed** with **Cell Restriction**: number of types or number of items.<Ref id="G401 C428" />
+
+A partitioned cell refuses anything not on its list.<Ref id="C412" />
+
+| Card | Goes in | Effect |
+|---|---|---|
+| Fuzzy Card | cell, Storage Bus | The filter accepts damage or NBT variants.<Ref id="Q401" /> |
+| Inverter Card | cell, Storage Bus | The list becomes an exclusion list.<Ref id="C411" /> |
+| Equal Distribution Card | cell | Each type in the partition gets the same share.<Ref id="C409 C410 C431" /> |
+| Overflow Void Card | cell | Anything over the limit is destroyed instead of refused.<Ref id="C408 Q402" /> |
+| Sticky Card | cell, Storage Bus | The filtered item now only goes there.<Ref id="Q403 C430" /> |
+| Capacity Card | Storage Bus | 9 more filter slots per card: from 18 to 63.<Ref id="C417 C418" /> |
+
+Without a partition, the Equal Distribution Card splits the cell into 63 shares.<Ref id="C409" /> Partition first.
+
+## Build: three-level storage
+
+<Schema id="stockage-trois-niveaux" legende="On the left, eight Super Chests each read by a Storage Bus. In the center, four ME Drives of partitioned cells. On the right, eight ME Drives of free cells. 20 channels on one trunk." />
+
+1. **Run a dense trunk** from a controller face, then three branches of ME Smart Cable.
+2. **Bulk level.** Place a Storage Bus against each Super Chest. Put the item in the bus filter and give it the highest priority.<Ref id="Q407" />
+3. **Lock each chest** with its Lock Item Mode. Once emptied, it will keep its item.<Ref id="C425" />
+4. **Partitioned level.** One cell per family: ores, ingots, dusts. Add an Equal Distribution Card, then set the ME Drive to a medium priority.<Ref id="G15" />
+5. **General level.** Small unpartitioned cells, at priority 0.<Ref id="G06" />
+6. **Test.** Drop a stack of bulk into a terminal: it should end up in its chest.
+
+The values 100, 10 and 0 are an example. Only the order matters. <Conseil />
+
+## Items with NBT
+
+Each mix of damage and enchantments counts as one type.<Ref id="G04" />
+The Fuzzy Card changes nothing there: it widens a filter, but each variant stays a type in the cell.<Ref id="C432" />
+
+- **Sort before the network.** A mob farm deserves its own sorting. See [Subnets](/en/ae2/sous-reseaux/).
+- **Destroy the rest.** A Void ME Storage Cell deletes everything it receives. It partitions like any other cell.<Ref id="C415 C416" />
+- **Or put a low-priority Storage Bus on a trash can.** It only gets what other storages refuse.<Ref id="G403" />
+
+## Recommended
+
+<Recommande>
+- **One chest per bulk item.** Cobble, common dusts, farm products: they free up your cells.<Ref id="G06" />
+- **Lots of small cells for odds and ends.** 63 types each, few bytes lost per type.<Ref id="C40 C400 C401" />
+- **An Overflow Void Card on worthless bulk.** The farm keeps running, the cell doesn't overflow elsewhere.<Ref id="C408" />
+- **The Super Chest's Overflow Voiding Mode** for the same use on the chest side.<Ref id="C424" />
+- **A spare ME Drive at priority 0.** An unexpected item always finds room. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **A Void Cell without a partition.** Depending on its priority, it destroys everything that enters the network.<Ref id="Q400 G404" />
+- **A Sticky Card on storage that can fill up.** The surplus isn't stored anywhere else and the line jams.<Ref id="C39 Q15" />
+- **A big cell for 63 rare items.** Each type reserves lots of bytes there for nothing.<Ref id="C41 C403" />
+- **A Storage Bus without a filter on a Super Chest.** The chest only keeps one item: tell the network which one. <Conseil />
+- **A Drawer Controller under heavy throughput.** The quest book warns of TPS drops and a risk of sanction on a server.<Ref id="Q09" />
+</AEviter>
+
+## Common pitfalls
+
+- **Bulk stays in the general cells.** Normal: it was there before the chest. Run those cells through an ME IO Port.<Ref id="G402" />
+- **A filtered item stays visible and can still be pulled out.** By default, a Storage Bus filter only acts on input.<Ref id="Q408" />
+- **The ME Drive turns orange.** Bytes remain, but no free type.<Ref id="Q12" />
+- **A partitioned cell is full and the item goes elsewhere.** It drops to the next level. With a Sticky Card, it would be refused.<Ref id="C39" />
+- **You want to recycle an old cell.** Empty it first: the ME IO Port pours it back into the network.<Ref id="Q406" />
+
+To stop production before you overflow, read [Stock levels](/en/ae2/stocks-minimum/).
+
+## Sources
+
+<Sources />

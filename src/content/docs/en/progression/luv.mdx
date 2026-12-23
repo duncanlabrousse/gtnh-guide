@@ -1,0 +1,309 @@
+---
+title: "LuV: fusion and advanced circuits"
+description: "The LuV tier in 2.9.3: project order, Assembly Line, naquadah, Netherite, Fusion Reactor MK I, crystal circuits, AE2, space, stocks and checklist before ZPM."
+---
+
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **Exit goal**: a Fusion Reactor MK I producing Europium. That's what opens ZPM.<Ref id="Q4414" />
+- **Prerequisites**: an Assembly Line, Rhodium-Plated Palladium and quantum circuits. All of that is prepared in [IV](/en/progression/iv/).
+- **Recommended destinations**: Io, Venus and Mercury.<Ref id="Q4400" />
+- **Remember**: the reactor isn't one big craft. It's the sum of three lines: naquadah, purified water and Netherite. Start them early, in parallel.
+
+The LuV hull is the easy part: 8 Rhodium-Plated Palladium plates for the casing, then 2 Vanadium-Gallium cables.<Ref id="C4400 C4401" />
+
+## Recommended order
+
+Each step unlocks the next, unless noted otherwise.
+
+| Step | What you need first | What it unlocks |
+|---|---|---|
+| 1. Assembly Line and Advanced Data Access Hatch | End of IV | All LuV parts |
+| 2. Motors, Pumps, Conveyors, Pistons, Robot Arms | HSS-S, Ruridit, Indalloy 140 | First LuV machines |
+| 3. Emitters and Sensors | Quantum Stars, LuV circuits | Circuit Assembler and Scanner,<Ref id="Q4434" /> then Assembler and Laser Engraver |
+| 4. LuV superconductor | LuV Assembler, Pumps in bulk | LuV Energy Hatches |
+| 5. UHPIC wafers and LuV Energy Hatches | Naquadah, Indium, cleanroom | ZPM recipes in your multiblocks |
+| 6. Naquadah line | Neutron Activator | Naquadah coils, wafers in bulk |
+| 7. Trinium and Naquadah Alloy | Naquadah coils, Deep Iron | Reactor coils and controller |
+| 8. Grade 1 purified water | 64A LuV Energy Hatch, 4 ZPM circuits | Netherite line |
+| 9. Netherite line | Steps 5, 6 and 8 | One Dense Netherite Plate |
+| 10. Fusion Reactor MK I | Steps 5, 7 and 9, Field Generators | Europium |
+| 11. Crystal circuits, T5 rocket, ZPM hull | Europium | The ZPM tier |
+
+Steps 6 and 8 can move forward at the same time. For the very first wafers of step 5, a small naquadah stock is enough: don't wait for a full line. <Conseil />
+
+## Assembly Line: the central machine
+
+It makes LuV parts and beyond.<Ref id="Q4400" />
+
+- **Size**: 5 to 16 slices long, 4 blocks high, 3 wide.<Ref id="C4404" /> A length of 11 covers 80% of recipes.<Ref id="Q4401" />
+- **Order**: one item per slice, in the exact order shown by NEI. Same rule for fluids.<Ref id="C4408" />
+- **Power**: a recipe can be one tier above your Energy Hatches, if the total is enough.<Ref id="C4405 C4406" />
+- **Start**: 2 IV Energy Hatches, to replace later with a LuV one.<Ref id="Q4402" />
+
+With 2 IV hatches of 2 A each,<Ref id="C4407" /> you can already run LuV recipes. This is essential, because the LuV Energy Hatch is itself a LuV recipe.<Ref id="C4421" />
+*Math: 2 × 2 A × 8,192 = 32,768 EU/t.*
+
+Make the Advanced Data Access Hatch right away: it holds 16 data sticks.<Ref id="Q4403" /> After a pack update, old data sticks fix themselves once placed in the machine.<Ref id="Q4404" />
+
+## LuV parts
+
+You get the data stick by scanning the IV part, for 1 minute at EV voltage.<Ref id="C4411" /> The Motor then runs in the Assembly Line at IV voltage.<Ref id="C4410 C4412" />
+
+| Part | What blocks you |
+|---|---|
+| Electric Motor | 2 long HSS-S rods<Ref id="C4413" /> |
+| Emitter | 4 LuV circuits<Ref id="C4414" /> |
+| Field Generator | 4 Emitters, 2 Quantum Stars and **4 ZPM circuits**<Ref id="C4415 C4416 C4417" /> |
+
+The first ZPM circuit you can reach is the Quantum Mainframe.<Ref id="Q4406" /> Plan for them as soon as you enter LuV, because you need some even before fusion:
+
+| Use | ZPM circuits |
+|---|---|
+| Water Purification Plant | 2<Ref id="C4446" /> |
+| Clarifier | 2<Ref id="C4447" /> |
+| 2 LuV Field Generators | 8<Ref id="C4417" /> |
+| Reactor controller | 4<Ref id="C4474" /> |
+
+*Math: 2 + 2 + 2 × 4 + 4 = 16 Quantum Mainframes.*
+
+## Superconductor, wafers and Energy Hatches
+
+A LuV Energy Hatch needs 2 superconducting wires, 2 UHPIC chips and 2 LuV circuits, among other things.<Ref id="C4419 C4418 C4420" />
+
+1. **Superconducting wire**: the base runs in the EBF (Electric Blast Furnace) at 6000 K, in IV, for 3 min 30 per ingot.<Ref id="C4422" /> Start a dedicated furnace at the beginning of the tier. <Conseil />
+2. **Assembly**: 15 wires use up **one LuV Electric Pump** and 12,000 L of Helium.<Ref id="C4423 C4424 C4425" />
+3. **UHPIC wafer**: one HPIC wafer, 8 Indium Gallium Phosphide dust and 576 L of molten Naquadah.<Ref id="C4426 C4427" />
+4. **Cutting**: one wafer gives 2 chips, in a cleanroom.<Ref id="C4428" />
+
+Put two LuV Energy Hatches on a multiblock and it gets ZPM voltage.<Ref id="Q4429" /> This step, more than the hull, is what unlocks the end of the tier.
+
+## Naquadah: the real line
+
+In IV, you smelt the Naquadah Oxide Mixture directly in the EBF. It's inefficient and you lose the byproducts.<Ref id="Q4407" /> In LuV, move to the full line.
+
+1. **Acid attack**: EBF at 3000 K, with 3000 L of Fluoroantimonic Acid for 2 dust.<Ref id="C4430 C4431" />
+2. **Neutralization**, then **extraction**: 36,000 L of solution plus P-507 give 30,000 L of Naquadah Adamantium Solution.<Ref id="C4432" />
+3. **Neutron Activator**: the energy window runs from 200 to 230 MeV.<Ref id="C4433 C9043" /> Its controller comes out of the Precise Assembler, so you need that first.<Ref id="C9196 C9197" /> Settings and yields: [Naquadah line](/en/avance/naquadah/).
+4. **Autoclave**: 5000 L of Naquadah Rich Solution give 30 Naquadahine and return 1000 L of P-507.<Ref id="C4434 C4435" />
+5. **EBF**: 3 Naquadahine and carbon give a hot ingot, at 5000 K.<Ref id="C4436 C4437" />
+
+Don't build a line for P-507: it recycles 100%.<Ref id="Q4408" />
+
+:::caution[Neutron Activator out of range]
+If the neutron energy isn't in the window, the machine still consumes your inputs and outputs waste.<Ref id="Q4409" /> Set up the sensor with nothing inside, before you open the fluid supply. <Conseil />
+:::
+
+### Naquadah coils
+
+First thing to buy with this naquadah: 8 2x wires and 144 L of molten HSS-S per coil, in a LuV Assembler.<Ref id="C4441 C4440" /> They reach 7201 K, against 6301 K for HSS-S ones.<Ref id="C4438 C4439" />
+
+The EBF also gains 100 K per tier above MV.<Ref id="C2041 C2042 C2043" />
+*Math with two LuV Energy Hatches (ZPM tier): 7201 + 5 × 100 = 7701 K.*
+
+### Trinium and Naquadah Alloy
+
+- **Trinium**: it comes from Deep Iron, in Mercury's small ores.<Ref id="Q4410" /> It smelts at 7200 K in LuV.<Ref id="C4445" />
+- **Naquadah Alloy**: 2 Naquadah, 1 Trinium and 1 Carbon give 4 dust,<Ref id="C4442 C4443" /> to smelt at 7200 K.<Ref id="C4444" />
+
+Trinium is the metal to stockpile first: the reactor swallows several hundred ingots, as you're about to see.
+
+## Purified water and Netherite
+
+The reactor's Netherite plate needs Grade 1 purified water and Naquadah coils.<Ref id="Q4411" />
+
+**Grade 1 water**: you need the Water Purification Plant and its first module, the Clarifier. The latter asks for a 64A LuV Energy Hatch and 1152 L of molten Osmium.<Ref id="C4448 C4449" /> Set the Osmium aside from your [platinum line](/en/lignes/platine/).
+
+**Netherite line**, in order:
+
+1. **Nether Air**: place a Vacuum Freezer with an Air Intake Hatch in the Nether.<Ref id="Q4431" /> 1000 L of air give 100 L of Nether Semifluid.<Ref id="C4452" />
+2. **Distillation**: 100,000 L give 8 Heavy Hellish Mud and 8000 L of Nefarious Gas.<Ref id="C4451 C4450" />
+3. **Poor Nether Waste**: crack 16,000 L of gas with 4000 L of Grade 1 water.<Ref id="C4511" /> The resulting oil is used to float the crushed netherrack. The froth then goes to the Vacuum Furnace, at 7200 K.<Ref id="C4512 C4513" />
+4. **Rich Nether Waste**: 32 Heavy Hellish Mud for 16,000 L, in the Mixer, at ZPM voltage.<Ref id="C4508 C4453 C4454" />
+5. **Seed**: heated Netherite Scrap and 2000 L of Rich Nether Waste, 10% chance per try. The scrap is returned.<Ref id="C4509 C4455" />
+6. **Brittle Netherite Scrap**: the seed and 16,000 L of Poor Nether Waste, 50% chance to get 3, and 50% to keep the seed.<Ref id="C4510 C4456 C4457" />
+7. **Nanoparticles**: macerate, then EBF at 7500 K with Hellish Metal.<Ref id="C4458" />
+8. **Dense Netherite Plate**: 36 bonded nanoparticles, dense Infused Gold plates and 128,000 L of Pyrotheum, at 7600 K, at ZPM voltage.<Ref id="C4459 C4462 C4460 C4461" />
+
+Two pieces of Netherite Scrap are enough to get started, since they loop.<Ref id="Q4412" /> Hellish Metal is far cheaper through Thaumcraft infusion than in the Electrolyzer.<Ref id="Q4413" />
+
+**What one plate costs, on average:**
+
+| Need | Amount | Math |
+|---|---|---|
+| Seed baths | 24 | 36 ÷ 3 = 12 successes, at 50% |
+| Seeds consumed | 12 | 24 tries, one in two is lost |
+| Autoclave tries | 120 | 12 ÷ 10% |
+| Rich Nether Waste | 240,000 L | 120 × 2000 L |
+| Heavy Hellish Mud | 480 | 240,000 ÷ 16,000 × 32 |
+| Nether Semifluid | 6,000,000 L | 480 ÷ 8 × 100,000 L |
+
+That's 60 million liters of Nether Air. So the bottleneck is Nether air, not scrap. Start this step as soon as you can and let it run during the rest. <Conseil /> If you have bees, 8 Netherite combs double the bonded nanoparticles.<Ref id="C4464" />
+
+## Fusion Reactor MK I
+
+### What it can do
+
+- **Startup**: 160 million EU at most.<Ref id="C4465" />
+- **Buffer**: it depends on the number of Energy Hatches, up to 16.<Ref id="C4469" /> Use 16, LuV tier at least.<Ref id="C4466 Q4415" />
+- **Structure**: 79 to 123 LuV casings and 32 coils.<Ref id="C4467 C4468" />
+- **Every restart** pays the cost again: recipe change, empty input or full output.<Ref id="Q4417 C9614" /> Only direct chaining avoids it.<Ref id="C9612" /> See [Fusion Reactor](/en/avance/fusion/).
+
+Each Energy Hatch draws 2048 EU/t.<Ref id="Q4433" /> So the Europium startup takes close to 4 minutes.
+*Math: 150,000,000 ÷ (16 × 2048) = 4578 ticks, or 229 s.*
+
+### Shopping list
+
+| Part | Amount | Details |
+|---|---|---|
+| Superconducting Coil Block | 33 | 32 in the structure, 1 in the controller's Fusion Coil Block<Ref id="C4468 C4478" /> |
+| UHPIC wafers | 48 | 32 for the controller, 16 for the hatches' 32 chips<Ref id="C4470 C4418" /> |
+| LuV Field Generators | 2 | controller<Ref id="C4471" /> |
+| Dense Naquadah Alloy plates | 4 | controller<Ref id="C4472" /> |
+| Dense Netherite Plate | 1 | controller<Ref id="C4473" /> |
+| LuV circuits | 68 | 32 for the Emitters, 32 for the hatches, 4 for the Fusion Coil Block<Ref id="C4414 C4420 C4479" /> |
+
+A Superconducting Coil Block takes 64 **2x** superconducting wires and 1440 L of molten Trinium.<Ref id="C4476 C4477" /> That's the bulk of the cost:
+
+- **Trinium**: *33 × 1440 = 47,520 L, which is 330 ingots.*
+- **1x wires**: *33 × 128 + 32 (controller<Ref id="C4475" />) + 16 × 2 (hatches) = 4288.*
+- **LuV Electric Pumps**: *4288 ÷ 15 = 286.*
+- **Naquadah for the wafers**: *48 × 576 = 27,648 L, which is 192 ingots.*
+- **Indium Gallium Phosphide**: *48 × 8 = 384 dust*, just for the last wafer step.
+
+So automate the LuV Pump and Indium before you start the coils.<Ref id="Q4405" />
+
+### First useful recipes
+
+| Product | Inputs | Startup | What it's for |
+|---|---|---|---|
+| **Europium**, 16 L | 16 L of Neodymium, 48 L of Hydrogen | 150 M EU<Ref id="C4482 C4514" /> | Getting into ZPM: do this first |
+| Helium Plasma, 125 L | 125 L of Deuterium, 125 L of Tritium | 40 M EU<Ref id="C4480 C4515" /> | Power, base for the other plasmas |
+| Helium Plasma, 125 L | 125 L of Deuterium, 125 L of Helium-3 | 60 M EU<Ref id="C4481 C4516" /> | Same use, without Tritium |
+| Boron Plasma | Molten Lithium and Helium plasma<Ref id="Q4418 C9702" /> | 50 M EU<Ref id="C9702" /> | Netherite parts, in the Arc Furnace<Ref id="C4463 Q4419" /> |
+| Osmium, 16 L | 16 L of Tungsten, 16 L of Helium | 150 M EU<Ref id="C4483 C4517" /> | Supplement to the platinum line |
+| Sunnarium, 16 L | 16 L of Glowstone, 4 L of Helium plasma | 40 M EU<Ref id="C4484 C4518" /> | Solar panels<Ref id="Q4418" /> |
+
+One Europium ingot costs 7,077,888 EU and 14.4 s, once the reactor is running.<Ref id="Q4417" /> Prepare several hundred Neodymium ingots and do it all in a single batch. <Conseil />
+
+Out of reach for the MK I: Iridium (300 M EU) and Tritanium (200 M EU).<Ref id="C4519 C4520" />
+
+## LuV circuits
+
+Before Europium, your LuV and ZPM circuits are still the quantum ones. After that, you move to crystal circuits, from the Crystal Processor (IV) to the Crystal Mainframe (UV).<Ref id="C4494 C4495" />
+
+- **In the Circuit Assembler**, circuits at this level cost 6 times more materials.<Ref id="Q4421" /> A single Crystal Processor takes 6 Crystal CPUs and 9600 EU/t.<Ref id="C4488 C4489" />
+- **In the Circuit Assembly Line (CAL)**, a batch of 16 uses a single wrap of Crystal CPUs.<Ref id="C4490 C4491" />
+
+1. Make **one** copy of each circuit in the Circuit Assembler.
+2. Slice it to make an imprint. Imprint plates need Prasiolite, Cubic Zirconia and Tellurium.<Ref id="Q4432" />
+3. Put the imprint in a CAL controller. It's permanent: plan one CAL per circuit.<Ref id="Q4422" />
+
+The first crystal chips are made in the Autoclave with 16 L of Europium, in a cleanroom and in low gravity.<Ref id="C4492" /> The Industrial Autoclave avoids the low gravity.<Ref id="Q4423" /> After that, each chip multiplies from pieces, in 10 minutes and without a cleanroom.<Ref id="C4493" />
+The first Raw Crystal Chip only succeeds 10% of the time: start it early.<Ref id="C8630" /> The rest is in [Advanced circuits](/en/avance/circuits-avances/).
+
+## AE2: what arrives in LuV
+
+| Part | Notable cost | What for |
+|---|---|---|
+| Crafting Input Bus (ME) | one 4096k component and 3 Pattern Capacity Cards, in the Assembly Line<Ref id="C4500 C4501 C4502" /> | Patterns directly in a multiblock, without fluids<Ref id="Q26" /> |
+| 4096k component | 4 LuV circuits and 4 1024k components<Ref id="C4503" /> | The bus above and big cells |
+| Advanced Stocking Input Bus (ME) | Assembly Line, LuV voltage<Ref id="C4504" /> | Keep it on a subnet<Ref id="Q10" /> |
+| Wireless Hub | one LuV Emitter<Ref id="C4505" /> | Linking several bases |
+| Co-Processing Unit 16x | 2 LuV circuits<Ref id="C4506" /> | Faster Crafting CPUs |
+| Co-Processing Unit 64x | 2 ZPM circuits<Ref id="C4507" /> | Save it for after fusion |
+
+Don't put the Crafting Input Bus (ME) on the Assembly Line: it only reads regular Input Buses.<Ref id="C8412 C8413 C8414" /> Keep it for your other multiblocks. For this one, follow [Automating the Assembly Line](/en/avance/assembly-line/). The builds are in [AE2 and multiblocks](/en/ae2/multiblocs/) and [Linking bases](/en/ae2/relier-des-bases/).
+
+## Space
+
+All the rockets and planets, with their ores, are in [Space](/en/progression/espace/).
+
+1. **Mercury**: Deep Iron, for Trinium.<Ref id="Q4410" />
+2. **Io**: the dungeon gives the T5 rocket schematic.<Ref id="Q4424" />
+3. **T5 rocket**, after Europium.<Ref id="Q4420" /> It flies on CN3H7O3 fuel or better.<Ref id="Q4425" />
+4. **Enceladus, Miranda, Oberon, Titan and Ross128ba** open up with it. The T6 schematic is on Enceladus.<Ref id="Q4426" />
+
+Europium also gives you the Ender Quarry.<Ref id="Q4420" /> Place it on the border between two veins to get ore right away.<Ref id="Q4427" />
+
+## Power in short
+
+- **Before fusion**: keep your IV production and expand it. See [Choosing your power](/en/energie/choisir/).
+- **With fusion**: Helium plasma goes into a Large Plasma Turbine, with a 4A LuV Dynamo Hatch at minimum.<Ref id="Q4428" />
+- **Limit**: early on, it's hard to use this plasma fast enough.<Ref id="Q4416" /> See this first reactor as a source of materials, not as your power plant. <Conseil />
+
+Details are in [Nuclear and fusion](/en/energie/nucleaire-et-fusion/).
+
+## New in 2.9
+
+- The Fusion Reactor no longer requires a minimum tier for its Input Hatches.<Ref id="W4400" /> Energy Hatches still have to be LuV or higher.
+- The recipe using Netherite combs asks for 8, down from 32.<Ref id="W4400 C4464" />
+- Since 2.9.1, Compact Fusion Reactors no longer accept laser hatches.<Ref id="W4401" />
+
+An older tutorial may therefore be wrong on these points.
+
+## Stocks to aim for
+
+Starting thresholds for your automatic requests. <Conseil />
+
+| Item | Threshold | Why |
+|---|---|---|
+| LuV Electric Pump | 32 | Superconducting wires |
+| Molten Indalloy 140 | 64,000 L | All LuV parts |
+| Naquadah ingots | 256 | Wafers, coils, alloy |
+| Trinium ingots | 384 | Reactor coils |
+| LuV circuits | 32 | Emitters, hatches, AE2 |
+| Helium | 1,000,000 L | Superconductor, then Osmium |
+
+To set thresholds and limits: [Minimum stocks](/en/ae2/stocks-minimum/).
+
+## Ready for ZPM?
+
+- [ ] Assembly Line with 11 slices or more, with two LuV Energy Hatches.
+- [ ] Naquadah line running continuously, P-507 recycled.
+- [ ] EBF with Naquadah coils, with two LuV Energy Hatches.
+- [ ] Grade 1 water and the Netherite line running.
+- [ ] Fusion Reactor MK I, with a Europium stock.
+- [ ] One CAL for each crystal circuit you use often.
+- [ ] PBI (Polybenzimidazole) and Naquadah cables: the ZPM hull needs 288 L of the first and 2 of the second.<Ref id="C4402 C4403" />
+
+Next: [ZPM](/en/progression/zpm/).
+
+<Recommande>
+
+- **Start the Netherite line early.** It only serves one plate at first, but it's the longest step. <Conseil />
+- **Order the 16 Quantum Mainframes as soon as you enter LuV**: several projects are waiting for them. <Conseil />
+- **Upgrade the EBF first** when your first LuV Energy Hatches come out: Trinium, Naquadah Alloy and Netherite all go through it. <Conseil />
+- **Put an Auto Maintenance Hatch** on cleanroom machines. It repairs instantly, for a few materials.<Ref id="Q4430" />
+
+</Recommande>
+
+<AEviter>
+
+- **Starting with a Compact Fusion Reactor**: the normal model is enough for Europium. <Conseil />
+- **Alternating fusion recipes**: every change pays the startup again.<Ref id="Q4417" />
+- **Mass producing crystal circuits in the Circuit Assembler**: 6 times too many materials.<Ref id="Q4421" />
+- **Keeping direct smelting of Naquadah Oxide Mixture** as your main source.<Ref id="Q4407" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| The Assembly Line won't start | An item isn't in the right slice | Redo the NEI order, slice by slice<Ref id="C4408" /> |
+| The Assembly Line refuses a ZPM recipe | Its hatches are still IV | A recipe can only be one tier above the hatches: use two LuV Energy Hatches<Ref id="C4405 C4406" /> |
+| The EBF refuses the Dense Netherite Plate | Under 7600 K, or voltage too low | Naquadah coils and two LuV Energy Hatches<Ref id="C4460 Q4429" /> |
+| The reactor won't ignite on Europium | Too few Energy Hatches, so too little buffer | Put in all 16<Ref id="C4469" /> |
+| The Neutron Activator outputs waste | Energy outside the window | Wait until you're between 200 and 230 MeV before sending the fluid<Ref id="C4433 Q4409" /> |
+| A CAL doesn't make the circuit you want | Imprint of another circuit | The imprint can't be removed: you need another CAL<Ref id="Q4422" /> |
+
+## Sources
+
+<Sources />

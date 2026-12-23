@@ -1,0 +1,331 @@
+---
+title: "EV: AE2, titanium and tungsten"
+description: "The EV tier in 2.9.3: checking that you are there, project order, titanium, Tungstensteel, circuits, Mars, power, AE2 network, stocks and checklist before IV."
+---
+
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## Are you really in EV?
+
+Answer the questions in order. Stop at the first "no".
+
+| Question | If the answer is no |
+|---|---|
+| 1. Have you made an EV Machine Casing, so 8 Titanium plates?<Ref id="C4000" /> | You are in HV. Start with the [titanium line](/en/montages/ligne-titane/). |
+| 2. Have you made a Workstation, the first EV circuit?<Ref id="Q4002" /> | You are at the end of HV. |
+| 3. Do you have EV power (2,048 EU/t), even through a transformer, and an EV machine running?<Ref id="C2304" /> | You are on the threshold of EV: steps 1 to 3 below. |
+| 4. Does your EBF have TPV-Alloy coils? | You are early in EV: steps 4 and 5. |
+| 5. Have you set foot on Mars? | You are mid-EV: steps 6 to 11. |
+| 6. Do you have 64 Tungstensteel Ingots, Graphene and a Mainframe? | You are late EV: step 12. |
+
+Six "yes": move on to [IV](/en/progression/iv/). A Mainframe alone proves nothing: this IV circuit unlocks as early as the HV chapter.<Ref id="Q4003" />
+
+## In short
+
+- **What it is for**: EV opens AE2, the big multiblocks and Mars.<Ref id="Q17 Q4026 Q4000" />
+- **Recommended tier**: EV, so 2,048 EU per amp.<Ref id="C2304" />
+- **Prerequisites**: Titanium, a first EV circuit, an EBF with Kanthal, a Vacuum Freezer, a cleanroom and a tier 1 rocket.
+- **Remember**: titanium first, AE2 right after. The rest of the tier is a long chain towards Tungstensteel and the tier 2 rocket.
+
+## Exit goal
+
+The quest book sets one target: the tier 2 rocket, then Mars.<Ref id="Q4000" /> For IV machines, you then need Tungstensteel in quantity.<Ref id="Q4001 Q4042" />
+
+The rocket forces you to unlock almost everything:
+
+- **8 Nano Mainframes**, the LuV circuit made in EV.<Ref id="Q4004" /> They go into 2 EV Field Generators, at 4 circuits and 1 Nether Star each.<Ref id="C4014 C4015" />
+- **11 Tier 2 Heavy Duty Plates**: 10 for the rocket, 1 for its computer.<Ref id="Q4018 Q4044 C4015" />
+- **Tungstensteel and HSS-G**, so TPV-Alloy coils.<Ref id="C4005 C4004 C4003" />
+
+## Suggested project order
+
+The order is a player's opinion <Conseil />. The dependencies come from the recipes and quests.
+
+| Step | Project | You need first | What it unlocks |
+|---|---|---|---|
+| 1 | Automatic titanium | Kanthal EBF, Vacuum Freezer | Everything else |
+| 2 | AE2 network and autocrafting | 1 | The time you no longer spend crafting |
+| 3 | EV power and two HV Energy Hatches per EBF | 1 | EBF recipes at 1,920 EU/t |
+| 4 | EV Mixer and Nichrome coils | 3 | TPV-Alloy, at 3,000 K |
+| 5 | Basic platline and TPV-Alloy coils | 4 | Tungstensteel and HSS-G |
+| 6 | First tungsten, without a rocket | 5, a trip to The End | Plates, HSS-G and EV hatches |
+| 7 | EV Dynamo Hatch, then EV Energy Hatches | 6 | Multiblock generators at full power |
+| 8 | Radon, Quantum Eyes, EV Circuit Assembler | 3, 5, two IV circuits | The Nano line |
+| 9 | Epoxid, then 8 Nano Mainframes | 8, cleanroom | EV Field Generators |
+| 10 | Tier 2 rocket | 6, 9, lunar dungeon schematic | Mars, Phobos, Deimos |
+| 11 | Mars: tungsten and Desh | 10 | Mass production |
+| 12 | 64 Tungstensteel, Graphene | 5, 11 | IV |
+
+:::caution[EV hatches come after Tungstensteel]
+An EV Energy Hatch and an EV Dynamo Hatch each take 2 Extreme Voltage Coils, at 16 fine Tungstensteel wires apiece.<Ref id="C4054 C4062 C4060" /> *Math: 2 × 16 ÷ 8 = 4 ingots per hatch.*<Ref id="C4061" /> And Tungstensteel requires TPV-Alloy coils. Until then, two HV Energy Hatches do the job.
+:::
+
+1. **Automate titanium.** EV casings, motors and multiblocks consume it.<Ref id="C4000 C4057 Q4031" /> Follow [Titanium line](/en/montages/ligne-titane/), then [Rutile](/en/lignes/rutile/) to feed the line.
+2. **Set up the AE2 network.** It needs a lot of titanium.<Ref id="Q203" /> Follow [Full base](/en/montages/base-complete/).
+3. **Move power to EV, without an EV hatch.** Place two HV Energy Hatches on the EBF and on the Large Chemical Reactor. With a single hatch, a multiblock only counts one amp; with two, it counts them all.<Ref id="C4066 C2227" /> It then accepts an EV recipe.<Ref id="C4068" /> *Math: 2 × 2 A × 512 = 2,048 EU/t, for 1,920 requested.* Your EV single-block machines plug in behind an EV transformer, which only takes an HV Hull.<Ref id="C4069" /> Pick your source in [Which power to choose](/en/energie/choisir/).
+4. **Make 16 Nichrome coils.** The ingot cooks at 2,700 K: your Kanthal EBF is enough, with its two HV hatches.<Ref id="C4007 C2045 C2048" />
+5. **Start platinum, then the 16 TPV-Alloy coils.** This is the biggest wall of the tier: see [the math](#the-tpv-alloy-coil-wall).
+6. **Find your first tungsten in The End.** See [Tungsten before Mars](#tungsten-before-mars).
+7. **Make an EV Dynamo Hatch first.** It frees your multiblock generator. The EV Energy Hatch is less urgent: alone, it gives 2,048 EU/t, as much as two HV. It pays off as a pair.<Ref id="C4066" /> The quest asks for it for your EBFs and your Large Chemical Reactors.<Ref id="Q4015" />
+8. **Set Radium decaying as soon as possible.** It needs 75 minutes per batch.<Ref id="Q4006" /> Start it during steps 4 to 6.
+9. **Build the Nano line.** Order the 8 Nano Mainframes from AE2.<Ref id="Q4004" />
+10. **Assemble the rocket.** First get the schematic from a lunar dungeon.<Ref id="Q4020" />
+11. **Mine Mars.** Bring back Desh first: the next rocket asks for it.<Ref id="Q4008" />
+12. **Fill the stocks** from the "Stocks to build before IV" section, then tick the checklist.
+
+## Machines and multiblocks that matter
+
+### EV single-block machines
+
+| Machine | Why it is essential |
+|---|---|
+| Mixer EV | TPV-Alloy, Tungstensteel and HSS-G are mixed in it.<Ref id="C4009 C4010 C4011" /> |
+| Assembler EV | TPV-Alloy coils, EV Field Generator, EV hatches.<Ref id="C4012 C4014 C4054" /> It also opens 16k and 64k cells.<Ref id="Q222" /> |
+| Chemical Bath EV | Crushed Ilmenite to Rutile Dust.<Ref id="C2064" /> |
+| Autoclave EV | First step of tungsten.<Ref id="C4027" /> |
+| Circuit Assembler EV | The whole Nano line, at 600 EU/t.<Ref id="C4021" /> |
+
+### Multiblocks
+
+| Multiblock | When | Why |
+|---|---|---|
+| Large Chemical Reactor | Right away | The titanium line keeps its CO in it.<Ref id="C2007 Q2001" /> |
+| Distillation Tower | Right away | Plastics and platline. Needs EV circuits.<Ref id="Q4030" /> |
+| Ore Drilling Plant | As soon as you run short of ore | Mines up to 48 blocks around and already grinds the ore.<Ref id="Q4024" /> |
+| Industrial Centrifuge | With the Ore Drilling Plant | 4 to 8 parallel recipes per tier, 2 to 3 times faster.<Ref id="Q4027" /> |
+| Ore Washing Plant | With the Ore Drilling Plant | 5 times faster, 4 recipes per tier.<Ref id="Q4029" /> |
+| Industrial Maceration Stack | With the Ore Drilling Plant | 1.6 times faster, 2 recipes per tier.<Ref id="Q4028" /> |
+| Industrial Precision Lathe | During big AE2 crafts | Crystal rods 4 times faster, for 80 % of the energy.<Ref id="Q4052" /> |
+| Large Gas Turbine, or Large Combustion Engine | Turbine from step 3, engine at step 7 | EV power. See below. |
+| Chemical Plant in Titanium | Mid-EV | Titanium casings = tier 5.<Ref id="Q4025" /> Used for Nitrobenzene. Not at the very start: it costs several stacks of titanium.<Ref id="Q4034" /> |
+
+Quadruple Input Hatches also arrive in EV: four fluids in a single hatch.<Ref id="Q4016" /> **If you have to choose**, take them in this order: Large Chemical Reactor, Distillation Tower, Ore Drilling Plant, then the ore processing trio. <Conseil />
+
+## Circuits: what they block
+
+| Circuit | Tier | Crafting | What it opens |
+|---|---|---|---|
+| Workstation | EV | Available in HV<Ref id="Q4002" /> | The first EV machines |
+| Mainframe | IV | Available in HV<Ref id="Q4003" /> | The EV Circuit Assembler<Ref id="Q4005" /> |
+| Nano Processor | HV | 600 EU/t, 10 s<Ref id="C4021" /> | The rest of the line |
+| Nano Assembly | EV | 2 Nano Processors<Ref id="C4022" /> | Your everyday EV circuit |
+| Nano Supercomputer | IV | 2 Nano Assemblies<Ref id="C4023" /> | Your everyday IV circuit |
+| Nano Mainframe | LuV | 2 Nano Supercomputers, 80 s<Ref id="C4024" /> | Tier 2 rocket<Ref id="Q4004" /> |
+
+All four Nano circuits require a cleanroom.<Ref id="C4021 C4022 C4023 C4024" />
+
+*Math: 8 Nano Mainframes = 16 Nano Supercomputers = 32 Nano Assemblies = 64 Nano Processors.*
+
+The real lock is the EV Circuit Assembler. Walk back up its chain:
+
+1. The machine takes an EV Emitter and 2 IV circuits.<Ref id="C4018 C4070 Q4005" /> Mainframes will do.
+2. The Emitter takes a Quantum Eye, 4 Platinum rods and 2 EV circuits.<Ref id="C4019" />
+3. The Quantum Eye takes an Ender Eye and 250 L of Radon.<Ref id="C4020" />
+4. Radon comes from Radium-226, which decays in 75 minutes. Before Mars, sift Nether Thorium.<Ref id="Q4006" />
+
+You also need Epoxid for the boards.<Ref id="Q4014" /> See [Plastics](/en/lignes/plastiques/) and [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/).
+
+:::caution[Radium]
+Without full protection, Radium gives you debuffs. Wear the Hazmat suit and store it in a Lead-Lined Box.<Ref id="Q4006" />
+:::
+
+## Titanium
+
+Three useful sources at your level:
+
+- **Ilmenite from the Moon.** The Ilmenite and Chromite vein spans Y 10 to 70: it also feeds [Chrome and stainless](/en/lignes/chrome-et-inox/).<Ref id="C4032" />
+- **Bauxite from the Moon or Phobos**, between Y 10 and 80. Its weight is 80, against 16 for the previous vein: it is far more frequent.<Ref id="C4036 C4032" />
+- **Titania**, the plant. See below.
+
+In the EV Chemical Bath, 1 Crushed Ilmenite gives 2 Rutile Dust.<Ref id="C2062 C2064" /> Do not look for the Rutile vein: it only exists on Anubis, Titan and Venus.<Ref id="C2055" />
+
+The full line is in [Titanium line](/en/montages/ligne-titane/). The other inputs are in [Rutile](/en/lignes/rutile/).
+
+## Tungstensteel
+
+### The heat ladder
+
+An EV hatch adds 200 K to the coil heat: 100 K per tier above MV.<Ref id="C2043" /> Two HV hatches give the same bonus, because the EBF adds up their voltages.<Ref id="C4067" />
+
+| Coils | With one EV hatch or two HV | What you can newly cook |
+|---|---|---|
+| Kanthal, 2,701 K<Ref id="C2045" /> | 2,901 K | Nichrome, 2,700 K<Ref id="C4007" /> |
+| Nichrome, 3,601 K<Ref id="C4002" /> | 3,801 K | TPV-Alloy and Tungsten, 3,000 K<Ref id="C4006 C4008" /> |
+| TPV-Alloy, 4,501 K<Ref id="C4003" /> | 4,701 K | Tungstensteel, 4,000 K; HSS-G, 4,200 K<Ref id="C4005 C4004" /> |
+
+You cannot skip Nichrome. With its 3,801 K, it does not cook Tungstensteel either.
+
+### The TPV-Alloy coil wall
+
+One coil takes 8 TPV-Alloy 2x wires, 20 Mica Insulator Foil and 144 L of molten Nichrome.<Ref id="C4012 C4071" /> One 2x wire contains the material of one ingot.<Ref id="C4013" /> An EBF has 16 coils.<Ref id="C2048" />
+
+- *Math: 16 × 8 = 128 TPV-Alloy Ingots, plus 16 × 144 = 2,304 L of Nichrome, so 16 ingots, and 16 × 20 = 320 Mica Insulator Foil.*
+- *Mix math: 3 Titanium, 3 Platinum and 1 Vanadium give 7 dusts.<Ref id="C4010" /> 128 ÷ 7 = 18.3, so 19 mixes: 57 Titanium, 57 Platinum, 19 Vanadium.*
+- *Time math: 128 × 125 s<Ref id="C4006" /> = 16,000 s, about 4 h 27 in a single EBF without overclock.*
+
+So plan platinum early, and two EBFs. <Conseil /> These durations apply with Nitrogen. Without gas, count 25 % more; with Helium, 10 % less.<Ref id="C4047" />
+
+### Tungsten before Mars
+
+The rocket demands Tungstensteel while the big veins are on Mars. *Math: 11 plates × 72 L<Ref id="C4016" /> = 792 L, so 5.5 ingots. The 8 HSS-G ingots of the Field Generators<Ref id="C4014" /> take 8 × 5 ÷ 9 = 4.4 dusts.<Ref id="C4011" />* Aim for 12 Tungstensteel for the rocket: 6 as ingots, 6 as dust. Add 4 ingots per EV hatch. For the rocket and two hatches, count 20.
+
+You need 6 Tungsten Dust for the rocket alone, 10 with both hatches, because 1 Tungsten and 1 Steel give 2 Tungstensteel.<Ref id="C4009" /> Two routes:
+
+- **The End asteroids.** Beyond 16 chunks from the center, the asteroids carry the "End Asteroids" veins.<Ref id="C4040 C4042" /> You find Tungstate and the Platinum vein there, without a rocket.<Ref id="C4029 C4031 C4041" /> These veins are rare, but a single one solves two problems. <Conseil />
+- **End Stone.** Grind it, then run 36 dusts through the Centrifuge: 3 Tungstate Dust, at a 37.5 % chance, and sometimes Platinum Metallic Powder.<Ref id="C4025 Q4007" />
+
+*End Stone math: 7 Tungstate Dust per Tungsten Dust,<Ref id="C4027 C4028" /> so 42 for 6. At 1.125 on average per run, count 38 runs, so 1,368 End Stone dusts. With both hatches: 70 Tungstate, 63 runs, 2,268 dusts.* One run lasts 576 s:<Ref id="C4072" /> 38 runs take 6 h in a single LV Centrifuge. Use several machines, or raise their tier. Moon dust yields far less: 4 Tungstate Dust at a 2.5 % chance for 36 dusts.<Ref id="C4026" />
+
+The full chemistry is in [Tungsten](/en/lignes/tungstene/). For Tungstensteel, reduce Tungsten Trioxide with hydrogen: you get a dust to mix, without smelting a Tungsten ingot.<Ref id="Q4045 C4028" />
+
+## Space
+
+All rockets and planets, with their ores, are in [Space](/en/progression/espace/).
+
+| Body | Rocket | Useful ores |
+|---|---|---|
+| Moon | Tier 1 | Ilmenite and Chromite, Bauxite, Bastnasite and Neodymium, Molybdenum, Meteoric Iron.<Ref id="C4032 C4036 C4034 C4037 Q4019" /> Neodymium is for EV motors<Ref id="Q4046" /> |
+| Mars | Tier 2<Ref id="C4043" /> | Desh with Scheelite (Y 5 to 40), Tungstate (Y 20 to 60), Pitchblende (Y 30 to 60)<Ref id="C4030 C4029 C4033" /> |
+| Phobos | Tier 2 | Bauxite, Pitchblende, Uranium (Y 20 to 30), Molybdenum<Ref id="C4036 C4033 C4035 C4037" /> |
+| Deimos | Tier 2 | Tungstate, Uranium, Bastnasite and Monazite<Ref id="C4029 C4035 C4034" /> |
+
+**Where to go first?** Mars. The quest says Phobos has all the necessary ores.<Ref id="Q4009" /> In the code, Phobos has neither a tungsten vein nor a Desh vein: only small ores.<Ref id="C4029 C4030 C4038 C4039" />
+
+### Preparing the flight to Mars
+
+1. Collect 22 Meteoric Iron plates. *Math: 11 × 2.*<Ref id="C4016" /> The lunar small ore is between Y 50 and 70. Meteors fallen on the surface give some too.<Ref id="Q4019" />
+2. Beat the boss of a lunar dungeon and take the rocket schematic.<Ref id="Q4020" />
+3. Assemble the plates in the EV Assembler, then run them through the Implosion Compressor.<Ref id="C4016 C4017" /> Plan stacks of iTNT.<Ref id="Q4060" />
+4. Prepare the fuel: Cetane-Boosted Diesel or RP-1 Rocket Fuel.<Ref id="Q4017" /> For RP-1, a Stainless Steel Chemical Plant is enough.<Ref id="Q4053" /> Amount per flight: check in NEI.
+5. Equip a full set of Thermal Padding.<Ref id="Q4021" />
+6. Enchant your gear with Soulbind: dying on the Moon sends you back to Earth without it.<Ref id="Q4050" />
+7. Bring what you need to get home: fuel, launch pad, spare oxygen. <Conseil />
+
+Once there, also beat the boss of the Mars dungeon for the next schematic.<Ref id="Q4023" /> Mars has Salt Water underground: a source of chlorine through electrolysis.<Ref id="Q4022" />
+
+## EV power
+
+A single EBF on an EV recipe draws 1,920 EU/t.<Ref id="C2054" /> Aim first for enough to feed three. <Conseil />
+
+| Source | Output | Good to know |
+|---|---|---|
+| Large Combustion Engine | 2,048 EU/t<Ref id="C4045" /> | Continuous lubricant, front face clear<Ref id="Q4032" />. Its craft takes an IV circuit and a Tungstensteel cable: not before step 6<Ref id="C4064" /> |
+| The same with Oxygen | 6,144 EU/t, 150 % efficiency<Ref id="C4044 Q4031" /> | EV Dynamo Hatch 4A<Ref id="Q4031" /> |
+| Large Gas Turbine | Depends on the turbine | Cheaper to build,<Ref id="Q4031" /> and without Tungstensteel.<Ref id="C4065" /> Add a Fluid Regulator<Ref id="Q4033" /> |
+| Nuclear | Depends on the build | Opens in EV<Ref id="Q4036" /> |
+
+*Math: 6,144 ÷ 1,920 = 3.2, so three EBFs in EV on one boosted engine.*
+
+**Before your first Tungstensteel**, build the turbine with a 4 A HV Dynamo Hatch. It is made without tungsten and passes 2,048 EU/t.<Ref id="C4063" /> *Math: 4 × 512.* Replace it with a 4 A EV one at step 7.
+
+- **You burn diesel**: go for the Large Combustion Engine. <Conseil />
+- **You burn Benzene or gas**: go for the turbine. In mid-EV, Nitrobenzene more than triples the energy of your Benzene.<Ref id="Q4035" />
+
+**Transition to IV.** The Extreme Combustion Engine swaps titanium for Tungstensteel. It only accepts High Octane Gasoline and runs with Liquid Oxygen, for nearly 4 A IV.<Ref id="Q4037" /> To smooth out consumption, build a Lapotronic Supercapacitor.<Ref id="Q4047" /> Details: [Which power to choose](/en/energie/choisir/) and [Gas and turbines](/en/energie/gaz-et-turbines/).
+
+## AE2 network
+
+The AE2 chapter opens with the EV tier.<Ref id="Q200" /> Build it in three stages:
+
+1. **Store.** Find the four presses, then place Energy Acceptor, ME Drive and ME Terminal.<Ref id="Q202 Q210" /> See [First network](/en/ae2/premier-reseau/).
+2. **Craft.** Controller, Crafting CPU, patterns. See [Full base](/en/montages/base-complete/).
+3. **Keep stocks.** Level Maintainers and subnets. See [Minimum stocks](/en/ae2/stocks-minimum/).
+
+The Stocking Input Bus (ME) is tier 4, so EV.<Ref id="C802" /> Use it for multiblocks. See [Multiblocks](/en/ae2/multiblocs/).
+
+### What to put on a Level Maintainer
+
+The thresholds are a player's opinion <Conseil />. A Level Maintainer has 5 lines and takes a channel.<Ref id="C35 C49" />
+
+| Product | Starting threshold | Why |
+|---|---|---|
+| Titanium Ingot | 512 | Casings, motors, multiblocks |
+| Steel and Stainless Steel Ingots | 512 | In almost everything |
+| TPV-Alloy Ingot | 128 | One set of coils |
+| Tungstensteel Ingot | 64, then 256 | A line to start after Mars |
+| Sulfuric Acid, Chlorine, Hydrogen, Oxygen | 64,000 L | Titanium, tungsten, platinum |
+| Circuit plastics and Soldering Alloy | 64 and 16,000 L | Boards and Nano line |
+| Workstation, then Nano Assembly | 16 | EV machines |
+| EV motors, pumps and conveyors | 8 | Avoids long orders |
+
+Leave Nano Mainframes, Indium and HSS-G as manual orders at first. A Level Maintainer needs a free CPU: keep one for it.<Ref id="C1003" />
+
+## Useful crops and bees
+
+| Plant | What it does | Condition |
+|---|---|---|
+| Titania | Quadruples titanium ores, Bauxite included<Ref id="Q4038" /> | Crossbreeding and EV seed bed<Ref id="C4050" /> |
+| Scheelinium | Quadruples Scheelite and tungsten<Ref id="Q4039" /> | Crossbreeding and EV seed bed<Ref id="C4051" /> |
+| Platina | Quadruples platline ores, with a surplus of Aqua Regia<Ref id="Q4040" /> | HV seed bed<Ref id="C4052" /> |
+
+Titania, Scheelinium and Platina only grow in machines.<Ref id="C4053" /> Start with Titania. <Conseil /> Method: [Seeds](/en/cultures/graines/).
+
+On the bee side, the Titanium one is bred from Aluminium and Redstone. It needs a Titanium block.<Ref id="Q4041" /> Only start breeding if you already have one. <Conseil />
+
+## Stocks to build before IV
+
+| Material | Quantity | Why |
+|---|---|---|
+| Tungstensteel Ingot | 64 at least<Ref id="Q4043" /> | 8 plates per IV Machine Casing<Ref id="C4001" /> |
+| Graphene | 2 stacks of dust <Conseil /> | IV motors<Ref id="Q4012 C4048" /> |
+| Tungsten Ingot | 64 <Conseil /> | IV motor cables,<Ref id="C4048" /> to be sheathed in Polyphenylene Sulfide<Ref id="Q4013" /> |
+| Platinum Residue | Keep all of it | Rhodium, Ruthenium, Osmium and Iridium in IV<Ref id="Q4010" /> |
+| Indium | A slow, continuous production | Heavy demand later<Ref id="Q4011" /> |
+| Desh | As much as possible | Next rocket<Ref id="Q4008" /> |
+
+*Math: 64 Tungstensteel Ingots × 125 s<Ref id="C4005" /> = 8,000 s, about 2 h 13 in an EBF without overclock.* Do keep the platinum residue: it contains Iridium, and the IV Emitter takes 4 rods of it.<Ref id="Q4010 C4049" />
+
+## "Ready for IV" checklist
+
+- [ ] The EBF has its 16 TPV-Alloy coils.
+- [ ] The Tungstensteel stock holds at 64 ingots or more, without you touching it.
+- [ ] The Nano line outputs Nano Supercomputers on order.
+- [ ] A Mainframe or a Nano Supercomputer is in reserve for each planned IV machine.
+- [ ] Mars is being mined, and the schematic of the next rocket is in your chest.
+- [ ] Graphene is started.
+- [ ] Platinum Residue is piling up.
+- [ ] Your power covers three EV EBFs continuously, with a margin.
+- [ ] AE2 handles titanium, steel, plastics and basic fluids on its own.
+- [ ] You know where the Alloy Blast Smelter will go: many IV multiblocks depend on it.<Ref id="Q4048" />
+
+All ticked: [IV](/en/progression/iv/).
+
+## What changes in 2.9
+
+2.9.0 redid the shape of several multiblocks, including the Large Combustion Engine, the Large Turbines, the Industrial Centrifuge and the Industrial Coke Oven.<Ref id="W4000" /> An older plan or video no longer works. Place the controller and follow the shape given by NEI. The old Large Combustion Engine controller still exists in the code<Ref id="C4046" />: for a new engine, take the one the quest asks for.
+
+## Recommended
+
+<Recommande>
+- **Titanium, then AE2, then power.** The first three projects speed up all the following ones. <Conseil />
+- **Keep two HV Energy Hatches per EBF** until you have Tungstensteel to spare. <Conseil />
+- **Start the long waits early**: Radium, TPV-Alloy coils, platline. <Conseil />
+- **Go through The End before Mars.** Bring back End Stone by the stacks and look for ore asteroids. <Conseil />
+- **Add a second EBF from the Nichrome coils on.** Keep the old one for steel and Aluminium. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **The Titanium Chemical Plant at the very start**: the quest itself advises against it.<Ref id="Q4034" />
+- **The dragon egg**: a long optional chain, with one hour for a single step.<Ref id="Q4051" />
+- **EV superconductors everywhere**: the quest leaves them optional, for a small energy gain.<Ref id="Q4049" />
+- **Moon dust as a tungsten source**: End Stone yields far more.<Ref id="C4025 C4026" />
+- **Preparing HSS-G coils**: their recipe is IV.<Ref id="C4055" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The EBF refuses Tungstensteel.** It needs 4,000 K: check the 16 TPV-Alloy coils, then the power. A single HV hatch is not enough: use two, or one EV.<Ref id="C4005 C2043 C4066" />
+- **The Nano Processor does not show up in your machine.** At 600 EU/t, it exceeds the 512 EU/t of HV. Take an EV Circuit Assembler, in a cleanroom.<Ref id="C4021 C2304" />
+- **The Large Combustion Engine stops.** Check the lubricant and the space in front of it: even a torch gets in the way.<Ref id="Q4032" />
+- **The Ore Drilling Plant stops working when you leave.** It loads its mining area, not its own chunk.<Ref id="Q4024" />
+- **The Level Maintainer starts nothing.** It needs a free CPU and a pattern.<Ref id="C1003" />
+
+## Sources
+
+<Sources />

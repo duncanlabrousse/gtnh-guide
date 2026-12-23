@@ -1,0 +1,285 @@
+---
+title: "HV: stainless, vacuum and cleanroom"
+description: The recommended order in HV for GTNH 2.9. Cleanroom, EV circuits, Vacuum Freezer, Distillation Tower, first rocket and titanium, up to the move to EV.
+---
+
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: HV takes you to Titanium, so to EV and AE2. The quest book makes it the goal of the tier, with the Moon as the normal way there.<Ref id="Q3800" />
+- **Prerequisites**: Stainless Steel from the EBF, HV circuits and molten plastic. These are the three quests that open the tier.<Ref id="Q3801" /> If one is missing, go back to [MV](/en/progression/mv/).
+- **Exit goal**: a first batch of Titanium Ingots and Workstations, the EV circuit. The "Tier 4 (EV)" quest asks for both.<Ref id="Q3802 Q3803" />
+- **Remember**: the Cleanroom comes before almost everything. Without it, no Workstation, so no Vacuum Freezer and no Distillation Tower.<Ref id="C3800 C3801 C3802" />
+
+## Suggested order
+
+The order below follows the recipe dependencies.
+
+1. **Scale up power and stainless.** Two EBFs, Kanthal coils, an HV generator that holds the load.
+2. **Make the HV components**: Electric Motor, Pump, Piston, Conveyor Module, Robot Arm. These are the most requested parts of the tier.<Ref id="Q3804" />
+3. **Build the Cleanroom.** It only asks for HV circuits.<Ref id="C3803" />
+4. **Place inside it** a Laser Engraver, a Cutting Machine and a Circuit Assembler.
+5. **Make a first batch of Workstations.** Aim for 10, the count is below.
+6. **Build the Vacuum Freezer, then a short Distillation Tower.**
+7. **Start PTFE**, then the Large Chemical Reactor and the Oil Cracker.
+8. **Make 2 Mainframes and the NASA Workbench.** Prepare the rocket and its fuel.
+9. **Go to the Moon**: Bauxite, Ilmenite and Neodymium.
+10. **Produce your Titanium**, then move to EV.
+
+Steps 6 and 7 can be swapped. The Large Chemical Reactor and the Oil Cracker do not need EV circuits.<Ref id="C3804 C3805" />
+
+## Single-block machines to build first
+
+| Machine | Why | Source |
+|---|---|---|
+| Universal Macerator HV | one more output on ores, so Gallium | <Ref id="Q3805" /> |
+| Cutting Machine HV | LPIC, NOR and NAND chips. The LPIC goes into the HV Energy Hatch | <Ref id="Q3806 C3806 C3807" /> |
+| Circuit Assembler MV, then HV | MV is enough for EV circuits, HV is for IV circuits | <Ref id="Q3807 Q3808" /> |
+| Assembler HV | rocket plates and NASA Workbench | <Ref id="C3808 C3809" /> |
+| Mixer HV | alloys, including Nichrome | <Ref id="Q3809 C3810" /> |
+| Polarizer HV | magnetic Neodymium rods, for EV motors. Build it before EV | <Ref id="Q3810" /> |
+
+For ores, see [Ore processing](/en/lignes/minerais/).
+
+## Kanthal, Nichrome and Energy Hatches
+
+Coil heat decides what your EBF accepts.<Ref id="C2044" />
+
+| Product | Heat | EU/t | Minimum coils | Cooling | Source |
+|---|---|---|---|---|---|
+| Stainless Steel | 1,700 K | 480 (HV) | Cupronickel | none | <Ref id="C3811 C2046" /> |
+| Kanthal | 1,800 K | 480 (HV) | Cupronickel | Chemical Bath MV with Coolant | <Ref id="C3812 C3813 C2046" /> |
+| Titanium | 2,140 K | 480 (HV) | Kanthal | Vacuum Freezer | <Ref id="C2071 C2074 C2045" /> |
+| Nichrome | 2,700 K | 1,920 (EV) | Kanthal | Vacuum Freezer | <Ref id="C3814 C3815 C2045 C2054" /> |
+
+- **Kanthal first.** It does not need a Vacuum Freezer.<Ref id="C3813" /> One block takes 8 Kanthal 2x wires and 12 Mica Insulator Foil.<Ref id="C3816 C3817" />
+  *Math: an EBF has 16 coils, so 128 2x wires and 192 foils.*<Ref id="C2048" />
+- **Add Oxygen to stainless.** It cooks in 60 s instead of 85 s, at the same EU/t.<Ref id="Q3811" />
+- **Place two HV Energy Hatches per EBF.** With a single hatch, the furnace only counts one amp. With two, it adds up everything, at 2 A each.<Ref id="C3818 C3819 C2227" />
+  *Math: 512 × 4 = 2,048 EU/t, enough for Nichrome at 1,920 EU/t. A single hatch gives 512 EU/t.*
+- **Save Nichrome for later.** It opens up metals like tungsten.<Ref id="Q3812" /> Titanium makes do with Kanthal.
+
+The HV Energy Hatch takes two LPIC chips and one coolant cell, NaK or Helium.<Ref id="C3820 C3821 C3822" /> NaK is obtained without a Vacuum Freezer, the other route needs one.<Ref id="Q3813" />
+
+For Mica, the quest advises a synthetic version, Fluorophlogopite.<Ref id="Q3814" /> Its last step goes through the Vacuum Freezer.<Ref id="C3823" /> So it helps for Nichrome, not for your first Kanthal.
+
+## The Cleanroom
+
+It is a hollow room, in which you place your machines.<Ref id="Q3815" /> The detailed build is in [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/).
+
+| Item | Value | Source |
+|---|---|---|
+| Controller | 1 HV Hull, 1 HV circuit, 2 HV Electric Motors, 3 Item Filters, 1 Stainless Steel rotor | <Ref id="C3803 C3824 C3825" /> |
+| Size, walls included | from 3 × 4 × 3 to 15 × 15 × 15 | <Ref id="Q3816 C3826" /> |
+| Ceiling | Filter Machine Casings, Plascrete edge, controller in the center | <Ref id="Q3817" /> |
+| Replaceable Plascrete blocks | 30 % at most | <Ref id="C3827" /> |
+| Consumption | 40 EU/t at startup, then 4 EU/t | <Ref id="C3828 C3829" /> |
+| Minimum power | one LV Energy Hatch | <Ref id="Q3818" /> |
+
+- **Start with 5 × 5 × 5.** It is the quest book size, and you can expand later.<Ref id="Q3819" />
+- **Wait for 100 % efficiency.** Below that, a single-block machine can lose its outputs.<Ref id="C3830" />
+- **No pollution inside.** Efficiency drops back to zero.<Ref id="C3831" />
+- **Close the door.** Open, it makes efficiency drop.<Ref id="C3832" />
+
+## Circuits, from HV to IV
+
+The first HV circuit is made without a Cleanroom, from Good Integrated Circuits.<Ref id="C3833 Q3820" /> It is used to build the Cleanroom. After that, move to the processor family.
+
+| Circuit | Tier | Made from | Machine | Cleanroom | Source |
+|---|---|---|---|---|---|
+| Integrated Processor | MV | 1 CPU chip | Circuit Assembler MV | yes | <Ref id="C3834 C3835" /> |
+| Processor Assembly | HV | 2 Integrated Processors, 4 RAM chips | Circuit Assembler MV | yes | <Ref id="C3836 C3837" /> |
+| Workstation | EV | 2 Processor Assemblies, 8 RAM chips | Circuit Assembler MV | yes | <Ref id="C3800 C3838 Q3821" /> |
+| Mainframe | IV | 2 Workstations, 16 RAM chips | Circuit Assembler HV | yes | <Ref id="C3839 C3840 Q3822" /> |
+
+The CPU chip needs the Cleanroom twice: for engraving and for cutting.<Ref id="C3841 C3842" /> The RAM chip is cut outside.<Ref id="C3843" />
+
+### How many to make before the Moon
+
+| Use | Workstations | Mainframes | Source |
+|---|---|---|---|
+| Vacuum Freezer | 3 | 0 | <Ref id="C3801" /> |
+| Distillation Tower | 4 | 0 | <Ref id="C3802" /> |
+| NASA Workbench | 3, one per arm | 2 | <Ref id="C3844 C3845 C3846" /> |
+| **Total** | **10** | **2** | |
+
+*Math: a Workstation contains 4 CPU chips and 16 RAM. A Mainframe contains 8 CPU and 48 RAM. Total: 10 × 4 + 2 × 8 = 56 CPU, and 10 × 16 + 2 × 48 = 256 RAM.*
+A wafer gives 8 CPU chips or 32 RAM chips.<Ref id="C3842 C3843" /> So you need 7 of them for CPUs and 8 for RAM.
+This count covers these three machines only. For the other rocket parts, check in NEI.
+
+**SMD components** are made in HV with molten Polyethylene.<Ref id="Q3823 C3847" /> Transistors take Gallium: wait until you have a steady source.<Ref id="Q3824" />
+
+## The multiblocks of the tier
+
+| Multiblock | Real tier | Controller circuits | To plan | Source |
+|---|---|---|---|---|
+| Vacuum Freezer | HV, after the Cleanroom | 3 EV | 3 HV Electric Pumps, 16 to 21 Frost Proof Machine Casings | <Ref id="C3801 C2051" /> |
+| Distillation Tower | HV, after the Cleanroom | 4 EV | 2 HV Electric Pumps, 16 to 79 Clean Stainless Steel Machine Casings | <Ref id="C3802 C3848" /> |
+| Large Chemical Reactor | HV | 4 HV | PTFE, any coil | <Ref id="C3804 C3849 Q3825" /> |
+| Oil Cracker | HV | HV circuits | 16 coils, 18 to 20 Clean Stainless Steel Machine Casings | <Ref id="C3805 C3850 C3851" /> |
+
+### Vacuum Freezer
+
+It cools hot ingots, Titanium included.<Ref id="Q3826 C2074" /> A single one is enough for a long time: a Titanium ingot spends 7.2 s in it, against 40 s in the EBF.<Ref id="C2074 C2071" />
+
+### Distillation Tower
+
+It outputs all the fractions at once, one per layer.<Ref id="Q3827" /> **Start with a 5-block-high tower**, for your oil. The full version is 12 blocks and swallows almost a dozen stacks of stainless.<Ref id="Q3828 Q3829" />
+
+### Large Chemical Reactor
+
+Its overclocks are perfect: 4 times faster for 4 times more EU/t.<Ref id="C3852 C3853" /> It accepts fluids without cells, and counts as a Cleanroom for its recipes.<Ref id="Q3830 Q3831" />
+Its casings each need 216 L of molten PTFE.<Ref id="C3854" /> *Math: 22 casings at most, so 4,752 L.*<Ref id="C3855" /> So start PTFE in the single-block Chemical Reactor first: [Plastics](/en/lignes/plastiques/).
+
+### Oil Cracker
+
+Compared with the Chemical Reactor, it outputs 50 % more fluid with steam, or 25 % more with hydrogen while using 20 % less hydrogen.<Ref id="C3856 C3857 C3858" /> Cupronickel coils are enough to build it.<Ref id="C3851 Q3832" /> It pays off when you crack nonstop. <Conseil />
+
+## HV power
+
+The full comparison is in [Picking your power](/en/energie/choisir/).
+
+- **Cetane-Boosted Diesel**: 1,000,000 EU per bucket. It also flies the rocket.<Ref id="Q3833 Q3834" />
+- **Benzene**: renewable from trees. It only gets an upgrade in EV.<Ref id="Q3835 Q3836" />
+- **Steam**: keep it for one specific workshop. The HV turbine only has 66 % efficiency, against 85 % for the other generators.<Ref id="Q3837" />
+
+Plan at least **4 A in HV**, so 2,048 EU/t: two EBFs, a Vacuum Freezer and an HV machine at 480 EU/t each. <Conseil />
+*Math: 4 × 480 = 1,920 EU/t. At 85 % efficiency, a bucket of Cetane-Boosted Diesel lasts 850,000 ÷ 1,920 ÷ 20 = 22 s.*
+
+## The Moon and your first rocket
+
+The tier 1 rocket really is an HV step. The entry check is higher, though: the NASA Workbench asks for IV circuits.<Ref id="C3846 Q3838" />
+
+### Preparing
+
+1. **Make the NASA Workbench**: 3 GalaxySpace Robot Arms, 2 IV circuits and an HV Assembler. Each arm takes an EV circuit and 2 Nether Star plates.<Ref id="C3844 C3845 C3846 C3809 C3859" /> *Math: 6 plates in all.*
+2. **Produce 37 Heavy Duty Plates.**<Ref id="Q3839" /> The HV Assembler makes the alloy in 15 s, the Implosion Compressor presses it with explosives.<Ref id="C3860 C3861" /> *Math: 37 × 15 s = 9 min 15 s of Assembler.*
+3. **Assemble the Tier 1 Control Computer** in the Cleanroom. It takes an HV Emitter and an HV Sensor.<Ref id="C3862 C3863" />
+4. **Build the rocket**: nose cone, plates, 4 fins, engine, computer, Moon Lander and 2 Small Fuel Canisters.<Ref id="Q3840" /> The Lander takes a second engine.<Ref id="Q3841" />
+5. **Prepare the launch pad**: 9 Rocket Launch Pads in 3 × 3, a Fuel Loader next to it, and clear sky.<Ref id="Q3842 Q3843" />
+6. **Fill up** with Cetane-Boosted Diesel or RP-1 Rocket Fuel.<Ref id="Q3834" /> A full tank should be enough for the round trip. The quest advises bringing extra.<Ref id="Q3844" />
+
+### Bringing along
+
+- Oxygen Mask, Oxygen Gear and two Oxygen Tanks.<Ref id="Q3845 Q3846 Q3847" />
+- A **Parachute**. Without it, the return to the Overworld kills you.<Ref id="Q3848" />
+- A Soulbind enchantment on important gear. Die on the Moon and you come back without your stuff.<Ref id="Q3849" />
+- An HV Miner and something to power it. It also helps for meteoric iron.<Ref id="Q3850" />
+
+Leave at the start of the lunar day, at full moon. You then have 1 h 20 of light before monsters spawn on the surface.<Ref id="Q3851" />
+
+### Bringing back
+
+| Vein or ore | Height | What it is for | Source |
+|---|---|---|---|
+| Bauxite, Ilmenite and Aluminium | Y 10 to 80 | Titanium, Gallium | <Ref id="C3864 C3865 C3866" /> |
+| Ilmenite and Chromite | Y 10 to 70 | Titanium, Chrome | <Ref id="C3867 C3868 C3869" /> |
+| Bastnasite, Monazite and Neodymium | Y 20 to 40 | EV motors, fluorine | <Ref id="C3870 C3871 C3872 Q3852" /> |
+| Meteoric Iron, small ores | Y 50 to 70 | tier 2 rocket plates | <Ref id="Q3853" /> |
+
+The quest book announces a pure Neodymium vein on the Moon.<Ref id="Q3852" /> In the code, this vein only contains it in a scattered way. Rare Earth remains a backup source.
+
+The lunar dungeon also gives the tier 2 rocket schematic, useful in EV.<Ref id="Q3854" />
+
+## Titanium
+
+The first batch is done by hand, with an HV EBF with Kanthal and the Vacuum Freezer. The recipes, chlorine recycling and automation are in [Titanium line](/en/montages/ligne-titane/). For ore sources, see [Rutile](/en/lignes/rutile/).
+
+At the start, Ilmenite goes into the EBF: 5 Ilmenite Dust and 1 Carbon Dust give 3 Rutile Dust.<Ref id="C2073" /> The acid bath, however, needs an EV Chemical Bath.<Ref id="C2064 Q2005" />
+
+What your first ingots are for:
+
+- **EV Machine Casing**: 8 Titanium Plates per block.<Ref id="C3873" />
+- **EV Electric Motor**: 2 Titanium Rods, plus a magnetic Neodymium rod.<Ref id="C3874 C3875" />
+- **AE2**: the quest warns that you need a lot of it.<Ref id="Q203" />
+
+## AE2: get ready without rushing
+
+The AE2 chapter opens after the "Tier 4 (EV)" quest.<Ref id="Q200" /> In HV, you can already look for the four presses in meteorites.<Ref id="Q201 Q202" /> Set some Certus Quartz aside too. The rest is in [First network](/en/ae2/premier-reseau/).
+
+## Stocks to keep in HV
+
+Comfort thresholds, not recipe minimums. <Conseil />
+
+| Item | Threshold | Why |
+|---|---|---|
+| Stainless Steel Ingot | 512 | casings, Hulls and components |
+| Kanthal Ingot | 128 | coils and spares |
+| Molten Polyethylene | 64,000 L | Hulls and SMD |
+| Molten PTFE | 16,000 L | a Large Chemical Reactor and its pipes |
+| RAM chips | 256 | the pre-Moon batch |
+| CPU chips | 64 | the pre-Moon batch |
+| Oxygen, Hydrogen, Chlorine | 64,000 L each | EBF, cracking, PTFE and titanium |
+| Cetane-Boosted Diesel | 64 buckets | power and rocket |
+
+Stainless goes fast. *Math: a tower using 39 casings takes 234 Stainless Steel Plates and 39 Frame Boxes.*<Ref id="C3876 Q3855" /> See [Chrome and stainless](/en/lignes/chrome-et-inox/).
+
+## What 2.9 changes in HV
+
+| Change | Effect on you | Source |
+|---|---|---|
+| SMD transistors moved to HV | regular transistors stay useful until the HV Assembler | <Ref id="W3800 C3847" /> |
+| Fluid Canner merged with the Canner | a single machine to fill items and cells | <Ref id="W3800" /> |
+| Lubricant from Oil in the Distillation Tower, circuit 2 | the tower outputs Lubricant directly from Oil | <Ref id="W3800" /> |
+| Galacticraft machines accepted by the GregTech EU network | try hooking the Fuel Loader up to your cables. Accepted voltage: check in NEI | <Ref id="W3800" /> |
+| Old IC2 Coolant Cells removed from recipes in 2.9.3 | use the GregTech coolant cells | <Ref id="W3801" /> |
+
+## Recommended
+
+<Recommande>
+- **The Cleanroom from your first HV components.** Soon, every circuit will require it.<Ref id="Q3807" />
+- **A batch of Workstations rather than one at a time.** The first ten already have a use.
+- **Two HV Energy Hatches per EBF.** The quest book advises it too.<Ref id="Q3856" />
+- **Cable Diodes or Machine Hulls** to bring power into the Cleanroom.<Ref id="Q3857" />
+- **The Large Chemical Reactor before heavy chemistry.** It also keeps the CO from titanium, lost in a single-block machine.<Ref id="C2007 C2008" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **A 12-block Distillation Tower first.** You will run short of stainless elsewhere.<Ref id="Q3829" />
+- **Powering everything with steam.** The quest calls it a nightmare as you get close to EV.<Ref id="Q3858" />
+- **Stockpiling platinum group metals too early.** You will only be able to process them properly in EV and IV.<Ref id="Q3859" />
+- **Aiming for Nichrome before titanium.** It costs 16 foils per coil and is no use for the titanium recipe.<Ref id="C3877 C2071" />
+- **Making RF Solar Panels for the base.** The first one outputs 10 RF/t.<Ref id="Q3860" />
+</AEviter>
+
+## Classic time wasters
+
+- **Going to the Moon for a single ore.** Bring back Bauxite, Ilmenite and Neodymium on the same trip. <Conseil />
+- **Forgetting the Nether Stars.** You need them for the NASA Workbench arms. Get them going while circuits are in production. <Conseil />
+- **Recrafting each rocket part to complete the quests.** Holding the finished rocket completes the previous quests.<Ref id="Q3861" />
+- **Forgetting explosives.** Tier 1 and tier 2 plates use a lot of them, and Toluene comes from oil.<Ref id="Q3862 Q3863" />
+
+## Pitfalls and failures
+
+- **A machine refuses its recipe in the Cleanroom.** Efficiency is at zero, or the structure is no longer valid.<Ref id="C3878" />
+- **Chips disappear.** Efficiency is below 100 %. Check maintenance: each problem removes 10 %.<Ref id="C3830 C3879" />
+- **The EBF refuses Nichrome.** Kanthal coils or the second Energy Hatch are missing.<Ref id="C3814 C3818" />
+- **A machine explodes after a voltage change.** Replace the Cleanroom Hulls and diodes too.<Ref id="Q3864 C2214" />
+- **The Distillation Tower stops.** One fraction is full. Empty it, or enable voiding of the surplus in the controller.<Ref id="Q3865" />
+
+## You are ready for EV when…
+
+- [ ] You produce Workstations without draining your stocks.
+- [ ] You have at least 64 Titanium Ingots, and ore for what comes next. <Conseil />
+- [ ] Your Vacuum Freezer and your two Kanthal EBFs run together without a cut.
+- [ ] A Distillation Tower processes your oil or your benzene.
+- [ ] You have Neodymium and an HV Polarizer for EV motors.<Ref id="Q3810 C3874" />
+- [ ] You hold 4 A in HV continuously, with a fuel reserve. <Conseil />
+- [ ] Your next generator is chosen: [Picking your power](/en/energie/choisir/).
+
+All ticked? Move on to [EV](/en/progression/ev/).
+
+:::note[Without a rocket]
+The quest book allows for a rocketless playthrough: holding a stack of Titanium Ingots completes the lunar objective.<Ref id="Q3866" /> You then need another source of Rutile.
+:::
+
+## Sources
+
+<Sources />

@@ -1,0 +1,319 @@
+---
+title: "Space: rockets, planets and Space Elevator"
+description: "Space conquest in GTNH 2.9.3: the eight rocket tiers, what each planet brings, survival, bases, Void Miners and the Space Elevator."
+---
+
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: go get the ores missing from the Overworld, then have them brought in without moving.
+- **Recommended tier**: HV for the first rocket, UHV for the last. The Space Elevator comes between the last two.
+- **Prerequisites**: IV circuits and an HV assembler to open the SpaceRace chapter.<Ref id="Q10202" />
+- **Remember**: each rocket mostly serves to build the next one. Make your shopping list before leaving. From LuV, a Void Miner replaces the round trips.
+
+**Where to read for your tier.** In EV, read survival, the T1 to T3 rockets and bases. Keep Void Miners for LuV and the elevator for the end of UV.
+
+## The common thread
+
+The rocket tier isn't your GregTech tier. The "Alloy" column gives the voltage of the ingot recipe, which then becomes a plate in the Implosion Compressor.<Ref id="C10209" />
+
+| Rocket | Aim in | Alloy | Computer | Tier plates | Schematic |
+|---|---|---|---|---|---|
+| T1 | HV | HV<Ref id="C10200" /> | HV<Ref id="C10210" /> | 37<Ref id="Q10204" /> | none, NASA Workbench<Ref id="Q10201" /> |
+| T2 | EV | EV<Ref id="C10201" /> | EV<Ref id="C10211" /> | 11<Ref id="Q10205" /> | Moon dungeon<Ref id="Q10222" /> |
+| T3 | IV | IV<Ref id="C10202" /> | IV<Ref id="C10212" /> | 38<Ref id="Q10206" /> | Mars dungeon<Ref id="Q10224" /> |
+| T4 | IV | LuV<Ref id="C10203" /> | IV<Ref id="C10213" /> | 13<Ref id="Q10207" /> | Ceres<Ref id="Q10225" /> |
+| T5 | LuV | ZPM<Ref id="C10204" /> | LuV<Ref id="C10214" /> | 61<Ref id="Q10208" /> | Io<Ref id="Q10226" /> |
+| T6 | ZPM | UV<Ref id="C10205" /> | ZPM<Ref id="C10215" /> | 13<Ref id="Q10209" /> | Enceladus<Ref id="Q10227" /> |
+| T7 | UV | UHV<Ref id="C10206" /> | UV<Ref id="C10216" /> | 79<Ref id="Q10210" /> | Proteus<Ref id="Q10228" /> |
+| T8 | UHV | UEV<Ref id="C10207" /> | UV<Ref id="C10217" /> | 19<Ref id="Q10211" /> | Pluto<Ref id="Q10229" /> |
+
+From T4 on, the alloy is made in the Assembly Line. It accepts a recipe one tier above its Energy Hatches, if the amperage keeps up.<Ref id="C10208" /> That's why the T4 alloy, at LuV voltage, is still doable in IV.
+
+**The gates.** T2 needs 8 Nano Mainframes, the first LuV circuits.<Ref id="Q10203" /> T5 needs Europium,<Ref id="Q10212 C10204" /> so fusion: see [LuV](/en/progression/luv/). T6 is done in ZPM with the GT++ multiblock assembler.<Ref id="Q10213" /> T8 needs a UHV Energy Hatch.<Ref id="Q10214" />
+
+### Plan plates as a chain
+
+Each ingot contains a plate of the previous tier.<Ref id="C10201 C10202 C10203 C10204 C10205 C10206" /> So a T7 plate costs one plate of every lower tier. For the rocket's 79 T7 plates, you need at least:
+
+| Material | Per plate | For 79 plates |
+|---|---|---|
+| Meteoric Iron plates | 2<Ref id="C10201" /> | 158 |
+| Desh plates | 4<Ref id="C10202" /> | 316 |
+| Compressed ice plates | 6<Ref id="C10203" /> | 474 |
+| Compressed Quantium plates | 8<Ref id="C10204" /> | 632 |
+| Compressed Lead-Oriharukon plates | 10<Ref id="C10205" /> | 790 |
+| Compressed Mysterious Crystal plates | 12<Ref id="C10206" /> | 948 |
+
+*Math: amount per plate × 79. The rocket's other parts come on top.*
+So bring back far more Desh and Meteoric Iron than the T3 rocket asks for.<Conseil />
+
+## Fuel
+
+| Rockets | Fuel | Where to make it |
+|---|---|---|
+| T1, T2 | Cetane-Boosted Diesel or RP-1<Ref id="Q10215" /> | see the Rocket Fuel quest |
+| T3, T4 | Dense Hydrazine<Ref id="Q10217" /> | titanium Chemical Plant |
+| T5, T6 | CN3H7O3 (Purple)<Ref id="Q10218" /> | Chemical Plant, Tungstensteel casings |
+| T7, T8 | H8N4C2O4 (Green)<Ref id="Q10219" /> | tier 7 Chemical Plant, in Laurenium |
+
+- Consumption depends on the rocket tier and the gravity of the departure point. The destination doesn't count.<Ref id="Q10216" />
+- Leftover fuel stays in the rocket on landing.<Ref id="Q10221" />
+- Green fuel is prepared in ZPM: its casings need an ABS (Alloy Blast Smelter) powered at ZPM.<Ref id="Q10220" />
+
+## Surviving
+
+| Destination | Protection to wear |
+|---|---|
+| Moon | oxygen gear |
+| Mars, Phobos, Deimos | oxygen and Thermal Padding |
+| Tiers 3 to 8, general case | oxygen and Thermal Padding T2 |
+| Venus, α Centauri Bb | SpaceSuit on top |
+| Ross128b, Barnarda C, T Ceti E | nothing, habitable planets |
+
+This table comes from the quest book.<Ref id="Q10200" /> The Thermal Cloth quest considers basic padding enough in the Asteroids,<Ref id="Q10235" /> but the table asks for T2. Take T2, which needs PBI (Polybenzimidazole).<Ref id="Q10236" />
+
+**Before every departure**, check:
+
+1. mask, Oxygen Gear and two tanks, the maximum;<Ref id="Q10232" />
+2. a LOX canister (liquid oxygen): it fills 4 Heavy tanks;<Ref id="Q10233" />
+3. the parachute;<Ref id="Q10234" />
+4. the Soulbind enchantment on the essentials: die on the Moon and you come back without your stuff;<Ref id="Q10240" />
+5. Glowstone torches, since normal torches go out in the vacuum;<Ref id="Q10245" />
+6. the Fuel Loader and fuel, if you chain several stops;<Ref id="Q10221" />
+7. clear sky above the rocket.<Ref id="Q10230" />
+
+### The dangers
+
+- **Venus kills on arrival** without a full armor set that has the Spacesuit ability.<Ref id="Q10238" /> Some armors have it, their tooltip says so.<Ref id="Q10237" />
+- **The lunar night** lets monsters spawn. The day lasts 1 h 20 and starts at full moon.<Ref id="Q10241" />
+- **Dungeons**: kill the boss, take the key, open the chest in the next room.<Ref id="Q10222" /> If the boss room or chest room is missing, look for another dungeon.<Ref id="Q10223" /> Io's sits in lava.<Ref id="Q10226" />
+- **A rocket left alone** can be knocked over by a storm.<Ref id="Q10230" /> Put it away in your inventory.<Conseil />
+- **Pollution** from liftoff becomes a nuisance around T4.<Ref id="Q10231" />
+
+## What to bring back at each tier
+
+The **weight** compares the veins of a single planet: the higher it is, the more common the vein. Heights are those from the code.
+
+### Before the rocket: the End islands
+
+The End asteroids carry veins of Naquadah,<Ref id="C10220" /> Tungstate<Ref id="C10222" /> and Platinum.<Ref id="C10221" /> No rocket is needed.
+
+### T1: the Moon
+
+| What to take | Where | For |
+|---|---|---|
+| Bauxite, Ilmenite | Bauxite vein Y 10-80, weight 80<Ref id="C10223" />; TitaniumChrome Y 10-70, weight 16<Ref id="C10224" /> | EV titanium |
+| Meteoric Iron | small ores, Y 50-70<Ref id="C10250" /> | T2 plates |
+| Monazite, Bastnasite | Y 20-40, weight 30<Ref id="C10229" /> | rare earths |
+| Helium-3, Salt Water | underground<Ref id="Q10253" /> | fluids, chlorine |
+
+Bring an HV miner for the Meteoric Iron.<Ref id="Q10279" /> **Worth a trip**: yes, several. Titanium opens EV.<Conseil />
+
+### T2: Mars, Phobos, Deimos
+
+| What to take | Where | For |
+|---|---|---|
+| Desh | Mars, Y 5-40, weight 30<Ref id="C10226" /> | T3 plates |
+| Scheelite, Tungstate | Mars and Deimos, Y 20-60, weight 10<Ref id="C10222" /> | tungsten |
+| Oriharukon | Phobos and Deimos, Y 30-60, weight 40<Ref id="C10227" /> | T6 plates |
+| Draconium | Phobos and Deimos, Y 20-40, weight 40<Ref id="C10228" /> | later |
+| Uranium | Phobos and Deimos, Y 20-30<Ref id="Q10278" /> | reactors |
+| Salt Water, Chlorobenzene | under the ground of Mars<Ref id="Q10254" /> | chlorine |
+
+**Worth a trip**: Mars first. Phobos has no vein of Desh or Tungstate.<Ref id="C10226 C10222" /> Set Oriharukon aside for ZPM.<Conseil />
+
+### T3: Asteroids, Callisto, Europa, Ceres, Ganymede, Ross128b
+
+| Destination | What to take |
+|---|---|
+| Asteroids | Naquadah, Y 10-90, weight 30<Ref id="C10220" />; PlatinumChrome, Y 5-30, weight 10<Ref id="C10225" /> |
+| Callisto | Callisto Ice, Y 40-60, for T4 plates<Ref id="Q10256" /> |
+| Europa | Ledox, Y 55-65, for T4 plates<Ref id="Q10257" /> |
+| Ceres | T4 dungeon, small ores of Naquadah and Quantium<Ref id="Q10258" /> |
+| Ganymede | Bauxite and PlatinumChrome<Ref id="C10223 C10225" /> |
+| Ross128b | RedZircon Y 10-80, weight 40<Ref id="C10245" />; Roquesit Y 30-50, weight 3<Ref id="C10246" />; Ferberite and Huebnerite Y 5-40, weight 10<Ref id="C10247" /> |
+
+**Worth a trip**: Asteroids, then Ceres. Ross128b is habitable and has no monsters:<Ref id="Q10259" /> it's the easiest planet for a forward base.<Conseil />
+
+### T4: Io, Venus, Mercury
+
+| Destination | What to take |
+|---|---|
+| Io | T5 dungeon; pyrolusite and tantalite, Y 20-30, weight 10, for niobium<Ref id="C10232 Q10260" />; Mytryl, Y 10-30, weight 40<Ref id="C10233" /> |
+| Venus | Quantium, Y 5-25, weight 30, for T5 plates<Ref id="C10230" />; Rutile, Y 5-20, weight 8<Ref id="C10231" /> |
+| Mercury | Deep Iron as small ores, Y 5-40, for Trinium<Ref id="C10251 Q10261" /> |
+
+**Worth a trip**: all three, Venus for Quantium and titanium.<Ref id="Q10262" /> Venus and Mercury also have Naquadah.<Ref id="C10220" />
+
+### T5: Enceladus, Titan, Miranda, Oberon, Ross128ba
+
+| Destination | What to take |
+|---|---|
+| Enceladus | T6 dungeon; VanadiumGold, Y 10-50, weight 60<Ref id="C10237" />; Osmium, Y 5-30, weight 10<Ref id="C10235" /> |
+| Oberon | TungstenIrons (tungsten, Deep Iron), Y 5-25, weight 16<Ref id="C10236" />; Naquadah<Ref id="C10220" /> |
+| Titan | Osmium<Ref id="C10235" />, IridiumMytryl Y 15-40, weight 10<Ref id="C10234" />, Naquadah<Ref id="C10220" /> |
+| Miranda | Desh<Ref id="C10226" />, Draconium<Ref id="C10228" />, tantalite<Ref id="C10232" /> |
+
+Enceladus, Oberon and Titan give Neutronium as small ores.<Ref id="Q10263" /> **Worth a trip**: Enceladus for the schematic, then Oberon.<Conseil />
+
+### T6 and T7: Neptune and the edge of the system
+
+- **Proteus (T6)**: T7 dungeon, Neutronium vein, Y 5-30, weight 10.<Ref id="C10238" /> Its underground holds Deuterium.<Ref id="C10254" />
+- **Triton (T6)**: Niobium, Yttrium and Gallium, Y 5-30, weight 60.<Ref id="C10239" /> Thorium, uranium and Plutonium-241, Y 10-30, weight 60.<Ref id="C10240" /> Black Plutonium as small ores.<Ref id="Q10264" /> Underground Ethylene.<Ref id="C10255" />
+- **Pluto (T7)**: last dungeon.<Ref id="Q10265" /> Black Plutonium, Y 5-25, weight 40, also on Makemake.<Ref id="C10241" /> Underground Fluorine.<Ref id="C10256" />
+- **Haumea (T7)**: Nether Star as a vein, Y 20-60, weight 60.<Ref id="C10242" />
+
+**Worth a trip**: Proteus for the schematic, then Pluto, which is enough to prepare for T8.<Conseil />
+
+### T8: the other systems
+
+- **Barnarda E and F, α Centauri Bb, Vega B**: Cadmium, Caesium, Lanthanum and Cerium, Y 30-60, weight 40.<Ref id="C10243" />
+- **Barnarda C and α Centauri Bb**: Samarium, Neodymium and Tartarite, Y 10-40, weight 10.<Ref id="C10244" />
+- **Vega B**: Infinity Catalyst as small ores, Y 40-80.<Ref id="C10252" />
+- **T Ceti E**: the Seaweed for UEV circuits.<Ref id="Q10266" />
+
+**Worth a trip**: T Ceti E and Vega B.<Conseil /> The Space Elevator goes there too.<Ref id="C10286" />
+
+### Beyond
+
+- **Amun-Ra**: one unique vein per body, including Seth's Raw Tengam.<Ref id="Q10267 C10248" /> You get there with the Mothership,<Ref id="Q10270" /> reached with the Shuttle and T8 fuel,<Ref id="Q10271" /> or with the Space Elevator on MK-III motors.<Ref id="C10286" />
+- **Deep Dark**: every ore, but only with the Void Miner.<Ref id="Q10269" />
+
+What comes next is in [After UV](/en/progression/apres-uv/).
+
+## Stations and bases
+
+### Space station
+
+You can build one around Earth (T1, listed as "Moon" in the quest), Mars (T2), Jupiter (T3), Venus (T4), Saturn and Uranus (T5), then Neptune (T6).<Ref id="Q10246" />
+
+The basic recipe takes 231 blocks, 6 panes of glass, 4 HV circuits and an HV hull.<Ref id="C10260" /> Blocks and circuits change with the orbit: follow the quest tasks. Three uses:
+
+- **Low gravity** for Crystal Chips in an HV Autoclave. The Asteroids also work, and an Industrial Autoclave does without it.<Ref id="Q10248" />
+- **Solar**: days are longer there.<Ref id="Q10247" />
+- **The Planetary Gas Siphon**, made with IV parts.<Ref id="C10263" /> It pumps Jupiter, Saturn, Uranus and Neptune, at d × 4^(T + 2) EU/t and 64 × d Mining Pipes, where d is depth and T the tier.<Ref id="Q10249" />
+
+*Math: Jupiter at depth 1, 1 × 4⁵ = 1,024 EU/t. Neptune at depth 4, 4 × 4⁸ = 262,144 EU/t.*
+
+**Return trap**: leaving a station for Earth or another station, you risk losing the rocket. Set up a teleport, or go through a planet.<Ref id="Q10246" />
+
+### Ground base
+
+1. **Air.** An Oxygen Sealer fills about 800 to 1,000 blocks and accepts nothing above it.<Ref id="Q10242" /> It wants 320 air points per second.<Ref id="Q10243" /> A machine from the quest "A Better Way To Generate Oxygen" produces it with power and seeds.<Ref id="Q10280" />
+2. **Temperature.** The Ambient Thermal Controller goes in the Sealer's third slot.<Ref id="Q10244" />
+3. **Power.** At first, generators on site. In ZPM, the Miniature Wormhole Generator links two dimensions.<Ref id="Q10274" />
+4. **Extraction.** One multiblock drill per vein, then a Void Miner.
+
+### Keeping chunks loaded
+
+- **Multiblock drills** (ore and fluid): they load their chunks by default.<Ref id="C10261" />
+- **World Anchor**: 3×3 chunks, always loaded, fueled with coins.<Ref id="Q10273" />
+- **Personal Anchor**: chunks loaded as long as you're connected.<Ref id="Q1115" />
+- **Void Miner**: it loads nothing, place an anchor.<Ref id="C10316" />
+
+A tier I coin lasts about 12 h in a World Anchor, a tier V one about 192 h.<Ref id="C10262" /> The official servers disable World Anchors.<Ref id="Q1114" />
+
+### Linking the base to AE2
+
+Wireless doesn't cross dimensions.<Ref id="C20" /> You need a Quantum Bridge,<Ref id="Q1100" /> with both rings loaded permanently.<Ref id="G1102" /> The build is in [Linking bases](/en/ae2/relier-des-bases/). Make it a subnet: the remote base stores and sorts, only the result crosses the bridge. A broken bridge then only stops that base.<Conseil />
+
+## Void Miners
+
+A Void Miner draws at random from the ores of the dimension it's in, with no vein to find. Place it on the planet you want.
+
+| Model | Voltage | No gas | Neon ×4 | Krypton ×8 | Xenon ×16 | Oganesson ×64 | Notable cost |
+|---|---|---|---|---|---|---|---|
+| I | LuV | 2/s | 8/s | 16/s | 32/s | 128/s | 36 Europium screws, 20,000 L of Neon<Ref id="C10317" /> |
+| II | ZPM | 4/s | 16/s | 32/s | 64/s | 256/s | Black Plutonium, 20,000 L of Krypton<Ref id="C10319" /> |
+| III | UV | 6/s | 24/s | 48/s | 96/s | 384/s | Neutronium, 20,000 L of Oganesson<Ref id="C10320" /> |
+
+*Math: 2 ores per second × model × gas multiplier.*<Ref id="C10310 C10311 C10312" />
+
+- **What it replaces**: drilling rounds and cargo rockets. **What it doesn't replace**: the first trip, dungeons, fluids and planet blocks.
+- **Forbidden** in the Asteroids, the Kuiper Belt and the Mehen Belt,<Ref id="C10314" /> as well as in dimensions unknown to the ore set.<Ref id="C10313" />
+- **The filter destroys**: an excluded ore is lost, with no new draw.<Ref id="C10315" /> So filtering doesn't raise the useful flow rate.
+- NEI gives the ores of each dimension.<Ref id="C10318" /> Pick the one where your target has the biggest weight.<Conseil />
+
+## Space Elevator
+
+The elevator carries modules and teleports you to the T8 planets, then T9 with MK-III motors.<Ref id="C10286" /> The trip is one way: plan your return.<Ref id="Q10276" /> So it lets you skip the T8 rocket for travel.
+
+### What it costs
+
+The controller needs 16 UV Field Generators and 16 UHV circuits,<Ref id="C10270" /> 32 T7 plates,<Ref id="C10271" /> 32 UV motors and 8 Base Casings,<Ref id="C10272" /> 64 Neutronium frames and 256,000 computation points.<Ref id="C10273" /> The structure has:
+
+- 593 to 783 Base Casings,<Ref id="C10282" /> 620 Support Structure,<Ref id="C10277" /> 360 Internal Structure;<Ref id="C10283" />
+- 88 motors,<Ref id="C10278" /> 56 Neutronium frames,<Ref id="C10279" /> one cable;<Ref id="C10280" />
+- 800 floor blocks, the Dyson Swarm Floor block (check the exact name in NEI).<Ref id="C10281" />
+
+**The real cost is in the Base Casings.** One recipe gives 8 for 4 UHV circuits.<Ref id="C10274" /> Each motor uses one, with 4 UV motors.<Ref id="C10275" />
+
+*Math: 593 + 88 + 8 = 689 Base Casings, which is 87 recipes and 348 UHV circuits. With the controller's 16 and the cable's 4,*<Ref id="C10276" /> *368 circuits, not counting those of the Field Generators. UV motors: 88 × 4 + 32 = 384.*
+
+Put Base Casings on autocraft as soon as the Wetware Mainframe is stable. It's the longest item.<Conseil />
+
+### Modules
+
+MK-I to MK-V motors open 6, 12, 15, 18 then 24 slots.<Ref id="C10285" /> Extending the structure needs MK-III motors.<Ref id="C10284" /> Power comes in through the center, but each module keeps its own buses and hatches.<Ref id="Q10275" />
+
+| Module | Motor | Voltage | What it does |
+|---|---|---|---|
+| Miner MK-I | MK-I<Ref id="C10287" /> | UV | mines chosen asteroids; research on the Void Miner III<Ref id="C10294" /> |
+| Miner MK-II | MK-II<Ref id="C10288" /> | UHV | opens Europium, Cosmic Neutronium, Infinity Catalyst<Ref id="C10302 C10303 C10304" /> |
+| Assembler MK-I | MK-I<Ref id="C10291" /> | UHV | lapotron orbs, optical components<Ref id="Q10277" />; UV and UHV parts<Ref id="C10296" /> |
+| Pump MK-I | MK-II<Ref id="C10289" /> | UHV | planetary fluids; needs an Infinite Fluid Drilling Rig<Ref id="C10295" /> |
+
+The Pump MK-I and Assembler MK-I recipes are at UEV voltage.<Ref id="C10321 C10322" /> So start with the Miner MK-I, at UHV voltage.<Ref id="C10323" />
+
+**Pumping** is counted per parallel: 1,568,000 L/s of Deuterium,<Ref id="C10306" /> 240,000 L/s of Tritium,<Ref id="C10307" /> 896,000 L/s of Liquid Oxygen,<Ref id="C10308" /> for about one UHV amp.<Ref id="C10290" />
+
+### Running a mining module
+
+1. **Make a drone.** The LV one is made in the LV assembler, with 8 titanium drill heads.<Ref id="C10297" /> From EV on, it goes through the Assembly Line and research.<Ref id="C10298" />
+2. **Put it in a normal Input Bus** or in the module's controller. An ME bus is ignored for the drone.<Ref id="C10309" /> It isn't consumed.<Ref id="Q10281" />
+3. **Supply the drill heads and rods** of the material asked for in NEI.
+4. **Bring computation and plasma**: 825 L of Helium per operation and per parallel.<Ref id="C10292" />
+5. **Set the distance**, from 0 to 300.<Ref id="C10293" /> It decides the possible asteroids; if there are several, the draw follows their weight.
+
+| Asteroid | Distance | Drones | Contents |
+|---|---|---|---|
+| Platline | 10-50 | HV to ZPM | platinum, palladium, iridium, osmium<Ref id="C10299" /> |
+| Tungsten-Titanium | 60-200 | LV to LuV | tungsten, titanium, neodymium, molybdenum<Ref id="C10305" /> |
+| Niobium | 30-160 | IV to UHV | niobium, quantium, ytterbium, yttrium<Ref id="C10301" /> |
+| Naquadah | 50-150 | IV to UV | Naquadah, enriched and Naquadria earths<Ref id="C10300" /> |
+
+<Recommande>
+
+- A shopping list per planet, which also covers the plates of the next rockets.
+- A multiblock drill on every trip: it keeps its chunks loaded.<Ref id="C10261" />
+- Void Miner I as soon as Europium flows, then Neon.<Ref id="C10311" />
+- The elevator from fusion MK III, before the T8 rocket.<Conseil />
+
+</Recommande>
+
+<AEviter>
+
+- The Astro Miner: it loses half the ore or more.<Ref id="Q10252" />
+- The Cargo Rocket: the quest itself doubts it's useful.<Ref id="Q10251" />
+- Leaving for a station with no way back.<Ref id="Q10246" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | What to do |
+|---|---|---|
+| Instant death on Venus | Incomplete Spacesuit armor | Wear all four pieces.<Ref id="Q10238" /> |
+| The Oxygen Sealer won't seal | Leak, block above, or not enough air | Clear the top, wait 5 s.<Ref id="Q10242 Q10243" /> |
+| The remote base stops when you leave | Chunk unloaded | Place an anchor.<Ref id="Q1116" /> |
+| The mining module doesn't see the drone | Drone in an ME bus | Put it in a normal bus.<Ref id="C10309" /> |
+
+## Sources
+
+<Sources />

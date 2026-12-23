@@ -1,0 +1,97 @@
+---
+title: Troubleshooting
+description: From symptom to fix, for an AE2 network in 2.9 that stops responding.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: find the failure by always following the same order.
+- **Remember**: power, then channels, then storage, then crafting. A power failure imitates all the others. <Conseil />
+- **Tools**: the Network Tool for consumption, the Network Visualization Tool for the layout of channels.<Ref id="Q19 Q212" />
+
+## The four questions
+
+1. **Does the network have power?** Click it with the Network Tool. Compare the reserve and the consumption.<Ref id="Q212" />
+2. **Does the device have a channel?** Look at the lines on the Smart Cable that serves it.<Ref id="Q22" />
+3. **Does storage accept the item?** Green, there is space left. Orange, there is no free type left.<Ref id="Q223 Q214" />
+4. **Is a CPU free?** A busy CPU refuses any other order.<Ref id="C58" />
+
+Stop at the first "no" answer. That is the one to fix.
+
+## Nothing works
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| Everything went dark after placing a device, without a controller | The 9th channel brings down the whole network<Ref id="C08" /> | Remove it, then place an ME Controller |
+| Everything went dark after placing a controller or a bridge | Two controller groups on one network: no channels<Ref id="C06 C54" /> | Remove one of the two, or split into two networks |
+| The controller turned off after an expansion | A block is flanked on two axes<Ref id="C04 C05" /> | Go back to a column, a ring or a frame |
+| The network goes off in jolts | The power reserve is too small for the spikes<Ref id="G101" /> | Add an Energy Cell<Ref id="Q05" /> |
+| It takes time to turn back on | It waits for 30 stable ticks<Ref id="C121" /> | Normal. If it keeps happening, the power supply is too weak |
+
+## A device stays off
+
+<Schema id="panne-neuvieme" quantites={false} legende="First view, nine devices on a cable that carries eight channels. Second view, the same nine spread over several branches of a trunk." />
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| A single device off at the end of a branch | The normal cable already has its 8 channels<Ref id="C01" /> | Open a new branch |
+| A whole trunk is full | 32 channels at most per controller face<Ref id="C02" /> | Start from another face |
+| A nearby device is off, a farther one works | Two groups touch and their channels mix<Ref id="C56 G13" /> | Leave an empty space between them |
+| A bus refuses to be placed | The cable is dense<Ref id="C25 C26" /> | Add a piece of normal cable |
+| Two cables do not join | Their colors differ<Ref id="C36" /> | Same color, or a Fluix cable between the two |
+| A P2P Tunnel gives no channels | It runs inside another ME P2P<Ref id="C17" /> | Start it from the controller |
+| The Wireless Connector refuses the link | The two blocks are in different dimensions<Ref id="C20" /> | Take a [Quantum Bridge](/en/ae2/relier-des-bases/) |
+
+<Schema id="panne-contact" quantites={false} legende="ME Drives side by side link the two branches. Channels then go from one to the other." />
+
+## Storage misbehaves
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| There are bytes left, but a new item is refused | The 63 types are taken<Ref id="C40 Q214" /> | Add a cell |
+| A filtered item no longer goes anywhere | A Sticky Card forbids the surplus elsewhere<Ref id="C39" /> | Expand this storage or remove the card |
+| Bulk stays in the general cells | It was there before the new priority<Ref id="G402" /> | Run the cells through an ME IO Port |
+| Items disappear | An unpartitioned Void Cell has too high a priority<Ref id="Q400 G404" /> | Partition it |
+| The main network does not see the subnet | The link Interface keeps a stock<Ref id="C901" /> | Clear its configuration |
+
+Priorities and partitions are detailed in [Storage](/en/ae2/stockage/), links in [Subnets](/en/ae2/sous-reseaux/).
+
+## Autocrafting gets stuck
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| The Start button is greyed out | An ingredient is missing, or no CPU fits<Ref id="C513 C514" /> | Read the Missing line, then free a CPU |
+| The CPU does not form | A hole in the cuboid, or another CPU touching it<Ref id="C502 C503" /> | Plug it with a Crafting Unit, or move them apart |
+| The order stays waiting at the end | The product did not get into the network<Ref id="G12" /> | Return through an ME Interface or Import Bus, never through a Storage Bus |
+| The machine got everything but does not start | Wrong circuit in the Ghost Circuit Slot<Ref id="C621" /> | Fix the circuit |
+| The Interface no longer pushes anything | An old batch could not get in completely<Ref id="C623" /> | Empty the machine's inputs |
+| Two recipes mix | Blocking Mode ignores circuits and molds<Ref id="C602" /> | One machine per circuit number |
+| A Level Maintainer stays Idling below the threshold | No free CPU<Ref id="C1008" /> | [Reserve a CPU for it](/en/ae2/stocks-minimum/) |
+
+## Recommended
+
+<Recommande>
+- **Note the last thing you placed.** It is almost always the one. <Conseil />
+- **Undo one step at a time**, then look at the Smart Cables before going on. <Conseil />
+- **Cut the network in two** for a failure you cannot find: unplug one trunk, then the other. <Conseil />
+- **Read the CPU screen.** It gives the reason for the wait.<Ref id="C632" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Adding a controller to get more channels.** Separate from the first one, it shuts everything down.<Ref id="C06" />
+- **Breaking an ME Drive to see.** The problem is rarely there, and you lose your reference point. <Conseil />
+- **Cancelling an order before emptying the machine.** Its ingredients stay inside and block the next one. <Conseil />
+</AEviter>
+
+## Sources
+
+<Sources />

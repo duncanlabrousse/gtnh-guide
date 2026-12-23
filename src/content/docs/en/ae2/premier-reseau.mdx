@@ -1,0 +1,127 @@
+---
+title: First network
+description: The quest book prerequisites, the block list and the placement order for your first ME network in 2.9, then the move to the ME Controller.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: central storage you can browse from an ME Terminal. It's the base for everything else.
+- **Recommended tier**: EV. The AE2 chapter opens after the "Tier 4 (EV)" quest.<Ref id="Q200 Q17" />
+- **Prerequisites**: the four presses, Certus Quartz, Fluix and a lot of Titanium.<Ref id="Q202 Q203" />
+- **Remember**: start without a controller, with 8 channels. Add the ME Controller before the 9th device.
+
+If the words channel, type or AE mean nothing to you, read [Understanding AE2](/en/ae2/comprendre/) first.
+
+## What the quest book asks of you
+
+No recipe is detailed here: check them in NEI. Here's the path, in quest order.
+
+| Step | What you need | Where to find it |
+|---|---|---|
+| 1. Presses | Inscriber Calculation Press, Engineering Press, Logic Press and Silicon Press<Ref id="Q202 C206 C209 C210 C207" /> | Sky Stone Chest at the heart of meteorites, or crafting in EV<Ref id="Q201" /> |
+| 2. Certus Quartz | GregTech ore<Ref id="C200 C204" /> | Quartzite veins in the Nether, between Y 80 and 120<Ref id="Q204" /> |
+| 3. Charged Certus Quartz | Certus and redstone dust, then Autoclave<Ref id="Q205" /> | Or a Charger, slower<Ref id="Q205" /> |
+| 4. Fluix Crystal | Redstone, Nether Quartz and Charged Certus Quartz Crystal<Ref id="Q207" /> | Machine: check in NEI |
+| 5. Processors | 8 Logic, 8 Calculation and 8 Engineering Processors<Ref id="Q209" /> | Inscriber, Advanced Inscriber or GregTech Assembler<Ref id="Q208" /> |
+| 6. Cells | A storage component and an ME Storage Housing<Ref id="Q216" /> | The same tier 1 processor works for 1k and 4k<Ref id="Q215" /> |
+
+### Meteorites and presses
+
+- Meteorites spawn in the Overworld and in dimension 29, dressed in Mars blocks.<Ref id="C202 C203" />
+- Presses are enabled in them.<Ref id="C201" /> A chest doesn't necessarily contain one: plan on searching several.<Ref id="G200" />
+- The Meteorite Compass gives you the chunk, not the exact spot.<Ref id="Q217" /> Its quest is part of the AE2 chapter, so EV.
+- Didn't find them all by the time you reach EV? Missing presses can be crafted.<Ref id="Q201" />
+
+### The Charger and the Inscriber
+
+The Charger gets power from the top or bottom, from a GregTech cable or an AE2 cable.<Ref id="C205 Q206" />
+The Inscriber is slow and only processes one item at a time. The GregTech Assembler is much faster, but needs a fluid and more power.<Ref id="Q208" />
+
+## The block list
+
+The first diagram, below, shows the quantities. You need:
+
+- **1 Energy Acceptor**: the power input.<Ref id="Q102" />
+- **1 Energy Cell**: the reserve, 2,000,000 AE.<Ref id="Q05" />
+- **2 ME Drives** and some **1k or 4k** cells.<Ref id="Q211" />
+- **1 ME Terminal**, crafted from an Illuminated Panel.<Ref id="Q218" />
+- **4 cables.** The diagram shows ME Smart Cables. The quest book's ME Glass Cable carries the same 8 channels.<Ref id="Q07" />
+- **1 ME Storage Bus**, optional, to read an existing chest. See [Storage](/en/ae2/stockage/).
+- **1 Network Tool** to read the power draw.<Ref id="Q212" />
+
+## Build: without a controller
+
+<Schema id="premier-sans-controleur" legende="Four devices using channels: two ME Drives, an ME Terminal and an ME Storage Bus facing the chest. Four channels are left." />
+
+1. **Place the Energy Acceptor** and hook your EU cable to it.
+2. **Put the Energy Cell against it.** It doesn't take power on its own: it has to touch the network.<Ref id="Q101" />
+3. **Run four cables** from the other side of the Energy Acceptor.
+4. **Place the two ME Drives** against the cable, then slot the cells in.
+5. **Place the ME Terminal** on a free face of the cable, at eye height.
+6. **Optional: the ME Storage Bus**, at the end of the line, against a chest.
+
+This network has no ME Controller. So it has 8 channels in total, and it uses 4.<Ref id="C07" />
+The quest book builds the same thing smaller: one Drive, a cable on top, a terminal.<Ref id="Q210" />
+
+## The first test
+
+1. **Look at the ME Drives.** Each cell has its own light. Green: the cell still has room. Black: no channel, or no power.<Ref id="Q223 Q213" />
+2. **Open the ME Terminal** and drop in a stack. It should show up in the list, then come back out.
+3. **Click the network with the Network Tool** and write down the power draw.<Ref id="Q212" />
+4. **Cut your EU cable for ten seconds.** The network should stay on thanks to the Energy Cell.
+
+What to expect: two ME Drives, four 4k cells and one ME Terminal draw (2 × 2 + 4 × 1 + 0.5) × 10 = 85 AE/t, which is 42.5 EU/t.<Ref id="C115 C116 C208 C117 C12 C13" /> The ME Storage Bus adds to it: read its share on the Network Tool.
+
+## Moving to the ME Controller
+
+Without a controller, the 9th device using a channel doesn't just stay off: **the whole network loses its channels**.<Ref id="C08" /> So place the ME Controller first.
+
+<Schema id="premier-avec-controleur" legende="The same network. The ME Controller has slid in between the Energy Acceptor and the cable. Its south face opens a second branch: ten devices served, on two cables of 8." />
+
+1. **Shift your line by one block** and place the ME Controller between the Energy Acceptor and the first cable.
+2. **Keep the Energy Acceptor.** The controller also accepts power, but its faces are better used for channels.<Ref id="Q219" />
+3. **Open one branch per face.** Each face gives up to 32 channels, but a normal cable only carries 8.<Ref id="C02 C01" />
+4. **Stop each branch at 8 devices**, then start from another face.
+5. **Redo the first test.** One ME Controller block adds 30 AE/t, which is 15 EU/t.<Ref id="C11 C12" />
+
+A network accepts only one controller.<Ref id="Q01" /> To go past 8 channels per face, you need dense cable: that's the topic of [Controller and cabling](/en/ae2/controleur-et-cablage/).
+
+## Recommended
+
+<Recommande>
+- **Pick up presses as soon as you come across a meteorite**, well before EV. The quest book advises it as early as the Stone Age.<Ref id="Q201" />
+- **Start with 1k or 4k cells.** The 16k and 64k wait for the EV Assembler quest.<Ref id="Q211 Q222" />
+- **An Energy Cell from day one.** It takes no channel.<Ref id="Q05" />
+- **ME Smart Cables if you can afford them.** They show the channels in use. They cost more.<Ref id="Q22" />
+- **Leave a free block around your future controller.** You'll open other faces very quickly. <Conseil />
+- **Get your Titanium ready before you start.** The quest book warns you: you need a lot of it.<Ref id="Q203" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Building your storage on an ME Chest.** The quest book is clear: on its own, it gives you nothing more than a chest.<Ref id="Q221" />
+- **Connecting a 9th device without a controller.** You lose the other eight along with it.<Ref id="C08" />
+- **Powering the controller directly out of habit.** You give up a 32-channel face.<Ref id="Q219 C02" />
+- **Placing a second controller further away "to get more channels".** A network only accepts one.<Ref id="Q01" />
+- **Underestimating the bill.** Even this small network draws power constantly.<Ref id="Q103" />
+</AEviter>
+
+## Common pitfalls
+
+- **Black lights everywhere.** Check the power, then count your devices: past 8 without a controller, nothing has a channel anymore.<Ref id="Q213 C08" />
+- **The Smart Cable shows the same lines everywhere.** Without a controller, it shows the network total, not the cable's load.<Ref id="G16" />
+- **Orange light on a cell.** It has no free type left, even if bytes remain.<Ref id="Q214" />
+- **The Charger doesn't fill up.** The cable is on a side. It has to come in from the top or bottom.<Ref id="C205" />
+- **No press in the chest.** It's a chance, not a guarantee. Look for another meteorite or craft the press in EV.<Ref id="G200 Q201" />
+
+## Sources
+
+<Sources />

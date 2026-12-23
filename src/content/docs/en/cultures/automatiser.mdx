@@ -1,0 +1,239 @@
+---
+title: Automating crops
+description: Crop Manager, Crop Breeder and Industrial Farm in GTNH 2.9, with the step by step build, the AE2 subnet, the stock cap and the flow rate math.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it does**: takes you from a hand-tended field to a farm that fills your AE2 network and stops on its own.
+- **Recommended tier**: Crop Manager from LV. Industrial Farm (IF) from MV, really worth it in EV. <Conseil />
+- **Requirements**: an **analysed** seed, preferably at 31/31/31. See [CropsNH: the basics](/en/cultures/bases/).
+- **Remember**: a single EV IF full of Titania gives about 16,000 leaves per hour. The real issue is not the flow rate, it is the cap.
+
+## Which machine for what
+
+| Machine | From | Role | Source |
+|---|---|---|---|
+| **Crop Manager** | LV | Harvests, waters, fertilizes and weeds a field | <Ref id="C8000 C8004 C8005" /> |
+| **Crop Breeder** | LV | Crosses two or more seeds through an exact recipe | <Ref id="C8013 C8016" /> |
+| **Seed Generator** | LV | Copies a seed with Enriched Fertilizer | <Ref id="C8010 Q8009" /> |
+| **Industrial Farm** | MV | Grows hundreds of seeds in a multiblock | <Ref id="C8023 C8027" /> |
+| **Crop Gene Extractor, Crop Synthesizer** | EV | Make a seed with UU-Matter and Data Orbs | <Ref id="Q8011" /> |
+
+:::caution[The Extreme Industrial Greenhouse no longer takes these seeds]
+Many guides still recommend it. In 2.9, the Industrial Farm replaces it for all CropsNH crops.<Ref id="Q8012" /> The code even ejects old IC2 seeds.<Ref id="C8055" /> It is only used for ordinary plants now, like wheat.
+:::
+
+## The Crop Manager
+
+It sits in the field and works around itself. Its recipe needs Robot Arms, a Sensor, a Machine Hull and an Input Hatch of the tier.<Ref id="C8009" />
+
+| Tier | Field covered | Harvest bonus |
+|---|---|---|
+| LV | 11 × 11 | 5% |
+| MV | 15 × 15 | 10% |
+| HV | 19 × 19 | 15% |
+| EV | 23 × 23 | 20% |
+| IV | 27 × 27 | 25% |
+
+*Math: radius 3 + 2 × tier, so 11 for EV and 2 × 11 + 1 = 23.*<Ref id="C8000 C8001" />
+
+1. **Place it in the center of the field**, under a roof: it hates rain.<Ref id="Q8010" />
+2. **Open the interface and turn on water, fertilizer and Weed-EX.** Only harvesting is on at first.<Ref id="C8004 C8005" />
+3. **Bring water** through a pipe, and fertilizer into its inventory.
+4. **Empty its output.** When full, it stops harvesting.<Ref id="C8007" />
+
+It fills water and fertilizer up to 200.<Ref id="C8006 C8008" /> It is what lets you raise stats without losses.
+Each harvest costs one eighth of the tier voltage, each care action one thirty-second.<Ref id="C8002 C8003" />
+
+**You should see**: mature crops starting over, and the harvest in the machine.
+
+## Crossing and copying seeds
+
+**The Crop Breeder** succeeds 40% of the time in LV, plus 10% per tier: 70% in EV.<Ref id="C8013 C8014" /> A failure destroys the parents.<Ref id="Q8013" /> Below HV, its tank is too small for a 31/31/31 seed.<Ref id="C8015" />
+
+**The Seed Generator** copies with no risk. It asks for 36 L of Enriched Fertilizer per stat point.<Ref id="C8010" />
+
+- A 31/31/31 copy costs 3,348 L. *Math: 36 × 93 = 3,348 L.*
+- Metal crops also require one catalyst per copy: for Titania, 1 Titanium Dust, 2 Rutile Dust or 2 Ilmenite Dust.<Ref id="C8059 C8060" />
+- You need HV tier: the tank is too small before that.<Ref id="Q8009 C8011" />
+- A few seeds are refused and require the Crop Synthesizer.<Ref id="C8012" />
+
+**The cheapest option** is still a field with a Crop Manager, fertilizer above 100 and double crop sticks: two parents at 31 give children at 31, without Enriched Fertilizer. <Conseil />
+
+## Enriched Fertilizer
+
+In the MV Mixer: 1,000 L of Fertilizer, 3 Magnesium Dust, 2 Calcium Dust, 1 Saltpeter Dust and 1 Sulfur Dust give 1,000 L.<Ref id="C8050" /> You can replace the magnesium with 3 Phosphate Dust.
+A solid Fertilizer gives 144 L in the Fluid Extractor.<Ref id="C8051" /> The enriched version is ten times stronger.<Ref id="C8052" />
+
+## The Industrial Farm
+
+A multiblock 5 wide and 4 high. Its length depends on the tier: a front row, a back row, and slices between the two.
+
+| Seed Beds | Slices | Seeds | Base EU/t | Water per cycle |
+|---|---|---|---|---|
+| MV | 1 | 225 | 120 | 88 L |
+| HV | 2 | 361 | 480 | 142 L |
+| EV | 3 | 529 | 1,920 | 207 L |
+| IV | 4 | 729 | 7,680 | 285 L |
+
+*Math: 23 × 23 = 529 seeds in EV; 529 × 100 ÷ 256 = 207 L.*<Ref id="C8026 C8027 C8028" /> A cycle lasts 5 seconds.<Ref id="C8020" />
+
+The farm always counts the sky, and water and fertilizer at maximum if you supply them.<Ref id="Q8003" />
+
+### The parts
+
+- **Bricked Agricultural Casing**, in the MV Assembler: 1 Aluminium Frame Box, 4 Hemp Hurds, 1 Quicklime and 1,000 L of water.<Ref id="C8044" />
+- **Hemp Hurd**: Hemp Stem in the Macerator.<Ref id="C8045" /> So you need Hemp: Flax + Papyrus.<Ref id="C8046" />
+- **Seed Bed**: 3 Fertilized Dirt, 2 circuits, 1 Machine Hull, 2 pipes and 1 Input Hatch of the tier.<Ref id="C8048" /> Fertilized Dirt is made in the LV Chemical Reactor: 1 Dirt, 2 Fertilizer and 1,000 L of water.<Ref id="C8068" />
+- **Glass**: its tier must equal or exceed that of the Energy Hatch.<Ref id="C8061" /> Ordinary glass counts as HV. In EV, AE2 Quartz Glass is enough.<Ref id="C8062 C8070" /> Use only one glass tier.
+- **Controller**: its recipe contains an MV Crop Manager.<Ref id="C8047" />
+
+**For an EV farm**: 9 EV Seed Beds, 12 glass, 3 upgrades or Wood Frame Boxes, and 30 Bricked Agricultural Casings with 5 hatches.<Ref id="C8064 C8021" /> These casings take 120 Hemp Hurds: start the Hemp early.
+*Math: 14 blocks in front, 15 behind, 2 per slice, so 35; 35 - 5 hatches = 30; 30 × 4 = 120.*
+
+### Building it step by step
+
+<Schema id="cultures-industrial-farm" legende="The cyan network is your main network, the green one belongs to the farm. The textures of the CropsNH parts are generic." />
+
+1. **Front row.** The controller is in the center, on the second layer.<Ref id="C8022" />
+2. **Three slices** behind it. Per slice: 3 Seed Beds between 2 casings on the second layer, 4 glass above, an upgrade or a Wood Frame Box on top.<Ref id="C8021 C8025 Q8008" />
+3. **Back row** in casings.
+4. **Hatches**, on the front or back face only: 1 Energy Hatch, 1 Maintenance Hatch, 1 water Input Hatch, 1 fertilizer Input Hatch, 1 Output Bus.<Ref id="C8024" />
+5. **Add an Input Bus** if you want to load seeds in batches.
+
+**You should see**: the structure validated in the controller interface.
+
+### Loading the seeds
+
+1. **Input mode.** Put in the seeds and **one sub-soil block per seed**. Without that block, the seed does not go in.<Ref id="Q8000 Q8001 C8030" />
+2. **Farm mode.** Production starts.
+3. **Output mode** to take the seeds back, for example before putting in better ones.
+
+For Titania, a full EV farm needs 529 titanium, ilmenite or rutile blocks or ores. Start with 64 and top up. <Conseil />
+
+The farm consumes as much half empty as full.<Ref id="C8031 Q8002" /> And without water, it stops.<Ref id="C8036" /> Fertilizer is optional.<Ref id="C8037" />
+
+## Expected flow rate
+
+Items per cycle = seeds × items per harvest × growth fraction.
+
+1. **Items per harvest** = (1 + (Gain + 1)%) × 0.95 to the power of the tier × 1.03 to the power of Gain × (1 + 0.2 × Seed Bed tier).<Ref id="C8033 C8029" />
+2. **Growth fraction** = (100 ÷ 256) ÷ number of growth steps of the crop.<Ref id="C8032" />
+
+**Titania 31/31/31 in an EV farm, with no upgrade or biome.** Score 27, so speed 37 × 145% = 53. It takes 1,800 ÷ 53 = 34 steps.<Ref id="C8056" />
+
+*Math: 1.32 × 0.630 × 2.50 × 1.8 = 3.74 leaves; (100 ÷ 256) ÷ 34 = 1.15%; 529 × 3.74 × 1.15% = 22.75 per cycle, × 720 cycles = 16,400 per hour.*
+
+| Titania, EV farm | Leaves per hour |
+|---|---|
+| 1/1/1 seeds | 985 |
+| 31/31/31 without fertilizer | 8,800 |
+| 31/31/31 with fertilizer | 16,400 |
+| With one liked biome | 24,200 |
+| With two liked biomes | 30,900 |
+| With 3 Growth Acceleration Units | 65,500 |
+
+Stats matter more than anything: × 17 between 1/1/1 and 31/31/31.
+
+Other crops in an EV farm, same math, with fertilizer and no biome:
+
+| Crop | Per hour |
+|---|---|
+| Bauxia | 34,200 leaves |
+| Oil Berry | 46,800 berries |
+| Scheelinium | 8,200 leaves |
+| God of Thunder | 8,200 leaves |
+| Platina | 3,500 leaves |
+
+**What the EV farm eats**: 149,000 L of water and 15,100 L of Enriched Fertilizer per hour.
+*Math: 207 × 720 = 149,040 L; 21 × 720 = 15,120 L.*
+
+### Upgrades
+
+One per slice, so three in EV. They must be of the **same tier as the Seed Beds**.<Ref id="Q8008" />
+
+| Upgrade | Effect | Limit | Source |
+|---|---|---|---|
+| Growth Acceleration Unit | + 100% growth, + 125% base energy | None | <Ref id="C8038 C8039" /> |
+| Fertilization Unit | Growth × 1.5 and harvest × 1.28 in EV, so flow rate × 1.9, but 207 L of Enriched Fertilizer per cycle instead of 21 | 1 | <Ref id="C8042 C8069 Q8004 Q8005" /> |
+| Advanced Harvesting Unit | + 20% harvest | 2 | <Ref id="C8040 Q8006" /> |
+| Environmental Enhancement Unit | Adds one biome per Environmental Module | 2 | <Ref id="C8041 C8054" /> |
+| Overclocked Growth Acceleration Unit | Overclock | ZPM at least | <Ref id="C8043" /> |
+
+The biome module goes in with the **machine off**.<Ref id="Q8007" /> The base module costs 4 casings and 1 MV circuit.<Ref id="C8067" /> For Titania, take the HOT module, with 8 Lava Cells, then SAVANNA, with 8 acacia saplings.<Ref id="C8049 C8066 C8071" />
+
+**Count the energy.** Three Growth Acceleration Units bring an EV farm to 9,120 EU/t. An EV Energy Hatch accepts 2 A, so 4,096 EU/t: you need three.<Ref id="C8039 C8065" />
+*Math: 1,920 × (1 + 3 × 1.25) = 9,120 EU/t; 9,120 ÷ 4,096 = 2.2.*
+
+## Integrating it into AE2
+
+A farm does not know how to stop: the storage has to block it. The principle is that of [subnets](/en/ae2/sous-reseaux/).
+
+1. **Output Bus (ME)** at the back of the farm, connected to a cable of another color.<Ref id="C800" />
+2. **Local ME Drive** with a single 1k cell, partitioned to the leaf. It stops at 8,128 leaves.<Ref id="C400 C404 C412" />
+3. **ME Interface** of the subnet, with nothing configured in it. If set, it would only show its own slots.<Ref id="C901" />
+4. **Storage Bus** of the main network on this Interface, read only. Your leaves show up in your terminal.<Ref id="C902" />
+5. **Quartz Fiber** between the two cables for power.<Ref id="C905" />
+6. **Do not touch the voiding setting** of the farm: by default, it throws nothing away.<Ref id="C8034 Q802" />
+
+*Math for the cap: (1,024 - 8) × 8 = 8,128 items.*
+
+**What happens when the cell is full**: the Output Bus still holds 1,600 items, then refuses.<Ref id="C812 C818" /> The farm stops on a full output, without losing any harvest.<Ref id="C8035" /> It starts again as soon as you consume.
+
+Channel cost: **only one** on the main network, for the Storage Bus.<Ref id="C27" />
+
+**You should see**: the leaf count climbing in your terminal, then freezing around 8,128, and the farm stopped.
+
+:::tip[A finer cap]
+You can also cut the machine with a signal: a Level Emitter in "below" mode and a Machine Controller Cover on the controller.<Ref id="C1017 C1035" /> The farm then stops before drinking water for nothing.
+:::
+
+## Processing the harvests
+
+| Harvest | Processing | Source |
+|---|---|---|
+| Titania | 4 leaves + 1,536 L of Phthalic Acid + circuit 1 in the EV Forge Hammer: 4 purified titanium ores | <Ref id="C8057" /> |
+| Titania and rutile | 1 leaf + 1 crushed ore + water in the Chemical Reactor: 4 purified ores | <Ref id="C8058" /> |
+| Other leaves | See [Which seeds to grow](/en/cultures/graines/) | |
+
+Run these recipes on demand, with a pattern or an ME Level Maintainer. See [Minimum stock](/en/ae2/stocks-minimum/). Keep raw leaves in reserve: they serve two recipes. <Conseil />
+For water and fertilizer, one Super Tank per fluid is enough. See [Liquid storage](/en/montages/reserves-de-liquides/).
+
+## Recommended
+
+<Recommande>
+- **Raise the stats before building the IF.** The gain is 17 to 1.
+- **One EV farm on Titania, then one on Scheelinium.** Two EV farms cover titanium and tungsten. <Conseil />
+- **A biome before acceleration.** A module adds 48% flow rate, for 50% more energy.<Ref id="C8063" /> Three Growth Acceleration Units multiply the flow rate by 4 and the energy by 4.75. <Conseil />
+- **One subnet per farm.** Each harvest keeps its own cap. <Conseil />
+- **Keep a reserve of perfect seeds** outside the farm. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Plugging the Output Bus (ME) into the main network.** 16,000 leaves per hour fill your disks fast.
+- **Building an Extreme Industrial Greenhouse** for CropsNH seeds.<Ref id="Q8012" />
+- **Mixing tiers** between Seed Beds and upgrades.<Ref id="Q8008" />
+- **Running an almost empty farm.** It consumes as much as a full one.<Ref id="C8031" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **Seeds do not go in.** Not analysed, sub-soil missing, or machine left in Farm mode.<Ref id="C8053 Q8001 Q8000" />
+- **The farm stops.** Check the water first, the output next.<Ref id="C8036 C8035" />
+- **Flow rate halved.** The fertilizer is empty: the farm carries on without warning.<Ref id="C8037" />
+- **The Crop Manager does not water.** The button is off by default.<Ref id="C8005" />
+- **The biome module does not fit.** Turn off the machine.<Ref id="Q8007" />
+
+## Sources
+
+<Sources />

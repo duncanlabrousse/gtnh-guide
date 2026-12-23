@@ -1,0 +1,182 @@
+---
+title: Controller and cabling
+description: Set up an ME Controller and its cabling in 2.9 without ever running out of channels.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: the ME Controller hands out channels. Without it, your network stops at 8 channels.<Ref id="C07" />
+- **Recommended tier**: EV, where the quest book starts AE2.<Ref id="Q17" />
+- **Prerequisites**: AE2 unlocked. Recipes and quantities: check in NEI.
+- **Remember**: one controller face → one dense cable → four groups of 8 devices.
+
+References like <Ref id="C01" /> lead to the source at the bottom of the page. The <Conseil /> label marks a player opinion.
+
+## The rules
+
+| Element | Limit | Source |
+|---|---|---|
+| Normal cable (Glass, Covered, Smart) | 8 channels | <Ref id="C01" /> |
+| Dense cable | 32 channels | <Ref id="C01" /> |
+| One controller block face | 32 channels | <Ref id="C02" /> |
+| Controller size | 7 × 7 × 7 blocks | <Ref id="C03 Q01" /> |
+| Controllers per network | a single group of blocks | <Ref id="Q01" /> |
+| Network without a controller | 8 channels in total | <Ref id="C07" /> |
+
+Without a controller, the 9th device using a channel isn't the only one left in the dark: **the whole network loses its channels**.<Ref id="C08" />
+
+### What uses a channel?
+
+| Takes 1 channel | Takes none |
+|---|---|
+| ME Drive<Ref id="C28" /> | Cables |
+| ME Interface, block or flat part<Ref id="C29" /> | Molecular Assembler<Ref id="Q16" /> |
+| Import, export and storage buses, Level Emitter<Ref id="C27" /> | Energy Cell<Ref id="Q05" /> |
+| Terminals and monitors<Ref id="C31" /> | Quartz Fiber<Ref id="C48" /> |
+| Each end of a P2P Tunnel<Ref id="C15 C27" /> | ME Toggle Bus<Ref id="C52" /> |
+| Crafting CPU: 1 for the whole multiblock<Ref id="C30" /> | Wireless Connector and Wireless Hub<Ref id="C18 Q03" /> |
+| GregTech ME buses and hatches<Ref id="Q08 C34" /> | |
+
+### Where channels go
+
+The network starts from the controller. It walks dense cables first, then normal cables, then devices.<Ref id="C09" />
+
+A full-block device, like an ME Drive, also passes up to 8 channels to its neighbor.<Ref id="C01 C56" />
+That's handy for a small network. It causes errors as soon as two groups touch.
+
+## Shaping the controller
+
+A controller block can have a controller neighbor **on both sides along one axis only**.<Ref id="C04 Q01" />
+If it's hemmed in on two axes, it loses all its connections.<Ref id="C05" />
+The blocks it was linking then form separate controllers. If they stay joined by a cable, that's a conflict: no channels at all.<Ref id="C54 C06" />
+
+<Schema id="formes-controleur" quantites={false} legende="The red block is hemmed in both in width and in depth: it cuts out, and the four others no longer touch." />
+
+The simplest shape is the column. A column of N blocks offers 4 × N + 2 free faces:
+
+| Height | Free faces | Maximum channels |
+|---|---|---|
+| 1 block | 6 | 192 |
+| 3 blocks | 14 | 448 |
+| 5 blocks | 22 | 704 |
+| 7 blocks | 30 | 960 |
+
+*Math: free faces × 32.*<Ref id="C02" /> If you feed power through a face, take it off the count.
+
+## Build: 32 devices on one face
+
+<Schema id="dorsale-32" legende="16 ME Drives and 16 ME Interfaces, but any other device using a channel works. An empty block separates the groups so they don't touch." />
+
+1. **Place the ME Controller.** A single block is enough here. Leave room above to grow it into a column.
+2. **Power it.** Put an Energy Acceptor against one face, then an Energy Cell behind it. Hook your EU cable to the Energy Acceptor. The controller also accepts power directly, at the cost of a face.<Ref id="Q01" />
+3. **Run the trunk.** Start from another face with ME Dense Smart Cable.
+4. **Add four branches** of ME Smart Cable, perpendicular to the trunk. Leave the first block of each branch without a device.
+5. **Place 8 devices per branch**, four on each side. Never nine.
+6. **Check the light lines.** On a dense cable, one line is worth 4 channels: a full trunk shows eight.<Ref id="G11" />
+
+For 32 more devices, start over on another face of the controller.
+
+:::note[Verification]
+This layout is checked by an automated test on the site. It replays a simplified version of AE2's channel calculation: all 32 devices are served.
+:::
+
+## Going further: P2P Tunnels
+
+A dense trunk caps at 32 channels. A P2P Tunnel carries those 32 channels through **a single channel** of another cable.<Ref id="Q02" />
+
+- Each end takes 1 channel on the carrier cable.<Ref id="C15" />
+- So a normal carrier cable takes 4 full links, a dense cable 16.<Ref id="Q02" />
+- One input can have several outputs, but they share the same 32 channels.<Ref id="G09 C47" />
+- An ME P2P doesn't go through another ME P2P.<Ref id="C16 C17 Q02" />
+
+<Schema id="p2p-96" legende="In yellow, the carrier network. Each P2P Tunnel is the grey flat part: against the controller on one side, against a dense cable on the other. The white piece is the Quartz Fiber. 3 links, which is 96 channels in a thin cable." />
+
+1. **Build the carrier network**, with a cable in a color of its own. It must only join the rest through its P2Ps and its Quartz Fiber.
+2. **Place a P2P Tunnel on the face turned toward the controller**, one per batch of 32 channels. It's what separates the cable from the controller: color alone isn't enough.<Ref id="C57" />
+3. **Place the output P2Ps** at the other end, each facing a new dense cable.
+4. **Power the carrier** with a Quartz Fiber connected to the main network. It passes power, not channels.<Ref id="C48 Q07" />
+5. **Link them with a Memory Card**: Shift + right-click the input, right-click the output.<Ref id="G09 Q18" />
+
+Without a controller, a carrier stops at 8 ends, so 4 links.<Ref id="C07" /> Beyond that, give it its own ME Controller.
+On a carrier without a controller, Smart Cables show the network total, not the cable's channels.<Ref id="G16" />
+
+:::tip[Separate carrier or main network?]
+The quest book also describes P2Ps carried by the main network.<Ref id="Q02" />
+The separate carrier is easier to read back and troubleshoot. <Conseil />
+:::
+
+## Going further: wireless
+
+Wireless Connectors are part of AE2 in 2.9. A pair carries 32 channels and uses none.<Ref id="Q03 C18" />
+
+- Both blocks must be **in the same dimension**.<Ref id="C20" /> To change dimension, you need a Quantum Bridge.<Ref id="Q20" />
+- A Wireless Hub accepts 32 links, but still 32 channels in total.<Ref id="C19 Q04" /> In the quest book, it unlocks after reaching LuV. Recipe tier: check in NEI.
+- Two Hubs don't connect to each other.<Ref id="C24" />
+- The link drops when the chunk of one of the blocks unloads.<Ref id="C23" />
+
+Each block draws 10 + d × ln(d² + 3) AE/t, where d is the distance in blocks.<Ref id="Q03 C21 C22" />
+
+| Distance | Per block | For the pair |
+|---|---|---|
+| 20 blocks | about 130 AE/t | about 130 EU/t |
+| 50 blocks | about 401 AE/t | about 401 EU/t |
+
+*Math with 1 EU = 2 AE.*<Ref id="C13" />
+
+## What it costs in power
+
+The pack multiplies AE2 power draw by 10.<Ref id="C12 C14" /> The values below account for that.
+
+| Element | Idle draw | Source |
+|---|---|---|
+| One ME Controller block | 30 AE/t, which is 15 EU/t | <Ref id="C11 C12" /> |
+| A filled dense cable, per block | about 5 AE/t, which is 2.5 EU/t | <Ref id="C10 C12 C55" /> |
+| A Quantum Bridge, per complete ring | about 1,000 EU/t | <Ref id="Q20 C50" /> |
+
+So channels in transit cost power: 100 blocks of full trunk need about 250 EU/t.
+Yet at equal distance, a wireless pair draws more: about 401 EU/t at 50 blocks, against 125 for a full trunk.
+
+## Recommended
+
+<Recommande>
+- **A controller column.** It always respects the axis rule and grows upward, up to 7 blocks.<Ref id="C03 C04" />
+- **Groups of 8 devices**, each on its own branch. Their channels don't spill onto the next branch.<Ref id="G01 G13" />
+- **Smart Cables everywhere at first.** You see the channels in use without a tool.<Ref id="Q22" />
+- **One color per trunk.** Two different colors don't connect.<Ref id="C36" />
+- **One controller face per use**: storage, autocrafting, machines. A failure then stays in its area. <Conseil />
+- **One controller face kept free.** You'll always add another trunk. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **A second, separate controller on the same network.** AE2 goes into conflict and gives no channels to anything.<Ref id="C06" />
+- **Cable loops.** Channels go through dense cable first, then normal cables. Their path becomes hard to predict.<Ref id="C09 G01" />
+- **Two groups of Drives or Interfaces side by side.** They connect and mix their channels.<Ref id="C56 G13" />
+- **Fluix cable next to colored cables.** It connects to every color.<Ref id="Q07" />
+- **A full 3 × 3 plate, a cross or a big cube of controllers.** Blocks hemmed in on two axes cut out.<Ref id="C04 C05" />
+- **Long chains of dense cable on a server.** The quest book considers wireless lighter on TPS. It does cost more power, though.<Ref id="Q03" />
+</AEviter>
+
+## Common pitfalls
+
+- **The bus refuses to go on the dense cable.** That's normal: it needs a normal cable. Add one block of Smart Cable.<Ref id="C25 C26 Q06" />
+- **Everything shuts off after joining two bases.** You've probably connected two controllers. A Quantum Bridge extends the same network: it needs only one controller.<Ref id="C06 Q20" />
+- **The 9th device on a branch stays black.** Count the lines on the cable, then open a new branch on the trunk.<Ref id="C01" />
+- **The P2P is linked but nothing goes through.** Check that the carrier has power and that each end has its channel.<Ref id="C15" />
+- **You can't find the leak.** The Network Visualization Tool shows channels through walls.<Ref id="Q19" />
+
+:::caution[A number not to copy from the in-game guide]
+Its December 2026 version says 6 AE/t per controller block.<Ref id="G02" /> The pack's code and config give 30 AE/t.<Ref id="C11 C12 C14" />
+:::
+
+## Sources
+
+<Sources />

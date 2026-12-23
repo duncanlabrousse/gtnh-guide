@@ -1,0 +1,134 @@
+---
+title: Subnets
+description: Isolate a farm or a machine in its own AE2 network, and link it to the main network for a single channel.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: give a farm or a machine its own small network. The main network reaches it for one channel, without being flooded.<Ref id="G901" />
+- **Recommended tier**: from your first automatic farm, so from EV with AE2.<Ref id="Q17" />
+- **Requirements**: know how to count your channels. See [Controller and cabling](/en/ae2/controleur-et-cablage/).
+- **Remember**: the Storage Bus looks, the ME Interface shows. The network of the Storage Bus sees that of the Interface, never the other way around.
+
+## The principle: who sees what
+
+A subnet is a full AE2 network. It shares **no cable and no AE2 block** with the main one.<Ref id="G10" />
+Two builds let them communicate. In both, a part of one network faces an ME Interface of the other.
+
+| Build | What happens | Source |
+|---|---|---|
+| **Storage Bus** of network A facing an **ME Interface** of network B | A sees all of B's storage. It can put items in and take them out. | <Ref id="C900 C902 G900 Q900" /> |
+| The same, seen from B | B sees nothing of A's storage. | <Ref id="G901" /> |
+| The same, but the Interface keeps a stock | A now only sees the slots of that Interface. | <Ref id="C901 Q900" /> |
+| **ME Interface** of A, with its patterns, facing an **ME Interface** of B | Ingredients go straight into B's storage. | <Ref id="C904 Q905" /> |
+
+The link costs one channel on each side: one for the Storage Bus, one for the Interface.<Ref id="C27 C29" />
+An Interface pushes nothing into an Interface of its own network.<Ref id="C903" /> If nothing moves, your two networks may be only one.
+
+## When to build one
+
+- **A farm produces nonstop.** Its local storage fills up, then it stops. Your main storage stays clean.<Ref id="G08" />
+- **A multiblock has several inputs.** A single Interface of the main network feeds all its buses, for one channel.<Ref id="G905" />
+- **A device must not see everything.** The Advanced Stocking Input Bus (ME), for example, pulls in whatever it finds.<Ref id="Q10" />
+- **You want to sort** without pipes: see below.
+
+**Skip it** when a GregTech ME bus or hatch already does the job,<Ref id="Q08" /> or when a block ME Interface touches all the machines to serve.<Ref id="Q25" />
+Every subnet is one more build to troubleshoot. <Conseil />
+
+## Build: the local storage of a farm
+
+<Schema id="sous-reseau-ferme" legende="In green, the subnet. It only touches the main network, in cyan, through the Storage Bus and the Quartz Fiber, the white part." />
+
+1. **Place the subnet's ME Drive.** Partition its cells to the farm's products.<Ref id="G910" />
+2. **Attach an ME Interface to the farm's output**, on the same green cable. What it receives goes into the Drive.
+3. **Add a second, blank ME Interface.** No stock set in it, or the main network will only see its slots.<Ref id="C901 Q900" />
+4. **On the main side, place a Storage Bus facing this Interface.** Give it a higher priority than your main storage.<Ref id="G906" />
+5. **Power the subnet with a Quartz Fiber** placed between a green cable and a main network cable.<Ref id="Q24 C905" />
+6. **Check**: the products show up in your main terminal, and the Network Visualization Tool does not show the subnet with the main network.<Ref id="Q903" />
+
+When the local cells are full, nothing overflows into the main network: the farm waits.<Ref id="G08" />
+If it breaks when it backs up, put an Overflow Void Card in the cells: the excess is destroyed.<Ref id="G908 C915" />
+With several products, an Equal Distribution Card stops one of them from filling everything.<Ref id="G15" />
+
+Without a controller, a subnet has 8 channels.<Ref id="C07 G907" /> The one in the diagram takes three.
+
+## Build: a machine subnet
+
+<Schema id="sous-reseau-machine" legende="Generic multiblock. In green, two storage buses feed the Input Bus and the Input Hatch. Energy and maintenance hatches are not drawn. Main network: 3 channels in total." />
+
+1. **Send products out directly**: an Output Bus (ME) and an Output Hatch (ME) cabled to the main network.<Ref id="Q08" />
+2. **Run a green cable** with an ME Storage Bus facing the Input Bus. Facing the Input Hatch, it is an ME Fluid Storage Bus: see [Fluids](/en/ae2/fluides/).<Ref id="C918" />
+3. **Place a blank ME Interface** on this cable. It is the front door of the subnet.
+4. **On the main side, place a flat ME Interface** facing it, and put the patterns in it. The flat part does not connect the networks. Two block Interfaces side by side would merge them.<Ref id="G904" />
+5. **Add the Quartz Fiber.**<Ref id="Q24" />
+6. **For blocking mode, put an Advanced Blocking Card in the subnet's Interface.** Blocking then looks at the contents of the buses, not of the Interface.<Ref id="Q905 C917" /> In front of a single block machine, also set **Report Inaccessible Items** to **Yes** in its ME Storage Buses: otherwise its inputs stay invisible.<Ref id="C6005 C6006 C6007 C6008" />
+
+Ingredients pass through the green Interface without stopping there. They fall into the only storage of the subnet: the two buses.<Ref id="C904" />
+Later, the Crafting Input Bus (ME) replaces this build: see [Multiblocks](/en/ae2/multiblocs/).
+
+## Sorting without pipes
+
+A sorting subnet has no Drive. Its only storage is Storage Buses, each on a chest or a machine.<Ref id="G902" />
+
+- **Input**: an ME Interface or an Import Bus.
+- **Outputs**: one filtered Storage Bus per destination. The highest priority is served first.<Ref id="C37" />
+- **Catch-all**: one last unfiltered Storage Bus, at low priority. <Conseil />
+
+An Import Bus and an Export Bus alone move nothing: they need storage between them.<Ref id="G903" />
+
+## Isolating for good
+
+- **The Quartz Fiber passes energy, not channels**, and consumes nothing.<Ref id="Q907 C48 C906" />
+- **Color does not make a subnet.** Two colors do not connect, but a Fluix cable joins them all.<Ref id="G909 C36 Q07" />
+- **Any block device links its neighbors**: Drive, block Interface, Energy Cell.<Ref id="C56 G10" /> Leave an empty space between the two networks.
+- **A Cable Anchor stops two adjacent cables from connecting.**<Ref id="Q904" />
+
+## The Pattern Repeater
+
+The ME Pattern Repeater lets you order the patterns of one network from another.<Ref id="Q901 C913" />
+
+1. Place two **face to face**, one on each network. Each takes a channel.<Ref id="Q902 C912 C27" />
+2. Set them with a wrench. **Accessor** on the side that owns the patterns: it is the default mode. **Provider** on the side that orders.<Ref id="Q902 C908" />
+3. The Provider takes **all** the patterns of the network across, with no filter.<Ref id="C907" />
+
+On an order, ingredients come from the ordering network. They are pushed into the other network's machine, and the product comes back to the first.<Ref id="Q908 C911 C916" />
+Shift + right-click turns this product return off or back on.<Ref id="C909 C910" />
+
+Useful for a workshop that keeps its own patterns and controller. For simple local storage, the Storage Bus is enough. <Conseil />
+
+## Recommended
+
+<Recommande>
+- **One cable color per subnet.** It is not enough to isolate, but it prevents accidental connections.<Ref id="C36" />
+- **A Quartz Fiber rather than a second Energy Acceptor.**<Ref id="Q24" />
+- **Partitioned cells in local storage.** The farm only keeps what it produces.<Ref id="G910" />
+- **A controller as soon as the subnet goes over 8 channel devices.**<Ref id="C07" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Setting a stock in the link Interface.** The Storage Bus then only sees its slots.<Ref id="C901 Q900" />
+- **Putting a Drive or a block Interface against a cable of the other network.** The two networks merge.<Ref id="G10 C56" />
+- **A 9th device on a subnet without a controller.** The whole subnet loses its channels.<Ref id="C08" />
+- **Local storage with no cap and no card.** Once full, it stops the farm. That is intended, unless the farm breaks.<Ref id="G908" />
+</AEviter>
+
+## Common pitfalls
+
+- **The main network does not see the local storage.** Check that the Interface is blank, then that the subnet has power.<Ref id="C901 Q24" />
+- **The subnet sees all your storage.** An AE2 block still touches both networks, or you placed the Storage Bus on the wrong side.<Ref id="G10 C900" />
+- **The main network Interface pushes nothing.** The Interface across is on the same network as it.<Ref id="C903" />
+- **Everything worked before the ME Security Terminal.** Without access rights, the Storage Bus only sees the Interface slots. The subnet may ask for its own security terminal.<Ref id="C914 Q906" />
+- **Two recipes mix in the multiblock.** The Advanced Blocking Card is missing on the subnet side.<Ref id="Q905 C917" />
+
+## Sources
+
+<Sources />

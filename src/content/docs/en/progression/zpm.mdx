@@ -1,0 +1,301 @@
+---
+title: "ZPM: naquadah and powering up"
+description: The order to follow in ZPM in GTNH 2.9, from the first components to fusion MK II, with naquadah, purified water, circuits and getting ready for UV.
+---
+
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: build fusion MK II, then produce the Americium, Tritanium and Neutronium that UV needs.
+- **Recommended tier**: ZPM. Part of the work is still done with LuV machines.
+- **Prerequisites**: the [LuV](/en/progression/luv/) page done, with a fusion MK I producing Europium, an Assembly Line, a Cleanroom, and what it takes to make Naquadah Alloy and Trinium.
+- **Remember**: Europium is the bottleneck. Start producing it continuously before anything else. <Conseil />
+
+The **exit goal** fits in one sentence: a running MK II, Trinium coils, and enough Neutronium for the first UV components.
+
+## Recommended order
+
+Each step unlocks the next.
+
+1. **ZPM components.** Their Assembly Line recipes are LuV.<Ref id="C4602" /> Do Motors and Pumps first.
+2. **ZPM Assembler.** It's used for the Energy Hatch and the Trinium coils.<Ref id="Q4611" />
+3. **Grade 3 water.** Europium wafers can't be cut or engraved without it.<Ref id="C4673 C4675" />
+4. **NPIC chips and ZPM superconductor**, then **ZPM Energy Hatches**.<Ref id="C4610 C4611" />
+5. **Enriched Naquadah**, then Prismatic Naquadah, then Naquarite Universal Insulator Foil.<Ref id="C4757 C4761" />
+6. **Trinium coils.** They need that foil.<Ref id="C4720" />
+7. **Naquadria.** It needs more heat than Naquadah Alloy coils give.<Ref id="C4712 C4740 C4716" />
+8. **HIP Unit**, for the superdense Europium plate.<Ref id="C4622 C4656" />
+9. **Fusion MK II**, then Americium and Tritanium.<Ref id="C4637 C4643" />
+10. **Neutronium and T6 rocket**, which lead into UV.<Ref id="Q4602 Q4614" />
+
+Steps 3-4 and 5-6 move forward in parallel. <Conseil />
+
+## Before the first ZPM Energy Hatch
+
+The ZPM Energy Hatch is itself a ZPM recipe.<Ref id="C4615" /> You're not stuck: an Assembly Line accepts a recipe one tier above its Energy Hatches, if the amps keep up.<Ref id="C4619 C4620" />
+
+*Math: a ZPM recipe draws 122,880 EU/t. So an Assembly Line in LuV (32,768 V) has to receive at least 4 A, or 131,072 EU/t.*
+
+A ZPM Energy Hatch needs, on top of its hull:
+
+| Part | Amount | What it demands |
+|---|---|---|
+| ZPM superconductor 2x | 2<Ref id="C4610" /> | EBF at 8,100 K<Ref id="C4711" /> |
+| Nano Power IC (NPIC) chip | 2<Ref id="C4611" /> | Europium wafer, cut in ZPM<Ref id="C4680 Q4603" /> |
+| ZPM circuit | 2<Ref id="C4612" /> | See circuits below |
+| ZPM Coil | 2<Ref id="C4613" /> | 16 Europium fine wires, ZPM Assembler<Ref id="C4617 C4618" /> |
+| ZPM Pump | 1<Ref id="C4614" /> | 1 ZPM Motor<Ref id="C4603" /> |
+
+On top of that come reactor coolant cells and 4,000 L of IC2 coolant.<Ref id="C4616" />
+
+The superconductor base mixes 4 Naquadah, 2 Indium, 6 Palladium and 1 Osmium.<Ref id="C4722" /> Assembly gives 18 1x wires per batch, and uses up a ZPM Pump and 16,000 L of Helium.<Ref id="C4725 C4726 C4727" />
+
+## Coils: which ones, and when
+
+An Electric Blast Furnace (EBF) gains 100 K per Energy Hatch tier above MV.<Ref id="C2041 C2042 C2043" /> The recipe only starts if the heat is enough.<Ref id="C2044" />
+
+| Coils | Base heat | With ZPM hatch | What it opens |
+|---|---|---|---|
+| Naquadah | 7,201 K<Ref id="C4718" /> | 7,701 K | Naquadah Alloy and Trinium, at 7,200 K<Ref id="C4710 C4715" /> |
+| Naquadah Alloy | 8,101 K<Ref id="C4716" /> | 8,601 K | ZPM superconductor, at 8,100 K<Ref id="C4711" /> |
+| Trinium | 9,001 K<Ref id="C4717" /> | 9,501 K | Neutronium at 9,000 K, Naquadria at 9,000 or 9,100 K<Ref id="C4713 C4712 C4740" /> |
+| Fluxed Electrum | 9,901 K<Ref id="C4719" /> | 10,401 K | UV superconductor, at 9,900 K<Ref id="C4714" /> |
+
+*Math: ZPM is 5 tiers above MV, so + 500 K.*
+
+The quest says Naquadah Alloy coils are optional.<Ref id="Q4620" /> That's true if you go straight to Trinium coils: Trinium smelts at 7,200 K, within your reach with Naquadah coils.<Ref id="C9558 C11420" /> With Naquadah coils alone, you top out at 7,701 K, and the ZPM superconductor needs 8,100 K. The choice is detailed in [Superconductors and coils](/en/avance/supraconducteurs/).
+
+A set of 16 Trinium coils needs 128 Naquarite Foils.<Ref id="C4720" />
+
+## Naquadah and its derivatives
+
+All three lines use the **Neutron Activator**. It only works well inside an energy window, counted in MeV. Outside the window, it still consumes the inputs and returns waste.<Ref id="Q4621" />
+
+| Material | Neutron Activator window | Ingot in the EBF |
+|---|---|---|
+| Naquadah | 200 to 230 MeV<Ref id="C4742" /> | Line to build from [LuV](/en/progression/luv/) or earlier |
+| Enriched Naquadah | 460 to 480 MeV<Ref id="C4733" /> | 7,500 K, with Zinc<Ref id="C4734" /> |
+| Naquadria | 1,050 to 1,100 MeV<Ref id="C4739" /> | 9,100 K, with Magnesium<Ref id="C4740" /> |
+
+### Enriched Naquadah
+
+1. The Enriched-Naquadah Oxide Mixture reacts with P-507 and 18,000 L of Sulfuric Acid. Each pass also returns 1 Trinium Sulphate.<Ref id="C4730 C4731" />
+2. The autoclave returns a sludge and 2,500 L of P-507 to send back to the start.<Ref id="C4732" />
+3. The Neutron Activator puts out 165 sulfates for 16 sludges.<Ref id="C4746" />
+4. The EBF uses 11 sulfates per ingot.<Ref id="C4745" /> The Zinc is fully recovered.<Ref id="C4735 Q4615" />
+
+*Math: 165 ÷ 11 = 15 ingots for 16 sludges.*
+
+Keep the Trinium Sulphates: 6 give 1 Trinium dust.<Ref id="C4736" />
+
+### Naquadria
+
+The first centrifugation is a ZPM recipe: 4 Naquadria Oxide Mixture and 4,000 L of Phosphoric Acid.<Ref id="C4737 C4738" /> The Neutron Activator returns some low quality sulfate. Run it through again with P-507 instead of throwing it away.<Ref id="C4741" /> The full line is in [Naquadah line](/en/avance/naquadah/).
+
+### Prismatic Naquadah and Naquarite Foil
+
+The chain starts from Prismarine and ends as insulating foil for the coils:
+
+1. Prismarine → Prismarine Solution (Dissolution Tank) → Prismarine Precipitate (Chemical Plant, with Strontium Hydroxide).<Ref id="C4750 C4751" />
+2. Precipitate → Prismatic Crystal (Laser Engraver) → Prismatic Gas (Vacuum Furnace at 7,200 K, with Boron plasma).<Ref id="C4752 C4753 C4754" />
+3. Gas → Prismatic Acid (Vacuum Freezer, with Liquid Nitrogen).<Ref id="C4755" />
+4. Acid + Enriched Naquadah → Prismatic Naquadah.<Ref id="C4757 C4758" />
+5. Slurry → Composite Sheet → Naquarite Foil, with Netherite and Manyullyn.<Ref id="C4759 C4760 C4763 C4762" />
+
+Boron plasma comes from fusion: Helium plasma and Lithium, 50 M EU startup. An MK I is enough.<Ref id="C4764 C4765" />
+
+For the 128 foils of 16 Trinium coils:
+
+| Resource | Amount |
+|---|---|
+| Enriched Naquadah (dust) | 512<Ref id="C4757" /> |
+| Prismatic Acid | 128,000 L<Ref id="C4758" /> |
+| Prismatic Crystal | 32<Ref id="C4768 C4766 C4755 C4756" /> |
+| Boron plasma | 3,200 L<Ref id="C4753" /> |
+| Molten Manyullyn | 18,432 L<Ref id="C4762" /> |
+| Netherite foil | 64<Ref id="C4763" /> |
+
+*Math: 128 foils = 16 batches, so 256 Composite Sheets, 128,000 L of slurry, 36,864 L of Prismatic Naquadah, which is 16 recipes of 32 dust and 8,000 L of acid. The 128,000 L of acid need 32,000 L of gas, which is 32 crystals at 100 L of plasma.*
+
+## Purified water
+
+The Water Purification Plant, the Clarifier (grade 1) and Ozonation (grade 2) are LuV recipes: start them in [LuV](/en/progression/luv/).<Ref id="C4660 C4661 C4662" /> ZPM adds two units.
+
+| Unit | Grade | To plan for | Use |
+|---|---|---|---|
+| Flocculation | 3 | 4 ZPM Motors, 4 ZPM Pumps, 2 UV circuits, a 64 A LuV hatch<Ref id="C4666 C4665 C4667" /> | Europium wafers: mandatory<Ref id="C4675" /> |
+| pH Neutralization | 4 | A 64 A ZPM hatch<Ref id="C4668" /> | Europium wafers twice as fast<Ref id="Q4628" /> |
+
+- Flocculation is scanned with a cell of grade 2 water: so Ozonation has to run first.<Ref id="C4664" />
+- A cycle lasts 120 s. The units go within 64 blocks of the Plant.<Ref id="C4670 C4669" />
+- Flocculation gains 10% success per 100,000 L of Polyaluminium Chloride.<Ref id="C4671 C4672" /> The Chlorine is recovered from the used liquid.<Ref id="Q4627" />
+
+A Europium boule takes 2 ingots, 6,484 K, and gives 96 wafers.<Ref id="C4677 C4678 C4674" /> Each engraving uses 100 L of water.<Ref id="C4676" />
+
+## Circuits
+
+The first ZPM circuit and the first UV circuit are made without any ZPM machine.
+
+| Circuit | Tier | Main ingredients | Power |
+|---|---|---|---|
+| Quantum Mainframe | ZPM<Ref id="C4782" /> | 2 Quantum Supercomputers<Ref id="C4780" /> | IV |
+| Crystal Supercomputer | ZPM<Ref id="C4783" /> | 2 Crystal Assemblies<Ref id="C4690" /> | 9,600 EU/t, 80 s<Ref id="C4691" /> |
+| Crystal Mainframe | UV<Ref id="C4784" /> | 2 Crystal Supercomputers, 64 LuV superconductors<Ref id="C4694 C4700" /> | LuV, 160 s<Ref id="C4695" /> |
+| Wetware Assembly | ZPM<Ref id="C4785" /> | Wetware Processors with 6 Neuro Processing Units<Ref id="C4696" /> | 38,400 EU/t<Ref id="C4697" /> |
+
+The Wetware line can start in ZPM.<Ref id="Q4612" /> Its Neuro Processing Unit is a ZPM recipe and needs Enriched Naquadah.<Ref id="C4699 C4698" /> Wait until the MK II is running before you get into it. <Conseil /> Details in [Advanced circuits](/en/avance/circuits-avances/).
+
+For Flocculation, the HIP Unit, 16 Energy Hatches and the MK II controller, count 76 ZPM circuits and 18 UV circuits.<Ref id="C4781 C4777 C4612 C4604 C4665 C4653 C4621 C4607" />
+
+*Math, ZPM circuits: 4 (Flocculation) + 8 (4 HIP Robot Arms) + 32 (hatches) + 32 (8 Emitters) = 76.* *UV circuits: 2 + 4 + 4 (controller) + 8 (2 Field Generators) = 18.*
+
+All in Crystal, that's 112 Crystal Supercomputers, so 2,688 Crystal CPUs in the Circuit Assembler.<Ref id="C4694 C4690 C4692 C4693" /> In the Circuit Assembly Line, each Processor only takes one instead of six:<Ref id="C4488 C4491" /> that leaves 448.
+
+*Math: 76 + 18 × 2 = 112. Each takes 2 Assemblies of 2 Processors of 6 CPUs, which is 24.*
+
+## Fusion MK II
+
+The shape is that of the MK I. You need 108 Fusion Machine Casings, 32 Fusion Coil Blocks, and Energy Hatches of ZPM tier at least.<Ref id="Q4632 C4631 C4633" />
+
+The controller takes 4 UV circuits, 1 superdense Europium plate, 2 ZPM Field Generators, 48 Piko Power IC (PPIC) wafers and 32 ZPM superconductors 2x.<Ref id="C4621 C4622 C4623 C4624 C4625" />
+
+- **PPIC wafers** start from an NPIC wafer, 64 Indium Gallium Phosphide and 1,440 L of molten Sunnarium, in a Cleanroom.<Ref id="C4683 C4684 C4685" /> The controller takes whole wafers: no UV cutting needed.<Ref id="C4624 Q4617" />
+- **The superdense plate** compresses 64 plates in the HIP Unit.<Ref id="C4656" />
+- **Each casing** takes 1 Netherite plate, 4 HSS-S plates and 1 LuV casing.<Ref id="C4627 C4628" />
+
+*Math: 48 PPIC wafers = 3,072 Indium Gallium Phosphide and 69,120 L of Sunnarium. At 90 s per NPIC engraving, 48 wafers take 72 min on a machine without overclock.*<Ref id="C4686" />
+
+### Starting with 10 Energy Hatches
+
+The startup buffer depends on the number of hatches: 320 M EU with 16.<Ref id="C4629 C4630" /> The reactor forms with 1 to 16.<Ref id="C4632" /> Ten are enough for Americium and Tritanium, which need 200 M EU.<Ref id="C4637 C4643" />
+
+*Math: 320 M × 10 ÷ 16 = 200 M EU. At 8,192 EU/t per hatch, 10 hatches supply 81,920 EU/t, more than the 49,152 of Americium.*<Ref id="Q4600 C4636" />
+
+### What it produces
+
+| Material | Inputs | Startup | Reactor |
+|---|---|---|---|
+| Duranium | Gallium, Radon<Ref id="C4640" /> | 140 M EU<Ref id="C4641" /> | MK I |
+| Americium | 1 Lutetium, 1 Chrome<Ref id="C4634" /> | 200 M EU<Ref id="C4637" /> | MK II |
+| Americium, faster | 2 Lutetium, 1 Promethium<Ref id="C4638" /> | 200 M EU | MK II |
+| Tritanium | 3 Titanium, 2 Duranium<Ref id="C4642" /> | 200 M EU<Ref id="C4643" /> | MK II |
+| Neutronium | Americium, Naquadria | 600 M EU<Ref id="C4644" /> | MK III |
+
+A single UV Motor needs 48 Americium ingots.<Ref id="Q4601" /> The first recipe gets them out in about 35 min, and uses 48 Lutetium ingots.<Ref id="C4635" />
+
+*Math: 48 × 9 nuggets × 4.8 s = 2,074 s.*
+
+## Neutronium
+
+The MK III reactor is far away. In ZPM, Neutronium comes from ore:
+
+1. Mine the small ores on Enceladus, Oberon or Titan.<Ref id="Q4626" />
+2. Mix each dust with 144 L of Helium plasma.<Ref id="C4724" />
+3. Smelt the Raw Neutronium at 9,000 K and 491,520 EU/t. One ingot takes 6 min 20 s.<Ref id="C4713 Q4602" />
+
+*Math: 491,520 ÷ 131,072 = 3.75 A of ZPM per furnace.* This is the first recipe that justifies several EBFs or a bigger multiblock.<Ref id="Q4602" />
+
+## The Europium budget
+
+| Item | ZPM Motors | Europium (ingots) |
+|---|---|---|
+| Flocculation | 8<Ref id="C4666" /> | 192 |
+| HIP Unit | 32<Ref id="C4652 C4778 C4779 C4775 C4776" /> | 768 |
+| 16 Energy Hatches, coils included | 16<Ref id="C4614" /> | 448 |
+| 8 batches of superconductor | 8<Ref id="C4727" /> | 192 |
+| MK II controller | 8<Ref id="C4606 C4609" /> | 320 |
+| **Total** | **72** | **1,920** |
+
+*Math: a ZPM Motor takes 192 fine wires, which is 24 ingots at 8 wires per ingot. Hatches: 384 + 512 coil wires (64). Controller: 192 + 512 Field Generator wires (64) + 64 plates. Superconductor: 64 1x wires for the hatches and 64 for the controller, which is 8 batches of 18.*<Ref id="C4600 C4608 C4617 C4625 C4725" />
+
+An MK I puts out 1 nugget every 1.6 s with Neodymium and Hydrogen.<Ref id="C4645 C4646" /> So it needs 7 h 41 for that total.
+
+*Math: 1,920 × 9 × 1.6 s = 27,648 s.*
+
+## Space
+
+All the rockets and planets, with their ores, are in [Space](/en/progression/espace/).
+
+- **T6 rocket.** The schematic is on Enceladus.<Ref id="Q4625" /> It needs Tritanium, so the MK II: 8 bolts per T6 alloy ingot, and 13 plates.<Ref id="C4770 Q4624" />
+- The T6 alloy is a **UV** recipe.<Ref id="C4771" /> With ZPM hatches, the Assembly Line has to receive at least 4 A of ZPM.<Ref id="C4619 C4620" />
+- To assemble the rocket as early as ZPM, you need the GT++ Assembler multiblock.<Ref id="Q4623" />
+- It opens Proteus and Triton, with Neutronium veins.<Ref id="Q4610" /> The T7 schematic is on Proteus.<Ref id="Q4630" />
+- **Toxic Everglades**: 10 Containment Frames and an Alkalus Disk open the GT++ ore dimension.<Ref id="Q4619" />
+
+## Power in short
+
+One amp of ZPM is 131,072 EU/t.<Ref id="Q4631" /> A ZPM Dynamo Hatch lets a turbine output up to 524,288 EU/t.<Ref id="Q4629" /> The choice of plasmas and turbines is in [Nuclear and fusion](/en/energie/nucleaire-et-fusion/).
+
+To move it around:
+
+- **Lasers** start at 256 A. The Lapotronic Supercapacitor is one of the few compatible machines.<Ref id="Q4608" />
+- **The Wormhole Generator** links two dimensions with 0.5% loss.<Ref id="Q4609" /> Handy for a base in a personal dimension. <Conseil />
+
+## AE2 at this tier
+
+- **Crafting Input Bus (ME)** on the big multiblocks, but not on the Assembly Line, which doesn't read it<Ref id="C8412 C8413 C8414" />: each pattern is isolated from the others.<Ref id="C46" /> It refuses fluids.<Ref id="C839" /> See [Multiblocks and AE2](/en/ae2/multiblocs/).
+- **Data Bank**: it serves several Assembly Lines at once.<Ref id="Q4622" /> It accepts 15 hatches and connectors in total. Start with a LuV Energy Hatch.<Ref id="Q4607" />
+- **One subnet per long line**: naquadah, Prismarine, water. Sludges and solutions have no business on the main network. <Conseil /> See [Integrating a line into the network](/en/lignes/integrer-au-reseau/).
+
+## Stocks to keep
+
+Starting thresholds, to set with an [ME Level Maintainer](/en/ae2/stocks-minimum/). <Conseil />
+
+| Resource | Threshold |
+|---|---|
+| Europium, Trinium (ingots) | 512 of each |
+| Naquadah Alloy (ingot) | 1,024 |
+| Enriched Naquadah (dust) | 512 |
+| Lutetium (ingot) | 256 |
+| Crystal Supercomputer | 16 |
+| Grade 3 water, Helium plasma | 100,000 L and 50,000 L |
+
+## What changes in 2.9
+
+The water purification radius has doubled, Naquadah Fuels are back and the proton source recipe has moved down to ZPM.<Ref id="W4600" /> Since 2.9.1, Compact Fusion no longer accepts lasers.<Ref id="W4601" />
+
+## Ready for UV?
+
+- [ ] An MK II is running and producing Americium and Tritanium.
+- [ ] The EBFs have Trinium coils and ZPM Energy Hatches.
+- [ ] Neutronium comes out continuously, even if slowly.
+- [ ] Naquadria and grade 3 water are automated.
+- [ ] The Crystal Mainframe is on autocraft.
+- [ ] Production exceeds several amps of ZPM.
+
+What comes next is in [UV](/en/progression/uv/).
+
+<Recommande>
+
+- **Europium running continuously from the end of LuV.** <Conseil />
+- **One more MK I** rather than waiting: one for Europium, the other for Duranium and plasmas. <Conseil />
+- **Ten hatches first**, the other six later. <Conseil />
+- **Lutetium ahead of time**: Americium uses a lot of it.<Ref id="Q4601" />
+- **Prismarine recycling loops** from the first build.<Ref id="Q4618" />
+
+</Recommande>
+
+<AEviter>
+
+- **Going for the UV Energy Hatch here.** It needs a superconductor at 9,900 K, so Fluxed Electrum coils.<Ref id="C4772 C4714 C4719" />
+- **Going for Neutronium through fusion**: you need an MK III.<Ref id="C4644" />
+- **Building the lines by hand for the quests.** 64 Enriched Naquadah, 64 Naquadria or 64 Naquarite Foils in hand complete each follow-up.<Ref id="Q4604 Q4605 Q4613" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+- **The Neutron Activator returns waste.** The energy has left the window. Add a sensor and cut the accelerators. When stopped, it loses 72 keV per second.<Ref id="Q4621 C4743" />
+- **The Neutron Activator explodes.** It can't take more than 1,200 MeV, and Naquadria is made at up to 1,100.<Ref id="C4744 C4786 C4739" />
+- **The HIP Unit stops in the middle of a batch.** It has overheated. Place a Heat Sensor Hatch and better coils: each tier cuts heating by 10%.<Ref id="C4657 C4658 Q4606" />
+- **The MK II refuses a recipe.** Count its Energy Hatches: the buffer is too small. A LuV hatch isn't accepted.<Ref id="C4630 C4631" />
+- **A TecTech machine to modify.** The quest announces an explosion if you don't turn off Power Pass.<Ref id="Q4616" /> In the 2.9.3 code, these multiblocks no longer explode.<Ref id="C10111" /> Turn it off anyway before touching the wiring: laser hatches do explode.<Ref id="C10092" />
+
+## Sources
+
+<Sources />

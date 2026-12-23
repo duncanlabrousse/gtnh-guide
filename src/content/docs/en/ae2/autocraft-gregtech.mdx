@@ -1,0 +1,142 @@
+---
+title: Autocrafting with GregTech machines
+description: Processing patterns, Blocking Mode, programmed circuits and getting products back from GregTech machines in 2.9.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: having your network run a machine recipe, from sending the ingredients to getting the product back.
+- **Recommended tier**: EV, as soon as crafting table autocrafting works.<Ref id="Q17" />
+- **Prerequisites**: a Crafting CPU and a Pattern Terminal. See [Autocrafting basics](/en/ae2/autocraft-bases/).
+- **Remember**: the circuit stays in the machine, the pattern only describes what gets consumed, and the product has to come back into the network.
+
+This page covers singleblock machines. For multiblocks, go to [Multiblocks](/en/ae2/multiblocs/). For fluid recipes, to [Fluids](/en/ae2/fluides/): they need an ME Dual Interface.<Ref id="Q609" />
+
+## What the Interface really does
+
+A processing pattern only says: "if the Interface pushes these items, the network will receive those". What happens in between is none of AE2's business.<Ref id="G602" />
+You enter the inputs and outputs yourself, quantities included.<Ref id="Q600 Q612" />
+
+- The Interface pushes a **complete** batch, never half of one.<Ref id="G604" />
+- If the machine didn't take everything, the Interface keeps the rest and refuses any other pattern until it has delivered it.<Ref id="C623" />
+- A block Interface delivers through all six faces.<Ref id="C625" /> A flat part only targets the block in front of it.<Ref id="C636" />
+- It never delivers to an Interface on the same network.<Ref id="C629" />
+
+**One Interface per machine type.** A block surrounded by two different machines can deliver to the wrong one. <Conseil />
+Around a single block, only put identical machines, set the same way. They then share the work for a single channel.<Ref id="Q25 C626" />
+
+## Build: one machine, one Interface
+
+<Schema id="machine-gt-retour" legende="First view, the recommended build: the machine's output face touches the Interface, which serves both ways. Second view, the variant with an ME Import Bus." />
+
+1. **Turn the machine's output face** toward the Interface's spot. It can't be the front face: nothing goes in there, nothing comes out.<Ref id="C618 C631" />
+2. **Place an ME Interface** against that face. Input through the output face is allowed by default.<Ref id="C617" />
+3. **Turn on Item Auto-Output** in the machine. It's off by default.<Ref id="C616 C617" /> Products leave through the output face, so into the Interface.<Ref id="C615" />
+4. **Set the circuit** in the machine's Ghost Circuit Slot, if the recipe asks for one.<Ref id="C620" />
+5. **Encode the processing pattern** without the circuit. Put it in the Interface.
+6. **Turn on Blocking Mode** in the Interface as soon as it holds several recipes.
+7. **Order a single unit** to check that the product comes back.
+
+## Getting products back
+
+The CPU waits for the product to **enter the network**. A chest read by a Storage Bus is not enough.<Ref id="G12" />
+
+| Return | Extra channel | Good to know | Source |
+|---|---|---|---|
+| Auto-Output into the same Interface | 0 | Instant. An item inserted into an Interface enters the network | <Ref id="G606 G603" /> |
+| Auto-Output into another Interface | 1 | When the sending Interface doesn't touch the output face | <Ref id="Q602" /> |
+| ME Import Bus on the machine | 1 | Only pulls from output slots. Slower: add Acceleration Cards | <Ref id="Q601 C619 Q14 Q511" /> |
+
+The quest book considers the Interface faster and lighter than the Import Bus for a machine that ejects on its own.<Ref id="Q602 Q14" />
+
+## Blocking Mode and its variants
+
+The displayed rule: push nothing if the target inventory contains items.<Ref id="C600" /> On a GregTech singleblock machine, the code is more precise:
+
+- **Only input slots count.** Output slots, the special slot and the circuit slot are ignored.<Ref id="C606 C607" />
+- **Some items don't count**, even in an input slot: Programmed Circuit, molds, extruder and slicer shapes, lenses.<Ref id="C601 C602 C603 C604 C605" />
+
+So the next batch leaves as soon as the previous one's ingredients are consumed, even if the machine is still working.
+A mold left in the machine blocks nothing: that's intended.
+
+| Setting | Effect | Source |
+|---|---|---|
+| Blocking Mode | Waits until the input slots are empty | <Ref id="C600 C606" /> |
+| Smart Blocking Mode | Same rule, but the pattern that just went through can go again right away | <Ref id="C44 C611" /> |
+| Advanced Blocking Card | For delivering to a subnet's Interface. The card goes on the subnet's Interface: all its storage is checked | <Ref id="Q21 Q605 C610" /> |
+| Lock Crafting, with a Locking Card | Locks the Interface based on redstone, or after each send | <Ref id="C612 C630" /> |
+
+With the Advanced Blocking Card, the default setting still ignores circuits. Loose Mode blocks on any item.<Ref id="C608 C609" /> In front of a singleblock machine, the ME Storage Buses must also have Report Inaccessible Items set to Yes.<Ref id="C6005 C6006 C6007 C6008" /> The build is described in [Subnets](/en/ae2/sous-reseaux/).
+
+**Lock Crafting** offers four locks: while there is a redstone signal, while there isn't one, until a pulse, until the product returns.<Ref id="Q610 Q604 C613" />
+The last one waits for the outputs written in the pattern.<Ref id="C614" /> It's the right choice when the input slots empty well before the product comes out. <Conseil />
+
+## Programmed circuits and molds
+
+Blocking Mode doesn't pick the circuit and doesn't put anything away. It just doesn't count these items.
+
+- The machine reads the circuit in its Ghost Circuit Slot as one more ingredient.<Ref id="C621" />
+- A recipe doesn't consume the circuit.<Ref id="C635" />
+
+**Simple method: the circuit in the machine, not in the pattern.** One machine, or one group, per circuit number. Same for a mold: leave it in an input slot. <Conseil />
+
+If you put the Programmed Circuit<Ref id="C622" /> in the pattern, AE2 sends a real one with every batch. It isn't consumed and Blocking Mode doesn't see it: the next recipe lands on top, with its own circuit. This consequence is deduced from the code, not from an in-game test.<Ref id="C602 C635" />
+
+On a multiblock, the Crafting Input Bus (ME) solves this by isolating each pattern.<Ref id="C46" />
+
+## A row of machines
+
+<Schema id="rangee-machines" legende="First view, eight different machines: one flat ME Interface per machine, on a single branch. Second view, identical machines around one block: they share the batches." />
+
+A flat part takes a channel, like a block.<Ref id="C29" /> So eight machines fill a normal cable branch.<Ref id="C01" />
+With Co-Processing Units, the CPU spreads the same pattern across several Interfaces.<Ref id="Q504" />
+
+## Multiplied patterns and chance outputs
+
+A pattern can describe a batch: 8 inputs for 8 outputs instead of one for one.<Ref id="G601" /> The CPU then makes eight times fewer deliveries.
+
+- **Double pattern**, in the Pattern Terminal: × 2, × 8 with Shift, right-click to divide.<Ref id="C637 C627" />
+- **Pattern Optimization Matrix**: one block on the network adds optimization to the order screen. It multiplies by powers of 2, and the change doesn't undo itself.<Ref id="Q606 Q607 Q613" />
+- Exclude Interfaces whose machine has almost no buffer. The button is called Allow pattern optimization.<Ref id="Q608 C628" />
+
+The batch has to fit in the input slots. Otherwise the Interface gets stuck with the surplus.<Ref id="C623 C624" />
+
+**Chance outputs.** An output that isn't guaranteed doesn't work in a processing pattern.<Ref id="Q603" /> Only write down the certain outputs. Random byproducts still come back through the Interface and join your stock. <Conseil />
+
+## Recommended
+
+<Recommande>
+- **A single Interface both ways**, against the output face. One channel per machine.<Ref id="G603" />
+- **Blocking Mode on every Interface that holds several recipes.** Without it, two batches mix in the input slots. <Conseil />
+- **Smart Blocking for a recipe ordered in large numbers.** The same pattern chains without waiting.<Ref id="C44" />
+- **A single-unit test after each new pattern.** A quantity mistake blocks a whole CPU.<Ref id="C58" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **A chest and a Storage Bus for the return.** The order stays pending.<Ref id="G12" />
+- **Different machines around the same block Interface.** It delivers through all its faces.<Ref id="C625" />
+- **A chance output in a pattern.** The CPU waits for an item that doesn't always come.<Ref id="Q603" />
+- **Multiplying a pattern too much.** The quest book warns that the wait gets longer.<Ref id="Q611" />
+- **Counting on Blocking Mode to separate two circuits.** It ignores them.<Ref id="C602" />
+</AEviter>
+
+## Common pitfalls
+
+- **The order never finishes.** The product didn't come back: Auto-Output off, or wrong face.<Ref id="C617 C615" />
+- **The CPU shows a wait.** Its screen gives the reason: Blocking Mode, Lock Mode, or full target.<Ref id="C632 C624" />
+- **The Interface no longer pushes anything.** An old batch couldn't be delivered in full. Empty the machine.<Ref id="C623" />
+- **The machine sits idle with its ingredients.** Check the circuit in the Ghost Circuit Slot.<Ref id="C621" />
+- **The "until return" lock according to the in-game guide.** It talks about a return into that specific Interface.<Ref id="G605" /> The code watches the whole network, as the quest book says.<Ref id="C634 Q604" />
+
+## Sources
+
+<Sources />

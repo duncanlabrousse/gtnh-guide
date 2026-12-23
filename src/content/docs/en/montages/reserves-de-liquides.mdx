@@ -1,0 +1,229 @@
+---
+title: Fluid reserves
+description: Build the base's tank wall as a subnet, link it to the ME network, and put a buffer tank in front of every thirsty machine.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: keep in a single place the fluids your base consumes by the millions of liters, and make them visible in the ME network.
+- **Recommended tier**: EV. The Super Tank IV is the tank of that tier.<Ref id="C2105" />
+- **Requirements**: an ME network with a controller, and the AE2FluidCraft parts. Fluid theory is in [Fluids](/en/ae2/fluides/), subnet theory in [Subnets](/en/ae2/sous-reseaux/).
+- **Remember**: one tank per fluid, locked; all tanks on a subnet; a single channel on the main network side.
+
+## Choosing your container
+
+### Super Tanks and Quantum Tanks
+
+Capacity doubles at each tier.<Ref id="Q2100" /> Both families are the same block in the code: only the tier and the name change.<Ref id="C2106" />
+
+| Tank | Tier | Capacity | Auto output, at most |
+|---|---|---|---|
+| Super Tank I | LV | 4,000,000 L<Ref id="C2100" /> | 2,560 L/s |
+| Super Tank II | MV | 8,000,000 L | 10,240 L/s |
+| Super Tank III | HV | 16,000,000 L | 10,240 L/s |
+| Super Tank IV | EV | 32,000,000 L<Ref id="C2101" /> | 40,960 L/s<Ref id="C2108" /> |
+| Super Tank V | IV | 64,000,000 L<Ref id="C2102" /> | 40,960 L/s<Ref id="C2108" /> |
+| Quantum Tank I | tier 6 | 128,000,000 L<Ref id="C2103" /> | 163,840 L/s |
+| Quantum Tank II | tier 7 | 256,000,000 L | 163,840 L/s |
+| Quantum Tank III | tier 8 | 512,000,000 L | 655,360 L/s |
+| Quantum Tank IV | tier 9 | 1,024,000,000 L | 2,621,440 L/s |
+| Quantum Tank V | tier 10 | 2,147,483,640 L<Ref id="C2104" /> | 10,485,760 L/s |
+
+*Capacities without a reference: the same table in the code, which doubles on each line. Flow rates: math with the code's formula.*<Ref id="C2107" /> Recipes: check in NEI.
+
+A tank has four settings, all in its interface:
+
+| Setting | Effect | Source |
+|---|---|---|
+| Lock Fluid Mode | The tank locks onto the first fluid received and refuses the others | <Ref id="C2117 C2114" /> |
+| Overflow Voiding Mode | Full tank: the surplus is destroyed | <Ref id="C2115" /> |
+| Void Full Mode | Everything that goes in is destroyed | <Ref id="C2116" /> |
+| Fluid Auto-Output | Once per second, pushes the fluid into the block in front of the front face | <Ref id="C2109 C2110" /> |
+
+The **front face** has a pipe drawn on it. It lets the fluid out but refuses to let it in, unless you turn on "Input Fluid from Output Side" (button, or screwdriver on that face).<Ref id="C2111 C2112" />
+
+A tank keeps its contents when you take it down with a wrench. While sneaking, the wrench empties it: watch out.<Ref id="C2118 Q2103" />
+
+### Compared to fluid cells
+
+| | Tank + ME Fluid Storage Bus | ME Fluid Storage Cell |
+|---|---|---|
+| Capacity at EV | 32,000,000 L per Super Tank IV<Ref id="C2101" /> | The 16k equals a Super Tank IV, the 64k exceeds 128,000,000 L<Ref id="Q2101 Q2106" /> |
+| Fluids per container | 1 | 1 per cell<Ref id="Q2102" /> |
+| Tier step | × 2<Ref id="Q2100" /> | × 4<Ref id="Q2100" /> |
+| Channels | 1 per tank<Ref id="C2120 C27" /> | 1 per ME Drive, for 10 cells<Ref id="C28 Q12" /> |
+| Access without a network | Yes: pipe, auto output, bucket | No |
+| Server load | According to the wiki, heavier than cells<Ref id="W2100" /> | The quest book considers cells very efficient<Ref id="Q11" /> |
+
+The quest book considers cells cheaper and lets you choose.<Ref id="Q2100" />
+My split: the tank wall for the dozen fluids consumed in bulk and drawn by pipe, cells for everything else. <Conseil />
+
+### The big multiblock reservoirs
+
+Two exist in 2.9.3:
+
+- **TFFT**: up to 25 fluids, each limited to a twenty-fifth of the total capacity.<Ref id="C2128 C2129" /> A tier IV TFFT Storage Field Block brings 64,000,000 L and costs 14 EU/t.<Ref id="C2127" /> An ME Fluid Storage Bus on the TFFT Multi I/O Hatch gives access to everything.<Ref id="C2130 Q2104" /> According to the wiki, it opens in HV but is expensive: cells are advised instead.<Ref id="W2101" />
+- **YOTTank**: a single fluid, with its own ME hatch.<Ref id="Q2105" /> Tier and recipe: check in NEI.
+
+Neither is necessary in EV. <Conseil />
+
+## What you need
+
+For the 16 tank wall of the plan:
+
+| Block | Quantity | Role |
+|---|---|---|
+| Super Tank or Quantum Tank | 16 | One per fluid, or several for a heavily consumed fluid |
+| ME Fluid Storage Bus<Ref id="C2119" /> | 17 | 16 on the tanks, 1 on the main network side |
+| ME Controller | 1 | The subnet goes over 8 channels<Ref id="C07" /> |
+| ME Dual Interface<Ref id="C2125" /> | 1 | The door between the two networks |
+| ME Smart Cable, a separate color | 13 | The two lines of the subnet |
+| Quartz Fiber | 1 | Power for the subnet<Ref id="Q24" /> |
+
+The ME Dual Interface depends on the rank 1 fluid processor.<Ref id="Q2107" /> Recipes: check in NEI.
+
+## Overall plan
+
+<Schema id="mur-de-tanks" legende="Three levels: tanks, cables, tanks. Each green cable block carries two buses, one towards the tank below, the other towards the one above. The white part is the Quartz Fiber." />
+
+The sandwiched cable is the trick of the plan: eight tanks for four cable blocks, and the front faces stay free, turned towards the aisle.
+
+## Step by step build
+
+### Phase 1: the tanks
+
+1. **Place the bottom row**: four tanks, front face towards the aisle. Start again two blocks further for the second row.
+2. **Lock each tank before filling it.** Turn on Lock Fluid Mode, then empty a bucket or a cell of the right fluid into it: the tank locks onto it.<Ref id="C2117" />
+3. **Leave auto output off.** On the wall, the network serves the fluids.
+4. **Label.** One sign per tank, or one color per fluid family. <Conseil />
+
+*You should see*: in each tank's interface, the "Locked Fluid" slot filled with the right fluid.
+
+### Phase 2: the subnet
+
+5. **Run a line of colored ME Smart Cable above each row**, one cable block per tank.
+6. **Place an ME Fluid Storage Bus facing down on each block.** The bus touches the top of the tank: it is not the front face, so fluid can go in.<Ref id="C2111" />
+7. **Place the ME Controller** at the end of the first line. Bring the second line back to another face: a line of normal cable only carries 8 channels.<Ref id="C01" />
+8. **Power the subnet** with a Quartz Fiber placed between one of its cables and a main network cable. It passes power, not channels.<Ref id="C48 Q24" />
+9. **Place the top row**, then a second bus facing up on each cable block.
+10. **Set up each bus**: put its fluid in the filter. The filter has 18 slots, one is enough.<Ref id="C2123" />
+
+*You should see*: 8 channels on each Smart Cable line, and no bus off.
+
+### Phase 3: the door to the main network
+
+11. **Attach the ME Dual Interface to the subnet controller.** Configure nothing in it.
+12. **Bring a main network cable** and place an ME Fluid Storage Bus on it, facing the Dual Interface. This bus reads all the fluids of the subnet.<Ref id="C2124" />
+13. **Give it a high priority**, for example 100. The network stores into the highest priority storage first: fluids will go to the wall before going into your cells.<Ref id="C37" />
+
+*You should see*: in a main network terminal, the wall's fluids appear with their quantity. Dump a bucket of water into the network: the water tank goes up. If the terminal stays empty, see [Fluids](/en/ae2/fluides/) for the display.
+
+The wall only costs the main network **one channel**, against 16 if you plugged each tank in directly.
+
+## Settings
+
+| Item | Setting | Value |
+|---|---|---|
+| Wall tank | Lock Fluid Mode | On, always |
+| Wall tank | Fluid Auto-Output | Off |
+| Wall tank | Overflow Voiding Mode | Off, except for a worthless byproduct |
+| Wall tank | Void Full Mode | Never |
+| Bus on a tank | Filter | The tank's fluid |
+| Bus on a tank | Priority | 0 everywhere; higher on the tank to fill first |
+| Main network bus | Filter | Empty |
+| Main network bus | Priority | Above your fluid cells, for example 100 |
+| ME Dual Interface | Configuration | Empty |
+
+The priority values are a choice, only their comparison matters.<Ref id="C37" /> <Conseil />
+
+## Which tank for which fluid
+
+These sizes are opinions, to adjust to your consumption. <Conseil />
+
+| Fluid | Advised container | Note |
+|---|---|---|
+| Water | A tank of the current tier | Consumed everywhere: the first tank to place |
+| Oxygen, hydrogen | One tank each | They often come out together, and one of the two always overflows |
+| Chlorine | One tank, without voiding | Too long to produce to be destroyed |
+| Oil products | One locked tank per product you keep | Passing products do better in cells |
+| Rare fluids or small quantities | Cells | A 32,000,000 L tank for 10,000 L is a wasted channel |
+
+## The buffer tank of a thirsty machine
+
+A machine that drinks a lot must not depend on the flow rate of a bus. Give it its own tank. <Conseil />
+
+<Schema id="tank-tampon" legende="The network fills the tank, the tank feeds the machine through its front face and a pipe. A single channel." />
+
+1. **Place a Super Tank next to the machine**, front face turned towards it or towards a Fluid Pipe.
+2. **Lock it** on the fluid you want.
+3. **Turn on Fluid Auto-Output.** A Super Tank I already pushes 2,560 L per second.<Ref id="C2107 C2109" />
+4. **Place an ME Fluid Export Bus** on a network cable, facing another face of the tank, and put the fluid in its filter.<Ref id="C2126" />
+
+The bus stops on its own when the tank is full: the tank only reports what it really accepted.<Ref id="C2113 C2122" /> So the tank capacity is your threshold. Bus flow rate and cards: see [Fluids](/en/ae2/fluides/).
+
+*You should see*: the tank rise, the machine run, and the tank stay full when it stops.
+
+:::danger[Never a voiding mode on a buffer tank]
+In Overflow Voiding Mode, a full tank reports that it accepted everything and destroys the surplus.<Ref id="C2113" /> The network believes it.<Ref id="C2122" /> An Export Bus would then drain all your stock into the void, second after second.
+:::
+
+## Overflow and thresholds
+
+When all the tanks of a fluid are full, the subnet refuses the surplus. It stays in the main network, or blocks the machine producing it. Three answers:
+
+- **A backup cell.** An ME Fluid Storage Cell at lower priority receives what the wall refuses.<Ref id="C37" />
+- **Destroy the surplus.** Turn on Overflow Voiding Mode on the tank: once full, it destroys what comes in excess.<Ref id="C2115" /> Keep it for worthless byproducts.
+- **Stop production.** A Fluid Detector Cover on the tank emits a redstone signal based on its level, with an adjustable threshold.<Ref id="C2131 C2133" /> A Machine Controller Cover set to "Disable with Redstone" stops the machine.<Ref id="C2132 C2134" /> On the network side, the ME Level Emitter does the same: see [Minimum stock](/en/ae2/stocks-minimum/).
+
+## Expanding later
+
+- **One tier up**: replace a tank with the next one, its capacity doubles.<Ref id="Q2100" /> The bus and its filter stay in place.
+- **A second wall**: start again on another face of the subnet controller. It has 32 channel faces left.<Ref id="C02" />
+- **Several tanks for one fluid**: same filter on each bus, and a higher priority on the tank to fill first.<Ref id="C37" />
+- **Moving to cells**: a 64k cell already exceeds the Quantum Tank I.<Ref id="Q2106 C2103" />
+
+## Recommended
+
+<Recommande>
+- **Lock each tank before connecting it.** An empty, unlocked tank accepts any fluid.<Ref id="C2114" />
+- **Put the wall on a subnet.** 16 tanks take only one channel on the main network.<Ref id="C2124" />
+- **Filter each bus.** The lock protects the tank, the filter tells the network where to store: keep both. <Conseil />
+- **Connect the buses somewhere other than the front face.** It refuses input by default.<Ref id="C2111" />
+- **A buffer tank in front of every big consumer.** The machine survives an ME network outage. <Conseil />
+- **Keep a backup cell** at low priority for what the wall refuses. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Void Full Mode on a tank linked to the network.** Everything that goes in is destroyed.<Ref id="C2116" />
+- **Overflow Voiding Mode behind an Export Bus.** The bus never stops and destroys your stock.<Ref id="C2113 C2122" />
+- **Two buses on the same tank.** A channel spent for nothing. <Conseil />
+- **Plugging 16 tanks directly into the main network.** 16 channels, against only one as a subnet.<Ref id="C27" />
+- **Linking the subnet to the main network with a cable.** The two networks merge and the two controllers conflict.<Ref id="C06" />
+- **A TFFT in EV to do like everyone else.** According to the wiki, it is expensive for what it brings at that tier.<Ref id="W2101" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **Fluid does not go into the tank.** The bus is on the front face, or the tank is locked on another fluid.<Ref id="C2111 C2114" />
+- **The wall does not show in the terminal.** Check the Quartz Fiber: without power, the subnet is off. Also check that the main network bus really touches the ME Dual Interface.
+- **The whole network goes dark after the build.** An uncolored cable links the two networks somewhere.<Ref id="C57 C06" />
+- **A fluid disappears.** Look for a tank in a voiding mode: the network thinks it stored what the tank destroys.<Ref id="C2113 C2122" />
+- **The ninth bus of a line stays black.** A line of normal cable stops at 8 channels: open another controller face.<Ref id="C01" />
+- **The tank emptied when taken down.** You were sneaking: the wrench then empties the tank.<Ref id="Q2103" />
+
+:::note[Older tutorials]
+The wiki does not describe this build step by step. It confirms the use of Storage Buses on super tanks and warns about their cost for the server.<Ref id="W2100" /> The figures on this page come from the 2.9.3 code.
+:::
+
+## Sources
+
+<Sources />

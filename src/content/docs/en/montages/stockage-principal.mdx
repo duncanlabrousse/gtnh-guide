@@ -1,0 +1,195 @@
+---
+title: Main storage
+description: Build the storage of an EV base, then IV. How many ME Drives, which cells, the wall, the bulk corner, the exact priorities and the migration from your chests.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: store the whole base on a single trunk, without running out of types, space or channels.
+- **Recommended tier**: EV for the first wall. The 16k and 64k cells wait for the EV Assembler.<Ref id="Q222" /> The 256k arrive in IV.<Ref id="Q105" />
+- **Requirements**: a controller and a free face. This is phase 4 of [The complete base](/en/montages/base-complete/).
+- **Remember**: count your **types** first, then your bytes. Bulk leaves the cells.
+
+The rules (types, bytes, cards) are explained in [Storage](/en/ae2/stockage/). Here, we build.
+
+## The concrete case
+
+You empty a room of chests: 900 different items. Among them, 8 in very large quantity and about a hundred in medium quantity, such as ingots and dusts.
+
+| Level | Items | Hardware | Math |
+|---|---|---|---|
+| Bulk | 8 | 8 Super Chests I | 4,000,000 items per chest<Ref id="C419" /> |
+| Families | 100 | 5 64k cells, 20 items each | (65,536 − 20 × 512) × 8 = 442,368 items per cell, so 22,118 per item<Ref id="C100 C41 C404" /> |
+| General | 792 | 20 16k cells | 792 ÷ 63 = 13 cells at least; 20 give 1,260 types<Ref id="C40" /> |
+
+With 20 cells, 468 types are left free. That is the margin that counts: a base in EV discovers new items every day. <Conseil />
+Full with 63 types, a 16k cell still holds 66,560 items.<Ref id="C402 C405" />
+
+The in-game guide reaches the same order of magnitude: 2 to 4 ME Drives of 4k or 16k cells are almost always enough for general storage.<Ref id="G2400" />
+
+## What you need
+
+| Block | Quantity | Channels |
+|---|---|---|
+| ME Drive | 3: two for general, one for families | 3<Ref id="C28" /> |
+| 16k cell | 20 | |
+| 64k cell, Equal Distribution Card | 5 + 5 | |
+| Super Chest I, ME Storage Bus | 8 + 8 | 8<Ref id="C27" /> |
+| ME Terminal, ME Crafting Terminal | 1 + 1 | 2<Ref id="C31 C2410" /> |
+| ME IO Port | 1 | 1<Ref id="C2404" /> |
+| ME Security Terminal, ME Wireless Access Point | 1 + 1 | 2<Ref id="C2409 C2408" /> |
+| Cell Workbench | 1 | 0<Ref id="Q406" /> |
+| ME Dense Smart Cable, ME Smart Cable | depending on the wall length | |
+| | **Total** | **16 out of 32** |
+
+Recipes and tiers of the Super Chests: check in NEI.
+
+At rest, this storage consumes about 550 AE/t, which is 275 EU/t: 60 for the three ME Drives, 300 for the 16k cells, 100 for the 64k, 80 for the Storage Buses and 10 for the two terminals.<Ref id="C115 C2400 C114 C2300 C117 C12" />
+The cells weigh the most. Do not fill an ME Drive with empty cells "for later".
+
+## Overall plan
+
+<Schema id="montage-stockage-mur" quantites={false} legende="The finished wall: three groups of 8 ME Drives, an empty column between them, a single normal cable per group. In EV, you place 2 ME Drives in the first group and 1 in the second; the other spots wait." />
+
+A group of 8 ME Drives side by side shares the 8 channels of a normal cable: an ME Drive lets channels through to its neighbor.<Ref id="C56" />
+Two groups that touch mix their channels. The empty column separates them.<Ref id="G13" />
+
+## Phase 1: the ME Drive wall
+
+1. **Run the dense trunk** from the controller face reserved for storage, two blocks from the future wall.
+2. **Place an ME Smart Cable** between the trunk and the wall, at the foot of each group. Only one per group.
+3. **Place the first ME Drive against this cable**, then the next ones against it: 4 wide, 2 high, never more than 8.
+4. **Leave an empty column**, then start again for the next group.
+5. **Slide the 16k cells** into the two ME Drives of the first group. An ME Drive holds 10.<Ref id="Q12" />
+
+**You should see**: on each group's cable, as many lines as ME Drives placed, and a green light per cell.<Ref id="Q22 Q12" /> A black light: no channel or no power.<Ref id="Q213" />
+
+## Phase 2: the bulk corner
+
+<Schema id="montage-stockage-vrac" legende="Eight Super Chests in two rows, eight ME Storage Buses on the same branch: it is full. On the left, on their own branch, the quarantine ME Drives for NBT items." />
+
+6. **Stack the Super Chests** in two rows of four.
+7. **Run an ME Smart Cable in front of each row.** The two cables, one on top of the other, connect on their own. Place an ME Storage Bus facing each chest.
+8. **Put the item in the filter** of each Storage Bus and set its priority to 100.<Ref id="Q407" />
+9. **Lock each chest** with its Lock Item Mode: once emptied, it keeps its item.<Ref id="C425" />
+10. **Turn on Overflow Voiding Mode** only on worthless bulk, such as cobble.<Ref id="C424" />
+
+A Super Chest gives its contents to AE2 itself: it is a good candidate for a Storage Bus.<Ref id="C426" />
+According to the wiki, Storage Buses on external storage are still heavier for the server than cells.<Ref id="W2300" /> Keep them for truly massive items.
+
+**You should see**: a stack of cobble dropped into the terminal arrives in its chest, not in a cell.
+
+## Phase 3: families and priorities
+
+11. **Partition each 64k cell** at the Cell Workbench, 20 items of the same family per cell: ingots, dusts, plates.
+12. **Add an Equal Distribution Card** to each one. No item takes the others' space.<Ref id="C410" />
+13. **Put them in the ME Drive of the second group** and set this ME Drive to 10. The priority of an ME Drive applies to all its cells.<Ref id="Q12" />
+14. **Leave the general ME Drives at 0.**
+
+| Level | Device | Priority | Filter or partition | Cards | Mode |
+|---|---|---|---|---|---|
+| Local stock of a farm | Storage Bus on the subnet's ME Interface | 200 | the farm's products | Capacity Card beyond 18 items<Ref id="C417" /> | Bidirectional, Strict<Ref id="C2305" /> |
+| Bulk | Storage Bus on Super Chest | 100 | the chest's item | none | Bidirectional |
+| Families | ME Drive, 64k cells | 10 | 20 items per cell | Equal Distribution Card | |
+| Quarantine | ME Drive, 16k cells | 5 | items with variants | Fuzzy Card | |
+| General | ME Drives, 16k cells | 0 | none | none | |
+| Old chests | Storage Bus | −10 | none | none | Extract Only |
+
+What comes in goes to the highest priority first. What goes out comes from the lowest first.<Ref id="C37 C38" />
+The numbers are an example: only the order matters. The Priority Card sets a whole row of buses in one click.<Ref id="Q409" />
+
+**You should see**: a partitioned ingot goes into the families ME Drive. When you take some out, the general storage empties first.
+
+## Phase 4: NBT items
+
+Each mix of durability and enchantments takes a type.<Ref id="G04 C432" /> Three barriers, from the source to the wall:
+
+15. **At the source.** A loot farm stays on its subnet. Its link Storage Bus, filtered and in Strict mode, only shows the main network the chosen list.<Ref id="C2305 G906" />
+16. **A quarantine.** In a separate ME Drive, 16k cells partitioned to the items with variants that you keep, with a Fuzzy Card: the filter then accepts all their variants.<Ref id="Q401" /> At priority 5, they come before general storage. Each variant still takes a type there: 63 per cell.<Ref id="C432 C40" />
+17. **A manual sort** when this ME Drive turns orange: no free type left.<Ref id="Q12" />
+
+This quarantine protects your 1,260 general types. It does not replace sorting. <Conseil />
+
+## Phase 5: access
+
+18. **Place an ME Terminal and an ME Crafting Terminal** at the end of the wall, on their own cable.
+19. **Place the ME IO Port** on the same branch. It empties or fills 6 cells at once.<Ref id="C2402 C2403 Q406" />
+20. **Add an ME Security Terminal** and link your Wireless Terminal in it.<Ref id="Q2400" />
+21. **Place an ME Wireless Access Point in the center of the base.** Its base range is 16 blocks, as a sphere.<Ref id="C2407 G2401" /> Far from it, the Wireless Terminal drains faster.<Ref id="Q2404" />
+
+**You should see**: your storage from the Wireless Terminal, anywhere in the workshop.
+
+## Moving to IV
+
+- **Families**: replace the 64k with 256k. With 20 items, a 256k cell holds (262,144 − 20 × 2,048) × 8 = 1,769,472 items, so 88,473 per item.<Ref id="C100 C403" />
+- **General**: keep your 16k. A bigger cell adds no type.<Ref id="G405" /> If they run out of bytes, it means an item must move to families. Rather add a third ME Drive: 630 more types for one channel.
+- **Bulk**: raise the tier of the Super Chests, up to 64,000,000 items at tier V.<Ref id="C420" /> Open a second branch of 8 Storage Buses.
+- **Power**: a 256k cell consumes 25 AE/t, against 20 for a 64k.<Ref id="C2401 C114 C12" />
+
+Change cells without losing anything: put in the new ones, then empty the old ones in the ME IO Port.<Ref id="Q2403" />
+
+## Expanding later
+
+- **The third group of the wall** is already cabled: place ME Drives.
+- **Beyond 32 channels**, open another controller face. Do not extend the trunk.<Ref id="C02" />
+- **An item becomes massive**: move it out to a Super Chest, then run the general cells through the ME IO Port. Priorities move nothing on their own.<Ref id="G402" />
+- **The products of a farm** have no business here: see [Subnets](/en/ae2/sous-reseaux/).
+- **Fluids** have their own page: [Fluid reserves](/en/montages/reserves-de-liquides/).
+
+## Migrating from your chests
+
+1. **Finish phases 1 to 3** and test them. The migration only starts after that.
+2. **Remove NBT items by hand**: damaged tools, armor, books. They go to quarantine or in the bin.
+3. **To keep access during the work**: an ME Storage Bus on each old chest, in **Extract Only** mode and at priority −10.<Ref id="C2405 Q2401" /> The network sees the contents and draws from them first, but stores nothing there anymore.<Ref id="C38" /> By default, a Storage Bus also stores: be sure to change the mode.<Ref id="C2406" />
+4. **To empty them**: an ME Import Bus without a filter pulls in the whole chest.<Ref id="Q2402" /> Each item enters the network and goes down to the right level. Move the bus from chest to chest.
+5. **Your old 1k and 4k cells** go through the ME IO Port.<Ref id="Q406" />
+6. **Take down** the empty chests and their buses. You get the channels back.
+
+On the same chest, do not leave a Storage Bus open both ways and an Import Bus: what comes out can go back in. <Conseil />
+
+**You should see**: the chests empty out, and no general ME Drive orange. Otherwise, add cells before going on.
+
+## Recommended
+
+<Recommande>
+- **Count your types before buying cells.** It is the number of cells that gives types, not their size.<Ref id="G405" />
+- **One cable per group of 8 ME Drives.** Channels do not spill over into the neighboring group.<Ref id="G13" />
+- **A separate families ME Drive**, at medium priority. You upgrade it without touching the general one.<Ref id="G06" />
+- **The ME IO Port permanently near the wall.** It is used at every reorganization.<Ref id="G402" />
+- **A separate access branch.** You remove or move a terminal without touching the ME Drives. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Nine ME Drives side by side.** The ninth gets no channel.<Ref id="C01" />
+- **Paying for 64k cells for general storage.** They cost more without offering one more type.<Ref id="G104 G405" />
+- **An ME Storage Bus on a big chest with many slots.** It is very bad for performance.<Ref id="G14" />
+- **A Drawer Controller under a large flow rate.** The quest book announces falling TPS and a risk of sanction on a server.<Ref id="Q09" />
+- **A Sticky Card on bulk.** Chest full, the item is stored nowhere else and the chain jams.<Ref id="C39 Q15" />
+- **Leaving the old chests connected in Bidirectional.** They fill up again.<Ref id="C2406" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **A whole group of ME Drives is black.** The group's cable has no channel left: count the devices on the trunk.<Ref id="Q213" />
+- **Bulk stays in the cells.** It was there before the chest. Run these cells through the ME IO Port.<Ref id="G402" />
+- **An ME Drive is orange although there is space left.** No free type left: add cells, not bytes.<Ref id="Q12" />
+- **A bulk chest is full and the item arrives in general storage.** Normal: it goes down to the next level. Raise the tier of the chest.
+- **The Wireless Terminal does not respond.** You are out of range of the ME Wireless Access Point, or the terminal is not linked.<Ref id="Q2400" />
+- **A Storage Bus filter does not stop the item from being taken out.** By default, it only acts on the way in.<Ref id="Q408" />
+
+:::note[Verification]
+The two diagrams are checked by the site tests: 26 channels on the wall trunk, 10 on the bulk corner one, and never more than 8 per normal cable.
+:::
+
+## Sources
+
+<Sources />

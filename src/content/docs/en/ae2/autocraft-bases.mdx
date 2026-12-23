@@ -1,0 +1,162 @@
+---
+title: Autocrafting basics
+description: Build a Crafting CPU, encode patterns and put Molecular Assemblers to work in 2.9.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: you order an item from a terminal, and the network crafts the intermediate steps on its own.
+- **Recommended tier**: from your EV network on.<Ref id="Q17" /> Block recipes and tiers: check in NEI.
+- **Prerequisites**: a powered network with storage, and a few free channels. See [Controller and cabling](/en/ae2/controleur-et-cablage/).
+- **Remember**: one Crafting CPU per order, one pattern per recipe, one ME Interface to deliver.
+
+## The four parts
+
+| Part | Role | Channel |
+|---|---|---|
+| Crafting CPU | Calculates the order and holds ingredients in transit | 1 for the whole multiblock<Ref id="C30" /> |
+| ME Pattern Terminal | Encodes Blank Patterns | 1<Ref id="C31" /> |
+| ME Interface | Holds patterns and delivers ingredients | 1<Ref id="C29" /> |
+| Molecular Assembler | Runs crafting table recipes | none<Ref id="Q16" /> |
+
+An order always follows the same path. The CPU calculates the steps. The Interface holding the right pattern pushes the ingredients into the neighboring block. The result comes back into the network.
+
+## The Crafting CPU
+
+### The required shape
+
+The CPU is a **solid box**. Every spot in the box must contain a CPU block: one hole, and nothing forms.<Ref id="C503 G500" />
+
+- At least one Crafting Storage. It's the only required block: a 1k Crafting Storage placed alone is already a CPU.<Ref id="C501 Q500" />
+- 17 blocks at most on each axis.<Ref id="C500" />
+- No CPU block stuck to the outside of the box. So two neighboring CPUs must be separated by one block.<Ref id="C502" />
+- A single channel, whatever the size.<Ref id="C30" />
+
+<Schema id="cpu-valide" legende="First view, the minimal CPU. Second view, a box of 8 blocks: four Crafting Storage, three Co-Processing Units, one Crafting Monitor. The cable touches any block." />
+
+### What you put in it
+
+| Block | Effect | Source |
+|---|---|---|
+| Crafting Storage 1k, 4k, 16k, 64k | Bytes available for an order. 1k = 1,024 bytes | <Ref id="C504" /> |
+| Crafting Storage 256k to 16384k | Same role, 256 times more per block | <Ref id="C505" /> |
+| Co-Processing Unit | More deliveries at the same time: + 1 for the basic model | <Ref id="Q503 C43" /> |
+| Crafting Monitor | Shows the current order and its progress | <Ref id="Q505" /> |
+| Crafting Unit | Plugs a hole to complete the box | <Ref id="G507" /> |
+
+**Bytes.** The more items and sub-recipes a recipe has, the heavier the order.<Ref id="Q500" /> A CPU that's too small refuses it.<Ref id="C58" /> The bytes of all Crafting Storage blocks add up.<Ref id="C524" />
+
+**Co-Processing Units.** Without them, the CPU only delivers one batch at a time.<Ref id="C43" /> With them, it serves several Molecular Assemblers or several Interfaces at once.<Ref id="G504 Q504" /> Higher models count as 4, 16… up to 4096.<Ref id="C53" /> In game, the x4 is called Quad Core Co-Processing Unit.<Ref id="C506" />
+
+### Several CPUs
+
+A CPU only handles one order at a time.<Ref id="G501" /> Meanwhile, it refuses the others.<Ref id="C58" />
+Requests from Crafting Cards take up a CPU too.<Ref id="Q514" />
+By default, the network picks the best free CPU.<Ref id="Q502 C523" /> You can also reserve a CPU for players or for automation.<Ref id="C507" />
+
+## Patterns
+
+You encode a Blank Pattern in an ME Pattern Terminal: lay out the recipe, then click the arrow.<Ref id="Q513" /> A button on the right switches mode.<Ref id="Q509" />
+
+| Mode | Icon | You enter | Goes in |
+|---|---|---|---|
+| Crafting Pattern | Crafting table | The 3 × 3 grid. The result is calculated on its own.<Ref id="Q508" /> | An ME Interface against a Molecular Assembler |
+| Processing Pattern | Furnace | All inputs and all outputs, quantities included.<Ref id="Q600 Q612" /> | An ME Interface against a machine |
+
+The in-game names are Crafting Pattern and Processing Pattern.<Ref id="C517" />
+The ME Processing Pattern Terminal only encodes processing patterns, with more slots.<Ref id="C518 Q515" /> Machines are covered in [Autocrafting with GregTech](/en/ae2/autocraft-gregtech/).
+
+## ME Interface and Molecular Assembler
+
+The Molecular Assembler receives the pattern and ingredients from the Interface. It crafts, then sends the result back into the Interface.<Ref id="G505" />
+On its own, it only keeps one pattern, so one recipe.<Ref id="Q507" />
+
+- An ME Interface holds 9 patterns.<Ref id="C512" /> Pattern Capacity Cards add more: their cost is detailed in [Best practices](/en/ae2/bonnes-pratiques/).
+- A block Interface delivers through all six faces.<Ref id="C625" />
+- Several Interfaces can share the same Molecular Assembler.<Ref id="Q510" />
+
+Hence the checkerboard: each Interface touches several Assemblers, and each Assembler serves several Interfaces.
+
+<Schema id="damier-assembleurs" legende="Two offset layers. 8 Interfaces, so 8 channels: the limit of a normal cable branch. Molecular Assemblers take no channel." />
+
+### Acceleration Cards
+
+A Molecular Assembler takes 5 Acceleration Cards.<Ref id="C511" />
+
+| Cards | Progress per tick | Craft time | Power per craft |
+|---|---|---|---|
+| 0 | 10 | about 10 ticks | × 1 |
+| 1 | 13 | about 8 ticks | × 1.3 |
+| 3 | 20 | 5 ticks | × 2 |
+| 5 | 50 | 2 ticks | × 5 |
+
+*Math: a craft completes at 100 progress.*<Ref id="C508 C509 C510" />
+
+The jump is at the fifth slot: from 25 to 50. When idle, an Assembler draws nothing.<Ref id="C519" />
+
+## Step-by-step build
+
+1. **Place a 1k Crafting Storage** against a network cable. That's your first CPU.
+2. **Place an ME Pattern Terminal** on a normal cable, with Blank Patterns in it.
+3. **Place a block ME Interface** on a branch, then a Molecular Assembler against it.<Ref id="Q506" />
+4. **Encode a simple recipe** in crafting table mode. Put the pattern in the Interface.
+5. **Order the item** from a terminal.
+6. **Expand**: more Interfaces in a checkerboard, then Co-Processing Units when the Assemblers are waiting.
+
+## Placing an order and reading the screen
+
+In a terminal, click a craftable item.<Ref id="G508" /> If you already have some in stock, use middle click.<Ref id="G502" />
+You pick a quantity, then the Crafting Plan screen opens.
+
+| What you read | What it means |
+|---|---|
+| Available | Quantity taken from your stock<Ref id="C516" /> |
+| To Craft | Quantity the network will craft<Ref id="C515" /> |
+| Missing | Quantity nowhere to be found: not in stock, not craftable<Ref id="C514" /> |
+| Bytes Used | Bytes the order will take up in the CPU<Ref id="C522" /> |
+| "Simulation" title | The plan is incomplete. Start stays greyed out<Ref id="C521 C513" /> |
+
+A Missing line almost always points to an absent raw material or a forgotten pattern. Fix it, then run the calculation again.
+Start also stays greyed out when no CPU can take the order.<Ref id="C513" />
+
+Then right-click the CPU to follow the work.<Ref id="G503" /> A Crafting step is in progress, a Scheduled step is waiting its turn.<Ref id="G506" />
+
+## Recommended
+
+<Recommande>
+- **One big CPU and several small ones.** Small orders don't wait behind a long one.<Ref id="Q500 G07" />
+- **An empty block between two CPUs.** Touching, they don't form.<Ref id="C502" />
+- **A Crafting Monitor on the big CPU.** You see at a glance whether it's busy.<Ref id="Q505" />
+- **Block Interfaces for the checkerboard.** A flat part only faces one side. <Conseil />
+- **5 Acceleration Cards on the busiest Assemblers**, rather than one card everywhere. The fifth slot doubles the speed.<Ref id="C508" />
+- **Basic recipes first**: planks, sticks, plates. All the others use them. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **An L-shaped CPU or one with a hole.** Only a solid box forms.<Ref id="C503 G500" />
+- **More than 8 Interfaces on one branch.** Each one takes a channel.<Ref id="C29 C01" />
+- **Turning on oredict substitution for no reason.** The quest book advises leaving it off.<Ref id="Q27" />
+- **Stacking Co-Processing Units before you have enough Assemblers.** They speed up deliveries, not crafting.<Ref id="Q503" />
+- **Running a huge order on your only CPU.** Everything else waits, Crafting Cards included.<Ref id="C58 Q514" />
+</AEviter>
+
+## Common pitfalls
+
+- **The CPU doesn't light up.** Look for a hole, a block sticking out or another CPU touching it.<Ref id="C502 C503" />
+- **"It must be square" in the quest book.**<Ref id="Q501" /> The code requires a solid box, not a square.<Ref id="C503 C500" />
+- **Start is greyed out.** Read the Missing line. Otherwise, all your CPUs are busy or too small.<Ref id="C513 C58" />
+- **The order stays stuck at the end.** The result didn't come back into the network. With a Molecular Assembler, check that it really touches the Interface.<Ref id="G505" />
+- **Only one Assembler is working.** You're short on Co-Processing Units.<Ref id="G504" />
+
+## Sources
+
+<Sources />

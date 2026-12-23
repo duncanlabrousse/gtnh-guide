@@ -1,0 +1,250 @@
+---
+title: The complete base
+description: From empty ground to a running base. A main network, its trunks, its storage, its autocrafting, then three subnets hooked up cleanly.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: assemble all the builds of the site into a single base, in the right order.
+- **Recommended tier**: EV, where the quest book starts AE2.<Ref id="Q17" />
+- **Requirements**: the four presses and the means to make processors. See [First network](/en/ae2/premier-reseau/). All recipes: check in NEI.
+- **Remember**: a single controller group, one face per use, and everything with its own sorting goes into a subnet.
+
+This page gives the order and the connections. The details of each area are on its page, linked at each phase.
+
+## What you need
+
+Quantities for the base described here. Adapt them: only the method matters. <Conseil />
+
+| Block | Quantity | For |
+|---|---|---|
+| ME Controller | 3 | the central column |
+| Energy Acceptor, Energy Cell | 1 + 1 | power |
+| ME Dense Smart Cable | about forty | the trunks, one color per trunk |
+| ME Smart Cable | about sixty | the branches of 8 |
+| ME Drive | 4, room for 16 | storage |
+| 16k and 64k cells | 20 + 5 | general and families |
+| Super Chest + ME Storage Bus | 8 + 8 | bulk |
+| Terminals, ME IO Port, ME Security Terminal | 4 in total | access |
+| Crafting Storage and Co-Processing Units | 4 CPUs, 16 blocks | orders |
+| ME Interface + Molecular Assembler | 16 + 16 | autocrafting |
+| Flat ME Interface | 24 | the GregTech workshop |
+| Quartz Fiber | 1 per subnet without its own power | power for the subnets |
+| Lime, Magenta and a third color of cable | depending on size | the subnets |
+| Network Tool | 1 | checks |
+
+## Overall plan
+
+<Schema id="montage-base-ensemble" quantites={false} legende="In cyan, the main network. In green, the local storage of a farm. In magenta, the fluid reserve. The dotted frame reserves the space for the titanium line. Compact plan: in game, spread the layers by two blocks to move around. The diagram shows 2 Super Chests instead of 8 and one workshop branch instead of three." />
+
+| Area | Where | Layer | Its page |
+|---|---|---|---|
+| Power | west of the controller | bottom | [Power](/en/montages/alimentation/) |
+| Storage | to the north | bottom | [Main storage](/en/montages/stockage-principal/) |
+| GregTech workshop | to the south | bottom | [GregTech autocrafting](/en/ae2/autocraft-gregtech/) |
+| Subnets | to the east, away from the rest | bottom | [Subnets](/en/ae2/sous-reseaux/) |
+| Crafting CPUs | to the north | top | [Autocrafting basics](/en/ae2/autocraft-bases/) |
+| Autocrafting | to the south | top | [Autocrafting basics](/en/ae2/autocraft-bases/) |
+
+The middle layer carries no trunk. Two cables placed one on top of the other would connect: always keep an empty layer between two trunks, or give them two colors.<Ref id="C36" />
+
+### The controller faces
+
+A column of 3 blocks offers 14 free faces, at 32 channels each.<Ref id="C02 C04" />
+The bottom one is against the ground and the west one is used for power: 12 are left, which is 384 channels.
+
+| Block | Face | Use | Planned channels |
+|---|---|---|---|
+| Bottom | West | Energy Acceptor | 0 |
+| Bottom | North | Storage: 16 ME Drives, 8 bulk Storage Buses, 4 access devices | 28 |
+| Bottom | South | GregTech workshop: 3 branches of 8 ME Interfaces | 24 |
+| Bottom | East | Farm and fluid connections, titanium line | 13 |
+| Middle | all four | Spare: P2P, Wireless Connector, Quantum Bridge | 0 |
+| Top | North | 4 Crafting CPUs | 4 |
+| Top | South | Autocrafting: 2 branches of 8 ME Interfaces | 16 |
+| Top | East | 4 ME Level Maintainers | 4 |
+| Top | West and above | Spare | 0 |
+| | | **Total** | **89 out of 384** |
+
+*A Crafting CPU takes only one channel, whatever its number of blocks.<Ref id="C30" /> So does an ME Level Maintainer.<Ref id="C49" />*
+
+No face goes over 32. The busiest one, storage, keeps 4 free channels.
+
+### The power budget
+
+The pack multiplies AE2 consumption by 10, and 1 EU is worth 2 AE.<Ref id="C12 C13" /> The values take this into account.
+
+| Item | Math | AE/t | Source |
+|---|---|---|---|
+| 3 ME Controller blocks | 3 × 30 | 90 | <Ref id="C11" /> |
+| 4 ME Drives | 4 × 20 | 80 | <Ref id="C115" /> |
+| 20 16k cells | 20 × 15 | 300 | <Ref id="C2400 C116" /> |
+| 5 64k cells | 5 × 20 | 100 | <Ref id="C114" /> |
+| 10 Storage Buses | 10 × 10 | 100 | <Ref id="C2300" /> |
+| 40 ME Interfaces | 40 × 10 | 400 | <Ref id="C2300" /> |
+| 16 Crafting CPU blocks | 16 × 10 | 160 | <Ref id="C2300" /> |
+| 4 terminals | 4 × 5 | 20 | <Ref id="C117" /> |
+| | **Idle total** | **1,250 AE/t, which is 625 EU/t** | |
+
+*Storage Bus, ME Interface and CPU blocks: AE2 default value, their code sets no other. Molecular Assemblers, Energy Cells and empty cables consume nothing at rest.<Ref id="C519 C119 C124" />*
+
+The titanium line is not counted here. Also add the channels in transit in the cables and the crafting power.<Ref id="C10" /> Plan for double: a 1 A EV line, which is 2,048 EU/t, covers the base with margin.<Ref id="C2304" /> <Conseil />
+The Network Tool shows the actual consumption: it has the last word.<Ref id="Q212" />
+
+## Phase 1: power
+
+1. **Pick the center of the base** and place an Energy Acceptor next to it, on the west face of the future controller.
+2. **Bring an EU line reserved for AE2** to the Energy Acceptor. AE2 blocks announce an unlimited input tier: the voltage of your line does not matter to them.<Ref id="C2301 C2306" /> Production, batteries and cables: see [Power](/en/montages/alimentation/).
+3. **Place an Energy Cell** against the Energy Acceptor. It stores 2,000,000 AE and takes no channel.<Ref id="Q05" />
+
+At 1,250 AE/t, an Energy Cell lasts about 80 seconds without power. A Dense Energy Cell, eight times bigger, lasts about 10 minutes.<Ref id="C33" />
+
+**You should see**: the Energy Cell fill up. With the Network Tool, the stored power line goes up.<Ref id="Q19" />
+
+## Phase 2: the controller
+
+4. **Place the first ME Controller** against the Energy Acceptor.
+5. **Stack two more blocks** on top when you need them. A column always follows the shape rule and goes up to 7 blocks.<Ref id="C03 C04" />
+6. **Write down your faces**: copy the table above onto a sign, next to the controller. <Conseil />
+
+**You should see**: the column lit, and the Network Tool listing your controller blocks.<Ref id="Q19" /> If nothing has a channel after an addition, a second controller is lying around somewhere on the network.<Ref id="C06" />
+
+## Phase 3: the colored trunks
+
+7. **Run the storage trunk** in ME Dense Smart Cable from the north face. Give it a color.
+8. **Change color for each trunk**: storage, workshop, autocrafting, CPUs. Two colors never connect, even side by side.<Ref id="C36" />
+9. **Do not place any Fluix cable**, not even as a quick fix: it joins all colors.<Ref id="C57 Q07" />
+10. **Open branches in ME Smart Cable**, 8 devices each. The full method is in [Controller and cabling](/en/ae2/controleur-et-cablage/).
+
+The diagram draws the whole main network in cyan to stay readable. In game, the trunk color tells you where a failure comes from.
+
+**You should see**: no lit line on a cable without devices, then one more line for each device placed.<Ref id="Q22" />
+
+<Schema id="montage-base-ordre" quantites={false} legende="First view, the base after phase 4. Second view, after phase 7. The final state is the overall plan." />
+
+## Phase 4: main storage
+
+11. **Build the first group of 8 ME Drives**, linked to the trunk by a single normal cable.
+12. **Add bulk**: one Super Chest per mass item, an ME Storage Bus in front of each.
+13. **Place an ME Terminal** on an access branch.
+
+Number of cells, priorities and partitions: it is all in [Main storage](/en/montages/stockage-principal/).
+
+**You should see**: a green light on every cell. Black: no channel or no power.<Ref id="Q12 Q213" />
+
+## Phase 5: the Crafting CPUs
+
+14. **Go up to the third controller block** and run a trunk from its north face.
+15. **Attach each Crafting CPU to the trunk**, without them touching each other: two CPUs side by side do not form.<Ref id="C502" />
+16. **Start with one big one and one or two small ones.** A busy CPU refuses another order.<Ref id="C58 G07" />
+
+**You should see**: a right-click on each CPU opens its status screen, and each CPU takes only one channel on the trunk.<Ref id="G503 C30" />
+
+## Phase 6: autocrafting
+
+17. **Run the south trunk on the same layer.**
+18. **Build the checkerboard** of ME Interfaces and Molecular Assemblers along a branch, 8 ME Interfaces at most. Molecular Assemblers take no channel.<Ref id="Q16" />
+19. **Place an ME Pattern Terminal** near storage and encode a first pattern. See [Autocrafting basics](/en/ae2/autocraft-bases/).
+
+**You should see**: the item appear as craftable in the terminal, then the order complete.
+
+## Phase 7: the GregTech workshop
+
+20. **Line up your machines** to the south, on the bottom layer.
+21. **Place a flat ME Interface per machine**, on a branch of 8. Several machines around a block ME Interface cost only one channel.<Ref id="Q25" />
+22. **Move to ME buses and hatches** on multiblocks as soon as you can: same channel, less lag.<Ref id="Q08" />
+
+Blocking mode, circuits and product return: see [GregTech autocrafting](/en/ae2/autocraft-gregtech/).
+
+**You should see**: an order go into the machine and its product come back into the network. Otherwise the CPU stays waiting.<Ref id="G12" />
+
+## Phase 8: the subnets
+
+A subnet keeps its items to itself and only shows the main network what you choose.<Ref id="G901" />
+It is built completely first, tested on its own, then connected. Everything goes through the east face.
+
+<Schema id="montage-base-raccord" legende="The farm connection. The cyan Storage Bus looks at the green ME Interface: it is the only point of contact, with the Quartz Fiber. Between the two networks, no other block touches." />
+
+| Subnet | Color | Who places the Storage Bus | Against what | Power | Cost on the main network |
+|---|---|---|---|---|---|
+| Local storage of a farm | Lime | the main network | a blank ME Interface of the subnet | Quartz Fiber | 1 channel |
+| Fluid reserve | Magenta | the main network, as an ME Fluid Storage Bus | a blank ME Interface of the subnet | Quartz Fiber | 1 channel |
+| Titanium line | one per EBF | nobody: two ME Dual Interfaces face to face | | Quartz Fiber | 11 channels, whole line included |
+
+### The farm
+
+23. **Subnet side**: an ME Interface that receives the farm, an ME Drive of partitioned cells, and a second ME Interface left empty. Set to keep a stock, it would only show its own slots.<Ref id="C901" />
+24. **Main side**: an ME Storage Bus against this second ME Interface. It reads all of the subnet's storage.<Ref id="C900 Q900" />
+25. **Set up this Storage Bus**: filter on the farm's products, priority higher than your storage.<Ref id="G906" /> Switch it to **Strict** mode to see only the filtered items.<Ref id="C2305" />
+26. **Place the Quartz Fiber** between a cyan cable and a green cable. It passes power, not channels.<Ref id="C48 C905" />
+
+### The fluid reserve
+
+Each Super Tank gets an ME Fluid Storage Bus from the subnet.<Ref id="Q2300" />
+The main network reads it all with **a single** ME Fluid Storage Bus, placed against an ME Interface of the subnet: a blank ME Interface also exposes fluids.<Ref id="C2302 C2303" />
+Seven tanks therefore cost the main network 1 channel instead of 7. Without a controller, the subnet stops at 8 devices: 7 tanks and the Interface.<Ref id="C07" />
+Full build: [Fluid reserves](/en/montages/reserves-de-liquides/).
+
+### The titanium line
+
+The line plugs directly into the main network, with two branches of normal cable. Only the input of each EBF has its own small subnet.
+
+- **Furnace input**: an ME Dual Interface of the main network facing a flat ME Dual Interface of the subnet. Ingredients go from one network to the other.<Ref id="C904 Q905" />
+- **Output**: an Output Bus (ME) cabled to the main network. An ordered product has to enter that network.<Ref id="G12 W2301" />
+- **Without a controller**: each subnet only has 3 devices, far from the limit of 8.<Ref id="C07" /> Beyond that, it would need its own.<Ref id="G2300" />
+
+Machines, recipes and settings: [Titanium line](/en/montages/ligne-titane/).
+
+**You should see**, for each connection: with the Network Visualization Tool, the subnet does not show at the same time as the main network.<Ref id="Q903" /> The farm products and the fluids appear in your terminal, but an item dropped at random into that terminal does not go to the subnet.
+
+## Expanding later
+
+- **More than 32 channels on a face**: open a spare face. Do not extend a full trunk.
+- **A distant area**: P2P Tunnels or a pair of Wireless Connectors from the middle layer.<Ref id="Q02 Q03" />
+- **Another dimension**: a Quantum Bridge, with no second controller on the other side. See [Linking bases](/en/ae2/relier-des-bases/).<Ref id="Q20" />
+- **Higher**: the column accepts 7 blocks, which is 30 faces.<Ref id="C03" />
+- **Stock kept on its own**: see [Minimum stock](/en/ae2/stocks-minimum/).
+
+## Recommended
+
+<Recommande>
+- **Build in the order of the phases.** Each phase is tested before the next, and the base is useful from phase 4. <Conseil />
+- **Keep the middle layer empty.** It is your reserve of faces and your insulation between trunks. <Conseil />
+- **An Energy Cell on the main network, from the start.** A network does not spend more in one tick than it stores.<Ref id="G101 G2301" />
+- **Subnets off to the side**, with two empty blocks around them. A single shared AE2 block merges the two networks.<Ref id="G10" />
+- **One color per subnet**, different from all your trunks. The wiki advises it too.<Ref id="W2300" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **An ME Drive or a block ME Interface between two networks.** A full block connects everything that touches it. Only parts placed on a cable separate.<Ref id="G904 C56" />
+- **Two stacked trunks of the same color.** They connect and mix their channels.<Ref id="C36" />
+- **A link Storage Bus without a filter.** Its priority is the highest: the main network would store everything that comes in there first.<Ref id="C37" />
+- **Powering the subnet with a cable from the main network.** The two merge. Use the Quartz Fiber.<Ref id="G10 Q24" />
+- **Plugging everything into one face.** At 33 devices, the last ones get no channel.<Ref id="C02" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The whole network goes dark after a connection.** The subnet has its controller and touches yours: conflict, no channels at all.<Ref id="C06" /> Look for the full block that makes the bridge.
+- **The farm subnet goes dark at the 9th device.** Without a controller, it is 8 channels for the whole network.<Ref id="C08" />
+- **The main terminal does not see the farm.** The ME Interface read by the Storage Bus has a stock setting: empty its slots.<Ref id="C901" />
+- **The network reboots in a loop.** It consumes more than your line supplies. After an outage, it waits for 30 ticks of stable power.<Ref id="C121" />
+- **The base stops when you leave.** In a personal dimension as elsewhere, an unloaded chunk runs nothing.<Ref id="Q1116 C1112" />
+- **Fluids do not show up.** Check that the main network bus really is an ME Fluid Storage Bus, and that the Quartz Fiber powers the subnet.
+
+:::note[Verification]
+The three diagrams are checked by the site tests: every device has its channel, the subnets stay under 8 devices and no block links two networks by mistake.
+:::
+
+## Sources
+
+<Sources />

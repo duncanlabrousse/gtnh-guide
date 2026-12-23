@@ -1,0 +1,163 @@
+---
+title: Minimum stock
+description: Keep a stock with the ME Level Maintainer, stop a production with a Level Emitter and limit surplus in 2.9.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it is for**: always have your common components in stock, and stop a production when there is enough.
+- **Recommended tier**: as soon as your autocrafting runs. <Conseil /> ME Level Maintainer recipe: check in NEI.
+- **Requirements**: patterns and a Crafting CPU. See [Autocrafting basics](/en/ae2/autocraft-bases/).
+- **Remember**: a threshold starts the crafting, a limit stops it. You need both.
+
+## Which tool for which need?
+
+| Need | Tool | Channels |
+|---|---|---|
+| Keep in stock an item or a fluid that has a pattern | ME Level Maintainer | 1 per 5 items<Ref id="C35 C49" /> |
+| Stop or start a machine based on stock | ME Level Emitter | 1<Ref id="C27" /> |
+| The same on several items at once | ME Advanced Level Emitter | 1 per 6 items<Ref id="C1024 C27" /> |
+| Fill a chest or a machine, crafting if needed | ME Export Bus + Crafting Card | 1<Ref id="C27" /> |
+| Keep a few items in an ME Interface | ME Interface + Crafting Card | 1<Ref id="Q1003 C29" /> |
+
+## The ME Level Maintainer
+
+Each block tracks 5 lines. On each, you pick an item or a fluid, then two numbers.<Ref id="C35 Q23" />
+
+- **Amount to Maintain**: the threshold. As long as the stock reaches it, nothing happens.<Ref id="C1000" />
+- **Crafting Batch Size**: the batch. Below the threshold, the block orders exactly one batch, not the difference.<Ref id="C1001" />
+
+With a threshold of 1,000 and a batch of 256, a stock that dropped to 999 goes back up to 1,255.
+A big batch fills faster, but needs more Crafting Storage.<Ref id="C1012" />
+
+What to know before you rely on it:
+
+- It needs **a free CPU**. A CPU set to player orders only does not count.<Ref id="C1003 C1004" />
+- It does not order an item that a CPU is already crafting as a final product.<Ref id="C1002" />
+- It calculates one line at a time, each in turn.<Ref id="C1006" />
+- At rest, it rechecks the stock every 120 ticks, which is 6 seconds.<Ref id="C1013" />
+- It does not read redstone. Each line has its own switch. A threshold or a batch of 0 also turns it off.<Ref id="C1007" />
+
+### Line states
+
+| State | What it means | Source |
+|---|---|---|
+| Idling | The threshold is reached, or no CPU is free. | <Ref id="C1008" /> |
+| Crafting | The order is running. | <Ref id="C1014" /> |
+| Exporting | The product does not fit: no space left in the network. | <Ref id="C1009" /> |
+| Not Found | No pattern makes this item. | <Ref id="C1010" /> |
+| Can't Craft | Missing ingredients, CPU too small or looping recipe. | <Ref id="C1011" /> |
+
+## Build: a Level Maintainer corner
+
+<Schema id="stocks-coin-maintainers" legende="A branch of eight ME Level Maintainers, which is 40 tracked items for 8 channels. Further along the trunk, a small Crafting CPU reserved for them." />
+
+1. **Open a branch** of ME Smart Cable off a trunk. Eight blocks at most.
+2. **Place the ME Level Maintainers** on both sides of the cable.
+3. **Build a separate Crafting CPU** and set it to **Only from non-players**. Your manual orders will no longer take it.<Ref id="C1039 C1041" /> <Conseil />
+4. **Fill a line**: the item, the threshold, the batch. Turn it on.
+5. **Read the state.** Idling with a stock below the threshold: a free CPU is missing.<Ref id="C1008" />
+6. **Sort by theme**: one block for circuits, another for plates. You will find your settings again. <Conseil />
+
+## The ME Level Emitter
+
+It watches an item, a fluid or the network's energy, and outputs a redstone signal.<Ref id="Q1000" />
+It takes one channel.<Ref id="C27" />
+
+| Setting | The signal is on when… | Source |
+|---|---|---|
+| Emit when levels are above or equal to the limit | the stock reaches the threshold. This is the default setting. | <Ref id="C1016 C1018 C1015" /> |
+| Emit when levels are below the limit | the stock is below the threshold. | <Ref id="C1017 C1015" /> |
+
+With a Crafting Card, it no longer compares anything to the threshold.<Ref id="C1019 C1023" /> It then has two modes:
+
+- **Emit redstone while an item is crafting**: signal while an order is crafting the item.<Ref id="C1020" />
+- **Emit redstone to craft an item**: the item can be ordered without a pattern, and the order turns the signal on. You have to bring the product back, or the CPU stays busy.<Ref id="C1021 C1022 Q1004" />
+
+In this second mode, do not keep a real pattern for the same item.<Ref id="G1003" />
+The ME Level Maintainer also ignores this item.<Ref id="C1005" />
+
+### The Advanced Level Emitter
+
+It watches 6 items, each with its own threshold and inversion.<Ref id="C1024 C1025 Q1001" />
+In **OR**, it emits as soon as one active slot is met. In **AND**, it needs all of them.<Ref id="C1026 C1027" />
+With no active slot, it emits nothing.<Ref id="C1040" />
+
+Example: invert every slot and stay on OR. The signal lasts as long as a single one of the products is short.
+
+## Build: a farm stopped by a Level Emitter
+
+<Schema id="stocks-ferme-coupee" legende="The Level Emitter sits on the cable, facing the machine. The Machine Controller Cover is on the side it touches. The ME Interface, against the machine, sends the products back." />
+
+1. **Bring an ME Smart Cable** up against the machine.
+2. **Place the ME Level Emitter** on this cable, facing the machine. It notifies the block in front of it.<Ref id="C1038" />
+3. **Set it up**: the product, the threshold, then **Emit when levels are below the limit**.<Ref id="C1017" />
+4. **Place a Machine Controller Cover** on the touched side, in **Enable with Redstone** mode.<Ref id="C1036 C1037" />
+5. **Check.** Below the threshold, the machine works. At the threshold, it stops.<Ref id="C1035" />
+
+For the reverse, keep the emitter's default setting and switch the cover to **Disable with Redstone**.
+
+## The Export Bus with a Crafting Card
+
+The bus first sends what it finds in stock, then orders the rest.<Ref id="Q1002" />
+The **Do not use stocked items** setting forces it to craft everything.<Ref id="C1029" />
+
+- It only orders if it could not send anything **and** the target still has space. A full target therefore stops the orders.<Ref id="C1028" />
+- Each order is what it sends per operation: 1 item without an Acceleration Card, 96 with four.<Ref id="C1030 C1031 C1032" />
+
+The in-game guide describes a minimum stock made of a Level Emitter, an Export Bus with a Redstone Card set to **Active with signal**, and an ME Interface.<Ref id="G1001 G1005 C1033 C1034" />
+It works, but takes three channels for one item. The ME Level Maintainer takes one for five.<Ref id="C35 C49" />
+
+## Limiting surplus
+
+A passive production with no limit ends up filling the network.<Ref id="G1004" />
+
+| Method | When | Source |
+|---|---|---|
+| Level Emitter + Machine Controller Cover | The machine can stop without damage. | <Ref id="C1035" /> |
+| Overflow Void Card on a partitioned cell | The surplus is worthless. | <Ref id="C408" /> |
+| Overflow Voiding Mode of a Super Chest | Same case, for bulk in a chest. | <Ref id="C424" /> |
+
+The last two methods are detailed in [Storage](/en/ae2/stockage/).
+
+## Recommended
+
+<Recommande>
+- **A batch in proportion to the threshold.** Too small, it chains order after order. Too big, it ties up the CPU for a long time. <Conseil />
+- **A CPU reserved for stock.** Without a free CPU, every line stays Idling.<Ref id="C1003 C1008" />
+- **A threshold on intermediates too.** A circuit in stock avoids restarting the whole chain on every order. <Conseil />
+- **A limit on every farm.** Stop the machine, or destroy the surplus.<Ref id="G1004" />
+- **Acceleration Cards on an Export Bus with a Crafting Card.** Without them, it orders one item at a time.<Ref id="C1031" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **An ME Toggle Bus on the main network to stop a farm.** The network reboots at every toggle. Put it on a subnet: see [Subnets](/en/ae2/sous-reseaux/).<Ref id="G1000" />
+- **Counting on a stock kept in an ME Interface.** The network does not see it without a Storage Bus.<Ref id="Q1005" />
+- **A real pattern duplicating a Level Emitter in craft mode.** The in-game guide advises against it.<Ref id="G1003" />
+- **A Level Maintainer for a farm product.** It needs a pattern. A farm is controlled by its limit, not by a threshold.<Ref id="C1010" /> <Conseil />
+</AEviter>
+
+## Common pitfalls
+
+- **The stock goes over the threshold.** Normal: the order is a whole batch.<Ref id="C1001" />
+- **The line stays on Exporting.** The product finds no space. Look at your storage.<Ref id="C1009" />
+- **Nothing starts although the stock is low.** A CPU may already be crafting this item, for you or for another line.<Ref id="C1002" />
+- **The machine runs backwards from the stock.** By default, the Level Emitter emits **from** the threshold up.<Ref id="C1018" />
+- **The Advanced Level Emitter stays off.** Check that at least one slot is active.<Ref id="C1040" />
+
+:::caution[A sentence not to take from the in-game guide]
+Its December 2026 version says the Level Emitter needs no channel.<Ref id="G1002" /> In the code, it requires one like the other buses.<Ref id="C27" />
+:::
+
+## Sources
+
+<Sources />
