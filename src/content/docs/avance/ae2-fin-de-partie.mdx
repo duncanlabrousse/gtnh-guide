@@ -1,0 +1,281 @@
+---
+title: "AE2 après l'EV : faire grandir le réseau"
+description: "Ce que chaque tier ouvre pour AE2, de l'IV à l'UMV, et comment agrandir la base sans la démonter : zones, transport, Crafting Input, gros crafts, énergie."
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : garder [la base complète](/montages/base-complete/) et la faire grandir jusqu'en fin de partie.
+- **Tier conseillé** : lis cette page en EV pour laisser de la place. Les premiers travaux commencent en IV, les grands changements en LuV puis en UEV.
+- **Prérequis** : la base complète, et savoir monter un [sous-réseau](/ae2/sous-reseaux/).
+- **À retenir** : un réseau n'a qu'un seul groupe de contrôleurs.<Ref id="C54 C06" /> Pour grandir, tu ajoutes des réseaux reliés entre eux, pas un second contrôleur sur le même câble.
+
+Termes utilisés ici : un **canal** est une place pour un appareil. Un **CPU** est le bloc qui suit une commande. Un **lot** est un envoi d'ingrédients pour un pattern. **P2P** désigne un tunnel qui transporte 32 canaux dans un câble.
+
+## Ce qui s'ouvre, tier par tier
+
+Le tier est celui où tu peux vraiment fabriquer l'objet : tension de la recette et ingrédient le plus avancé.
+
+| Tier | Ce qui s'ouvre | Ce qui te retient | À en faire |
+|---|---|---|---|
+| EV | Output Bus (ME), Stocking Input Bus (ME) | recettes HV, avec un bus EV<Ref id="C10425 C10426" /> | Sur chaque multibloc, dès maintenant |
+| IV | Composants 256k, puis 1024k | 4 circuits EV, puis 4 circuits IV<Ref id="C10400 C10401" /> et un processeur IV<Ref id="C10468" /> | Gros CPU, cellules de masse |
+| IV | Co-Processing Unit 4x | 2 circuits IV<Ref id="C10404" /> | Le CPU principal |
+| LuV | **Crafting Input Bus (ME)** | Assembly Line, un composant 4096k<Ref id="C10419 C10420" /> | Remplacer les sous-réseaux sans fluide |
+| LuV | Composant 4096k, Co-Processing Unit 16x | 4 circuits LuV ; 2 circuits LuV<Ref id="C10402 C10405" /> | CPU, cellules |
+| LuV | Dense Energy Cell, Wireless Hub | 2 circuits LuV ; un Emitter LuV<Ref id="C10410 C10465" /> | Gros lots ; zones proches |
+| ZPM | Co-Processing Unit 64x | 2 circuits ZPM<Ref id="C10406" /> | CPU |
+| UV | Composant 16384k, Co-Processing Unit 256x | 4 circuits UV ; 2 circuits UV<Ref id="C10403 C10407" /> | CPU, ingrédient de toute la suite |
+| UV | **Pattern Repeater** | une Co-Processing Unit 256x, assembleur UV<Ref id="C10418 C10467" /> | Commander d'un réseau à l'autre |
+| UV | Stocking Input Hatch (ME) | 4 Quadruple Input Hatches UV<Ref id="C10423 C10424" /> | Fluides en continu |
+| UV | Super Stock Replenisher | Assembly Line en UV<Ref id="C10422" /> | Tampon d'une boucle |
+| UHV | ME Quantum Storage | 8 composants 16384k, 4 circuits UHV<Ref id="C10411 C10412" /> | Un seul objet de masse |
+| UHV | Creative Energy Cell | 36 Dense Energy Cells, lingots d'Infinity<Ref id="C10416 C10417" /> | Supprimer la facture d'énergie |
+| UHV | Co-Processing Unit 1024x | 2 circuits UHV<Ref id="C10408" /> | CPU |
+| UEV | **Crafting Input Buffer (ME)** | Space Assembler MK-I, un hatch UEV<Ref id="C10433 C10434" /> | Remplacer les sous-réseaux avec fluides |
+| UEV | Pattern Optimization Matrix, Digital Singularity, Advanced Stocking Input Hatch | Space Assembler MK-I ; 16 Robot Arms UHV pour la Matrix, 12 composants 16384k pour la Singularity<Ref id="C10427 C10428 C10429 C10430 C10431" /> | Très gros crafts et stocks |
+| UEV | Co-Processing Unit 4096x | 2 circuits UEV<Ref id="C10409" /> | CPU |
+| UIV | **Crafting Input Proxy** | Space Assembler MK-II et un Buffer par Proxy<Ref id="C10435 C10436" /> | Cloner une machine |
+| UMV | Singularity Crafting Storage | SpaceTime, 8 Piko Circuits, 4 Creative Energy Cells<Ref id="C10413 C10414 C10415" />, des Chaos Guardians à tuer<Ref id="Q10405" /> | Un CPU sans limite de taille |
+
+L'Artificial Universe ME Storage Cell vient après : module MK-III, tension UXV.<Ref id="C10432" />
+
+Trois précisions :
+
+- **Fabriquer le module Space Assembler MK-I demande une tension UEV.**<Ref id="C10437" /> Ses recettes sont en UHV, mais tu ne les lances pas avant.
+- **Le composant 16384k ne demande pas de carte bio à l'établi.** La recette de table prend 4 circuits UV et 4 composants 4096k.<Ref id="C10403" /> La carte bio ne sert que dans l'autre recette, au Circuit Assembler.<Ref id="C10466" />
+- **AE2 n'a pas de Quantum Computer dans ce pack.** Le bloc de ce nom sert au calcul des recherches : voir [TecTech et lasers](/avance/tectech-et-lasers/).
+
+## Faire grandir la base, dans l'ordre
+
+La base complète utilise 89 canaux sur 384. Tu n'as rien à démonter : chaque étape s'ajoute à la précédente.
+
+### 1. IV : finis ton contrôleur
+
+1. **Rallonge la colonne** de 3 à 7 blocs, le maximum autorisé.<Ref id="C03" /> Choisis un moment où aucune commande ne tourne. <Conseil />
+2. **Garde une colonne droite.** Un bloc avec des voisins contrôleurs sur deux axes perd ses connexions.<Ref id="C04 C05" />
+3. **Une dorsale neuve par face neuve.** Laisse les anciennes en place.
+
+*Calcul : 7 × 4 côtés + 2 bouts = 30 faces ; 30 × 32 = 960 canaux.*<Ref id="C02" />
+
+### 2. IV et LuV : sors les zones éloignées par P2P
+
+Une face pleine passe dans un tunnel P2P. Chaque extrémité prend un canal sur le câble de transport.<Ref id="C15" />
+Donne à ce transport **son propre contrôleur**, comme le propose le livre de quêtes.<Ref id="Q10401" /> Il n'use alors aucun canal de ta base.
+
+<Schema id="fin-transport-p2p" quantites={false} legende="En jaune, le réseau de transport et son contrôleur. Chaque P2P de gauche touche une face du contrôleur principal. À droite, trois câbles denses de 32 canaux, sans contact entre eux. La Quartz Fiber apporte le courant sans mélanger les réseaux." />
+
+- Un câble dense de transport accepte 32 sorties P2P.<Ref id="Q10402" /> *Calcul : 32 × 32 = 1 024 canaux, plus que ta colonne entière.*
+- Un P2P ne passe pas dans un autre P2P.<Ref id="C17" />
+- Pour une petite zone, un Wireless Hub suffit : 32 canaux en tout, répartis sur plusieurs Wireless Connectors.<Ref id="Q04 C19" />
+
+Liaison des tunnels, distances et dimensions : [Relier des bases](/ae2/relier-des-bases/).
+
+### 3. LuV à UV : un réseau par zone
+
+Au-delà de quelques centaines de canaux, coupe la base en réseaux séparés. <Conseil />
+Chaque zone a son contrôleur, son énergie, ses patterns et ses CPU. Le réseau principal garde le stockage.
+
+<Schema id="fin-reseau-de-zone" quantites={false} legende="En cyan, le réseau principal. En vert, une zone avec son propre contrôleur. Le Storage Bus vert lit le stock principal à travers la ME Interface laissée vide. C'est le seul point de contact." />
+
+1. **Pose une ME Interface vide** au bout d'une branche du principal. Vide, elle expose tout le stockage de son réseau.<Ref id="C900 C901" />
+2. **Colle en face un ME Storage Bus** de la zone. La zone voit alors ton stock et y range ses produits.<Ref id="C904" />
+3. **Ajoute un ME Fluid Storage Bus** de la même façon si la zone utilise des fluides.<Ref id="C2302" />
+4. **N'installe pas d'autre stockage dans la zone**, sinon une partie des produits y reste. <Conseil />
+5. **Donne une couleur à la zone.** Deux couleurs différentes ne se relient pas.<Ref id="C36" />
+6. **Teste avec une petite commande** depuis un terminal de la zone.
+
+**Tu dois voir** : le stock principal dans le terminal de la zone, et le produit fini revenir dans le stock principal.
+
+Avant l'UV, les patterns d'une zone se commandent depuis cette zone. En UV, une paire de [Pattern Repeaters](/ae2/sous-reseaux/) les rend visibles ailleurs.<Ref id="Q901 Q902" />
+
+:::caution[Un seul sens]
+Ne pose pas aussi un Storage Bus du principal vers la zone. Chaque réseau verrait son propre stock à travers l'autre. <Conseil />
+:::
+
+### 4. LuV puis UEV : remplace les sous-réseaux de machine
+
+Un sous-réseau devant un multibloc sert à ne pas mélanger deux recettes. Le Crafting Input fait ce tri seul : chaque pattern y est isolé des autres.<Ref id="C46" />
+
+<Schema id="fin-crafting-input" quantites={false} legende="Avant, le sous-réseau vert apporte objets et fluides. Après, un seul hatch reçoit les patterns. Crafting Input Bus en LuV pour les recettes sans fluide, Crafting Input Buffer en UEV pour les autres. Energy Hatch et maintenance ne sont pas dessinés." />
+
+| Ton sous-réseau | Remplacement | Quand |
+|---|---|---|
+| Objets seuls | Crafting Input Bus (ME) | LuV |
+| Objets et fluides | garde-le, puis Crafting Input Buffer (ME) | UEV |
+| Plusieurs machines identiques | un Buffer ou un Bus, puis des Proxies | UIV |
+| Ferme, réserve de liquides, boucle | garde-le : il sert à stocker à part | jamais |
+
+Le Bus refuse tout pattern qui contient un fluide.<Ref id="C839 C840" />
+
+**La bascule, une machine à la fois** :
+
+1. **Vérifie que le multibloc accepte les Crafting Input.** Certains les refusent.<Ref id="C849" />
+2. **Attends la fin des commandes** de cette machine.
+3. **Remplace un Input Bus** par le Crafting Input Bus et câble-le au réseau principal. Il prend un canal.<Ref id="C34" />
+4. **Pose le circuit programmé, les moules et les lentilles** dans ses cases manuelles.<Ref id="Q810 C848" />
+5. **Déplace un seul pattern** de l'ancienne Interface vers le hatch. Il en accepte 36.<Ref id="C837" /> Un pattern peut être à refaire.<Ref id="Q812" />
+6. **Commande un seul lot** et vérifie le retour du produit.
+7. **Déplace le reste**, vide le sous-réseau, puis démonte-le. Récupère la Quartz Fiber et les Storage Bus.
+
+**Tu dois voir** : le canal du sous-réseau libéré sur ta dorsale, et le même produit sortir par les mêmes hatches ME.
+
+Le Proxy se lie au Data Stick.<Ref id="C842" /> Il cherche son modèle dans **sa propre dimension** : une machine dans un autre monde garde son propre Buffer.<Ref id="C10464" />
+Réglages complets : [AE2 et multiblocs](/ae2/multiblocs/).
+
+Garde tes Crafting Input Bus remplacés : chaque Buffer en consomme un, puis chaque Proxy consomme un Buffer.<Ref id="C10439 C10436" />
+
+## Les Crafting CPU géants
+
+### La taille
+
+Un CPU est un pavé plein de 17 blocs de côté au plus.<Ref id="C500 C503" /> Un seul Crafting Storage 16384k vaut 256 blocs de 64k.<Ref id="C505" />
+
+*Calcul : 64 × 1 024 × 256 = 16 777 216 octets dans un bloc.*<Ref id="C504 C505" />
+
+Le Singularity Crafting Storage annonce la valeur maximale possible.<Ref id="C10447" /> **Il doit être le seul bloc de stockage de son CPU.** Avec un autre à côté, le total déborde et le CPU ne se forme pas.<Ref id="C10446" /> Complète-le avec des Co-Processing Units seulement.
+
+### La vitesse
+
+Une opération, c'est un lot envoyé à une machine, petit ou gros.<Ref id="C10441" />
+Un CPU dispose de 1 opération, plus une par cœur de Co-Processing Unit, **sur quatre ticks glissants**.<Ref id="C10440" /> Le livre de quêtes parle d'une opération par tick : le code dit autre chose.<Ref id="Q10400" />
+
+| CPU | Lots par seconde au mieux |
+|---|---|
+| Sans Co-Processing Unit | 5 |
+| Un bloc 4x | 25 |
+| Un bloc 16x | 85 |
+| Un bloc 64x | 325 |
+| Un bloc 256x | 1 285 |
+| Un bloc 4096x | 20 485 |
+
+*Calcul : (1 + cœurs) × 20 ÷ 4. Exemple : 65 × 5 = 325.*
+
+Si tes machines sont toutes occupées, plus de cœurs ne change rien. <Conseil /> Ajoute alors des machines : avec des Co-Processing Units, les lots se répartissent entre les Interfaces qui portent le même pattern.<Ref id="Q504" />
+
+### Combien de CPU
+
+- **Un géant** pour tes grosses commandes, réservé aux joueurs.<Ref id="C507" />
+- **Plusieurs moyens** pour les stocks minimum, réglés sur « Only from non-players ».<Ref id="C1039" />
+- **Sépare-les.** Deux CPU qui se touchent ne se forment pas.<Ref id="C502" />
+
+## Lancer de très gros crafts
+
+Une énorme commande passe quatre obstacles, dans cet ordre.
+
+1. **Le calcul.** Le serveur y consacre 5 ms par tick, partagées entre toutes les commandes en calcul dans la dimension.<Ref id="C10450 C10451" /> Au-delà de 2 000 000 d'étapes, il abandonne.<Ref id="C10452 C10453" />
+2. **La place.** Le CPU doit avoir assez d'octets, et être libre.<Ref id="C58" />
+3. **L'énergie de chaque lot.** Voir la section suivante.
+4. **Les machines**, qui doivent rendre les produits au réseau.<Ref id="G12" />
+
+Pour alléger tout cela :
+
+- **Grossis les patterns** des produits de masse. Un pattern ×64 demande 64 fois moins d'opérations.<Ref id="C10441" />
+- **Dès l'UEV, pose une Pattern Optimization Matrix.** Une seule suffit, sur un canal.<Ref id="Q606 C10456" /> Elle multiplie les patterns par des puissances de 2.<Ref id="Q607" /> Vise 1 000 ou 100 étapes au plus.<Ref id="Q10407" />
+- **Exclus-en les machines sans gros tampon**, comme une Assembly Line seule.<Ref id="Q608" /> Le changement ne s'annule pas tout seul.<Ref id="Q613" />
+- **Essaie le Lite Crafting Mode** si le calcul traîne. Il est bien plus rapide, mais désactive des fonctions des patterns.<Ref id="C10454" /> Lesquelles : à vérifier en jeu.
+- **Garde en stock les pièces intermédiaires.** Une commande qui part de circuits déjà faits a bien moins d'étapes. <Conseil /> Voir [Stocks minimum](/ae2/stocks-minimum/).
+
+Un Crafting Input ne se dit jamais occupé.<Ref id="C10463" /> Le CPU peut donc y envoyer toute la commande d'un coup. Pour l'arrêter, annule la commande, puis utilise le bouton qui renvoie le contenu au réseau.<Ref id="C844" />
+
+## L'énergie du réseau
+
+Rappel : 1 EU vaut 2 AE, et le pack multiplie par 10 les consommations.<Ref id="C12 C13" />
+
+### Un lot ne part que si le stock d'énergie suffit
+
+Envoyer un lot coûte 10 AE par objet, ou pour 1 000 L de fluide.<Ref id="C10443 C10444 C12" /> Si le réseau n'a pas toute la somme en réserve, le lot attend.<Ref id="C10442" />
+
+| Réserve | Plus gros lot possible | Avec une Pattern Capacity Card dans l'Interface |
+|---|---|---|
+| 1 Energy Cell, 2 000 000 AE<Ref id="Q05" /> | 200 000 objets | 50 000 |
+| 1 Dense Energy Cell, 16 000 000 AE<Ref id="C33 C120" /> | 1 600 000 objets | 400 000 |
+
+*Calcul : 2 000 000 ÷ 10 = 200 000. Chaque carte multiplie le coût par 4 : 200 000 ÷ 4 = 50 000.*<Ref id="C42" />
+
+Cette majoration ne vise que les Interfaces, pas les Crafting Input.<Ref id="C10445" /> C'est une raison de plus de changer.
+
+### Les cellules géantes d'objets coûtent très cher au repos
+
+| Cellule | Au repos | En EU/t |
+|---|---|---|
+| ME Quantum Storage<Ref id="C10458" /> | 10 000 AE/t | 5 000 |
+| Digital Singularity ME Storage Cell<Ref id="C10459" /> | 150 000 AE/t | 75 000 |
+| Digital Singularity pour fluides<Ref id="C10461" /> | 50 AE/t | 25 |
+| Artificial Universe ME Storage Cell<Ref id="C10460" /> | 6 000 000 AE/t | 3 000 000 |
+
+*Calcul : valeur du code × 10, puis ÷ 2. Exemple : 15 000 × 10 = 150 000 AE/t, soit 75 000 EU/t.* La cellule compte dès qu'elle est dans un ME Drive, même vide.<Ref id="C116" />
+
+Dix Digital Singularities demandent donc 750 000 EU/t en permanence. L'Artificial Universe consomme à chaque tick plus qu'une Energy Cell ne contient : le réseau s'éteint s'il ne peut pas payer.<Ref id="C10457" />
+
+### Quoi poser, et quand
+
+1. **LuV** : une Dense Energy Cell sur chaque réseau qui lance de gros lots.
+2. **UHV** : une Creative Energy Cell. Elle fournit une énergie infinie.<Ref id="C10462" /> Les limites de cette section disparaissent.
+3. **Avant de poser une cellule géante** : lis la consommation au Network Tool, avant et après.<Ref id="Q212" />
+
+*Calcul : 36 Dense Energy Cells = 72 circuits LuV et 180 Energy Cells.*<Ref id="C10410 C10416" />
+
+## Ménager le serveur
+
+Les **TPS** mesurent la vitesse du serveur : 20 par seconde quand tout va bien.
+
+- **Moins de types.** Après un changement de stock, la liste complète est relue à la demande suivante.<Ref id="C10455" /> La longueur de cette liste compte, pas la quantité de chaque objet. <Conseil />
+- **Des objets en vrac dans un sous-réseau.** Outils usés, butin et graines n'ont rien à faire dans le principal. <Conseil />
+- **Des cellules plutôt que de gros coffres externes.** Elles sont très performantes.<Ref id="Q11" /> Un coffre géant derrière un Storage Bus ne l'est pas.<Ref id="G14" />
+- **Des hatches ME plutôt que des bus d'import et d'export.** Moins de lag, un seul canal.<Ref id="Q08" />
+- **Pas d'Advanced Stocking Input Bus sur le réseau principal.**<Ref id="Q10" /> Mets-le sur un petit réseau qui ne contient que ses ingrédients.
+- **Ne touche pas aux patterns pendant les grosses commandes.** À chaque changement, le réseau vide sa liste et relit tous les fournisseurs.<Ref id="C10448 C10449" /> Des zones séparées limitent ce travail à la zone touchée.
+- **Seuils larges sur les stocks minimum.** Un gros lot rare vaut mieux que cent petites commandes. <Conseil />
+
+Le **Super Stock Replenisher** (UV) aide pour une boucle : il garde jusqu'à 63 objets et 9 fluides.<Ref id="Q10403" /> Ce qu'il garde devient invisible pour ton réseau : c'est voulu, pas une perte.<Ref id="Q10404" />
+
+## Organiser les patterns
+
+1. **Une machine, un nom.** Renomme chaque Interface et chaque Crafting Input d'après sa machine. <Conseil />
+2. **Un seul pattern par produit.** Deux recettes du même objet dans le réseau rendent les commandes imprévisibles. <Conseil />
+3. **Les patterns près de leur machine**, dans la zone qui l'héberge. Le principal ne garde que les crafts d'établi. <Conseil />
+4. **Pour doubler une machine**, une P2P Interface évite de recopier les patterns.<Ref id="Q10406" /> En UIV, le Proxy fait de même pour les multiblocs.<Ref id="Q811" />
+5. **Une réserve de cases.** Un Crafting Input a 36 places : passe à un second hatch avant de le remplir. <Conseil />
+
+## Recommandé
+
+<Recommande>
+- **En EV, réserve la place** : 7 blocs de haut pour le contrôleur et un couloir pour les câbles de transport. <Conseil />
+- **Le premier Crafting Input Bus sur la machine aux recettes les plus variées.** C'est là qu'un sous-réseau est le plus lourd. <Conseil />
+- **Grossis le cache des Output Bus (ME)** avec un composant de stockage : de 8 192 à 134 217 728 objets.<Ref id="C10438" />
+- **Une Digital Singularity pour fluides avant celle pour objets** : elle ne coûte presque rien au repos.<Ref id="C10461" />
+- **Une bascule par soirée de jeu**, testée avant la suivante. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Relier deux contrôleurs par un câble.** Conflit : plus aucun canal sur l'ensemble.<Ref id="C06" />
+- **Démonter tous les sous-réseaux en LuV.** Le Bus ne prend pas les fluides, et le Buffer n'arrive qu'en UEV.<Ref id="C839 C804 C810" />
+- **Remplir un ME Drive de Digital Singularities d'objets** sans regarder la consommation.<Ref id="C10459" />
+- **Un Singularity Crafting Storage ajouté à un CPU existant.** Le CPU ne se forme plus.<Ref id="C10446" />
+- **Transformer ton seul Buffer en Proxy.** Chaque Proxy en consomme un, et il en faut un autre comme modèle.<Ref id="C10436 C842" />
+- **Optimiser les patterns d'une Assembly Line.**<Ref id="Q608" />
+</AEviter>
+
+## Pièges et pannes
+
+- **Une grosse commande reste figée, machines vides.** Le lot dépasse peut-être ta réserve d'énergie.<Ref id="C10442" /> Ajoute des Dense Energy Cells ou réduis le pattern.
+- **Le calcul échoue avec « Crafting step limit exceeded ».**<Ref id="C10453" /> Commande d'abord les pièces intermédiaires, ou grossis leurs patterns.
+- **Le réseau s'éteint après l'ajout d'une cellule.** Regarde son coût au repos dans le tableau plus haut. Après une coupure, il attend 30 ticks de courant stable.<Ref id="C121" />
+- **Une zone ne voit plus le stock.** La ME Interface du point de contact a un réglage de stock : vide ses cases.<Ref id="C901" />
+- **Le Crafting Input ne reçoit rien.** Il est mis à l'arrêt, ou le pattern contient un fluide et c'est un Bus.<Ref id="C841 C839" />
+- **Un Proxy reste muet.** Son modèle est dans une autre dimension, ou a été déplacé.<Ref id="C10464" /> Refais la liaison.
+- **Une zone reliée par sans-fil tombe d'un coup.** Le chunk de l'autre bout n'est plus chargé.<Ref id="C23" />
+
+## Sources
+
+<Sources />

@@ -1,0 +1,226 @@
+{
+ "fin-crafting-input": {
+  "alt": "Le même multibloc générique de 3 blocs de côté, deux fois. Avant : une Interface du réseau principal, une Interface du sous-réseau vert et deux Storage Bus devant l’Input Bus et l’Input Hatch. Après : un seul Crafting Input Bus (ME) câblé au réseau principal. Les sorties ME ne changent pas.",
+  "symboles": {
+   "i": "smart+interface:e",
+   "J": "interface:o@B",
+   "u": "smart@B+storage-bus:e",
+   "f": "smart@B+fibre:n",
+   "o": "hatch-me-sortie:e",
+   "h": "hatch-me-fluide:e",
+   "K": "controleur-multibloc:s",
+   "g": "bus-entree:o",
+   "y": "hatch-entree-fluide:o",
+   "v": "smart@B+storage-bus-fluide:e",
+   "k": "hatch-me-craft:o"
+  },
+  "vues": [
+   {
+    "titre": "Avant : un sous-réseau devant la machine",
+    "angle": [
+     -1.05,
+     0.6
+    ],
+    "etages": [
+     [
+      "..SSSSSSSS",
+      "..S..f###S",
+      "CDDiJug#oS",
+      "......###."
+     ],
+     [
+      "..........",
+      "......###.",
+      ".....vy.hS",
+      "......#K#."
+     ],
+     [
+      "..........",
+      "......###.",
+      "......###.",
+      "......###."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 3.9,
+      "y": 1.7,
+      "z": 2.5,
+      "texte": "Interface → Interface"
+     },
+     {
+      "x": 5.6,
+      "y": 2.8,
+      "z": 2.5,
+      "texte": "Input Bus, Input Hatch"
+     },
+     {
+      "x": 9.3,
+      "y": 2.8,
+      "z": 2.5,
+      "texte": "Sorties ME"
+     }
+    ]
+   },
+   {
+    "titre": "Après : le Crafting Input, câblé au principal",
+    "angle": [
+     -1.05,
+     0.6
+    ],
+    "etages": [
+     [
+      "..SSSSSSSS",
+      "..S...###S",
+      "CDDSSSk#oS",
+      "......###."
+     ],
+     [
+      "..........",
+      "......###.",
+      "......#.hS",
+      "......#K#."
+     ],
+     [
+      "..........",
+      "......###.",
+      "......###.",
+      "......###."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 5.6,
+      "y": 1.7,
+      "z": 2.5,
+      "texte": "Patterns dans le hatch"
+     },
+     {
+      "x": 9.3,
+      "y": 2.8,
+      "z": 2.5,
+      "texte": "Sorties ME, inchangées"
+     }
+    ]
+   }
+  ]
+ },
+ "fin-reseau-de-zone": {
+  "alt": "À gauche, le réseau principal en cyan se termine par une ME Interface en plaque. En face, un Storage Bus du réseau de zone vert. Ce second réseau a son propre contrôleur, son Energy Acceptor, un Crafting CPU, deux ME Interfaces et deux Molecular Assemblers.",
+  "symboles": {
+   "i": "smart+interface:e",
+   "t": "smart@B+storage-bus:o",
+   "K": "controleur@B",
+   "P": "cpu-stockage@B",
+    "A": "assembleur@B",
+   "J": "interface:s@B",
+   "Z": "energy-acceptor@B"
+  },
+  "vues": [
+   {
+    "titre": "Deux contrôleurs, deux réseaux, un seul contact",
+    "etages": [
+     [
+      "......bPP..",
+      "CDDitbKbbbb",
+      "......ZJAJA"
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 1,
+      "y": 1.6,
+      "z": 1.5,
+      "texte": "Réseau principal"
+     },
+     {
+      "x": 4,
+      "y": 1.8,
+      "z": 1.5,
+      "texte": "Interface ← Storage Bus"
+     },
+     {
+      "x": 6.5,
+      "y": 2.1,
+      "z": 1.5,
+      "texte": "Contrôleur de zone"
+     },
+     {
+      "x": 8,
+      "y": 1.6,
+      "z": 0.5,
+      "texte": "Crafting CPU"
+     },
+     {
+      "x": 9,
+      "y": 1.5,
+      "z": 2.7,
+      "texte": "Autocraft de la zone"
+     }
+    ]
+   }
+  ]
+ },
+ "fin-transport-p2p": {
+  "alt": "Trois tunnels P2P d’entrée collés au contrôleur principal, un petit réseau de transport jaune avec son propre contrôleur, et trois tunnels de sortie qui alimentent chacun un câble dense séparé. Une Quartz Fiber alimente le transport.",
+  "symboles": {
+   "<": "smart@P+p2p:o",
+   ">": "smart@P+p2p:e",
+   "q": "smart@P+fibre:o",
+   "K": "controleur@P",
+   "Q": "dense@P"
+  },
+  "vues": [
+   {
+    "titre": "Un contrôleur réservé au transport",
+    "etages": [
+     [
+      "C<p...p>DDS",
+      "CSq...p....",
+      "C<pKQQp>DDS",
+      "C.p...p....",
+      "C<p...p>DDS"
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 0.5,
+      "y": 1.7,
+      "z": 2.5,
+      "texte": "Contrôleur principal"
+     },
+     {
+      "x": 3.5,
+      "y": 2.1,
+      "z": 2.5,
+      "texte": "Contrôleur de transport"
+     },
+     {
+      "x": 9.5,
+      "y": 1.4,
+      "z": 0.5,
+      "texte": "32 canaux"
+     },
+     {
+      "x": 9.5,
+      "y": 1.4,
+      "z": 2.5,
+      "texte": "32 canaux"
+     },
+     {
+      "x": 9.5,
+      "y": 1.4,
+      "z": 4.5,
+      "texte": "32 canaux"
+     },
+     {
+      "x": 1.7,
+      "y": 1.6,
+      "z": 1.2,
+      "texte": "Quartz Fiber"
+     }
+    ]
+   }
+  ]
+ }
+}
