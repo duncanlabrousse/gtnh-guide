@@ -1,0 +1,241 @@
+---
+title: Alimentation
+description: Alimenter la base et le réseau ME en EV. Câbles, Transformers, Battery Buffers, et une arrivée d'énergie AE2 qui survit à une panne des machines.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : porter le courant des générateurs aux machines sans rien brûler, et garder le réseau ME allumé quand le reste tombe.
+- **Tier conseillé** : EV, 2 048 EU par ampère.<Ref id="C2200" />
+- **Prérequis** : une production EV. Le choix des générateurs n'est pas traité ici.
+- **À retenir** : une batterie centrale, du transport en EV, un Transformer par atelier HV, et un Battery Buffer réservé au réseau ME.
+
+## Les règles du courant
+
+Le courant GregTech voyage par paquets. La **tension** est la taille d'un paquet, l'**ampérage** le nombre de paquets par tick.
+
+| Tier | Tension | Source |
+|---|---|---|
+| HV | 512 EU | <Ref id="C2200" /> |
+| EV | 2 048 EU | <Ref id="C2200" /> |
+| IV | 8 192 EU | <Ref id="C2200" /> |
+
+### Câbles
+
+| Câble 1x | Tension | Ampères | Perte par bloc et par ampère | Source |
+|---|---|---|---|---|
+| Gold | HV | 3 | 2 | <Ref id="C2204" /> |
+| Aluminium | EV | 1 | 1 | <Ref id="C2201" /> |
+| Black Steel | EV | 4 | 1 | <Ref id="C2203" /> |
+| Titanium | EV | 4 | 2 | <Ref id="C2202" /> |
+| Platinum | IV | 2 | 1 | <Ref id="C2205" /> |
+
+*Valeurs des câbles isolés.* Un câble plus épais multiplie l'ampérage, pas la perte : un 16x porte 16 fois plus.<Ref id="C2206 C2207" />
+
+Trois règles, toutes dans le code :
+
+- **La perte se compte par bloc et par ampère**, et s'additionne le long du câble.<Ref id="C2208 C2209" /> La machine reçoit la tension diminuée de cette perte.<Ref id="C2210" />
+- **Trop de tension** : le câble prend feu, la machine explose.<Ref id="C2211 C2214" />
+- **Trop d'ampères** : le câble tolère un pic bref, puis brûle. Il cumule les ampères reçus, retire sa limite à chaque tick, et prend feu quand le cumul dépasse 40 fois cette limite.<Ref id="C2212 C2213" />
+
+Exemple sur 50 blocs, pour 2 048 EU/t :
+
+| Transport | Calcul | Perdu |
+|---|---|---|
+| 1 A en EV, Aluminium | 1 × 1 × 50 | 50 EU/t, soit 2,4 % |
+| 4 A en HV, Gold | 4 × 2 × 50 | 400 EU/t, soit 19,5 % |
+
+Transporte donc à la tension la plus haute, et abaisse au plus près des machines.<Ref id="Q2205" />
+
+### Transformers et Battery Buffers
+
+| Bloc | Entrée | Sortie | Source |
+|---|---|---|---|
+| Transformer, sens normal | 1 A du tier supérieur | 4 A de son tier | <Ref id="C2215 C2216" /> |
+| Transformer, inversé au Soft Mallet | 4 A de son tier | 1 A du tier supérieur | <Ref id="C2215 C2217" /> |
+| Hi-Amp Transformer | 4 A | 16 A | <Ref id="Q2206" /> |
+| Battery Buffer | 2 A par batterie | 1 A par batterie | <Ref id="C2220 C2221 Q2200" /> |
+
+Un Transformer porte le nom de sa tension basse : celui qui abaisse l'EV en HV s'appelle **High Voltage Transformer**.<Ref id="C2218 C2219" />
+
+Un Battery Buffer travaille à la tension de son tier et ne sort le courant que par sa **face avant**.<Ref id="C2225 C2222" /> Il existe en 1, 4, 9 et 16 cases ; le 16 cases s'appelle Huge.<Ref id="Q2200 C2223" />
+
+## Ce qu'il te faut
+
+Pour le plan ci-dessous :
+
+| Bloc | Quantité | Rôle |
+|---|---|---|
+| Générateur EV | 4 | Ta production |
+| Huge Extreme Voltage Battery Buffer<Ref id="C2224" /> | 1 | Batterie centrale |
+| Batteries EV | jusqu'à 16 | Une batterie = 1 A de sortie |
+| High Voltage Transformer | 1 par atelier HV | 1 A EV → 4 A HV |
+| Battery Buffer EV, 4 cases | 1 | Réservé au réseau ME |
+| Câble EV 4 A ou plus | selon les distances | Ligne principale |
+| Energy Acceptor | 1 | Entrée du réseau ME |
+| Dense Energy Cell | 1 à 3 | Réserve du réseau ME |
+
+Recettes et capacité des batteries : à vérifier dans NEI.
+
+## Plan d'ensemble
+
+<Schema id="chaine-energie" legende="Rez-de-chaussée : quatre générateurs, la batterie centrale, puis le Transformer et l'atelier HV à l'est, les machines EV au sud. Étage : la branche du réseau ME, avec son propre Battery Buffer. Le dessin ne distingue pas le câble EV du câble HV : tout ce qui suit le Transformer est en HV. Formes simplifiées." />
+
+## Montage pas à pas
+
+### Phase 1 : compter
+
+1. **Additionne la consommation.** Note l'EU/t de chaque recette que tu veux faire tourner en même temps, dans NEI.
+2. **Convertis en ampères.** Divise par la tension de la ligne : 8 192 EU/t font 4 A en EV.
+3. **Compte les ampères tirés, pas seulement consommés.** Une machine simple peut tirer jusqu'à 2 × EU/t de la recette ÷ tension, plus 1, pour remplir sa réserve.<Ref id="C2226" /> Un Energy Hatch tire 2 A au plus.<Ref id="C2227" /> D'après le wiki, une machine au repos tire encore 1 A.<Ref id="W2200" />
+4. **Ajoute le réseau ME** : voir la phase 4.
+
+*Tu dois avoir* : un total en EU/t, et un nombre d'ampères par branche. C'est lui qui choisit le câble.
+
+### Phase 2 : production et batterie centrale
+
+5. **Aligne les générateurs** et relie-les par une ligne EV. D'après le wiki : autant d'ampères de câble que de générateurs sur la ligne.<Ref id="W2200" />
+6. **Pose le Huge Battery Buffer en bout de ligne**, face avant tournée vers la base. La ligne des générateurs arrive sur une autre face.
+7. **Mets les batteries.** Chaque batterie ajoute 1 A en sortie et 2 A en entrée.<Ref id="C2220 C2221" /> Avec 16 batteries : 16 A EV, soit 32 768 EU/t.
+8. **Dimensionne le câble de sortie sur le nombre de batteries**, pas sur ta consommation du moment. Le buffer peut sortir tous ses ampères d'un coup.
+
+*Tu dois voir* : le buffer se remplit, générateurs allumés et machines débranchées.
+
+### Phase 3 : distribuer
+
+9. **Tire la ligne EV vers les ateliers.** Chaque branche porte ses propres ampères : calcule-les une par une.
+10. **Machines EV** : branche-les en direct.
+11. **Atelier HV** : pose un High Voltage Transformer à l'entrée de l'atelier, puis du câble HV derrière. Il sort 4 A HV pour 1 A EV.<Ref id="C2215" />
+12. **Vérifie le sens.** La tension haute doit entrer du bon côté. Un coup de Soft Mallet inverse le Transformer.<Ref id="C2217" />
+13. **Plus de 4 A HV ?** Un second Transformer sur une seconde branche, ou un Hi-Amp Transformer.<Ref id="Q2206" />
+
+*Tu dois voir* : toutes les machines tournent en même temps, sans flamme sur un câble pendant une minute.
+
+### Phase 4 : l'arrivée du réseau ME
+
+<Schema id="arrivee-me" legende="Le câble EU arrive dans un Battery Buffer réservé, puis dans l'Energy Acceptor. Les Dense Energy Cells touchent l'Energy Acceptor ou le contrôleur : elles n'ont besoin d'aucun canal. À droite, une Quartz Fiber donne l'énergie à un sous-réseau." />
+
+**Le besoin.** Additionne la consommation permanente, puis divise par 2 : 1 EU vaut 2 AE.<Ref id="C13" />
+
+| Élément | Quantité | AE/t |
+|---|---|---|
+| Bloc ME Controller, 30 AE/t<Ref id="C11 C12" /> | 3 | 90 |
+| ME Drive, 20 AE/t<Ref id="C115 C12" /> | 2 | 40 |
+| Cellule 64k, 20 AE/t<Ref id="C114 C12" /> | 20 | 400 |
+| Terminal, 5 AE/t<Ref id="C117 C12" /> | 4 | 20 |
+| Câble dense plein, environ 5 AE/t par bloc<Ref id="C10 C55" /> | 40 | 200 |
+| **Total** | | **750 AE/t, soit 375 EU/t** |
+
+Un seul ampère EV apporte 4 096 AE/t : plus de cinq fois ce réseau. Mesure le tien avec le Network Tool.<Ref id="Q212" />
+
+**L'Energy Acceptor.** Il convertit le courant GregTech sans tester la tension : EV ou IV, il ne brûle pas.<Ref id="C2242 C2248" /> Deux comportements à connaître :
+
+- **Il prend des ampères entiers.** Un ampère n'entre que s'il tient en entier dans la réserve du réseau.<Ref id="C2243 C2244" />
+- **Il tire tant que la réserve n'est pas pleine**, et le câble lui propose tous les ampères disponibles.<Ref id="C2245 C2246 C2247" /> Des Dense Energy Cells vides avalent donc tout ce que le buffer peut sortir.
+
+**La réserve.**
+
+| Bloc | Capacité | Autonomie à 750 AE/t |
+|---|---|---|
+| Energy Cell | 2 000 000 AE<Ref id="C32 C12" /> | environ 2 min 13 s |
+| Dense Energy Cell | 16 000 000 AE<Ref id="C33 C12" /> | environ 17 min 46 s |
+
+14. **Tire une branche EV** depuis la ligne principale, avant tout Transformer.
+15. **Pose un Battery Buffer EV de 4 cases**, face avant vers le réseau ME, avec 1 à 4 batteries.
+16. **Relie sa face avant à l'Energy Acceptor** par un câble qui porte autant d'ampères que le buffer a de batteries : 4 batteries, 4 A.
+17. **Colle les Dense Energy Cells** à l'Energy Acceptor ou au contrôleur. L'Energy Cell ne prend pas le courant elle-même : elle sert de tampon.<Ref id="Q101 Q05" />
+18. **Laisse l'Energy Acceptor hors du contrôleur.** Le contrôleur accepte l'énergie, mais ses faces servent mieux aux canaux.<Ref id="Q219" />
+
+*Tu dois voir* : coupe la ligne principale. Les machines s'arrêtent, le réseau ME reste allumé. Le buffer réservé ne rend rien à la ligne : il ne sort que par sa face avant.<Ref id="C2222" />
+
+### Phase 5 : les sous-réseaux
+
+19. **Pose une Quartz Fiber** entre un câble du réseau principal et un câble du sous-réseau. Elle passe l'énergie, pas les canaux.<Ref id="C48 Q24" />
+20. **Pas de second Energy Acceptor.** Le sous-réseau puise dans la réserve du réseau principal par la fibre.<Ref id="Q24" />
+
+*Tu dois voir* : les appareils du sous-réseau s'allument sans autre câble EU.
+
+## Réglages
+
+| Élément | Réglage | Valeur |
+|---|---|---|
+| Battery Buffer central | Face avant | Vers la base |
+| Battery Buffer central | Batteries | Autant que d'ampères voulus en sortie |
+| High Voltage Transformer | Sens | Normal : EV en entrée, HV en sortie |
+| Câble après un buffer | Ampérage | Au moins le nombre de batteries du buffer |
+| Battery Buffer du réseau ME | Batteries | 1 à 4 |
+| Energy Acceptor | Emplacement | Contre une Energy Cell ou un câble ME, pas sur une face utile du contrôleur |
+| Sous-réseau | Énergie | Quartz Fiber |
+
+## Coupure et redémarrage
+
+Un réseau ME ne peut pas dépenser en un tick plus qu'il ne stocke.<Ref id="G101" /> Réserve vide, il s'éteint.
+Au retour du courant, il attend 30 ticks de courant stable avant de se rallumer.<Ref id="C121" />
+
+Avec le montage de la phase 4, une panne de générateurs laisse au réseau ME : ses Dense Energy Cells, plus les batteries de son buffer réservé. Les machines, elles, vident la batterie centrale sans toucher à cette réserve.
+
+## Agrandir ensuite
+
+Deux multiblocs de stockage acceptent des éléments EV. Tier et recette des contrôleurs : à vérifier dans NEI.
+
+| | Lapotronic Supercapacitor<Ref id="C2231" /> | Power Sub-Station |
+|---|---|---|
+| Contrôleur | Lapotronic Supercapacitor | Power Station Control Node<Ref id="C2238" /> |
+| Élément EV | Lapotron Capacitor (EV) : 60 000 000 EU<Ref id="C2230 C2228" /> | Vanadium Redox Power Cell (EV) : 100 000 000 EU<Ref id="C2239 C2235" /> |
+| Élément IV | Lapotronic Capacitor (IV) : 600 000 000 EU<Ref id="C2229" /> | 4 fois la cellule EV, à vérifier dans NEI |
+| Taille | 5 × 5 au sol, 4 à 50 de haut<Ref id="C2233" /> | Hauteur variable |
+| Coût permanent | 1 % de la capacité par 24 heures<Ref id="C2232" /> | 5 % de la tension moyenne de ses hatches<Ref id="C2236 C2237" /> |
+| Entrée et sortie | Energy Hatch et Dynamo Hatch<Ref id="Q2203" /> | Energy Hatch et Dynamo Hatch, HV au minimum<Ref id="C2241" /> |
+
+Dans le Lapotronic Supercapacitor, la moitié des condensateurs au moins doit être non vide ; la quête dit « plus de la moitié ».<Ref id="C2234 Q2208" /> D'après le livre de quêtes, il contient de 300 millions à 25,38 milliards d'EU avec les seuls condensateurs EV.<Ref id="Q2202" /> Les hatches 4 A y font passer plus de courant.<Ref id="Q2207" />
+
+La Power Sub-Station sert à centraliser le stockage loin de la base.<Ref id="Q2204" />
+
+L'un ou l'autre remplace la batterie centrale, pas le buffer réservé au réseau ME. <Conseil />
+
+## Recommandé
+
+<Recommande>
+- **Transporter en EV, abaisser à l'entrée de l'atelier.** À puissance égale, quatre fois moins d'ampères, donc quatre fois moins de perte.<Ref id="C2208 Q2205" />
+- **Un seul gros Battery Buffer plutôt que plusieurs petits en série.** Chaque bloc qui réémet du courant en perd un peu.<Ref id="Q2201" />
+- **Un câble dimensionné sur la source**, pas sur la machine : batteries du buffer, ou ampères du Transformer.<Ref id="C2220 C2215" />
+- **Un Battery Buffer réservé au réseau ME.** Il ne rend rien à la ligne des machines.<Ref id="C2222" />
+- **Au moins une Dense Energy Cell.** Elle encaisse les gros crafts et les coupures.<Ref id="C33 C12" />
+- **Du Black Steel plutôt que du Titanium pour les câbles EV**, si tu en as : même ampérage, moitié moins de perte.<Ref id="C2203 C2202" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Un câble Aluminium 1x derrière un buffer à plusieurs batteries.** Il porte 1 A, le buffer en sort un par batterie.<Ref id="C2201 C2220" />
+- **Brancher une machine HV sur la ligne EV.** Elle explose.<Ref id="C2214" />
+- **Un câble HV sur une ligne EV.** Il prend feu.<Ref id="C2211" />
+- **Alimenter le réseau ME sur la même branche que les machines, sans buffer à lui.** Une panne éteint tout, et le réseau met 30 ticks de courant stable à repartir.<Ref id="C121" />
+- **Poser l'Energy Acceptor sans Energy Cell derrière.** Le réseau ne dépense jamais plus qu'il ne stocke : un gros craft le fait décrocher.<Ref id="G101" />
+- **De longues lignes HV.** À 4 A et 2 de perte par bloc, 50 blocs de Gold mangent un cinquième du courant.<Ref id="C2204 C2208" />
+</AEviter>
+
+## Pièges et pannes
+
+- **Le câble brûle au bout de quelques secondes, pas tout de suite.** C'est une surintensité : le cumul a dépassé 40 fois la limite.<Ref id="C2212" /> Prends un câble plus épais.
+- **Le câble brûle au premier tick.** Tension trop haute pour lui.<Ref id="C2211" />
+- **Le câble vers l'Energy Acceptor brûle à la mise en route.** Les Energy Cells vides tirent tous les ampères du buffer.<Ref id="C2245 C2247" /> Retire des batteries ou épaissis le câble.
+- **Le réseau ME clignote.** La réserve se vide plus vite qu'elle ne se remplit. Lis la consommation au Network Tool, puis ajoute une batterie au buffer réservé.<Ref id="Q212" />
+- **Le Transformer ne sort rien.** Il est à l'envers : Soft Mallet.<Ref id="C2217" />
+- **Les machines du bout de ligne tournent mal.** La perte a mangé la tension.<Ref id="C2210" /> Raccourcis, ou passe à un câble à perte 1.
+
+:::caution[Deux chiffres à ne pas reprendre]
+Un ancien livre GT++ encore présent dans les fichiers annonce 2 % de taxe pour la Power Sub-Station.<Ref id="C2240" /> Le code 2.9.3 donne 5 %.<Ref id="C2236" />
+Le tableau des câbles du wiki s'annonce exact « à partir de la 2.8.1 ».<Ref id="W2200" /> Les valeurs de cette page sont celles du code 2.9.3.
+:::
+
+## Sources
+
+<Sources />

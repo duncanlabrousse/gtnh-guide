@@ -1,0 +1,127 @@
+{
+  "chaine-energie": {
+    "alt": "Au rez-de-chaussée, quatre générateurs alimentent une ligne EV. Elle traverse un Battery Buffer, puis un Transformer qui sert quatre machines HV ; une branche sert trois machines EV. Une autre branche monte à l’étage, traverse un second Battery Buffer et arrive à l’Energy Acceptor du réseau ME.",
+    "symboles": {
+      "N": "generateur",
+      "H": "batterie",
+      "h": "batterie",
+      "X": "transformateur",
+      "W": "machine",
+      "F": "dense-energy-cell"
+    },
+    "noms": {
+      "N": "Générateur EV",
+      "H": "Huge Extreme Voltage Battery Buffer",
+      "h": "Battery Buffer réservé au réseau ME",
+      "X": "High Voltage Transformer",
+      "G": "Machine HV",
+      "W": "Machine EV ou Energy Hatch EV",
+      "e": "Câble EV, puis HV après le Transformer"
+    },
+    "vues": [
+      {
+        "titre": "Générateurs, batterie, Transformer, machines",
+        "etages": [
+          [
+            "NNNN...GGGG",
+            "eeeeHeXeeee",
+            ".....e.....",
+            ".....eeeee.",
+            "......WWW.."
+          ],
+          [
+            "...........",
+            "...........",
+            ".....ehEFC.",
+            "...........",
+            "..........."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2,
+            "y": 1.7,
+            "z": 0.5,
+            "texte": "Production EV"
+          },
+          {
+            "x": 4.5,
+            "y": 1.9,
+            "z": 1.5,
+            "texte": "Batterie centrale"
+          },
+          {
+            "x": 9,
+            "y": 1.7,
+            "z": 0.5,
+            "texte": "4 A HV"
+          },
+          {
+            "x": 8.5,
+            "y": 3.9000000000000004,
+            "z": 2.5,
+            "texte": "Étage : réseau ME"
+          }
+        ]
+      }
+    ]
+  },
+  "arrivee-me": {
+    "alt": "Un câble EU arrive dans un Battery Buffer, puis dans un Energy Acceptor. Trois Dense Energy Cells l’entourent, une colonne de trois contrôleurs suit. Une Quartz Fiber donne l’énergie à un sous-réseau vert.",
+    "symboles": {
+      "h": "batterie",
+      "F": "dense-energy-cell",
+      "q": "smart+fibre:e",
+      "m": "drive:s@B"
+    },
+    "noms": {
+      "h": "Battery Buffer réservé au réseau ME",
+      "e": "Câble EV 4x"
+    },
+    "vues": [
+      {
+        "titre": "L’arrivée d’énergie du réseau ME",
+        "etages": [
+          [
+            "..FFF....",
+            "ehEFCDqbm"
+          ]
+        ],
+        "ajouts": [
+          {
+            "x": 4,
+            "y": 1,
+            "z": 1,
+            "s": "C"
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "z": 1,
+            "s": "C"
+          }
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 1.7,
+            "z": 1.5,
+            "texte": "Batteries dédiées"
+          },
+          {
+            "x": 3,
+            "y": 1.7,
+            "z": 0.5,
+            "texte": "Réserve AE"
+          },
+          {
+            "x": 6.5,
+            "y": 1.8,
+            "z": 1.5,
+            "texte": "Quartz Fiber"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "C2200": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "public static final long[] V = new long[] { 8L, 32L, 128L, 512L, 2048L, 8192L, 32_768L, 131_072L, 524_288L,",
+    "fait": "Tension par tier : HV 512, EV 2 048, IV 8 192 EU par ampère",
+    "ligne": 92
+  },
+  "C2201": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Aluminium)",
+    "fait": "Câble Aluminium : EV, perte 1, 1 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 239
+  },
+  "C2202": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Titanium)",
+    "fait": "Câble Titanium : EV, perte 2, 4 A en 1x (lignes suivantes du même bloc)",
+    "ligne": 231
+  },
+  "C2203": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.BlackSteel)",
+    "fait": "Câble Black Steel : EV, perte 1, 4 A en 1x (lignes suivantes du même bloc)",
+    "ligne": 223
+  },
+  "C2204": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Gold)",
+    "fait": "Câble Gold : HV, perte 2, 3 A en 1x (lignes suivantes du même bloc)",
+    "ligne": 173
+  },
+  "C2205": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Platinum)",
+    "fait": "Câble Platinum : IV, perte 1, 2 A en 1x (lignes suivantes du même bloc)",
+    "ligne": 266
+  },
+  "C2206": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": "* Sets amperage for 1x wire/cable. Automatically gets multiplied for thicker ones.",
+    "fait": "L’ampérage indiqué vaut pour le 1x ; il est multiplié par l’épaisseur",
+    "ligne": 907
+  },
+  "C2207": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": "16L * amperage,",
+    "fait": "Un câble 16x porte 16 fois l’ampérage du 1x, avec la même perte",
+    "ligne": 1029
+  },
+  "C2208": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/graphs/paths/PowerNodePath.java",
+    "extrait": "mLoss += ((MTECable) tCable).mCableLossPerMeter;",
+    "fait": "La perte s’additionne bloc de câble après bloc de câble",
+    "ligne": 166
+  },
+  "C2209": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.item.cable.loss=Loss/Meter/Ampere",
+    "fait": "La perte se compte par bloc et par ampère",
+    "ligne": 4753
+  },
+  "C2210": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/graphs/PowerNodes.java",
+    "extrait": "long tAmps = aVoltage > tVoltLoss ? aConsumer.injectEnergy(aVoltage - tVoltLoss, aMaxAmps) : 0;",
+    "fait": "La machine reçoit la tension diminuée de la perte ; si la perte atteint la tension, rien n’arrive",
+    "ligne": 214
+  },
+  "C2211": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/graphs/paths/PowerNodePath.java",
+    "extrait": "if (((MTECable) tCable).mVoltage < this.mVoltage) {",
+    "fait": "Un câble qui reçoit une tension supérieure à la sienne prend feu",
+    "ligne": 58
+  },
+  "C2212": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/graphs/paths/PowerNodePath.java",
+    "extrait": "if (this.mAmps > mMaxAmps * 40) {",
+    "fait": "Surintensité : le câble brûle quand le cumul d’ampères dépasse 40 fois sa limite",
+    "ligne": 86
+  },
+  "C2213": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/graphs/paths/PowerNodePath.java",
+    "extrait": "mAmps = Math.max(0, mAmps - (mMaxAmps * aTimePassed));",
+    "fait": "Le cumul d’ampères baisse de la limite du câble à chaque tick : un pic bref est toléré",
+    "ligne": 73
+  },
+  "C2214": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (aVoltage > getInputVoltage()) {",
+    "fait": "Une machine qui reçoit une tension supérieure à la sienne explose",
+    "ligne": 1911
+  },
+  "C2215": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTETransformer.java",
+    "extrait": "return getBaseMetaTileEntity().isAllowedToWork() ? 4 : 1;",
+    "fait": "Transformer : 4 A en sortie en abaisseur, 1 A en élévateur",
+    "ligne": 167
+  },
+  "C2216": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTETransformer.java",
+    "extrait": "return V[getBaseMetaTileEntity().isAllowedToWork() ? mTier + 1 : mTier];",
+    "fait": "Transformer en mode normal : entrée au tier supérieur, donc abaisseur par défaut",
+    "ligne": 157
+  },
+  "C2217": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockmachines.transformer.desc=%s -> %s (Use Soft Mallet to invert)",
+    "fait": "Le Soft Mallet inverse le sens du Transformer",
+    "ligne": 265
+  },
+  "C2218": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": ".set(new MTETransformer(transformer_EV_HV.ID, \"transformer.tier.03\", \"\", 3).getStackForm(1L));",
+    "fait": "Le Transformer EV vers HV est de tier 3 : il s’appelle High Voltage Transformer",
+    "ligne": 2328
+  },
+  "C2219": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTETransformer.java",
+    "extrait": "GTValues.getLocalizedLongVoltageName(mTier),",
+    "fait": "Un Transformer porte le nom de sa tension basse",
+    "ligne": 61
+  },
+  "C2220": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicBatteryBuffer.java",
+    "extrait": "return mBatteryCount;",
+    "fait": "Battery Buffer : 1 A de sortie par batterie",
+    "ligne": 160
+  },
+  "C2221": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicBatteryBuffer.java",
+    "extrait": "return mChargeableCount * 2L;",
+    "fait": "Battery Buffer : 2 A d’entrée par batterie",
+    "ligne": 155
+  },
+  "C2222": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicBatteryBuffer.java",
+    "extrait": "return side == getBaseMetaTileEntity().getFrontFacing();",
+    "fait": "Battery Buffer : il ne sort le courant que par sa face avant",
+    "ligne": 125
+  },
+  "C2223": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicBatteryBuffer.java",
+    "extrait": "case 16 -> \"gt.blockmachines.batterybuffer.huge.name\";",
+    "fait": "Le Battery Buffer à 16 cases s’appelle Huge … Battery Buffer",
+    "ligne": 63
+  },
+  "C2224": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "new MTEBasicBatteryBuffer(BATTERY_BUFFER_4_BY_4_EV.ID, \"batterybuffer.16.tier.04\", \"\", 4, \"\", 16)",
+    "fait": "Il existe un Battery Buffer EV à 16 cases",
+    "ligne": 8641
+  },
+  "C2225": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicBatteryBuffer.java",
+    "extrait": "return V[mTier];",
+    "fait": "Battery Buffer : entrée et sortie à la tension de son tier",
+    "ligne": 145
+  },
+  "C2226": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "return ((long) mEUt * 2L) / V[mTier] + 1L;",
+    "fait": "Machine simple : jusqu’à 2 × EU/t de la recette ÷ tension, plus 1, en ampères",
+    "ligne": 387
+  },
+  "C2227": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchEnergy.java",
+    "extrait": "return 2;",
+    "fait": "Energy Hatch : 2 A au plus",
+    "ligne": 87
+  },
+  "C2228": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/itemBlocks/ItemBlockLapotronicEnergyUnit.java",
+    "extrait": "public static final long EV_CAP_STORAGE = 60_000_000L;",
+    "fait": "Lapotron Capacitor (EV) : 60 000 000 EU",
+    "ligne": 74
+  },
+  "C2229": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/itemBlocks/ItemBlockLapotronicEnergyUnit.java",
+    "extrait": "public static final long IV_CAP_STORAGE = 600_000_000L;",
+    "fait": "Lapotronic Capacitor (IV) : 600 000 000 EU",
+    "ligne": 75
+  },
+  "C2230": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/kekztech/lang/en_US.lang",
+    "extrait": "tile.kekztech_lapotronicenergyunit_block.7.name=Lapotron Capacitor (EV)",
+    "fait": "Nom exact : Lapotron Capacitor (EV)",
+    "ligne": 62
+  },
+  "C2231": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/kekztech/lang/en_US.lang",
+    "extrait": "gt.blockmachines.multimachine.supercapacitor.name=Lapotronic Supercapacitor",
+    "fait": "Nom exact : Lapotronic Supercapacitor",
+    "ligne": 193
+  },
+  "C2232": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/lapotronic-super-capacitor.md",
+    "extrait": "Loses energy equal to 1% of the total capacity every 24 hours",
+    "fait": "Lapotronic Supercapacitor : 1 % de la capacité perdu par 24 heures",
+    "ligne": 1
+  },
+  "C2233": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/tileentities/MTELapotronicSuperCapacitor.java",
+    "extrait": ".beginVariableStructureBlock(5, 5, 4, 50, 5, 5, false)",
+    "fait": "Lapotronic Supercapacitor : 5 × 5 au sol, de 4 à 50 blocs de haut",
+    "ligne": 427
+  },
+  "C2234": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/kekztech/lang/en_US.lang",
+    "extrait": "kekztech.multiblock.LapotronicSuperCapacitor.structure_footer=Only 50% or more of the capacitors need to be non-empty",
+    "fait": "Lapotronic Supercapacitor : la moitié des condensateurs peut rester vide",
+    "ligne": 177
+  },
+  "C2235": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/storage/MTEPowerSubStation.java",
+    "extrait": "private static final long CELL_TIER_EV_CAPACITY = 100 * 1000 * 1000;",
+    "fait": "Vanadium Redox Power Cell (EV) : 100 000 000 EU par bloc",
+    "ligne": 495
+  },
+  "C2236": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/storage/MTEPowerSubStation.java",
+    "extrait": "private final int ENERGY_TAX = 5;",
+    "fait": "Power Sub-Station : taxe de 5 % au tag 2.9.3",
+    "ligne": 107
+  },
+  "C2237": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/power-sub-station.md",
+    "extrait": "Consumes {color_eu_usage:{var:energy_tax}%} of the average voltage of all energy type hatches",
+    "fait": "Power Sub-Station : la taxe porte sur la tension moyenne de ses hatches",
+    "ligne": 1
+  },
+  "C2238": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/registration/gregtech/GregtechPowerSubStation.java",
+    "extrait": "new MTEPowerSubStation(PowerSubStation.ID, \"substation.01.input.single\", \"Power Station Control Node\")",
+    "fait": "Le contrôleur de la Power Sub-Station s’appelle Power Station Control Node",
+    "ligne": 26
+  },
+  "C2239": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/miscutils/lang/en_US.lang",
+    "extrait": "gtplusplus.blockcasings.2.7.name=Vanadium Redox Power Cell (EV)",
+    "fait": "Nom exact : Vanadium Redox Power Cell (EV)",
+    "ligne": 4056
+  },
+  "C2240": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/miscutils/lang/en_US.lang",
+    "extrait": "Consumes 2% of the average voltage of all energy type hatches every tick.",
+    "fait": "Ancien livre GT++ : 2 %, valeur contredite par le code",
+    "ligne": 4009
+  },
+  "C2241": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/storage/MTEPowerSubStation.java",
+    "extrait": ".put(\"min_tier\", VoltageIndex.HV)",
+    "fait": "Power Sub-Station : hatches HV au minimum",
+    "ligne": 137
+  },
+  "C2242": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/powersink/GTPowerSink.java",
+    "extrait": "double e = PowerUnits.EU.convertTo(PowerUnits.AE, voltage * amperage);",
+    "fait": "L’Energy Acceptor convertit le courant GregTech reçu, quelle que soit la tension : la méthode ne teste pas le tier",
+    "ligne": 21
+  },
+  "C2243": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/powersink/GTPowerSink.java",
+    "extrait": "long used = amperage - (int) Math.ceil(PowerUnits.AE.convertTo(PowerUnits.EU, overflow) / voltage);",
+    "fait": "L’Energy Acceptor prend des ampères entiers : un ampère qui ne tient pas dans la réserve est refusé",
+    "ligne": 26
+  },
+  "C2244": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/powersink/GTPowerSink.java",
+    "extrait": "if (overflow >= e) return 0;",
+    "fait": "Réserve pleine : l’Energy Acceptor ne tire rien",
+    "ligne": 25
+  },
+  "C2245": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileEnergyAcceptor.java",
+    "extrait": "return grid.getEnergyDemand(maxRequired);",
+    "fait": "L’Energy Acceptor demande ce qui manque à la réserve du réseau",
+    "ligne": 66
+  },
+  "C2246": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/EnergyGridCache.java",
+    "extrait": "required += Math.max(0.0, node.getAEMaxPower() - node.getAECurrentPower());",
+    "fait": "La demande du réseau est la place libre dans ses réserves d’énergie",
+    "ligne": 372
+  },
+  "C2247": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/graphs/consumers/NodeEnergyConnected.java",
+    "extrait": "return (int) ((IEnergyConnected) mTileEntity).injectEnergyUnits(mSide, aVoltage, aMaxAmps);",
+    "fait": "Le câble propose au bloc tous les ampères disponibles",
+    "ligne": 19
+  },
+  "C2248": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/powersink/IC2.java",
+    "extrait": "return Integer.MAX_VALUE;",
+    "fait": "Côté IC2, l’Energy Acceptor se déclare sans limite de tier",
+    "ligne": 43
+  },
+  "C2249": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileEnergyAcceptor.java",
+    "extrait": "this.setInternalMaxPower(8000);",
+    "fait": "Réserve propre de l’Energy Acceptor : 8 000, avant tout réglage du pack",
+    "ligne": 36
+  },
+  "Q2200": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/BatteryBuffer-AAAAAAAAAAAAAAAAAAACaw==.json",
+    "extrait": "They can draw 2A and output 1A per battery inserted",
+    "fait": "Battery Buffer : 2 A en entrée, 1 A en sortie par batterie ; tailles 1, 4, 9 et 16",
+    "ligne": 36
+  },
+  "Q2201": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/BatteryBuffer-AAAAAAAAAAAAAAAAAAACaw==.json",
+    "extrait": "putting 4 4-slot ones in a row loses 8 power compared to 2 from 1 16-slot one",
+    "fait": "Chaque bloc GregTech qui émet du courant perd un peu : mieux vaut un gros buffer que plusieurs petits en série",
+    "ligne": 36
+  },
+  "Q2202": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/Takecharge-AAAAAAAAAAAAAAAAAAAKrA==.json",
+    "extrait": "Your LSC can hold between 300 MEU and 25.38 GEU using only the EV capacitors",
+    "fait": "Lapotronic Supercapacitor en condensateurs EV : de 300 millions à 25,38 milliards d’EU, d’après la quête",
+    "ligne": 24
+  },
+  "Q2203": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/Takecharge-AAAAAAAAAAAAAAAAAAAKrA==.json",
+    "extrait": "plus an Energy Hatch and a Dynamo",
+    "fait": "Le Lapotronic Supercapacitor se remplit par Energy Hatch et se vide par Dynamo Hatch",
+    "ligne": 24
+  },
+  "Q2204": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/EUpacketsflowing-AAAAAAAAAAAAAAAAAAAFig==.json",
+    "extrait": "start working on a Power Sub-Station to store EU and deliver it to our base",
+    "fait": "La Power Sub-Station sert à centraliser le stockage loin de la base",
+    "ligne": 20
+  },
+  "Q2205": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/TransformersRoll-AAAAAAAAAAAAAAAAAAAHgg==.json",
+    "extrait": "An HV to EV transformer will let you send power across your base without too much penalty",
+    "fait": "Transporter à tension plus haute réduit la perte",
+    "ligne": 24
+  },
+  "Q2206": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/NotEnoughAmps-AAAAAAAAAAAAAAAAAAAHgw==.json",
+    "extrait": "A Hi-Amp transformer will transform 4A to 16A",
+    "fait": "Hi-Amp Transformer : 4 A vers 16 A",
+    "ligne": 20
+  },
+  "Q2207": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/EV4AHatches-EOlpI83vT36jaFwDH7pS7w==.json",
+    "extrait": "To insert and extract many amps from your LSC, make these special hatches.",
+    "fait": "Hatches 4 A : pour faire passer plus d’ampères dans le Lapotronic Supercapacitor",
+    "ligne": 20
+  },
+  "Q2208": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/Takecharge-AAAAAAAAAAAAAAAAAAAKrA==.json",
+    "extrait": "you need more than half the blocks to be non-empty capacitors",
+    "fait": "Lapotronic Supercapacitor : plus de la moitié de condensateurs non vides",
+    "ligne": 24
+  },
+  "W2200": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/Electricity",
+    "titre": "Electricity",
+    "consulte": "2026-12-23",
+    "fait": "D’après le wiki : autant d’ampères de câble que de générateurs ; une machine au repos tire 1 A ; tableau des câbles annoncé exact à partir de la 2.8.1"
+  }
+}
