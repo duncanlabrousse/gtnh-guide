@@ -11,10 +11,10 @@ export const objets = {
   drive: { nom: 'ME Drive', genre: 'appareil', noeud: true, canal: true },
   interface: { nom: 'ME Interface', genre: 'appareil', noeud: true, canal: true },
   assembleur: { nom: 'Molecular Assembler', genre: 'appareil', noeud: true },
-  'cpu-stockage': { nom: '64k Crafting Storage', genre: 'cpu', noeud: true, canal: true, amas: 'cpu' },
+  'cpu-stockage': { nom: 'Crafting Storage', genre: 'cpu', noeud: true, canal: true, amas: 'cpu' },
   'cpu-coprocesseur': { nom: 'Crafting Co-Processing Unit', genre: 'cpu', noeud: true, canal: true, amas: 'cpu' },
   'cpu-moniteur': { nom: 'Crafting Monitor', genre: 'cpu', noeud: true, canal: true, amas: 'cpu' },
-  'level-maintainer': { nom: 'Level Maintainer', genre: 'appareil', noeud: true, canal: true },
+  'level-maintainer': { nom: 'ME Level Maintainer', genre: 'appareil', noeud: true, canal: true },
   'wireless-connector': { nom: 'Wireless Connector', genre: 'appareil', noeud: true, dense: true },
   'quantum-ring': { nom: 'ME Quantum Ring', genre: 'cpu', noeud: true, dense: true },
   'quantum-link': { nom: 'ME Quantum Link Chamber', genre: 'cpu', noeud: true, dense: true },
@@ -83,6 +83,6 @@ export const VIDE = '.';
 const faces = {
   drive: 'drive-face', machine: 'machine-face', 'controleur-multibloc': 'multibloc-face',
   'level-maintainer': 'level-maintainer-face', coffre: 'coffre-face' };
-const facesPieces = { p2p: 'p2p-face', interface: 'interface-plaque', 'level-emitter': 'emetteur-tete' };
+const facesPieces = { p2p: 'p2p-face', interface: 'interface-plaque' };
 export const textureDe = (objet) => faces[objet] ?? objet;
 export const texturePiece = (piece) => facesPieces[piece] ?? piece;

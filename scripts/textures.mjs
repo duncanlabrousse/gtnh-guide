@@ -63,6 +63,7 @@ t.fibre = await dessin(r(0, 0, 16, 16, '#f4eee9') + [1, 5, 9, 13].map((x) => r(x
 for (const [n, f] of [['storage-bus', 'StorageBus'], ['import-bus', 'ImportBus'], ['export-bus', 'ExportBus'], ['interface-plaque', 'Interface']]) t[n] = await ae(`ItemPart.${f}`);
 t.terminal = await empiler(await dessin(r(0, 0, 16, 16, '#20303a') + [4, 6, 8, 10].map((y) => r(4, y, 8, 1, '#7fd4ea')).join('')), await ae('ItemPart.Terminal'));
 t['emetteur-tige'] = await dessin(r(0, 0, 16, 16, '#9a9a9a'));
+t['level-emitter'] = await empiler(await fond('#3a4148'), await ae('ItemPart.LevelEmitterOn'));
 t['emetteur-tete'] = await dessin(r(0, 0, 16, 16, '#ff3b2f'));
 
 // Câbles : profil d'AE2, puis un trait allumé par canal (ou par lot de 4 canaux en dense).
