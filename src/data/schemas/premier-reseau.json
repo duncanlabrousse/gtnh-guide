@@ -1,0 +1,48 @@
+{
+  "premier-sans-controleur": {
+    "alt": "Une Energy Cell, un Energy Acceptor, puis une ligne de câble qui porte deux ME Drives, un ME Terminal et un ME Storage Bus posé contre un coffre.",
+    "canaux": 4,
+    "symboles": { "M": "drive:n", "t": "smart+terminal:s", "s": "smart+storage-bus:e" },
+    "vues": [
+      {
+        "titre": "Sans contrôleur : 4 canaux sur 8",
+        "etages": [
+          [
+            "..MM...",
+            "BESStsV"
+          ]
+        ],
+        "etiquettes": [
+          { "x": 1, "y": 1.6, "z": 1.5, "texte": "Courant EU ici" },
+          { "x": 3, "y": 1.6, "z": 0.5, "texte": "2 canaux" },
+          { "x": 5.5, "y": 1.7, "z": 1.5, "texte": "1 + 1 canal" }
+        ]
+      }
+    ]
+  },
+  "premier-avec-controleur": {
+    "alt": "Le même réseau avec un ME Controller entre l'Energy Acceptor et le câble. Une deuxième face du contrôleur alimente une nouvelle branche de six ME Interfaces.",
+    "canaux": 10,
+    "symboles": { "M": "drive:n", "t": "smart+terminal:s", "s": "smart+storage-bus:e", "I": "interface:o", "J": "interface:e" },
+    "vues": [
+      {
+        "titre": "Avec contrôleur : 10 canaux, deux faces",
+        "etages": [
+          [
+            "...MM...",
+            "BECSStsV",
+            "..S.....",
+            ".ISJ....",
+            ".ISJ....",
+            ".ISJ...."
+          ]
+        ],
+        "etiquettes": [
+          { "x": 2.5, "y": 1.7, "z": 1.5, "texte": "ME Controller" },
+          { "x": 5.5, "y": 1.7, "z": 0.5, "texte": "Face est : 4 canaux" },
+          { "x": 4.3, "y": 1.6, "z": 4.5, "texte": "Face sud : 6 canaux" }
+        ]
+      }
+    ]
+  }
+}

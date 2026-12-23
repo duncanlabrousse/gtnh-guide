@@ -1,0 +1,17 @@
+{
+  "reseau-minimal": {
+    "alt": "Une Energy Cell, un Energy Acceptor et un ME Drive alignés au sol. Au-dessus du ME Drive, un câble porte un ME Terminal.",
+    "symboles": { "M": "drive:s", "t": "smart+terminal:s" },
+    "vues": [
+      {
+        "titre": "Le plus petit réseau utile : 2 canaux",
+        "etages": [["BEM"], ["..t"]],
+        "etiquettes": [
+          { "x": 0.6, "y": 1.6, "z": 0.5, "texte": "Énergie : EU → AE" },
+          { "x": 3.3, "y": 0.6, "z": 0.5, "texte": "Stockage : 1 canal" },
+          { "x": 2.5, "y": 2.5, "z": 0.5, "texte": "Accès : 1 canal" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "C200": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "B:CertusQuartzWorldGen=false",
+    "fait": "La génération de Certus Quartz propre à AE2 est coupée : il vient des veines GregTech",
+    "ligne": 126
+  },
+  "C201": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "B:SpawnPressesInMeteorites=true",
+    "fait": "Les presses apparaissent bien dans les météorites",
+    "ligne": 135
+  },
+  "C202": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "0, DEFAULT, DEFAULT, DEFAULT, DEFAULT, DEFAULT",
+    "fait": "Les météorites apparaissent dans l’Overworld (dimension 0)",
+    "ligne": 460
+  },
+  "C203": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "29, GalacticraftMars:tile.mars:9",
+    "fait": "Les météorites apparaissent aussi dans la dimension 29, avec des blocs de Mars",
+    "ligne": 461
+  },
+  "C204": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/MaterialsIDMap.java",
+    "extrait": "r(516, Materials.CertusQuartz);",
+    "fait": "Le Certus Quartz est un matériau GregTech, numéro 516",
+    "ligne": 339
+  },
+  "C205": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/misc/TileCharger.java",
+    "extrait": "this.setPowerSides(EnumSet.of(this.getUp(), this.getUp().getOpposite()));",
+    "fait": "Le Charger reçoit son courant par le dessus ou le dessous",
+    "ligne": 159
+  },
+  "C206": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/materials/MaterialType.java",
+    "extrait": "CalcProcessorPress(13),",
+    "fait": "Numéro 13 demandé par la quête : Inscriber Calculation Press",
+    "ligne": 58
+  },
+  "C207": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/materials/MaterialType.java",
+    "extrait": "SiliconPress(19),",
+    "fait": "Numéro 19 demandé par la quête : Inscriber Silicon Press",
+    "ligne": 61
+  },
+  "C208": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.idleDrain = 1.0;",
+    "fait": "Cellule 4k : 1 de consommation permanente, avant multiplicateur",
+    "ligne": 83
+  },
+  "Q200": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StartingYourAE2J-BKJ_IdnHR6ideLC6NnyyPg==.json",
+    "extrait": "\"questIDLow:4\": 176",
+    "fait": "Le chapitre AE2 s’ouvre après la quête « Tier 4 (EV) »",
+    "ligne": 5
+  },
+  "Q201": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/FallenFromtheSky-AAAAAAAAAAAAAAAAAAACtQ==.json",
+    "extrait": "Though you can also just make them yourself in EV",
+    "fait": "Presses : dans le Sky Stone Chest des météorites, ou à fabriquer en EV",
+    "ligne": 20
+  },
+  "Q202": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ItsStorageTime-AAAAAAAAAAAAAAAAAAAAsg==.json",
+    "extrait": "need all 4 patterns",
+    "fait": "Il faut les quatre presses",
+    "ligne": 24
+  },
+  "Q203": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ItsStorageTime-AAAAAAAAAAAAAAAAAAAAsg==.json",
+    "extrait": "you need a ton of Titanium to do AE2",
+    "fait": "AE2 demande beaucoup de Titanium",
+    "ligne": 24
+  },
+  "Q204": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/QuartziteVeins-AAAAAAAAAAAAAAAAAAAEjg==.json",
+    "extrait": "located between Y 80-120",
+    "fait": "Veines de Quartzite : dans le Nether, entre Y 80 et 120",
+    "ligne": 20
+  },
+  "Q205": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ImmaCharginMy-AAAAAAAAAAAAAAAAAAAFCg==.json",
+    "extrait": "mix some certus quartz and redstone dust to get charged certus quartz dust",
+    "fait": "Charged Certus Quartz : poudre de certus et de redstone, puis Autoclave ; ou Charger, plus lent",
+    "ligne": 24
+  },
+  "Q206": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ImmaCharginMy-AAAAAAAAAAAAAAAAAAAFCg==.json",
+    "extrait": "The charger can connect directly to a GT cable or a fluix cable from the bottom",
+    "fait": "Le Charger se branche sur un câble GregTech ou sur un câble AE2",
+    "ligne": 24
+  },
+  "Q207": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/FluixCrystals-AAAAAAAAAAAAAAAAAAAAtQ==.json",
+    "extrait": "add redstone and nether quartz to a charged certus crystal",
+    "fait": "Fluix Crystal : redstone, Nether Quartz et Charged Certus Quartz Crystal",
+    "ligne": 20
+  },
+  "Q208": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/GettingYourFirst-AAAAAAAAAAAAAAAAAAAAtw==.json",
+    "extrait": "There are 3 different ways to make AE2 processors",
+    "fait": "Processeurs : Inscriber, Advanced Inscriber ou Assembler GregTech",
+    "ligne": 20
+  },
+  "Q209": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/GettingYourFirst-AAAAAAAAAAAAAAAAAAAAtw==.json",
+    "extrait": "Get 8 of each one for now",
+    "fait": "La quête demande 8 processeurs de chaque sorte",
+    "ligne": 20
+  },
+  "Q210": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideABasic-AAAAAAAAAAAAAAAAAAAKwQ==.json",
+    "extrait": "place a Fluix Cable on top of the ME Drive",
+    "fait": "Montage du livre de quêtes : Energy Acceptor, ME Drive, câble, ME Terminal",
+    "ligne": 20
+  },
+  "Q211": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideABasic-AAAAAAAAAAAAAAAAAAAKwQ==.json",
+    "extrait": "You should make either 1k or 4k storage cells",
+    "fait": "Premières cellules : 1k ou 4k",
+    "ligne": 20
+  },
+  "Q212": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideABasic-AAAAAAAAAAAAAAAAAAAKwQ==.json",
+    "extrait": "you need a Network Tool to see how much power it actually uses",
+    "fait": "Le Network Tool affiche la consommation réelle",
+    "ligne": 20
+  },
+  "Q213": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StoringYourMEDat-AAAAAAAAAAAAAAAAAAAFDA==.json",
+    "extrait": "Black - Indicates there is no channel, or power is offline",
+    "fait": "Voyant noir sur le ME Drive : pas de canal ou pas de courant",
+    "ligne": 24
+  },
+  "Q214": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StoringYourMEDat-AAAAAAAAAAAAAAAAAAAFDA==.json",
+    "extrait": "Orange - Indicates the storage cell cannot hold any more types",
+    "fait": "Voyant orange : plus de types libres ; rouge : cellule pleine",
+    "ligne": 24
+  },
+  "Q215": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier1ItemStora-AAAAAAAAAAAAAAAAAAAFHw==.json",
+    "extrait": "The main processor for 1K and 4K cells",
+    "fait": "Un seul processeur de rang 1 sert aux cellules 1k et 4k",
+    "ligne": 20
+  },
+  "Q216": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/SomethingtoPutYo-AAAAAAAAAAAAAAAAAAAFHg==.json",
+    "extrait": "craft it with the storage components when making them",
+    "fait": "Une cellule = un composant de stockage + un ME Storage Housing",
+    "ligne": 20
+  },
+  "Q217": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/GottaFindThemAll-AAAAAAAAAAAAAAAAAAAAsw==.json",
+    "extrait": "The compass will only tell you the chunk has an asteroid in it",
+    "fait": "Le Meteorite Compass indique le chunk, pas l’endroit exact",
+    "ligne": 24
+  },
+  "Q218": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/IlluminatedPanel-AAAAAAAAAAAAAAAAAAAJ1w==.json",
+    "extrait": "All terminals are made from these",
+    "fait": "Tous les terminaux partent d’un Illuminated Panel",
+    "ligne": 20
+  },
+  "Q219": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MEController-AAAAAAAAAAAAAAAAAAAIWQ==.json",
+    "extrait": "save all available spaces for networking",
+    "fait": "Le contrôleur accepte l’énergie, mais ses faces servent mieux aux canaux",
+    "ligne": 20
+  },
+  "Q221": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideABasic-AAAAAAAAAAAAAAAAAAAKwQ==.json",
+    "extrait": "no advantage over using a regular chest",
+    "fait": "Le ME Chest seul n’apporte rien de plus qu’un coffre",
+    "ligne": 20
+  },
+  "Q222": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier2ItemStora-AAAAAAAAAAAAAAAAAAAFJw==.json",
+    "extrait": "\"questIDLow:4\": 1406",
+    "fait": "Les cellules 16k et 64k attendent la quête de l’Assembler EV",
+    "ligne": 5
+  },
+  "G200": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/getting_started.md",
+    "extrait": "you have a chance to find core AE2 items",
+    "fait": "Le coffre d’une météorite peut contenir les presses : ce n’est pas garanti",
+    "ligne": 14
+  },
+  "C209": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/materials/MaterialType.java",
+    "extrait": "EngProcessorPress(14),",
+    "fait": "Numéro 14 demandé par la quête : Inscriber Engineering Press",
+    "ligne": 59
+  },
+  "C210": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/materials/MaterialType.java",
+    "extrait": "LogicProcessorPress(15),",
+    "fait": "Numéro 15 demandé par la quête : Inscriber Logic Press",
+    "ligne": 60
+  },
+  "Q223": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StoringYourMEDat-AAAAAAAAAAAAAAAAAAAFDA==.json",
+    "extrait": "Green - Indicates the cell can hold more types, or more items",
+    "fait": "Voyant vert : la cellule a encore de la place",
+    "ligne": 24
+  }
+}

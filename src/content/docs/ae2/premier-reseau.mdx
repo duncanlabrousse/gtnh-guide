@@ -1,0 +1,127 @@
+---
+title: Premier réseau
+description: Les prérequis du livre de quêtes, la liste de blocs et l'ordre de pose de ton premier réseau ME en 2.9, puis le passage au ME Controller.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : un stockage central, consultable depuis un ME Terminal. C'est la base de tout le reste.
+- **Tier conseillé** : EV. Le chapitre AE2 s'ouvre après la quête « Tier 4 (EV) ».<Ref id="Q200 Q17" />
+- **Prérequis** : les quatre presses, du Certus Quartz, du Fluix et beaucoup de Titanium.<Ref id="Q202 Q203" />
+- **À retenir** : commence sans contrôleur, avec 8 canaux. Ajoute le ME Controller avant le 9ᵉ appareil.
+
+Si les mots canal, type ou AE ne te disent rien, lis d'abord [Comprendre AE2](/ae2/comprendre/).
+
+## Ce que le livre de quêtes te demande
+
+Aucune recette n'est détaillée ici : elles sont à vérifier dans NEI. Voici le chemin, dans l'ordre des quêtes.
+
+| Étape | Ce qu'il te faut | Où le trouver |
+|---|---|---|
+| 1. Presses | Inscriber Calculation Press, Engineering Press, Logic Press et Silicon Press<Ref id="Q202 C206 C209 C210 C207" /> | Sky Stone Chest au cœur des météorites, ou fabrication en EV<Ref id="Q201" /> |
+| 2. Certus Quartz | Minerai GregTech<Ref id="C200 C204" /> | Veines de Quartzite du Nether, entre Y 80 et 120<Ref id="Q204" /> |
+| 3. Charged Certus Quartz | Poudre de certus et de redstone, puis Autoclave<Ref id="Q205" /> | Ou un Charger, plus lent<Ref id="Q205" /> |
+| 4. Fluix Crystal | Redstone, Nether Quartz et Charged Certus Quartz Crystal<Ref id="Q207" /> | Machine : à vérifier dans NEI |
+| 5. Processeurs | 8 Logic, 8 Calculation et 8 Engineering Processors<Ref id="Q209" /> | Inscriber, Advanced Inscriber ou Assembler GregTech<Ref id="Q208" /> |
+| 6. Cellules | Un composant de stockage et un ME Storage Housing<Ref id="Q216" /> | Le même processeur de rang 1 sert aux 1k et aux 4k<Ref id="Q215" /> |
+
+### Les météorites et les presses
+
+- Les météorites apparaissent dans l'Overworld et dans la dimension 29, habillée de blocs de Mars.<Ref id="C202 C203" />
+- Les presses y sont bien activées.<Ref id="C201" /> Un coffre n'en contient pas forcément : prévois d'en fouiller plusieurs.<Ref id="G200" />
+- Le Meteorite Compass t'indique le chunk, pas l'endroit exact.<Ref id="Q217" /> Sa quête fait partie du chapitre AE2, donc en EV.
+- Tu n'as pas tout trouvé en arrivant en EV ? Les presses manquantes se fabriquent.<Ref id="Q201" />
+
+### Le Charger et l'Inscriber
+
+Le Charger reçoit son courant par le dessus ou le dessous, depuis un câble GregTech ou un câble AE2.<Ref id="C205 Q206" />
+L'Inscriber est lent et ne traite qu'un objet à la fois. L'Assembler GregTech va bien plus vite, mais demande un fluide et plus de courant.<Ref id="Q208" />
+
+## La liste de blocs
+
+Le premier schéma, plus bas, affiche les quantités. Il te faut :
+
+- **1 Energy Acceptor** : l'entrée du courant.<Ref id="Q102" />
+- **1 Energy Cell** : la réserve, 2 000 000 AE.<Ref id="Q05" />
+- **2 ME Drives** et des cellules **1k ou 4k**.<Ref id="Q211" />
+- **1 ME Terminal**, fabriqué à partir d'un Illuminated Panel.<Ref id="Q218" />
+- **4 câbles.** Le schéma montre des ME Smart Cables. Le ME Glass Cable du livre de quêtes transporte les mêmes 8 canaux.<Ref id="Q07" />
+- **1 ME Storage Bus**, facultatif, pour lire un coffre existant. Voir [Stockage](/ae2/stockage/).
+- **1 Network Tool** pour lire la consommation.<Ref id="Q212" />
+
+## Montage : sans contrôleur
+
+<Schema id="premier-sans-controleur" legende="Quatre appareils à canal : deux ME Drives, un ME Terminal et un ME Storage Bus tourné vers le coffre. Il reste quatre canaux." />
+
+1. **Pose l'Energy Acceptor** et branche ton câble EU dessus.
+2. **Colle l'Energy Cell contre lui.** Elle ne prend pas le courant toute seule : elle doit toucher le réseau.<Ref id="Q101" />
+3. **Tire quatre câbles** depuis l'autre côté de l'Energy Acceptor.
+4. **Pose les deux ME Drives** contre le câble, puis glisse les cellules dedans.
+5. **Pose le ME Terminal** sur une face libre du câble, à hauteur d'yeux.
+6. **Facultatif : le ME Storage Bus**, en bout de ligne, contre un coffre.
+
+Ce réseau n'a pas de ME Controller. Il dispose donc de 8 canaux en tout, et il en utilise 4.<Ref id="C07" />
+Le livre de quêtes monte la même chose en plus petit : un Drive, un câble posé dessus, un terminal.<Ref id="Q210" />
+
+## Le premier test
+
+1. **Regarde les ME Drives.** Chaque cellule a son voyant. Vert : la cellule a encore de la place. Noir : pas de canal, ou pas de courant.<Ref id="Q223 Q213" />
+2. **Ouvre le ME Terminal** et dépose un stack. Il doit apparaître dans la liste, puis ressortir.
+3. **Clique sur le réseau avec le Network Tool** et note la consommation.<Ref id="Q212" />
+4. **Coupe ton câble EU dix secondes.** Le réseau doit rester allumé grâce à l'Energy Cell.
+
+À quoi t'attendre : deux ME Drives, quatre cellules 4k et un ME Terminal consomment (2 × 2 + 4 × 1 + 0,5) × 10 = 85 AE/t, soit 42,5 EU/t.<Ref id="C115 C116 C208 C117 C12 C13" /> Le ME Storage Bus s'ajoute : lis sa part sur le Network Tool.
+
+## Passer au ME Controller
+
+Sans contrôleur, le 9ᵉ appareil à canal ne s'éteint pas seul : **tout le réseau perd ses canaux**.<Ref id="C08" /> Pose donc le ME Controller avant.
+
+<Schema id="premier-avec-controleur" legende="Le même réseau. Le ME Controller s'est glissé entre l'Energy Acceptor et le câble. Sa face sud ouvre une deuxième branche : dix appareils servis, sur deux câbles de 8." />
+
+1. **Décale ta ligne d'une case** et pose le ME Controller entre l'Energy Acceptor et le premier câble.
+2. **Garde l'Energy Acceptor.** Le contrôleur accepte aussi le courant, mais ses faces servent mieux aux canaux.<Ref id="Q219" />
+3. **Ouvre une branche par face.** Chaque face donne jusqu'à 32 canaux, mais un câble normal n'en porte que 8.<Ref id="C02 C01" />
+4. **Arrête chaque branche à 8 appareils**, puis pars d'une autre face.
+5. **Refais le premier test.** Un bloc ME Controller ajoute 30 AE/t, soit 15 EU/t.<Ref id="C11 C12" />
+
+Un réseau n'accepte qu'un seul contrôleur.<Ref id="Q01" /> Pour aller au-delà de 8 canaux par face, il faut du câble dense : c'est le sujet de [Contrôleur et câblage](/ae2/controleur-et-cablage/).
+
+## Recommandé
+
+<Recommande>
+- **Ramasser les presses dès que tu croises une météorite**, bien avant EV. Le livre de quêtes le conseille dès l'âge de pierre.<Ref id="Q201" />
+- **Commencer avec des cellules 1k ou 4k.** Les 16k et 64k attendent la quête de l'Assembler EV.<Ref id="Q211 Q222" />
+- **Une Energy Cell dès le premier jour.** Elle ne prend aucun canal.<Ref id="Q05" />
+- **Des ME Smart Cables si tu peux te les offrir.** Ils affichent les canaux utilisés. Ils coûtent plus cher.<Ref id="Q22" />
+- **Laisser une case libre autour du futur contrôleur.** Tu ouvriras d'autres faces très vite. <Conseil />
+- **Prévoir le Titanium avant de te lancer.** Le livre de quêtes prévient : il en faut beaucoup.<Ref id="Q203" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Bâtir ton stockage sur un ME Chest.** Le livre de quêtes est net : seul, il n'apporte rien de plus qu'un coffre.<Ref id="Q221" />
+- **Brancher un 9ᵉ appareil sans contrôleur.** Tu perds les huit autres avec lui.<Ref id="C08" />
+- **Alimenter le contrôleur en direct par habitude.** Tu sacrifies une face de 32 canaux.<Ref id="Q219 C02" />
+- **Poser un deuxième contrôleur plus loin « pour avoir plus de canaux ».** Un réseau n'en accepte qu'un.<Ref id="Q01" />
+- **Sous-estimer la facture.** Même ce petit réseau consomme en permanence.<Ref id="Q103" />
+</AEviter>
+
+## Pièges fréquents
+
+- **Voyants noirs partout.** Vérifie le courant, puis compte tes appareils : au-delà de 8 sans contrôleur, plus rien n'a de canal.<Ref id="Q213 C08" />
+- **Le Smart Cable affiche les mêmes traits partout.** Sans contrôleur, il montre le total du réseau, pas la charge du câble.<Ref id="G16" />
+- **Voyant orange sur une cellule.** Elle n'a plus de type libre, même s'il reste des octets.<Ref id="Q214" />
+- **Le Charger ne se remplit pas.** Le câble est sur un côté. Il doit arriver par le dessus ou le dessous.<Ref id="C205" />
+- **Aucune presse dans le coffre.** C'est une chance, pas une garantie. Cherche une autre météorite ou fabrique la presse en EV.<Ref id="G200 Q201" />
+
+## Sources
+
+<Sources />

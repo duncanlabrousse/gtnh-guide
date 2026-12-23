@@ -1,0 +1,289 @@
+{
+  "C100": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.totalBytes = kilobytes * 1024;",
+    "fait": "Une cellule « N k » contient N × 1 024 octets",
+    "ligne": 73
+  },
+  "C101": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.perType = 8;",
+    "fait": "Cellule 1k : 8 octets réservés par type",
+    "ligne": 80
+  },
+  "C102": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.perType = 32;",
+    "fait": "Cellule 4k : 32 octets réservés par type",
+    "ligne": 84
+  },
+  "C103": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.perType = 128;",
+    "fait": "Cellule 16k : 128 octets réservés par type",
+    "ligne": 88
+  },
+  "C104": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/storage/ItemAdvancedStorageCell.java",
+    "extrait": "this.perType = 2048;",
+    "fait": "Cellule 256k : 2 048 octets réservés par type",
+    "ligne": 30
+  },
+  "C105": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/storage/ItemAdvancedStorageCell.java",
+    "extrait": "this.perType = 8192;",
+    "fait": "Cellule 1024k : 8 192 octets réservés par type",
+    "ligne": 34
+  },
+  "C106": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/storage/ItemAdvancedStorageCell.java",
+    "extrait": "this.perType = 32768;",
+    "fait": "Cellule 4096k : 32 768 octets réservés par type",
+    "ligne": 38
+  },
+  "C107": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/storage/ItemAdvancedStorageCell.java",
+    "extrait": "this.perType = 131072;",
+    "fait": "Cellule 16384k : 131 072 octets réservés par type",
+    "ligne": 42
+  },
+  "C108": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/storage/ItemAdvancedStorageCell.java",
+    "extrait": "this.totalTypes = 63;",
+    "fait": "Les cellules 256k à 16384k gardent la limite de 63 types",
+    "ligne": 25
+  },
+  "C109": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/item/AEItemStackType.java",
+    "extrait": "return 8;",
+    "fait": "Objets : 8 par octet",
+    "ligne": 184
+  },
+  "C110": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/item/AEFluidStackType.java",
+    "extrait": "return 8 * 256;",
+    "fait": "Fluides : 2 048 mB par octet",
+    "ligne": 219
+  },
+  "C111": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/CellInventory.java",
+    "extrait": "return this.getStoredItemTypes() * this.getBytesPerType() + bytesForItemCount;",
+    "fait": "Octets utilisés = types × octets par type + octets des objets",
+    "ligne": 523
+  },
+  "C112": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/CellInventory.java",
+    "extrait": "final long bytesForItemCount = (this.getStoredItemCount() + this.getUnusedItemCount()) / this.typeWeight;",
+    "fait": "Les objets stockés sont divisés par le nombre d’objets par octet",
+    "ligne": 521
+  },
+  "C113": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.idleDrain = 0.5;",
+    "fait": "Cellule 1k : 0,5 de consommation permanente, avant multiplicateur",
+    "ligne": 79
+  },
+  "C114": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.idleDrain = 2.0;",
+    "fait": "Cellule 64k : 2 de consommation permanente, avant multiplicateur",
+    "ligne": 91
+  },
+  "C115": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/storage/TileDrive.java",
+    "extrait": "double power = 2.0;",
+    "fait": "ME Drive : 2 de consommation permanente, avant multiplicateur et hors cellules",
+    "ligne": 351
+  },
+  "C116": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/storage/TileDrive.java",
+    "extrait": "power += this.handlersBySlot[x].cellIdleDrain(is, cell);",
+    "fait": "Chaque cellule ajoute sa consommation à celle du ME Drive",
+    "ligne": 365
+  },
+  "C117": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/reporting/AbstractPartReporting.java",
+    "extrait": "this.getProxy().setIdlePowerUsage(1.0 / 2.0);",
+    "fait": "Terminal : 0,5 de consommation permanente, avant multiplicateur",
+    "ligne": 69
+  },
+  "C118": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileEnergyAcceptor.java",
+    "extrait": "this.getProxy().setIdlePowerUsage(0.0);",
+    "fait": "Energy Acceptor : aucune consommation permanente",
+    "ligne": 35
+  },
+  "C119": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileEnergyCell.java",
+    "extrait": "this.getProxy().setIdlePowerUsage(0);",
+    "fait": "Energy Cell : aucune consommation permanente",
+    "ligne": 37
+  },
+  "C120": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileEnergyCell.java",
+    "extrait": "return this.internalMaxPower * PowerMultiplier.CONFIG.multiplier;",
+    "fait": "La capacité de l’Energy Cell est multipliée par le réglage du pack",
+    "ligne": 194
+  },
+  "C121": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/EnergyGridCache.java",
+    "extrait": "// update public status, this buffers power ups for 30 ticks.",
+    "fait": "Après une coupure, le réseau attend 30 ticks de courant stable avant de se rallumer",
+    "ligne": 191
+  },
+  "C122": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/api/definitions/ApiItems.java",
+    "extrait": "new ItemExtremeStorageCell(\"Quantum\", Integer.MAX_VALUE / 16, 1, 8, 1000D)",
+    "fait": "Quantum ME Storage Cell : un seul type",
+    "ligne": 185
+  },
+  "C123": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/api/definitions/ApiItems.java",
+    "extrait": "new ItemExtremeStorageCell(\"Universe\", Long.MAX_VALUE / 16, 63, 16384, 600000D)",
+    "fait": "Artificial Universe ME Storage Cell : 63 types",
+    "ligne": 189
+  },
+  "C124": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/networking/PartCable.java",
+    "extrait": "this.getProxy().setIdlePowerUsage(0.0);",
+    "fait": "Un câble seul n’a pas de consommation permanente",
+    "ligne": 74
+  },
+  "Q100": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/BasicTerminals-AAAAAAAAAAAAAAAAAAAAuQ==.json",
+    "extrait": "gives you access to an ME network",
+    "fait": "Le ME Terminal donne accès au stockage du réseau",
+    "ligne": 20
+  },
+  "Q101": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/KeepingYourNetwo-AAAAAAAAAAAAAAAAAAAFCw==.json",
+    "extrait": "They do not accept power directly",
+    "fait": "L’Energy Cell ne reçoit pas le courant elle-même : elle sert de tampon",
+    "ligne": 20
+  },
+  "Q102": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/EnergyAcceptor-AAAAAAAAAAAAAAAAAAAIWA==.json",
+    "extrait": "alternative place to inject energy into your AE2 network",
+    "fait": "L’Energy Acceptor fait entrer l’énergie dans le réseau",
+    "ligne": 20
+  },
+  "Q103": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideABasic-AAAAAAAAAAAAAAAAAAAKwQ==.json",
+    "extrait": "This tiny network uses about 38 EU by itself",
+    "fait": "Le petit réseau du livre de quêtes consomme environ 38 EU/t",
+    "ligne": 20
+  },
+  "Q104": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/1kItemStorageCel-AAAAAAAAAAAAAAAAAAAFIQ==.json",
+    "extrait": "can hold 127 stacks of a single item, or 65 stacks, while holding 63 different items",
+    "fait": "Cellule 1k : 127 stacks d’un seul objet, ou 65 stacks répartis sur 63 objets",
+    "ligne": 24
+  },
+  "Q105": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier3ItemStora-AAAAAAAAAAAAAAAAAAAJnw==.json",
+    "extrait": "You can make these in IV",
+    "fait": "Composants 256k et 1024k : en IV",
+    "ligne": 24
+  },
+  "Q106": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier4ItemStora-AAAAAAAAAAAAAAAAAAAJrA==.json",
+    "extrait": "be in LuV for these",
+    "fait": "Composants 4096k et 16384k : en LuV",
+    "ligne": 24
+  },
+  "Q107": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MEController-AAAAAAAAAAAAAAAAAAAIWQ==.json",
+    "extrait": "every device uses a channel unless specified otherwise",
+    "fait": "Par défaut, chaque appareil prend un canal",
+    "ligne": 20
+  },
+  "Q108": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AETier2ItemStora-AAAAAAAAAAAAAAAAAAAFJw==.json",
+    "extrait": "The main processor for 16k and 64k cells",
+    "fait": "Les cellules 16k et 64k demandent un processeur de rang 2",
+    "ligne": 24
+  },
+  "G100": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/energy.md",
+    "extrait": "The whole network shares a single energy buffer",
+    "fait": "Tout le réseau partage une seule réserve d’énergie",
+    "ligne": 16
+  },
+  "G101": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/energy.md",
+    "extrait": "a network cannot accept or consume more energy in a tick than it can store",
+    "fait": "Un réseau ne peut pas dépenser en un tick plus qu’il ne stocke",
+    "ligne": 58
+  },
+  "G102": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/energy.md",
+    "extrait": "in GTNH, you cannot convert AE back into EU",
+    "fait": "La conversion EU vers AE est à sens unique",
+    "ligne": 34
+  },
+  "G103": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/bytes_and_types.md",
+    "extrait": "Each type represents a unique item",
+    "fait": "Un type = un objet unique ; des objets enchantés différents comptent chacun pour un type",
+    "ligne": 34
+  },
+  "G104": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/bytes_and_types.md",
+    "extrait": "since you use more resources but don",
+    "fait": "Une cellule plus grosse coûte plus cher sans offrir plus de types",
+    "ligne": 58
+  },
+  "C125": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/powersink/GTPowerSink.java",
+    "extrait": "double e = PowerUnits.EU.convertTo(PowerUnits.AE, voltage * amperage);",
+    "fait": "Les EU de GregTech sont convertis en AE quel que soit le voltage reçu",
+    "ligne": 21
+  },
+  "G105": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/energy.md",
+    "extrait": "the network will run out of energy, and it may reboot",
+    "fait": "Un petit réseau sans réserve peut s’éteindre quand on y verse beaucoup d’objets d’un coup",
+    "ligne": 60
+  }
+}

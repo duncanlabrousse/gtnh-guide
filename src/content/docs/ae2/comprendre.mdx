@@ -1,0 +1,163 @@
+---
+title: Comprendre AE2
+description: Réseau ME, énergie, canaux, types et octets. Les bases d'Applied Energistics 2 dans GTNH 2.9, sans prérequis.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : AE2 range tes objets et tes fluides dans un réseau, puis les distribue et les fabrique à la demande. C'est la logistique principale du pack.<Ref id="Q17" />
+- **Tier conseillé** : EV. Le chapitre AE2 du livre de quêtes s'ouvre après la quête « Tier 4 (EV) ».<Ref id="Q17 Q200" />
+- **Prérequis** : aucun. Cette page est la porte d'entrée.
+- **À retenir** : un réseau a besoin de trois choses. De l'**énergie**, des **canaux** et de la **place**, comptée en types et en octets.
+
+Les renvois comme <Ref id="C01" /> mènent à la source, en bas de page. L'étiquette <Conseil /> signale un avis de joueur.
+
+## Un réseau ME, c'est quoi ?
+
+Un réseau ME, c'est l'ensemble des blocs AE2 qui se touchent ou se relient par câble : stockage, terminaux, bus, interfaces.
+
+- Le **stockage** est commun. Un ME Terminal posé n'importe où donne accès à tout le contenu du réseau.<Ref id="Q100" />
+- L'**énergie** est commune aussi. Tout le réseau puise dans une seule réserve.<Ref id="G100" />
+- Les **canaux** sont comptés. Par défaut, chaque appareil en prend un.<Ref id="Q107" />
+
+<Schema id="reseau-minimal" legende="Le montage de départ du livre de quêtes, avec une Energy Cell en plus. Le courant entre par l'Energy Acceptor, les objets vivent dans le ME Drive, tu y accèdes par le ME Terminal." />
+
+1. **Energy Acceptor** : il reçoit tes EU et les convertit pour le réseau.<Ref id="Q102" />
+2. **Energy Cell** : la réserve. Elle ne se branche pas sur ton câble EU, elle se colle au réseau.<Ref id="Q101" />
+3. **ME Drive** : il contient jusqu'à 10 cellules de stockage.<Ref id="Q12" />
+4. **ME Terminal** : ta fenêtre sur le stockage. Il se pose sur un câble.<Ref id="Q210" />
+
+Le pas-à-pas complet est dans [Premier réseau](/ae2/premier-reseau/).
+
+## L'énergie : AE et EU
+
+AE2 compte en **AE**. Dans le pack, 1 EU donne 2 AE.<Ref id="C13" /> La conversion ne marche que dans ce sens.<Ref id="G102" />
+
+Le réseau accepte les EU de GregTech sans limite de voltage.<Ref id="C125" /> Il les prend par un Energy Acceptor ou par le ME Controller lui-même.<Ref id="Q102 Q219" />
+
+### La consommation permanente (idle)
+
+Chaque appareil branché consomme en continu, même si tu ne fais rien. Le pack multiplie ces valeurs par 10.<Ref id="C12 C14" /> Le tableau en tient compte.
+
+| Élément | Consommation permanente | Source |
+|---|---|---|
+| ME Drive vide | 20 AE/t, soit 10 EU/t | <Ref id="C115" /> |
+| Cellule 1k dans un Drive | 5 AE/t | <Ref id="C113 C116" /> |
+| Cellule 64k dans un Drive | 20 AE/t | <Ref id="C114 C116" /> |
+| ME Terminal | 5 AE/t | <Ref id="C117" /> |
+| Un bloc ME Controller | 30 AE/t, soit 15 EU/t | <Ref id="C11" /> |
+| Energy Acceptor, Energy Cell, câble seul | 0 | <Ref id="C118 C119 C124" /> |
+
+**Exemple.** Un ME Drive rempli de dix cellules 1k et un ME Terminal : (2 + 10 × 0,5 + 0,5) × 10 = 75 AE/t, soit 37,5 EU/t. Le livre de quêtes annonce « environ 38 EU » pour ce montage.<Ref id="Q103" />
+
+Les canaux qui traversent tes câbles coûtent aussi un peu d'énergie. Le détail est dans [Contrôleur et câblage](/ae2/controleur-et-cablage/).
+
+### L'Energy Cell
+
+Elle stocke 2 000 000 AE, soit 1 000 000 EU.<Ref id="Q05 C32 C120" /> Elle ne consomme rien et ne prend aucun canal.<Ref id="C119 Q05" />
+
+Elle sert à deux choses :
+
+- **Encaisser les pics.** Un réseau ne peut pas dépenser en un tick plus qu'il ne stocke. Sans réserve, un gros dépôt d'objets peut le faire tomber.<Ref id="G101 G105" />
+- **Tenir pendant une coupure.** Le réseau de l'exemple tient environ 22 minutes sur une Energy Cell pleine (2 000 000 ÷ 75 = 26 666 ticks).
+
+Quand le courant revient, le réseau attend 30 ticks stables avant de se rallumer.<Ref id="C121" />
+
+## Les canaux en une minute
+
+Un canal, c'est une place sur le réseau pour un appareil.
+
+- **Sans ME Controller** : 8 canaux pour tout le réseau.<Ref id="C07" />
+- **Avec ME Controller** : 32 canaux par face de contrôleur, 8 par câble normal, 32 par câble dense.<Ref id="C01 C02" />
+- Certains blocs n'en prennent pas : câbles, Energy Cell, Molecular Assembler.<Ref id="Q05 Q16" />
+
+Un appareil sans canal ne fonctionne pas, même s'il a du courant.<Ref id="Q107" /> La liste complète et les plans de câblage sont dans [Contrôleur et câblage](/ae2/controleur-et-cablage/).
+
+## Types et octets
+
+Une cellule a deux limites à la fois.
+
+- Les **types** : le nombre d'objets *différents*. Une cellule standard en accepte 63, quelle que soit sa taille.<Ref id="C40 C108" />
+- Les **octets** : la quantité totale. Une cellule « 1k » contient 1 024 octets, une « 64k » 65 536.<Ref id="C100" />
+
+Deux règles suffisent pour tout calculer :
+
+1. **Chaque type réserve des octets d'entrée**, avant même le premier objet. Ce coût grandit avec la cellule.<Ref id="C101 C41 C111" />
+2. **8 objets occupent 1 octet.** Un stack de 64 coûte donc 8 octets.<Ref id="C109 C112" />
+
+Pour les fluides, 1 octet contient 2 048 mB.<Ref id="C110" />
+
+### Exemple chiffré : la cellule 1k
+
+- **Un seul type** : 1 024 − 8 = 1 016 octets libres. 1 016 × 8 = 8 128 objets, soit 127 stacks.
+- **63 types** : 63 × 8 = 504 octets réservés. Il en reste 520. 520 × 8 = 4 160 objets, soit 65 stacks en tout.
+
+Le livre de quêtes donne les mêmes chiffres.<Ref id="Q104" /> Une cellule pleine de types contient donc environ deux fois moins qu'une cellule à un seul type.<Ref id="G05" />
+
+### Toutes les tailles
+
+| Cellule | Octets | Octets par type | Objets, 1 type | Objets, 63 types | Tier d'après les quêtes |
+|---|---|---|---|---|---|
+| 1k | 1 024 | 8 | 8 128 | 4 160 | EV<Ref id="Q215 Q200" /> |
+| 4k | 4 096 | 32 | 32 512 | 16 640 | EV<Ref id="Q215 Q200" /> |
+| 16k | 16 384 | 128 | 130 048 | 66 560 | EV, après l'Assembler EV<Ref id="Q108 Q222" /> |
+| 64k | 65 536 | 512 | 520 192 | 266 240 | EV, après l'Assembler EV<Ref id="Q108 Q222" /> |
+| 256k | 262 144 | 2 048 | 2 080 768 | 1 064 960 | IV<Ref id="Q105" /> |
+| 1024k | 1 048 576 | 8 192 | 8 323 072 | 4 259 840 | IV<Ref id="Q105" /> |
+| 4096k | 4 194 304 | 32 768 | 33 292 288 | 17 039 360 | LuV<Ref id="Q106" /> |
+| 16384k | 16 777 216 | 131 072 | 133 169 152 | 68 157 440 | LuV<Ref id="Q106" /> |
+
+Octets par type : voir le code.<Ref id="C101 C102 C103 C41 C104 C105 C106 C107" /> Les colonnes « Objets » sont calculées : (octets − types × octets par type) × 8. Recettes : à vérifier dans NEI.
+
+Au-delà, le pack ajoute des cellules spéciales. La Quantum ME Storage Cell ne garde qu'un seul type, l'Artificial Universe ME Storage Cell en garde 63.<Ref id="C122 C123" /> Elles sont traitées dans [Stockage](/ae2/stockage/).
+
+## Recommandé
+
+<Recommande>
+- **Une Energy Cell dès le premier réseau.** Elle ne coûte ni canal ni énergie permanente, et elle évite les redémarrages.<Ref id="C119 Q05 G101" />
+- **Plusieurs petites cellules plutôt qu'une grosse**, au début. Ce sont les types qui manquent en premier : dix cellules 1k offrent 630 types, une seule 64k en offre 63.<Ref id="C40" /> <Conseil />
+- **Compter ta consommation avant d'agrandir.** Chaque Drive, chaque cellule et chaque terminal s'ajoute, jour et nuit.<Ref id="C116" />
+- **Le Network Tool en main.** Il affiche la consommation réelle du réseau.<Ref id="Q212" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Viser tout de suite la plus grosse cellule.** Elle coûte plus cher et n'apporte aucun type de plus.<Ref id="G104 C108" />
+- **Stocker des objets tous différents** : armes et armures enchantées ou abîmées. Chaque variante prend un type entier.<Ref id="G103 G04" />
+- **Un réseau sans réserve d'énergie.** Au premier pic, il s'éteint puis attend 30 ticks pour repartir.<Ref id="G101 C121" />
+- **Reprendre les chiffres d'énergie d'un tutoriel sans les recouper.** Le pack multiplie les consommations par 10.<Ref id="C12" />
+</AEviter>
+
+## Pièges fréquents
+
+- **« Ma cellule affiche de la place mais refuse un nouvel objet. »** Les 63 types sont pris. Le voyant du ME Drive passe à l'orange.<Ref id="Q214" />
+- **« Un seul objet a mangé plein d'octets. »** C'est le coût d'entrée du type : 8 octets sur une 1k, 512 sur une 64k.<Ref id="C101 C41" />
+- **« Tout est branché, rien ne s'allume. »** Voyant noir : il manque le courant ou un canal.<Ref id="Q213" />
+- **« Le guide en jeu dit 200 000 AE par Energy Cell. »** Sa valeur ignore le réglage du pack : c'est bien 2 000 000 AE.<Ref id="G03 C120 C12" />
+
+## Petit vocabulaire
+
+| Mot | Sens |
+|---|---|
+| **ME** | Le préfixe de presque tous les blocs AE2 : ME Drive, ME Terminal, ME Controller. |
+| **AE** | L'unité d'énergie d'AE2. 1 EU = 2 AE.<Ref id="C13" /> |
+| **AE/t** | AE par tick. Il y a 20 ticks par seconde. |
+| **Idle** | La consommation permanente d'un appareil branché. |
+| **Canal** | La place qu'occupe un appareil sur le réseau. |
+| **Réseau ad hoc** | Un réseau sans ME Controller, limité à 8 canaux.<Ref id="C07" /> |
+| **Type** | Un objet unique. 4 096 cobblestones font 1 type.<Ref id="G103" /> |
+| **Octet** | L'unité de place d'une cellule. 8 objets par octet.<Ref id="C109" /> |
+| **Cellule** | L'objet qui stocke. Elle se range dans un ME Drive. |
+| **Sous-réseau** | Un petit réseau séparé du principal, avec ses propres canaux. Voir [Sous-réseaux](/ae2/sous-reseaux/). |
+
+## Sources
+
+<Sources />
