@@ -1,0 +1,291 @@
+---
+title: Oil and distillation
+description: Find an oil field, pump, distill, desulfurize and crack oil in GTNH 2.9.3, then keep the chain running continuously with AE2 in EV.
+---
+
+import Flux from '../../../../components/Flux.astro';
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it does**: gets Diesel, Ethylene for plastics, Benzene, Toluene and Phenol out of a single crude.
+- **Recommended tier**: you build your first Distillery in MV, see [MV progression](/en/progression/mv/). The continuous chain described here is meant for EV.
+- **Requirements**: a Distillation Tower, a Large Chemical Reactor (LCR) and an AE2 network. The LCR is a multiblock reactor that works with fluids.
+- **Remember**: pick the crude for the product you want. Give every fraction a way out, or the tower stops.<Ref id="Q3865" />
+
+Oil is not mandatory to progress.<Ref id="Q18100" /> The other sources are compared in [Without oil](#without-oil).
+
+## Finding the field
+
+A field covers 8 × 8 chunks and holds only one fluid.<Ref id="C3693" /> In the Overworld, five fluids have the same chance of showing up:<Ref id="C18100 C18111" />
+
+| Fluid | Maximum field average | Source |
+|---|---|---|
+| Oil | 625 | <Ref id="C18106 C18107" /> |
+| Raw Oil | 625 | <Ref id="C18104 C18107 C18112" /> |
+| Heavy Oil | 625 | <Ref id="C18105 C18107" /> |
+| Light Oil | 350 | <Ref id="C18102 C18103" /> |
+| Natural Gas | 350 | <Ref id="C18101 C18102" /> |
+
+There is nothing under the Nether or the End.<Ref id="C18108" /> A personal dimension is not on the list: you will not find oil there.<Ref id="C18109" /> Pump in the Overworld and haul it over. A server may have changed these settings.
+
+1. **Place an Advanced Seismic Prospector.** It reads 3 × 3 fields at once.<Ref id="C18117 C18118" />
+2. **Right click it with an explosive**: 16 TNT, 8 ITNT, 4 Glyceryl Trinitrate or 2 Powder Barrels.<Ref id="C18118" /> Wait 40 s.<Ref id="C18119" />
+3. **Right click it with a single Data Stick**, then scan it and print it to read the result.<Ref id="C18118" />
+4. **Read the two numbers** of each field: its poorest chunk and its richest chunk.<Ref id="C18117" />
+5. **Aim for the best chunk.** Each chunk is worth between 75 and 125% of the average.<Ref id="C18116" /> In EV, a right click on the bedrock with the Prospector's Scanner shows **half** of the chunk's value, without naming the fluid.<Ref id="C18120" /> The attempt succeeds 72 times out of 100.<Ref id="C14822 C14823" />
+
+This number, called **N** below, is the number of liters per operation, at speed 1.<Ref id="C18113" /> It is all you need to predict your flow rate.
+
+## Which crude for which need
+
+<Flux id="flux-petrole-brut" legende="The crude decides the main product. Liters are given for 1,000 L of crude." />
+
+The Distillation Tower returns, for 1,000 L and with circuit 9:
+
+| Crude | Sulfuric Heavy Fuel | Sulfuric Light Fuel | Sulfuric Naphtha | Naphthenic Acid | Sulfuric Gas | Time in HV | Source |
+|---|---|---|---|---|---|---|---|
+| Oil | 300 L | 1,000 L | 400 L | 50 L | 1,200 L | 3.2 s | <Ref id="C18138" /> |
+| Raw Oil | 100 L | 500 L | 1,500 L | 25 L | 600 L | 1.6 s | <Ref id="C18137 C18140 C18141 C18142" /> |
+| Heavy Oil | 1,000 L | 450 L | 150 L | 50 L | 600 L | 5 s | <Ref id="C18139" /> |
+| Light Oil | 70 L | 130 L | 200 L | 15 L | 1,600 L | 1.05 s | <Ref id="C18136 C18143" /> |
+
+- **Oil**: the Diesel crude. *Math: 1,000 L of Light Fuel and 200 L of Heavy Fuel give 1,200 L of Diesel.*<Ref id="C5471" />
+- **Raw Oil**: the plastics crude. *Math: 600 × 1.2 × 0.3 + 1,500 × 1.2 × 0.5 = 1,116 L of Ethylene*, if you steam crack all the gas and all the Naphtha.<Ref id="C7030 C7032 C7043" /> The same math gives 672 L for Oil, 696 L for Light Oil and 306 L for Heavy Oil.
+- **Heavy Oil**: the crude for Toluene, Benzene and Phenol, all pulled from Heavy Fuel.
+- **Light Oil**: the gas crude.
+- **Natural Gas**: no tower. Desulfurization turns it straight into Refinery Gas, liter for liter.<Ref id="C18152" />
+
+Very Heavy Oil is found under Europa, much later.<Ref id="C18110" /> 1,000 L of it give 1,500 of Heavy Oil.<Ref id="C18146" />
+
+## Pumping
+
+In game, the machine is called the **Fluid Drilling Rig**. Its structure is the same at every tier: 15 frames, 7 to 8 casings, a single Energy Hatch.<Ref id="C3685 C3686 C3687" /> The schematic is in [MV progression](/en/progression/mv/).
+
+| Rig | Area | Minimum Energy Hatch | Casing | EU/t | Flow rate, in L/s | Source |
+|---|---|---|---|---|---|---|
+| I | 1 chunk | MV | Solid Steel | 112 | 1.25 × N | <Ref id="C3691 C3688" /> |
+| II | 2 × 2 | HV | Clean Stainless Steel | 448 | 5 × N | <Ref id="C18121 C18122 C18126" /> |
+| III | 4 × 4 | EV | Stable Titanium | 1,792 | 20 × N | <Ref id="C18123 C18127" /> |
+| IV | 8 × 8, the whole field | IV | Robust Tungstensteel | 7,168 | 80 × N | <Ref id="C18124 C18125 C18128" /> |
+
+*Math: at its minimum tier, each Rig does an 8 tick cycle at speed 0.5, so 2.5 × 0.5 × N per chunk per second.*<Ref id="C18129 C3690 C3689 C18114" />
+
+- **Each Rig is crafted from the previous one**, in the Assembler: the II in HV, the III in EV, the IV in IV.<Ref id="C18133 C18134 C18135" />
+- **One Energy Hatch tier higher** halves the cycle and adds 0.25 speed.<Ref id="C3689 C3690" /> *Math: a Rig II in EV goes from 5 × N to 15 × N, for 1,792 EU/t.*
+- **The area follows a grid.** It is not centered on the drill.<Ref id="C18130" /> So a Rig III covers an exact quarter of the field.
+- **Two drills on the same chunks share the reserve**: they empty it faster, without getting more out of it.<Ref id="Q18101" />
+
+**The field runs dry.** Each operation removes 5 × speed from the chunk's reserve.<Ref id="C18115" /> At the minimum tier, the flow rate drops by half after 400 × N seconds.
+*Math for N = 200: 1,000 × 200 operations ÷ 2.5 per second = 80,000 s, so 22 h. A chunk gives 500 × N² in total, so 20 million liters.*
+
+A Programmed Circuit in the drill stops it when the flow per operation drops below its number.<Ref id="C18131" /> That is how you know when to move.
+
+**Bringing the crude home.** The drill stops when its output is full: nothing is lost.<Ref id="C18132" /> Put a Super Tank in front of the Output Hatch, which pushes into the facing tank by itself.<Ref id="C18178" /> Read it with an ME Fluid Storage Bus, then go through a Quantum Bridge to your dimension.<Ref id="C2121 Q1100" /> The bridge build is in [Linking bases](/en/ae2/relier-des-bases/). In IV, Ender Tanks make this trip simpler:<Ref id="Q18102" /> an Ender Tank pushes 2,000 L/s per face.<Ref id="C14456" />
+
+## Distilling: Distillery or tower
+
+<Flux id="flux-petrole-chaine" legende="The complete refinery. Hydrogen goes in at desulfurization, sulfur comes out." />
+
+| Criterion | Distillery | Distillation Tower |
+|---|---|---|
+| Fractions per recipe | Only one, picked by circuit<Ref id="C3663 Q3617" /> | All at once |
+| Power for Oil | 24 EU/t<Ref id="C3664 C18145" /> | 96 EU/t on circuit 1, 480 EU/t on circuit 9<Ref id="C18145 C18138" /> |
+| Good use | A single product, low flow | As soon as you use two fractions <Conseil /> |
+
+The tower outputs **one fluid per layer**, in NEI order.<Ref id="C18150 Q3827" /> The base outputs none. So count one block more than the number of fluids:
+
+| Recipe | Fluids | Height | Source |
+|---|---|---|---|
+| Heavy Fuel | 3 | 4 blocks | <Ref id="C18147" /> |
+| Crude, circuit 1 | 4 | 5 blocks | <Ref id="C18144" /> |
+| Crude, circuit 9 | 5 | 6 blocks | <Ref id="C18138" /> |
+| Steam cracked Refinery Gas | 5 | 6 blocks | <Ref id="C7029 C7030" /> |
+| Steam cracked Naphtha | 11 | 12 blocks | <Ref id="C18171" /> |
+
+A tower that is too short has no hatch for the last fluids.<Ref id="C18151" /> So the 5 block tower from [HV progression](/en/progression/hv/) works with circuit 1. Add a layer to switch to circuit 9: in HV, it processes 312 L/s of Oil instead of 133.
+*Math: 1,000 L ÷ 3.2 s = 312 L/s; on circuit 1, 100 L in 30 ticks, then 15 ticks after one overclock, so 133 L/s.*<Ref id="C2053" />
+
+## Desulfurizing
+
+All four fractions come out sulfuric. Circuit 4 cleans them with 2,000 L of Hydrogen per batch, in 8 s and in LV.<Ref id="C3669 C3670 C18156" /> Each batch returns 1,000 L of Hydrogen Sulfide.<Ref id="C18155" />
+
+| Fraction | Batch size | Source |
+|---|---|---|
+| Sulfuric Gas, Natural Gas | 16,000 L | <Ref id="C18152 C18153" /> |
+| Sulfuric Naphtha | 12,000 L | <Ref id="C18154" /> |
+| Sulfuric Light Fuel | 12,000 L | <Ref id="C3667" /> |
+| Sulfuric Heavy Fuel | 8,000 L | <Ref id="C3668" /> |
+
+A single LCR is enough for all four. It replaces the cells with fluids.<Ref id="C7028" /> If it cannot run one recipe, it tries the next.<Ref id="C18180" />
+*Math for 1,000 L of Oil: 75 + 167 + 67 + 150 = 459 L of Hydrogen.*
+
+<Flux id="flux-petrole-hydrogene" legende="Hydrogen comes from the Methane of your own gas. Only the distilled water comes from outside." />
+
+Water electrolysis is slow.<Ref id="Q18112" /> In HV, turn your Methane into Hydrogen in the LCR instead, circuit 11: 5,000 L of Methane and 10,000 L of Distilled Water give 40,000 L of Hydrogen in 10 s.<Ref id="C18157 C18158" /> Refinery Gas distilled without cracking returns 750 L of Methane per 1,000 L.<Ref id="C18159 C18179" />
+Keep electrolysis for getting started: the loop needs a first stock of Hydrogen.
+
+Hydrogen Sulfide is not waste: it becomes Sulfuric Acid.<Ref id="Q7011 C7052 C7053" /> Details in [Plastics](/en/lignes/plastiques/).
+
+## Cracking
+
+Cracking means breaking a fraction into lighter molecules. You then have to distill the result. The **Oil Cracking Unit** returns more than the Chemical Reactor: 50% more fluid with steam, 25% with hydrogen, with 20% less hydrogen.<Ref id="C18181 C3856 C3857 C3858" />
+
+<Schema id="petrole-cracker" legende="The cracking fluid goes in through the middle, the hydrocarbon through one side. The output is on the opposite side." />
+
+1. **Build in 16 coils and 18 to 20 casings.**<Ref id="C3850 C3851" /> The inside stays empty.
+2. **Put the steam or hydrogen Input Hatch in the middle column**, and the hydrocarbon one on a side.<Ref id="C18164" />
+3. **Put the Output Hatch on the opposite side.**<Ref id="C18163" />
+4. **Set the circuit in the controller** or in an Input Bus.<Ref id="C18165" />
+
+| Circuit | Severity | Time | Steam, per 1,000 L | Hydrogen, per 1,000 L |
+|---|---|---|---|---|
+| 1 | Lightly | 1 s | 1,000 L | 1,600 L |
+| 2 | Moderately | 2 s | 1,000 L | 3,200 L |
+| 3 | Severely | 3 s | 1,000 L | 4,800 L |
+
+The recipe costs 240 EU/t.<Ref id="C7042 C18160 C18161 C18162" /> Each coil tier takes off 10%, up to 50% with HSS-G.<Ref id="C18166 Q18109" /> Two neighboring units can share a wall and its coils.<Ref id="Q18106" />
+
+**Which cracking for which goal.** Outputs per 1,000 L of cracked fluid:
+
+| You want | Crack | You mostly get | Source |
+|---|---|---|---|
+| Ethylene, short tower | Refinery Gas, steam, circuit 3 | 300 L of Ethylene, 700 L of Methane | <Ref id="C7029 C7030 Q7010" /> |
+| Ethylene and Propene | Naphtha, steam, circuit 3 | 500 L of Ethylene, 300 L of Propene | <Ref id="C7031 C7032 C7034" /> |
+| More Propene | Naphtha, steam, circuit 2 | 400 L of Propene, 100 L of Butadiene | <Ref id="C18173" /> |
+| More Butadiene | Naphtha, steam, circuit 1 | 150 L of Butadiene, 200 L of Propene | <Ref id="C18172" /> |
+| Benzene | Heavy Fuel, steam, circuit 3 | 400 L of Benzene, 80 L of Toluene | <Ref id="C18170" /> |
+| More Light Fuel | Heavy Fuel, hydrogen, circuit 1 | 600 L of Light Fuel | <Ref id="C18169 Q18105" /> |
+| Octane | Light Fuel, hydrogen, circuit 1 | 100 L of Octane, 800 L of Naphtha | <Ref id="C18168 Q18103" /> |
+
+:::caution[Carbon Dust]
+A steam cracked fluid also returns a little Carbon Dust when distilled.<Ref id="C18167" /> Add an Output Bus to that tower.
+:::
+
+## What each product is for
+
+| Product | First use | Surplus |
+|---|---|---|
+| Light Fuel | Diesel, 5 to 1 of Heavy Fuel<Ref id="C5471" /> | Octane, by hydrocracking<Ref id="Q18103" /> |
+| Heavy Fuel | In the tower: 400 L of Toluene, 400 L of Benzene and 250 L of Phenol per 1,000 L<Ref id="C18147 C18148 C18149" /> | Light Fuel, by hydrocracking<Ref id="C18169" /> |
+| Naphtha | Ethylene and Propene; Raw Gasoline, which holds 80% of it<Ref id="Q18107" /> | Gas Turbine, 220 EU per liter<Ref id="C5404" /> |
+| Refinery Gas | Ethylene, Methane | Gas Turbine, 160 EU per liter<Ref id="C5403" /> |
+| Butane | LPG: 320 L give 370, in the Centrifuge<Ref id="C18182" /> | Gas Turbine, once turned into LPG: 320 EU per liter<Ref id="C5406" /> |
+| Diesel | Large Combustion Engine | Cetane-Boosted Diesel, with Tetranitromethane<Ref id="C18177" /> |
+| Naphthenic Acid | Cobalt(II) Naphthenate<Ref id="C18183" /> | Small stock, then voiding <Conseil /> |
+
+So Heavy Fuel does not have to be cracked: distilling it directly already returns three products. Keep the Toluene and Phenol for chemistry.<Ref id="Q18104" /> Fuel choice is covered in [Gas, benzene and turbines](/en/energie/gaz-et-turbines/), plastic choice in [Plastics](/en/lignes/plastiques/).
+
+## Without oil
+
+| Source | What you get | When to pick it |
+|---|---|---|
+| Oil Berry | 100 L of Oil per berry<Ref id="C7898" /> | The best replacement: endless and no prospecting. See [Seeds](/en/cultures/graines/) <Conseil /> |
+| Oil bee | Oil Combs, then Oil and Heavy Oil<Ref id="C13095 C13096" /> | If your apiary is already running. See [Which bees](/en/abeilles/lesquelles/) <Conseil /> |
+| Wood, via Wood Tar | Benzene<Ref id="Q3622" /> | For power. See [Gas, benzene and turbines](/en/energie/gaz-et-turbines/) |
+| Wood, Pyrolyse Oven, circuit 11 | 200 L of Heavy Oil for 16 logs<Ref id="C18174" /> | Rarely: the yield is low <Conseil /> |
+| Oilsands | 2,000 L of Heavy Oil per ore, in the Centrifuge<Ref id="C18176" /> | If you come across the vein, rare and high up<Ref id="Q18108" /> |
+| Soul Sand | 200 L of Oil per block, in the Centrifuge<Ref id="C18175" /> | As a stopgap <Conseil /> |
+| Natural Gas | Refinery Gas, without a tower<Ref id="C18152" /> | If you only want Ethylene or Methane <Conseil /> |
+
+The Oil Berry and the Oil bee give Oil: the rest of the chain does not change. So you can refine in your personal dimension without hauling anything.
+
+## Continuous AE2 build
+
+Do not go through patterns. Crude comes in nonstop, and tanks cap each product.
+
+<Schema id="petrole-tour" legende="Each Output Hatch pushes into its Super Tank. The network, in cyan, reads the five tanks: five channels." />
+
+1. **Put a Super Tank against each Output Hatch** of the tower. The hatch fills it by itself.<Ref id="C18178" /> Turn the tank's front face somewhere else: it refuses input.<Ref id="C2111" />
+2. **Lock each tank** to its fluid.<Ref id="C2114 C2117" />
+3. **Place an ME Fluid Storage Bus on each tank**, set to Extract Only. The network reads the fluid and stores nothing in it.<Ref id="C2121 C5507" />
+4. **Feed the tower** with an ME Fluid Export Bus set to the crude, placed against the Input Hatch.<Ref id="C2126 C719" /> Put circuit 9 in the tower.
+5. **Feed the desulfurization LCR** the same way: one Input Hatch per fraction, one for Hydrogen, circuit 4.
+6. **Store the clean fluids** in other locked tanks, set up as in step 1.
+7. **Hook up the consumers** to these tanks: Diesel LCR, Oil Cracking Unit, turbines.
+
+If a sulfuric tank keeps rising, add Acceleration Cards to the LCR's export bus. <Conseil />
+A cable carries five channels here. The cracked Naphtha tower needs eleven: connect it to a network with a controller. Line settings are detailed in [Adding a line to your network](/en/lignes/integrer-au-reseau/).
+
+### Overflow
+
+When a tank is full, its hatch fills up, then the tower stops.<Ref id="Q3865" /> It is a good safety, but a single useless fraction then blocks all the others.
+
+<Flux id="flux-petrole-trop-plein" legende="One question to ask for each fraction, before you start the tower." />
+
+- **Burn** the surplus Refinery Gas and Naphtha in turbines.
+- **Crack** the surplus Heavy Fuel into Light Fuel.
+- **Void** only the Naphthenic Acid: set its tank to Overflow Voiding Mode.<Ref id="C2115" />
+- **Let the tower stop** when the main product is full. That is the point.
+
+Tank and redstone settings are in [Fluid reserves](/en/montages/reserves-de-liquides/).
+
+## Sizing in EV
+
+Flow rates of a machine with a single Energy Hatch:
+
+| Machine | HV | EV | Source |
+|---|---|---|---|
+| Tower, Oil, circuit 9 | 312 L/s | 625 L/s | <Ref id="C18138 C2053" /> |
+| Tower, Raw Oil, circuit 9 | 625 L/s | 1,250 L/s | <Ref id="C18137 C2053" /> |
+| Tower, Heavy Oil, circuit 9 | 200 L/s | 400 L/s | <Ref id="C18139 C2053" /> |
+| Oil Cracking Unit, steam, circuit 3 | 333 L/s, returns 400 | 667 L/s, returns 800 | <Ref id="C7043 C18161 C18162" /> |
+| Tower, cracked fluid | 333 L/s | 667 L/s | <Ref id="C7029 C2053" /> |
+| LCR, desulfurization of a 12,000 L batch | 24,000 L/s | not needed | <Ref id="C18156 C7185" /> |
+
+**Example: an Oil tower in EV, for Diesel.** It swallows 625 L/s of crude.
+
+| Item | Need or production | Machine |
+|---|---|---|
+| Crude | 625 L/s | One Rig III from N = 32, or one Rig II in HV from N = 125 |
+| Hydrogen | 287 L/s | One HV LCR, which outputs 4,000 L/s |
+| Methane for this Hydrogen | 36 L/s | 48 L/s of Refinery Gas, distilled separately |
+| Diesel | 750 L/s | One HV LCR, which outputs 4,800 L/s |
+| Remaining Refinery Gas | 702 L/s | One EV Oil Cracking Unit, or turbines |
+| Naphtha | 250 L/s | One HV Oil Cracking Unit, or turbines |
+
+*Math: 625 × 0.459 = 287; 287 ÷ 8 = 36; 36 ÷ 0.75 = 48; 625 × 1.2 = 750; 625 × 1.2 − 48 = 702; 625 × 0.4 = 250.*
+
+750 L/s of Diesel feed four Large Combustion Engines with oxygen, so 24,576 EU/t.<Ref id="C5409 C5479 C5494" />
+*Math: 2 × 2,048 ÷ 480 = 8.53 L per tick, so 171 L/s per engine; 750 ÷ 171 = 4.4.*
+
+Start with a single Oil tower. Add the Oil Cracking Unit and the 12 block tower when plastics ask for Ethylene. <Conseil /> Later, the Dangote Distillus replaces several towers: it processes recipes in parallel.<Ref id="Q18110" />
+
+<Recommande>
+
+- **Prospect before you choose the chain.** The crude you find decides the main product. <Conseil />
+- **One 6 block tower on circuit 9**, rather than two 5 block towers.<Ref id="C18138 C18145" />
+- **A Rig III in EV.** It covers 16 chunks and feeds a tower even on a poor field.<Ref id="C18123" />
+- **Hydrogen pulled from Methane**, so you do not have to line up Electrolyzers.<Ref id="C18158" />
+- **One locked tank per fluid**, sulfuric or clean.<Ref id="C2114" />
+
+</Recommande>
+
+<AEviter>
+
+- **Looking for oil in your personal dimension.** There is none.<Ref id="C18109" />
+- **Cracking in the Chemical Reactor** once the Oil Cracking Unit is built: it returns 800 L instead of 1,200 with steam.<Ref id="C3680 C7043" />
+- **Turning on voiding on the whole tower.** You would also lose the useful fractions.<Ref id="Q3865" />
+- **Burning the Toluene and Phenol.** HV and EV progression asks for them.<Ref id="Q18104" />
+- **Adding a drill on a nearly empty field.** It shares the same reserve.<Ref id="Q18101" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+- **The tower refuses to start.** Count its layers: one per fluid, plus the base. Also check the circuit number.<Ref id="C18150" />
+- **The tower stops.** A tank is full. Find which one before adding machines.<Ref id="Q3865" />
+- **The cracker does not form.** The hydrocarbon input and output must be on opposite sides.<Ref id="C18163" />
+- **Desulfurization stops.** You are out of Hydrogen, or the Hydrogen Sulfide has no room left.
+- **The drill stops.** Its output is full, or its flow rate dropped below the circuit number.<Ref id="C18132 C18131" />
+- **The drill is out in the open.** Protect it from rain, along with its power supply.<Ref id="Q3620" />
+- **The flow rate drops day after day.** That is normal: the reserve is shrinking.<Ref id="C18115" /> Run the prospector again on the neighboring field.
+
+## Sources
+
+<Sources />

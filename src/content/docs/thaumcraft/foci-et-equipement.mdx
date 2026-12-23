@@ -1,0 +1,260 @@
+---
+title: Foci, baguettes et équipement
+description: Choisir sa baguette core par core, connaître les foci qui servent à un joueur GregTech, les améliorer, réduire le coût en vis et recharger dans GTNH 2.9.3.
+---
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : une baguette fabrique les objets magiques. Avec un **focus**, elle devient un outil : elle creuse, remplace des blocs ou répare une machine.
+- **Verdict** : **facultatif en EV.** Deux foci valent l'effort pour un joueur GregTech : Maintenance et Equal Trade. <Conseil />
+- **Tier conseillé** : HV ou EV. Dès le Greatwood, les baguettes demandent des Screws en Stainless Steel.<Ref id="W18500 W18501" />
+- **Prérequis** : une première baguette et une Research Table. Tout est dans [Débuter Thaumcraft](/thaumcraft/debuter/).
+- **À retenir** :
+  - Prévois deux outils. Le Scepter fabrique, mais ne porte pas de focus.<Ref id="Q13211" /> La baguette porte le focus.
+  - Fabrique d'abord avec des Iron Caps, puis échange les caps.<Ref id="Q18500" />
+  - Les remises en vis comptent autant que la capacité.<Ref id="Q18500" />
+
+## Comprendre le coût d'une baguette
+
+Un coût de 60 vis veut dire 60 de chacun des six aspects primaires. Le coût d'assemblage vient du mod GTNH-TC-Wands :<Ref id="W18500" />
+
+- Chaque core (le manche) a un coût de base et un coût par niveau de caps.
+- Les Iron Caps ajoutent 0 niveau, les Copper Caps 1, les Gold Caps 2, les Thaumium Caps 5, les Void Caps 7.
+- Un Scepter multiplie le total, par 2 pour le Greatwood, 1,4 pour un core élémentaire, 1,5 pour Transmutative et Thaumium, 1,25 pour le Silverwood, 1,2 pour le Void.
+
+*Calcul : Greatwood et Gold Caps = 20 + 5 × 2 = 30 vis.* La quête donne le même chiffre.<Ref id="Q13208" />
+
+| Core | Capacité, baguette et Scepter<Ref id="W18501" /> | Baguette, fer puis or | Scepter, fer puis or | Verdict |
+|---|---|---|---|---|
+| Greatwood | 50 et 75 | 20 puis 30 | 40 puis 60 | **utile**, la base |
+| Core élémentaire | 75 et 112,5 | 60 puis 80 | 84 puis 112 | **utile**, un seul suffit<Ref id="Q18501" /> |
+| Transmutative | 75 et 112,5 | 50 puis 70 | 75 puis 105 | **utile**, l'autre choix |
+| Thaumium | 80 et 120 | 75 puis 95 | 112 puis 142 | facultatif |
+| Silverwood | 100 et 150 | 115 puis 145 | 143 puis 181 | facultatif en EV |
+| Void | 160 et 240 | 175 puis 205 | 210 puis 246 | plus tard |
+
+*Calcul : coût = (base + coût par niveau × niveau des caps) × facteur du Scepter, arrondi à l'unité inférieure.*<Ref id="W18500" /> Le core et les caps se fabriquent à part.
+
+### Les vis et l'objet de boss
+
+Le core décide aussi des deux autres ingrédients. Une baguette prend 4 Screws et 2 objets de boss. Un Scepter prend 2 Screws, 2 objets de boss et un Primal Charm.<Ref id="W18500 Q18502" />
+
+| Core | Screws | Objet de la Twilight Forest |
+|---|---|---|
+| Greatwood | Stainless Steel | Lich Bone |
+| élémentaire, Transmutative, Thaumium | Energetic Alloy | Lich Bone |
+| Silverwood, Void | Vibrant Alloy | Fiery Blood |
+
+### Quelles caps choisir
+
+La valeur indiquée est le coût réel de chaque dépense. À 110 %, une recette de 20 vis en prend 22.
+
+| Caps | Coût en vis<Ref id="W18501" /> | Verdict |
+|---|---|---|
+| Iron, Copper | 110 % | pour démarrer chaque nouvelle baguette |
+| Gold | 100 % | **utile**, sans infusion |
+| Enchanted Cloth | 95 % | **utile**, sans infusion : 25 vis de quatre aspects<Ref id="C18500" /> |
+| Thaumium | 90 % | facultatif : passe à la suivante |
+| Thauminite | 85 %<Ref id="C18501" /> | **utile**, se fait à partir d'un Thaumium Cap<Ref id="C18502 C18503" /> |
+| Void | 80 % | plus tard, infusion d'instabilité 8<Ref id="C18504" /> |
+| Terrasteel | 180 %<Ref id="C18505" /> | à éviter |
+
+## Monter de baguette
+
+<Flux id="flux-foci-baguettes" legende="Le chemin court vers un Scepter à core élémentaire. Les remises débloquent la dernière étape." />
+
+Pour savoir si un outil suffit, divise sa capacité par son coût réel. Le résultat est la recette la plus chère qu'il peut payer.
+
+| Outil | Calcul | Recette maximale |
+|---|---|---|
+| Greatwood et Gold Caps | 50 ÷ 1,00 | 50 |
+| Scepter Greatwood et Gold Caps | 75 ÷ 0,90 | 83 |
+| le même, avec 5 % de remise portée | 75 ÷ 0,85 | 88 |
+| le même, avec 14 % de remise portée | 75 ÷ 0,76 | 98 |
+| Scepter élémentaire et Gold Caps | 112,5 ÷ 0,90 | 125 |
+| le même, avec 14 % de remise portée | 112,5 ÷ 0,76 | 148 |
+
+*Calcul : le Scepter retire 10 points, l'équipement retire les siens. Les remises s'additionnent, d'après le wiki.*<Ref id="Q13211 W18501" />
+
+1. **Fais une baguette Greatwood à Iron Caps**, puis passe-la en Gold Caps. Garde-la pour tes foci.
+2. **Fais un Scepter Greatwood à Iron Caps.** Il coûte 40 vis. En or il en coûte 60, trop pour une baguette de 50.
+3. **Échange ses caps pour de l'or.** Le Scepter peut payer avec son propre vis.<Ref id="C18506" />
+4. **Porte des Goggles of Revealing.** Elles donnent 5 % de remise.<Ref id="Q13213" />
+5. **Fais un Scepter élémentaire à Iron Caps.** Il coûte 84 vis : le Scepter précédent s'arrête à 83 sans les Goggles.
+6. **Passe-le en Gold Caps** : 112 vis, payés par ses 112,5. Arrête-toi là en EV. <Conseil />
+
+Un échange coûte autant de vis que la baguette finale.<Ref id="W18501" /> Changer de core demande aussi des Screws neuves.<Ref id="C18507" /> Une baguette ne devient ni staff ni Scepter.<Ref id="C18508 W18501" />
+
+### Élémentaire ou Transmutative
+
+- **Les six cores élémentaires se valent.** Fais celui dont tu as les matériaux.<Ref id="Q18501" /> Le roseau, la blaze rod, l'obsidienne, la glace et le quartz sont à l'instabilité 2.<Ref id="C13249" /> L'os est à 3.<Ref id="C13252" />
+- **Le Transmutative coûte moins cher à assembler.** Son Scepter à Iron Caps demande 75 vis : pas besoin de Goggles. Il convertit aussi un aspect plein pour remplir un aspect bas.<Ref id="Q18501 W18501" /> En échange, son infusion est à l'instabilité 8.<Ref id="C18509" />
+- **Ton Infusion Altar est simple ?** Choisis un core élémentaire. <Conseil />
+
+### Les augmentations de baguette
+
+Thaumic Machina ajoute des améliorations permanentes, posées par infusion.<Ref id="Q18503 W18501" /> Elles restent quand tu échanges une pièce.<Ref id="W18501" />
+
+- **Charge Buffer**, 25 % de capacité en plus : **utile** sur ton Scepter.<Ref id="Q18504" />
+- **Vis Channels**, 10 % de coût en moins : **utile** sur ton Scepter.<Ref id="Q18505" />
+
+## Les foci utiles
+
+Range tes foci dans l'inventaire et appuie sur **F**, baguette en main : un menu rond apparaît.<Ref id="G18500" />
+
+<Flux id="flux-foci-choix" legende="Pars du besoin. Les autres foci sont du confort ou de la curiosité." />
+
+| Focus | Ce qu'il fait pour toi | Verdict |
+|---|---|---|
+| Maintenance | répare tous les défauts d'un multibloc<Ref id="Q13222" /> | **utile** |
+| Equal Trade | remplace des blocs sur place, comme les coils d'un EBF (Electric Blast Furnace)<Ref id="Q18506" /> | **utile** |
+| Portable Hole | ouvre un passage de 3 × 3 × 32 pour un moment<Ref id="Q18507" /> | facultatif |
+| Excavation | mine à distance, quelle que soit la dureté<Ref id="Q18508" /> | facultatif |
+| Dislocation | déplace un bloc avec son contenu<Ref id="Q18509" /> | facultatif, risqué |
+| Shock | éclair rapide, qui touche même les Endermen<Ref id="Q18510" /> | facultatif |
+| Frost | boule de glace qui rebondit<Ref id="Q18511" /> | tu peux l'ignorer |
+| Warding | rend un bloc indestructible<Ref id="Q18512" /> | tu peux l'ignorer |
+
+### Ce qu'ils coûtent à fabriquer
+
+Les foci de base se font à l'Arcane Workbench. Chacun prend 4 Crystal Clusters, 4 quartz de Botania et une lentille GregTech.<Ref id="C18554 C18555" /> Il te faut donc un début de [Botania](/mods/botania/).
+
+| Focus | Coût en vis | Lentille |
+|---|---|---|
+| Excavation | 30 Terra, 20 Perditio, 20 Ordo<Ref id="C18510" /> | Emerald<Ref id="C18511" /> |
+| Frost | 30 Aqua, 20 Perditio, 20 Ordo<Ref id="C18512" /> | Diamond<Ref id="C18513" /> |
+| Shock | 30 Aer, 20 Perditio, 20 Ordo<Ref id="C18514" /> | Yellow Garnet<Ref id="C18515" /> |
+| Equal Trade | 20 Aer, 20 Terra, 30 Perditio, 30 Ordo<Ref id="C18516 C18517" /> | Reinforced Glass<Ref id="C18518" /> |
+
+Les autres passent par l'[infusion](/thaumcraft/essentia-et-infusion/) :
+
+- **Portable Hole** : instabilité 6, une lentille d'Ender Pearl au centre.<Ref id="C18519 C18520" />
+- **Maintenance** : instabilité 6, un focus Charging au centre.<Ref id="C18523 C18524" /> Ce focus Charging est lui-même une infusion d'instabilité 9.<Ref id="C18521 C18522" />
+- **Dislocation** : instabilité 10, un focus Equal Trade au centre.<Ref id="C18525 C18556" />
+
+Le coût par usage d'Excavation, Frost, Shock, Portable Hole et Equal Trade est à vérifier dans NEI, sur l'infobulle du focus.
+
+### Maintenance
+
+**Accroupis-toi** et fais un clic droit sur la Maintenance Hatch. Debout, rien ne se passe.<Ref id="C18526" /> Un usage prend 25 vis d'Ignis, de Terra et d'Ordo.<Ref id="C18527 C18528" /> *Calcul : une baguette de 50 vis à Gold Caps fait 50 ÷ 25 = 2 réparations.* Le focus n'empêche pas les pannes suivantes.<Ref id="Q18513" />
+
+### Equal Trade
+
+1. **Accroupis-toi et fais un clic droit** sur le bloc que tu veux poser. Le focus le retient.
+2. **Clic gauche** : remplace un seul bloc.
+3. **Clic droit** : remplace une zone de 5 × 5 × 5 du même bloc, si une face touche l'air.
+
+Les gestes viennent de la quête.<Ref id="Q18514" /> Le focus ne touche pas aux blocs avec contenu, comme les coffres.<Ref id="Q18515" /> Il sert aussi d'ingrédient au premier Matter Manipulator.<Ref id="C13801" />
+
+### Dislocation
+
+Prendre un bloc simple coûte 5 vis d'Ordo, 5 de Perditio et 1 de Terra.<Ref id="C18529 C18530" /> Un bloc avec contenu coûte cinq fois plus.<Ref id="C18531" /> Le poser est gratuit.<Ref id="C18532" /> **Attention** : ne déplace ni moitié de porte, ni pièce de multibloc : la quête prévient d'un risque de corruption du monde.<Ref id="Q18516" />
+
+## Améliorer un focus
+
+**Facultatif** : sans node relié à des Vis Relays, saute cette étape. <Conseil /> Le Focal Manipulator améliore un focus. Il coûte 64 vis de chaque aspect.<Ref id="C18533 C18534" /> Un Scepter Greatwood à Gold Caps suffit donc, une baguette de 50 non.
+
+- Il prend son vis dans des Vis Relays, et des points d'expérience sur toi.<Ref id="G18501" />
+- Un focus reçoit cinq améliorations au plus. Chaque rang double le coût.<Ref id="G18501 G18502" />
+- Le pack permet d'en retirer une, et rend 75 % de l'expérience.<Ref id="C18535 C18536" /> Le livre du mod dit encore que c'est impossible.
+
+| Focus | À prendre d'abord | À savoir |
+|---|---|---|
+| Maintenance | Frugal, 10 % de vis en moins par niveau<Ref id="Q18517" /> | aucune autre amélioration |
+| Equal Trade | Enlarge, 1 bloc de plus par niveau<Ref id="Q18518" /> | Architect change la zone en plan : teste avant<Ref id="Q18519" /> |
+| Excavation | Potency, plus rapide<Ref id="Q18520" /> | Silk Touch attend le rang 5 ; Dowsing ignore les minerais GregTech<Ref id="Q18521 Q18522" /> |
+| Portable Hole | Enlarge, 8 blocs de plus par niveau<Ref id="Q18523" /> | Extend ajoute 3 s par niveau<Ref id="Q18524" /> |
+| Shock | Potency, puis Chain Lightning au rang 3<Ref id="Q18525" /> | utile contre les groupes |
+
+## Recharger
+
+<Flux id="flux-foci-recharge" legende="Deux façons de recharger sans courir le monde. Le node reste la source de départ." />
+
+| Méthode | Comment | Verdict |
+|---|---|---|
+| Node, à la main | clic droit maintenu<Ref id="G13216" /> | pour débuter |
+| Primal Shrooms | mûrs, ils lâchent du vis quand tu les casses, baguette en main<Ref id="Q18526" /> | **utile** avant de déplacer un node |
+| Wand Recharge Pedestal | tire le vis des nodes proches<Ref id="G18503" /> | **utile**, à faire en premier |
+| Compound Recharge Focus | posé sur le piédestal, il change un aspect composé en primaire<Ref id="G18504" /> | facultatif, infusion d'instabilité 5<Ref id="C18537" /> |
+| Vis Amulet | porté, il recharge les baguettes de l'inventaire<Ref id="C18538" /> | facultatif |
+| Industrial Wand Charging Station | recharge avec des EU, 50 000 par unité de vis<Ref id="C18539" /> | tu peux l'ignorer en EV |
+
+- **Le piédestal ne vide pas un node à fond**, sauf avec une baguette en bois ou à Iron Caps.<Ref id="G18503" /> Mets-y donc des Gold Caps.
+- **Le piédestal accepte aussi les centivis** (centièmes de vis) d'un réseau de relais.<Ref id="C18540" />
+- **Le Vis Amulet est lent.** Il passe 5 centivis tous les 5 ticks.<Ref id="C18541 C18542" /> *Calcul : 4 transferts par seconde × 5 = 20 centivis, soit 0,2 vis par seconde.* Son infusion est à l'instabilité 7.<Ref id="C18543" />
+
+## L'équipement
+
+### Ce qui réduit le coût en vis
+
+| Équipement | Remise | Verdict |
+|---|---|---|
+| Goggles of Revealing | 5 %<Ref id="Q13213" /> | **utile** : 30 vis de chaque aspect<Ref id="C18557" /> |
+| Bewitched Robe et Leggings (Witching Gadgets) | 5 % et 4 %<Ref id="C18544" /> | **utile** pour fabriquer |
+| Integrated Revealing Lens, sur Mechanical Armor | 7 %<Ref id="C18545" /> | **utile** si tu portes cette armure |
+| Apprentice Striders, sur Mechanical Armor | 4 %<Ref id="C18546" /> | **utile** si tu portes cette armure |
+| Electric Boots of the Traveller | 2 %<Ref id="C18547" /> | facultatif |
+
+*Calcul : Goggles 5 + robe 5 + leggings 4 = 14 % de remise.*
+
+Les robes protègent mal. Change-toi avant de combattre.<Ref id="Q18527" /> L'Integrated Revealing Lens se fait à partir de tes Goggles, avec 30 vis de chaque aspect.<Ref id="C18549 C18550" /> Les Electric Goggles of Revealing donnent 5 %, comme les simples : tu peux les ignorer.<Ref id="C18548" />
+
+### Le reste, trié
+
+| Objet | Verdict | Pourquoi |
+|---|---|---|
+| Boots of the Traveller | **utile** | vitesse, saut et nage<Ref id="G18505" /> |
+| Electric Scribing Tools | **utile** si tu cherches beaucoup | plus d'encre : recharge en HV<Ref id="Q18528" /> |
+| Focus Pouch | facultatif | range les foci et les échange pour toi<Ref id="G18506" /> |
+| Outils en Thaumium | tu peux l'ignorer | tes outils GregTech électriques font mieux <Conseil /> |
+| Thaumium Drill et Omnitool | tu peux l'ignorer | ils demandent des circuits IV<Ref id="C18551" /> |
+| Thaumium Fortress, armures en Void | tu peux l'ignorer | vise la [Mechanical Armor](/mods/outils-et-armures/) <Conseil /> |
+| Anneau et amulette runiques | tu peux l'ignorer | leur bouclier consomme du vis<Ref id="Q18529" /> |
+| Nanosuit Boots of the Traveller | tu peux l'ignorer | elles consomment des bottes Nano<Ref id="C18552" />, une armure dépréciée<Ref id="C14840 C14842" /> |
+
+### Les golems, face à AE2
+
+Avec un réseau AE2 (Applied Energistics 2), **tu peux les ignorer**. <Conseil />
+
+- Ils travaillent dans un rayon de 16 blocs autour de leur point de départ.<Ref id="G18507" />
+- Un Straw Golem porte 1 objet, un Thaumium Golem 32.<Ref id="G18508 G18509" />
+- Le core de récolte demande une Nether Star.<Ref id="C18553" />
+
+Les bus AE2 et les machines de récolte font ce travail sans ces limites. <Conseil /> Un golem garde un intérêt : ramasser des objets au sol dans une petite base. Voir [Automatiser Thaumcraft](/thaumcraft/automatiser/).
+
+## Recommandé
+
+<Recommande>
+- **Un Scepter pour fabriquer, une baguette pour les foci.**<Ref id="Q13211" />
+- **Les Goggles avant le core suivant.** 5 % de remise peuvent suffire à passer. <Conseil />
+- **Un Wand Recharge Pedestal près d'un node**, dès que l'infusion marche. <Conseil />
+- **Maintenance, puis Equal Trade.** Les deux servent à tes multiblocs. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Les Terrasteel Caps.** Elles font payer 1,8 fois le vis.<Ref id="C18505" />
+- **Fabriquer les six cores élémentaires.** Un seul suffit.<Ref id="Q18501" />
+- **Le « staffter ».** Cet hybride ne porte pas de focus et ne fabrique rien.<Ref id="Q18530" />
+- **Protéger toute ta base avec Warding.** Beaucoup de blocs protégés font ramer le jeu, et seul leur auteur peut les libérer.<Ref id="Q18531 Q18532" />
+</AEviter>
+
+## Pièges et pannes
+
+- **La baguette Greatwood ne sort pas avec des Copper Caps.** *Calcul : 20 + 5 = 25 vis, × 1,10 = 27,5.* Ta première baguette n'en tient que 25. Prends des Iron Caps : 20 × 1,10 = 22.<Ref id="W18500 W18501" />
+- **Le focus Maintenance ne fait rien.** Accroupis-toi, et vérifie les 25 vis d'Ignis, de Terra et d'Ordo.<Ref id="C18526 C18527" />
+- **Equal Trade a remplacé des blocs derrière un mur.** Il traverse les murs fins. Utilise le clic gauche près d'une paroi.<Ref id="Q18533" />
+- **L'infusion de Vis Channels ne démarre pas.** D'après le wiki, il faut le lingot de Thaumium de Thaumcraft, pas celui de GregTech.<Ref id="W18501" />
+
+La suite : [Automatiser Thaumcraft](/thaumcraft/automatiser/), puis [Thaumcraft en fin de partie](/thaumcraft/fin-de-partie/).
+
+## Sources
+
+<Sources />

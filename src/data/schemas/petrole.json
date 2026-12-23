@@ -1,0 +1,130 @@
+{
+  "petrole-cracker": {
+    "alt": "Une Oil Cracking Unit de 5 blocs de large, 3 de haut et 3 de profondeur. Deux anneaux de coils entourent une colonne centrale. Le contrôleur est au milieu de la face avant, l’Input Hatch de vapeur sur le dessus, celle de l’hydrocarbure à l’ouest et l’Output Hatch à l’est. L’intérieur est vide.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "v": "hatch-entree-fluide:h",
+      "i": "hatch-entree-fluide:o",
+      "O": "hatch-sortie-fluide:e",
+      "n": "hatch-energie:n",
+      "m": "maintenance:s"
+    },
+    "noms": {
+      "K": "Oil Cracking Unit (contrôleur)",
+      "#": "Clean Stainless Steel Machine Casing"
+    },
+    "vues": [
+      {
+        "titre": "Deux premiers étages : le centre reste vide",
+        "etages": [
+          [
+            "#o#o#",
+            "#o#o#",
+            "#omo#"
+          ],
+          [
+            "#ono#",
+            "i...O",
+            "#oKo#"
+          ]
+        ]
+      },
+      {
+        "titre": "La machine fermée",
+        "etages": [
+          [
+            "#o#o#",
+            "#o#o#",
+            "#omo#"
+          ],
+          [
+            "#ono#",
+            "i...O",
+            "#oKo#"
+          ],
+          [
+            "#o#o#",
+            "#ovo#",
+            "#o#o#"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 3.7,
+            "z": 1.5,
+            "texte": "Vapeur ou Hydrogen"
+          }
+        ]
+      }
+    ]
+  },
+  "petrole-tour": {
+    "alt": "Une Distillation Tower de 6 blocs de haut. Chaque étage au-dessus de la base porte une Output Hatch tournée vers l’est, avec un Super Tank contre elle. Une colonne de câble cyan porte un ME Fluid Storage Bus contre chaque tank.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "n": "hatch-energie:n",
+      "i": "hatch-entree-fluide:o",
+      "m": "maintenance:s",
+      "x": "hatch-sortie-fluide:e",
+      "s": "smart+storage-bus-fluide:o"
+    },
+    "noms": {
+      "K": "Distillation Tower (contrôleur)",
+      "#": "Clean Stainless Steel Machine Casing",
+      "T": "Super Tank"
+    },
+    "vues": [
+      {
+        "titre": "Tour de 6 blocs, un tank par fraction",
+        "etages": [
+          [
+            "#n#..",
+            "i##.S",
+            "#Km.."
+          ],
+          [
+            "###..",
+            "#.xTs",
+            "###.."
+          ],
+          [
+            "###..",
+            "#.xTs",
+            "###.."
+          ],
+          [
+            "###..",
+            "#.xTs",
+            "###.."
+          ],
+          [
+            "###..",
+            "#.xTs",
+            "###.."
+          ],
+          [
+            "###..",
+            "##xTs",
+            "###.."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3.5,
+            "y": 6.7,
+            "z": 1.5,
+            "texte": "Sulfuric Gas"
+          },
+          {
+            "x": 4.5,
+            "y": 0.3,
+            "z": 2.6,
+            "texte": "Vers le réseau"
+          }
+        ]
+      }
+    ]
+  }
+}

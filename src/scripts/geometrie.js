@@ -1,6 +1,7 @@
 // Géométrie des blocs, en seizièmes de bloc, d'après les boîtes de rendu d'AE2
 // (PartCableSmart, PartDenseCable, PartP2PTunnel, PartStorageBus…).
 import atlas from '../data/atlas.json' with { type: 'json' };
+import { modeleDe } from '../data/textures-blocs.mjs';
 
 const FACES = [
   { d: 'e', n: [1, 0, 0], lum: 0.68 }, { d: 'o', n: [-1, 0, 0], lum: 0.68 },
@@ -83,16 +84,57 @@ const PIECES = {
 
 const BLOCS = {
   drive: (d) => (f) => (f === d ? 'drive-face' : f === 'h' ? 'drive-haut' : f === 'b' ? 'drive-bas' : 'drive-cote'),
-  machine: (d) => (f) => (f === d ? 'machine-face' : 'machine-cote'),
-  'controleur-multibloc': (d) => (f) => (f === d ? 'multibloc-face' : 'casing'),
   'level-maintainer': (d) => (f) => (f === d ? 'level-maintainer-face' : 'level-maintainer'),
-  tank: (d) => (f) => (f === 'h' || f === 'b' ? 'coffre-cote' : 'tank'),
-  coffre: (d) => (f) => (f === d ? 'coffre-face' : 'coffre-cote'),
 };
-for (const h of ['batterie', 'transformateur', 'generateur']) BLOCS[h] = (d) => (f) => (f === d ? h : 'machine-cote');
-for (const h of ['hatch-me-sortie', 'hatch-me-fluide', 'hatch-me-entree', 'hatch-me-craft', 'muffler', 'maintenance', 'hatch-energie', 'hatch-entree-fluide', 'hatch-sortie-fluide', 'bus-entree', 'bus-sortie']) BLOCS[h] = (d) => (f) => (f === d ? h : 'casing');
 
-const pleins = (c) => c && !c.cable && c.objet !== 'assembleur';
+// Blocs qui ne remplissent pas leur case. « croix » : deux plans croisés pour une plante.
+const FORMES = {
+  bocal: [[3, 0, 3, 13, 12, 13], [5, 12, 5, 11, 14, 11]],
+  piedestal: [[0, 0, 0, 16, 4, 16], [4, 4, 4, 12, 12, 12], [0, 12, 0, 16, 16, 16]],
+  dalle: [[0, 0, 0, 16, 8, 16]],
+  plaque: [[0, 0, 0, 16, 3, 16]],
+  eau: [[0, 0, 0, 16, 14, 16]],
+  autel: [[0, 0, 0, 16, 12, 16]],
+  crane: [[4, 0, 4, 12, 8, 12]],
+  bougie: [[6, 0, 6, 10, 8, 10]],
+  alambic: [[2, 0, 2, 14, 12, 14], [6, 12, 6, 10, 15, 10]],
+  noeud: [[5, 5, 5, 11, 11, 11]],
+  pylone: [[5, 0, 5, 11, 3, 11], [4, 3, 4, 12, 13, 12], [6, 13, 6, 10, 16, 10]],
+  cheminee: [[1, 0, 1, 15, 6, 15], [4, 6, 4, 12, 16, 12]],
+  porte: [[0, 0, 6, 16, 16, 9]],
+  piques: [2, 7, 12].flatMap((x) => [2, 7, 12].map((z) => [x, 0, z, x + 2, 11, z + 2])),
+  batons: [[3, 0, 3, 4, 14, 4], [12, 0, 3, 13, 14, 4], [3, 0, 12, 4, 14, 13], [12, 0, 12, 13, 14, 13], [1, 10, 3, 15, 11, 4], [1, 10, 12, 15, 11, 13]],
+  plante: [],
+};
+FORMES.culture = FORMES.batons;
+
+const pleins = (c) => c && !c.cable && c.objet !== 'assembleur' && !modele(c)?.ajoure;
+const modele = (c) => (c.modele === undefined ? modeleDe('', c.objet) : c.modele);
+const faceDe = (mod, d) => (f) => (f === d && mod.face ? mod.face : f === 'h' ? mod.haut ?? mod.cote : f === 'b' ? mod.bas ?? mod.cote : mod.cote);
+
+function bloc(m, c, o, v, mod, autour) {
+  let habit = mod;
+  if (mod.sur) {
+    // Comme en jeu, un hatch prend la texture du casing du multibloc où il est posé.
+    // On regarde d'abord les six faces, puis les coins.
+    const casings = (l) => l.filter((w) => w && !w.cable).map(modele).filter((n) => n?.casing);
+    let voisins = casings(FACES.map((f) => v(c, f.d)));
+    if (!voisins.length) voisins = casings(autour(c));
+    const nombre = (n) => voisins.filter((w) => w.cote === n.cote).length;
+    const pris = voisins.sort((a, b) => nombre(b) - nombre(a))[0];
+    if (pris) habit = { cote: pris.cote, haut: pris.haut, bas: pris.bas };
+  }
+  const tuile = faceDe(habit, c.dir);
+  if (mod.forme) for (const b of FORMES[mod.forme]) m.boite(o, b, tuile);
+  // Entre deux blocs ajourés identiques, la face commune ne se voit pas en jeu.
+  else m.boite(o, PLEIN, (f) => (pleins(v(c, f)) || (mod.ajoure && v(c, f) && !v(c, f).cable && modele(v(c, f))?.cote === mod.cote) ? null : tuile(f)));
+  if (mod.sur && !pleins(v(c, c.dir))) m.boite(o, [-0.05, -0.05, -0.05, 16.05, 16.05, 16.05], (f) => (f === c.dir ? mod.sur : null));
+  const plante = mod.plante ?? (mod.forme === 'plante' && mod.cote);
+  if (plante) {
+    m.boite(o, [0, 0, 8, 16, 16, 8], (f) => (f === 's' ? plante : null));
+    m.boite(o, [8, 0, 0, 8, 16, 16], (f) => (f === 'e' ? plante : null));
+  }
+}
 
 /** Construit le maillage des cases visibles. cases : tableau sérialisé par Schema.astro. */
 export function construire(cases) {
@@ -102,13 +144,16 @@ export function construire(cases) {
     const f = FACES.find((g) => g.d === d).n;
     return ici.get(`${c.x + f[0]},${c.y + f[1]},${c.z + f[2]}`);
   };
+  const autour = (c) => [-1, 0, 1].flatMap((x) => [-1, 0, 1].flatMap((y) => [-1, 0, 1].map((z) => ici.get(`${c.x + x},${c.y + y},${c.z + z}`))));
   for (const c of cases) {
     const o = [c.x, c.y, c.z];
     if (c.cable) cable(m, c, o, v);
     else {
+      const mod = modele(c);
+      if (mod) { bloc(m, c, o, v, mod, autour); continue; }
       let tuile;
       if (c.objet === 'controleur') {
-        const ctrl = (d) => v(c, d)?.objet.startsWith('controleur') && v(c, d).objet !== 'controleur-multibloc';
+        const ctrl = (d) => v(c, d)?.objet.startsWith('controleur') && !modele(v(c, d));
         const axes = [['e', 'o'], ['h', 'b'], ['s', 'n']].map(([a, b]) => ctrl(a) && ctrl(b));
         const axe = axes.indexOf(true);
         if (axe >= 0) {

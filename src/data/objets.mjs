@@ -84,10 +84,8 @@ export const symboles = {
   p: 'smart@P', b: 'smart@B', r: 'smart@R', e: 'cable-eu', f: 'tuyau', T: 'tank', V: 'coffre', G: 'machine', '#': 'casing' };
 export const VIDE = '.';
 
-// Texture de face, pour la légende et le plan.
-const faces = {
-  drive: 'drive-face', machine: 'machine-face', 'controleur-multibloc': 'multibloc-face',
-  'level-maintainer': 'level-maintainer-face', coffre: 'coffre-face' };
+// Texture de face, pour la légende et le plan. Les blocs hors AE2 sont dans textures-blocs.mjs.
+const faces = { drive: 'drive-face', 'level-maintainer': 'level-maintainer-face' };
 const facesPieces = { 'storage-bus-fluide': 'storage-bus', 'export-bus-fluide': 'export-bus', p2p: 'p2p-face', interface: 'interface-plaque' };
 export const textureDe = (objet) => faces[objet] ?? objet;
 export const texturePiece = (piece) => facesPieces[piece] ?? piece;

@@ -1,0 +1,433 @@
+{
+  "flux-biologie-demarrage": {
+    "titre": "De la première Bacteria à l’Ova Evolutionis",
+    "alt": "La Brewing Machine fait un peu de Bacteria. Le Bio Lab HV en tire la culture Binni Bacteria, qui permet à la cuve d’en produire en grand, puis le Bio Lab IV en tire l’Ova Evolutionis.",
+    "noeuds": {
+      "gm": {
+        "t": "Growth Medium",
+        "s": "6 et 750 L d’eau",
+        "g": "entree"
+      },
+      "b1": {
+        "t": "Brewing Machine",
+        "s": "750 L de milieu liquide"
+      },
+      "ch": {
+        "t": "Bio Chaff",
+        "s": "16",
+        "g": "entree"
+      },
+      "b2": {
+        "t": "Brewing Machine",
+        "s": "750 L de Bacteria"
+      },
+      "lab": {
+        "t": "Bio Lab HV",
+        "s": "60 % de réussite"
+      },
+      "cu": {
+        "t": "Binni Bacteria",
+        "s": "culture réutilisable",
+        "g": "produit"
+      },
+      "cv": {
+        "t": "Bacterial Vat",
+        "s": "verre EV, Bismuth"
+      },
+      "ba": {
+        "t": "Bacteria",
+        "s": "en grand",
+        "g": "produit"
+      },
+      "oe": {
+        "t": "Œuf et Petri Dish",
+        "s": "1 de chaque",
+        "g": "entree"
+      },
+      "l2": {
+        "t": "Bio Lab IV",
+        "s": "Cleanroom, 15 %"
+      },
+      "ov": {
+        "t": "Ova Evolutionis",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "gm",
+        "b1"
+      ],
+      [
+        "b1",
+        "b2"
+      ],
+      [
+        "ch",
+        "b2"
+      ],
+      [
+        "b2",
+        "lab",
+        "1 000 L"
+      ],
+      [
+        "lab",
+        "cu"
+      ],
+      [
+        "cu",
+        "cv"
+      ],
+      [
+        "cv",
+        "ba"
+      ],
+      [
+        "ba",
+        "l2",
+        "1 000 L"
+      ],
+      [
+        "oe",
+        "l2"
+      ],
+      [
+        "l2",
+        "ov"
+      ]
+    ]
+  },
+  "flux-biologie-tampon": {
+    "titre": "Garder le tampon à moitié",
+    "alt": "À chaque début de lot, la cuve lit le niveau de son Output Hatch. Au-dessus de la moitié, le détecteur laisse l’Import Bus vider le trop-plein ; en dessous, le niveau remonte.",
+    "noeuds": {
+      "lo": {
+        "t": "Lot de la cuve",
+        "s": "ajoute jusqu’à 1 001 L"
+      },
+      "ha": {
+        "t": "Output Hatch",
+        "s": "tampon",
+        "g": "produit"
+      },
+      "q": {
+        "t": "Plus de la moitié ?",
+        "s": "Fluid Detector Cover",
+        "g": "choix"
+      },
+      "im": {
+        "t": "ME Fluid Import Bus",
+        "s": "retire le trop-plein"
+      },
+      "at": {
+        "t": "Rien ne sort",
+        "s": "le niveau remonte"
+      },
+      "me": {
+        "t": "Stock ME",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "lo",
+        "ha"
+      ],
+      [
+        "ha",
+        "q"
+      ],
+      [
+        "q",
+        "im",
+        "oui"
+      ],
+      [
+        "q",
+        "at",
+        "non"
+      ],
+      [
+        "im",
+        "me"
+      ],
+      [
+        "at",
+        "lo",
+        "lot suivant",
+        "retour"
+      ]
+    ]
+  },
+  "flux-biologie-agar": {
+    "titre": "L’Agar d’un lot de milieu",
+    "alt": "La viande, les os et l’acide sulfurique dilué donnent du Collagen. L’acide phosphorique le change en Gelatin Mixture, la centrifugeuse en sort la Gelatin, et le Mixer finit l’Agar.",
+    "noeuds": {
+      "vi": {
+        "t": "Mince Meat et Bone",
+        "s": "6 et 3",
+        "g": "entree"
+      },
+      "su": {
+        "t": "Diluted Sulfuric Acid",
+        "s": "3 000 L",
+        "g": "entree"
+      },
+      "r1": {
+        "t": "Chemical Reactor HV",
+        "s": "2 Collagen par recette"
+      },
+      "co": {
+        "t": "Collagen",
+        "s": "6",
+        "g": "produit"
+      },
+      "ph": {
+        "t": "Phosphoric Acid",
+        "s": "1 500 L et 4 500 L d’eau",
+        "g": "entree"
+      },
+      "r2": {
+        "t": "Chemical Reactor HV",
+        "s": "Gelatin Mixture"
+      },
+      "ce": {
+        "t": "Centrifuge HV",
+        "s": "6 000 L, circuit 1"
+      },
+      "ge": {
+        "t": "Gelatin",
+        "s": "4, et 1 Phosphorus Dust",
+        "g": "produit"
+      },
+      "ea": {
+        "t": "Eau distillée",
+        "s": "4 000 L",
+        "g": "entree"
+      },
+      "mi": {
+        "t": "Mixer HV",
+        "s": "circuit 11"
+      },
+      "ag": {
+        "t": "Agar",
+        "s": "4",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "vi",
+        "r1"
+      ],
+      [
+        "su",
+        "r1"
+      ],
+      [
+        "r1",
+        "co"
+      ],
+      [
+        "co",
+        "r2"
+      ],
+      [
+        "ph",
+        "r2"
+      ],
+      [
+        "r2",
+        "ce"
+      ],
+      [
+        "ce",
+        "ge"
+      ],
+      [
+        "ge",
+        "mi"
+      ],
+      [
+        "ea",
+        "mi"
+      ],
+      [
+        "mi",
+        "ag"
+      ]
+    ]
+  },
+  "flux-biologie-wetware": {
+    "titre": "Un lot de cuve, jusqu’aux Stemcells",
+    "alt": "Un lot plein de la première recette donne environ 1 000 L de milieu, stérilisés puis changés en 64 Stemcells. Le Bacterial Sludge rendu retourne en cuve.",
+    "noeuds": {
+      "ba": {
+        "t": "Bacteria",
+        "s": "4 004 L",
+        "g": "entree"
+      },
+      "so": {
+        "t": "Viande, Salt, Calcium, Agar",
+        "s": "4 de chaque",
+        "g": "entree"
+      },
+      "cv": {
+        "t": "Bacterial Vat IV",
+        "s": "Ova Evolutionis, 1 min"
+      },
+      "ra": {
+        "t": "Raw Growth Medium",
+        "s": "1 001 L",
+        "g": "produit"
+      },
+      "fh": {
+        "t": "Fluid Heater IV",
+        "s": "10 s"
+      },
+      "st": {
+        "t": "Milieu stérilisé",
+        "s": "1 000 L",
+        "g": "produit"
+      },
+      "cr": {
+        "t": "Cristaux et Osmiridium Dust",
+        "s": "4 et 2",
+        "g": "entree"
+      },
+      "re": {
+        "t": "Chemical Reactor LuV",
+        "s": "30 s"
+      },
+      "sc": {
+        "t": "64 Stemcells",
+        "g": "produit"
+      },
+      "ne": {
+        "t": "NeuroCPU",
+        "s": "et cartes wetware",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ba",
+        "cv"
+      ],
+      [
+        "so",
+        "cv"
+      ],
+      [
+        "cv",
+        "ra"
+      ],
+      [
+        "ra",
+        "fh"
+      ],
+      [
+        "fh",
+        "st"
+      ],
+      [
+        "st",
+        "re"
+      ],
+      [
+        "cr",
+        "re"
+      ],
+      [
+        "re",
+        "sc"
+      ],
+      [
+        "sc",
+        "ne"
+      ],
+      [
+        "st",
+        "ne"
+      ],
+      [
+        "re",
+        "cv",
+        "Sludge",
+        "retour"
+      ]
+    ]
+  },
+  "flux-biologie-adn": {
+    "titre": "Croiser deux cultures",
+    "alt": "L’ADN de la première culture est extrait, copié sur un Data Orb, puis transformé en plasmide avec un Data Orb de Beta-Lactamase. Le plasmide est injecté dans la seconde culture.",
+    "noeuds": {
+      "c1": {
+        "t": "Common Yeast",
+        "s": "culture donneuse",
+        "g": "entree"
+      },
+      "ex": {
+        "t": "DNA Extraction Module",
+        "s": "flacon d’ADN"
+      },
+      "pc": {
+        "t": "PCR Thermocycle Module",
+        "s": "Data Orb"
+      },
+      "be": {
+        "t": "Data Orb Beta-Lactamase",
+        "s": "tiré de Rotten Flesh Bacteria",
+        "g": "entree"
+      },
+      "pl": {
+        "t": "Plasmid Synthesis Module",
+        "s": "plasmide"
+      },
+      "c2": {
+        "t": "eColi Bacteria",
+        "s": "culture receveuse",
+        "g": "entree"
+      },
+      "tr": {
+        "t": "Transformation Module",
+        "s": "avec 1 cellule de Penicillin"
+      },
+      "fi": {
+        "t": "General Purpose Fermenting Bacteria",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "c1",
+        "ex"
+      ],
+      [
+        "ex",
+        "pc"
+      ],
+      [
+        "pc",
+        "pl"
+      ],
+      [
+        "be",
+        "pl"
+      ],
+      [
+        "pl",
+        "tr"
+      ],
+      [
+        "c2",
+        "tr"
+      ],
+      [
+        "tr",
+        "fi"
+      ]
+    ]
+  }
+}

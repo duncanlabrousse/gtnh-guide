@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { lireVue, bilan, voisin, oppose, pieces, objets, reseaux as listeReseaux } from '../src/lib/vue.mjs';
+import { modeleDe } from '../src/data/textures-blocs.mjs';
 import { construire } from '../src/scripts/geometrie.js';
 
 const lireJson = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url)));
@@ -62,7 +63,7 @@ for (const [id, schema] of Object.entries(schemas)) {
     if (schema.canaux) test(`${nom} : ${schema.canaux} appareils`, () => assert.equal(reseaux.A.demandes, schema.canaux));
 
     test(`${nom} : la vue 3D se construit`, () => {
-      const liste = [...cases.values()].map((c) => ({ ...c, cable: c.def.genre === 'cable', dense: Boolean(c.def.dense), couleur: listeReseaux[c.reseau]?.couleur }));
+      const liste = [...cases.values()].map((c) => ({ ...c, modele: modeleDe(c.def.nom, c.objet), cable: c.def.genre === 'cable', dense: Boolean(c.def.dense), couleur: listeReseaux[c.reseau]?.couleur }));
       const m = construire(liste);
       assert.ok(m.ind.length > 0);
       assert.ok(m.pos.every(Number.isFinite) && m.uv.every((n) => n >= 0 && n <= 1));
@@ -81,7 +82,7 @@ test('un Crafting CPU ne prend qu’un canal', () => {
 });
 test('chaque objet et chaque pièce a sa texture', () => {
   const atlas = lireJson('../src/data/atlas.json');
-  assert.ok(existsSync(new URL('../public/textures/ae2.png', import.meta.url)));
+  assert.ok(existsSync(new URL('../public/textures/blocs.png', import.meta.url)));
   assert.ok(Object.keys(atlas.cases).length <= atlas.colonnes * atlas.lignes);
   const c = (o) => ({ x: 0, y: 0, z: 0, dir: 's', bras: [], pieces: [], charge: 0, couleur: 'Cyan', ...o });
   for (const [objet, d] of Object.entries(objets)) construire([c({ objet, cable: d.genre === 'cable', dense: Boolean(d.dense), couleur: listeReseaux[d.conduit ?? 'A'].couleur })]);

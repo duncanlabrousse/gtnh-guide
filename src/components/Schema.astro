@@ -2,7 +2,8 @@
 import { schemas, fichierSchema } from '../data/tout.mjs';
 import { nomAnglais, textes, traduireSchema } from '../i18n.mjs';
 import atlas from '../data/atlas.json';
-import { lireVue, nomCase, pieces, reseaux, directions, bilan, textureDe, texturePiece } from '../lib/vue.mjs';
+import { modeleDe, vignette } from '../data/textures-blocs.mjs';
+import { lireVue, nomCase, objets, pieces, reseaux, directions, bilan, textureDe, texturePiece } from '../lib/vue.mjs';
 
 interface Props { id: string; legende?: string; quantites?: boolean }
 const { id, legende } = Astro.props;
@@ -10,12 +11,16 @@ if (!(schemas as any)[id]) throw new Error(`Schéma inconnu : ${id}`);
 const { lang } = Astro.locals.starlightRoute;
 const t = textes(lang);
 const schema: any = traduireSchema(lang, (schemas as any)[id], fichierSchema[id]);
+// Les textures suivent le nom français du bloc, avant traduction.
+const noms = (schemas as any)[id].noms;
+const modeleCase = (c: any) => modeleDe(noms?.[c.symbole] ?? (objets as any)[c.objet].nom, c.objet);
+const textureCase = (c: any) => { const m = modeleCase(c); return m ? vignette(m) : textureDe(c.objet); };
 const nomDe = (c: any) => nomAnglais(lang, nomCase(c));
 const nomPiece = (p: any) => nomAnglais(lang, (pieces as any)[p.piece].nom);
 const T = 36;
 const M = 6;
 
-const image = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/textures/ae2.png`;
+const image = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/textures/blocs.png`;
 const position = (nom: string) => {
   const k = (atlas.cases as Record<string, number>)[nom];
   return [k % atlas.colonnes, Math.floor(k / atlas.colonnes)];
@@ -39,13 +44,20 @@ const ajouter = (nom: string, texture: string) => {
 const vues = schema.vues.map((v: any) => {
   const cases = lireVue(schema, v);
   const controle = bilan(cases);
+  const modeles: any[] = [];
+  const numero = (c: any) => {
+    const m = modeleCase(c);
+    if (!m) return undefined;
+    const i = modeles.findIndex((n) => JSON.stringify(n) === JSON.stringify(m));
+    return i >= 0 ? i : modeles.push(m) - 1;
+  };
   const liste = [...cases.values()].map((c: any) => {
-    ajouter(nomDe(c), c.def.genre === 'cable' ? `${c.def.dense ? 'dense' : 'smart'}-${(reseaux as any)[c.reseau].couleur}-${c.def.conduit ? 0 : 8}` : textureDe(c.objet));
+    ajouter(nomDe(c), c.def.genre === 'cable' ? `${c.def.dense ? 'dense' : 'smart'}-${(reseaux as any)[c.reseau].couleur}-${c.def.conduit ? 0 : 8}` : textureCase(c));
     for (const p of c.pieces) ajouter(nomPiece(p), texturePiece(p.piece));
     const cable = c.def.genre === 'cable';
     const calcule = cable && controle[c.reseau]?.controleur && c.parent !== undefined;
     return {
-      x: c.x, y: c.y, z: c.z, objet: c.objet, dir: c.dir, cable, dense: Boolean(c.def.dense), charge: c.charge,
+      x: c.x, y: c.y, z: c.z, objet: c.objet, m: numero(c), dir: c.dir, cable, dense: Boolean(c.def.dense), charge: c.charge,
       couleur: c.reseau ? (reseaux as any)[c.reseau].couleur : undefined, bras: c.bras, pieces: c.pieces,
       texte: [nomDe(c), ...c.pieces.map(nomPiece)].join(' + ')
         + (calcule ? t.canaux(c.charge, c.def.dense ? 32 : 8) : ''),
@@ -55,7 +67,7 @@ const vues = schema.vues.map((v: any) => {
   const l = v.etages[0][0].length;
   const h = v.etages[0].length;
   const plans = ys.map((y) => ({ y, cases: [...cases.values()].filter((c: any) => c.y === y) }));
-  return { ...v, liste, ys, plans, l: l * T + 2 * M, h: h * T + 2 * M, donnees: JSON.stringify({ cases: liste, etiquettes: v.etiquettes, zones: v.zones, angle: v.angle }) };
+  return { ...v, liste, ys, plans, l: l * T + 2 * M, h: h * T + 2 * M, donnees: JSON.stringify({ cases: liste, modeles, etiquettes: v.etiquettes, zones: v.zones, angle: v.angle }) };
 });
 const aide = t.aide;
 const horizontal = (d: string) => directions[d as 'e'][1] === 0;
@@ -98,7 +110,7 @@ const depl = (d: string) => [directions[d as 'e'][0], directions[d as 'e'][2]];
                       const cy = y + T / 2;
                       if (c.def.genre !== 'cable') return (
                         <g class={`bloc ${c.def.genre}`}>
-                          <svg x={x} y={y} width={T} height={T} viewBox={`${position(textureDe(c.objet)).join(' ')} 1 1`}>
+                          <svg x={x} y={y} width={T} height={T} viewBox={`${position(textureCase(c)).join(' ')} 1 1`}>
                             <image href={image} width={atlas.colonnes} height={atlas.lignes} />
                           </svg>
                         </g>

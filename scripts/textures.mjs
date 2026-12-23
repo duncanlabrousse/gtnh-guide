@@ -1,7 +1,11 @@
-// Construit public/textures/ae2.png et src/data/atlas.json à partir des textures d'AE2 (CC BY-NC-SA 3.0).
-// Les machines GregTech, les casings et les coffres sont dessinés ici : aucune texture GregTech n'est reprise.
+// Construit public/textures/blocs.png et src/data/atlas.json à partir des textures des mods.
+// N'y mettre que des mods dont la licence permet la reprise : la liste est sur la page « Sources et licences ».
+// Thaumcraft, Witchery et Minecraft sont fermés : textures d'addons libres, sinon dessins de ce fichier.
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import sharp from 'sharp';
+import { modeleDe, texturesDuModele, parObjet } from '../src/data/textures-blocs.mjs';
+import { schemas } from '../src/data/tout.mjs';
+import { lireVue } from '../src/lib/vue.mjs';
 
 const R = new URL('../', import.meta.url).pathname;
 const AE = `${R}sources/2.9.3/Applied-Energistics-2-Unofficial/src/main/resources/assets/appliedenergistics2/textures/blocks/`;
@@ -93,51 +97,100 @@ for (const [nom, c] of Object.entries(couleurs)) {
   }
 }
 
-// Dessins originaux pour ce qui n'est pas AE2.
-const acier = r(0, 0, 16, 16, '#8b9299') + r(0, 0, 16, 1, '#aab1b7') + r(0, 0, 1, 16, '#aab1b7') + r(0, 15, 16, 1, '#5d646a') + r(15, 0, 1, 16, '#5d646a');
-const vis = [[2, 2], [13, 2], [2, 13], [13, 13]].map(([x, y]) => r(x, y, 1, 1, '#4d5358')).join('');
-t['machine-cote'] = await dessin(acier + vis);
-t['machine-face'] = await dessin(acier + vis + r(4, 4, 8, 6, '#1d2a30') + r(5, 5, 6, 4, '#4fb3cf') + r(5, 11, 2, 2, '#6fbf73') + r(9, 11, 2, 2, '#e0b341'));
-const plaque = r(0, 0, 16, 16, '#6c7780') + r(0, 0, 16, 1, '#87939c') + r(0, 0, 1, 16, '#87939c') + r(0, 15, 16, 1, '#48515a') + r(15, 0, 1, 16, '#48515a') + r(3, 3, 10, 10, '#5f6a73');
-t.casing = await dessin(plaque + vis);
-t['multibloc-face'] = await dessin(plaque + r(3, 3, 10, 7, '#14191d') + r(4, 4, 8, 5, '#d0763b') + r(4, 11, 8, 2, '#6fbf73'));
-const hatch = (c) => plaque + r(3, 3, 10, 10, '#23292e') + r(5, 5, 6, 6, c) + r(7, 7, 2, 2, '#ffffff');
-t['hatch-me-sortie'] = await dessin(hatch('#b56bff'));
-t['hatch-me-fluide'] = await dessin(hatch('#4a8dff'));
-t['hatch-me-entree'] = await dessin(hatch('#58c26a'));
-t['hatch-me-craft'] = await dessin(hatch('#e0b341'));
-t['coffre-cote'] = await dessin(r(0, 0, 16, 16, '#5b6b78') + r(1, 1, 14, 14, '#74889a') + r(1, 7, 14, 1, '#465460'));
-t['coffre-face'] = await dessin(r(0, 0, 16, 16, '#5b6b78') + r(1, 1, 14, 14, '#74889a') + r(3, 3, 10, 10, '#1d2a30') + r(5, 5, 6, 5, '#c79a5b') + r(5, 11, 6, 1, '#6fbf73'));
-
-t.tank = await dessin(r(0, 0, 16, 16, '#5b6b78') + r(1, 1, 14, 14, '#74889a') + r(3, 2, 10, 12, '#1d2a30') + r(4, 6, 8, 7, '#3f8fd6') + r(4, 6, 8, 1, '#8cc4f2'));
-t.coil = await dessin(r(0, 0, 16, 16, '#6b4a35') + [1, 5, 9, 13].map((y) => r(0, y, 16, 2, '#d98a4e') + r(0, y + 2, 16, 1, '#a8602f')).join(''));
-const eclair = r(8, 3, 2, 3, '#ffe14d') + r(6, 6, 4, 2, '#ffe14d') + r(6, 8, 2, 4, '#ffe14d');
-t.batterie = await dessin(acier + vis + r(4, 3, 8, 10, '#1d2a30') + [4, 6, 8, 10].map((y) => r(5, y, 6, 1, '#6fbf73')).join(''));
-t.transformateur = await dessin(acier + vis + r(3, 3, 4, 10, '#b5603a') + r(9, 5, 4, 6, '#e0b341') + r(7, 7, 2, 2, '#4d5358'));
-t.generateur = await dessin(acier + vis + r(4, 2, 8, 11, '#1d2a30') + eclair);
-t.muffler = await dessin(plaque + r(3, 3, 10, 10, '#14191d') + [4, 7, 10].map((y) => r(4, y, 8, 1, '#8b9299')).join(''));
-t.maintenance = await dessin(plaque + r(3, 3, 10, 10, '#23292e') + r(7, 4, 2, 8, '#e5786d') + r(5, 4, 6, 2, '#e5786d'));
-t['hatch-energie'] = await dessin(plaque + r(3, 2, 10, 11, '#23292e') + eclair);
-t['hatch-entree-fluide'] = await dessin(hatch('#3f8fd6') + r(7, 5, 2, 6, '#23292e'));
-t['hatch-sortie-fluide'] = await dessin(hatch('#3f8fd6') + r(5, 7, 6, 2, '#23292e'));
-t['bus-entree'] = await dessin(hatch('#c79a5b') + r(7, 5, 2, 6, '#23292e'));
-t['bus-sortie'] = await dessin(hatch('#c79a5b') + r(5, 7, 6, 2, '#23292e'));
+// Câble EU et tuyau : dessins, car leur forme dépend de la matière.
 for (const [n, a, b, c] of [['Eu', '#1c1c20', '#3a3a42', '#c8452f'], ['Fluide', '#8a5a2b', '#c08a4a', '#e6b878']]) {
   t[`smart-${n}-0`] = await dessin(r(0, 0, 16, 16, a) + r(0, 6, 16, 4, b) + r(0, 7, 16, 1, c));
   t[`coeur-smart-${n}`] = await dessin(r(0, 0, 16, 16, a) + r(6, 6, 4, 4, c));
 }
 
-const vitre = r(0, 0, 16, 16, '#a9d3df') + r(1, 1, 14, 14, '#c9e8f0') + [[3, 8], [4, 7], [5, 6], [6, 5], [7, 4], [8, 3], [8, 12], [9, 11], [10, 10], [11, 9], [12, 8]].map(([x, y]) => r(x, y, 2, 1, '#f4fcff')).join('');
-t.verre = await dessin(vitre + r(0, 0, 16, 1, '#7fa9b6') + r(0, 15, 16, 1, '#7fa9b6') + r(0, 0, 1, 16, '#7fa9b6') + r(15, 0, 1, 16, '#7fa9b6'));
-const diagonales = Array.from({ length: 12 }, (_, i) => r(i + 2, i + 2, 2, 1, '#9aa5ad') + r(12 - i, i + 2, 2, 1, '#9aa5ad')).join('');
-t.cadre = await dessin(r(0, 0, 16, 16, '#1b2126') + diagonales + r(0, 0, 16, 2, '#9aa5ad') + r(0, 14, 16, 2, '#7b868e') + r(0, 0, 2, 16, '#9aa5ad') + r(14, 0, 2, 16, '#7b868e'));
-t.pierre = await dessin(r(0, 0, 16, 16, '#77736c') + r(1, 1, 14, 14, '#8d8980') + r(3, 3, 10, 10, '#a09b90') + r(6, 6, 4, 4, '#6b665d'));
+
+// Dessins de ce site, pour ce qui n'a pas de texture libre. Bruit fixe : le résultat est le même à chaque passage.
+const grain = (couleurs, graine, taille = 1) => {
+  let n = graine;
+  const tirer = () => { n = (n * 1103515245 + 12345) % 2147483648; return n / 2147483648; };
+  let s = '';
+  for (let y = 0; y < 16; y += taille) for (let x = 0; x < 16; x += taille) s += r(x, y, taille, taille, couleurs[Math.floor(tirer() * couleurs.length)]);
+  return s;
+};
+const cadre = (c, e = 1) => r(0, 0, 16, e, c) + r(0, 16 - e, 16, e, c) + r(0, 0, e, 16, c) + r(16 - e, 0, e, 16, c);
+const lignesBrique = (c) => [3, 7, 11, 15].map((y, i) => r(0, y, 16, 1, c) + r(i % 2 ? 3 : 7, y - 3, 1, 3, c) + r(i % 2 ? 11 : 15, y - 3, 1, 3, c)).join('');
+const terre = grain(['#7d5a3c', '#8a6544', '#6d4d32', '#93704e'], 7);
+const herbe = grain(['#5f9a3e', '#6dab48', '#548a36', '#78b553'], 21);
+const pierre = grain(['#7f7f7f', '#868686', '#777777', '#8c8c8c'], 5);
+const planches = grain(['#b08a55', '#a98350', '#b7915c'], 11, 1) + [3, 7, 11, 15].map((y) => r(0, y, 16, 1, '#7d5f38')).join('') + r(4, 0, 1, 3, '#7d5f38') + r(11, 4, 1, 3, '#7d5f38') + r(6, 8, 1, 3, '#7d5f38') + r(13, 12, 1, 3, '#7d5f38');
+const fonte = grain(['#2f3136', '#34373c', '#2b2d31'], 9) + cadre('#494d54') + [[2, 2], [13, 2], [2, 13], [13, 13]].map(([x, y]) => r(x, y, 1, 1, '#6c717a')).join('');
+const dessins = {
+  terre, herbe, pierre, planches, fonte,
+  'herbe-cote': terre + herbe.match(/<rect[^>]*>/g).slice(0, 48).join('') + [1, 4, 5, 9, 12, 14].map((x) => r(x, 3, 1, 2, '#5f9a3e')).join(''),
+  labour: grain(['#5b3f28', '#664830', '#523823'], 13) + [2, 6, 10, 14].map((x) => r(x, 0, 1, 16, '#3f2b1b')).join(''),
+  'sable-ames': grain(['#54402f', '#5f4a38', '#483627', '#6a5442'], 17) + r(3, 4, 2, 2, '#33261b') + r(9, 3, 2, 2, '#33261b') + r(5, 9, 4, 2, '#33261b') + r(12, 10, 2, 3, '#33261b'),
+  'pierre-lumineuse': grain(['#c79a4b', '#f3d489', '#a87c38', '#ffeeb4', '#dcb264'], 19),
+  ecorce: grain(['#6a5233', '#5d472c', '#755c3b'], 23) + [2, 5, 9, 13].map((x) => r(x, 0, 1, 16, '#47351f')).join(''),
+  cernes: r(0, 0, 16, 16, '#5d472c') + r(1, 1, 14, 14, '#b7915c') + r(3, 3, 10, 10, '#8f6d40') + r(4, 4, 8, 8, '#b7915c') + r(6, 6, 4, 4, '#8f6d40') + r(7, 7, 2, 2, '#b7915c'),
+  'briques-pierre': pierre + lignesBrique('#5c5c5c'),
+  brique: grain(['#9a5b49', '#a26350', '#8f5342'], 29) + lignesBrique('#b9a79a'),
+  eau: grain(['#2f62c4', '#3a70d2', '#3469cb'], 31, 2) + r(2, 3, 5, 1, '#79a4ec') + r(9, 8, 5, 1, '#79a4ec') + r(4, 12, 4, 1, '#79a4ec'),
+  'os-noir': grain(['#2b2b2d', '#333336', '#242426'], 37),
+  'crane-noir': grain(['#2b2b2d', '#333336', '#242426'], 37) + r(5, 10, 2, 2, '#0a0a0a') + r(9, 10, 2, 2, '#0a0a0a') + r(7, 12, 2, 1, '#0a0a0a') + r(5, 14, 6, 1, '#0a0a0a'),
+  balise: r(2, 13, 12, 3, '#1d1530') + r(4, 4, 8, 8, '#7fe8e0') + r(5, 5, 6, 6, '#c8fff9') + cadre('#bfe6ea'),
+  pique: r(0, 0, 16, 16, '#8fe5df') + [1, 5, 9, 13].map((x) => r(x, 0, 1, 16, '#d5fffb') + r(x + 2, 0, 1, 16, '#4fb7b0')).join(''),
+  porte: r(0, 0, 16, 16, '#6e757c') + cadre('#9aa3ab') + r(3, 3, 10, 5, '#2a333a') + r(3, 10, 10, 1, '#4d545a') + r(12, 11, 2, 2, '#d9b34a'),
+  cage: cadre('#3a5560', 2) + [5, 10].map((x) => r(x, 0, 1, 16, '#3a5560') + r(0, x, 16, 1, '#3a5560')).join('') + r(7, 7, 2, 2, '#e0662d'),
+  ecran: r(0, 0, 16, 16, '#3a3d42') + r(1, 1, 14, 14, '#0c1210') + [3, 5, 7, 9].map((y, i) => r(3, y, [8, 5, 9, 4][i], 1, '#5fe08a')).join('') + r(3, 11, 1, 1, '#d8ffe5'),
+  'plaque-terra': r(0, 0, 16, 16, '#3c5a9a') + r(1, 1, 14, 14, '#5f86cf') + r(4, 4, 8, 8, '#3fae5a') + r(6, 6, 4, 4, '#9be8a4'),
+  'verre-warded': cadre('#8a7bb0') + r(2, 2, 3, 1, '#d9cdf5') + r(2, 2, 1, 3, '#d9cdf5') + r(11, 13, 3, 1, '#b9a8e0') + r(13, 11, 1, 3, '#b9a8e0') + r(7, 7, 2, 2, '#b9a8e0'),
+  bocal: r(3, 2, 10, 14, '#b4d3e6') + r(4, 4, 8, 11, '#cfe5f1'),
+  griffe: r(3, 3, 10, 10, '#241c33') + r(5, 5, 6, 6, '#7e4fc0') + r(7, 7, 2, 2, '#efdcff') + r(4, 4, 2, 2, '#c9a24a') + r(10, 4, 2, 2, '#c9a24a') + r(4, 10, 2, 2, '#c9a24a') + r(10, 10, 2, 2, '#c9a24a'),
+  foyer: r(3, 6, 10, 8, '#0f0d0e') + r(3, 5, 10, 1, '#8a7f73') + r(4, 11, 2, 3, '#e8792b') + r(6, 9, 2, 5, '#f6b03a') + r(8, 10, 2, 4, '#e8792b') + r(10, 12, 2, 2, '#f6b03a'),
+  alambic: grain(['#a87f3a', '#b58a42', '#9b7433'], 41) + r(0, 2, 16, 1, '#6d4f1f') + r(0, 12, 16, 1, '#6d4f1f') + r(6, 5, 4, 5, '#4a2f6e') + r(7, 6, 2, 3, '#a56be0'),
+  tampon: grain(['#8f6c33', '#9a763b', '#85632d'], 43) + cadre('#5b431c', 2) + r(5, 5, 6, 6, '#3a2559') + r(6, 6, 4, 4, '#9b6ad6'),
+  noeud: r(0, 0, 16, 16, '#b98cf0') + r(3, 3, 10, 10, '#dcc4ff') + r(6, 6, 4, 4, '#ffffff'),
+  cire: grain(['#efe3c4', '#e6d8b5', '#f5ecd4'], 47),
+  'autel-cote': pierre + r(0, 0, 16, 2, '#6b4a2c') + r(0, 14, 16, 2, '#5a5a5a') + r(3, 5, 1, 6, '#4b7a3a') + r(7, 4, 2, 8, '#4b7a3a') + r(12, 5, 1, 6, '#4b7a3a'),
+  'autel-haut': planches + r(2, 2, 12, 12, '#3d2a52') + r(3, 3, 10, 10, '#553a73') + r(7, 4, 2, 8, '#d8c07a') + r(4, 7, 8, 2, '#d8c07a'),
+};
+
+// Dossiers des mods. Une texture s'écrit « source:chemin ».
+const S2 = `${R}sources/2.9.3/`;
+const GT = `${S2}GT5-Unofficial/src/main/resources/assets/`;
+const mod = (depot, id) => `${S2}${depot}/src/main/resources/assets/${id}/textures/blocks/`;
+const dossiers = {
+  gt: `${GT}gregtech/textures/blocks/iconsets/`, ic: `${GT}gregtech/textures/blocks/icons/`, bm: `${GT}gregtech/textures/blocks/basicmachines/`,
+  mi: `${GT}gregtech/textures/blocks/materialicons/`, pp: `${GT}miscutils/textures/blocks/TileEntities/`, pf: `${GT}miscutils/textures/blocks/iconsets/controllerFaces/`,
+  gg: `${GT}goodgenerator/textures/blocks/`, bw: `${GT}bartworks/textures/blocks/`, kk: `${GT}kekztech/textures/blocks/`,
+  fo: mod('ForestryMC', 'forestry'), cr: mod('CropsNH', 'cropsnh'), oc: mod('OpenComputers', 'opencomputers'), vm: mod('VendingMachine', 'vendingmachine'),
+  bm2: mod('BloodMagic', 'alchemicalwizardry'), nc: mod('NewHorizonsCoreMod', 'dreamcraft'), en: mod('ThaumicEnergistics', 'thaumicenergistics'),
+  ar: mod('ThaumicBoots', 'thaumicboots'), ga: mod('Gadomancy', 'gadomancy'),
+  ch: `${R}sources/textures/Chisel/src/main/resources/assets/chisel/textures/blocks/`,
+};
+async function couche(ecrit) {
+  const [, source, fichier, teinte] = /^(\w+):([^*]+)(?:\*#(\w{6}))?$/.exec(ecrit);
+  if (source === 'd') {
+    if (!dessins[fichier]) throw new Error(`dessin absent : ${fichier}`);
+    return dessin(dessins[fichier]);
+  }
+  const f = `${dossiers[source]}${fichier}.png`;
+  if (!existsSync(f)) throw new Error(`texture absente : ${f}`);
+  const image = await lire(f);
+  if (!teinte) return image;
+  const k = [0, 2, 4].map((i) => parseInt(teinte.slice(i, i + 2), 16) / 255);
+  return sharp(image).linear([...k, 1], [0, 0, 0, 0]).png().toBuffer();
+}
+
+const modeles = new Set(Object.keys(parObjet).map((o) => modeleDe('', o)));
+for (const schema of Object.values(schemas)) for (const vue of schema.vues) {
+  for (const c of lireVue(schema, vue).values()) if (modeleDe(c.def.nom, c.objet)) modeles.add(modeleDe(c.def.nom, c.objet));
+}
+for (const pile of new Set([...modeles].flatMap(texturesDuModele))) {
+  const [bas, ...sur] = await Promise.all(pile.split('+').map(couche));
+  t[pile] = await empiler(bas, ...sur);
+}
 
 const noms = Object.keys(t);
 const cote = Math.ceil(Math.sqrt(noms.length));
 mkdirSync(`${R}public/textures`, { recursive: true });
 await sharp({ create: { width: cote * N, height: Math.ceil(noms.length / cote) * N, channels: 4, background: '#00000000' } })
   .composite(noms.map((n, i) => ({ input: t[n], left: (i % cote) * N, top: Math.floor(i / cote) * N })))
-  .png({ palette: true }).toFile(`${R}public/textures/ae2.png`);
+  .png({ compressionLevel: 9 }).toFile(`${R}public/textures/blocs.png`);
 writeFileSync(`${R}src/data/atlas.json`, JSON.stringify({ colonnes: cote, lignes: Math.ceil(noms.length / cote), cases: Object.fromEntries(noms.map((n, i) => [n, i])) }) + '\n');
 console.log(`${noms.length} textures, atlas ${cote * N} px`);

@@ -1,0 +1,260 @@
+---
+title: Foci, wands and gear
+description: Pick your wand core by core, know the foci that serve a GregTech player, upgrade them, lower the vis cost and recharge in GTNH 2.9.3.
+---
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: a wand crafts magic items. With a **focus**, it becomes a tool: it digs, swaps blocks or repairs a machine.
+- **Verdict**: **optional at EV.** Two foci are worth the effort for a GregTech player: Maintenance and Equal Trade. <Conseil />
+- **Recommended tier**: HV or EV. From Greatwood on, wands require Stainless Steel Screws.<Ref id="W18500 W18501" />
+- **Requirements**: a first wand and a Research Table. It's all in [Getting started with Thaumcraft](/en/thaumcraft/debuter/).
+- **Remember**:
+  - Plan on two tools. The Scepter crafts, but holds no focus.<Ref id="Q13211" /> The wand holds the focus.
+  - Craft with Iron Caps first, then swap the caps.<Ref id="Q18500" />
+  - Vis discounts matter as much as capacity.<Ref id="Q18500" />
+
+## Understanding what a wand costs
+
+A cost of 60 vis means 60 of each of the six primal aspects. The assembly cost comes from the GTNH-TC-Wands mod:<Ref id="W18500" />
+
+- Each core (the shaft) has a base cost and a cost per cap level.
+- Iron Caps add 0 levels, Copper Caps 1, Gold Caps 2, Thaumium Caps 5, Void Caps 7.
+- A Scepter multiplies the total, by 2 for Greatwood, 1.4 for an elemental core, 1.5 for Transmutative and Thaumium, 1.25 for Silverwood, 1.2 for Void.
+
+*Math: Greatwood and Gold Caps = 20 + 5 × 2 = 30 vis.* The quest gives the same figure.<Ref id="Q13208" />
+
+| Core | Capacity, wand and Scepter<Ref id="W18501" /> | Wand, iron then gold | Scepter, iron then gold | Verdict |
+|---|---|---|---|---|
+| Greatwood | 50 and 75 | 20 then 30 | 40 then 60 | **useful**, the baseline |
+| Elemental core | 75 and 112.5 | 60 then 80 | 84 then 112 | **useful**, one is enough<Ref id="Q18501" /> |
+| Transmutative | 75 and 112.5 | 50 then 70 | 75 then 105 | **useful**, the other option |
+| Thaumium | 80 and 120 | 75 then 95 | 112 then 142 | optional |
+| Silverwood | 100 and 150 | 115 then 145 | 143 then 181 | optional at EV |
+| Void | 160 and 240 | 175 then 205 | 210 then 246 | later |
+
+*Math: cost = (base + cost per level × cap level) × Scepter factor, rounded down to a whole number.*<Ref id="W18500" /> The core and the caps are crafted separately.
+
+### Screws and the boss item
+
+The core also decides the other two ingredients. A wand takes 4 Screws and 2 boss items. A Scepter takes 2 Screws, 2 boss items and a Primal Charm.<Ref id="W18500 Q18502" />
+
+| Core | Screws | Twilight Forest item |
+|---|---|---|
+| Greatwood | Stainless Steel | Lich Bone |
+| elemental, Transmutative, Thaumium | Energetic Alloy | Lich Bone |
+| Silverwood, Void | Vibrant Alloy | Fiery Blood |
+
+### Which caps to pick
+
+The value shown is the real cost of each expense. At 110%, a 20 vis recipe takes 22.
+
+| Caps | Vis cost<Ref id="W18501" /> | Verdict |
+|---|---|---|
+| Iron, Copper | 110% | to start every new wand |
+| Gold | 100% | **useful**, no infusion |
+| Enchanted Cloth | 95% | **useful**, no infusion: 25 vis of four aspects<Ref id="C18500" /> |
+| Thaumium | 90% | optional: skip to the next one |
+| Thauminite | 85%<Ref id="C18501" /> | **useful**, made from a Thaumium Cap<Ref id="C18502 C18503" /> |
+| Void | 80% | later, instability 8 infusion<Ref id="C18504" /> |
+| Terrasteel | 180%<Ref id="C18505" /> | avoid |
+
+## Moving up wands
+
+<Flux id="flux-foci-baguettes" legende="The short path to an elemental core Scepter. Discounts unlock the last step." />
+
+To know whether a tool is enough, divide its capacity by its real cost. The result is the most expensive recipe it can pay for.
+
+| Tool | Math | Largest recipe |
+|---|---|---|
+| Greatwood and Gold Caps | 50 ÷ 1.00 | 50 |
+| Greatwood Scepter and Gold Caps | 75 ÷ 0.90 | 83 |
+| the same, with 5% discount worn | 75 ÷ 0.85 | 88 |
+| the same, with 14% discount worn | 75 ÷ 0.76 | 98 |
+| Elemental Scepter and Gold Caps | 112.5 ÷ 0.90 | 125 |
+| the same, with 14% discount worn | 112.5 ÷ 0.76 | 148 |
+
+*Math: the Scepter takes off 10 points, gear takes off its own. Discounts add up, according to the wiki.*<Ref id="Q13211 W18501" />
+
+1. **Make a Greatwood wand with Iron Caps**, then move it to Gold Caps. Keep it for your foci.
+2. **Make a Greatwood Scepter with Iron Caps.** It costs 40 vis. In gold it costs 60, too much for a 50 wand.
+3. **Swap its caps for gold.** The Scepter can pay with its own vis.<Ref id="C18506" />
+4. **Wear Goggles of Revealing.** They give a 5% discount.<Ref id="Q13213" />
+5. **Make an elemental Scepter with Iron Caps.** It costs 84 vis: the previous Scepter stops at 83 without the Goggles.
+6. **Move it to Gold Caps**: 112 vis, paid by its 112.5. Stop there at EV. <Conseil />
+
+A swap costs as much vis as the final wand.<Ref id="W18501" /> Changing the core also requires new Screws.<Ref id="C18507" /> A wand turns into neither a staff nor a Scepter.<Ref id="C18508 W18501" />
+
+### Elemental or Transmutative
+
+- **The six elemental cores are equal.** Make the one you have materials for.<Ref id="Q18501" /> Reed, blaze rod, obsidian, ice and quartz are at instability 2.<Ref id="C13249" /> Bone is at 3.<Ref id="C13252" />
+- **Transmutative is cheaper to assemble.** Its Scepter with Iron Caps takes 75 vis: no Goggles needed. It also converts a full aspect to fill up a low one.<Ref id="Q18501 W18501" /> In exchange, its infusion is at instability 8.<Ref id="C18509" />
+- **Is your Infusion Altar basic?** Pick an elemental core. <Conseil />
+
+### Wand augmentations
+
+Thaumic Machina adds permanent upgrades, applied by infusion.<Ref id="Q18503 W18501" /> They stay when you swap a part.<Ref id="W18501" />
+
+- **Charge Buffer**, 25% more capacity: **useful** on your Scepter.<Ref id="Q18504" />
+- **Vis Channels**, 10% less cost: **useful** on your Scepter.<Ref id="Q18505" />
+
+## The useful foci
+
+Keep your foci in your inventory and press **F** with a wand in hand: a round menu appears.<Ref id="G18500" />
+
+<Flux id="flux-foci-choix" legende="Start from the need. The other foci are for comfort or curiosity." />
+
+| Focus | What it does for you | Verdict |
+|---|---|---|
+| Maintenance | repairs every problem of a multiblock<Ref id="Q13222" /> | **useful** |
+| Equal Trade | swaps blocks in place, such as the coils of an EBF (Electric Blast Furnace)<Ref id="Q18506" /> | **useful** |
+| Portable Hole | opens a 3 × 3 × 32 passage for a while<Ref id="Q18507" /> | optional |
+| Excavation | mines from a distance, whatever the hardness<Ref id="Q18508" /> | optional |
+| Dislocation | moves a block with its contents<Ref id="Q18509" /> | optional, risky |
+| Shock | fast lightning, which even hits Endermen<Ref id="Q18510" /> | optional |
+| Frost | bouncing ice ball<Ref id="Q18511" /> | you can skip it |
+| Warding | makes a block indestructible<Ref id="Q18512" /> | you can skip it |
+
+### What they cost to craft
+
+The basic foci are made in the Arcane Workbench. Each takes 4 Crystal Clusters, 4 Botania quartz and a GregTech lens.<Ref id="C18554 C18555" /> So you need a start in [Botania](/en/mods/botania/).
+
+| Focus | Vis cost | Lens |
+|---|---|---|
+| Excavation | 30 Terra, 20 Perditio, 20 Ordo<Ref id="C18510" /> | Emerald<Ref id="C18511" /> |
+| Frost | 30 Aqua, 20 Perditio, 20 Ordo<Ref id="C18512" /> | Diamond<Ref id="C18513" /> |
+| Shock | 30 Aer, 20 Perditio, 20 Ordo<Ref id="C18514" /> | Yellow Garnet<Ref id="C18515" /> |
+| Equal Trade | 20 Aer, 20 Terra, 30 Perditio, 30 Ordo<Ref id="C18516 C18517" /> | Reinforced Glass<Ref id="C18518" /> |
+
+The others go through [infusion](/en/thaumcraft/essentia-et-infusion/):
+
+- **Portable Hole**: instability 6, an Ender Pearl lens in the center.<Ref id="C18519 C18520" />
+- **Maintenance**: instability 6, a Charging focus in the center.<Ref id="C18523 C18524" /> That Charging focus is itself an instability 9 infusion.<Ref id="C18521 C18522" />
+- **Dislocation**: instability 10, an Equal Trade focus in the center.<Ref id="C18525 C18556" />
+
+The cost per use of Excavation, Frost, Shock, Portable Hole and Equal Trade: check in NEI, on the focus tooltip.
+
+### Maintenance
+
+**Sneak** and right click the Maintenance Hatch. Standing up, nothing happens.<Ref id="C18526" /> One use takes 25 vis of Ignis, Terra and Ordo.<Ref id="C18527 C18528" /> *Math: a 50 vis wand with Gold Caps does 50 ÷ 25 = 2 repairs.* The focus doesn't prevent the next failures.<Ref id="Q18513" />
+
+### Equal Trade
+
+1. **Sneak and right click** the block you want to place. The focus remembers it.
+2. **Left click**: swaps a single block.
+3. **Right click**: swaps a 5 × 5 × 5 area of the same block, if one face touches air.
+
+The controls come from the quest.<Ref id="Q18514" /> The focus doesn't touch blocks with contents, such as chests.<Ref id="Q18515" /> It is also an ingredient of the first Matter Manipulator.<Ref id="C13801" />
+
+### Dislocation
+
+Picking up a plain block costs 5 vis of Ordo, 5 of Perditio and 1 of Terra.<Ref id="C18529 C18530" /> A block with contents costs five times more.<Ref id="C18531" /> Placing it is free.<Ref id="C18532" /> **Careful**: move neither half a door nor a multiblock part: the quest warns of a risk of world corruption.<Ref id="Q18516" />
+
+## Upgrading a focus
+
+**Optional**: without a node linked to Vis Relays, skip this step. <Conseil /> The Focal Manipulator upgrades a focus. It costs 64 vis of each aspect.<Ref id="C18533 C18534" /> So a Greatwood Scepter with Gold Caps is enough, a 50 wand isn't.
+
+- It takes its vis from Vis Relays, and experience points from you.<Ref id="G18501" />
+- A focus gets five upgrades at most. Each rank doubles the cost.<Ref id="G18501 G18502" />
+- The pack lets you remove one, and refunds 75% of the experience.<Ref id="C18535 C18536" /> The mod's book still says it's impossible.
+
+| Focus | Take first | Good to know |
+|---|---|---|
+| Maintenance | Frugal, 10% less vis per level<Ref id="Q18517" /> | no other upgrade |
+| Equal Trade | Enlarge, 1 more block per level<Ref id="Q18518" /> | Architect turns the area into a plane: test it first<Ref id="Q18519" /> |
+| Excavation | Potency, faster<Ref id="Q18520" /> | Silk Touch waits for rank 5; Dowsing ignores GregTech ores<Ref id="Q18521 Q18522" /> |
+| Portable Hole | Enlarge, 8 more blocks per level<Ref id="Q18523" /> | Extend adds 3 s per level<Ref id="Q18524" /> |
+| Shock | Potency, then Chain Lightning at rank 3<Ref id="Q18525" /> | useful against groups |
+
+## Recharging
+
+<Flux id="flux-foci-recharge" legende="Two ways to recharge without running across the world. The node is still the starting source." />
+
+| Method | How | Verdict |
+|---|---|---|
+| Node, by hand | hold right click<Ref id="G13216" /> | to start out |
+| Primal Shrooms | when mature, they drop vis as you break them, wand in hand<Ref id="Q18526" /> | **useful** before moving a node |
+| Wand Recharge Pedestal | draws vis from nearby nodes<Ref id="G18503" /> | **useful**, make it first |
+| Compound Recharge Focus | placed on the pedestal, it turns a compound aspect into primal<Ref id="G18504" /> | optional, instability 5 infusion<Ref id="C18537" /> |
+| Vis Amulet | worn, it recharges the wands in your inventory<Ref id="C18538" /> | optional |
+| Industrial Wand Charging Station | recharges with EU, 50,000 per vis unit<Ref id="C18539" /> | you can skip it at EV |
+
+- **The pedestal doesn't drain a node completely**, except with a wooden wand or one with Iron Caps.<Ref id="G18503" /> So put a wand with Gold Caps on it.
+- **The pedestal also accepts centivis** (hundredths of vis) from a relay network.<Ref id="C18540" />
+- **The Vis Amulet is slow.** It moves 5 centivis every 5 ticks.<Ref id="C18541 C18542" /> *Math: 4 transfers per second × 5 = 20 centivis, so 0.2 vis per second.* Its infusion is at instability 7.<Ref id="C18543" />
+
+## Gear
+
+### What lowers the vis cost
+
+| Gear | Discount | Verdict |
+|---|---|---|
+| Goggles of Revealing | 5%<Ref id="Q13213" /> | **useful**: 30 vis of each aspect<Ref id="C18557" /> |
+| Bewitched Robe and Leggings (Witching Gadgets) | 5% and 4%<Ref id="C18544" /> | **useful** for crafting |
+| Integrated Revealing Lens, on Mechanical Armor | 7%<Ref id="C18545" /> | **useful** if you wear this armor |
+| Apprentice Striders, on Mechanical Armor | 4%<Ref id="C18546" /> | **useful** if you wear this armor |
+| Electric Boots of the Traveller | 2%<Ref id="C18547" /> | optional |
+
+*Math: Goggles 5 + robe 5 + leggings 4 = 14% discount.*
+
+Robes protect poorly. Change before fighting.<Ref id="Q18527" /> The Integrated Revealing Lens is made from your Goggles, with 30 vis of each aspect.<Ref id="C18549 C18550" /> The Electric Goggles of Revealing give 5%, like the plain ones: you can skip them.<Ref id="C18548" />
+
+### The rest, sorted
+
+| Item | Verdict | Why |
+|---|---|---|
+| Boots of the Traveller | **useful** | speed, jumping and swimming<Ref id="G18505" /> |
+| Electric Scribing Tools | **useful** if you research a lot | no more ink: recharges at HV<Ref id="Q18528" /> |
+| Focus Pouch | optional | stores your foci and swaps them for you<Ref id="G18506" /> |
+| Thaumium tools | you can skip them | your electric GregTech tools do better <Conseil /> |
+| Thaumium Drill and Omnitool | you can skip them | they require IV circuits<Ref id="C18551" /> |
+| Thaumium Fortress, Void armors | you can skip them | aim for the [Mechanical Armor](/en/mods/outils-et-armures/) <Conseil /> |
+| Runic ring and amulet | you can skip them | their shield consumes vis<Ref id="Q18529" /> |
+| Nanosuit Boots of the Traveller | you can skip them | they consume Nano boots<Ref id="C18552" />, a deprecated armor<Ref id="C14840 C14842" /> |
+
+### Golems versus AE2
+
+With an AE2 (Applied Energistics 2) network, **you can skip them**. <Conseil />
+
+- They work within a radius of 16 blocks around their starting point.<Ref id="G18507" />
+- A Straw Golem carries 1 item, a Thaumium Golem 32.<Ref id="G18508 G18509" />
+- The harvest core requires a Nether Star.<Ref id="C18553" />
+
+AE2 buses and harvesting machines do this work without these limits. <Conseil /> A golem keeps one use: picking up items off the ground in a small base. See [Automating Thaumcraft](/en/thaumcraft/automatiser/).
+
+## Recommended
+
+<Recommande>
+- **A Scepter for crafting, a wand for the foci.**<Ref id="Q13211" />
+- **The Goggles before the next core.** A 5% discount can be enough to get there. <Conseil />
+- **A Wand Recharge Pedestal near a node**, as soon as infusion works. <Conseil />
+- **Maintenance, then Equal Trade.** Both serve your multiblocks. <Conseil />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **Terrasteel Caps.** They make you pay 1.8 times the vis.<Ref id="C18505" />
+- **Crafting all six elemental cores.** One is enough.<Ref id="Q18501" />
+- **The "staffter".** This hybrid holds no focus and crafts nothing.<Ref id="Q18530" />
+- **Protecting your whole base with Warding.** Many protected blocks lag the game, and only the player who warded them can release them.<Ref id="Q18531 Q18532" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The Greatwood wand won't craft with Copper Caps.** *Math: 20 + 5 = 25 vis, × 1.10 = 27.5.* Your first wand only holds 25. Take Iron Caps: 20 × 1.10 = 22.<Ref id="W18500 W18501" />
+- **The Maintenance focus does nothing.** Sneak, and check the 25 vis of Ignis, Terra and Ordo.<Ref id="C18526 C18527" />
+- **Equal Trade swapped blocks behind a wall.** It goes through thin walls. Use left click near a partition.<Ref id="Q18533" />
+- **The Vis Channels infusion doesn't start.** According to the wiki, you need the Thaumium ingot from Thaumcraft, not the GregTech one.<Ref id="W18501" />
+
+Next up: [Automating Thaumcraft](/en/thaumcraft/automatiser/), then [Thaumcraft endgame](/en/thaumcraft/fin-de-partie/).
+
+## Sources
+
+<Sources />

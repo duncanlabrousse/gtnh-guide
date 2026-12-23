@@ -1,0 +1,182 @@
+{
+  "bio-vat-forme": {
+    "alt": "Bacterial Vat de 5 blocs sur 5 et 4 de haut : un étage de casings, deux étages de verre autour d’un vide de 3 sur 3, un toit de casings. Le contrôleur est au milieu de la face avant, tout en bas.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "g": "verre"
+    },
+    "noms": {
+      "K": "Bacterial Vat",
+      "#": "Clean Stainless Steel Machine Casing",
+      "g": "Verre à tier"
+    },
+    "vues": [
+      {
+        "titre": "La cuve complète",
+        "etages": [
+          [
+            "#####",
+            "#####",
+            "#####",
+            "#####",
+            "##K##"
+          ],
+          [
+            "ggggg",
+            "g...g",
+            "g...g",
+            "g...g",
+            "ggggg"
+          ],
+          [
+            "ggggg",
+            "g...g",
+            "g...g",
+            "g...g",
+            "ggggg"
+          ],
+          [
+            "#####",
+            "#####",
+            "#####",
+            "#####",
+            "#####"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 0.5,
+            "z": 5.3,
+            "texte": "Contrôleur"
+          },
+          {
+            "x": 5.3,
+            "y": 2,
+            "z": 2.5,
+            "texte": "32 verres"
+          }
+        ]
+      },
+      {
+        "titre": "Sans le toit : le vide de 3 × 3 × 2",
+        "etages": [
+          [
+            "#####",
+            "#####",
+            "#####",
+            "#####",
+            "##K##"
+          ],
+          [
+            "ggggg",
+            "g...g",
+            "g...g",
+            "g...g",
+            "ggggg"
+          ],
+          [
+            "ggggg",
+            "g...g",
+            "g...g",
+            "g...g",
+            "ggggg"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 1.5,
+            "z": 2.5,
+            "texte": "Vide"
+          }
+        ]
+      }
+    ]
+  },
+  "bio-vat-ae2": {
+    "alt": "Sur le toit de la cuve, une ligne de câble ME passe au-dessus de quatre hatches alignées, du fond vers l’avant : Radio Hatch, Stocking Input Bus, Input Hatch, Output Hatch. L’Output Hatch regarde vers l’avant, les trois autres vers le haut.",
+    "canaux": 4,
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "g": "verre",
+      "w": "maintenance:n",
+      "n": "hatch-energie:n",
+      "r": "bus-entree:h",
+      "i": "hatch-me-entree:h",
+      "h": "hatch-entree-fluide:h",
+      "o": "hatch-sortie-fluide:s",
+      "1": "smart+export-bus:b",
+      "2": "smart+export-bus-fluide:b",
+      "3": "smart+import-bus:b"
+    },
+    "noms": {
+      "K": "Bacterial Vat",
+      "#": "Clean Stainless Steel Machine Casing",
+      "g": "Verre à tier",
+      "r": "Radio Hatch"
+    },
+    "vues": [
+      {
+        "titre": "Le toit de la cuve et le réseau",
+        "etages": [
+          [
+            "#wn##",
+            "#####",
+            "#####",
+            "#####",
+            "##K##"
+          ],
+          [
+            "ggggg",
+            "g...g",
+            "g...g",
+            "g...g",
+            "ggggg"
+          ],
+          [
+            "ggggg",
+            "g...g",
+            "g...g",
+            "g...g",
+            "ggggg"
+          ],
+          [
+            "##r##",
+            "##i##",
+            "#####",
+            "##h##",
+            "##o##"
+          ],
+          [
+            "..1..",
+            "..S..",
+            "..S..",
+            "..2..",
+            "..3.."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 5.4,
+            "z": 0.5,
+            "texte": "Barres"
+          },
+          {
+            "x": 2.5,
+            "y": 5.4,
+            "z": 4.5,
+            "texte": "Trop-plein"
+          },
+          {
+            "x": 2.5,
+            "y": 3.5,
+            "z": 5.6,
+            "texte": "Output Hatch, face libre"
+          }
+        ]
+      }
+    ]
+  }
+}

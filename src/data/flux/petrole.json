@@ -1,0 +1,385 @@
+{
+  "flux-petrole-brut": {
+    "titre": "Quel brut pour quel produit",
+    "alt": "Le prospecteur révèle un des quatre types de brut. L’Oil mène au Diesel, le Raw Oil à l’Ethylene, le Heavy Oil au Heavy Fuel, et le Light Oil ou le Natural Gas au Refinery Gas.",
+    "noeuds": {
+      "scan": {
+        "t": "Prospecteur",
+        "s": "un fluide par gisement",
+        "g": "entree"
+      },
+      "oil": {
+        "t": "Oil",
+        "s": "1 000 L",
+        "g": "produit"
+      },
+      "raw": {
+        "t": "Raw Oil",
+        "s": "1 000 L",
+        "g": "produit"
+      },
+      "heavy": {
+        "t": "Heavy Oil",
+        "s": "1 000 L",
+        "g": "produit"
+      },
+      "light": {
+        "t": "Light Oil",
+        "s": "1 000 L",
+        "g": "produit"
+      },
+      "d": {
+        "t": "Diesel",
+        "s": "1 200 L",
+        "g": "sortie"
+      },
+      "e": {
+        "t": "Ethylene",
+        "s": "1 116 L, gaz et Naphtha craqués",
+        "g": "sortie"
+      },
+      "h": {
+        "t": "Heavy Fuel",
+        "s": "1 000 L : Toluene, Benzene, Phenol",
+        "g": "sortie"
+      },
+      "g": {
+        "t": "Refinery Gas",
+        "s": "1 600 L",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "scan",
+        "oil"
+      ],
+      [
+        "scan",
+        "raw"
+      ],
+      [
+        "scan",
+        "heavy"
+      ],
+      [
+        "scan",
+        "light"
+      ],
+      [
+        "oil",
+        "d"
+      ],
+      [
+        "raw",
+        "e"
+      ],
+      [
+        "heavy",
+        "h"
+      ],
+      [
+        "light",
+        "g"
+      ]
+    ]
+  },
+  "flux-petrole-chaine": {
+    "titre": "La raffinerie complète",
+    "alt": "Le brut passe à la Distillation Tower, puis les fractions soufrées passent au LCR de désulfuration avec de l’hydrogène. Les fractions propres vont au Diesel, à la tour du Heavy Fuel ou à l’Oil Cracking Unit, et le Hydrogen Sulfide devient de l’acide.",
+    "noeuds": {
+      "brut": {
+        "t": "Brut",
+        "s": "Oil, Raw, Heavy ou Light",
+        "g": "entree"
+      },
+      "tour": {
+        "t": "Distillation Tower",
+        "s": "circuit 9, 6 blocs",
+        "g": "machine"
+      },
+      "h2": {
+        "t": "Hydrogen",
+        "s": "2 000 L par lot",
+        "g": "entree"
+      },
+      "des": {
+        "t": "LCR, désulfuration",
+        "s": "circuit 4",
+        "g": "machine"
+      },
+      "hs": {
+        "t": "Hydrogen Sulfide",
+        "s": "vers le Sulfuric Acid",
+        "g": "sortie"
+      },
+      "hf": {
+        "t": "Heavy Fuel",
+        "g": "produit"
+      },
+      "lf": {
+        "t": "Light Fuel",
+        "g": "produit"
+      },
+      "ng": {
+        "t": "Naphtha et Refinery Gas",
+        "g": "produit"
+      },
+      "th": {
+        "t": "Distillation Tower",
+        "s": "4 blocs",
+        "g": "machine"
+      },
+      "ld": {
+        "t": "LCR, Diesel",
+        "s": "circuit 24, 5 pour 1",
+        "g": "machine"
+      },
+      "oc": {
+        "t": "Oil Cracking Unit",
+        "s": "vapeur, circuit 3",
+        "g": "machine"
+      },
+      "tb": {
+        "t": "Toluene, Benzene, Phenol",
+        "g": "sortie"
+      },
+      "di": {
+        "t": "Diesel",
+        "g": "sortie"
+      },
+      "et": {
+        "t": "Ethylene, Propene",
+        "s": "après une autre tour",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "brut",
+        "tour"
+      ],
+      [
+        "tour",
+        "des",
+        "4 fractions"
+      ],
+      [
+        "h2",
+        "des"
+      ],
+      [
+        "des",
+        "hs"
+      ],
+      [
+        "des",
+        "hf"
+      ],
+      [
+        "des",
+        "lf"
+      ],
+      [
+        "des",
+        "ng"
+      ],
+      [
+        "hf",
+        "th"
+      ],
+      [
+        "hf",
+        "ld"
+      ],
+      [
+        "lf",
+        "ld"
+      ],
+      [
+        "ng",
+        "oc"
+      ],
+      [
+        "th",
+        "tb"
+      ],
+      [
+        "ld",
+        "di"
+      ],
+      [
+        "oc",
+        "et"
+      ]
+    ]
+  },
+  "flux-petrole-hydrogene": {
+    "titre": "La boucle de l’hydrogène",
+    "alt": "Le Sulfuric Gas est désulfuré en Refinery Gas, dont une part est distillée en Methane. Le Methane et l’eau distillée donnent l’Hydrogen, qui retourne à la désulfuration.",
+    "noeuds": {
+      "sg": {
+        "t": "Sulfuric Gas",
+        "s": "16 000 L par lot",
+        "g": "entree"
+      },
+      "des": {
+        "t": "LCR, désulfuration",
+        "s": "circuit 4",
+        "g": "machine"
+      },
+      "hs": {
+        "t": "Hydrogen Sulfide",
+        "s": "1 000 L par lot",
+        "g": "sortie"
+      },
+      "rg": {
+        "t": "Refinery Gas",
+        "s": "1 000 L",
+        "g": "produit"
+      },
+      "t": {
+        "t": "Distillation Tower",
+        "s": "sans craquage",
+        "g": "machine"
+      },
+      "m": {
+        "t": "Methane",
+        "s": "750 L",
+        "g": "produit"
+      },
+      "eau": {
+        "t": "Distilled Water",
+        "s": "10 000 L pour 5 000 L de Methane",
+        "g": "entree"
+      },
+      "l": {
+        "t": "LCR, circuit 11",
+        "s": "10 s, HV",
+        "g": "machine"
+      },
+      "h2": {
+        "t": "Hydrogen",
+        "s": "40 000 L",
+        "g": "produit"
+      }
+    },
+    "liens": [
+      [
+        "sg",
+        "des"
+      ],
+      [
+        "des",
+        "hs"
+      ],
+      [
+        "des",
+        "rg"
+      ],
+      [
+        "rg",
+        "t"
+      ],
+      [
+        "t",
+        "m"
+      ],
+      [
+        "m",
+        "l"
+      ],
+      [
+        "eau",
+        "l"
+      ],
+      [
+        "l",
+        "h2"
+      ],
+      [
+        "h2",
+        "des",
+        "Hydrogen",
+        "retour"
+      ]
+    ]
+  },
+  "flux-petrole-trop-plein": {
+    "titre": "Que faire d’une fraction en trop",
+    "alt": "Si la fraction est le produit voulu, la tour peut s’arrêter quand son tank est plein. Sinon, elle est craquée, brûlée, ou détruite si elle ne sert à rien.",
+    "noeuds": {
+      "p": {
+        "t": "Tank presque plein",
+        "g": "entree"
+      },
+      "q1": {
+        "t": "Est-ce le produit voulu ?",
+        "g": "choix"
+      },
+      "stop": {
+        "t": "Laisse la tour s’arrêter",
+        "g": "sortie"
+      },
+      "q2": {
+        "t": "Une autre chaîne en veut ?",
+        "g": "choix"
+      },
+      "cr": {
+        "t": "Craque ou distille",
+        "s": "Heavy Fuel en Light Fuel",
+        "g": "machine"
+      },
+      "q3": {
+        "t": "Est-ce un carburant ?",
+        "g": "choix"
+      },
+      "br": {
+        "t": "Brûle",
+        "s": "Refinery Gas, Naphtha",
+        "g": "machine"
+      },
+      "vo": {
+        "t": "Détruis le surplus",
+        "s": "Naphthenic Acid",
+        "g": "verrou"
+      }
+    },
+    "liens": [
+      [
+        "p",
+        "q1"
+      ],
+      [
+        "q1",
+        "stop",
+        "oui"
+      ],
+      [
+        "q1",
+        "q2",
+        "non"
+      ],
+      [
+        "q2",
+        "cr",
+        "oui"
+      ],
+      [
+        "q2",
+        "q3",
+        "non"
+      ],
+      [
+        "q3",
+        "br",
+        "oui"
+      ],
+      [
+        "q3",
+        "vo",
+        "non"
+      ]
+    ]
+  }
+}

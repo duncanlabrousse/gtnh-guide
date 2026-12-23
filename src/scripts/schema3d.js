@@ -11,7 +11,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 async function preparer() {
   rendu ??= new WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
-  texture ??= new TextureLoader().loadAsync(`${base}/textures/ae2.png`).then((t) => {
+  texture ??= new TextureLoader().loadAsync(`${base}/textures/blocs.png`).then((t) => {
     t.magFilter = t.minFilter = NearestFilter;
     t.generateMipmaps = false;
     t.colorSpace = SRGBColorSpace;
@@ -22,7 +22,8 @@ async function preparer() {
 
 export async function monter(racine) {
   const tex = await preparer();
-  const { cases, etiquettes = [], zones = [], angle } = JSON.parse(racine.querySelector('script').textContent);
+  const { cases, modeles = [], etiquettes = [], zones = [], angle } = JSON.parse(racine.querySelector('script').textContent);
+  for (const c of cases) c.modele = c.m === undefined ? null : modeles[c.m];
   const canvas = racine.querySelector('canvas');
   const info = racine.querySelector('.info');
   const ctx = canvas.getContext('2d');

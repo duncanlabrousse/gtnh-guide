@@ -1,0 +1,674 @@
+{
+  "C18100": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": "new ConfigSetter().dimension(Overworld)",
+    "fait": "Gisements de l’Overworld : cinq fluides, chacun de poids 20 (lignes suivantes)",
+    "ligne": 129
+  },
+  "C18101": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": ".fluid(naturalGas)",
+    "fait": "Overworld : Natural Gas",
+    "ligne": 130
+  },
+  "C18102": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": ".maxAmount(350)",
+    "fait": "Natural Gas et Light Oil : moyenne du gisement entre 10 et 350",
+    "ligne": 133
+  },
+  "C18103": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": ".fluid(lightOil)",
+    "fait": "Overworld : Light Oil",
+    "ligne": 138
+  },
+  "C18104": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": ".fluid(mediumOil)",
+    "fait": "Overworld : Raw Oil (mediumOil dans le code)",
+    "ligne": 146
+  },
+  "C18105": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": ".fluid(heavyOil)",
+    "fait": "Overworld : Heavy Oil",
+    "ligne": 154
+  },
+  "C18106": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": ".fluid(oil)",
+    "fait": "Overworld : Oil",
+    "ligne": 162
+  },
+  "C18107": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": ".maxAmount(625)",
+    "fait": "Raw Oil, Heavy Oil et Oil : moyenne du gisement jusqu’à 625",
+    "ligne": 149
+  },
+  "C18108": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": "blackList = new int[] { -1, 1 };",
+    "fait": "Nether et End exclus des fluides souterrains",
+    "ligne": 586
+  },
+  "C18109": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": "return fDimensionList.get(\"Default\");",
+    "fait": "Une dimension absente de la liste n’a pas de fluide souterrain : aucune entrée « Default » n’est écrite",
+    "ligne": 93
+  },
+  "C18110": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": ".fluid(veryHeavyOil)",
+    "fait": "Very Heavy Oil : sous Europa",
+    "ligne": 286
+  },
+  "C18111": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTUODimensionList.java",
+    "extrait": ".chance(20)",
+    "fait": "Overworld : même poids de 20 pour chaque fluide",
+    "ligne": 131
+  },
+  "C18112": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setDefaultLocalName(\"Raw Oil\")",
+    "fait": "OilMedium s’appelle Raw Oil en jeu",
+    "ligne": 7728
+  },
+  "C18113": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/UndergroundOil.java",
+    "extrait": "-readOrDrainCoefficient / DIVIDER",
+    "fait": "La lecture d’un chunk donne les litres par opération à vitesse 1",
+    "ligne": 119
+  },
+  "C18114": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/UndergroundOil.java",
+    "extrait": "chunkData.getAmount() * (double) readOrDrainCoefficient / DIVIDER",
+    "fait": "Extraction par opération et par chunk : réserve × vitesse ÷ 5 000",
+    "ligne": 94
+  },
+  "C18115": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/UndergroundOil.java",
+    "extrait": "DecreasePerOperationAmount * (double) readOrDrainCoefficient",
+    "fait": "Baisse de la réserve par opération : 5 × vitesse",
+    "ligne": 95
+  },
+  "C18116": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/UndergroundOil.java",
+    "extrait": "0.75f + (tVeinRNG.nextFloat() / 2f)",
+    "fait": "Chaque chunk vaut 75 à 125 % de la moyenne du gisement",
+    "ligne": 145
+  },
+  "C18117": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEAdvSeismicProspector.java",
+    "extrait": "final int oilfieldSize = 8;",
+    "fait": "Advanced Seismic Prospector : lit 3 × 3 gisements de 8 × 8 chunks, minimum et maximum de chacun",
+    "ligne": 167
+  },
+  "C18118": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Oil prospecting area 3x3 oilfields, each is 8x8 chunks",
+    "fait": "Advanced Seismic Prospector : 3 × 3 gisements, explosifs acceptés et lecture par Data Stick",
+    "ligne": 1147
+  },
+  "C18119": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEAdvSeismicProspector.java",
+    "extrait": "isCreativeMode ? 20 : 800",
+    "fait": "Advanced Seismic Prospector : 800 ticks",
+    "ligne": 121
+  },
+  "C18120": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/detrav/items/behaviours/BehaviourDetravToolProspector.java",
+    "extrait": "fStack.amount / 2,",
+    "fait": "Prospector’s Scanner sur la bedrock : affiche la moitié de la valeur du chunk",
+    "ligne": 79
+  },
+  "C18121": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrill2.java",
+    "extrait": "return 2;",
+    "fait": "Fluid Drilling Rig II : 2 × 2 chunks",
+    "ligne": 43
+  },
+  "C18122": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrill2.java",
+    "extrait": "return 3;",
+    "fait": "Fluid Drilling Rig II : Energy Hatch HV au minimum",
+    "ligne": 48
+  },
+  "C18123": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrill3.java",
+    "extrait": "return 4;",
+    "fait": "Fluid Drilling Rig III : 4 × 4 chunks, Energy Hatch EV au minimum",
+    "ligne": 43
+  },
+  "C18124": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrill4.java",
+    "extrait": "return 8;",
+    "fait": "Fluid Drilling Rig IV : 8 × 8 chunks",
+    "ligne": 43
+  },
+  "C18125": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrill4.java",
+    "extrait": "return 5;",
+    "fait": "Fluid Drilling Rig IV : Energy Hatch IV au minimum",
+    "ligne": 48
+  },
+  "C18126": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrill2.java",
+    "extrait": "return ItemList.Casing_CleanStainlessSteel;",
+    "fait": "Fluid Drilling Rig II : Clean Stainless Steel Machine Casing",
+    "ligne": 28
+  },
+  "C18127": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrill3.java",
+    "extrait": "return ItemList.Casing_StableTitanium;",
+    "fait": "Fluid Drilling Rig III : Stable Titanium Machine Casing",
+    "ligne": 28
+  },
+  "C18128": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrill4.java",
+    "extrait": "return ItemList.Casing_RobustTungstenSteel;",
+    "fait": "Fluid Drilling Rig IV : Robust Tungstensteel Machine Casing",
+    "ligne": 28
+  },
+  "C18129": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrillBase.java",
+    "extrait": "(64 * (chunkRangeConfig * chunkRangeConfig)) >> (getMinTier() - 1)",
+    "fait": "Fluid Drilling Rig : durée du cycle selon la zone et le tier minimal",
+    "ligne": 131
+  },
+  "C18130": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrillBase.java",
+    "extrait": "Math.floorDiv(tChunk.chunkXPos, range) * range;",
+    "fait": "La zone de pompage est alignée sur une grille de chunks",
+    "ligne": 645
+  },
+  "C18131": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/fluid-drilling-rig.md",
+    "extrait": "the machine will halt",
+    "fait": "Fluid Drilling Rig : un Programmed Circuit fixe le débit en dessous duquel la foreuse s’arrête",
+    "ligne": 4
+  },
+  "C18132": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrillBase.java",
+    "extrait": "setRuntimeFailureReason(CheckRecipeResultRegistry.FLUID_OUTPUT_FULL);",
+    "fait": "Fluid Drilling Rig : sortie pleine, la foreuse s’arrête",
+    "ligne": 255
+  },
+  "C18133": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "itemOutputs(ItemList.OilDrill2.get(1L))",
+    "fait": "Fluid Drilling Rig II : Assembler HV, avec le Rig I (lignes voisines)",
+    "ligne": 698
+  },
+  "C18134": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "itemOutputs(ItemList.OilDrill3.get(1L))",
+    "fait": "Fluid Drilling Rig III : Assembler EV, avec le Rig II (lignes voisines)",
+    "ligne": 709
+  },
+  "C18135": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "itemOutputs(ItemList.OilDrill4.get(1L))",
+    "fait": "Fluid Drilling Rig IV : Assembler IV, avec le Rig III (lignes voisines)",
+    "ligne": 720
+  },
+  "C18136": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".fluidInputs(Materials.OilLight.getFluid(1_000))",
+    "fait": "Distillation Tower, circuit 9 : 1 000 L de Light Oil, HV, 21 ticks (lignes suivantes)",
+    "ligne": 507
+  },
+  "C18137": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".fluidInputs(Materials.OilMedium.getFluid(1_000))",
+    "fait": "Distillation Tower, circuit 9 : 1 000 L de Raw Oil, HV, 32 ticks (lignes suivantes)",
+    "ligne": 520
+  },
+  "C18138": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".fluidInputs(Materials.Oil.getFluid(1_000))",
+    "fait": "Distillation Tower, circuit 9 : 1 000 L d’Oil, HV, 64 ticks (lignes suivantes)",
+    "ligne": 533
+  },
+  "C18139": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".fluidInputs(Materials.OilHeavy.getFluid(1_000))",
+    "fait": "Distillation Tower, circuit 9 : 1 000 L de Heavy Oil, HV, 5 s (lignes suivantes)",
+    "ligne": 546
+  },
+  "C18140": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.NaphthenicAcid.getFluid(25)",
+    "fait": "Circuit 9 : du Naphthenic Acid en quatrième sortie",
+    "ligne": 525
+  },
+  "C18141": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.SulfuricGas.getGas(600))",
+    "fait": "Raw Oil, circuit 9 : 600 L de Sulfuric Gas, cinquième sortie",
+    "ligne": 526
+  },
+  "C18142": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.SulfuricNaphtha.getFluid(1_500)",
+    "fait": "Raw Oil, circuit 9 : 1 500 L de Sulfuric Naphtha",
+    "ligne": 524
+  },
+  "C18143": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.SulfuricGas.getGas(1600))",
+    "fait": "Light Oil, circuit 9 : 1 600 L de Sulfuric Gas",
+    "ligne": 513
+  },
+  "C18144": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.OilLight.getFluid(100),",
+    "fait": "Circuit 1, 100 L de brut : quatre sorties, sans Naphthenic Acid",
+    "ligne": 653
+  },
+  "C18145": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.SulfuricGas.getGas(120) },",
+    "fait": "Oil, circuit 1 : 100 L en 30 ticks à 96 EU/t (lignes suivantes)",
+    "ligne": 672
+  },
+  "C18146": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".fluidOutputs(Materials.OilHeavy.getFluid(1_500))",
+    "fait": "1 000 L de Very Heavy Oil → 1 500 L de Heavy Oil, 2 400 EU/t",
+    "ligne": 609
+  },
+  "C18147": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": ".fluidInputs(Materials.HeavyFuel.getFluid(1_000))",
+    "fait": "Distillation Tower : 1 000 L de Heavy Fuel → 400 L de Toluene, 400 L de Benzene, 250 L de Phenol, 6 s, HV (lignes suivantes)",
+    "ligne": 766
+  },
+  "C18148": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "Materials.Toluene.getFluid(400)",
+    "fait": "Heavy Fuel à la tour : 400 L de Toluene",
+    "ligne": 768
+  },
+  "C18149": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": "Materials.Phenol.getFluid(250))",
+    "fait": "Heavy Fuel à la tour : 250 L de Phenol",
+    "ligne": 770
+  },
+  "C18150": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/distillation-tower.md",
+    "extrait": "Fluids are output one per layer",
+    "fait": "Distillation Tower : un fluide par étage, dans l’ordre de NEI",
+    "ligne": 1
+  },
+  "C18151": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "if (i >= hatchesByLayer.size()) {",
+    "fait": "Distillation Tower : une sortie sans étage n’a pas de hatch",
+    "ligne": 3226
+  },
+  "C18152": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.NaturalGas.getGas(16_000))",
+    "fait": "Désulfuration : 16 000 L de Natural Gas",
+    "ligne": 200
+  },
+  "C18153": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.SulfuricGas.getGas(16_000))",
+    "fait": "Désulfuration : 16 000 L de Sulfuric Gas",
+    "ligne": 222
+  },
+  "C18154": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.SulfuricNaphtha.getFluid(12_000))",
+    "fait": "Désulfuration : 12 000 L de Sulfuric Naphtha",
+    "ligne": 244
+  },
+  "C18155": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.cell, Materials.HydricSulfide, 1)",
+    "fait": "Désulfuration : 1 cellule de Hydrogen Sulfide par lot",
+    "ligne": 198
+  },
+  "C18156": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(8 * SECONDS)",
+    "fait": "Désulfuration : 8 s",
+    "ligne": 202
+  },
+  "C18157": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "getDistilledWater(10_000))",
+    "fait": "LCR, circuit 11 : 5 000 L de Methane et 10 000 L d’eau distillée",
+    "ligne": 5753
+  },
+  "C18158": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Hydrogen.getGas(40_000))",
+    "fait": "LCR, circuit 11 : 40 000 L d’Hydrogen et 5 000 L de Carbon Dioxide, 10 s, HV",
+    "ligne": 5754
+  },
+  "C18159": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Methane.getGas(750), Materials.Helium.getGas(20) },",
+    "fait": "1 000 L de Refinery Gas non craqué : 750 L de Methane",
+    "ligne": 725
+  },
+  "C18160": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTProxy.java",
+    "extrait": "Materials.Hydrogen.getGas(hydrogenAmount * 800))",
+    "fait": "Oil Cracking Unit : 1 600, 3 200 ou 4 800 L d’Hydrogen pour 1 000 L",
+    "ligne": 1508
+  },
+  "C18161": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTProxy.java",
+    "extrait": ".duration((1 + i) * SECONDS)",
+    "fait": "Oil Cracking Unit : 1, 2 ou 3 s selon le circuit",
+    "ligne": 1510
+  },
+  "C18162": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTProxy.java",
+    "extrait": ".eut(TierEU.RECIPE_HV / 2)",
+    "fait": "Oil Cracking Unit : 240 EU/t",
+    "ligne": 1511
+  },
+  "C18163": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.cracker.io_side=Input/Output Hatches must be on opposite sides!",
+    "fait": "Oil Cracking Unit : entrée et sortie sur des côtés opposés",
+    "ligne": 2575
+  },
+  "C18164": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.mbtt.structure.mega_oil_cracker_input_hatches=",
+    "fait": "Oil Cracking Unit : fluide de craquage au milieu, hydrocarbure sur un côté",
+    "ligne": 2298
+  },
+  "C18165": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/oil-cracker.md",
+    "extrait": "Place the appropriate circuit in the controller or an input bus",
+    "fait": "Oil Cracking Unit : circuit dans le contrôleur ou dans un Input Bus",
+    "ligne": 8
+  },
+  "C18166": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilCracker.java",
+    "extrait": "EU_USAGE_REDUCTION_PERCENT = 10;",
+    "fait": "Oil Cracking Unit : 10 % d’énergie en moins par tier de coil",
+    "ligne": 69
+  },
+  "C18167": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Carbon.getDustTiny(1),",
+    "fait": "Distillation d’un fluide vapocraqué : du Carbon Dust en plus",
+    "ligne": 1043
+  },
+  "C18168": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Octane.getFluid(100),",
+    "fait": "Light Fuel, hydrocraquage léger : 800 L de Naphtha et 100 L d’Octane",
+    "ligne": 1098
+  },
+  "C18169": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.LightFuel.getFluid(600), Materials.Naphtha.getFluid(100),",
+    "fait": "Heavy Fuel, hydrocraquage léger : 600 L de Light Fuel",
+    "ligne": 1150
+  },
+  "C18170": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Toluene.getFluid(80), Materials.Benzene.getFluid(400),",
+    "fait": "Heavy Fuel, vapocraquage sévère : 400 L de Benzene, 80 L de Toluene",
+    "ligne": 1193
+  },
+  "C18171": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.HeavyFuel.getFluid(75), Materials.LightFuel.getFluid(150),",
+    "fait": "Naphtha, vapocraquage léger : onze fluides (lignes suivantes)",
+    "ligne": 1070
+  },
+  "C18172": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Butadiene.getGas(150), Materials.Propane.getGas(15), Materials.Propene.getGas(200),",
+    "fait": "Naphtha, vapocraquage léger : 150 L de Butadiene et 200 L de Propene",
+    "ligne": 1072
+  },
+  "C18173": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Butadiene.getGas(100), Materials.Propane.getGas(30), Materials.Propene.getGas(400),",
+    "fait": "Naphtha, vapocraquage modéré : 400 L de Propene et 100 L de Butadiene",
+    "ligne": 1081
+  },
+  "C18174": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/PyrolyseRecipes.java",
+    "extrait": ".fluidOutputs(Materials.OilHeavy.getFluid(200))",
+    "fait": "Pyrolyse Oven, circuit 11 : 16 bûches → 200 L de Heavy Oil, 16 s, 192 EU/t",
+    "ligne": 121
+  },
+  "C18175": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".itemInputs(new ItemStack(Blocks.soul_sand, 1))",
+    "fait": "Centrifuge : 1 Soul Sand → 200 L d’Oil, 10 s, 12 EU/t (lignes suivantes)",
+    "ligne": 589
+  },
+  "C18176": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingOre.java",
+    "extrait": "Materials.OilHeavy.getFluid(tIsRich ? 4000L : 2000L)",
+    "fait": "Centrifuge : minerai d’Oilsands → 2 000 L de Heavy Oil",
+    "ligne": 76
+  },
+  "C18177": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Tetranitromethane.getFluid(200))",
+    "fait": "Cetane-Boosted Diesel : 10 000 L de Diesel et 200 L de Tetranitromethane, LCR HV",
+    "ligne": 5735
+  },
+  "C18178": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchOutput.java",
+    "extrait": "getITankContainerAtSide(aBaseMetaTileEntity.getFrontFacing())",
+    "fait": "Output Hatch : elle pousse son fluide dans le réservoir placé devant elle",
+    "ligne": 237
+  },
+  "C18179": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Gas.getGas(1_000),",
+    "fait": "Distillation du Refinery Gas brut : 240 ticks à 120 EU/t (lignes suivantes)",
+    "ligne": 723
+  },
+  "C18180": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/logic/ProcessingLogic.java",
+    "extrait": "// Recipe failed in interesting way, so remember that and continue searching",
+    "fait": "Une recette bloquée ne bloque pas les autres : la machine essaie la suivante",
+    "ligne": 446
+  },
+  "C18181": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockmachines.multimachine.cracker.name=Oil Cracking Unit",
+    "fait": "Nom en jeu : Oil Cracking Unit",
+    "ligne": 10772
+  },
+  "C18182": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidInputs(Materials.Butane.getGas(320))",
+    "fait": "Centrifuge : 320 L de Butane → 370 L de LPG (lignes suivantes)",
+    "ligne": 714
+  },
+  "C18183": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.NaphthenicAcid",
+    "fait": "Le Naphthenic Acid sert au Cobalt(II) Naphthenate",
+    "ligne": 1026
+  },
+  "Q18100": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/HeresSomeOil-AAAAAAAAAAAAAAAAAAALqg==.json",
+    "extrait": "not a required path for progression in the pack",
+    "fait": "Le pétrole n’est pas obligatoire",
+    "ligne": 25
+  },
+  "Q18101": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/LargestOilDrain-AAAAAAAAAAAAAAAAAAALzA==.json",
+    "extrait": "draw from the same pool, and exhaust it together",
+    "fait": "Plusieurs foreuses sur un gisement le vident ensemble",
+    "ligne": 20
+  },
+  "Q18102": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/LargestOilDrain-AAAAAAAAAAAAAAAAAAALzA==.json",
+    "extrait": "becomes even easier with Ender Tanks, which are unlocked in this tier",
+    "fait": "Ender Tanks accessibles en IV",
+    "ligne": 20
+  },
+  "Q18103": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/UsingAlltheFract-AAAAAAAAAAAAAAAAAAALuQ==.json",
+    "extrait": "lightly hydro-cracking is the best source for Octane",
+    "fait": "Octane : Light Fuel hydrocraqué légèrement",
+    "ligne": 20
+  },
+  "Q18104": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/DistilledHeavyFu-AAAAAAAAAAAAAAAAAAALvQ==.json",
+    "extrait": "the other two are core chemicals for required progression in HV and EV",
+    "fait": "Toluene et Phenol : à garder pour la progression",
+    "ligne": 20
+  },
+  "Q18105": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/MoreOilOptions-AAAAAAAAAAAAAAAAAAALuA==.json",
+    "extrait": "gives 60% of the input amount as Light Fuel",
+    "fait": "Heavy Fuel hydrocraqué légèrement : 60 % de Light Fuel",
+    "ligne": 20
+  },
+  "Q18106": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/ImprovedOilCrack-AAAAAAAAAAAAAAAAAAALxA==.json",
+    "extrait": "you can wall-share Oil Crackers",
+    "fait": "Les Oil Cracking Units peuvent partager leurs parois et leurs coils",
+    "ligne": 20
+  },
+  "Q18107": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/RawGasoline-AAAAAAAAAAAAAAAAAAALxg==.json",
+    "extrait": "Raw Gasoline is 80% Naphtha",
+    "fait": "Raw Gasoline : 80 % de Naphtha",
+    "ligne": 20
+  },
+  "Q18108": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/MoreOilOptions-AAAAAAAAAAAAAAAAAAALuA==.json",
+    "extrait": "Oilsands Ore, which is found in rare veins at high altitudes",
+    "fait": "Oilsands : veines rares, en altitude",
+    "ligne": 20
+  },
+  "Q18109": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/ImprovedOilCrack-AAAAAAAAAAAAAAAAAAALxA==.json",
+    "extrait": "the discount caps at 50% with HSS-G coils",
+    "fait": "Remise de 50 % avec des coils HSS-G",
+    "ligne": 20
+  },
+  "Q18110": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/SuperDistillatio-AAAAAAAAAAAAAAAAAAALzw==.json",
+    "extrait": "this multi runs faster than the DT by doing parallels",
+    "fait": "Dangote Distillus : la tour en parallèle, plus tard",
+    "ligne": 20
+  },
+  "Q18112": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/MoreHydrogen-AAAAAAAAAAAAAAAAAAALtQ==.json",
+    "extrait": "a slow and inefficient process",
+    "fait": "Électrolyse de l’eau : lente",
+    "ligne": 20
+  }
+}

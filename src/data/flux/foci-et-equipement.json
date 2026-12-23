@@ -1,0 +1,46 @@
+{
+  "flux-foci-baguettes": {
+    "titre": "L’ordre des baguettes",
+    "alt": "La baguette Greatwood passe du fer à l’or, puis paie un Scepter Greatwood. Ce Scepter passe à l’or, et avec les Goggles il paie un Scepter élémentaire.",
+    "noeuds": {
+      "gwfer": { "t": "Baguette Greatwood", "s": "Iron Caps, 20 vis", "g": "entree" },
+      "gwor": { "t": "Baguette Greatwood", "s": "Gold Caps, 30 vis" },
+      "scfer": { "t": "Scepter Greatwood", "s": "Iron Caps, 40 vis" },
+      "foci": { "t": "Garde-la", "s": "elle porte tes foci", "g": "sortie" },
+      "scor": { "t": "Scepter Greatwood", "s": "Gold Caps, 60 vis" },
+      "gog": { "t": "Goggles of Revealing", "s": "5 % de remise", "g": "verrou" },
+      "elem": { "t": "Scepter élémentaire", "s": "Iron Caps, 84 vis" },
+      "fin": { "t": "Scepter élémentaire", "s": "Gold Caps, 112 vis", "g": "produit" }
+    },
+    "liens": [["gwfer", "gwor", "échange"], ["gwor", "scfer", "paie"], ["gwor", "foci"], ["scfer", "scor", "échange"], ["scor", "gog"], ["gog", "elem"], ["elem", "fin", "échange"]]
+  },
+  "flux-foci-choix": {
+    "titre": "Quel focus pour quel besoin",
+    "alt": "Une machine en panne appelle le focus Maintenance, un bloc à remplacer appelle Equal Trade. Portable Hole traverse un mur et Excavation creuse à distance.",
+    "noeuds": {
+      "besoin": { "t": "Ton besoin", "g": "choix" },
+      "panne": { "t": "Machine en panne", "g": "entree" },
+      "coils": { "t": "Coils à changer", "g": "entree" },
+      "mur": { "t": "Mur à traverser", "g": "entree" },
+      "creuse": { "t": "Bloc à miner", "g": "entree" },
+      "maint": { "t": "Maintenance", "s": "utile", "g": "produit" },
+      "trade": { "t": "Equal Trade", "s": "utile", "g": "produit" },
+      "hole": { "t": "Portable Hole", "s": "facultatif", "g": "sortie" },
+      "exca": { "t": "Excavation", "s": "facultatif", "g": "sortie" }
+    },
+    "liens": [["besoin", "panne"], ["besoin", "coils"], ["besoin", "mur"], ["besoin", "creuse"], ["panne", "maint"], ["coils", "trade"], ["mur", "hole"], ["creuse", "exca"]]
+  },
+  "flux-foci-recharge": {
+    "titre": "Du node à la baguette",
+    "alt": "Le node remplit le Wand Recharge Pedestal, qui remplit la baguette ou le Vis Amulet. Un réseau de Vis Relays alimente aussi le piédestal, l’amulette et le Focal Manipulator.",
+    "noeuds": {
+      "node": { "t": "Node", "s": "source de vis", "g": "entree" },
+      "relais": { "t": "Vis Relays", "s": "réseau de centivis" },
+      "pied": { "t": "Recharge Pedestal", "s": "tire le vis proche" },
+      "manip": { "t": "Focal Manipulator", "s": "améliore un focus", "g": "sortie" },
+      "amul": { "t": "Vis Amulet", "s": "réserve portée" },
+      "bag": { "t": "Baguette pleine", "g": "produit" }
+    },
+    "liens": [["node", "relais"], ["node", "pied"], ["relais", "pied"], ["relais", "manip"], ["relais", "amul"], ["pied", "amul"], ["pied", "bag"], ["amul", "bag", "lent"]]
+  }
+}

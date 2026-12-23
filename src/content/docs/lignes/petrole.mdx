@@ -1,0 +1,291 @@
+---
+title: Pétrole et distillation
+description: Trouver un gisement, pomper, distiller, désulfurer et craquer le pétrole dans GTNH 2.9.3, puis tenir la chaîne en continu avec AE2 en EV.
+---
+
+import Flux from '../../../components/Flux.astro';
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : tirer d'un seul brut du Diesel, de l'Ethylene pour les plastiques, du Benzene, du Toluene et du Phenol.
+- **Tier conseillé** : la première Distillery se fait en MV, voir [Progression MV](/progression/mv/). La chaîne continue décrite ici vise l'EV.
+- **Prérequis** : une Distillation Tower, un Large Chemical Reactor (LCR) et un réseau AE2. Le LCR est un réacteur multibloc qui travaille en fluides.
+- **À retenir** : choisis le brut selon le produit voulu. Prévois une issue pour chaque fraction, sinon la tour s'arrête.<Ref id="Q3865" />
+
+Le pétrole n'est pas obligatoire pour progresser.<Ref id="Q18100" /> Les autres sources sont comparées dans [Sans pétrole](#sans-pétrole).
+
+## Trouver le gisement
+
+Un gisement couvre 8 × 8 chunks et ne contient qu'un seul fluide.<Ref id="C3693" /> Dans l'Overworld, cinq fluides ont la même chance de sortir :<Ref id="C18100 C18111" />
+
+| Fluide | Moyenne maximale du gisement | Source |
+|---|---|---|
+| Oil | 625 | <Ref id="C18106 C18107" /> |
+| Raw Oil | 625 | <Ref id="C18104 C18107 C18112" /> |
+| Heavy Oil | 625 | <Ref id="C18105 C18107" /> |
+| Light Oil | 350 | <Ref id="C18102 C18103" /> |
+| Natural Gas | 350 | <Ref id="C18101 C18102" /> |
+
+Il n'y a rien sous le Nether ni sous l'End.<Ref id="C18108" /> Une dimension personnelle n'est pas dans la liste : tu n'y trouveras pas de pétrole.<Ref id="C18109" /> Pompe dans l'Overworld et transporte. Un serveur peut avoir changé ces réglages.
+
+1. **Pose un Advanced Seismic Prospector.** Il lit 3 × 3 gisements d'un coup.<Ref id="C18117 C18118" />
+2. **Fais un clic droit avec un explosif** : 16 TNT, 8 ITNT, 4 Glyceryl Trinitrate ou 2 Powder Barrels.<Ref id="C18118" /> Attends 40 s.<Ref id="C18119" />
+3. **Fais un clic droit avec un seul Data Stick**, puis scanne-le et imprime-le pour lire le résultat.<Ref id="C18118" />
+4. **Lis les deux nombres** de chaque gisement : son chunk le plus pauvre et son chunk le plus riche.<Ref id="C18117" />
+5. **Vise le meilleur chunk.** Chaque chunk vaut entre 75 et 125 % de la moyenne.<Ref id="C18116" /> En EV, un clic droit sur la bedrock avec le Prospector's Scanner affiche la **moitié** de la valeur du chunk, sans nommer le fluide.<Ref id="C18120" /> L'essai réussit 72 fois sur 100.<Ref id="C14822 C14823" />
+
+Ce nombre, noté **N** plus bas, est le nombre de litres par opération, à vitesse 1.<Ref id="C18113" /> Il suffit pour prévoir ton débit.
+
+## Quel brut pour quel besoin
+
+<Flux id="flux-petrole-brut" legende="Le brut décide du produit principal. Les litres sont donnés pour 1 000 L de brut." />
+
+La Distillation Tower rend, pour 1 000 L et avec le circuit 9 :
+
+| Brut | Sulfuric Heavy Fuel | Sulfuric Light Fuel | Sulfuric Naphtha | Naphthenic Acid | Sulfuric Gas | Durée en HV | Source |
+|---|---|---|---|---|---|---|---|
+| Oil | 300 L | 1 000 L | 400 L | 50 L | 1 200 L | 3,2 s | <Ref id="C18138" /> |
+| Raw Oil | 100 L | 500 L | 1 500 L | 25 L | 600 L | 1,6 s | <Ref id="C18137 C18140 C18141 C18142" /> |
+| Heavy Oil | 1 000 L | 450 L | 150 L | 50 L | 600 L | 5 s | <Ref id="C18139" /> |
+| Light Oil | 70 L | 130 L | 200 L | 15 L | 1 600 L | 1,05 s | <Ref id="C18136 C18143" /> |
+
+- **Oil** : le brut du Diesel. *Calcul : 1 000 L de Light Fuel et 200 L de Heavy Fuel donnent 1 200 L de Diesel.*<Ref id="C5471" />
+- **Raw Oil** : le brut des plastiques. *Calcul : 600 × 1,2 × 0,3 + 1 500 × 1,2 × 0,5 = 1 116 L d'Ethylene*, si tu craques tout le gaz et tout le Naphtha à la vapeur.<Ref id="C7030 C7032 C7043" /> Le même calcul donne 672 L pour l'Oil, 696 L pour le Light Oil et 306 L pour le Heavy Oil.
+- **Heavy Oil** : le brut du Toluene, du Benzene et du Phenol, tous tirés du Heavy Fuel.
+- **Light Oil** : le brut du gaz.
+- **Natural Gas** : pas de tour. La désulfuration le change directement en Refinery Gas, litre pour litre.<Ref id="C18152" />
+
+Le Very Heavy Oil se trouve sous Europa, bien plus tard.<Ref id="C18110" /> 1 000 L en donnent 1 500 de Heavy Oil.<Ref id="C18146" />
+
+## Pomper
+
+En jeu, la machine s'appelle **Fluid Drilling Rig**. Sa structure est la même à chaque tier : 15 cadres, 7 à 8 casings, une seule Energy Hatch.<Ref id="C3685 C3686 C3687" /> Le schéma est dans [Progression MV](/progression/mv/).
+
+| Rig | Zone | Energy Hatch minimale | Casing | EU/t | Débit, en L/s | Source |
+|---|---|---|---|---|---|---|
+| I | 1 chunk | MV | Solid Steel | 112 | 1,25 × N | <Ref id="C3691 C3688" /> |
+| II | 2 × 2 | HV | Clean Stainless Steel | 448 | 5 × N | <Ref id="C18121 C18122 C18126" /> |
+| III | 4 × 4 | EV | Stable Titanium | 1 792 | 20 × N | <Ref id="C18123 C18127" /> |
+| IV | 8 × 8, tout le gisement | IV | Robust Tungstensteel | 7 168 | 80 × N | <Ref id="C18124 C18125 C18128" /> |
+
+*Calcul : à son tier minimal, chaque Rig fait un cycle de 8 ticks à vitesse 0,5, soit 2,5 × 0,5 × N par chunk et par seconde.*<Ref id="C18129 C3690 C3689 C18114" />
+
+- **Chaque Rig se fabrique avec le précédent**, à l'Assembler : le II en HV, le III en EV, le IV en IV.<Ref id="C18133 C18134 C18135" />
+- **Un tier d'Energy Hatch en plus** divise le cycle par deux et ajoute 0,25 de vitesse.<Ref id="C3689 C3690" /> *Calcul : un Rig II en EV passe de 5 × N à 15 × N, pour 1 792 EU/t.*
+- **La zone suit une grille.** Elle n'est pas centrée sur la foreuse.<Ref id="C18130" /> Un Rig III couvre donc un quart exact du gisement.
+- **Deux foreuses sur les mêmes chunks partagent la réserve** : elles la vident plus vite, sans en tirer davantage.<Ref id="Q18101" />
+
+**Le gisement s'épuise.** Chaque opération retire 5 × vitesse à la réserve du chunk.<Ref id="C18115" /> Au tier minimal, le débit tombe de moitié après 400 × N secondes.
+*Calcul pour N = 200 : 1 000 × 200 opérations ÷ 2,5 par seconde = 80 000 s, soit 22 h. Un chunk rend en tout 500 × N², soit 20 millions de litres.*
+
+Un Programmed Circuit dans la foreuse l'arrête quand le débit par opération passe sous son numéro.<Ref id="C18131" /> Tu sais ainsi quand déménager.
+
+**Rapporter le brut.** La foreuse s'arrête quand sa sortie est pleine : rien ne se perd.<Ref id="C18132" /> Place un Super Tank devant l'Output Hatch, qui pousse elle-même dans le réservoir d'en face.<Ref id="C18178" /> Lis-le avec un ME Fluid Storage Bus, puis passe par un Quantum Bridge vers ta dimension.<Ref id="C2121 Q1100" /> Le montage du pont est dans [Relier des bases](/ae2/relier-des-bases/). En IV, les Ender Tanks simplifient ce trajet :<Ref id="Q18102" /> un Ender Tank pousse 2 000 L/s par face.<Ref id="C14456" />
+
+## Distiller : Distillery ou tour
+
+<Flux id="flux-petrole-chaine" legende="La raffinerie complète. L'hydrogène entre à la désulfuration, le soufre en sort." />
+
+| Critère | Distillery | Distillation Tower |
+|---|---|---|
+| Fractions par recette | Une seule, choisie au circuit<Ref id="C3663 Q3617" /> | Toutes à la fois |
+| Puissance pour l'Oil | 24 EU/t<Ref id="C3664 C18145" /> | 96 EU/t au circuit 1, 480 EU/t au circuit 9<Ref id="C18145 C18138" /> |
+| Bon usage | Un seul produit, petit débit | Dès que tu utilises deux fractions <Conseil /> |
+
+La tour sort **un fluide par étage**, dans l'ordre de NEI.<Ref id="C18150 Q3827" /> La base n'en sort aucun. Compte donc un bloc de plus que le nombre de fluides :
+
+| Recette | Fluides | Hauteur | Source |
+|---|---|---|---|
+| Heavy Fuel | 3 | 4 blocs | <Ref id="C18147" /> |
+| Brut, circuit 1 | 4 | 5 blocs | <Ref id="C18144" /> |
+| Brut, circuit 9 | 5 | 6 blocs | <Ref id="C18138" /> |
+| Refinery Gas craqué à la vapeur | 5 | 6 blocs | <Ref id="C7029 C7030" /> |
+| Naphtha craqué à la vapeur | 11 | 12 blocs | <Ref id="C18171" /> |
+
+Une tour trop basse n'a pas de hatch pour les derniers fluides.<Ref id="C18151" /> La tour de 5 blocs de [Progression HV](/progression/hv/) marche donc avec le circuit 1. Ajoute un étage pour passer au circuit 9 : en HV, il traite 312 L/s d'Oil au lieu de 133.
+*Calcul : 1 000 L ÷ 3,2 s = 312 L/s ; au circuit 1, 100 L en 30 ticks, puis 15 ticks après un overclock, soit 133 L/s.*<Ref id="C2053" />
+
+## Désulfurer
+
+Les quatre fractions sortent soufrées. Le circuit 4 les nettoie avec 2 000 L d'Hydrogen par lot, en 8 s et en LV.<Ref id="C3669 C3670 C18156" /> Chaque lot rend 1 000 L de Hydrogen Sulfide.<Ref id="C18155" />
+
+| Fraction | Taille d'un lot | Source |
+|---|---|---|
+| Sulfuric Gas, Natural Gas | 16 000 L | <Ref id="C18152 C18153" /> |
+| Sulfuric Naphtha | 12 000 L | <Ref id="C18154" /> |
+| Sulfuric Light Fuel | 12 000 L | <Ref id="C3667" /> |
+| Sulfuric Heavy Fuel | 8 000 L | <Ref id="C3668" /> |
+
+Un seul LCR suffit pour les quatre. Il remplace les cellules par des fluides.<Ref id="C7028" /> S'il ne peut pas lancer une recette, il essaie la suivante.<Ref id="C18180" />
+*Calcul pour 1 000 L d'Oil : 75 + 167 + 67 + 150 = 459 L d'Hydrogen.*
+
+<Flux id="flux-petrole-hydrogene" legende="L'hydrogène vient du Methane de ton propre gaz. Seule l'eau distillée arrive de l'extérieur." />
+
+L'électrolyse de l'eau est lente.<Ref id="Q18112" /> En HV, change plutôt ton Methane en Hydrogen au LCR, circuit 11 : 5 000 L de Methane et 10 000 L de Distilled Water donnent 40 000 L d'Hydrogen en 10 s.<Ref id="C18157 C18158" /> Le Refinery Gas distillé sans craquage rend 750 L de Methane pour 1 000 L.<Ref id="C18159 C18179" />
+Garde l'électrolyse pour démarrer : la boucle a besoin d'un premier stock d'Hydrogen.
+
+Le Hydrogen Sulfide n'est pas un déchet : il devient du Sulfuric Acid.<Ref id="Q7011 C7052 C7053" /> Détails dans [Plastiques](/lignes/plastiques/).
+
+## Craquer
+
+Craquer, c'est casser une fraction en molécules plus légères. Il faut ensuite distiller le résultat. L'**Oil Cracking Unit** rend plus que le Chemical Reactor : 50 % de fluide en plus à la vapeur, 25 % à l'hydrogène, avec 20 % d'hydrogène en moins.<Ref id="C18181 C3856 C3857 C3858" />
+
+<Schema id="petrole-cracker" legende="Le fluide de craquage entre par le milieu, l'hydrocarbure par un côté. La sortie est sur le côté opposé." />
+
+1. **Monte 16 coils et 18 à 20 casings.**<Ref id="C3850 C3851" /> L'intérieur reste vide.
+2. **Mets l'Input Hatch de vapeur ou d'hydrogène dans la colonne du milieu**, et celle de l'hydrocarbure sur un côté.<Ref id="C18164" />
+3. **Mets l'Output Hatch sur le côté opposé.**<Ref id="C18163" />
+4. **Pose le circuit dans le contrôleur** ou dans un Input Bus.<Ref id="C18165" />
+
+| Circuit | Intensité | Durée | Vapeur, pour 1 000 L | Hydrogen, pour 1 000 L |
+|---|---|---|---|---|
+| 1 | Lightly | 1 s | 1 000 L | 1 600 L |
+| 2 | Moderately | 2 s | 1 000 L | 3 200 L |
+| 3 | Severely | 3 s | 1 000 L | 4 800 L |
+
+La recette coûte 240 EU/t.<Ref id="C7042 C18160 C18161 C18162" /> Chaque tier de coil retire 10 %, jusqu'à 50 % avec du HSS-G.<Ref id="C18166 Q18109" /> Deux unités voisines peuvent partager une paroi et ses coils.<Ref id="Q18106" />
+
+**Quel craquage pour quel but.** Sorties pour 1 000 L de fluide craqué :
+
+| Tu veux | Craque | Tu obtiens surtout | Source |
+|---|---|---|---|
+| Ethylene, tour courte | Refinery Gas, vapeur, circuit 3 | 300 L d'Ethylene, 700 L de Methane | <Ref id="C7029 C7030 Q7010" /> |
+| Ethylene et Propene | Naphtha, vapeur, circuit 3 | 500 L d'Ethylene, 300 L de Propene | <Ref id="C7031 C7032 C7034" /> |
+| Plus de Propene | Naphtha, vapeur, circuit 2 | 400 L de Propene, 100 L de Butadiene | <Ref id="C18173" /> |
+| Plus de Butadiene | Naphtha, vapeur, circuit 1 | 150 L de Butadiene, 200 L de Propene | <Ref id="C18172" /> |
+| Benzene | Heavy Fuel, vapeur, circuit 3 | 400 L de Benzene, 80 L de Toluene | <Ref id="C18170" /> |
+| Plus de Light Fuel | Heavy Fuel, hydrogène, circuit 1 | 600 L de Light Fuel | <Ref id="C18169 Q18105" /> |
+| Octane | Light Fuel, hydrogène, circuit 1 | 100 L d'Octane, 800 L de Naphtha | <Ref id="C18168 Q18103" /> |
+
+:::caution[Le Carbon Dust]
+Un fluide craqué à la vapeur rend aussi un peu de Carbon Dust à la distillation.<Ref id="C18167" /> Ajoute un Output Bus à cette tour.
+:::
+
+## À quoi sert chaque produit
+
+| Produit | Premier usage | Surplus |
+|---|---|---|
+| Light Fuel | Diesel, 5 pour 1 de Heavy Fuel<Ref id="C5471" /> | Octane, par hydrocraquage<Ref id="Q18103" /> |
+| Heavy Fuel | À la tour : 400 L de Toluene, 400 L de Benzene et 250 L de Phenol pour 1 000 L<Ref id="C18147 C18148 C18149" /> | Light Fuel, par hydrocraquage<Ref id="C18169" /> |
+| Naphtha | Ethylene et Propene ; Raw Gasoline, qui en contient 80 %<Ref id="Q18107" /> | Gas Turbine, 220 EU par litre<Ref id="C5404" /> |
+| Refinery Gas | Ethylene, Methane | Gas Turbine, 160 EU par litre<Ref id="C5403" /> |
+| Butane | LPG : 320 L en donnent 370, à la Centrifuge<Ref id="C18182" /> | Gas Turbine, une fois en LPG : 320 EU par litre<Ref id="C5406" /> |
+| Diesel | Large Combustion Engine | Cetane-Boosted Diesel, avec du Tetranitromethane<Ref id="C18177" /> |
+| Naphthenic Acid | Cobalt(II) Naphthenate<Ref id="C18183" /> | Petit stock, puis destruction <Conseil /> |
+
+Le Heavy Fuel ne se craque donc pas forcément : sa distillation directe rend déjà trois produits. Garde le Toluene et le Phenol pour la chimie.<Ref id="Q18104" /> Le choix du carburant est traité dans [Gaz et turbines](/energie/gaz-et-turbines/), celui du plastique dans [Plastiques](/lignes/plastiques/).
+
+## Sans pétrole
+
+| Source | Ce que tu obtiens | Quand la choisir |
+|---|---|---|
+| Oil Berry | 100 L d'Oil par baie<Ref id="C7898" /> | Le meilleur remplaçant : sans fin et sans prospection. Voir [Graines](/cultures/graines/) <Conseil /> |
+| Abeille Oil | Des Comb Oil, puis de l'Oil et du Heavy Oil<Ref id="C13095 C13096" /> | Si ton rucher tourne déjà. Voir [Quelles abeilles](/abeilles/lesquelles/) <Conseil /> |
+| Bois, par le Wood Tar | Benzene<Ref id="Q3622" /> | Pour l'énergie. Voir [Gaz et turbines](/energie/gaz-et-turbines/) |
+| Bois, Pyrolyse Oven, circuit 11 | 200 L de Heavy Oil pour 16 bûches<Ref id="C18174" /> | Rarement : le rendement est faible <Conseil /> |
+| Oilsands | 2 000 L de Heavy Oil par minerai, à la Centrifuge<Ref id="C18176" /> | Si tu croises la veine, rare et en altitude<Ref id="Q18108" /> |
+| Soul Sand | 200 L d'Oil par bloc, à la Centrifuge<Ref id="C18175" /> | Pour dépanner <Conseil /> |
+| Natural Gas | Refinery Gas, sans tour<Ref id="C18152" /> | Si tu ne veux que de l'Ethylene ou du Methane <Conseil /> |
+
+L'Oil Berry et l'abeille Oil donnent de l'Oil : la suite de la chaîne ne change pas. Tu peux donc raffiner dans ta dimension personnelle sans rien transporter.
+
+## Montage AE2 en continu
+
+Ne passe pas par des patterns. Le brut entre sans arrêt, et des réservoirs bornent chaque produit.
+
+<Schema id="petrole-tour" legende="Chaque Output Hatch pousse dans son Super Tank. Le réseau, en cyan, lit les cinq réservoirs : cinq canaux." />
+
+1. **Colle un Super Tank devant chaque Output Hatch** de la tour. La hatch le remplit seule.<Ref id="C18178" /> Tourne la face avant du tank ailleurs : elle refuse l'entrée.<Ref id="C2111" />
+2. **Verrouille chaque tank** sur son fluide.<Ref id="C2114 C2117" />
+3. **Pose un ME Fluid Storage Bus sur chaque tank**, en Extract Only. Le réseau lit le fluide et n'y range rien.<Ref id="C2121 C5507" />
+4. **Alimente la tour** par un ME Fluid Export Bus réglé sur le brut, posé contre l'Input Hatch.<Ref id="C2126 C719" /> Mets le circuit 9 dans la tour.
+5. **Alimente le LCR de désulfuration** de la même façon : une Input Hatch par fraction, une pour l'Hydrogen, circuit 4.
+6. **Range les fluides propres** dans d'autres tanks verrouillés, montés comme à l'étape 1.
+7. **Branche les consommateurs** sur ces tanks : LCR du Diesel, Oil Cracking Unit, turbines.
+
+Si un tank soufré monte sans cesse, ajoute des Acceleration Cards au bus d'export du LCR. <Conseil />
+Un câble porte cinq canaux ici. La tour du Naphtha craqué en demande onze : relie-la à un réseau avec contrôleur. Les réglages de ligne sont détaillés dans [Intégrer au réseau](/lignes/integrer-au-reseau/).
+
+### Le trop-plein
+
+Quand un tank est plein, sa hatch se remplit, puis la tour s'arrête.<Ref id="Q3865" /> C'est une bonne sécurité, mais une seule fraction inutile bloque alors toutes les autres.
+
+<Flux id="flux-petrole-trop-plein" legende="Une question à poser pour chaque fraction, avant de lancer la tour." />
+
+- **Brûle** le Refinery Gas et le Naphtha en trop dans des turbines.
+- **Craque** le Heavy Fuel en trop en Light Fuel.
+- **Détruis** seulement le Naphthenic Acid : règle son tank sur Overflow Voiding Mode.<Ref id="C2115" />
+- **Laisse la tour s'arrêter** quand le produit principal est plein. C'est le but.
+
+Les réglages de tank et de redstone sont dans [Réserves de liquides](/montages/reserves-de-liquides/).
+
+## Dimensionner en EV
+
+Débits d'une machine avec une seule Energy Hatch :
+
+| Machine | HV | EV | Source |
+|---|---|---|---|
+| Tour, Oil, circuit 9 | 312 L/s | 625 L/s | <Ref id="C18138 C2053" /> |
+| Tour, Raw Oil, circuit 9 | 625 L/s | 1 250 L/s | <Ref id="C18137 C2053" /> |
+| Tour, Heavy Oil, circuit 9 | 200 L/s | 400 L/s | <Ref id="C18139 C2053" /> |
+| Oil Cracking Unit, vapeur, circuit 3 | 333 L/s, rend 400 | 667 L/s, rend 800 | <Ref id="C7043 C18161 C18162" /> |
+| Tour, fluide craqué | 333 L/s | 667 L/s | <Ref id="C7029 C2053" /> |
+| LCR, désulfuration d'un lot de 12 000 L | 24 000 L/s | inutile | <Ref id="C18156 C7185" /> |
+
+**Exemple : une tour d'Oil en EV, pour du Diesel.** Elle avale 625 L/s de brut.
+
+| Poste | Besoin ou production | Machine |
+|---|---|---|
+| Brut | 625 L/s | Un Rig III dès N = 32, ou un Rig II en HV dès N = 125 |
+| Hydrogen | 287 L/s | Un LCR HV, qui en sort 4 000 L/s |
+| Methane pour cet Hydrogen | 36 L/s | 48 L/s de Refinery Gas, distillés à part |
+| Diesel | 750 L/s | Un LCR HV, qui en sort 4 800 L/s |
+| Refinery Gas restant | 702 L/s | Une Oil Cracking Unit EV, ou des turbines |
+| Naphtha | 250 L/s | Une Oil Cracking Unit HV, ou des turbines |
+
+*Calculs : 625 × 0,459 = 287 ; 287 ÷ 8 = 36 ; 36 ÷ 0,75 = 48 ; 625 × 1,2 = 750 ; 625 × 1,2 − 48 = 702 ; 625 × 0,4 = 250.*
+
+750 L/s de Diesel nourrissent quatre Large Combustion Engines avec oxygène, soit 24 576 EU/t.<Ref id="C5409 C5479 C5494" />
+*Calcul : 2 × 2 048 ÷ 480 = 8,53 L par tick, soit 171 L/s par moteur ; 750 ÷ 171 = 4,4.*
+
+Commence avec une seule tour d'Oil. Ajoute l'Oil Cracking Unit et la tour de 12 blocs quand les plastiques réclament de l'Ethylene. <Conseil /> Plus tard, le Dangote Distillus remplace plusieurs tours : il traite des recettes en parallèle.<Ref id="Q18110" />
+
+<Recommande>
+
+- **Prospecter avant de choisir la chaîne.** Le brut trouvé décide du produit principal. <Conseil />
+- **Une tour de 6 blocs avec le circuit 9**, plutôt que deux tours de 5 blocs.<Ref id="C18138 C18145" />
+- **Un Rig III en EV.** Il couvre 16 chunks et nourrit une tour même sur un gisement pauvre.<Ref id="C18123" />
+- **L'Hydrogen tiré du Methane**, pour ne pas aligner les Electrolyzers.<Ref id="C18158" />
+- **Un tank verrouillé par fluide**, soufré ou propre.<Ref id="C2114" />
+
+</Recommande>
+
+<AEviter>
+
+- **Chercher du pétrole dans ta dimension personnelle.** Il n'y en a pas.<Ref id="C18109" />
+- **Craquer au Chemical Reactor** une fois l'Oil Cracking Unit faite : il rend 800 L au lieu de 1 200 à la vapeur.<Ref id="C3680 C7043" />
+- **Activer la destruction sur toute la tour.** Tu perdrais aussi les fractions utiles.<Ref id="Q3865" />
+- **Brûler le Toluene et le Phenol.** La progression HV et EV en demande.<Ref id="Q18104" />
+- **Ajouter une foreuse sur un gisement presque vide.** Elle partage la même réserve.<Ref id="Q18101" />
+
+</AEviter>
+
+## Pièges et pannes
+
+- **La tour refuse de démarrer.** Compte ses étages : un par fluide, plus la base. Vérifie aussi le numéro du circuit.<Ref id="C18150" />
+- **La tour s'arrête.** Un tank est plein. Cherche lequel avant d'ajouter des machines.<Ref id="Q3865" />
+- **Le cracker ne se forme pas.** L'entrée et la sortie de l'hydrocarbure doivent être sur des côtés opposés.<Ref id="C18163" />
+- **La désulfuration s'arrête.** Il manque de l'Hydrogen, ou le Hydrogen Sulfide n'a plus de place.
+- **La foreuse s'arrête.** Sa sortie est pleine, ou son débit est passé sous le numéro du circuit.<Ref id="C18132 C18131" />
+- **La foreuse est à ciel ouvert.** Protège-la de la pluie, avec son alimentation.<Ref id="Q3620" />
+- **Le débit baisse de jour en jour.** C'est normal : la réserve diminue.<Ref id="C18115" /> Relance le prospecteur sur le gisement voisin.
+
+## Sources
+
+<Sources />

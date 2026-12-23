@@ -29,7 +29,7 @@ export function lireVue(schema, vue) {
     if (!table[s]) throw new Error(`symbole inconnu « ${s} »`);
     const c = { x, y, z, ...lireSymbole(table[s]) };
     const def = objets[c.objet];
-    cases.set(cle(x, y, z), { ...c, def: { ...def, nom: schema.noms?.[s] ?? def.nom }, charge: 0, servis: 0 });
+    cases.set(cle(x, y, z), { ...c, symbole: s, def: { ...def, nom: schema.noms?.[s] ?? def.nom }, charge: 0, servis: 0 });
   };
   vue.etages.forEach((grille, y) => grille.forEach((l, z) => [...l].forEach((s, x) => poser(x, y, z, s))));
   for (const a of vue.ajouts ?? []) poser(a.x, a.y, a.z, a.s);

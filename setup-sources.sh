@@ -22,6 +22,8 @@ for V in "$VERSION"; do
     echo "[$V] $M : $TAG"
   done
 done
+# Seulement pour une texture (npm run textures) ; Chisel n’est pas dans la liste ci-dessus.
+[ -d textures/Chisel ] || git clone -q -c advice.detachedHead=false --depth 1 -b 2.17.39-GTNH "$ORG/Chisel.git" textures/Chisel
 [ -d DreamAssemblerXXL ] || git clone -q --depth 1 --filter=blob:none --sparse "$ORG/DreamAssemblerXXL.git"
 git -C DreamAssemblerXXL sparse-checkout set "releases/changelogs" "releases/curated changelogs"
 [ -d GTNH-Translations ] || git clone -q --depth 1 --filter=blob:none --sparse "$ORG/GTNH-Translations.git"

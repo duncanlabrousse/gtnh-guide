@@ -1,0 +1,297 @@
+---
+title: "Cultures biologiques : Bio Lab et Bacterial Vat"
+description: "Bio Lab, cultures, plasmides et Bacterial Vat en 2.9.3 : forme de la cuve, verre, Radio Hatch, tampon à moitié plein, milieu de culture pour le Wetware et automatisation AE2."
+---
+
+import Flux from '../../../components/Flux.astro';
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : produire le milieu de culture et les Stemcells des circuits Wetware, puis les Biocells du Bioware. Le reste est facultatif.
+- **Tier conseillé** : en EV, tu peux l'ignorer. Prépare l'Agar et les cultures en fin de LuV, lance la production en ZPM. <Conseil />
+- **Prérequis** : une Cleanroom, une Bacterial Vat en verre IV, un Bio Lab IV et un stock de viande.
+- **À retenir** : la cuve multiplie ses fluides jusqu'à 1 001 fois, si son Output Hatch reste **à moitié pleine**.<Ref id="C18317 C18318 C18319" /> Tout le montage découle de cette règle.
+
+Cette page explique les machines et leur réglage. Le parcours vers les circuits est sur [UV](/progression/uv/) et [UHV](/progression/uhv/), les recettes de circuits sur [Circuits avancés](/avance/circuits-avances/).
+
+## Quand s'y mettre
+
+| Tier | Ce que la biologie apporte | Verdict |
+|---|---|---|
+| HV et EV | Growth Medium liquide pour les abeilles,<Ref id="C18434" /> liquides d'Ender IO,<Ref id="C18433" /> pétrole à partir de biomasse<Ref id="C18430 C18431" /> | Facultatif : la quête de la cuve le dit elle-même<Ref id="Q18301" /> |
+| LuV | Agar en stock, culture Ova Evolutionis | À préparer |
+| ZPM et UV | Growth Medium et Stemcells, donc Wetware | **Obligatoire** |
+| UHV | Bio Medium, Biocells, algues, culture de Xenoxene | **Obligatoire** |
+
+En EV, un seul besoin peut se présenter : The Big Egg demande 1 000 L de Bacteria.<Ref id="C18435" /> La Brewing Machine y suffit.<Ref id="C18362 C18363" />
+Le livre de quêtes donne le même conseil : si tu ne te sers du Bio Lab que plus tard, fais directement un modèle de tier supérieur.<Ref id="Q18300" />
+
+## Le Bio Lab et les Petri Dishes
+
+Le Bio Lab est une machine simple. Il met une bactérie en culture dans une Petri Dish. Sans module dans sa case spéciale, il fait ces incubations ordinaires.<Ref id="C18418" />
+
+**Le fabriquer** : 1 coque du tier, 1 frame, 2 fils, 2 plaques de PTFE, 2 plaques de Polystyrene et 1 circuit du même tier.<Ref id="C18340 C18341" />
+
+**Préparer une Petri Dish** :
+1. Coule un quart de lingot de PTFE ou de Polystyrene dans un Fluid Solidifier, avec le moule Cylinder.<Ref id="C18343 C18344" /> Le verre borosilicate marche aussi.<Ref id="Q18309" />
+2. Stérilise-la dans un Autoclave, avec de l'ammoniac, du chlore, de l'éthanol ou du méthanol.<Ref id="C18345" />
+
+**Attention au réservoir.** Le Bio Lab ne contient que 1 000 L par tier.<Ref id="C18342" /> *Calcul : 5 000 L en IV, 8 000 L en UV.* Les cultures d'algue et de Barnadafis demandent 8 000 L :<Ref id="C18359" /> aucun modèle sous l'UV ne peut les faire.
+
+### Les cultures qui comptent
+
+| Culture | Ingrédient et liquide | Réussite | Bio Lab | Sert à |
+|---|---|---|---|---|
+| Binni Bacteria | 16 Bio Chaff, 1 000 L de Bacteria | 60 % | HV | Bacteria<Ref id="C18346 C18354" /> |
+| **Ova Evolutionis** | 1 œuf, 1 000 L de Bacteria | 15 % | IV, Cleanroom | Growth Medium<Ref id="C18347 C18348 C18349" /> |
+| Corynebacterium Sludge Marsensis | 64 Mars Stone Dust, 1 000 L de Bacterial Sludge | 30 % | EV | Bacterial Sludge<Ref id="C18350 C18355" /> |
+| Mutagen Bacteria a Spatio | 16 Mysterious Crystal Dust, 1 000 L de Mutagen | 15 % | LuV, Cleanroom | Mutagen<Ref id="C18351 C18356" /> |
+| Derivantur Cellula Evolutionis | 1 Stemcell, 1 000 L de Raw Growth Medium | 7,5 % | ZPM, Cleanroom | Premier Bio Medium<Ref id="C18352 C18357" /> |
+| Cellula Biologicum Evolutione | 1 Biocell, 1 000 L de Raw Bio Medium | 7,5 % | UV, Cleanroom | Bio Medium suivants<Ref id="C18353 C18358" /> |
+
+*Calcul pour l'Ova Evolutionis : 1 ÷ 0,15 ≈ 7 essais en moyenne, soit 7 œufs, 7 Petri Dishes et 7 000 L de Bacteria.*
+La cuve n'use pas la culture : une réussite sert pour toujours.<Ref id="Q18302" />
+
+### Démarrer sans aucune culture
+
+<Flux id="flux-biologie-demarrage" legende="La Brewing Machine ne sert que d’amorce. Dès que la culture Binni Bacteria existe, la cuve prend le relais." />
+
+1. **Brewing Machine HV** : 6 Growth Medium (l'objet de Genetics) et 750 L d'eau donnent 750 L de Growth Medium liquide, en 30 s.<Ref id="C18360 C18361" />
+2. **Même machine** : ce liquide et 16 Bio Chaff donnent 750 L de Bacteria, en 60 s.<Ref id="C18362 C18363" /> Fais au moins deux lots, le Bio Lab en veut 1 000 L.
+3. **Bio Lab HV** : tire une culture Binni Bacteria.<Ref id="C18346 C18354" />
+4. **Bacterial Vat** : 4 Bio Chaff changent 4 L d'eau distillée en 2 L de Bacteria, en 15 s. Il faut du verre EV et du Bismuth.<Ref id="C18364 C18365 C18366 C18367" />
+5. **Bio Lab IV, en Cleanroom** : répète la recette de l'Ova Evolutionis jusqu'à en avoir une.<Ref id="C18348" />
+
+Fais les cultures à la main. Une recette à chance n'a rien à faire dans un pattern. <Conseil />
+
+## Construire la Bacterial Vat
+
+<Schema id="bio-vat-forme" legende="La cuve fait 5 × 5 au sol et 4 blocs de haut. Le contrôleur est au milieu de la face avant, à l’étage du bas. L’intérieur reste vide." />
+
+| Élément | Quantité | Source |
+|---|---|---|
+| Dimensions | 5 × 5, sur 4 de haut | <Ref id="C18300" /> |
+| Verre à tier | 32 blocs, tous du même tier | <Ref id="C18304 C18307" /> |
+| Clean Stainless Steel Machine Casing | 19 au moins, 45 au plus | <Ref id="C18303" /> |
+| Output Hatch | **une seule** | <Ref id="C18305" /> |
+| Radio Hatch | une au plus | <Ref id="C18306" /> |
+| Contrôleur | 4 verres au titane, 2 circuits EV, 2 fils d'argent 8x, 1 coque HV | <Ref id="C18308" /> |
+
+Le sol et le toit sont en casings, les deux étages du milieu en verre.<Ref id="C18301 C18302" /> Les hatches remplacent n'importe quel casing du sol ou du toit. Ajoute une Maintenance Hatch, une Energy Hatch et une Input Hatch.<Ref id="C18447" />
+La taille est fixe : pour produire plus, on construit d'autres cuves.
+D'après le wiki, deux cuves voisines peuvent partager un mur.<Ref id="W18300" />
+
+**La culture se pose dans la case du contrôleur**, pas dans un Input Bus.<Ref id="C18328" /> Une cuve ne fait donc qu'une famille de recettes à la fois.
+
+### Le verre
+
+Chaque recette demande un rang de verre minimum ; un rang supérieur convient aussi.<Ref id="C18316" />
+
+| Rang | Tier | Verre borosilicate | Première recette utile |
+|---|---|---|---|
+| 3 | HV | sans ajout ; le verre ordinaire compte aussi<Ref id="C18309" /> | Pétrole de biomasse, facultatif |
+| 4 | EV | au titane ; le Quartz Glass d'AE2 compte aussi<Ref id="C18311 C18310" /> | Bacteria<Ref id="C18366" /> |
+| 5 | IV | au Tungstensteel<Ref id="C18312" /> | Growth Medium avec Bacteria<Ref id="C18378" /> |
+| 6 | LuV | au Rhodium-Plated Palladium<Ref id="C18313" /> | Growth Medium avec Bacterial Sludge<Ref id="C18380" /> |
+| 7 | ZPM | à l'Iridium<Ref id="C18314" /> | Growth Medium avec Mutagen<Ref id="C18382" /> |
+| 8 | UV | à l'Osmium<Ref id="C18315" /> | Bio Medium, troisième recette : voir [UHV](/progression/uhv/) |
+
+Monte ta première cuve directement en verre IV : elle fait le Bacteria et le premier Growth Medium. <Conseil />
+
+### La Radio Hatch et le Sievert
+
+Le Sievert (Sv) mesure la radioactivité demandée. La Radio Hatch la fournit en usant des barres. Elle se fabrique avec 6 plaques denses de plomb, 1 coque HV, 1 câble d'or 8x et 1 Electric Piston HV.<Ref id="C18330" />
+
+| Barre | Sievert | Durée d'une barre | Usage |
+|---|---|---|---|
+| Bismuth | 83 | 199 s | Bacteria |
+| Uranium | 92 | 81 s | Premier Growth Medium |
+| Plutonium | 94 | 66 s | Growth Medium au Sludge, premier Bio Medium |
+| Enriched Naquadah | 140 | 10,6 s | Growth Medium au Mutagen, deuxième Bio Medium |
+| Naquadria | 150 | 7,9 s | Troisième Bio Medium |
+
+Valeurs et durées : <Ref id="C18332 C18334 Q18303" />. Les durées du code et de la quête concordent.
+
+- **Une barre longue dure deux fois plus.**<Ref id="C18333" /> Une Quad Fuel Rod dure douze fois plus, à l'Uranium comme au MOX, qui vaut 94 Sv.<Ref id="C18335 C18339" /> *Calcul : 12 × 81 s ≈ 16 min.*
+- **La hatch s'use même quand la cuve est arrêtée.**<Ref id="C18331 Q18303" />
+- **Minimum ou valeur exacte.** Avec « minimum », tout matériau plus fort convient. Avec « exactly », la valeur doit tomber juste.<Ref id="C18329" />
+- **Le volet** se règle en pourcentage, au tournevis, et baisse la valeur envoyée.<Ref id="C18337 Q18304" /> Avec le bon matériau, laisse-le à 0.
+- **Si la radioactivité tombe trop bas pendant un lot, la sortie est perdue.**<Ref id="C18327" /> Garde toujours des barres d'avance.
+
+## Le tampon à moitié plein
+
+Au début de chaque lot, la cuve regarde le niveau de son Output Hatch. Elle en tire un multiplicateur, qui s'applique au fluide d'entrée et au fluide de sortie.<Ref id="C18317 C18321" /> **Les objets, eux, ne sont pas multipliés.** Un lot raté coûte la même viande qu'un lot plein.
+
+**La formule** : *multiplicateur = 1 000 × (1 − ((niveau − moitié) ÷ moitié)²) + 1*, arrondi au-dessus.<Ref id="C18317 C18318 C18319" />
+
+| Remplissage | 0 % | 5 % | 10 % | 25 % | 40 % | **50 %** | 60 % | 75 % | 90 % |
+|---|---|---|---|---|---|---|---|---|---|
+| Multiplicateur | 1 | 191 | 361 | 751 | 961 | **1 001** | 961 | 751 | 361 |
+
+Entre 40 et 60 %, tu perds moins de 5 %. Vise cette zone, pas la perfection.
+
+Trois conditions pour que le bonus s'applique :
+- le hatch contient déjà **le même fluide** que la recette ;<Ref id="C18323 C18320" />
+- l'entrée contient assez de liquide : pour ×1 001 à 4 L par recette, il faut 4 004 L ;<Ref id="C18322" />
+- la sortie est une **Output Hatch ordinaire**. La version ME a une capacité nulle et reste à ×1.<Ref id="C18325 C18320" />
+
+### Choisir la taille du hatch
+
+Une Output Hatch contient 8 000 L en ULV, et le double à chaque tier.<Ref id="C18324" /> Un petit hatch s'amorce plus vite. Voici le nombre de lots pour passer de vide à 45 %, sans rien retirer :
+
+| Output Hatch | Capacité | Growth Medium, 1 L par recette | Bacteria, 2 L par recette |
+|---|---|---|---|
+| **LV** | 16 000 L | 35 lots, soit 35 min | 19 lots, environ 5 min |
+| MV | 32 000 L | 65 lots | 35 lots |
+| HV | 64 000 L | 127 lots | 65 lots |
+
+*Calcul : la formule ci-dessus appliquée lot après lot, avec une entrée toujours suffisante.*
+
+Prends un hatch LV pour une cuve seule. <Conseil /> Un lot de 1 001 L le fait passer de 50 à 56 %, ce qui coûte moins de 2 %. Passe au MV ou au HV pour les recettes à 4 L et plus. Le wiki conseille un hatch IV, mais pour quatre cuves qui le partagent.<Ref id="W18300" />
+
+### Le régler tout seul
+
+<Flux id="flux-biologie-tampon" legende="Un détecteur et un bus suffisent. Le bus ne prend que ce qui dépasse la moitié." />
+
+1. **Pose l'Output Hatch au bord du toit**, face avant vers le vide. Elle se vide seule dans le bloc placé devant sa face avant : n'y mets ni tuyau ni tank.<Ref id="C18326" />
+2. **Sur sa face du dessus, pose un Fluid Detector Cover**, avec un seuil égal à la moitié : 8 000 L pour un hatch LV.<Ref id="C2133 C18444" /> Il laisse passer les fluides.<Ref id="C18442" />
+3. **Pose le câble ME au-dessus, avec un ME Fluid Import Bus** contre cette même face. Mets-y une Redstone Card en « Active with signal ».<Ref id="C18440 C1034" /> Le signal sort par la face de la cover, et le bus le lit par son bloc de câble.<Ref id="C18443 C18445" />
+4. **Aucune Acceleration Card.** Sans carte, le bus prend 1 000 L par opération, toutes les 5 à 40 ticks.<Ref id="C18441 C18446" /> C'est assez pour une cuve, et le niveau ne plonge pas.
+5. **Laisse le hatch s'amorcer.** Le bus reste muet jusqu'à la moitié.
+
+**Tu dois voir** : le scanner portable affiche « Expected Production » proche de 100 000 %,<Ref id="C18448 C18449" /> et le stock ME monte par paquets de 1 000 L.
+
+Ce montage est déduit du code et n'a pas été essayé en jeu : contrôle-le sur les premiers lots. Le wiki décrit trois autres méthodes éprouvées, avec un Fluid Regulator, OpenComputers ou Steve's Factory Manager.<Ref id="W18300" />
+
+## La ligne de Growth Medium
+
+### Les trois recettes, à plein rendement
+
+Toutes durent 1 min et gardent la culture Ova Evolutionis.<Ref id="C18387" /> Quantités pour ×1 001 :
+
+| Liquide | Objets | Raw Growth Medium | Tension, verre | Sievert | Source |
+|---|---|---|---|---|---|
+| 4 004 L de Bacteria | 4 Mince Meat, 4 Salt, 4 Calcium, 4 Agar | 1 001 L | IV, IV | 92 au moins | <Ref id="C18377 C18378 C18383 C18384" /> |
+| 4 004 L de Bacterial Sludge | 8, 8, 8 et 4 Agar | 2 002 L | LuV, LuV | 94 au moins | <Ref id="C18379 C18380 C18385" /> |
+| 4 004 L de Mutagen | 12, 12, 12 et 4 Agar | 4 004 L | ZPM, ZPM | **140 exactement** | <Ref id="C18381 C18382 C18386" /> |
+
+Mince Meat est la viande hachée, en poudre. Une cuve de Bacteria suit deux cuves de milieu : *2 002 L en 15 s, donc 4 004 L en 30 s, pour un lot de 60 s.*
+
+### L'Agar
+
+<Flux id="flux-biologie-agar" legende="Quantités pour 4 Agar, soit un lot de cuve, quelle que soit la recette choisie." />
+
+| Étape | Recette | Durée | Source |
+|---|---|---|---|
+| Collagen | 2 Mince Meat, 1 Bone, 1 000 L de Diluted Sulfuric Acid → 2 Collagen, 1 000 L d'eau | 80 s | <Ref id="C18370 C18371" /> |
+| Gelatin Mixture | 4 Collagen, 3 000 L d'eau, 1 000 L de Phosphoric Acid → 4 000 L | 80 s | <Ref id="C18372" /> |
+| Gelatin | 6 000 L de mélange, circuit 1 → 4 Gelatin, 1 Phosphorus Dust | 2 min | <Ref id="C18373 C18374" /> |
+| Agar | 1 Gelatin, 1 000 L d'eau distillée, circuit 11 → 1 Agar | 30 s | <Ref id="C18375 C18376" /> |
+
+Tout est en HV. Tu peux donc automatiser l'Agar bien avant le reste. <Conseil />
+*Calcul de la viande : 6 pour l'Agar + 4 dans la cuve = 10 Mince Meat pour 1 001 L.* Avec le Sludge, 14 pour 2 002 L ; avec le Mutagen, 18 pour 4 004 L.
+*Calcul du temps : 6 Collagen demandent 3 × 80 = 240 s de réacteur HV pour un lot de 60 s.* Prévois quatre réacteurs HV, ou moins de machines d'un tier supérieur.
+Assure d'abord une source stable de viande.<Ref id="Q18308" />
+
+### Du milieu aux Stemcells
+
+<Flux id="flux-biologie-wetware" legende="Un lot de cuve égale un lot de Stemcells. Le milieu stérilisé sert aussi directement aux NeuroCPU et aux cartes." />
+
+1. **Stérilise** : 1 000 L en 10 s au Fluid Heater IV.<Ref id="C18388" />
+2. **Fais les Stemcells** : 1 000 L de milieu, 4 cristaux et 2 Osmiridium Dust en donnent 64.<Ref id="C18389 C18394" /> Le nom exact du cristal est à vérifier dans NEI.
+3. **Récupère le Bacterial Sludge** : 1 000 L par lot.<Ref id="C18390" />
+
+**Combien de cuves ?** Un NeuroCPU demande 250 L de milieu, 16 Stemcells et une carte.<Ref id="C18391 C18392" /> Une carte coûte aussi 250 L : *4 000 L ÷ 16.*<Ref id="C18393" />
+*Calcul : 250 + (16 ÷ 64 × 1 000) + 250 = 750 L par NeuroCPU.*
+Une cuve pleine fournit donc 1,3 NeuroCPU par minute. La page [UV](/progression/uv/) compte 48 000 L pour un Wetware Mainframe au Circuit Assembler : *48 lots, 48 min, 480 Mince Meat.* Une seule cuve bien réglée suffit pour débuter.
+
+**Que faire du Sludge ?** Garde-le. Il sert à faire sa propre culture, puis la deuxième recette, deux fois plus rentable. Le premier Mutagen vient des Biocells,<Ref id="C10656" /> ou d'une Distillery : 10 L de Fermented Bacterial Sludge donnent 1 L.<Ref id="C18436" />
+La suite, Bio Medium et Biocells, est détaillée en [UHV](/progression/uhv/).
+
+## Automatiser avec AE2
+
+<Schema id="bio-vat-ae2" legende="Une seule ligne de câble dessert le toit, pour 4 canaux. Du fond vers l’avant : ME Export Bus sur la Radio Hatch, Stocking Input Bus (ME), ME Fluid Export Bus sur l’Input Hatch, puis bus d’import sur l’Output Hatch. Ce dernier est un ME Fluid Import Bus, dessiné ici comme un ME Import Bus." />
+
+**Travaille en continu, pas par patterns.** Un pattern promet une quantité fixe, or la sortie dépend du niveau du hatch. AE2 attendrait un fluide qui n'arrive pas. <Conseil />
+
+1. **Objets** : un Stocking Input Bus (ME), dès l'EV, réglé sur les quatre objets de la recette.<Ref id="C802 C806" />
+2. **Liquide** : un ME Fluid Export Bus filtré sur l'Input Hatch. En UV, une Stocking Input Hatch (ME) le remplace.<Ref id="C803 C808" />
+3. **Barres** : un ME Export Bus contre la face avant de la Radio Hatch, la seule qui les accepte.<Ref id="C18338" />
+4. **Sortie** : le détecteur et le bus d'import décrits plus haut.
+5. **Arrêt** : un Level Emitter sur le Raw Growth Medium et un Machine Controller Cover sur la cuve. Le montage est dans [Stocks minimum](/ae2/stocks-minimum/).<Ref id="C1036 C1037" />
+
+**Économiser les barres.** Un second Machine Controller Cover sur la Radio Hatch l'empêche de charger la barre suivante.<Ref id="C18336" /> Coupe d'abord la cuve, puis la hatch une fois le lot fini. Dans l'autre ordre, tu perds la sortie.<Ref id="C18327" />
+
+Prévois **une cuve par produit** : la culture, les barres et le fluide du tampon restent les mêmes. <Conseil />
+Commence par deux cuves : Bacteria au Bismuth, puis Growth Medium à l'Uranium.
+
+La méthode générale est dans [Intégrer une ligne au réseau](/lignes/integrer-au-reseau/).
+
+## ADN et plasmides
+
+**Tu n'en as pas besoin pour le Wetware.** Deux cultures seulement passent par là : la General Purpose Fermenting Bacteria, facultative, et la Xenoxene Xenoxsis, en UHV.<Ref id="C18404 Q18307" />
+
+<Flux id="flux-biologie-adn" legende="Exemple de la General Purpose Fermenting Bacteria. Pour le Xenoxene, Barnadafis Arboriatoris donne le plasmide et l’algue TCetiEis Fucus Serratus le reçoit." />
+
+Chaque étape se fait au Bio Lab, avec son module dans la case spéciale. Les quatre modules du schéma demandent des pièces EV.<Ref id="C18417" />
+
+1. **Extraction** : la culture, un flacon vide, du Detergent Powder, une cellule d'éthanol et 1 000 L d'eau distillée.<Ref id="C18400" /> La culture est consommée : garde un double.
+2. **PCR** : le flacon, un Data Orb vide, une cellule de Fluorescent DNA et une de Polymerase.<Ref id="C18422" />
+3. **Synthèse** : ce Data Orb et celui de Beta-Lactamase, tiré de la Rotten Flesh Bacteria.<Ref id="C18424 C18425" /> Les deux orbs sont rendus.<Ref id="C18402" />
+4. **Transformation** : le plasmide, la culture receveuse et une cellule de Penicillin.
+
+**Tier et chance.** L'extraction se fait au tier de l'ADN, les étapes suivantes un tier au-dessus.<Ref id="C18401 C18403" /> Chaque étape reprend le taux de l'ADN :<Ref id="C18411" /> 75 % en HV pour la Common Yeast.<Ref id="C18407" /> Un Bio Lab EV suffit donc pour la General Purpose.
+
+**Le vrai coût est dans les cellules.** 1 000 L d'eColi Fluid ne donnent que 10 L d'enzymes, et 1 000 L d'enzymes que 250 L de Polymerase.<Ref id="C18412 C18413" /> *Calcul : une cellule de Polymerase = 4 000 L d'enzymes = 400 000 L d'eColi Fluid.* La Penicillin suit le même rapport avec la Common Yeast : 100 000 L par cellule.<Ref id="C18414" /> La cuve fournit ces fluides avec 64 Sugar par lot, mais 1 000 L d'eau n'en donnent que 10.<Ref id="C18415 C18416" />
+
+**Ce que ça rapporte** : avec la General Purpose, toutes les recettes de Fermenter passent en cuve, avec son multiplicateur.<Ref id="C18406" /> Pour la plupart des bases, cela ne vaut pas la peine. <Conseil />
+
+**Copier une culture** : le Clonal Cellular Synthesis Module demande 8 000 L de Liquid DNA, donc un Bio Lab UV, et trois tiers de plus que l'ADN.<Ref id="C18409 C18423 C18342" /> Pour l'Ova Evolutionis, la réussite reste à 15 %.<Ref id="C18410 C18411" /> Refais plutôt la culture normalement, comme le suggère aussi la quête.<Ref id="Q18306" />
+
+:::caution[La quête se trompe de culture]
+Pour la General Purpose Fermenting Bacteria, la quête injecte le plasmide dans la Rotten Flesh Bacteria.<Ref id="Q18305" /> Le code attend l'**eColi Bacteria**, tirée d'un Fermented Spider Eye.<Ref id="C18404 C18405 C18426 C18419" /> La Rotten Flesh Bacteria ne sert qu'au Data Orb de Beta-Lactamase.
+:::
+
+## Recommandé
+
+<Recommande>
+- **Commencer par l'Agar.** Il est en HV, long, et rien d'autre ne le remplace. <Conseil />
+- **Construire la première cuve en verre IV.** Elle couvre le Bacteria et le premier Growth Medium.<Ref id="C18366 C18378" />
+- **Un hatch de sortie LV pour débuter.** Il s'amorce près de quatre fois plus vite qu'un HV. <Conseil />
+- **Des Quad Fuel Rods** quand la cuve tourne sans arrêt.<Ref id="C18335" /> Des barres simples si elle s'arrête souvent.
+- **Deux exemplaires de chaque culture rare**, dont un rangé hors du réseau. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Une Output Hatch (ME) sur la cuve.** Tu tombes à ×1, pour le même prix en viande.<Ref id="C18325 C18320" />
+- **Un tank ou un tuyau devant l'Output Hatch.** Elle se vide dedans et le bonus disparaît.<Ref id="C18326" />
+- **Changer de recette dans une cuve sans vider le hatch.** Un autre fluide bloque la sortie ou annule le bonus.<Ref id="C18323" />
+- **De la Naquadria pour une recette à valeur exacte de 140 Sv.** Trop fort ne marche pas mieux.<Ref id="C18329" />
+- **Se lancer dans les plasmides avant l'UHV.** <Conseil />
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Solution |
+|---|---|---|
+| La structure est refusée | Verres mélangés, deux Output Hatches ou deux Radio Hatches | Un seul tier de verre, un seul de chaque hatch<Ref id="C18307 C18305 C18306" /> |
+| La cuve ne trouve pas de recette | Culture dans l'Input Bus | Mets-la dans la case du contrôleur<Ref id="C18328" /> |
+| Elle refuse pour le Sievert | Barre trop faible, ou valeur exacte non respectée | Change de barre, remets le volet à 0<Ref id="C18329 C18337" /> |
+| Elle tourne, mais sort quelques litres | Hatch vide ou presque plein | Laisse-la s'amorcer, règle le seuil à la moitié<Ref id="C18317" /> |
+| Le hatch est à moitié, la sortie reste faible | Pas assez de liquide à l'entrée | Vise 4 004 L par lot à 4 L<Ref id="C18322" /> |
+| Un lot finit sans rien donner | Plus de barre pendant le lot | Garde des barres d'avance<Ref id="C18327" /> |
+| Les barres fondent sans production | La Radio Hatch s'use à l'arrêt | Machine Controller Cover sur la hatch<Ref id="C18331 C18336" /> |
+| L'Ova Evolutionis ne démarre pas | Bio Lab hors de la Cleanroom, ou sous l'IV | Déplace-le, vérifie le tier<Ref id="C18348" /> |
+| Le réacteur à Stemcells s'arrête | Bacterial Sludge plein | Donne-lui une sortie et un tank<Ref id="C18390" /> |
+
+## Sources
+
+<Sources />
