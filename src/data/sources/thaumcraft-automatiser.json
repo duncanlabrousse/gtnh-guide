@@ -1,0 +1,609 @@
+{
+  "C13600": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/TileInfusionProvider.java",
+    "extrait": "return 5.0;",
+    "fait": "Infusion Provider : 5 AE/t au repos",
+    "ligne": 31
+  },
+  "C13601": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/abstraction/TileProviderBase.java",
+    "extrait": "return this.orderSomeEssentia(aspect, 32);",
+    "fait": "Un Provider commande 32 d’un aspect manquant",
+    "ligne": 518
+  },
+  "C13602": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/abstraction/TileProviderBase.java",
+    "extrait": "if (existing == null || !existing.isCraftable()) return false;",
+    "fait": "La commande demande que l’aspect soit fabricable, donc un pattern",
+    "ligne": 540
+  },
+  "C13603": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/abstraction/TileProviderBase.java",
+    "extrait": "setFlags(GridFlags.REQUIRE_CHANNEL);",
+    "fait": "Provider : 1 canal",
+    "ligne": 505
+  },
+  "C13604": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/resources/assets/thaumicenergistics/lang/en_US.lang",
+    "extrait": "it will attempt to craft a batch of 32 if a pattern and crafting CPU are available",
+    "fait": "Infusion Provider : commande 32 avec un pattern et un Crafting CPU libre",
+    "ligne": 143
+  },
+  "C13605": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/TileAdvancedInfusionProvider.java",
+    "extrait": "HORIZONTAL_RADIUS = 12;",
+    "fait": "Advanced Infusion Provider : 12 blocs à l’horizontale",
+    "ligne": 30
+  },
+  "C13606": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/TileAdvancedInfusionProvider.java",
+    "extrait": "VERTICAL_RADIUS = 5;",
+    "fait": "Advanced Infusion Provider : 5 blocs à la verticale",
+    "ligne": 31
+  },
+  "C13607": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/TileAdvancedInfusionProvider.java",
+    "extrait": "return 50d;",
+    "fait": "Advanced Infusion Provider : 50 AE/t au repos",
+    "ligne": 44
+  },
+  "C13608": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/TileAdvancedInfusionProvider.java",
+    "extrait": "this.orderSomeEssentia(aspect, needAspectsAmount - extractAmount);",
+    "fait": "Advanced Infusion Provider : commande la quantité exacte qui manque",
+    "ligne": 117
+  },
+  "C13609": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/resources/assets/thaumicenergistics/lang/en_US.lang",
+    "extrait": "will instantly inject all required essentia into active infusions",
+    "fait": "Advanced Infusion Provider : injecte tout d’un coup",
+    "ligne": 149
+  },
+  "C13610": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumicEnergistics.java",
+    "extrait": "\"thaumicenergistics.TEINFPROV\",",
+    "fait": "Infusion Provider : infusion redéfinie par le pack, avec un Essentia Provider au centre",
+    "ligne": 1304
+  },
+  "C13611": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumicEnergistics.java",
+    "extrait": "ZPMEmitter,",
+    "fait": "Advanced Infusion Provider : Emitter et Sensor ZPM dans la recette",
+    "ligne": 1336
+  },
+  "C13612": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumicEnergistics.java",
+    "extrait": "InfusionIntercepter,",
+    "fait": "Advanced Infusion Provider : un Infusion Intercepter dans la recette",
+    "ligne": 1333
+  },
+  "C13613": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumicEnergistics.java",
+    "extrait": "\"thaumicenergistics.TEESSPROV\",",
+    "fait": "Essentia Provider : infusion redéfinie par le pack, avec une ME Interface au centre",
+    "ligne": 243
+  },
+  "C13614": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumicEnergistics.java",
+    "extrait": ".eut(TierEU.RECIPE_LV).addTo(circuitAssemblerRecipes);",
+    "fait": "1k et 4k Essentia Storage Component : Circuit Assembler LV",
+    "ligne": 130
+  },
+  "C13615": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumicEnergistics.java",
+    "extrait": ".eut(TierEU.RECIPE_HV).addTo(circuitAssemblerRecipes);",
+    "fait": "64k Essentia Storage Component : Circuit Assembler HV",
+    "ligne": 160
+  },
+  "C13616": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumicEnergistics.java",
+    "extrait": ".eut(TierEU.RECIPE_EV).addTo(circuitAssemblerRecipes);",
+    "fait": "256k Essentia Storage Component : Circuit Assembler EV",
+    "ligne": 170
+  },
+  "C13642": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumicEnergistics.java",
+    "extrait": ".eut(TierEU.RECIPE_MV).addTo(circuitAssemblerRecipes);",
+    "fait": "16k Essentia Storage Component : Circuit Assembler MV",
+    "ligne": 150
+  },
+  "C13643": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumicEnergistics.java",
+    "extrait": ".fluidInputs(SubstituteFluidStack.soldering(1 * HALF_INGOTS)).requiresCleanRoom()",
+    "fait": "Composants 256k et au-delà : salle blanche",
+    "ligne": 169
+  },
+  "C13617": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/storage/EnumEssentiaStorageTypes.java",
+    "extrait": "Type_1K(0, 1 << 10, 12, \"1k\"",
+    "fait": "1k : 12 aspects",
+    "ligne": 18
+  },
+  "C13618": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/storage/EnumEssentiaStorageTypes.java",
+    "extrait": "Type_64K(3, 1 << 16, 12, \"64k\"",
+    "fait": "64k : 12 aspects",
+    "ligne": 24
+  },
+  "C13619": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/storage/EnumEssentiaStorageTypes.java",
+    "extrait": "Type_256K(5, 1 << 18, 24, \"256k\"",
+    "fait": "256k : 24 aspects",
+    "ligne": 28
+  },
+  "C13620": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/parts/PartEssentiaImportBus.java",
+    "extrait": "return 4 + (this.getInstalledUpgrades(Upgrades.SPEED) * 8);",
+    "fait": "Essentia Import Bus : 4 par opération, 8 de plus par Acceleration Card",
+    "ligne": 82
+  },
+  "C13621": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/resources/assets/thaumicenergistics/lang/en_US.lang",
+    "extrait": "If using a void jar, you must select the allow void button in the GUI",
+    "fait": "Essentia Storage Bus sur un Void Jar : activer le bouton qui détruit",
+    "ligne": 128
+  },
+  "C13622": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/TileArcaneAssembler.java",
+    "extrait": "BASE_TICKS_PER_CRAFT = 20;",
+    "fait": "Arcane Assembler : 20 ticks par craft",
+    "ligne": 137
+  },
+  "C13623": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/TileArcaneAssembler.java",
+    "extrait": "BASE_TICKS_PER_CRAFT - (4 * this.upgradeCount);",
+    "fait": "Arcane Assembler : 4 ticks de moins par Acceleration Card",
+    "ligne": 521
+  },
+  "C13624": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/blocks/BlockArcaneAssembler.java",
+    "extrait": "MAX_SPEED_UPGRADES = 4",
+    "fait": "Arcane Assembler : 4 Acceleration Cards au plus",
+    "ligne": 36
+  },
+  "C13625": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/inventory/HandlerKnowledgeCore.java",
+    "extrait": "MAXIMUM_STORED_PATTERNS = 21;",
+    "fait": "Knowledge Core : 21 patterns",
+    "ligne": 30
+  },
+  "C13626": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptThaumicEnergistics.java",
+    "extrait": "getModItem(AppliedEnergistics2.ID, \"tile.BlockMolecularAssembler\", 1, 0),",
+    "fait": "Arcane Assembler : infusion sur un Molecular Assembler, avec un sceptre chargé et 7 cristaux",
+    "ligne": 1227
+  },
+  "C13627": {
+    "depot": "gadomancy",
+    "fichier": "src/main/java/makeo/gadomancy/common/blocks/tiles/TileInfusionClaw.java",
+    "extrait": "this.cooldown = 22 * 20;",
+    "fait": "Infusion Claw : cycle de 440 ticks",
+    "ligne": 356
+  },
+  "C13628": {
+    "depot": "gadomancy",
+    "fichier": "src/main/java/makeo/gadomancy/common/blocks/tiles/TileInfusionClaw.java",
+    "extrait": "if (this.cooldown == (int) (7.5f * 20)) {",
+    "fait": "Infusion Claw : le clic a lieu quand il reste 150 ticks",
+    "ligne": 101
+  },
+  "C13629": {
+    "depot": "gadomancy",
+    "fichier": "src/main/java/makeo/gadomancy/common/blocks/tiles/TileInfusionClaw.java",
+    "extrait": "if (this.redstoneState != null && state && !this.redstoneState) {",
+    "fait": "Infusion Claw : démarre quand le signal passe de éteint à allumé",
+    "ligne": 175
+  },
+  "C13630": {
+    "depot": "gadomancy",
+    "fichier": "src/main/java/makeo/gadomancy/common/blocks/tiles/TileInfusionClaw.java",
+    "extrait": "new AspectList().add(Aspect.WATER, 250).add(Aspect.AIR, 250)",
+    "fait": "Infusion Claw : 250 centivis de chaque primaire exigés dans la baguette",
+    "ligne": 58
+  },
+  "C13631": {
+    "depot": "gadomancy",
+    "fichier": "src/main/java/makeo/gadomancy/common/blocks/tiles/TileInfusionClaw.java",
+    "extrait": "!TileInfusionClaw.WAND_ITEM.isSceptre(stack) && TileInfusionClaw.WAND_ITEM.getFocus(stack) == null;",
+    "fait": "Infusion Claw : ni sceptre, ni baguette avec un focus",
+    "ligne": 461
+  },
+  "C13632": {
+    "depot": "gadomancy",
+    "fichier": "src/main/java/makeo/gadomancy/common/blocks/tiles/TileInfusionClaw.java",
+    "extrait": "behavior.addInstability(instability);",
+    "fait": "Infusion Claw : ajoute de l’instabilité",
+    "ligne": 373
+  },
+  "C13633": {
+    "depot": "gadomancy",
+    "fichier": "src/main/java/makeo/gadomancy/common/blocks/tiles/TileInfusionClaw.java",
+    "extrait": "VisNetHandler.drainVis(this.worldObj",
+    "fait": "Infusion Claw : se recharge sur le réseau de vis",
+    "ligne": 122
+  },
+  "C13634": {
+    "depot": "gadomancy",
+    "fichier": "src/main/resources/assets/gadomancy/lang/en_US.lang",
+    "extrait": "Place this device atop your Infusion Matrix and insert a wand or staff.",
+    "fait": "Infusion Claw : posée sur la matrice, déclenchée par la redstone sur un côté",
+    "ligne": 45
+  },
+  "C13635": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGadomancy.java",
+    "extrait": "OrePrefixes.stick.get(Materials.Void),",
+    "fait": "Infusion Claw : 4 Void Rods dans la recette du pack",
+    "ligne": 266
+  },
+  "C13636": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/inv/AdaptorDualityInterface.java",
+    "extrait": "if (dual.getInstalledUpgrades(Upgrades.ADVANCED_BLOCKING) > 0) {",
+    "fait": "Advanced Blocking Card : l’Interface regarde tout le stockage du sous-réseau",
+    "ligne": 72
+  },
+  "C13637": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": "RECIPE_DURATION = 32;",
+    "fait": "LES : 32 ticks par unité d’essentia, avant overclock",
+    "ligne": 95
+  },
+  "C13638": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": "RECIPE_EUT = 480;",
+    "fait": "LES : 480 EU/t de base",
+    "ligne": 96
+  },
+  "C13639": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": "this.mParallel = (len + 1) * GTUtility.powInt(2, this.pTier);",
+    "fait": "LES : parallèles selon la longueur et la cellule",
+    "ligne": 174
+  },
+  "C13640": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": ".beginVariableStructureBlock(5, 5, 5, 5, 5, 9, true)",
+    "fait": "LES : 5 × 5, longueur 5 à 9",
+    "ligne": 239
+  },
+  "C13641": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": "{ { \" ABA \" }, { \"AECEA\" }, { \"D---D\" }, { \"AEFEA\" }, { \" AAA \" } }",
+    "fait": "LES : tranche du milieu",
+    "ligne": 186
+  },
+  "C13644": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": "{ { \"  A  \" }, { \" AAA \" }, { \"AA~AA\" }, { \" AAA \" }, { \"  A  \" } }",
+    "fait": "LES : face avant",
+    "ligne": 183
+  },
+  "C13645": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": ".addCasing(\"24-84\"",
+    "fait": "LES : 24 Magic Casings au moins",
+    "ligne": 241
+  },
+  "C13646": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": ".enablePerfectOC()",
+    "fait": "LES : overclock parfait",
+    "ligne": 377
+  },
+  "C13647": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": ".addMufflerHatch(\"3-7\"",
+    "fait": "LES : un Muffler Hatch par tranche du milieu",
+    "ligne": 248
+  },
+  "C13648": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/large-essentia-smeltery.md",
+    "extrait": "{color_hatch:Energy Hatch Tier}: HV+",
+    "fait": "LES : Energy Hatch HV ou plus",
+    "ligne": 5
+  },
+  "C13649": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/crossmod/thaumcraft/Research.java",
+    "extrait": "new ItemStack(ConfigBlocks.blockMetalDevice, 1, 3), ItemList.Electric_Piston_IV.get(1),",
+    "fait": "LES : Electric Piston IV dans l’infusion du contrôleur",
+    "ligne": 78
+  },
+  "C13650": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/crossmod/thaumcraft/Research.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.gearGtSmall, Materials.Ichorium, 1),",
+    "fait": "Master Essentia Diffusion Cell : un petit engrenage d’Ichorium",
+    "ligne": 200
+  },
+  "C13651": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/crossmod/thaumcraft/Research.java",
+    "extrait": "ItemList.Electric_Pump_IV.get(1L), ItemList.QuantumStar.get(1L),",
+    "fait": "Adept Essentia Diffusion Cell : Electric Pump IV et Quantum Star",
+    "ligne": 186
+  },
+  "C13652": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/crossmod/thaumcraft/Research.java",
+    "extrait": "ItemList.Emitter_LuV.get(1L), new ItemStack(ItemRegistry.bw_realglas, 1, 4),",
+    "fait": "Grandmaster Essentia Diffusion Cell : Emitter LuV",
+    "ligne": 212
+  },
+  "C13653": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEEssentiaOutputHatch.java",
+    "extrait": "CAPACITY = 256;",
+    "fait": "Essentia Output Hatch : 256 unités",
+    "ligne": 17
+  },
+  "C13654": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEEssentiaOutputHatchME.java",
+    "extrait": "GridFlags.REQUIRE_CHANNEL",
+    "fait": "Essentia Output Hatch (ME) : 1 canal",
+    "ligne": 92
+  },
+  "C13655": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/goodgenerator/lang/en_US.lang",
+    "extrait": "Be sure to connect to the network. It has no cache!",
+    "fait": "Essentia Output Hatch (ME) : aucune réserve interne",
+    "ligne": 517
+  },
+  "C13656": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/goodgenerator/lang/en_US.lang",
+    "extrait": "Requires §e%s§f total §bAqua§f and §cIgnis §fcentivis to function.",
+    "fait": "LES : centivis Aqua et Ignis obligatoires",
+    "ligne": 385
+  },
+  "C13657": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": "return 22 * (100 - this.nodePurificationEfficiency);",
+    "fait": "LES : la pollution baisse avec l’Ordo",
+    "ligne": 588
+  },
+  "C13658": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": "} else aspectList.add(Aspect.ENTROPY, amount);",
+    "fait": "LES : un objet sans aspect devient du Perditio",
+    "ligne": 397
+  },
+  "C13659": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTELargeEssentiaSmeltery.java",
+    "extrait": "this.mOutputAspects.aspects.clear();",
+    "fait": "LES : ce qui ne rentre pas dans les hatches est effacé",
+    "ligne": 417
+  },
+  "C13660": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEResearchCompleter.java",
+    "extrait": "RECIPE_LENGTH = 1200",
+    "fait": "Research Completer : 1200 ticks par recherche",
+    "ligne": 64
+  },
+  "C13661": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEResearchCompleter.java",
+    "extrait": "RECIPE_EUT = 120",
+    "fait": "Research Completer : 120 EU/t",
+    "ligne": 65
+  },
+  "Q13600": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Insurgence-AAAAAAAAAAAAAAAAAAABbQ==.json",
+    "extrait": "allows for instant essentia consumption from the network",
+    "fait": "Infusion Intercepter : sous le piédestal central, avec un Essentia Provider dessous, l’essentia part d’un coup",
+    "ligne": 20
+  },
+  "Q13601": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OrderingEssentia-AAAAAAAAAAAAAAAAAAAJ8g==.json",
+    "extrait": "Then use an ME Interface pointing at a furnace with the pattern in it",
+    "fait": "Distillation Pattern Encoder : pattern dans une ME Interface face au four",
+    "ligne": 20
+  },
+  "Q13602": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OrderingEssentia-AAAAAAAAAAAAAAAAAAAJ8g==.json",
+    "extrait": "a way to have the system craft essentia on demand for a craft, unfortunately",
+    "fait": "La quête dit que l’essentia ne se commande pas toute seule",
+    "ligne": 20
+  },
+  "Q13603": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ProvidingEssenti-AAAAAAAAAAAAAAAAAAAJ8Q==.json",
+    "extrait": "instead of an Essentia Import Bus next to your Alembics or the Advanced Alchemical Furnace",
+    "fait": "Essentia Provider : collé à l’appareil ; remplace aussi un Essentia Import Bus",
+    "ligne": 20
+  },
+  "Q13604": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ProvidingEssenti-AAAAAAAAAAAAAAAAAAAJ8Q==.json",
+    "extrait": "be next to the device.",
+    "fait": "Infusion Provider : n’a pas besoin de toucher l’appareil",
+    "ligne": 20
+  },
+  "Q13605": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AutocraftingMagi-AAAAAAAAAAAAAAAAAAAJ8w==.json",
+    "extrait": "You need to link a vis relay through the network to supply vis to it",
+    "fait": "Arcane Assembler : vis par un relais lié et un Knowledge Core",
+    "ligne": 20
+  },
+  "Q13606": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AutocraftingMagi-AAAAAAAAAAAAAAAAAAAJ8w==.json",
+    "extrait": "but you need a new assembler for every Knowledge Core",
+    "fait": "Un Arcane Assembler par Knowledge Core",
+    "ligne": 20
+  },
+  "Q13607": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Centivisinyourne-AAAAAAAAAAAAAAAAAAAJ0w==.json",
+    "extrait": "use the memory card to link to the second device",
+    "fait": "Vis Relay Interface : liaison à la Memory Card",
+    "ligne": 20
+  },
+  "Q13608": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/1kEssentiaStorag-AAAAAAAAAAAAAAAAAAAJxQ==.json",
+    "extrait": "This tier holds 2,048 units if you fill it with a single type of essentia",
+    "fait": "1k : 2048 unités avec un seul aspect",
+    "ligne": 24
+  },
+  "Q13609": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/64kEssentiaStora-AAAAAAAAAAAAAAAAAAAJyA==.json",
+    "extrait": "These hold 131,072 units of essentia.",
+    "fait": "64k : 131 072 unités",
+    "ligne": 20
+  },
+  "Q13610": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/256kEssentiaStor-s2TL3i06Tb2WvPvdt1utyg==.json",
+    "extrait": "These hold 524,288 units of essentia.",
+    "fait": "256k : 524 288 unités",
+    "ligne": 20
+  },
+  "Q13611": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StoringEssentiai-AAAAAAAAAAAAAAAAAAAJ1A==.json",
+    "extrait": "have it void overflow if you set the priority low",
+    "fait": "Storage Bus sur Void Jar en priorité basse : détruit le surplus",
+    "ligne": 20
+  },
+  "Q13612": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/MagicalMinions-AAAAAAAAAAAAAAAAAAAJ9Q==.json",
+    "extrait": "connect your golem to the network if it",
+    "fait": "Wireless Golem Backpack : relie un golem au réseau, près d’un Access Point",
+    "ligne": 20
+  },
+  "Q13613": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/KaaamiHaaaamiHA-AAAAAAAAAAAAAAAAAAAAGA==/LargeEssentiaSme-GoTATpPcQAuqGyfJG_dI-Q==.json",
+    "extrait": "Novice -\\u003e EV",
+    "fait": "La quête annonce Novice EV, Adept IV, Master LuV, Grandmaster ZPM",
+    "ligne": 20
+  },
+  "Q13614": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AdeptThaumaturgy-AAAAAAAAAAAAAAAAAAAAFw==/ResearchComplete-q9PTMZlaR-GCnyoGNoO8Pw==.json",
+    "extrait": "This machine will consume EU and eat nodes placed in the center of it",
+    "fait": "Research Completer : consomme des EU et des nodes",
+    "ligne": 20
+  },
+  "Q13615": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AdeptThaumaturgy-AAAAAAAAAAAAAAAAAAAAFw==/MagicalMaintenan-u2VAsYrLRE-JvHOMy132lQ==.json",
+    "extrait": "The device will consume 2500 centi",
+    "fait": "Magical Maintenance Hatch : 2500 centivis de chaque primaire par réparation",
+    "ligne": 28
+  },
+  "Q13616": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AdeptThaumaturgy-AAAAAAAAAAAAAAAAAAAAFw==/EssentiaMonitori-AAAAAAAAAAAAAAAAAAABKw==.json",
+    "extrait": "it monitors all jars that have been targeted with a crystalline eye",
+    "fait": "Essentia Locus d’Automagy : surveille les bocaux visés",
+    "ligne": 20
+  },
+  "Q13617": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AdeptThaumaturgy-AAAAAAAAAAAAAAAAAAAAFw==/AlmostAutomatedE-AAAAAAAAAAAAAAAAAAABKg==.json",
+    "extrait": "you are now able to transmit essentia from almost anywhere",
+    "fait": "Automagy : essentia envoyée à distance",
+    "ligne": 24
+  },
+  "Q13618": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AdeptThaumaturgy-AAAAAAAAAAAAAAAAAAAAFw==/TheBestofAll-AAAAAAAAAAAAAAAAAAABJg==.json",
+    "extrait": "is considered the \\\"top tier\\\" golem",
+    "fait": "Golem de Thaumium : le meilleur du mod de base",
+    "ligne": 20
+  },
+  "Q13619": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/PullingEssentiaI-AAAAAAAAAAAAAAAAAAAJ0g==.json",
+    "extrait": "Attach to either Alembics or the output of the Advanced Alchemical Furnace",
+    "fait": "Essentia Import Bus : sur un Alembic ou la sortie du four",
+    "ligne": 20
+  },
+  "W13600": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/Infusion_Altar",
+    "titre": "Infusion Altar",
+    "consulte": "2026-12-23",
+    "fait": "D’après le wiki : portées, symétrie, Storage Bus sur chaque piédestal avec le centre en priorité haute, Infusion Claw déconseillée (vis, instabilité, 15 s)"
+  },
+  "W13601": {
+    "url": "https://wiki.gtnewhorizons.com/wiki/Complete_Guide_to_Thaumic_Energistics_Automation",
+    "titre": "Complete Guide to Thaumic Energistics Automation",
+    "consulte": "2026-12-23",
+    "fait": "D’après le wiki, écrit pour la 2.5.1 : objet central en premier dans le pattern, blocage avancé, Level Emitter réglé sur 2 qui déclenche l’Infusion Claw ; la page dit que la 2.9 change la gestion de l’essentia"
+  },
+  "C13662": {
+    "depot": "thaumicenergistics",
+    "fichier": "src/main/java/thaumicenergistics/common/tiles/TileArcaneAssembler.java",
+    "extrait": "MAX_STORED_CVIS = 150 *",
+    "fait": "Arcane Assembler : réserve de 150 de chaque primaire",
+    "ligne": 159
+  },
+  "C13663": {
+    "depot": "gadomancy",
+    "fichier": "src/main/java/makeo/gadomancy/common/blocks/tiles/TileInfusionClaw.java",
+    "extrait": "this.research = ResearchManager.getResearchForPlayer(this.player);",
+    "fait": "Infusion Claw : utilise les recherches de son propriétaire",
+    "ligne": 220
+  },
+  "C13664": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/crossmod/thaumcraft/Research.java",
+    "extrait": "ItemList.Electric_Pump_EV.get(1L)",
+    "fait": "Novice Essentia Diffusion Cell : Electric Pump EV",
+    "ligne": 137
+  }
+}

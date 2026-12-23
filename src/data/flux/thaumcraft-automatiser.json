@@ -1,0 +1,231 @@
+{
+  "flux-thaum-choix": {
+    "titre": "Que construire selon ton besoin",
+    "alt": "Trois besoins mènent à trois montages. L’essentia va vers les cellules ME puis l’Infusion Provider, les recettes de table vers l’Arcane Assembler, et les infusions répétées vers l’autel automatique, qui a besoin de l’Infusion Provider.",
+    "noeuds": {
+      "q": {
+        "t": "Que te manque-t-il ?",
+        "g": "choix"
+      },
+      "e": {
+        "t": "De l’essentia stockée",
+        "s": "tu gères des bocaux",
+        "g": "entree"
+      },
+      "v": {
+        "t": "Des objets de table",
+        "s": "Arcane Worktable",
+        "g": "entree"
+      },
+      "i": {
+        "t": "La même infusion",
+        "s": "encore et encore",
+        "g": "entree"
+      },
+      "c": {
+        "t": "Essentia Storage Cell",
+        "s": "+ Essentia Provider"
+      },
+      "aa": {
+        "t": "Arcane Assembler",
+        "s": "+ Knowledge Core"
+      },
+      "p": {
+        "t": "Infusion Provider",
+        "s": "alimente l’autel"
+      },
+      "au": {
+        "t": "Autel automatique",
+        "s": "Infusion Claw",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "q",
+        "e"
+      ],
+      [
+        "q",
+        "v"
+      ],
+      [
+        "q",
+        "i"
+      ],
+      [
+        "e",
+        "c"
+      ],
+      [
+        "v",
+        "aa"
+      ],
+      [
+        "c",
+        "p"
+      ],
+      [
+        "i",
+        "au"
+      ],
+      [
+        "p",
+        "au"
+      ]
+    ]
+  },
+  "flux-essentia-me": {
+    "titre": "L’essentia, du four au réseau ME",
+    "alt": "Un pattern envoie l’objet dans le four alchimique par une ME Interface. L’essentia rentre par un Essentia Provider, se range dans les cellules, puis repart vers l’autel ; s’il en manque, l’Infusion Provider relance une commande.",
+    "noeuds": {
+      "o": {
+        "t": "Objet à fondre",
+        "s": "déjà scanné",
+        "g": "entree"
+      },
+      "i": {
+        "t": "ME Interface",
+        "s": "Distillation Pattern"
+      },
+      "f": {
+        "t": "Four alchimique",
+        "s": "fond l’objet"
+      },
+      "p": {
+        "t": "Essentia Provider",
+        "s": "ou Essentia Import Bus"
+      },
+      "c": {
+        "t": "Essentia Storage Cell",
+        "s": "12 aspects en 64k",
+        "g": "produit"
+      },
+      "n": {
+        "t": "Infusion Provider",
+        "s": "prend dans le réseau"
+      },
+      "a": {
+        "t": "Autel d’infusion",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "o",
+        "i"
+      ],
+      [
+        "i",
+        "f"
+      ],
+      [
+        "f",
+        "p"
+      ],
+      [
+        "p",
+        "c"
+      ],
+      [
+        "c",
+        "n"
+      ],
+      [
+        "n",
+        "a"
+      ],
+      [
+        "n",
+        "i",
+        "commande 32",
+        "retour"
+      ]
+    ]
+  },
+  "flux-infusion-cycle": {
+    "titre": "Un cycle de l’autel automatique",
+    "alt": "L’Interface pousse les objets dans le sous-réseau, les Storage Bus remplissent les piédestaux et le Level Emitter allume la Claw. La matrice consomme objets et essentia, l’Import Bus sort le résultat, et l’Interface peut envoyer la recette suivante.",
+    "noeuds": {
+      "cmd": {
+        "t": "Commande ME",
+        "s": "pattern d’infusion",
+        "g": "entree"
+      },
+      "i": {
+        "t": "Interface principale",
+        "s": "mode blocage"
+      },
+      "s": {
+        "t": "Sous-réseau",
+        "s": "centre en premier"
+      },
+      "l": {
+        "t": "Level Emitter",
+        "s": "2 objets ou plus",
+        "g": "choix"
+      },
+      "c": {
+        "t": "Infusion Claw",
+        "s": "clic après 14,5 s"
+      },
+      "m": {
+        "t": "Runic Matrix",
+        "s": "consomme tout"
+      },
+      "e": {
+        "t": "Infusion Provider",
+        "s": "fournit l’essentia",
+        "g": "entree"
+      },
+      "r": {
+        "t": "Import Bus",
+        "s": "filtré sur le résultat"
+      },
+      "f": {
+        "t": "Objet dans le réseau",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "cmd",
+        "i"
+      ],
+      [
+        "i",
+        "s"
+      ],
+      [
+        "s",
+        "l"
+      ],
+      [
+        "l",
+        "c"
+      ],
+      [
+        "c",
+        "m"
+      ],
+      [
+        "e",
+        "m"
+      ],
+      [
+        "m",
+        "r"
+      ],
+      [
+        "r",
+        "f"
+      ],
+      [
+        "r",
+        "i",
+        "autel vide",
+        "retour"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "flux-tc-tiers": {
+    "titre": "Ce que GregTech demande à Thaumcraft",
+    "alt": "Du LuV à l’UMV, chaque tier qui demande un matériau de Thaumcraft. Le LuV demande du Thaumium et des Nether Shards, l’UV et l’UHV du Void et de l’Ichorium si tu construis le DEFC, l’UMV de l’Ichorium pour le Hexanite.",
+    "noeuds": {
+      "ev": {
+        "t": "EV",
+        "s": "Thaumium pour l’Enderium",
+        "g": "entree"
+      },
+      "luv": {
+        "t": "LuV",
+        "s": "Hellish Metal pour le Fusion Mk1",
+        "g": "verrou"
+      },
+      "uv": {
+        "t": "UV",
+        "s": "Void et Ichorium : casings du DEFC"
+      },
+      "uhv": {
+        "t": "UHV",
+        "s": "Primordial Pearl : contrôleur du DEFC"
+      },
+      "uev": {
+        "t": "UEV",
+        "s": "Dragonblood : DEFC, abeilles ou Mixer",
+        "g": "choix"
+      },
+      "uiv": {
+        "t": "UIV",
+        "s": "Ichorium : Exo-Foundry tier 2"
+      },
+      "umv": {
+        "t": "UMV",
+        "s": "Ichorium pour le Hexanite",
+        "g": "verrou"
+      }
+    },
+    "liens": [
+      [
+        "ev",
+        "luv"
+      ],
+      [
+        "luv",
+        "uv"
+      ],
+      [
+        "uv",
+        "uhv"
+      ],
+      [
+        "uhv",
+        "uev"
+      ],
+      [
+        "uev",
+        "uiv"
+      ],
+      [
+        "uiv",
+        "umv"
+      ]
+    ]
+  },
+  "flux-ichorium": {
+    "titre": "Trois routes vers l’Ichorium",
+    "alt": "La magie donne l’Ichorium par l’Ichor dès le LuV. CropsNH le donne en LuV avec de la Magic Essence et des Life et Soul Shards. Le minage spatial le donne plus tard, avec des drones UEV.",
+    "noeuds": {
+      "m": {
+        "t": "Ichor",
+        "s": "infusion",
+        "g": "entree"
+      },
+      "c": {
+        "t": "Magic Essence",
+        "s": "CropsNH",
+        "g": "entree"
+      },
+      "s": {
+        "t": "Ichorium Asteroid",
+        "s": "drone UEV",
+        "g": "entree"
+      },
+      "aw": {
+        "t": "Arcane Worktable",
+        "s": "Void et Osmiridium"
+      },
+      "l": {
+        "t": "Large Chemical Reactor",
+        "s": "LuV, avec Void"
+      },
+      "o": {
+        "t": "Minerai",
+        "s": "traitement habituel"
+      },
+      "i": {
+        "t": "Ichorium",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "m",
+        "aw"
+      ],
+      [
+        "c",
+        "l"
+      ],
+      [
+        "s",
+        "o"
+      ],
+      [
+        "aw",
+        "i"
+      ],
+      [
+        "l",
+        "i"
+      ],
+      [
+        "o",
+        "i"
+      ]
+    ]
+  },
+  "flux-outer-lands": {
+    "titre": "De ton premier warp à la perle",
+    "alt": "Le warp permanent ouvre les recherches Eldritch. Les Crimson Rites mènent aux Eldritch Eyes, qui ouvrent le portail. Dans le labyrinthe, la Runed Tablet ouvre la porte du boss, qui donne la Primordial Pearl.",
+    "noeuds": {
+      "w": {
+        "t": "Warp permanent",
+        "s": "plus de 30, puis 50",
+        "g": "entree"
+      },
+      "r": {
+        "t": "Crimson Rites",
+        "s": "Crimson Knights",
+        "g": "entree"
+      },
+      "e": {
+        "t": "4 Eldritch Eyes",
+        "g": "produit"
+      },
+      "p": {
+        "t": "Eldritch Portal",
+        "s": "ou Gate of the Voidwalkers"
+      },
+      "t": {
+        "t": "Runed Tablet",
+        "s": "salle gardée",
+        "g": "verrou"
+      },
+      "b": {
+        "t": "Boss",
+        "s": "un parmi quatre"
+      },
+      "k": {
+        "t": "Primordial Pearl",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "w",
+        "e"
+      ],
+      [
+        "r",
+        "e"
+      ],
+      [
+        "e",
+        "p"
+      ],
+      [
+        "p",
+        "t"
+      ],
+      [
+        "t",
+        "b"
+      ],
+      [
+        "b",
+        "k"
+      ]
+    ]
+  },
+  "flux-kami": {
+    "titre": "Le chemin de KAMI",
+    "alt": "Nether Shard, Ender Shard et Nether Star donnent l’Ichor par infusion. L’Ichor donne l’Ichorcloth et l’Ichorium, puis les armures et les outils, que l’on éveille par une nouvelle infusion.",
+    "noeuds": {
+      "n": {
+        "t": "Nether Shard",
+        "s": "Zombie Pigman",
+        "g": "entree"
+      },
+      "d": {
+        "t": "Ender Shard",
+        "s": "Enderman",
+        "g": "entree"
+      },
+      "s": {
+        "t": "Nether Star",
+        "g": "entree"
+      },
+      "i": {
+        "t": "Ichor",
+        "s": "2 par infusion",
+        "g": "produit"
+      },
+      "o": {
+        "t": "Osmiridium",
+        "s": "EBF en LuV",
+        "g": "verrou"
+      },
+      "c": {
+        "t": "Ichorcloth",
+        "g": "produit"
+      },
+      "m": {
+        "t": "Ichorium",
+        "g": "produit"
+      },
+      "r": {
+        "t": "Robes incassables"
+      },
+      "t": {
+        "t": "Outils incassables"
+      },
+      "a": {
+        "t": "Version éveillée",
+        "s": "vol, bedrock",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "n",
+        "i"
+      ],
+      [
+        "d",
+        "i"
+      ],
+      [
+        "s",
+        "i"
+      ],
+      [
+        "i",
+        "c"
+      ],
+      [
+        "i",
+        "m"
+      ],
+      [
+        "o",
+        "c"
+      ],
+      [
+        "o",
+        "m"
+      ],
+      [
+        "c",
+        "r"
+      ],
+      [
+        "m",
+        "t"
+      ],
+      [
+        "r",
+        "a"
+      ],
+      [
+        "t",
+        "a"
+      ]
+    ]
+  }
+}

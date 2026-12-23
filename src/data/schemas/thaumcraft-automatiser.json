@@ -1,0 +1,169 @@
+{
+  "infusion-automatique": {
+    "canaux": 3,
+    "alt": "Une rangée de trois piédestaux, avec la matrice d’infusion et l’Infusion Claw au-dessus de celui du centre. Un câble vert passe dessous : un Storage Bus vise chaque piédestal et un Level Emitter touche la Claw. Le réseau principal, en cyan, porte l’Interface des patterns, l’Infusion Provider et un Import Bus sur le piédestal central.",
+    "symboles": {
+      "i": "smart+interface:e",
+      "J": "interface:o@B",
+      "u": "smart@B+storage-bus:h",
+      "f": "smart@B+fibre:s",
+      "P": "coffre",
+      "m": "smart+import-bus:n",
+      "W": "hatch-me-sortie",
+      "R": "casing",
+      "L": "controleur-multibloc",
+      "k": "smart@B+level-emitter:o"
+    },
+    "noms": {
+      "J": "ME Interface du sous-réseau",
+      "P": "Arcane Pedestal",
+      "W": "Infusion Provider",
+      "R": "Runic Matrix",
+      "L": "Infusion Claw"
+    },
+    "vues": [
+      {
+        "titre": "Coupe de l’autel, câblage compris",
+        "etages": [
+          [
+            "...........",
+            "CSiJufbubbu",
+            ".S...S....."
+          ],
+          [
+            "...........",
+            "....P..Pb.P",
+            "WSSSSSSm..."
+          ],
+          [
+            "...........",
+            "........b..",
+            "..........."
+          ],
+          [
+            "...........",
+            ".......Rb..",
+            "..........."
+          ],
+          [
+            "...........",
+            ".......Lk..",
+            "..........."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 7,
+            "y": 5.1,
+            "z": 1,
+            "texte": "Infusion Claw"
+          },
+          {
+            "x": 2.5,
+            "y": 1.6,
+            "z": 0.6,
+            "texte": "Interface contre Interface"
+          },
+          {
+            "x": 7,
+            "y": 2.0,
+            "z": 2.2,
+            "texte": "Import Bus : résultat"
+          },
+          {
+            "x": 0,
+            "y": 2.1,
+            "z": 2,
+            "texte": "Infusion Provider"
+          }
+        ]
+      }
+    ]
+  },
+  "grande-fonderie-essentia": {
+    "alt": "La Large Essentia Smeltery de longueur 5, en forme de losange. Le contrôleur est au centre de la face avant, entouré des hatches. Une seconde vue montre l’intérieur : cellules, filtres, fours et verre.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "a": "hatch-energie:s",
+      "i": "bus-entree:s",
+      "o": "hatch-me-sortie:s",
+      "q": "muffler:h",
+      "e": "coil",
+      "g": "verre",
+      "t": "casing",
+      "w": "machine:s"
+    },
+    "noms": {
+      "#": "Magic Casing",
+      "K": "Large Essentia Smeltery",
+      "o": "Essentia Output Hatch (ME)",
+      "e": "Essentia Diffusion Cell",
+      "g": "Warded Glass",
+      "t": "Essentia Filter Casing",
+      "w": "Advanced Alchemical Furnace"
+    },
+    "vues": [
+      {
+        "titre": "Longueur 5, montée",
+        "etages": [
+          [
+            "..#..",
+            ".###.",
+            ".###.",
+            ".###.",
+            "..#.."
+          ],
+          [
+            ".###.",
+            "#ewe#",
+            "#ewe#",
+            "#ewe#",
+            ".###."
+          ],
+          [
+            "#####",
+            "g...g",
+            "g...g",
+            "g...g",
+            "maKio"
+          ],
+          [
+            ".###.",
+            "#ete#",
+            "#ete#",
+            "#ete#",
+            ".###."
+          ],
+          [
+            "..#..",
+            ".#q#.",
+            ".#q#.",
+            ".#q#.",
+            "..#.."
+          ]
+        ]
+      },
+      {
+        "titre": "Une tranche du milieu",
+        "etages": [
+          [
+            ".###."
+          ],
+          [
+            "#ewe#"
+          ],
+          [
+            "g...g"
+          ],
+          [
+            "#ete#"
+          ],
+          [
+            ".#q#."
+          ]
+        ]
+      }
+    ]
+  }
+}
