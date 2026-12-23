@@ -1,0 +1,47 @@
+{
+  "flux-ordinateurs-choix": {
+    "titre": "Quel outil de contrôle ?",
+    "alt": "On part du besoin. Un stock avec pattern va au ME Level Maintainer. Un simple marche ou arrêt va à une cover. Une lecture à distance va à un panneau. Une logique à plusieurs étapes va à OpenComputers.",
+    "noeuds": {
+      "besoin": { "t": "Un besoin", "g": "entree" },
+      "stock": { "t": "Garder un stock ?", "g": "choix" },
+      "marche": { "t": "Couper une machine ?", "g": "choix" },
+      "lire": { "t": "Lire un état de loin ?", "g": "choix" },
+      "lm": { "t": "ME Level Maintainer", "g": "sortie" },
+      "cover": { "t": "Machine Controller Cover", "g": "sortie" },
+      "panneau": { "t": "Information Panel", "g": "sortie" },
+      "oc": { "t": "OpenComputers", "s": "logique à étapes", "g": "sortie" }
+    },
+    "liens": [["besoin", "stock"], ["stock", "lm", "oui"], ["stock", "marche", "non"], ["marche", "cover", "oui"], ["marche", "lire", "non"], ["lire", "panneau", "oui"], ["lire", "oc", "non"]]
+  },
+  "flux-ordinateurs-pieces": {
+    "titre": "Du circuit MV à l'ordinateur",
+    "alt": "Les circuits MV et les cartes donnent des Microchips. Les Microchips et les puces RAM donnent sept barrettes de mémoire. Elles partent dans l'ordinateur, le disque dur et la carte graphique, puis tout se monte dans le Computer Case.",
+    "noeuds": {
+      "mv": { "t": "Circuits MV", "s": "31 au total", "g": "entree" },
+      "carte": { "t": "Plastic Circuit Board", "s": "47 au total", "g": "entree" },
+      "ram": { "t": "Puces RAM", "s": "112", "g": "entree" },
+      "ilc": { "t": "Puces ILC", "s": "128", "g": "entree" },
+      "chip": { "t": "Microchips", "s": "26", "g": "produit" },
+      "mem": { "t": "Memory (Tier 1)", "s": "7", "g": "produit" },
+      "alu": { "t": "ALU", "s": "16", "g": "produit" },
+      "hdd": { "t": "Hard Disk Drive", "s": "prend 4 Memory" },
+      "proc": { "t": "CPU et Graphics Card", "s": "8 ALU chacun" },
+      "pc": { "t": "Computer Case monté", "g": "sortie" }
+    },
+    "liens": [["mv", "chip"], ["carte", "chip"], ["chip", "mem"], ["ram", "mem"], ["ilc", "alu"], ["mem", "hdd"], ["mem", "proc"], ["alu", "proc"], ["mem", "pc"], ["hdd", "pc"], ["proc", "pc"]]
+  },
+  "flux-ordinateurs-redstone": {
+    "titre": "Couper une machine à distance",
+    "alt": "Un Fluid Detector Cover lit un tank et donne un signal à un Redstone Transmitter. Le Redstone Receiver, sur la même fréquence, passe le signal à une Machine Controller Cover, qui coupe la machine.",
+    "noeuds": {
+      "tank": { "t": "Super Tank", "g": "entree" },
+      "det": { "t": "Fluid Detector Cover", "s": "niveau en signal" },
+      "tx": { "t": "Redstone Transmitter", "s": "une fréquence" },
+      "rx": { "t": "Redstone Receiver", "s": "la même fréquence" },
+      "ctl": { "t": "Machine Controller Cover" },
+      "mach": { "t": "Machine coupée", "g": "sortie" }
+    },
+    "liens": [["tank", "det"], ["det", "tx"], ["tx", "rx", "sans fil"], ["rx", "ctl"], ["ctl", "mach"]]
+  }
+}

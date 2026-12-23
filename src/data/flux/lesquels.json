@@ -1,0 +1,45 @@
+{
+  "flux-mods-tiers": {
+    "titre": "Quel mod à quel tier",
+    "alt": "Une colonne d'étapes va de l'âge de pierre à la Stargate. À chaque étape, un mod devient nécessaire : Tinkers, Twilight Forest, EnderIO, Galacticraft, Avaritia, OpenComputers, puis la magie avec Draconic Evolution.",
+    "noeuds": {
+      "pierre": { "t": "Âge de pierre", "s": "Tinkers", "g": "verrou" },
+      "lv": { "t": "LV", "s": "Twilight Forest", "g": "verrou" },
+      "hv": { "t": "HV", "s": "EnderIO, Galacticraft", "g": "verrou" },
+      "uv": { "t": "UV", "s": "Avaritia", "g": "verrou" },
+      "uev": { "t": "UEV", "s": "mémoire OpenComputers", "g": "verrou" },
+      "defc": { "t": "Draconic Cores", "s": "Fusion Crafter : magie", "g": "verrou" },
+      "gate": { "t": "Stargate", "s": "Chaotic Core", "g": "sortie" }
+    },
+    "liens": [["pierre", "lv"], ["lv", "hv"], ["hv", "uv"], ["uv", "uev"], ["uev", "defc"], ["defc", "gate"]]
+  },
+  "flux-mods-choix": {
+    "titre": "Faut-il commencer ce mod ?",
+    "alt": "On part du besoin. Un objet demandé par une quête principale oblige à prendre le mod. Sinon, un gain de temps mesurable le justifie. Sinon, le mod reste un loisir.",
+    "noeuds": {
+      "mod": { "t": "Un mod te tente", "g": "entree" },
+      "bloque": { "t": "Il bloque ton tier ?", "g": "choix" },
+      "gain": { "t": "Il remplace une ligne pénible ?", "g": "choix" },
+      "oui": { "t": "Fais-le maintenant", "g": "sortie" },
+      "plus": { "t": "Prépare-le", "s": "en tâche de fond", "g": "sortie" },
+      "non": { "t": "Garde-le pour le plaisir", "g": "sortie" }
+    },
+    "liens": [["mod", "bloque"], ["bloque", "oui", "oui"], ["bloque", "gain", "non"], ["gain", "plus", "oui"], ["gain", "non", "non"]]
+  },
+  "flux-mods-magie": {
+    "titre": "La magie jusqu'à la Stargate",
+    "alt": "Thaumcraft ouvre Witchery, Botania et Blood Magic. Les trois branches se rejoignent dans le DE Fusion Crafter, qui donne le Chaotic Core puis la Stargate.",
+    "noeuds": {
+      "thaum": { "t": "Thaumcraft", "s": "baguette, infusion", "g": "entree" },
+      "witch": { "t": "Witchery", "s": "Attuned Stone" },
+      "bota": { "t": "Botania", "s": "Gaia Spirit" },
+      "ichor": { "t": "Ichorium", "s": "fin de Thaumcraft", "g": "produit" },
+      "blood": { "t": "Blood Magic", "s": "Blood Altar de tier 5" },
+      "bloody": { "t": "Bloody Ichorium", "g": "produit" },
+      "defc": { "t": "DE Fusion Crafter", "s": "assemblage UEV", "g": "verrou" },
+      "core": { "t": "Chaotic Core", "s": "UIV", "g": "produit" },
+      "gate": { "t": "Stargate", "g": "sortie" }
+    },
+    "liens": [["thaum", "witch"], ["thaum", "bota"], ["thaum", "ichor"], ["witch", "blood"], ["blood", "bloody"], ["ichor", "bloody"], ["bota", "defc"], ["bloody", "defc"], ["defc", "core"], ["core", "gate"]]
+  }
+}

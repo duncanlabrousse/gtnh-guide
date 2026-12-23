@@ -1,0 +1,183 @@
+---
+title: Quels mods faut-il faire ?
+description: Parmi les mods du pack hors GregTech et AE2, lesquels sont obligatoires, lesquels font gagner du temps, lesquels tu peux ignorer, et à quel tier commencer.
+---
+
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : savoir où mettre ton temps parmi les dizaines de mods du pack.
+- **Tier conseillé** : relis cette page à chaque nouveau tier.
+- **Prérequis** : aucun.
+- **À retenir** : aucune magie, aucune abeille n'est obligatoire jusqu'à l'UV compris. La magie devient nécessaire pour les Draconic Cores, donc pour la Stargate.<Ref id="Q14000 Q14004" />
+
+## La réponse courte
+
+Tu es en EV : rien ne t'oblige à ouvrir un nouveau mod pour atteindre l'IV. Ton but reste la fusée de tier 2 et Mars.<Ref id="Q14010" />
+
+Comment le vérifier ? Le livre de quêtes distingue les quêtes principales des quêtes annexes. En remontant tous leurs prérequis, on obtient ceci :
+
+| Quêtes principales | Nombre | Demandent une quête de magie, d'abeilles, de cultures ou d'ordinateurs |
+|---|---|---|
+| Âge de pierre à UV | 474 | 0 |
+| UHV à UMV | 133 | 5, toutes liées aux Draconic Cores<Ref id="Q14001 Q14002 Q14003" /> |
+| Endgame Goals | 23 | 4, toutes liées à la Stargate<Ref id="Q14004" /> |
+
+*Calcul : 30 + 25 + 43 + 45 + 57 + 51 + 105 + 56 + 39 + 23 = 474 quêtes, puis 26 + 32 + 41 + 34 = 133. Décompte fait sur les fichiers de quêtes de la 2.9.3.*
+
+Une quête ne dit pas tout. Certaines recettes prennent un objet d'un autre mod sans que le livre le signale. Le tableau suivant en tient compte.
+
+## Quel mod à quel tier
+
+<Flux id="flux-mods-tiers" legende="Le premier tier où chaque mod devient nécessaire. Entre le HV et l'UV, aucun nouveau mod de ce tableau ne s'impose." />
+
+| Mod | Verdict | Quand | Pourquoi |
+|---|---|---|---|
+| Tinkers' Construct | **Obligatoire** | Âge de pierre | Tes premiers vrais outils<Ref id="Q14008" /> |
+| Twilight Forest | **Obligatoire** comme mine | LV | Cryolite pour l'aluminium,<Ref id="Q14005" /> plomb et argent<Ref id="Q14007" /> |
+| EnderIO | **Obligatoire** pour ses alliages | HV | L'Energetic Alloy entre dans l'Energy Hatch HV<Ref id="Q14009" /> |
+| Galacticraft | **Obligatoire** | HV | La Lune,<Ref id="Q14035" /> puis Mars.<Ref id="Q14010" /> Voir [Espace](/progression/espace/) |
+| Avaritia | **Obligatoire** | UV | Cosmic Neutronium,<Ref id="Q14011" /> puis Infinity<Ref id="Q14012" /> |
+| OpenComputers | **Obligatoire** pour ses pièces | UEV | De la mémoire dans les circuits optiques<Ref id="C14013 C14014 Q14036" /> |
+| Thaumcraft | Très utile, puis **obligatoire** pour la Stargate | LuV, puis UEV | Hellish Metal moins cher,<Ref id="Q14013" /> puis Fusion Crafter<Ref id="C14001" /> |
+| Botania | Utile, puis **obligatoire** pour la Stargate | ZPM, puis UEV | Prismarine,<Ref id="Q14015" /> puis Gaia Spirit<Ref id="C14000" /> |
+| Blood Magic | Facultatif, puis **obligatoire** pour la Stargate | UEV | Shards et Bloody Ichorium<Ref id="C14002 C14004" /> |
+| Draconic Evolution | **Obligatoire** pour la Stargate | UHV | Les quatre Cores<Ref id="Q14001 C14007" /> |
+| Witchery | Facultatif, sauf une étape | Avant Blood Magic | L'Attuned Stone précède l'autel<Ref id="Q14020" /> |
+| CropsNH | Très utile | Dès maintenant | Voir [Cultures, les bases](/cultures/bases/) |
+| Abeilles | Utile | LuV et après | Rayons qui doublent une ligne<Ref id="Q14014 Q14016" /> |
+| Forestry | Facultatif | Quand tu veux | Fermes, arbres, abeilles<Ref id="Q14030" /> |
+| Hardcore Ender Expansion | Facultatif | HV | L'End est une quête annexe<Ref id="Q14032" /> |
+| Steve's Factory Manager | Tu peux l'ignorer | HV | AE2 suffit<Ref id="Q14034" /> <Conseil /> |
+| Railcraft | Tu peux l'ignorer en EV | Steam | Utile surtout au début <Conseil /> |
+
+« Obligatoire » veut dire : sans lui, une quête principale ou une recette de la suite reste bloquée.
+
+## Les mods obligatoires
+
+### Twilight Forest
+
+Tu y vas pour les filons, pas pour les boss.<Conseil />
+Le portail s'ouvre avec un Twilight Crystal,<Ref id="C14010" /> fait d'un diamant et de 4 circuits LV à l'Assembler.<Ref id="C14012" />
+En HV, le nickel de cette dimension est aussi la meilleure source du premier platine.<Ref id="Q14006" />
+
+:::caution[Pas depuis ta dimension personnelle]
+La configuration du pack n'autorise le portail que depuis l'Overworld.<Ref id="C14011" /> Pose-le là-bas, et garde un second cristal dans un coffre de l'autre côté.<Ref id="Q14033" />
+:::
+
+### EnderIO
+
+Ses alliages sont des matériaux GregTech comme les autres : tu les passes dans tes lignes.
+Ses conduits et ses machines restent un choix de confort. Voir [Logistique](/mods/logistique/).
+
+### Avaritia
+
+Rien à préparer avant l'UV. Le Cosmic Neutronium arrive alors,<Ref id="Q14011" /> puis la Dire Crafting Table et l'Infinity Ingot en UHV.<Ref id="Q14012" />
+La suite est dans [UV](/progression/uv/) et [UHV](/progression/uhv/).
+
+### OpenComputers
+
+Tu n'as pas besoin d'un ordinateur, mais de ses pièces.
+Un Optical Processor prend 12 Optically Compatible Memory.<Ref id="C14014" /> Une Memory (Tier 3.5) en donne 2.<Ref id="C14013" />
+*Calcul : 12 ÷ 2 = 6 Memory (Tier 3.5) par Optical Processor.*
+Pour les vrais usages d'un ordinateur, voir [Ordinateurs et contrôle](/mods/ordinateurs/).
+
+## La magie : facultative longtemps, puis incontournable
+
+<Flux id="flux-mods-magie" legende="Les quatre mods de magie se rejoignent dans le DE Fusion Crafter. Thaumcraft est la porte d'entrée." />
+
+Le DE Fusion Crafter est la machine qui fabrique les Draconic Cores. Son contrôleur réunit :
+
+- une Primordial Pearl de Thaumcraft ;<Ref id="C14001" />
+- une plaque dense de Gaia Spirit, un métal de Botania ;<Ref id="C14000 C14006" />
+- des shards de Blood Magic.<Ref id="C14002" />
+
+Il s'assemble en tension UEV.<Ref id="C14003" /> Son premier casing demande en plus un Bloody Ichorium,<Ref id="C14004" /> fait dans un Blood Altar de tier 5 avec 50 000 LP.<Ref id="C14005" /> LP veut dire Life Points, l'énergie de Blood Magic.
+
+Au bout de la chaîne, le Chaotic Core<Ref id="C14007" /> entre dans le Capacitor Bank créatif,<Ref id="C14008" /> et ce dernier dans la Stargate.<Ref id="C14009" />
+
+### Dans quel ordre
+
+1. **Thaumcraft d'abord.** Botania commence après la première baguette et une visite en Twilight Forest.<Ref id="Q14021" /> Voir [Débuter Thaumcraft](/thaumcraft/debuter/).
+2. **Botania ensuite.** Elle sert dès le ZPM. Voir [Botania](/mods/botania/).
+3. **Un peu de Witchery.** Juste assez pour l'Attuned Stone, demandée avant le premier autel.<Ref id="Q14020" /> Voir [Witchery](/mods/witchery/).
+4. **Blood Magic.** Voir [Blood Magic](/mods/blood-magic/).
+5. **L'Ichorium**, en fin de Thaumcraft.<Ref id="Q14023" /> Voir [Thaumcraft, fin de partie](/thaumcraft/fin-de-partie/).
+
+GregTech bloque aussi la magie. Chaque grand palier attend un métal de ton tier :
+
+| Étape de magie | Attend, d'après les quêtes |
+|---|---|
+| Fountain of Alchemy (Botania) | Pièces EV<Ref id="Q14026" /> |
+| Orbe de tier 4 (Blood Magic) | Tungstensteel, en EV<Ref id="Q14024" /> |
+| Blood Altar de tier 5 | 4 beacons, faits avec Thaumcraft<Ref id="Q14022" /> |
+| Orbe de tier 5 (Blood Magic) | Rhodium-Plated Palladium, en IV<Ref id="Q14025" /> |
+
+### Peut-on s'en passer ?
+
+Jusqu'à la Stargate, oui. Le pack prévoit presque toujours une voie sans magie, plus chère :
+
+| Besoin | Avec magie ou abeilles | Sans |
+|---|---|---|
+| Thaumium | Thaumcraft | 8 Infused Gold Dust et 8 Iron Dust donnent 16 Thaumium Dust, en chimie HV<Ref id="C14015" /> |
+| Hellish Metal, LuV | Infusion, bien moins chère | Electrolyzer<Ref id="Q14013" /> |
+| Prismarine, ZPM | Botania | Algues et Laser Engraver<Ref id="Q14015" /> |
+| Kevlar, UV | Abeille Kevlar | Une chaîne de 52 étapes<Ref id="Q14017" /> |
+| Dragonblood, UEV | Abeille ou Fusion Crafter | Mixer, plus lent, œuf de dragon perdu<Ref id="Q14018 C14018" /> |
+| Ichorium, UEV | Thaumcraft | Minage spatial d'un astéroïde<Ref id="C14016" /> |
+
+L'Ichorium sert aussi hors magie : son métal fondu entre dans l'Unformed Hexanite.<Ref id="C14017" />
+
+## Les mods qui font gagner du temps
+
+- **CropsNH.** Les cultures donnent des ressources sans mine ni fusée. C'est le meilleur investissement en EV.<Conseil /> Voir [Quelles graines](/cultures/graines/).
+- **Les abeilles.** Elles paient surtout à partir du LuV : rayons de Netherite,<Ref id="Q14014" /> Prismarine,<Ref id="Q14016" /> Kevlar.<Ref id="Q14017" /> Le Mutatron, qui rend chaque croisement sûr, a sa quête au LuV.<Ref id="Q14019" /> Voir [Quelles abeilles](/abeilles/lesquelles/).
+- **Thaumcraft.** Même sans viser la Stargate, l'infusion allège le Netherite.<Ref id="Q14013" /> Le livre de quêtes te propose de t'y mettre dès la fin du LV.<Ref id="Q14028" />
+
+Le pack est même jouable presque sans fusée, avec les abeilles, les cultures et les météores de Blood Magic. Le livre présente cela comme un défi lent.<Ref id="Q14027" />
+
+## Et toi, en EV ?
+
+<Flux id="flux-mods-choix" legende="Deux questions suffisent pour décider. La plupart des mods finissent dans la dernière case, et ce n'est pas grave." />
+
+1. **Finis l'EV** : Mars, Tungstensteel, premiers circuits IV. Voir [EV](/progression/ev/).
+2. **Lance quelques cultures** si ce n'est pas fait. Elles tournent seules.<Conseil />
+3. **Commence Thaumcraft en tâche de fond**, une demi-heure de temps en temps. Tu en tireras profit au LuV.<Conseil />
+4. **Laisse les abeilles pour l'IV**, sauf si l'élevage t'amuse.<Conseil /> Voir [Débuter les abeilles](/abeilles/debuter/).
+5. **Ouvre Botania en IV**, pour être prêt au ZPM.<Conseil />
+6. **Ouvre Blood Magic au ZPM ou en UV**, si tu vises la Stargate.<Conseil />
+
+Sur un serveur, partagez-vous les mods de magie. Une seule personne peut fournir l'équipe en Ichorium et en Gaia Spirit.<Conseil />
+
+## Recommandé
+
+<Recommande>
+- **Une seule nouveauté à la fois.** Un mod entamé à moitié ne rapporte rien. <Conseil />
+- **Thaumcraft avant toute autre magie.** Blood Magic et Botania demandent ses quêtes.<Ref id="Q14020 Q14021" />
+- **Chercher l'objet dans NEI avant de se lancer.** La touche U montre à quoi il sert. <Conseil />
+- **Un poppet de Witchery contre la mort.** C'est le conseil du livre de quêtes.<Ref id="Q14031" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Arrêter ta progression en EV pour finir la magie.** Ses derniers paliers attendent des métaux de l'IV et au-delà.<Ref id="Q14025 Q14023" />
+- **Attendre l'UEV pour ouvrir Thaumcraft.** Il te faudrait alors quatre mods de magie d'un coup.<Ref id="Q14000" />
+- **Monter une automatisation Steve's Factory Manager** alors que ton réseau ME tourne. <Conseil />
+</AEviter>
+
+## Pièges et pannes
+
+- **Le portail de la Twilight Forest ne s'ouvre pas.** Tu n'es pas dans l'Overworld,<Ref id="C14011" /> ou tu as jeté un simple diamant au lieu du Twilight Crystal.<Ref id="C14010" />
+- **Tu ne trouves pas le premier Draconic Schematic.** Il est dans un donjon de Pluton.<Ref id="Q14001" />
+- **Une recette demande un objet de magie avant l'UHV.** Regarde les autres recettes dans NEI : il existe souvent une voie GregTech.<Conseil />
+
+## Sources
+
+<Sources />
