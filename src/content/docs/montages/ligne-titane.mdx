@@ -24,14 +24,18 @@ GregTech ne crée pas lui-même les recettes d'EBF et de Vacuum Freezer du Titan
 | Voie | Machine | Ce que tu obtiens | Source |
 |---|---|---|---|
 | Veine de Rutile | Minage sur Anubis, Titan ou Vénus | Minerai de Rutile | <Ref id="C2055 C2056" /> |
-| Crushed Ilmenite + 1 000 L de Sulfuric Acid | Chemical Bath EV, 21 s à 1 000 EU/t | 2 Rutile Dust | <Ref id="C2061 C2062 C2063 C2064 C2065 Q2005" /> |
-| 5 Ilmenite Dust + 1 Carbon Dust | EBF, 160 s, HV, 1 700 K | 3 Rutile Dust, un lingot de fer, 1 000 L de CO | <Ref id="C2073 Q2007" /> |
+| Crushed Ilmenite + 1 000 L de Sulfuric Acid | Chemical Bath EV, 21 s à 1 000 EU/t | 2 Rutile Dust, 2 000 L de Green Vitriol Water Solution, 1 Ilmenite Slag (60 %) | <Ref id="C2061 C2062 C2063 C2064 C2065 C2076 C2077 Q2005" /> |
+| 5 Ilmenite Dust + 1 Carbon Dust | EBF, 160 s, HV, 1 700 K | 3 Rutile Dust, 1 Cast Iron Ingot, 1 000 L de CO | <Ref id="C2073 C2078 Q2007" /> |
 | Crushed Bauxite + Sodium Persulfate | Chemical Bath | 1 Rutile Dust, une fois sur deux | <Ref id="C2058 C2059" /> |
 | Bauxite Slag | Centrifuge | 1 Rutile Dust à chaque fois | <Ref id="C2060 C2069" /> |
 | Titanium Dust + 4 000 L de Chlorine | Chemical Reactor EV, 60 s | 1 000 L de TiCl4, sans passer par le Rutile | <Ref id="C2011 C2012" /> |
 
+**Tu as déjà du Titanium Dust ?** Ne passe pas par le TiCl4. L'EBF le fond directement : 1 Titanium Dust donne 1 Hot Titanium Ingot, en EV, à 1 940 K.<Ref id="C7921" /> Mets le circuit 1 pour te passer de gaz : 112,5 s.<Ref id="C7939" /> Il te faut du Kanthal, et deux Energy Hatches HV ou EV.
+
 La Bauxite contient du Rutile : son électrolyse en rend aussi. Quantités : à vérifier dans NEI.<Ref id="C2057" />
-D'après la quête, l'acide du bain d'Ilmenite se recycle entièrement. La méthode n'est pas décrite : à vérifier dans NEI.<Ref id="Q2006" />
+D'après la quête, l'acide du bain d'Ilmenite se recycle entièrement.<Ref id="Q2006" /> La méthode passe par l'électrolyse du Green Vitriol : elle est détaillée, avec son montage, dans [Ligne de rutile](/lignes/rutile/).
+Tu peux aussi multiplier ton minerai par une culture : une feuille de **Titania** change 1 Crushed Rutile Ore ou 1 Crushed Ilmenite Ore en 4 minerais purifiés.<Ref id="C2079 C2080 C2081" /> Pour obtenir la graine, voir [Graines](/cultures/graines/).
+L'Ilmenite a sa propre veine,<Ref id="C2066" /> et la veine de Bauxite en contient aussi : les lieux sont dans [Ligne de rutile](/lignes/rutile/).
 
 ## Les recettes de la ligne
 
@@ -153,7 +157,7 @@ Pourquoi un sous-réseau par EBF ? Ses hatches vont tous dans la couche du bas.<
 ### Phase 3 : freezer et machines simples
 
 1. **Vacuum Freezer** : une ME Interface en bloc contre son Input Bus, un Output Bus (ME) sur un autre casing.
-2. **Chaque machine simple** reçoit une ME Dual Interface en bloc contre sa face de sortie. La machine accepte les entrées par cette face.<Ref id="C617" />
+2. **Chaque machine simple** reçoit une ME Dual Interface en bloc contre sa face de sortie. La machine accepte les entrées par cette face.<Ref id="C617" /> Tourne la face avant d'un autre côté : rien n'entre par elle.<Ref id="C618" />
 3. **Active l'éjection automatique** des objets et des fluides dans les trois machines.<Ref id="C615 C616" /> Les produits entrent dans la Dual Interface, donc dans le réseau.<Ref id="G606 C714" />
    La cuve d'une machine HV contient 64 000 L, bien plus que les 4 000 L d'un lot.<Ref id="C2075" />
 4. **Pose le Super Tank** et un ME Fluid Storage Bus contre lui.<Ref id="Q703" />

@@ -1,11 +1,4 @@
 {
-  "C2000": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
-    "extrait": "// TiO2 + 2C + 4Cl = TiCl4 + 2CO",
-    "fait": "Équation de la recette du TiCl4",
-    "ligne": 435
-  },
   "C2001": {
     "depot": "gt5u",
     "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
@@ -146,13 +139,6 @@
     "fait": "Recyclage : Chemical Reactor simple ou Large Chemical Reactor",
     "ligne": 487
   },
-  "C2021": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
-    "extrait": "// NaCl = Na +Cl",
-    "fait": "Électrolyse du sel",
-    "ligne": 728
-  },
   "C2022": {
     "depot": "gt5u",
     "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
@@ -188,13 +174,6 @@
     "fait": "Électrolyse du sel : recette LV",
     "ligne": 735
   },
-  "C2027": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
-    "extrait": "// CO = C + O",
-    "fait": "Électrolyse du Carbon Monoxide",
-    "ligne": 155
-  },
   "C2028": {
     "depot": "gt5u",
     "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
@@ -229,13 +208,6 @@
     "extrait": ".fluidOutputs(Materials.Oxygen.getGas(1_000))",
     "fait": "CO : rend 1 000 L d’Oxygen",
     "ligne": 161
-  },
-  "C2033": {
-    "depot": "gt5u",
-    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
-    "extrait": ".setBlastFurnaceTemp(1_940)",
-    "fait": "Titanium : température de four 1 940 K",
-    "ligne": 1839
   },
   "C2034": {
     "depot": "gt5u",
@@ -489,13 +461,6 @@
     "fait": "Bauxite Slag : le Rutile Dust est la sortie à 100 %",
     "ligne": 77
   },
-  "Q2000": {
-    "depot": "pack",
-    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Rutile-AAAAAAAAAAAAAAAAAAAD9A==.json",
-    "extrait": "Rutile, Chlorine and Carbon makes Titaniumtetrachloride",
-    "fait": "Quête Rutile : rutile, chlore et carbone donnent le TiCl4",
-    "ligne": 24
-  },
   "Q2001": {
     "depot": "pack",
     "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Rutile-AAAAAAAAAAAAAAAAAAAD9A==.json",
@@ -592,5 +557,47 @@
     "extrait": "case 3 -> 64000;",
     "fait": "Cuve d’une machine simple HV : 64 000 L",
     "ligne": 1784
+  },
+  "C2076": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidOutputs(new FluidStack(ItemList.sGreenVitriol, 2_000))",
+    "fait": "Ilmenite au bain : 2 000 L de Green Vitriol Water Solution",
+    "ligne": 97
+  },
+  "C2077": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".outputChances(10000, 6000)",
+    "fait": "Crushed Ilmenite au bain : 1 Ilmenite Slag, 6 fois sur 10",
+    "ligne": 95
+  },
+  "C2078": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.ingot, Materials.CastIron, 1L),",
+    "fait": "Ilmenite à l’EBF : le lingot rendu est un Cast Iron Ingot",
+    "ligne": 541
+  },
+  "C2079": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": "createOreDuplicationRecipe(MaterialLeafLoader.titaniaLeaf, Materials.Rutile);",
+    "fait": "Une feuille de Titania multiplie le Crushed Rutile Ore",
+    "ligne": 426
+  },
+  "C2080": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": "createOreDuplicationRecipe(MaterialLeafLoader.titaniaLeaf, Materials.Ilmenite);",
+    "fait": "Une feuille de Titania multiplie aussi le Crushed Ilmenite Ore",
+    "ligne": 424
+  },
+  "C2081": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/CropRecipes.java",
+    "extrait": "public static final int DEFAULT_ORE_DUPLICATION_ORE_AMOUNT = 4;",
+    "fait": "Multiplication : 4 minerais purifiés pour 1 broyé",
+    "ligne": 85
   }
 }
