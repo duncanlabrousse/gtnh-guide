@@ -1,0 +1,319 @@
+---
+title: "Espace : fusées, planètes et Space Elevator"
+description: "Conquête spatiale en GTNH 2.9.3 : les huit tiers de fusée, ce que chaque planète rapporte, la survie, les bases, les Void Miners et le Space Elevator."
+---
+
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : aller chercher les minerais absents de l'Overworld, puis les faire venir sans te déplacer.
+- **Tier conseillé** : HV pour la première fusée, UHV pour la dernière. Le Space Elevator arrive entre les deux dernières.
+- **Prérequis** : des circuits IV et un assembleur HV pour ouvrir le chapitre SpaceRace.<Ref id="Q10202" />
+- **À retenir** : chaque fusée sert surtout à fabriquer la suivante. Fais la liste de courses avant de partir. Dès le LuV, un Void Miner remplace les allers-retours.
+
+**Où lire selon ton tier.** En EV, lis la survie, les fusées T1 à T3 et les bases. Garde les Void Miners pour le LuV et l'ascenseur pour la fin de l'UV.
+
+## Le fil conducteur
+
+Le tier de la fusée n'est pas ton tier GregTech. La colonne « Alliage » donne la tension de la recette du lingot, qui devient ensuite une plaque dans l'Implosion Compressor.<Ref id="C10209" />
+
+| Fusée | À viser en | Alliage | Ordinateur | Plaques du tier | Schéma |
+|---|---|---|---|---|---|
+| T1 | HV | HV<Ref id="C10200" /> | HV<Ref id="C10210" /> | 37<Ref id="Q10204" /> | aucun, NASA Workbench<Ref id="Q10201" /> |
+| T2 | EV | EV<Ref id="C10201" /> | EV<Ref id="C10211" /> | 11<Ref id="Q10205" /> | donjon de la Lune<Ref id="Q10222" /> |
+| T3 | IV | IV<Ref id="C10202" /> | IV<Ref id="C10212" /> | 38<Ref id="Q10206" /> | donjon de Mars<Ref id="Q10224" /> |
+| T4 | IV | LuV<Ref id="C10203" /> | IV<Ref id="C10213" /> | 13<Ref id="Q10207" /> | Ceres<Ref id="Q10225" /> |
+| T5 | LuV | ZPM<Ref id="C10204" /> | LuV<Ref id="C10214" /> | 61<Ref id="Q10208" /> | Io<Ref id="Q10226" /> |
+| T6 | ZPM | UV<Ref id="C10205" /> | ZPM<Ref id="C10215" /> | 13<Ref id="Q10209" /> | Enceladus<Ref id="Q10227" /> |
+| T7 | UV | UHV<Ref id="C10206" /> | UV<Ref id="C10216" /> | 79<Ref id="Q10210" /> | Proteus<Ref id="Q10228" /> |
+| T8 | UHV | UEV<Ref id="C10207" /> | UV<Ref id="C10217" /> | 19<Ref id="Q10211" /> | Pluto<Ref id="Q10229" /> |
+
+À partir de T4, l'alliage se fait à l'Assembly Line. Elle accepte une recette un tier au-dessus de ses Energy Hatches, si l'ampérage suit.<Ref id="C10208" /> C'est pourquoi l'alliage T4, en tension LuV, reste faisable en IV.
+
+**Les verrous.** La T2 demande 8 Nano Mainframes, les premiers circuits LuV.<Ref id="Q10203" /> La T5 demande de l'Europium,<Ref id="Q10212 C10204" /> donc la fusion : voir [LuV](/progression/luv/). La T6 se fait en ZPM avec l'assembleur multibloc de GT++.<Ref id="Q10213" /> La T8 demande une UHV Energy Hatch.<Ref id="Q10214" />
+
+### Prévois les plaques en chaîne
+
+Chaque lingot contient une plaque du tier précédent.<Ref id="C10201 C10202 C10203 C10204 C10205 C10206" /> Une plaque T7 coûte donc une plaque de chaque tier inférieur. Pour les 79 plaques T7 de la fusée, il faut au moins :
+
+| Matériau | Par plaque | Pour 79 plaques |
+|---|---|---|
+| Plaques de Meteoric Iron | 2<Ref id="C10201" /> | 158 |
+| Plaques de Desh | 4<Ref id="C10202" /> | 316 |
+| Plaques de glace compressée | 6<Ref id="C10203" /> | 474 |
+| Plaques compressées de Quantium | 8<Ref id="C10204" /> | 632 |
+| Plaques compressées de Lead-Oriharukon | 10<Ref id="C10205" /> | 790 |
+| Plaques compressées de Mysterious Crystal | 12<Ref id="C10206" /> | 948 |
+
+*Calcul : quantité par plaque × 79. Les autres pièces de la fusée s'ajoutent.*
+Rapporte donc bien plus de Desh et de Meteoric Iron que la fusée T3 n'en demande.<Conseil />
+
+## Le carburant
+
+| Fusées | Carburant | Où le faire |
+|---|---|---|
+| T1, T2 | Cetane-Boosted Diesel ou RP-1<Ref id="Q10215" /> | voir la quête Rocket Fuel |
+| T3, T4 | Dense Hydrazine<Ref id="Q10217" /> | Chemical Plant en titane |
+| T5, T6 | CN3H7O3 (Purple)<Ref id="Q10218" /> | Chemical Plant, casings en Tungstensteel |
+| T7, T8 | H8N4C2O4 (Green)<Ref id="Q10219" /> | Chemical Plant de tier 7, en Laurenium |
+
+- La consommation dépend du tier de la fusée et de la gravité du lieu de départ. La destination ne compte pas.<Ref id="Q10216" />
+- Le carburant restant demeure dans la fusée à l'atterrissage.<Ref id="Q10221" />
+- Le carburant vert se prépare en ZPM : ses casings demandent un ABS (Alloy Blast Smelter) alimenté en ZPM.<Ref id="Q10220" />
+
+## Survivre
+
+| Destination | Protection à porter |
+|---|---|
+| Moon | équipement à oxygène |
+| Mars, Phobos, Deimos | oxygène et Thermal Padding |
+| Tiers 3 à 8, cas général | oxygène et Thermal Padding T2 |
+| Venus, α Centauri Bb | combinaison SpaceSuit en plus |
+| Ross128b, Barnarda C, T Ceti E | rien, planètes habitables |
+
+Cette table vient du livre de quêtes.<Ref id="Q10200" /> La quête du Thermal Cloth juge le padding de base suffisant aux Asteroids,<Ref id="Q10235" /> mais la table demande le T2. Prends le T2, qui demande du PBI (Polybenzimidazole).<Ref id="Q10236" />
+
+**Avant chaque départ**, vérifie :
+
+1. masque, Oxygen Gear et deux bouteilles, le maximum ;<Ref id="Q10232" />
+2. un LOX canister (oxygène liquide) : il remplit 4 bouteilles Heavy ;<Ref id="Q10233" />
+3. le parachute ;<Ref id="Q10234" />
+4. l'enchantement Soulbind sur l'essentiel : mort sur la Lune, tu reviens sans tes affaires ;<Ref id="Q10240" />
+5. des torches de Glowstone, car les torches normales s'éteignent dans le vide ;<Ref id="Q10245" />
+6. le Fuel Loader et du carburant, si tu enchaînes plusieurs escales ;<Ref id="Q10221" />
+7. un ciel dégagé au-dessus de la fusée.<Ref id="Q10230" />
+
+### Les dangers
+
+- **Venus tue à l'arrivée** sans une armure complète qui porte la capacité Spacesuit.<Ref id="Q10238" /> Certaines armures l'ont, leur infobulle le dit.<Ref id="Q10237" />
+- **La nuit lunaire** laisse apparaître des monstres. Le jour dure 1 h 20 et commence à la pleine lune.<Ref id="Q10241" />
+- **Les donjons** : tue le boss, prends la clé, ouvre le coffre de la salle suivante.<Ref id="Q10222" /> Si la salle du boss ou du coffre manque, cherche un autre donjon.<Ref id="Q10223" /> Celui d'Io baigne dans la lave.<Ref id="Q10226" />
+- **La fusée laissée seule** peut être renversée par une tempête.<Ref id="Q10230" /> Range-la dans ton inventaire.<Conseil />
+- **La pollution** du décollage devient gênante vers la T4.<Ref id="Q10231" />
+
+## Que rapporter à chaque tier
+
+Le **poids** compare les veines d'une même planète : plus il est haut, plus la veine est fréquente. Les hauteurs sont celles du code.
+
+### Avant la fusée : les îles de l'End
+
+Les astéroïdes de l'End portent des veines de Naquadah,<Ref id="C10220" /> de Tungstate<Ref id="C10222" /> et de Platinum.<Ref id="C10221" /> Aucune fusée n'est nécessaire.
+
+### T1 : la Lune
+
+| À prendre | Où | Pour |
+|---|---|---|
+| Bauxite, Ilmenite | veine Bauxite Y 10-80, poids 80<Ref id="C10223" /> ; TitaniumChrome Y 10-70, poids 16<Ref id="C10224" /> | le titane de l'EV |
+| Meteoric Iron | petits minerais, Y 50-70<Ref id="C10250" /> | les plaques T2 |
+| Monazite, Bastnasite | Y 20-40, poids 30<Ref id="C10229" /> | terres rares |
+| Helium-3, Salt Water | sous le sol<Ref id="Q10253" /> | fluides, chlore |
+
+Emporte un mineur HV pour le Meteoric Iron.<Ref id="Q10279" /> **Vaut un voyage** : oui, plusieurs. Le titane ouvre l'EV.<Conseil />
+
+### T2 : Mars, Phobos, Deimos
+
+| À prendre | Où | Pour |
+|---|---|---|
+| Desh | Mars, Y 5-40, poids 30<Ref id="C10226" /> | plaques T3 |
+| Scheelite, Tungstate | Mars et Deimos, Y 20-60, poids 10<Ref id="C10222" /> | tungstène |
+| Oriharukon | Phobos et Deimos, Y 30-60, poids 40<Ref id="C10227" /> | plaques T6 |
+| Draconium | Phobos et Deimos, Y 20-40, poids 40<Ref id="C10228" /> | plus tard |
+| Uranium | Phobos et Deimos, Y 20-30<Ref id="Q10278" /> | réacteurs |
+| Salt Water, Chlorobenzene | sous le sol de Mars<Ref id="Q10254" /> | chlore |
+
+**Vaut un voyage** : Mars d'abord. Phobos n'a de veine ni de Desh ni de Tungstate.<Ref id="C10226 C10222" /> Mets l'Oriharukon de côté pour le ZPM.<Conseil />
+
+### T3 : Asteroids, Callisto, Europa, Ceres, Ganymede, Ross128b
+
+| Destination | À prendre |
+|---|---|
+| Asteroids | Naquadah, Y 10-90, poids 30<Ref id="C10220" /> ; PlatinumChrome, Y 5-30, poids 10<Ref id="C10225" /> |
+| Callisto | Callisto Ice, Y 40-60, pour les plaques T4<Ref id="Q10256" /> |
+| Europa | Ledox, Y 55-65, pour les plaques T4<Ref id="Q10257" /> |
+| Ceres | donjon T4, petits minerais de Naquadah et de Quantium<Ref id="Q10258" /> |
+| Ganymede | Bauxite et PlatinumChrome<Ref id="C10223 C10225" /> |
+| Ross128b | RedZircon Y 10-80, poids 40<Ref id="C10245" /> ; Roquesit Y 30-50, poids 3<Ref id="C10246" /> ; Ferberite et Huebnerite Y 5-40, poids 10<Ref id="C10247" /> |
+
+**Vaut un voyage** : Asteroids, puis Ceres. Ross128b est habitable et sans monstres :<Ref id="Q10259" /> c'est la planète la plus simple pour une base avancée.<Conseil />
+
+### T4 : Io, Venus, Mercury
+
+| Destination | À prendre |
+|---|---|
+| Io | donjon T5 ; pyrolusite et tantalite, Y 20-30, poids 10, pour le niobium<Ref id="C10232 Q10260" /> ; Mytryl, Y 10-30, poids 40<Ref id="C10233" /> |
+| Venus | Quantium, Y 5-25, poids 30, pour les plaques T5<Ref id="C10230" /> ; Rutile, Y 5-20, poids 8<Ref id="C10231" /> |
+| Mercury | Deep Iron en petits minerais, Y 5-40, pour le Trinium<Ref id="C10251 Q10261" /> |
+
+**Vaut un voyage** : les trois, Venus pour le Quantium et le titane.<Ref id="Q10262" /> Venus et Mercury ont aussi du Naquadah.<Ref id="C10220" />
+
+### T5 : Enceladus, Titan, Miranda, Oberon, Ross128ba
+
+| Destination | À prendre |
+|---|---|
+| Enceladus | donjon T6 ; VanadiumGold, Y 10-50, poids 60<Ref id="C10237" /> ; Osmium, Y 5-30, poids 10<Ref id="C10235" /> |
+| Oberon | TungstenIrons (tungstène, Deep Iron), Y 5-25, poids 16<Ref id="C10236" /> ; Naquadah<Ref id="C10220" /> |
+| Titan | Osmium<Ref id="C10235" />, IridiumMytryl Y 15-40, poids 10<Ref id="C10234" />, Naquadah<Ref id="C10220" /> |
+| Miranda | Desh<Ref id="C10226" />, Draconium<Ref id="C10228" />, tantalite<Ref id="C10232" /> |
+
+Enceladus, Oberon et Titan donnent du Neutronium en petits minerais.<Ref id="Q10263" /> **Vaut un voyage** : Enceladus pour le schéma, puis Oberon.<Conseil />
+
+### T6 et T7 : Neptune et la bordure du système
+
+- **Proteus (T6)** : donjon T7, veine Neutronium, Y 5-30, poids 10.<Ref id="C10238" /> Son sous-sol contient du Deuterium.<Ref id="C10254" />
+- **Triton (T6)** : Niobium, Yttrium et Gallium, Y 5-30, poids 60.<Ref id="C10239" /> Thorium, uranium et Plutonium-241, Y 10-30, poids 60.<Ref id="C10240" /> Black Plutonium en petits minerais.<Ref id="Q10264" /> Ethylene souterrain.<Ref id="C10255" />
+- **Pluto (T7)** : dernier donjon.<Ref id="Q10265" /> Black Plutonium, Y 5-25, poids 40, aussi sur Makemake.<Ref id="C10241" /> Fluorine souterraine.<Ref id="C10256" />
+- **Haumea (T7)** : Nether Star en veine, Y 20-60, poids 60.<Ref id="C10242" />
+
+**Vaut un voyage** : Proteus pour le schéma, puis Pluto, qui suffit pour préparer la T8.<Conseil />
+
+### T8 : les autres systèmes
+
+- **Barnarda E et F, α Centauri Bb, Vega B** : Cadmium, Caesium, Lanthanum et Cerium, Y 30-60, poids 40.<Ref id="C10243" />
+- **Barnarda C et α Centauri Bb** : Samarium, Neodymium et Tartarite, Y 10-40, poids 10.<Ref id="C10244" />
+- **Vega B** : Infinity Catalyst en petits minerais, Y 40-80.<Ref id="C10252" />
+- **T Ceti E** : le Seaweed des circuits UEV.<Ref id="Q10266" />
+
+**Vaut un voyage** : T Ceti E et Vega B.<Conseil /> Le Space Elevator y mène aussi.<Ref id="C10286" />
+
+### Au-delà
+
+- **Amun-Ra** : une veine unique par corps, dont le Raw Tengam de Seth.<Ref id="Q10267 C10248" /> Tu y vas par le Mothership,<Ref id="Q10270" /> atteint avec le Shuttle et le carburant de la T8,<Ref id="Q10271" /> ou par le Space Elevator en moteurs MK-III.<Ref id="C10286" />
+- **Deep Dark** : tous les minerais, mais au Void Miner seulement.<Ref id="Q10269" />
+
+La suite est dans [Après l'UV](/progression/apres-uv/).
+
+## Stations et bases
+
+### Station spatiale
+
+Tu peux en construire autour de la Terre (T1, notée « Moon » dans la quête), de Mars (T2), de Jupiter (T3), de Venus (T4), de Saturne et d'Uranus (T5), puis de Neptune (T6).<Ref id="Q10246" />
+
+La recette de base prend 231 blocs, 6 vitres, 4 circuits HV et une coque HV.<Ref id="C10260" /> Blocs et circuits changent avec l'orbite : suis les tâches de la quête. Trois usages :
+
+- **La faible gravité** pour les Crystal Chips en Autoclave HV. Les Asteroids conviennent aussi, et un Industrial Autoclave s'en passe.<Ref id="Q10248" />
+- **Le solaire** : les journées y sont plus longues.<Ref id="Q10247" />
+- **Le Planetary Gas Siphon**, fait avec des pièces IV.<Ref id="C10263" /> Il pompe Jupiter, Saturne, Uranus et Neptune, à raison de d × 4^(T + 2) EU/t et de 64 × d Mining Pipes, où d est la profondeur et T le tier.<Ref id="Q10249" />
+
+*Calcul : Jupiter à la profondeur 1, 1 × 4⁵ = 1 024 EU/t. Neptune à la profondeur 4, 4 × 4⁸ = 262 144 EU/t.*
+
+**Piège du retour** : en quittant une station vers la Terre ou une autre station, tu risques de perdre la fusée. Prévois une téléportation, ou passe par une planète.<Ref id="Q10246" />
+
+### Base au sol
+
+1. **Air.** Un Oxygen Sealer remplit environ 800 à 1 000 blocs et n'accepte rien au-dessus de lui.<Ref id="Q10242" /> Il veut 320 points d'air par seconde.<Ref id="Q10243" /> Une machine de la quête « A Better Way To Generate Oxygen » en produit avec de l'énergie et des graines.<Ref id="Q10280" />
+2. **Température.** L'Ambient Thermal Controller va dans la troisième case du Sealer.<Ref id="Q10244" />
+3. **Énergie.** Au début, des générateurs sur place. En ZPM, le Miniature Wormhole Generator relie deux dimensions.<Ref id="Q10274" />
+4. **Extraction.** Une foreuse multibloc par veine, puis un Void Miner.
+
+### Garder les chunks chargés
+
+- **Foreuses multiblocs** (minerai et fluide) : elles chargent leurs chunks par défaut.<Ref id="C10261" />
+- **World Anchor** : 3×3 chunks, toujours chargés, alimentés en pièces.<Ref id="Q10273" />
+- **Personal Anchor** : chunks chargés tant que tu es connecté.<Ref id="Q1115" />
+- **Void Miner** : il ne charge rien, pose une ancre.<Ref id="C10316" />
+
+Une pièce de tier I tient environ 12 h dans une World Anchor, une de tier V environ 192 h.<Ref id="C10262" /> Les serveurs officiels désactivent les World Anchors.<Ref id="Q1114" />
+
+### Relier la base à AE2
+
+Le sans-fil ne change pas de dimension.<Ref id="C20" /> Il faut un Quantum Bridge,<Ref id="Q1100" /> avec les deux anneaux chargés en permanence.<Ref id="G1102" /> Le montage est dans [Relier des bases](/ae2/relier-des-bases/). Fais-en un sous-réseau : la base distante stocke et trie, seul le résultat passe le pont. Un pont coupé n'arrête alors que cette base.<Conseil />
+
+## Void Miners
+
+Un Void Miner tire au sort dans les minerais de la dimension où il se trouve, sans veine à chercher. Pose-le sur la planète voulue.
+
+| Modèle | Tension | Sans gaz | Neon ×4 | Krypton ×8 | Xenon ×16 | Oganesson ×64 | Coût marquant |
+|---|---|---|---|---|---|---|---|
+| I | LuV | 2/s | 8/s | 16/s | 32/s | 128/s | 36 vis d'Europium, 20 000 L de Neon<Ref id="C10317" /> |
+| II | ZPM | 4/s | 16/s | 32/s | 64/s | 256/s | Black Plutonium, 20 000 L de Krypton<Ref id="C10319" /> |
+| III | UV | 6/s | 24/s | 48/s | 96/s | 384/s | Neutronium, 20 000 L d'Oganesson<Ref id="C10320" /> |
+
+*Calcul : 2 minerais par seconde × modèle × multiplicateur du gaz.*<Ref id="C10310 C10311 C10312" />
+
+- **Ce qu'il remplace** : les tournées de forage et les fusées cargo. **Ce qu'il ne remplace pas** : le premier voyage, les donjons, les fluides et les blocs de planète.
+- **Interdit** aux Asteroids, au Kuiper Belt et au Mehen Belt,<Ref id="C10314" /> ainsi qu'aux dimensions inconnues du jeu de minerais.<Ref id="C10313" />
+- **Le filtre détruit** : un minerai exclu est perdu, sans nouveau tirage.<Ref id="C10315" /> Filtrer n'augmente donc pas le débit utile.
+- NEI donne les minerais de chaque dimension.<Ref id="C10318" /> Choisis celle où ta cible pèse le plus lourd.<Conseil />
+
+## Space Elevator
+
+L'ascenseur porte des modules et te téléporte vers les planètes T8, puis T9 avec les moteurs MK-III.<Ref id="C10286" /> Le trajet est à sens unique : prépare ton retour.<Ref id="Q10276" /> Il évite donc la fusée T8 pour voyager.
+
+### Ce qu'il coûte
+
+Le contrôleur demande 16 Field Generators UV et 16 circuits UHV,<Ref id="C10270" /> 32 plaques T7,<Ref id="C10271" /> 32 moteurs UV et 8 Base Casings,<Ref id="C10272" /> 64 frames de Neutronium et 256 000 points de calcul.<Ref id="C10273" /> La structure compte :
+
+- 593 à 783 Base Casings,<Ref id="C10282" /> 620 Support Structure,<Ref id="C10277" /> 360 Internal Structure ;<Ref id="C10283" />
+- 88 moteurs,<Ref id="C10278" /> 56 frames de Neutronium,<Ref id="C10279" /> un câble ;<Ref id="C10280" />
+- 800 blocs de sol, le bloc Dyson Swarm Floor (nom exact à vérifier dans NEI).<Ref id="C10281" />
+
+**Le vrai coût est dans les Base Casings.** Une recette en donne 8 pour 4 circuits UHV.<Ref id="C10274" /> Chaque moteur en consomme une, avec 4 moteurs UV.<Ref id="C10275" />
+
+*Calcul : 593 + 88 + 8 = 689 Base Casings, soit 87 recettes et 348 circuits UHV. Avec les 16 du contrôleur et les 4 du câble,*<Ref id="C10276" /> *368 circuits, sans compter ceux des Field Generators. Moteurs UV : 88 × 4 + 32 = 384.*
+
+Lance les Base Casings en autocraft dès que le Wetware Mainframe est stable. C'est le poste le plus long.<Conseil />
+
+### Les modules
+
+Les moteurs MK-I à MK-V ouvrent 6, 12, 15, 18 puis 24 emplacements.<Ref id="C10285" /> L'agrandissement de la structure demande des moteurs MK-III.<Ref id="C10284" /> L'énergie entre par le centre, mais chaque module garde ses propres bus et hatches.<Ref id="Q10275" />
+
+| Module | Moteur | Tension | Ce qu'il fait |
+|---|---|---|---|
+| Miner MK-I | MK-I<Ref id="C10287" /> | UV | mine des astéroïdes choisis ; recherche sur le Void Miner III<Ref id="C10294" /> |
+| Miner MK-II | MK-II<Ref id="C10288" /> | UHV | ouvre Europium, Cosmic Neutronium, Infinity Catalyst<Ref id="C10302 C10303 C10304" /> |
+| Assembler MK-I | MK-I<Ref id="C10291" /> | UHV | lapotron orbs, composants optiques<Ref id="Q10277" /> ; pièces UV et UHV<Ref id="C10296" /> |
+| Pump MK-I | MK-II<Ref id="C10289" /> | UHV | fluides planétaires ; demande un Infinite Fluid Drilling Rig<Ref id="C10295" /> |
+
+Les recettes de Pump MK-I et d'Assembler MK-I sont en tension UEV.<Ref id="C10321 C10322" /> Commence donc par le Miner MK-I, en tension UHV.<Ref id="C10323" />
+
+**Le pompage** se compte par parallèle : 1 568 000 L/s de Deuterium,<Ref id="C10306" /> 240 000 L/s de Tritium,<Ref id="C10307" /> 896 000 L/s de Liquid Oxygen,<Ref id="C10308" /> pour environ un ampère UHV.<Ref id="C10290" />
+
+### Faire tourner un module minier
+
+1. **Fabrique un drone.** Le LV se fait à l'assembleur LV, avec 8 têtes de foret en titane.<Ref id="C10297" /> Dès l'EV, il passe par l'Assembly Line et la recherche.<Ref id="C10298" />
+2. **Pose-le dans un Input Bus normal** ou dans le contrôleur du module. Un bus ME est ignoré pour le drone.<Ref id="C10309" /> Il n'est pas consommé.<Ref id="Q10281" />
+3. **Fournis les têtes de foret et les tiges** du matériau demandé dans NEI.
+4. **Amène le calcul et le plasma** : 825 L d'Helium par opération et par parallèle.<Ref id="C10292" />
+5. **Règle la distance**, de 0 à 300.<Ref id="C10293" /> Elle décide des astéroïdes possibles ; s'il y en a plusieurs, le tirage suit leur poids.
+
+| Astéroïde | Distance | Drones | Contenu |
+|---|---|---|---|
+| Platline | 10-50 | HV à ZPM | platine, palladium, iridium, osmium<Ref id="C10299" /> |
+| Tungsten-Titanium | 60-200 | LV à LuV | tungstène, titane, néodyme, molybdène<Ref id="C10305" /> |
+| Niobium | 30-160 | IV à UHV | niobium, quantium, ytterbium, yttrium<Ref id="C10301" /> |
+| Naquadah | 50-150 | IV à UV | terres de Naquadah, enrichie et Naquadria<Ref id="C10300" /> |
+
+<Recommande>
+
+- Une liste de courses par planète, qui couvre aussi les plaques des fusées suivantes.
+- Une foreuse multibloc à chaque voyage : elle garde ses chunks chargés.<Ref id="C10261" />
+- Le Void Miner I dès que l'Europium coule, puis du Neon.<Ref id="C10311" />
+- L'ascenseur dès la fusion MK III, avant la fusée T8.<Conseil />
+
+</Recommande>
+
+<AEviter>
+
+- L'Astro Miner : il perd la moitié du minerai ou plus.<Ref id="Q10252" />
+- La Cargo Rocket : la quête elle-même doute de son utilité.<Ref id="Q10251" />
+- Partir vers une station sans moyen de retour.<Ref id="Q10246" />
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Quoi faire |
+|---|---|---|
+| Mort immédiate sur Venus | Armure Spacesuit incomplète | Porte les quatre pièces.<Ref id="Q10238" /> |
+| L'Oxygen Sealer ne scelle pas | Fuite, bloc au-dessus, ou manque d'air | Dégage le dessus, attends 5 s.<Ref id="Q10242 Q10243" /> |
+| La base distante s'arrête quand tu pars | Chunk déchargé | Pose une ancre.<Ref id="Q1116" /> |
+| Le module minier ne voit pas le drone | Drone dans un bus ME | Mets-le dans un bus normal.<Ref id="C10309" /> |
+
+## Sources
+
+<Sources />
