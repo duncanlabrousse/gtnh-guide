@@ -1,0 +1,625 @@
+{
+  "C7600": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/handler/migrations/IC2Migrations.java",
+    "extrait": "\"TECrop\",",
+    "fait": "Les anciens crop sticks d’IC2 sont convertis au chargement",
+    "ligne": 41
+  },
+  "C7601": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/handler/migrations/IC2Migrations.java",
+    "extrait": "// if crop can't be found default to carrot to keep stat progression.",
+    "fait": "Sac de graines IC2 sans équivalent : il devient une Carrot et garde ses statistiques",
+    "ligne": 102
+  },
+  "C7602": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "new Object[] { \"S S\", \"S S\", 'S', \"stickLongWood\" });",
+    "fait": "Crop Sticks : 4 Long Wood Sticks",
+    "ligne": 164
+  },
+  "C7603": {
+    "depot": "pack",
+    "fichier": "config/cropsnh/Configuration.cfg",
+    "extrait": "I:\"Crops per craft\"=4",
+    "fait": "4 Crop Sticks par fabrication",
+    "ligne": 87
+  },
+  "C7604": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "new Object[] { \" fL\", \" Sr\", \"S  \", 'L', OrePrefixes.lens.get(Materials.Glass), 'S', \"stickWood\" });",
+    "fait": "Plant Lens : une lentille de verre et deux Sticks",
+    "ligne": 87
+  },
+  "C7605": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/reference/Constants.java",
+    "extrait": "public static final byte MAX_SEED_STAT = 31;",
+    "fait": "Statistiques : maximum 31",
+    "ligne": 11
+  },
+  "C7606": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/reference/Constants.java",
+    "extrait": "public static final byte MIN_SEED_STAT = 1;",
+    "fait": "Statistiques : minimum 1",
+    "ligne": 16
+  },
+  "C7607": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "public final static int TICK_RATE = 256;",
+    "fait": "Un cycle de pousse toutes les 256 ticks",
+    "ligne": 73
+  },
+  "C7608": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "public final static int BASE_GROWTH_SPEED = 6;",
+    "fait": "Vitesse de base : 6 points, plus la statistique Growth",
+    "ligne": 79
+  },
+  "C7609": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "return baseSpeed * (100 + (nutrientPoints - need)) / 100;",
+    "fait": "Nutriments en trop : +1 % de vitesse par point",
+    "ligne": 921
+  },
+  "C7610": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "return Math.max(baseSpeed * (100 - (need - nutrientPoints) * 4) / 100, 0);",
+    "fait": "Nutriments manquants : -4 % de vitesse par point",
+    "ligne": 923
+  },
+  "C7611": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "public final static int NUTRIENTS_NEEDED_PER_TIER = 10;",
+    "fait": "Besoin : 10 points par tier de la plante",
+    "ligne": 108
+  },
+  "C7612": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "public final static int NUTRIENT_POINT_SCALE = 5;",
+    "fait": "Le score de nutriments est multiplié par 5",
+    "ligne": 106
+  },
+  "C7613": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "public final static int BASE_NUTRIENT_VALUE = 5;",
+    "fait": "Score de base : 5",
+    "ligne": 81
+  },
+  "C7614": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "nutrients += ((waterStorage + 9) / 10);",
+    "fait": "Eau : jusqu’à 10 points de score",
+    "ligne": 894
+  },
+  "C7615": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "nutrients += ((fertilizerStorage + 9) / 10);",
+    "fait": "Engrais : jusqu’à 10 points de score",
+    "ligne": 895
+  },
+  "C7616": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "public final static int SKY_ACCESS_BONUS = 2;",
+    "fait": "Vue du ciel : 2 points de score",
+    "ligne": 87
+  },
+  "C7617": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "public final static int LIKED_BIOME_BONUS = 14;",
+    "fait": "14 points de score par étiquette de biome aimée",
+    "ligne": 94
+  },
+  "C7618": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "public final static int MAX_LIKED_BIOME_TAG_COUNT = 2;",
+    "fait": "Deux étiquettes de biome comptées au plus",
+    "ligne": 89
+  },
+  "C7619": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "nutrients += Math.max((int) humidityBonus, (likedBiomeTagsCount * LIKED_BIOME_BONUS));",
+    "fait": "Humidité et biome ne s’ajoutent pas : le meilleur des deux compte",
+    "ligne": 900
+  },
+  "C7620": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "if (this.waterStorage > 0) this.waterStorage--;",
+    "fait": "L’eau baisse de 1 par cycle de pousse",
+    "ligne": 1317
+  },
+  "C7621": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "if (this.fertilizerStorage > 0) this.fertilizerStorage--;",
+    "fait": "L’engrais baisse de 1 par cycle de pousse",
+    "ligne": 1316
+  },
+  "C7622": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "this.addWater(11, 100, 101, false);",
+    "fait": "La pluie remplit l’eau d’un crop stick à ciel ouvert",
+    "ligne": 1282
+  },
+  "C7623": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "return cc.getDropChance() * Math.pow(1.03D, gain);",
+    "fait": "Gain : récoltes multipliées par 1,03 puissance Gain",
+    "ligne": 552
+  },
+  "C7624": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "return (gain + 1) / 100.0d;",
+    "fait": "Gain : (Gain + 1) % de chance d’avoir un objet de plus",
+    "ligne": 556
+  },
+  "C7625": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/farming/requirements/SubSoilRequirement.java",
+    "extrait": "y -= 2;",
+    "fait": "Le sub-soil est le bloc situé deux blocs sous le crop stick",
+    "ligne": 142
+  },
+  "C7626": {
+    "depot": "pack",
+    "fichier": "config/cropsnh/Configuration.cfg",
+    "extrait": "I:\"Weed Spawn Chance\"=100",
+    "fait": "Mauvaise herbe sur un crop stick vide : 1 chance sur 100 par cycle",
+    "ligne": 124
+  },
+  "C7627": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/reference/Constants.java",
+    "extrait": "public static final int SPREAD_WEED_WHEN_GROWTH_AT_DEFAULT = 24;",
+    "fait": "Seuil de Growth pour la propagation des mauvaises herbes",
+    "ligne": 21
+  },
+  "C7628": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": ".getResistance() >= Constants.MAX_SEED_STAT)) {",
+    "fait": "Resistance 31 : une mauvaise herbe ne remplace pas la plante",
+    "ligne": 936
+  },
+  "C7629": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "this.weedEXStorage = Math.max(this.weedEXStorage - 2, 0);",
+    "fait": "Weed-EX dans le crop stick : il bloque aussi la maladie",
+    "ligne": 1207
+  },
+  "C7630": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "spreadDisease();",
+    "fait": "Une plante malade contamine ses voisines à chaque cycle",
+    "ligne": 1293
+  },
+  "C7631": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "if (growthRate <= 0) {",
+    "fait": "Vitesse nulle : la plante tombe malade",
+    "ligne": 1241
+  },
+  "C7632": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "if (!entity.isSprinting()) return false;",
+    "fait": "Courir sur un crop stick peut le casser",
+    "ligne": 1458
+  },
+  "C7633": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "private static final float MIN_FALL_DISTANCE_FOR_TRAMPLING = 0.75f;",
+    "fait": "Tomber de plus de 0,75 bloc peut casser le crop stick",
+    "ligne": 1473
+  },
+  "C7634": {
+    "depot": "pack",
+    "fichier": "config/cropsnh/Configuration.cfg",
+    "extrait": "I:\"Breeding Chance\"=3",
+    "fait": "Croisement : 1 chance sur 3 par cycle",
+    "ligne": 5
+  },
+  "C7635": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "if (XSTR.XSTR_INSTANCE.nextBoolean()) {",
+    "fait": "Une fois sur deux, le résultat copie l’espèce d’un voisin",
+    "ligne": 1059
+  },
+  "C7636": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "if (neighbours.size() < 2) return null;",
+    "fait": "Une mutation demande au moins deux parents",
+    "ligne": 1080
+  },
+  "C7637": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "|| !this.wouldCropBeAbleToGrow(result)) {",
+    "fait": "La nouvelle plante doit pouvoir pousser sur le crop stick double",
+    "ligne": 1011
+  },
+  "C7638": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "ICropCard result = potentialResults.get(XSTR.XSTR_INSTANCE.nextInt(potentialResults.size()));",
+    "fait": "Mutation par groupe : une plante au hasard dans le groupe commun",
+    "ligne": 1117
+  },
+  "C7639": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/singleblock/MTECropManager.java",
+    "extrait": "public static final int FERTILIZER_CAP = 200;",
+    "fait": "Crop Manager : engrais rempli jusqu’à 200",
+    "ligne": 568
+  },
+  "C7640": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "public static final int MANUAL_FERTILIZER_MAX_STORAGE = 100;",
+    "fait": "À la main : engrais plafonné à 100",
+    "ligne": 1320
+  },
+  "C7641": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/MutationLoader.java",
+    "extrait": "new CropMutation(SugarCane, Carrot, Potato)",
+    "fait": "Sugar Cane = Carrot + Potato",
+    "ligne": 1072
+  },
+  "C7642": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/MutationLoader.java",
+    "extrait": "new CropMutation(StoneLily, Vine, Pumpkin)",
+    "fait": "Stone Lily = Vine + Pumpkin",
+    "ligne": 971
+  },
+  "C7643": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/PotencyLoader.java",
+    "extrait": "public static final int FERTILIZER_ITEM_POTENCY = 100;",
+    "fait": "CropsNH Fertilizer : 100 points",
+    "ligne": 24
+  },
+  "C7644": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/gtrecipes/FertilizerRecipes.java",
+    "extrait": ".itemOutputs(CropsNHItemList.fertilizer.get(4))",
+    "fait": "4 Fertilizer au Mixer LV : dirt, 2 Wood Dust, 4 sable et 1 000 L d’eau (lignes voisines)",
+    "ligne": 182
+  },
+  "C7645": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": ".fluidOutputs(CropsNHUtils.getWeedEXFluid(Constants.WEEDEX_CAPACITY))",
+    "fait": "Fluide Weed-EX : 1 Poison Powder et 750 L d’eau donnent 750 L",
+    "ligne": 154
+  },
+  "C7646": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "recipe(2, 20, 0).itemInputs(new ItemStack(Blocks.red_mushroom, 1, 0))",
+    "fait": "Poison Powder : Red Mushroom au Macerator",
+    "ligne": 138
+  },
+  "C7647": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/items/tools/ItemReinforcedSpade.java",
+    "extrait": "seedStack.stackSize = resist / 10;",
+    "fait": "Reinforced Spade : une graine sûre par tranche de 10 de Resistance",
+    "ligne": 35
+  },
+  "C7648": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/food/bop/CropBoPBerry.java",
+    "extrait": "return 200;",
+    "fait": "Berry (Biomes O’ Plenty) : 200 points de croissance",
+    "ligne": 37
+  },
+  "C7649": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "\"PHP\",",
+    "fait": "Reinforced Spade : une Spade entourée de Dense Steel Plates (lignes voisines)",
+    "ligne": 112
+  },
+  "C7650": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "neighbours.removeIf(s -> !s.canBreed());",
+    "fait": "Seuls les voisins assez mûrs participent à la mutation",
+    "ligne": 1079
+  },
+  "Q7600": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/CropSticks-O65QUnR0QuGSoQrsUMTB1g==.json",
+    "extrait": "Empty crop sticks can be doubled by right-clicking another crop stick onto them.",
+    "fait": "Crop stick double : clic droit avec un second",
+    "ligne": 20
+  },
+  "Q7601": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/CropSticks-O65QUnR0QuGSoQrsUMTB1g==.json",
+    "extrait": "Left-clicking harvests the crop and removes it",
+    "fait": "Clic gauche : récolte et arrache la plante",
+    "ligne": 20
+  },
+  "Q7602": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/VanillaAgricultu-0pG3BaWpTQWJLWKudvCdcw==.json",
+    "extrait": "Most plants from vanilla Minecraft can simply be placed onto crop sticks",
+    "fait": "Les plantes vanilla se posent sur les crop sticks",
+    "ligne": 20
+  },
+  "Q7603": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ToolsoftheTrade2-AAAAAAAAAAAAAAAAAAAHgA==.json",
+    "extrait": "After using it you can tell the following:",
+    "fait": "Plant Lens : espèce, statistiques, tier et conditions",
+    "ligne": 20
+  },
+  "Q7604": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ToolsOfTheTrade6-AAAAAAAAAAAAAAAAAAAHAg==.json",
+    "extrait": "it also displays the exact Nutrient Score",
+    "fait": "Portable Scanner : affiche aussi le Nutrient Score",
+    "ligne": 24
+  },
+  "Q7605": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/CropNutrients-R7QRLmaJRHuxmNcGpjX0hQ==.json",
+    "extrait": "Last tier where crops can be planted anywhere",
+    "fait": "Seuils par tier, sans eau ni engrais",
+    "ligne": 21
+  },
+  "Q7606": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/EnvironmentalPre-Hgj_XYnbRj2JGb8I-8QnLQ==.json",
+    "extrait": "Values below 50% provide no bonus",
+    "fait": "Humidité : aucun bonus sous 50 %, plein bonus à 80 %",
+    "ligne": 21
+  },
+  "Q7607": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/CropStats-AAAAAAAAAAAAAAAAAAAK0g==.json",
+    "extrait": "When growth is above 23",
+    "fait": "La quête annonce la propagation au-dessus de 23 de Growth",
+    "ligne": 21
+  },
+  "Q7608": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/CropStats-AAAAAAAAAAAAAAAAAAAK0g==.json",
+    "extrait": "With 31 resistance, crops are immune to diseases.",
+    "fait": "Resistance 31 : immunité aux maladies",
+    "ligne": 21
+  },
+  "Q7609": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ASummaryofCrossb-Ik4r-iNLSEK_uq5FXqspQA==.json",
+    "extrait": "to crossbreed, even if they can still grow.",
+    "fait": "Parents mûrs à 80 % au moins",
+    "ligne": 21
+  },
+  "Q7610": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ASummaryofCrossb-Ik4r-iNLSEK_uq5FXqspQA==.json",
+    "extrait": "101+ fertilizer: 0 ",
+    "fait": "101 d’engrais et plus : de 0 à +4 par statistique",
+    "ligne": 21
+  },
+  "Q7611": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ASummaryofCrossb-Ik4r-iNLSEK_uq5FXqspQA==.json",
+    "extrait": "50-100 fertilizer: -2 ",
+    "fait": "50 à 100 d’engrais, plusieurs parents : de -2 à +2",
+    "ligne": 21
+  },
+  "Q7612": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/SimplePropagatio-Z_aW8Q3aSq2pU9hVhFX2qw==.json",
+    "extrait": "keep 50–100 fertilizer points stored in the parent",
+    "fait": "50 à 100 d’engrais, un seul parent : copie exacte",
+    "ligne": 20
+  },
+  "Q7613": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/SpeedUpYourPlant-AAAAAAAAAAAAAAAAAAAC0g==.json",
+    "extrait": "Diluted Fertilizer: 25 points",
+    "fait": "Points d’engrais de chaque objet",
+    "ligne": 21
+  },
+  "Q7614": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/SpeedUpYourPlant-AAAAAAAAAAAAAAAAAAAC0g==.json",
+    "extrait": "the Crop Manager can go all the way up to 200.",
+    "fait": "À la main 100 au plus, au Crop Manager 200",
+    "ligne": 21
+  },
+  "Q7615": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/Weeds-JcFOAl5pTtKNnMY61dFV_w==.json",
+    "extrait": "clear weeds with your spade (or fist)",
+    "fait": "Mauvaises herbes : à arracher à la Spade ou à la main",
+    "ligne": 20
+  },
+  "Q7616": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/PlantDiseases-JgfP8eDqS-mDGcjgk-m3Dg==.json",
+    "extrait": "You must spray the cure manually",
+    "fait": "Plant Cure : seul soin, à la main",
+    "ligne": 20
+  },
+  "Q7617": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ToolsoftheTrade1-AAAAAAAAAAAAAAAAAAAE9g==.json",
+    "extrait": "10 Resist ",
+    "fait": "Spade : chance de graine selon Resistance",
+    "ligne": 24
+  },
+  "Q7618": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ToolsoftheTrade5-gUpUgwhUThKRPgMQOyZ7Zw==.json",
+    "extrait": "3 guaranteed seed drops + 10% chance for a fourth seed drop",
+    "fait": "Reinforced Spade à Resistance 31 : 3 graines, 10 % pour une 4ᵉ",
+    "ligne": 24
+  },
+  "Q7619": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/YourFirstDetermi-pTDi3ejJT0O0oXr7Mq5F_Q==.json",
+    "extrait": "Crops with special growth requirements will not appear unless all their growth requirements are met.",
+    "fait": "Une plante exigeante n’apparaît que si ses conditions sont remplies",
+    "ligne": 24
+  },
+  "Q7620": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/LastUniversalCom-mpKVpvTlRUaQIX1f6bo87Q==.json",
+    "extrait": "Brown Mushrooms can only be grown in the dark",
+    "fait": "Espèces conseillées pour la première graine 31/31/31",
+    "ligne": 20
+  },
+  "Q7621": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/TakingPoolsSerio-FWt08gVmSWi7Wa5PX80kDg==.json",
+    "extrait": "you can cross this perfect seed with itself to access the pools",
+    "fait": "Croiser une graine parfaite avec elle-même pour explorer ses groupes",
+    "ligne": 20
+  },
+  "Q7622": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/SpeedyBerries-jwBDPo12SWSVbCGfvPicMg==.json",
+    "extrait": "the perfect crop for breeding up stats",
+    "fait": "Berry : la plus rapide, idéale pour monter les statistiques",
+    "ligne": 20
+  },
+  "Q7623": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/BabiesFirstHarve-AAAAAAAAAAAAAAAAAAAGBg==.json",
+    "extrait": "the Manager will only water the crop, not the soil",
+    "fait": "Le Crop Manager n’arrose pas la terre labourée",
+    "ligne": 20
+  },
+  "Q7624": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ToolsoftheTrade4-49kHO55SRx6-rVYb5HAj0A==.json",
+    "extrait": "The first pair of protective boots you can get your hands on is the humble rubber boots.",
+    "fait": "Bottes en caoutchouc : première protection contre les plantes qui blessent",
+    "ligne": 24
+  },
+  "Q7625": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ASummaryofCrossb-Ik4r-iNLSEK_uq5FXqspQA==.json",
+    "extrait": "Deterministic Mutations always take priority over Random Mutations.",
+    "fait": "La recette exacte passe avant la mutation au hasard",
+    "ligne": 21
+  },
+  "Q7626": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ToolsoftheTrade3-6HEnaqUVQuWHhHc3MAgQnA==.json",
+    "extrait": "use a watering can to increase their water stat",
+    "fait": "L’arrosoir remplit l’eau du crop stick",
+    "ligne": 20
+  },
+  "C7651": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/abstracts/CropBaseStoneLily.java",
+    "extrait": "return CropsNHSoilTypes.stone;",
+    "fait": "Les lilies de pierre poussent sur de la pierre",
+    "ligne": 37
+  },
+  "C7652": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/stoneilies/CropStoneLily.java",
+    "extrait": "this.addSubSoilRequirement(CropsNHSubSoilTypes.stone);",
+    "fait": "Stone Lily : pierre en sub-soil",
+    "ligne": 19
+  },
+  "Q7627": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TheGreenRevoluti-GbGDSZsbQUekpRKT9ZPdjw==/ASummaryofCrossb-Ik4r-iNLSEK_uq5FXqspQA==.json",
+    "extrait": "0-49 fertilizer: -1 ",
+    "fait": "Moins de 50 d’engrais : les statistiques peuvent baisser",
+    "ligne": 21
+  },
+  "C7653": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "'P', GTOreDictUnificator.get(OrePrefixes.plateTriple, Materials.Steel, 1),",
+    "fait": "Spade : 3 Triple Steel Plates, lime et marteau (forme fPh / PSP / T)",
+    "ligne": 100
+  },
+  "C7654": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "'S', new ItemStack(Items.iron_shovel, 1, 0),",
+    "fait": "Spade : 1 Iron Shovel au centre, 1 Long Wood Stick dessous (ligne suivante)",
+    "ligne": 101
+  },
+  "C7655": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "new Object[] { ItemList.Spray_Empty.get(1), CropsNHItemList.fertilizerCell.get(1),",
+    "fait": "Plant Cure, sans forme : Empty Spray Can, cellule de Fertilizer, Fertilizer et Bone Meal (ligne suivante)",
+    "ligne": 125
+  },
+  "C7656": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/init/CropsNHItems.java",
+    "extrait": "CropsNHUtils.getWeedEXFluid(Constants.WEEDEX_CAPACITY),",
+    "fait": "Un Empty Spray Can et 750 L de fluide donnent un Weed-EX (lignes voisines)",
+    "ligne": 71
+  },
+  "C7657": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": ".itemOutputs(CropsNHItemList.cropSticks.get(ConfigurationHandler.cropsPerCraft * 4L))",
+    "fait": "Crop Sticks à l’Assembler, circuit 2 : 8 Long Wood Sticks donnent 4 × 4 = 16 (lignes voisines)",
+    "ligne": 170
+  },
+  "C7658": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/items/tools/ItemPlantCure.java",
+    "extrait": "private final static int MAX_USES = 100;",
+    "fait": "Plant Cure : 100 utilisations",
+    "ligne": 20
+  },
+  "C7659": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/api/CropCard.java",
+    "extrait": "return stats.getGrowth() > startsSpreadingWeedsAt();",
+    "fait": "Mauvaises herbes : Growth strictement au-dessus du seuil, et Resistance sous Growth (ligne précédente)",
+    "ligne": 205
+  },
+  "C7660": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/loaders/GTRecipeLoader.java",
+    "extrait": "lvRecipe(15, 0).itemInputs(new ItemStack(Items.spider_eye, 1, 0))",
+    "fait": "Poison Powder : Spider Eye au Macerator, en LV",
+    "ligne": 144
+  }
+}

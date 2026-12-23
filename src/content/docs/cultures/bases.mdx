@@ -1,0 +1,227 @@
+---
+title: "CropsNH : les bases"
+description: Crop sticks, statistiques, nutriments, croisements, mauvaises herbes et première ferme avec les graines de GTNH 2.9.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : faire pousser des matériaux. Une plante donne de la pierre, du redstone, du pétrole ou des feuilles qui multiplient tes minerais.
+- **Tier conseillé** : commence à la main dès que tu as du bois. Le vrai départ se fait en LV, avec le Crop Manager. <Conseil />
+- **Prérequis** : des Crop Sticks, de l'eau, de l'engrais.
+- **À retenir** : une plante a besoin de nutriments, d'un sol et souvent d'un bloc précis **deux blocs sous elle**. Le reste, ce sont trois statistiques à monter à 31.
+
+## Ce qui change en 2.9
+
+CropsNH remplace les cultures d'IC2 et leurs extensions. Les tutoriels d'avant la 2.9 décrivent un autre mod : n'en garde ni les chiffres, ni les recettes de croisement.
+
+- **Tes anciennes plantes sont converties** au chargement du monde.<Ref id="C7600" />
+- **Une graine sans équivalent devient une Carrot**, mais garde ses statistiques.<Ref id="C7601" /> Ne la jette pas : elle peut servir de parent.
+- **Le rendement se lit dans NEI.** Chaque graine y affiche son sol, son sub-soil, ses biomes et ses croisements.
+
+## Le matériel
+
+| Objet | À quoi il sert | Recette | Source |
+|---|---|---|---|
+| Crop Sticks | Porter une plante | À la main, 4 Long Wood Sticks donnent 4 Crop Sticks. À l'Assembler, circuit 2, 8 en donnent 16 | <Ref id="C7602 C7603 C7657" /> |
+| Plant Lens | Analyser la plante : espèce, statistiques, tier, conditions | Une lentille de verre et deux Sticks, avec des outils | <Ref id="C7604 Q7603" /> |
+| Portable Scanner | Pareil, avec le score de nutriments | À vérifier dans NEI | <Ref id="Q7604" /> |
+| Spade | Arracher les mauvaises herbes, labourer, gagner des graines | 3 Triple Steel Plates, 1 Iron Shovel et 1 Long Wood Stick, avec une lime et un marteau | <Ref id="C7653 C7654 Q7615 Q7617" /> |
+| Reinforced Spade | Gagner jusqu'à 4 graines par récolte | 1 Spade, 3 Dense Steel Plates, 2 plaques de caoutchouc et 1 Long Wood Stick, avec une lime et un marteau | <Ref id="C7647 C7649 Q7618" /> |
+| Weed-EX | Bloquer les mauvaises herbes | À la Brewing Machine, 1 Poison Powder et 750 L d'eau donnent 750 L de fluide, de quoi remplir 1 Empty Spray Can | <Ref id="C7645 C7656" /> |
+| Plant Cure | Soigner une plante malade, à la main, 100 fois | Sans forme : 1 Empty Spray Can, 1 cellule de Fertilizer liquide, 1 Fertilizer et 1 Bone Meal | <Ref id="C7655 C7658 Q7616" /> |
+
+Le Poison Powder vient d'un Red Mushroom ou d'un Spider Eye passé au Macerator.<Ref id="C7646 C7660" />
+
+## Planter et récolter
+
+1. **Pose des Crop Sticks** sur le bon sol.
+2. **Plante.** La plupart des plantes vanilla se posent directement : graines de blé, carotte, pomme de terre, pousse d'arbre.<Ref id="Q7602" />
+3. **Arrose** à l'arrosoir et mets de l'engrais.<Ref id="Q7626" />
+4. **Clic droit** sur une plante mûre : tu récoltes, elle repart.
+5. **Clic gauche** : tu récoltes et tu l'arraches. Tu récupères parfois la graine.<Ref id="Q7601" />
+
+## Les trois statistiques
+
+Chacune va de 1 à 31.<Ref id="C7605 C7606" /> On les note dans l'ordre Growth / Gain / Resistance.
+
+| Statistique | Effet réel | Source |
+|---|---|---|
+| **Growth** | Vitesse de base = 6 + Growth. De 7 à 37 points par cycle. | <Ref id="C7608" /> |
+| **Gain** | Récolte × 1,03 puissance Gain, soit × 2,5 à 31. Chaque tirage a aussi (Gain + 1) % de chance de donner un objet de plus. | <Ref id="C7623 C7624" /> |
+| **Resistance** | Chance de récupérer la graine. À 31 : graine sûre, ni maladie, ni mauvaise herbe. | <Ref id="Q7617 Q7608 C7628" /> |
+
+*Calcul : 1,03³¹ = 2,50.*
+
+## Les nutriments : ce qui fait pousser
+
+Une plante avance une fois toutes les 256 ticks, soit 12,8 secondes.<Ref id="C7607" /> À chaque cycle, le jeu calcule un score :
+
+| Apport | Points | Source |
+|---|---|---|
+| Base | 5 | <Ref id="C7613" /> |
+| Eau, plein effet à partir de 91 stockés | 0 à 10 | <Ref id="C7614" /> |
+| Engrais, plein effet à partir de 91 stockés | 0 à 10 | <Ref id="C7615" /> |
+| Vue du ciel | 2 | <Ref id="C7616" /> |
+| Biome aimé, par étiquette, deux au plus | 14 ou 28 | <Ref id="C7617 C7618" /> |
+| Humidité, de 50 à 80 % | 0 à 14 | <Ref id="Q7606" /> |
+
+Biome et humidité ne s'ajoutent pas : seul le meilleur des deux compte.<Ref id="C7619" />
+
+Ensuite, deux nombres se comparent : **score × 5** contre **tier × 10**.<Ref id="C7611 C7612" />
+
+- **Au-dessus** : +1 % de vitesse par point en trop.<Ref id="C7609" />
+- **En dessous** : -4 % par point manquant. À 25 points de manque, la vitesse est nulle.<Ref id="C7610" />
+- **Vitesse nulle** : la plante tombe malade.<Ref id="C7631" />
+
+| Ce que tu fournis | Score × 5 | Pleine vitesse jusqu'au tier | Pousse encore au tier |
+|---|---|---|---|
+| Rien | 25 | 2 | 4 |
+| Eau | 75 | 7 | 9 |
+| Eau et engrais | 125 | 12 | 14 |
+| Eau, engrais et ciel | 135 | 13 | 15 |
+
+*Calcul : pleine vitesse si tier × 10 ≤ score × 5 ; pousse si tier × 10 &lt; score × 5 + 25.*
+
+La quête Crop Nutrients dit que le tier 4 est le dernier à pousser partout.<Ref id="Q7605" /> C'est vrai **sans eau ni engrais**. Avec les deux, presque tout pousse partout.
+
+**Exemple.** Une Stone Lily, tier 1, demande 600 points. En 31/31/31 avec eau et engrais : 37 × 215 % = 79 points par cycle, donc 8 cycles, soit 1 min 42 s.
+
+### Eau et engrais
+
+Les deux baissent de 1 à chaque cycle.<Ref id="C7620 C7621" /> Un plein de 100 dure donc 21 minutes. La pluie remplit l'eau des plantes à ciel ouvert.<Ref id="C7622" />
+
+| Engrais | Points | Source |
+|---|---|---|
+| Fertilizer (CropsNH) | 100 | <Ref id="C7643" /> |
+| Compost (Forestry) | 50 | <Ref id="Q7613" /> |
+| Diluted Fertilizer | 25 | <Ref id="Q7613" /> |
+| Bone Meal | 5, sans dépasser 30 | <Ref id="Q7613" /> |
+
+À la main, un crop stick n'accepte que 100 points. Le Crop Manager monte à 200.<Ref id="C7640 C7639 Q7614" /> Cette différence compte pour les statistiques, plus bas.
+
+Recette simple au Mixer LV : 1 Dirt, 2 Wood Dust, 4 Sand et 1 000 L d'eau donnent 4 Fertilizer.<Ref id="C7644" />
+
+## Sol et sub-soil
+
+- **Soil** : le bloc juste sous les Crop Sticks. Terre labourée, pierre, sable… selon la plante.
+- **Sub-soil** : le bloc **encore en dessous**, donc deux blocs sous les Crop Sticks.<Ref id="C7625" /> Les plantes à métal en demandent un, par exemple un bloc de fer.
+
+Lis la fiche NEI de la graine avant de creuser. Une graine non analysée ne montre pas son sol : passe la plante à la Plant Lens.
+
+## Croiser
+
+<Schema id="cultures-croisement" legende="Un poste de croisement. Les textures sont génériques : seules les positions comptent." />
+
+1. **Place les parents** au nord, au sud, à l'est ou à l'ouest d'une case vide.
+2. **Pose des Crop Sticks dans cette case, puis un second** par clic droit : c'est un crop stick double.<Ref id="Q7600" />
+3. **Prépare le sol et le sub-soil de la plante visée** sous ce crop stick double. Sinon elle n'apparaît jamais.<Ref id="C7637 Q7619" />
+4. **Attends.** Les parents doivent être mûrs à 80 % au moins.<Ref id="Q7609 C7650" />
+
+À chaque cycle, il y a une chance sur trois d'essayer.<Ref id="C7634" /> Le jeu tire alors au sort :
+
+- **Une fois sur deux, une copie** : l'espèce d'un voisin pris au hasard.<Ref id="C7635" />
+- **Sinon, une mutation**, avec deux parents au moins.<Ref id="C7636" /> La recette exacte passe d'abord.<Ref id="Q7625" /> À défaut, le jeu prend une plante au hasard dans un groupe que les parents partagent.<Ref id="C7638" />
+
+**L'astuce qui change tout** : deux plantes de la même espèce partagent leurs groupes.<Ref id="Q7621" /> Le hasard propose, mais le sol et le sub-soil trient. Prépare une case où une seule plante du groupe peut pousser, et tu l'obtiens.
+
+Tes deux premières recettes exactes :
+
+| Plante | Parents | Source |
+|---|---|---|
+| Sugar Cane | Carrot + Potato | <Ref id="C7641" /> |
+| Stone Lily | Vine + Pumpkin | <Ref id="C7642" /> |
+
+La Stone Lily pousse sur de la pierre, avec de la pierre en sub-soil.<Ref id="C7651 C7652" /> C'est la mère de toutes les plantes à métal.
+
+## Monter les statistiques
+
+La nouvelle graine prend la moyenne de ses parents, arrondie en dessous. Puis chaque statistique bouge selon l'engrais du parent **le moins engraissé**.
+
+| Engrais des parents | Un seul parent | Plusieurs parents | Source |
+|---|---|---|---|
+| 0 à 49 | -1 ou 0 | -1 à +1 | <Ref id="Q7612 Q7627" /> |
+| 50 à 100 | copie exacte | -2 à +2 | <Ref id="Q7612 Q7611" /> |
+| 101 et plus | 0 à +4 | 0 à +4 | <Ref id="Q7610" /> |
+
+Au-delà de 100, tu ne peux plus que gagner. Seul le Crop Manager y arrive.<Ref id="Q7614" />
+
+1. **Choisis une plante rapide.** La Berry de Biomes O' Plenty mûrit en 200 points.<Ref id="C7648 Q7622" /> La quête cite aussi les baies de Natura, le Cactus et le Brown Mushroom.<Ref id="Q7620" />
+2. **Pose un Crop Manager LV** et active l'eau et l'engrais. Voir [Automatiser les cultures](/cultures/automatiser/).
+3. **Alterne** une plante et un crop stick double.
+4. **Analyse chaque nouvelle plante.** Garde la meilleure, remplace la pire.
+5. **Recommence** jusqu'à 31/31/31. <Conseil /> Vise d'abord Resistance : tu perds moins de graines.
+6. **Mets des graines parfaites de côté.** Tu ne referas plus ce travail : deux parents en 31 donnent une plante en 31 si l'engrais est au-dessus de 100.<Ref id="Q7621" />
+
+## Mauvaises herbes et maladies
+
+- **Un crop stick vide** attrape une mauvaise herbe une fois sur 100 par cycle.<Ref id="C7626" /> Un crop stick double raté aussi.
+- **Une mauvaise herbe s'étend** et rend malades les plantes voisines.
+- **Une plante malade** ne pousse plus et contamine ses voisines.<Ref id="C7630" /> Soigne-la au Plant Cure.<Ref id="Q7616" />
+- **Weed-EX** protège la case où il se trouve, contre les herbes et contre la maladie.<Ref id="C7629" />
+
+:::caution[Growth élevé : la plante sème elle-même des herbes]
+Une plante mûre à fort Growth répand des mauvaises herbes si sa Resistance est plus basse que son Growth. La quête place le seuil au-dessus de 23.<Ref id="Q7607" /> Le code demande strictement plus de 24, donc 25.<Ref id="C7627 C7659" /> Dans tous les cas, garde **Resistance ≥ Growth** : le risque disparaît.
+:::
+
+## Ta première ferme
+
+Un carré de 5 × 5 suffit. Vue de dessus : **P** une plante, **X** un crop stick double, **E** de l'eau.
+
+| | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| **A** | P | X | P | X | P |
+| **B** | X | P | X | P | X |
+| **C** | P | X | E | X | P |
+| **D** | X | P | X | P | X |
+| **E** | P | X | P | X | P |
+
+1. **Laboure** un carré de 5 × 5 et mets une source d'eau au centre. Elle humidifie la terre, pas les plantes. Couvre-la d'un nénuphar.
+2. **Pose des Crop Sticks sur les cases P** et plante ta meilleure espèce rapide.
+3. **Arrose et mets 1 Fertilizer** par plante.
+4. **Laisse les cases X vides** tant que les plantes ne sont pas mûres : un crop stick vide attrape des herbes.
+5. **Pose les crop sticks doubles** quand les P sont mûres.
+6. **Passe toutes les quelques minutes.** Arrache les herbes, analyse, remplace.
+7. **Clôture le terrain** et marche accroupi. <Conseil />
+
+**Tu dois voir** : une jeune plante sur une case X, avec des statistiques proches de ses parents.
+
+## Recommandé
+
+<Recommande>
+- **Le Crop Manager dès LV.** Lui seul passe l'engrais au-dessus de 100.<Ref id="Q7614" />
+- **De petits champs** tant que tu n'as pas de Weed-EX. Un oubli ne coûte qu'une ou deux graines. <Conseil />
+- **Une Reinforced Spade** pour multiplier une bonne graine : 3 graines sûres à Resistance 31.<Ref id="Q7618" />
+- **Des bottes en caoutchouc** : certaines plantes blessent quand on marche dessus.<Ref id="Q7624" />
+- **Garder un exemplaire de chaque espèce.** Une plante inutile peut être le parent d'une très bonne. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Suivre un guide des cultures IC2.** Les parents, les sols et les statistiques ont changé.
+- **Laisser des Crop Sticks vides** au milieu d'un champ.<Ref id="C7626" />
+- **Courir ou sauter dans le champ.** Tu casses les crop sticks et tu perds des plantes.<Ref id="C7632 C7633" />
+- **Croiser sans engrais.** Sous 50 points, les statistiques baissent.<Ref id="Q7612" />
+- **Monter Growth seul.** Au-delà de 24, la plante infeste ses voisines.<Ref id="C7627 C7659" />
+</AEviter>
+
+## Pièges et pannes
+
+- **Rien n'apparaît sur le crop stick double.** Parents pas assez mûrs, ou sol et sub-soil faux pour la plante visée.<Ref id="Q7609 C7637" />
+- **La plante est toujours une copie.** C'est normal une fois sur deux. Avec un seul parent, c'est tout le temps.<Ref id="C7635 C7636" />
+- **« Ça ne pousse plus. »** Regarde à la Plant Lens : malade, trop peu de nutriments ou mauvais sol.<Ref id="Q7603" />
+- **Tout le champ est malade d'un coup.** L'eau ou l'engrais est à sec sur une plante de haut tier. Remplis, puis soigne.<Ref id="C7631 C7630" />
+- **La terre labourée redevient de la terre.** Le Crop Manager arrose la plante, pas le sol. Garde une source d'eau.<Ref id="Q7623" />
+
+Suite : [Quelles graines cultiver](/cultures/graines/).
+
+## Sources
+
+<Sources />

@@ -1,0 +1,27 @@
+{
+  "cultures-croisement": {
+    "alt": "Trois étages de 3 × 3 blocs. En bas, un seul bloc de sub-soil au centre. Au milieu, une dalle de soil. En haut, un Crop Sticks double au centre, entouré de quatre Crop Sticks portant des plantes mûres au nord, au sud, à l’est et à l’ouest.",
+    "symboles": { "o": "coil", "P": "coffre:s", "X": "generateur:s" },
+    "noms": {
+      "o": "Sub-soil : deux blocs sous les Crop Sticks",
+      "#": "Soil : terre labourée, pierre… selon la plante",
+      "P": "Crop Sticks avec une plante parente",
+      "X": "Crop Sticks double, vide"
+    },
+    "vues": [
+      {
+        "titre": "Un poste de croisement",
+        "etages": [
+          ["...", ".o.", "..."],
+          ["###", "###", "###"],
+          [".P.", "PXP", ".P."]
+        ],
+        "etiquettes": [
+          { "x": 1, "y": 3.3, "z": 1, "texte": "Crop Sticks double" },
+          { "x": 2.6, "y": 2.9, "z": 1, "texte": "Parent" },
+          { "x": 1, "y": 0.3, "z": 2.2, "texte": "Sub-soil" }
+        ]
+      }
+    ]
+  }
+}
