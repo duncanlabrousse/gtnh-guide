@@ -1,0 +1,41 @@
+{
+  "cpu-valide": {
+    "alt": "Deux Crafting CPU valides : un seul bloc de Crafting Storage relié par un câble, et un pavé plein de 2 × 2 × 2 blocs avec quatre Crafting Storage, trois Co-Processing Units et un Crafting Monitor.",
+    "symboles": { "P": "cpu-stockage", "O": "cpu-coprocesseur", "N": "cpu-moniteur" },
+    "vues": [
+      {
+        "titre": "Le plus petit : un Crafting Storage",
+        "etages": [["CSP"]]
+      },
+      {
+        "titre": "Pavé plein de 2 × 2 × 2",
+        "etages": [
+          ["CSPP", "..PO"],
+          ["..PO", "..NO"]
+        ],
+        "etiquettes": [
+          { "x": 1.5, "y": 1.4, "z": 0.5, "texte": "1 canal pour tout le CPU" },
+          { "x": 3.2, "y": 2.5, "z": 0.3, "texte": "Stockage" },
+          { "x": 2.5, "y": 2.4, "z": 2.3, "texte": "Moniteur vers toi" }
+        ]
+      }
+    ]
+  },
+  "damier-assembleurs": {
+    "alt": "Un damier de huit ME Interfaces et huit Molecular Assemblers sur deux étages, alimenté par un câble normal qui longe le bas du bloc.",
+    "canaux": 8,
+    "vues": [
+      {
+        "titre": "8 Interfaces, 8 Molecular Assemblers, une branche",
+        "etages": [
+          ["..IAIA", "..AIAI", "CSSSSS"],
+          ["..AIAI", "..IAIA", "......"]
+        ],
+        "etiquettes": [
+          { "x": 1.5, "y": 1.4, "z": 2.5, "texte": "Branche : 8 canaux" },
+          { "x": 4, "y": 2.5, "z": 0.3, "texte": "Chaque Interface touche plusieurs Assemblers" }
+        ]
+      }
+    ]
+  }
+}

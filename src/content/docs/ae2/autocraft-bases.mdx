@@ -1,0 +1,162 @@
+---
+title: Autocraft, les bases
+description: Monter un Crafting CPU, encoder des patterns et faire travailler des Molecular Assemblers en 2.9.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : tu commandes un objet au terminal, le réseau fabrique tout seul les étapes intermédiaires.
+- **Tier conseillé** : dès ton réseau en EV.<Ref id="Q17" /> Recettes et tiers des blocs : à vérifier dans NEI.
+- **Prérequis** : un réseau alimenté avec du stockage, et quelques canaux libres. Voir [Contrôleur et câblage](/ae2/controleur-et-cablage/).
+- **À retenir** : un Crafting CPU par commande, un pattern par recette, une ME Interface pour livrer.
+
+## Les quatre pièces
+
+| Pièce | Rôle | Canal |
+|---|---|---|
+| Crafting CPU | Calcule la commande et garde les ingrédients en transit | 1 pour tout le multibloc<Ref id="C30" /> |
+| ME Pattern Terminal | Encode les Blank Patterns | 1<Ref id="C31" /> |
+| ME Interface | Porte les patterns et livre les ingrédients | 1<Ref id="C29" /> |
+| Molecular Assembler | Exécute les recettes d'établi | aucun<Ref id="Q16" /> |
+
+Une commande suit toujours le même chemin. Le CPU calcule les étapes. L'Interface qui porte le bon pattern pousse les ingrédients dans le bloc voisin. Le résultat revient dans le réseau.
+
+## Le Crafting CPU
+
+### La forme exigée
+
+Le CPU est un **pavé plein**. Chaque case du pavé doit contenir un bloc de CPU : un trou, et rien ne se forme.<Ref id="C503 G500" />
+
+- Au moins un Crafting Storage. C'est le seul bloc obligatoire : un 1k Crafting Storage posé seul est déjà un CPU.<Ref id="C501 Q500" />
+- 17 blocs au plus sur chaque axe.<Ref id="C500" />
+- Aucun bloc de CPU collé à l'extérieur du pavé. Deux CPU voisins doivent donc être séparés par une case.<Ref id="C502" />
+- Un seul canal, quelle que soit la taille.<Ref id="C30" />
+
+<Schema id="cpu-valide" legende="Première vue, le CPU minimal. Seconde vue, un pavé de 8 blocs : quatre Crafting Storage, trois Co-Processing Units, un Crafting Monitor. Le câble touche n'importe quel bloc." />
+
+### Ce que tu mets dedans
+
+| Bloc | Effet | Source |
+|---|---|---|
+| Crafting Storage 1k, 4k, 16k, 64k | Octets disponibles pour une commande. 1k = 1 024 octets | <Ref id="C504" /> |
+| Crafting Storage 256k à 16384k | Même rôle, 256 fois plus par bloc | <Ref id="C505" /> |
+| Co-Processing Unit | Plus de livraisons en même temps : + 1 pour le modèle de base | <Ref id="Q503 C43" /> |
+| Crafting Monitor | Affiche la commande en cours et son avancement | <Ref id="Q505" /> |
+| Crafting Unit | Bouche un trou pour finir le pavé | <Ref id="G507" /> |
+
+**Les octets.** Plus une recette compte d'objets et de sous-recettes, plus la commande pèse.<Ref id="Q500" /> Un CPU trop petit la refuse.<Ref id="C58" /> Les octets des Crafting Storage s'additionnent.<Ref id="C524" />
+
+**Les Co-Processing Units.** Sans elles, le CPU ne livre qu'un lot à la fois.<Ref id="C43" /> Avec elles, il sert plusieurs Molecular Assemblers ou plusieurs Interfaces en même temps.<Ref id="G504 Q504" /> Les modèles supérieurs comptent pour 4, 16… jusqu'à 4096.<Ref id="C53" /> En jeu, le x4 s'appelle Quad Core Co-Processing Unit.<Ref id="C506" />
+
+### Plusieurs CPU
+
+Un CPU ne traite qu'une commande à la fois.<Ref id="G501" /> Pendant ce temps, il refuse les autres.<Ref id="C58" />
+Les demandes des Crafting Cards occupent un CPU, elles aussi.<Ref id="Q514" />
+Par défaut, le réseau choisit le meilleur CPU libre.<Ref id="Q502 C523" /> Tu peux aussi réserver un CPU aux joueurs ou aux automates.<Ref id="C507" />
+
+## Les patterns
+
+Tu encodes un Blank Pattern dans un ME Pattern Terminal : tu poses la recette, puis tu cliques sur la flèche.<Ref id="Q513" /> Un bouton à droite change de mode.<Ref id="Q509" />
+
+| Mode | Icône | Tu saisis | Va dans |
+|---|---|---|---|
+| Crafting Pattern | Établi | La grille 3 × 3. Le résultat se calcule seul.<Ref id="Q508" /> | Une ME Interface collée à un Molecular Assembler |
+| Processing Pattern | Four | Toutes les entrées et toutes les sorties, quantités comprises.<Ref id="Q600 Q612" /> | Une ME Interface collée à une machine |
+
+Les noms en jeu sont Crafting Pattern et Processing Pattern.<Ref id="C517" />
+Le ME Processing Pattern Terminal n'encode que des processing patterns, avec plus de cases.<Ref id="C518 Q515" /> Les machines sont traitées dans [Autocraft avec GregTech](/ae2/autocraft-gregtech/).
+
+## ME Interface et Molecular Assembler
+
+Le Molecular Assembler reçoit de l'Interface le pattern et les ingrédients. Il fabrique, puis renvoie le résultat dans l'Interface.<Ref id="G505" />
+Seul, il ne garde qu'un pattern, donc une recette.<Ref id="Q507" />
+
+- Une ME Interface porte 9 patterns.<Ref id="C512" /> Les Pattern Capacity Cards en ajoutent : leur coût est détaillé dans [Bonnes pratiques](/ae2/bonnes-pratiques/).
+- Une Interface en bloc livre par ses six faces.<Ref id="C625" />
+- Plusieurs Interfaces peuvent partager le même Molecular Assembler.<Ref id="Q510" />
+
+D'où le damier : chaque Interface touche plusieurs Assemblers, et chaque Assembler sert plusieurs Interfaces.
+
+<Schema id="damier-assembleurs" legende="Deux étages décalés. 8 Interfaces, donc 8 canaux : la limite d'une branche en câble normal. Les Molecular Assemblers ne prennent aucun canal." />
+
+### Les Acceleration Cards
+
+Un Molecular Assembler accepte 5 Acceleration Cards.<Ref id="C511" />
+
+| Cartes | Progression par tick | Durée d'un craft | Énergie par craft |
+|---|---|---|---|
+| 0 | 10 | environ 10 ticks | × 1 |
+| 1 | 13 | environ 8 ticks | × 1,3 |
+| 3 | 20 | 5 ticks | × 2 |
+| 5 | 50 | 2 ticks | × 5 |
+
+*Calcul : un craft se termine à 100 de progression.*<Ref id="C508 C509 C510" />
+
+Le saut est au cinquième emplacement : de 25 à 50. Au repos, un Assembler ne consomme rien.<Ref id="C519" />
+
+## Montage pas à pas
+
+1. **Pose un 1k Crafting Storage** contre un câble du réseau. C'est ton premier CPU.
+2. **Pose un ME Pattern Terminal** sur un câble normal, avec des Blank Patterns dedans.
+3. **Pose une ME Interface en bloc** sur une branche, puis un Molecular Assembler contre elle.<Ref id="Q506" />
+4. **Encode une recette simple** en mode établi. Range le pattern dans l'Interface.
+5. **Commande l'objet** depuis un terminal.
+6. **Agrandis** : d'autres Interfaces en damier, puis des Co-Processing Units quand les Assemblers attendent.
+
+## Passer une commande et lire l'écran
+
+Dans un terminal, clique sur un objet fabricable.<Ref id="G508" /> Si tu en as déjà en stock, utilise le clic molette.<Ref id="G502" />
+Tu choisis une quantité, puis l'écran Crafting Plan s'ouvre.
+
+| Ce que tu lis | Ce que ça veut dire |
+|---|---|
+| Available | Quantité prise dans ton stock<Ref id="C516" /> |
+| To Craft | Quantité que le réseau va fabriquer<Ref id="C515" /> |
+| Missing | Quantité introuvable : ni en stock, ni fabricable<Ref id="C514" /> |
+| Bytes Used | Octets que la commande occupera dans le CPU<Ref id="C522" /> |
+| Titre « Simulation » | Le plan est incomplet. Start reste grisé<Ref id="C521 C513" /> |
+
+Une ligne Missing désigne presque toujours une matière première absente ou un pattern oublié. Corrige, puis relance le calcul.
+Start reste aussi grisé quand aucun CPU ne peut prendre la commande.<Ref id="C513" />
+
+Ensuite, fais un clic droit sur le CPU pour suivre le travail.<Ref id="G503" /> Une étape Crafting est en cours, une étape Scheduled attend son tour.<Ref id="G506" />
+
+## Recommandé
+
+<Recommande>
+- **Un gros CPU et plusieurs petits.** Les petites commandes ne restent pas derrière une longue.<Ref id="Q500 G07" />
+- **Une case vide entre deux CPU.** Collés, ils ne se forment pas.<Ref id="C502" />
+- **Un Crafting Monitor sur le gros CPU.** Tu vois d'un coup d'œil s'il est occupé.<Ref id="Q505" />
+- **Des Interfaces en bloc pour le damier.** Une plaque ne vise qu'une face. <Conseil />
+- **5 Acceleration Cards sur les Assemblers les plus sollicités**, plutôt qu'une carte partout. Le cinquième emplacement double la vitesse.<Ref id="C508" />
+- **Des recettes de base d'abord** : planches, bâtons, plaques. Elles servent à toutes les autres. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Un CPU en L ou avec un trou.** Seul un pavé plein se forme.<Ref id="C503 G500" />
+- **Plus de 8 Interfaces sur une branche.** Chacune prend un canal.<Ref id="C29 C01" />
+- **Activer la substitution oredict sans raison.** Le livre de quêtes conseille de la laisser coupée.<Ref id="Q27" />
+- **Empiler les Co-Processing Units avant d'avoir assez d'Assemblers.** Elles accélèrent les livraisons, pas la fabrication.<Ref id="Q503" />
+- **Lancer une énorme commande sur ton seul CPU.** Tout le reste attend, Crafting Cards comprises.<Ref id="C58 Q514" />
+</AEviter>
+
+## Pièges fréquents
+
+- **Le CPU ne s'allume pas.** Cherche un trou, un bloc qui dépasse ou un autre CPU collé.<Ref id="C502 C503" />
+- **« It must be square » dans le livre de quêtes.**<Ref id="Q501" /> Le code demande un pavé plein, pas un carré.<Ref id="C503 C500" />
+- **Start est grisé.** Lis la ligne Missing. Sinon, tous tes CPU sont occupés ou trop petits.<Ref id="C513 C58" />
+- **La commande reste bloquée à la fin.** Le résultat n'est pas revenu dans le réseau. Avec un Molecular Assembler, vérifie qu'il touche bien l'Interface.<Ref id="G505" />
+- **Un seul Assembler travaille.** Il manque des Co-Processing Units.<Ref id="G504" />
+
+## Sources
+
+<Sources />

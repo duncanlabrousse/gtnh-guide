@@ -1,0 +1,338 @@
+{
+  "C500": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/CraftingCPUCalculator.java",
+    "extrait": "if (max.x - min.x > 16) {",
+    "fait": "Crafting CPU : 17 blocs au plus sur chaque axe",
+    "ligne": 40
+  },
+  "C501": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/CraftingCPUCalculator.java",
+    "extrait": "return hasStorage && isValid;",
+    "fait": "Un CPU ne se forme pas sans au moins un Crafting Storage",
+    "ligne": 84
+  },
+  "C502": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/MBCalculator.java",
+    "extrait": "if (this.verifyUnownedRegion(world, min, max)) {",
+    "fait": "Aucun autre bloc de CPU ne doit toucher le pavé, sinon il ne se forme pas",
+    "ligne": 59
+  },
+  "C503": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/CraftingCPUCalculator.java",
+    "extrait": "final IAEMultiBlock te = (IAEMultiBlock) w.getTileEntity(x, y, z);",
+    "fait": "Chaque case du pavé est contrôlée : un trou empêche le CPU de se former",
+    "ligne": 65
+  },
+  "C504": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/crafting/TileCraftingStorageTile.java",
+    "extrait": "case 3 -> 64 * KILO_SCALAR * blockMultiplier;",
+    "fait": "Crafting Storage : 1k, 4k, 16k ou 64k, à 1 024 octets le k",
+    "ligne": 101
+  },
+  "C505": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/crafting/TileCraftingStorageTile.java",
+    "extrait": "int blockMultiplier = block instanceof BlockAdvancedCraftingStorage ? 256 : 1;",
+    "fait": "Les modèles avancés valent 256 fois plus : 256k à 16384k",
+    "ligne": 92
+  },
+  "C506": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "tile.appliedenergistics2.BlockCraftingAccelerator4x.name=Quad Core Co-Processing Unit",
+    "fait": "Nom en jeu du modèle x4 de Co-Processing Unit",
+    "ligne": 60
+  },
+  "C507": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cache/CraftingGridCache.java",
+    "extrait": "if (src.isPlayer() && cpu.getCraftingAllowMode() != CraftingAllow.ONLY_NONPLAYER) {",
+    "fait": "Un CPU peut être réservé aux joueurs ou aux automates",
+    "ligne": 692
+  },
+  "C508": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/crafting/TileMolecularAssembler.java",
+    "extrait": "SPEED = { 10, 13, 17, 20, 25, 50 }",
+    "fait": "Molecular Assembler : progression par tick selon le nombre de cartes, de 0 à 5",
+    "ligne": 74
+  },
+  "C509": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/crafting/TileMolecularAssembler.java",
+    "extrait": "if (this.progress >= 100) {",
+    "fait": "Un craft se termine à 100 de progression",
+    "ligne": 392
+  },
+  "C510": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/crafting/TileMolecularAssembler.java",
+    "extrait": "ACCELERATION_TAX = { 1.0, 1.3, 1.7, 2.0, 2.5, 5.0 }",
+    "fait": "Chaque carte augmente aussi l’énergie prise par craft, jusqu’à 5 fois",
+    "ligne": 75
+  },
+  "C511": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/Registration.java",
+    "extrait": "Upgrades.SPEED.registerItem(blocks.molecularAssembler(), 5);",
+    "fait": "Molecular Assembler : 5 Acceleration Cards au plus",
+    "ligne": 780
+  },
+  "C512": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/helpers/DualityInterface.java",
+    "extrait": "NUMBER_OF_PATTERN_SLOTS = 9",
+    "fait": "ME Interface : 9 patterns sans carte",
+    "ligne": 146
+  },
+  "C513": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/client/gui/implementations/GuiCraftConfirm.java",
+    "extrait": "this.start.enabled = !(this.ccc.hasNoCPU() || this.isSimulation());",
+    "fait": "Le bouton Start reste grisé sans CPU libre ou quand le calcul n’est qu’une simulation",
+    "ligne": 346
+  },
+  "C514": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.appliedenergistics2.Missing=Missing",
+    "fait": "Libellé de la ligne des ingrédients manquants",
+    "ligne": 423
+  },
+  "C515": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.appliedenergistics2.ToCraft=To Craft",
+    "fait": "Libellé de la quantité à fabriquer",
+    "ligne": 415
+  },
+  "C516": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.appliedenergistics2.FromStorage=Available",
+    "fait": "Libellé de la quantité prise dans le stock",
+    "ligne": 413
+  },
+  "C517": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "item.appliedenergistics2.ItemEncodedUltimatePattern.name=Processing Pattern",
+    "fait": "Noms en jeu des deux types de pattern",
+    "ligne": 980
+  },
+  "C518": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "item.appliedenergistics2.ItemPart.PatternTerminalEx.name=ME Processing Pattern Terminal",
+    "fait": "Nom en jeu du terminal réservé aux processing patterns",
+    "ligne": 1106
+  },
+  "C519": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/crafting/TileMolecularAssembler.java",
+    "extrait": "this.getProxy().setIdlePowerUsage(0.0);",
+    "fait": "Molecular Assembler : aucune consommation au repos",
+    "ligne": 97
+  },
+  "C521": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.appliedenergistics2.Simulation=Simulation",
+    "fait": "Titre de l’écran quand le craft ne peut pas être lancé tel quel",
+    "ligne": 431
+  },
+  "C522": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.appliedenergistics2.BytesUsed=Bytes Used",
+    "fait": "Libellé des octets que la commande occupera dans le CPU",
+    "ligne": 353
+  },
+  "C523": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.appliedenergistics2.Automatic=Automatic",
+    "fait": "Choix du CPU laissé au réseau par défaut",
+    "ligne": 419
+  },
+  "C524": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/cluster/implementations/CraftingCPUCalculator.java",
+    "extrait": "totalBytes += storageBytes;",
+    "fait": "Les octets de tous les Crafting Storage du CPU s’additionnent",
+    "ligne": 75
+  },
+  "Q500": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/1kCraftingStorag-AAAAAAAAAAAAAAAAAAAFIw==.json",
+    "extrait": "The Crafting Storage blocks are the only necessary part",
+    "fait": "Seul le Crafting Storage est obligatoire dans un CPU",
+    "ligne": 24
+  },
+  "Q501": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/1kCraftingStorag-AAAAAAAAAAAAAAAAAAAFIw==.json",
+    "extrait": "It must be square to form",
+    "fait": "Formulation du livre de quêtes sur la forme du CPU",
+    "ligne": 24
+  },
+  "Q502": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/1kCraftingStorag-AAAAAAAAAAAAAAAAAAAFIw==.json",
+    "extrait": "best one available first",
+    "fait": "Une commande prend d’abord le meilleur CPU libre",
+    "ligne": 24
+  },
+  "Q503": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/CoProcessing-AAAAAAAAAAAAAAAAAAAFLg==.json",
+    "extrait": "Every Co-Processor adds one AE2 operation per tick",
+    "fait": "Une Co-Processing Unit ajoute une opération par tick",
+    "ligne": 20
+  },
+  "Q504": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/CoProcessing-AAAAAAAAAAAAAAAAAAAFLg==.json",
+    "extrait": "split a task between multiple interfaces with the same pattern",
+    "fait": "Avec des Co-Processing Units, le travail se répartit entre les Interfaces qui ont le même pattern",
+    "ligne": 20
+  },
+  "Q505": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/CraftingMonitor-AAAAAAAAAAAAAAAAAAAE7A==.json",
+    "extrait": "displays the top level job",
+    "fait": "Crafting Monitor : affiche la commande en cours et son avancement",
+    "ligne": 20
+  },
+  "Q506": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideAutocr-AAAAAAAAAAAAAAAAAAAKww==.json",
+    "extrait": "attach the ME Interface to the MA",
+    "fait": "Montage minimal : Crafting Storage, Molecular Assembler, Pattern Terminal et ME Interface",
+    "ligne": 20
+  },
+  "Q507": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideAutocr-AAAAAAAAAAAAAAAAAAAKww==.json",
+    "extrait": "you can only do one recipe then",
+    "fait": "Sans ME Interface, un Molecular Assembler ne fait qu’une recette",
+    "ligne": 20
+  },
+  "Q508": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/PatternTerminal-AAAAAAAAAAAAAAAAAAAFMA==.json",
+    "extrait": "the output materials are determined automatically",
+    "fait": "Crafting pattern : grille 3×3, résultat calculé tout seul",
+    "ligne": 20
+  },
+  "Q509": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/PatternTerminal-AAAAAAAAAAAAAAAAAAAFMA==.json",
+    "extrait": "when it shows a furnace, it will create processing patterns",
+    "fait": "Le bouton de mode : établi pour crafting, four pour processing",
+    "ligne": 20
+  },
+  "Q510": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/AppliedCrafting-AAAAAAAAAAAAAAAAAAAAtg==.json",
+    "extrait": "You can use multiple with the same MA",
+    "fait": "Plusieurs Interfaces peuvent partager un même Molecular Assembler",
+    "ligne": 20
+  },
+  "Q511": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DeckofCards-AAAAAAAAAAAAAAAAAAAJ6w==.json",
+    "extrait": "makes the device/fixture work faster",
+    "fait": "Acceleration Card : accélère l’appareil",
+    "ligne": 21
+  },
+  "Q513": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideAutocr-AAAAAAAAAAAAAAAAAAAKww==.json",
+    "extrait": "then click the arrow to save it to the pattern",
+    "fait": "Encoder : Blank Pattern, recette, puis la flèche",
+    "ligne": 20
+  },
+  "Q514": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/1kCraftingStorag-AAAAAAAAAAAAAAAAAAAFIw==.json",
+    "extrait": "They are also used when a crafting card requests a craft",
+    "fait": "Les demandes des Crafting Cards occupent aussi un CPU",
+    "ligne": 24
+  },
+  "Q515": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/EasierALAutomati-AAAAAAAAAAAAAAAAAAAJ2A==.json",
+    "extrait": "you have a lot more slots for input and output",
+    "fait": "Processing Pattern Terminal : pas de mode établi, plus de cases",
+    "ligne": 20
+  },
+  "G507": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "they simply fill space in order to make the CPU a rectangular prism",
+    "fait": "Crafting Unit : simple bloc de remplissage",
+    "ligne": 113
+  },
+  "G508": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "you in the terminal clicking on something autocraftable",
+    "fait": "Une commande se passe en cliquant sur un objet fabricable dans un terminal",
+    "ligne": 32
+  },
+  "G500": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "must be rectangular prisms with at least 1 crafting storage",
+    "fait": "CPU : pavé droit avec au moins un Crafting Storage",
+    "ligne": 103
+  },
+  "G501": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "Each crafting CPU handles 1 request or job",
+    "fait": "Un CPU traite une commande à la fois",
+    "ligne": 115
+  },
+  "G502": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "to request crafts of something you already have in stock",
+    "fait": "Clic molette pour commander un objet déjà en stock",
+    "ligne": 35
+  },
+  "G503": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/crafting_cpu.md",
+    "extrait": "Right-click a Crafting CPU to open the crafting status UI",
+    "fait": "Clic droit sur le CPU : suivi de la commande",
+    "ligne": 48
+  },
+  "G504": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/autocrafting.md",
+    "extrait": "a interface surrounded by 6 molecular assemblers to send ingredients to (and thus use) all 6 at once",
+    "fait": "Les Co-Processing Units permettent d’utiliser plusieurs Molecular Assemblers à la fois",
+    "ligne": 111
+  },
+  "G505": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/molecular_assembler.md",
+    "extrait": "Because assemblers automatically eject results to adjacent inventories",
+    "fait": "Le Molecular Assembler renvoie seul le résultat dans l’Interface voisine",
+    "ligne": 27
+  },
+  "G506": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/crafting_cpu.md",
+    "extrait": "these steps appear as",
+    "fait": "Écran du CPU : étapes en attente (Scheduled) et en cours (Crafting)",
+    "ligne": 118
+  }
+}
