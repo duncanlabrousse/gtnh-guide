@@ -1,0 +1,231 @@
+---
+title: Conduits, tuyaux et logistique
+description: EnderIO, covers et tuyaux GregTech, Ender Storage, Translocators, drawers et barils en GTNH 2.9, avec les débits réels, les réglages par défaut et le bon choix face à AE2.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : déplacer des objets, des fluides et de l'énergie là où AE2 (ton réseau de stockage ME) est trop cher, trop lent ou inutile.
+- **Tier conseillé** : covers GregTech dès LV, conduits EnderIO dès MV<Ref id="Q14510" />, Ender Fluid Conduit dès HV.<Ref id="Q14504" />
+- **Prérequis** : un Assembler MV et du plastique pour les conduits.<Ref id="C14400 C14401" />
+- **À retenir** : un conduit neuf ne bouge rien. Il attend un signal de redstone tant que tu ne changes pas son réglage.<Ref id="C14424" />
+
+## Faut-il ces mods ?
+
+| Mod | Verdict | Pourquoi |
+|---|---|---|
+| Covers et tuyaux GregTech | **Utile à tous les tiers** | Gros débits de fluide, machines collées |
+| EnderIO Conduits | **Utile** du MV à l'IV | Plusieurs transports dans un seul bloc |
+| Translocators | **Utile** en MV, puis facultatif | Montages compacts, sur 1 bloc de distance<Ref id="Q14505" /> |
+| Storage Drawers, JABBA | **Facultatif** | Stock de masse, lisible sans terminal |
+| Ender Storage | **Facultatif**, plus tard | Derrière l'IV et Thaumcraft<Ref id="Q14501" /> |
+| ProjectRed (tuyaux) | **Tu peux l'ignorer** | La quête conseille d'attendre AE2<Ref id="Q14503" /> |
+| LogisticsPipes | **Tu peux l'ignorer** | Réseau de craft placé en MV<Ref id="Q14500" />, AE2 fait le même travail <Conseil /> |
+| Inventory Panel d'EnderIO | **Tu peux l'ignorer** | La quête le dit dépassé dès AE2<Ref id="Q14502" /> |
+
+Tu es en EV avec un réseau AE2 : garde les covers, les Fluid Pipes et quelques conduits. Le reste ne te manquera pas. <Conseil />
+
+## Quoi choisir
+
+<Flux id="flux-logistique-choix" legende="Suis les questions de haut en bas. AE2 passe d'abord quand il peut faire le travail." />
+
+- **Pour un craft à la demande**, reste sur AE2 : voir [Autocraft GregTech](/ae2/autocraft-gregtech/).
+- **Pour relier deux bases**, voir [Relier des bases](/ae2/relier-des-bases/).
+- **Pour l'EU**, voir [Stocker et transporter l'énergie](/energie/stocker-et-transporter/).
+
+## Les conduits EnderIO
+
+Un bloc de conduit accepte un conduit de chaque sorte : objets, fluide, énergie, redstone et ME. Tu gagnes surtout de la place. <Conseil />
+
+### Ce qu'ils coûtent
+
+Toutes ces recettes passent à l'Assembler et donnent un conduit, sauf les ME Conduits, qui sortent par 4.
+
+| Conduit | Recette | Assembler | Source |
+|---|---|---|---|
+| **Item Conduit** | 1 small Electrum Item Pipe, 1 Pulsating Iron Plate, 144 L de plastique | MV | <Ref id="C14400" /> |
+| **Fluid Conduit** | 1 medium Copper Fluid Pipe, 1 Electrical Steel Plate, 144 L de plastique | MV | <Ref id="C14401" /> |
+| **Ender Fluid Conduit** | 1 tiny PTFE Fluid Pipe, 1 Vibrant Alloy Plate, 144 L de plastique | HV | <Ref id="C14402" /> |
+| **Energy Conduit** | 1 Gold Wire, 1 Conductive Iron Plate, 144 L de plastique | MV | <Ref id="C14403" /> |
+| **Redstone Conduit** | 1 Red Alloy Wire, 1 Redstone Alloy Plate | MV | <Ref id="C14404" /> |
+| **ME Conduit** (par 4) | 4 ME Glass Cables, 1 circuit MV, 144 L de Conductive Iron | HV | <Ref id="C14405" /> |
+| **Dense ME Conduit** (par 4) | 16 ME Conduits, 1 circuit HV, 144 L d'Energetic Alloy | HV | <Ref id="C14406" /> |
+| **Conduit Facade** | 8 Conduit Binders | LV | <Ref id="C14407" /> |
+
+### Leurs débits
+
+| Conduit | Débit | Source |
+|---|---|---|
+| Item Conduit, sans amélioration | 8 objets/s | <Ref id="C14420 C14422" /> |
+| Item Conduit, 15 Speed Upgrades | 128 objets/s | <Ref id="C14421" /> |
+| Fluid Conduit | 1 000 L/s extraits | <Ref id="C14410" /> |
+| Pressurized Fluid Conduit | 2 000 L/s extraits | <Ref id="C14411" /> |
+| Ender Fluid Conduit | 4 000 L/s extraits, 16 000 L/s au plus par raccord | <Ref id="C14412 C14413" /> |
+| Crystalline Ender Fluid Conduit | 20 000 L/s extraits | <Ref id="C14414" /> |
+| Energy Conduit | 640 RF/t | <Ref id="C14415" /> |
+| Enhanced Energy Conduit | 5 120 RF/t | <Ref id="C14416" /> |
+
+*Calcul, objets : 4 toutes les 10 ticks, soit 8 par seconde ; (4 + 15 × 4) × 2 = 128. Fluides : litres par tick × 20.*
+
+Une Speed Upgrade coûte un Basic Item Filter et un Electric Piston LV.<Ref id="C14408" />
+
+### Les régler
+
+1. **Pose le conduit** contre les deux blocs à relier.
+2. **Clique le raccord côté source** avec une Yeta Wrench. Laisse « Extract ».<Ref id="C14423 C14425" />
+3. **Passe la redstone sur « Always active »**. Par défaut, le conduit attend un signal.<Ref id="C14424" />
+4. **Côté destination, choisis « Insert »**. Un raccord neuf est en « Extract » des deux côtés.<Ref id="C14423 C14425" />
+5. **Donne la même couleur de canal** aux deux raccords.
+6. **Ajoute un filtre** si plusieurs machines partagent la ligne. Le Basic Item Filter se fait dès LV.<Ref id="C14409" />
+
+**Tu dois voir** : les objets arriver dans la machine en moins d'une seconde.
+
+<Flux id="flux-logistique-panne" legende="Les deux premières questions règlent la plupart des pannes d'un conduit neuf." />
+
+### Ce que chacun fait bien
+
+- **Item Conduit** : il sert d'abord la priorité la plus haute, puis la machine la plus proche.<Ref id="C14466" /> Active « Round Robin » pour partager. <Conseil />
+- **Ender Fluid Conduit** : plusieurs fluides sur la même ligne, avec filtres et canaux de couleur.<Ref id="Q14504" /> C'est lui qu'il faut viser dès HV.
+- **Redstone Conduit** : son signal ne s'affaiblit pas avec la distance.<Ref id="Q14509" /> Utile pour couper toute une ligne d'un seul levier.
+- **ME Conduit** : pratique dans un mur déjà plein de conduits. Seule la version dense porte autant de canaux qu'un câble dense.<Ref id="C14432" />
+- **Energy Conduit** : il porte du RF, pas de l'EU. Les machines GregTech n'acceptent pas le RF.<Ref id="C14417" /> Réserve-le aux machines EnderIO.
+
+:::tip[Nourrir une machine RF]
+Un câble GregTech alimente directement une machine RF.<Ref id="C14418" /> 100 EU donnent 360 RF.<Ref id="C14419" /> Tu n'as besoin d'aucun convertisseur dans ce sens.
+:::
+
+## Une Interface AE2 dans un conduit
+
+Une ME Interface sait pousser ses patterns dans un conduit EnderIO : objets et fluides.<Ref id="C14427 C14428 C14429" /> La machine n'a donc pas besoin de toucher l'Interface.
+
+<Schema id="logistique-interface-conduit" legende="Les deux blocs entre l'Interface et la machine portent un Item Conduit et un Ender Fluid Conduit, dessinés ici comme un tuyau. Le réseau cyan est ton réseau principal." />
+
+1. **Colle un conduit à l'Interface** qui contient les patterns.
+2. **Côté Interface, laisse « Extract »**. Dans ce mode, le conduit accepte ce que l'Interface pousse. En « Insert », il refuse.<Ref id="C14426" />
+3. **Côté Interface, mets la redstone sur « Never active »**. Le conduit ne vide plus les cases de l'Interface de lui-même. <Conseil />
+4. **Côté machine, choisis « Insert »**, sur une face qui n'est pas la face avant.
+5. **Règle la sortie automatique de la machine** vers une seconde Interface vide. Ses produits rentrent dans le réseau.
+
+**Tu dois voir** : les ingrédients partir dès que tu lances le craft, puis le produit revenir dans ton terminal.
+
+:::caution[Le mode bloquant ne marche plus]
+Derrière un conduit, AE2 ne voit pas les objets qui restent dans la machine : il ne sait vérifier que les fluides.<Ref id="C14430" /> Deux recettes différentes peuvent donc se mélanger. Garde une seule recette par conduit, ou colle l'Interface à la machine. <Conseil />
+:::
+
+Pour plusieurs machines identiques, une couleur de canal par machine évite de séparer les ingrédients d'une recette. Au-delà de trois machines, un [sous-réseau](/ae2/sous-reseaux/) avec un Storage Bus par machine est plus fiable. <Conseil />
+
+## Les covers GregTech
+
+Un cover est un module posé sur la face d'une machine, d'un tank ou d'un tuyau. C'est le transport le plus court et le moins cher.
+
+| Tier | Electric Pump | Conveyor Module | Source |
+|---|---|---|---|
+| LV | 640 L/s | 3,2 objets/s | <Ref id="C14433 C14438" /> |
+| MV | 2 560 L/s | 12,8 objets/s | <Ref id="C14434 C14439" /> |
+| HV | 10 240 L/s | 64 objets/s | <Ref id="C14435 C14440" /> |
+| **EV** | 40 960 L/s | 320 objets/s | <Ref id="C14436 C14441" /> |
+| IV | 163 840 L/s | 1 280 objets/s | <Ref id="C14437 C14442" /> |
+
+*Calcul, EV : 2 048 L par tick × 20 = 40 960 L/s ; 64 objets × 5 fois par seconde = 320.*
+
+- **Robot Arm** : comme un Conveyor, mais il prend et pose dans une case précise. En EV, 1 pile tous les cinquièmes de seconde.<Ref id="C14443" />
+- **Fluid Regulator** : une pompe dont tu règles le débit exact. Indispensable devant une turbine : voir [Gaz et turbines](/energie/gaz-et-turbines/).
+- **Sens** : un tournevis change le mode entre export et import.
+
+En EV, un Conveyor HV suffit presque partout. Monte en tier seulement si la machine attend. <Conseil />
+
+## Les tuyaux GregTech
+
+<Schema id="logistique-tuyau-tank" legende="Le tuyau reste plein. Chaque machine ne prend que ce que son Fluid Regulator autorise." />
+
+### Fluides
+
+| Tuyau, taille medium | Débit | Température maximale | Source |
+|---|---|---|---|
+| Steel | 4 800 L/s | 2 500 K | <Ref id="C14449 C14461" /> |
+| Stainless Steel | 7 200 L/s | 3 000 K | <Ref id="C14450 C14460" /> |
+| Plastic (Polyethylene) | 7 200 L/s | 350 K | <Ref id="C14450 C14452" /> |
+| PTFE | 9 600 L/s | 600 K | <Ref id="C14451 C14462" /> |
+| Titanium | 9 600 L/s | 5 000 K | <Ref id="C14451 C14453" /> |
+
+*Calcul : litres par tick × 20.* Une taille large double ce débit<Ref id="C14463" />, une taille huge le quadruple.<Ref id="C14464" />
+
+**Regarde la température avant le débit.** Un fluide trop chaud met le feu au tuyau.<Ref id="C14465" />
+
+### Objets
+
+| Tuyau, taille medium | Débit | Source |
+|---|---|---|
+| Tin | 1 pile toutes les 2 s | <Ref id="C14444 C14445 C14446" /> |
+| Electrum | 2 piles/s | <Ref id="C14444 C14447" /> |
+| PVC, Platinum | 4 piles/s | <Ref id="C14444 C14448" /> |
+
+*Calcul, Electrum : 8 ÷ 4 = 2 piles par seconde.*
+
+Un Item Pipe ne pousse rien seul : il faut un Conveyor ou une sortie automatique au départ. Avec AE2, tu n'en poseras presque plus. <Conseil />
+
+### Très loin
+
+Le **Long Distance Pipeline** relie deux points à plus de 64 blocs, pour les objets ou pour les fluides.<Ref id="Q14507 Q14508" /> Il a une seule entrée et une seule sortie, et seules ces deux extrémités doivent rester chargées. Son débit n'est limité que par ce que tu lui donnes.<Ref id="C14454" /> C'est le bon choix pour un champ de pétrole dans la même dimension.
+
+## Translocators et Ender Storage
+
+- **Translocator** : il fait passer des objets entre deux blocs séparés d'une case, avec un filtre simple inclus.<Ref id="Q14505" /> Deux Item Translocators coûtent 4 Aluminium Item Casings, 2 Red Alloy Plates, 2 medium Brass Item Pipes et 1 Ender Pearl.<Ref id="C14457" /> Son débit : à vérifier en jeu.
+- **Ender Tank** : 256 000 L partagés entre tous les tanks de la même couleur.<Ref id="C14455" /> Il pousse 2 000 L/s par face.<Ref id="C14456" /> *Calcul : 100 L par tick × 20.*
+- **Ender Chest** : la même idée pour les objets. La quête le place derrière l'IV et Thaumcraft.<Ref id="Q14501" /> Voir [Débuter Thaumcraft](/thaumcraft/debuter/).
+
+En EV, un P2P Tunnel ou un Wireless Connector d'AE2 rend le même service plus tôt. <Conseil />
+
+## Drawers et barils
+
+- **Storage Drawers** : un Drawer Controller réunit jusqu'à 50 drawers.<Ref id="C14458" /> Un Storage Bus sur ce contrôleur ouvre tout au réseau ME.
+- **JABBA** : un Better Barrel garde un seul type d'objet, 64 piles au départ.<Ref id="C14459" /> Ses améliorations agrandissent le stock.
+
+:::caution[Drawer Controller et serveur]
+Un gros débit à travers un Drawer Controller ralentit tout le serveur.<Ref id="Q14506" /> Sers-t'en pour du stock qui dort, pas au milieu d'une ligne de production.
+:::
+
+Pour un vrai stock de masse, compare avec [Stockage principal](/montages/stockage-principal/).
+
+## Recommandé
+
+<Recommande>
+- **Un cover plutôt qu'un conduit** quand les deux blocs se touchent. <Conseil />
+- **L'Ender Fluid Conduit** pour nourrir quatre ou cinq machines en fluides variés. <Conseil />
+- **Des Fluid Pipes GregTech** pour les turbines et les chaudières : une panne du réseau ME ne les coupe pas. <Conseil />
+- **Un Redstone Conduit** pour arrêter une ligne entière.<Ref id="Q14509" />
+- **Une couleur de canal par usage**, notée sur un panneau. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Un réseau d'Ender Fluid Conduits dans toute la base.** Trop de raccords ralentissent le serveur.<Ref id="Q14504" />
+- **Un Energy Conduit vers une machine GregTech.** Elle refuse le RF.<Ref id="C14417" />
+- **Un ME Conduit entre deux sous-réseaux.** Il n'a pas de couleur et les fusionne.<Ref id="C14431" />
+- **Commencer LogisticsPipes ou les tuyaux ProjectRed** quand tu as déjà AE2. <Conseil />
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause | Solution |
+|---|---|---|
+| Conduit neuf, rien ne bouge | Redstone sur « Active with signal »<Ref id="C14424" /> | « Always active » côté source |
+| Rien n'arrive dans la machine | Raccord resté en « Extract »<Ref id="C14423" /> | « Insert » côté machine |
+| Le craft AE2 reste bloqué dans l'Interface | Raccord en « Insert » côté Interface<Ref id="C14426" /> | « Extract » côté Interface |
+| Deux recettes mélangées | Mode bloquant aveugle derrière un conduit<Ref id="C14430" /> | Une recette par conduit |
+| Rien n'entre dans une machine GregTech | Le conduit touche la face avant | Change de face |
+| Deux réseaux ME n'en font plus qu'un | ME Conduit posé entre les deux<Ref id="C14431" /> | Remets un câble de couleur |
+| Un tuyau prend feu | Fluide trop chaud<Ref id="C14465" /> | Steel, Stainless Steel ou Titanium |
+
+## Sources
+
+<Sources />

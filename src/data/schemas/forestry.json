@@ -1,0 +1,257 @@
+{
+ "forestry-multifarm": {
+  "alt": "Un Multifarm de 3 blocs sur 3 et 4 de haut, au centre de quatre terrasses en Stone Bricks. Une couche d’Humus couvre les terrasses et des arbres y poussent. En haut de la ferme, deux Farm Gearboxes, un Farm Valve, un Farm Hatch et un Farm Control restent accessibles.",
+  "symboles": {
+   "k": "coil",
+   "u": "muffler",
+   "l": "coffre",
+   "g": "transformateur",
+   "v": "hatch-entree-fluide:h",
+   "h": "bus-sortie:h",
+   "c": "batterie"
+  },
+  "noms": {
+   "#": "Farm Block",
+   "k": "Stone Bricks (terrasse)",
+   "u": "Humus",
+   "l": "Bûche",
+   "g": "Farm Gearbox",
+   "v": "Farm Valve",
+   "h": "Farm Hatch",
+   "c": "Farm Control"
+  },
+  "vues": [
+   {
+    "titre": "Un petit Multifarm et ses terrasses",
+    "etages": [
+     [
+      "..kkkkk..",
+      ".kkkkkkk.",
+      "kkkkkkkkk",
+      "kkk###kkk",
+      "kkk###kkk",
+      "kkk###kkk",
+      "kkkkkkkkk",
+      ".kkkkkkk.",
+      "..kkkkk.."
+     ],
+     [
+      "..uuuuu..",
+      ".uuuuuuu.",
+      "uuuuuuuuu",
+      "uuu###uuu",
+      "uuu###uuu",
+      "uuu###uuu",
+      "uuuuuuuuu",
+      ".uuuuuuu.",
+      "..uuuuu.."
+     ],
+     [
+      "....l....",
+      ".........",
+      ".........",
+      "...###...",
+      "l..###..l",
+      "...###...",
+      ".........",
+      ".........",
+      "....l...."
+     ],
+     [
+      "....l....",
+      ".........",
+      ".........",
+      "...#g#...",
+      "l..vch..l",
+      "...#g#...",
+      ".........",
+      ".........",
+      "....l...."
+     ],
+     [
+      "....l....",
+      ".........",
+      ".........",
+      ".........",
+      "l.......l",
+      ".........",
+      ".........",
+      ".........",
+      "....l...."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 4,
+      "y": 5,
+      "z": 4,
+      "texte": "Énergie, eau et sortie par le haut"
+     },
+     {
+      "x": 0.5,
+      "y": 2.4,
+      "z": 0.5,
+      "texte": "Terrasses, 3 rangées dessinées sur 7"
+     }
+    ]
+   }
+  ]
+ },
+ "forestry-tree-growth-simulator": {
+  "alt": "Le Tree Growth Simulator est un dôme de 7 blocs de côté. Une base en Sterile Farm Casing porte un sol de Dirt, une armature en Steel Frame Box et des murs de verre. La seconde vue retire l’avant et montre l’arbre au centre.",
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "k": "cadre",
+   "g": "transformateur",
+   "d": "batterie",
+   "l": "coffre",
+   "i": "bus-entree:s",
+   "n": "hatch-energie:s",
+   "t": "maintenance:s",
+   "o": "bus-sortie:s",
+   "q": "muffler:n"
+  },
+  "noms": {
+   "#": "Sterile Farm Casing",
+   "K": "Tree Growth Simulator",
+   "k": "Steel Frame Box",
+   "g": "Verre",
+   "d": "Dirt ou Grass",
+   "l": "Bûche, apparaît seule",
+   "q": "Muffler Hatch"
+  },
+  "vues": [
+   {
+    "titre": "Le multibloc complet, vu de l’avant",
+    "etages": [
+     [
+      "###q###",
+      "#######",
+      "#######",
+      "#######",
+      "#######",
+      "#######",
+      "#inKto#"
+     ],
+     [
+      "#kgggk#",
+      "kdddddk",
+      "gdddddg",
+      "gdddddg",
+      "gdddddg",
+      "kdddddk",
+      "#kgggk#"
+     ],
+     [
+      "#kgggk#",
+      "k.....k",
+      "g.....g",
+      "g..l..g",
+      "g.....g",
+      "k.....k",
+      "#kgggk#"
+     ],
+     [
+      "#kgggk#",
+      "k.....k",
+      "g.....g",
+      "g..l..g",
+      "g.....g",
+      "k.....k",
+      "#kgggk#"
+     ],
+     [
+      ".kgggk.",
+      "k.....k",
+      "g.....g",
+      "g..l..g",
+      "g.....g",
+      "k.....k",
+      ".kgggk."
+     ],
+     [
+      "..kkk..",
+      ".k...k.",
+      "k.....k",
+      "k.....k",
+      "k.....k",
+      ".k...k.",
+      "..kkk.."
+     ],
+     [
+      ".......",
+      "..kkk..",
+      ".kgggk.",
+      ".kgggk.",
+      ".kgggk.",
+      "..kkk..",
+      "......."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 3,
+      "y": 1.6,
+      "z": 6.6,
+      "texte": "Contrôleur, buses et énergie"
+     }
+    ]
+   },
+   {
+    "titre": "L’intérieur, sans les trois tranches avant",
+    "etages": [
+     [
+      "###q###",
+      "#######",
+      "#######",
+      "#######"
+     ],
+     [
+      "#kgggk#",
+      "kdddddk",
+      "gdddddg",
+      "gdddddg"
+     ],
+     [
+      "#kgggk#",
+      "k.....k",
+      "g.....g",
+      "g..l..g"
+     ],
+     [
+      "#kgggk#",
+      "k.....k",
+      "g.....g",
+      "g..l..g"
+     ],
+     [
+      ".kgggk.",
+      "k.....k",
+      "g.....g",
+      "g..l..g"
+     ],
+     [
+      "..kkk..",
+      ".k...k.",
+      "k.....k",
+      "k.....k"
+     ],
+     [
+      ".......",
+      "..kkk..",
+      ".kgggk.",
+      ".kgggk."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 3,
+      "y": 5.4,
+      "z": 3,
+      "texte": "Laisse le centre vide"
+     }
+    ]
+   }
+  ]
+ }
+}

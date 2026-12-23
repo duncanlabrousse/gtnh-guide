@@ -1,0 +1,555 @@
+{
+  "C14600": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/multiblock/FarmMultiblockSizeLimits.java",
+    "extrait": "return 3 * 3 * 4;",
+    "fait": "Multifarm : 36 blocs au moins, soit 3 × 3 sur 4 de haut",
+    "ligne": 21
+  },
+  "C14601": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/multiblock/FarmMultiblockSizeLimits.java",
+    "extrait": "return 5;",
+    "fait": "Multifarm : 5 × 5 au plus au sol",
+    "ligne": 26
+  },
+  "C14602": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/multiblock/FarmController.java",
+    "extrait": "if (level == 2 && !(part instanceof TileFarmPlain)) {",
+    "fait": "Multifarm : le troisième étage n’accepte que des Farm Blocks simples",
+    "ligne": 236
+  },
+  "C14603": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/multiblock/FarmController.java",
+    "extrait": "if (!hasGearbox) {",
+    "fait": "Multifarm : au moins un Farm Gearbox",
+    "ligne": 222
+  },
+  "C14604": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/multiblock/FarmController.java",
+    "extrait": "if (!(part instanceof TileFarmPlain)) {",
+    "fait": "Multifarm : l’intérieur ne contient que des Farm Blocks simples",
+    "ligne": 244
+  },
+  "C14605": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/multiblock/FarmController.java",
+    "extrait": "allowedExtent = Math.max(sizeNorthSouth, sizeEastWest) * Config.farmSize + 1;",
+    "fait": "Multifarm : longueur des terrasses",
+    "ligne": 535
+  },
+  "C14606": {
+    "depot": "pack",
+    "fichier": "config/forestry/common.cfg",
+    "extrait": "I:size=2",
+    "fait": "Multifarm : multiplicateur de taille 2",
+    "ligne": 228
+  },
+  "C14607": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/FarmHelper.java",
+    "extrait": ".of(Blocks.brick_block, Blocks.stonebrick, Blocks.sandstone, Blocks.nether_brick, Blocks.quartz_block);",
+    "fait": "Multifarm : blocs acceptés pour la terrasse",
+    "ligne": 27
+  },
+  "C14608": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/logic/FarmLogicArboreal.java",
+    "extrait": "new ItemStack(Blocks.dirt),",
+    "fait": "Mode Arboretum : la ferme prend de la Dirt et pose de l’Humus",
+    "ligne": 53
+  },
+  "C14609": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/logic/FarmLogicArboreal.java",
+    "extrait": "return 10;",
+    "fait": "Mode Arboretum : 10 points d’engrais par action",
+    "ligne": 90
+  },
+  "C14610": {
+    "depot": "pack",
+    "fichier": "config/forestry/gamemodes/HARD.cfg",
+    "extrait": "I:fertilizer.value=750",
+    "fait": "Un Fertilizer vaut 750 points",
+    "ligne": 17
+  },
+  "C14611": {
+    "depot": "pack",
+    "fichier": "config/forestry/common.cfg",
+    "extrait": "S:game.mode=HARD",
+    "fait": "Forestry : mode HARD dans le pack",
+    "ligne": 29
+  },
+  "C14612": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/tiles/TileFarmGearbox.java",
+    "extrait": "private static final int ENERGY_PER_OPERATION = WORK_CYCLES * 50;",
+    "fait": "Farm Gearbox : 200 RF par action",
+    "ligne": 22
+  },
+  "C14613": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/tiles/TileFarmGearbox.java",
+    "extrait": "// Hard limit to 4 cycles / second.",
+    "fait": "Farm Gearbox : 4 actions par seconde au plus",
+    "ligne": 64
+  },
+  "C14614": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/multiblock/FarmController.java",
+    "extrait": "setFarmLogic(direction, new FarmLogicArboreal(this));",
+    "fait": "Multifarm : sans circuit, les quatre côtés sont en mode arbres",
+    "ligne": 840
+  },
+  "C14615": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/plugins/compat/PluginIC2.java",
+    "extrait": "PluginCore.items.tubes.get(EnumElectronTube.URANIUM, 1),",
+    "fait": "Multifarm : le tube à l’uranium choisit le mode des plantes sur crop sticks",
+    "ligne": 351
+  },
+  "C14616": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/compatibility/forestry/ForestryCompatHandler.java",
+    "extrait": "Circuit.farmIC2CropsManual = new CircuitFarmLogic(\"manualIC2Crop\", CropsNHFarmLogic.class).setManual();",
+    "fait": "Multifarm : ce mode récolte les plantes de CropsNH",
+    "ligne": 25
+  },
+  "C14617": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptForestry.java",
+    "extrait": "createItemStack(Forestry.ID, \"ffarm\", 4, 0, \"{FarmBlock:0}\"),",
+    "fait": "Farm Block, au Carpenter : 4 par craft, avec 1 Stone Bricks, 1 tube à l’Apatite, 4 Steel Screws, 4 Copper Item Casings et 500 L de Creosote",
+    "ligne": 3002
+  },
+  "C14618": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptForestry.java",
+    "extrait": "createItemStack(Forestry.ID, \"ffarm\", 2, 2, \"{FarmBlock:0}\"),",
+    "fait": "Farm Gearbox, au Carpenter : 2 par craft, avec 1 Farm Block, 4 tubes au Bronze, 4 Steel Gears, 1 Electric Motor LV et 1 000 L de Creosote",
+    "ligne": 3288
+  },
+  "C14619": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptForestry.java",
+    "extrait": "getModItem(Forestry.ID, \"fertilizerCompound\", 5, 0),",
+    "fait": "Fertilizer, au Carpenter : 1 Apatite Dust, 2 Sand et 100 L d’eau donnent 5",
+    "ligne": 4561
+  },
+  "C14620": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".itemOutputs(getModItem(Forestry.ID, \"thermionicTubes\", 4L, metaid))",
+    "fait": "Electron Tubes au Circuit Assembler LV : 4 par craft",
+    "ligne": 194
+  },
+  "C14621": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/core/blocks/BlockSoil.java",
+    "extrait": "private static final int degradeDelimiter = 3;",
+    "fait": "Humus : devient du sable après trois dégradations",
+    "ligne": 48
+  },
+  "C14622": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/farming/multiblock/FarmHydrationManager.java",
+    "extrait": "private static final float RAINFALL_MODIFIER_MAX = 15f;",
+    "fait": "Multifarm : jusqu’à 15 fois plus d’eau sans pluie",
+    "ligne": 28
+  },
+  "C14623": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTETreeFarm.java",
+    "extrait": "modeMultiplier.put(Mode.LOG, 5);",
+    "fait": "Tree Growth Simulator : × 5 pour les bûches",
+    "ligne": 386
+  },
+  "C14624": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTETreeFarm.java",
+    "extrait": "return (2 * (tier * tier)) - (2 * tier) + 5;",
+    "fait": "Tree Growth Simulator : multiplicateur de tier",
+    "ligne": 404
+  },
+  "C14625": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTETreeFarm.java",
+    "extrait": "public static final int TOOL_MULTIPLIER_LOGS_CHAINSAW = 4;",
+    "fait": "Tree Growth Simulator : × 4 avec une Chainsaw",
+    "ligne": 106
+  },
+  "C14626": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTETreeFarm.java",
+    "extrait": "private static final int TICKS_PER_OPERATION = 100;",
+    "fait": "Tree Growth Simulator : cycle fixe de 5 s",
+    "ligne": 100
+  },
+  "C14627": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTETreeFarm.java",
+    "extrait": "if (aMetaTileEntity instanceof MTEHatchInputBusME) return false;",
+    "fait": "Tree Growth Simulator : Stocking Input Bus (ME) refusé",
+    "ligne": 271
+  },
+  "C14628": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTETreeFarm.java",
+    "extrait": "log.stackSize = (int) (log.stackSize * height * girth);",
+    "fait": "Tree Growth Simulator : hauteur et largeur de l’arbre multiplient les bûches",
+    "ligne": 720
+  },
+  "C14629": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTETreeFarm.java",
+    "extrait": "3 * (tree.getGenome()",
+    "fait": "Tree Growth Simulator : poids de la hauteur, 3 × (hauteur - 1) + 1",
+    "ligne": 713
+  },
+  "C14630": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/loaders/recipe/RecipeLoaderTreeFarm.java",
+    "extrait": "GTModHandler.getModItem(Mods.Natura.ID, \"redwood\", 5, 1),",
+    "fait": "Tree Growth Simulator : le Redwood de Natura vaut 5 bûches",
+    "ligne": 245
+  },
+  "C14631": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesCustom.java",
+    "extrait": "ItemList.TreeGrowSimulator.get(1),",
+    "fait": "Tree Growth Simulator : contrôleur avec 4 Field Generators IV",
+    "ligne": 463
+  },
+  "C14632": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesCustom.java",
+    "extrait": ".itemOutputs(GregtechItemList.Casing_PLACEHOLDER_TreeFarmer.get(1))",
+    "fait": "Sterile Farm Casing : 1 Tumbaga Frame Box, 1 tiny Steel Fluid Pipe, 1 MV Coil, 4 Plantballs, 8 planches, 2 000 L d’eau distillée, Assembler MV",
+    "ligne": 479
+  },
+  "C14633": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTETreeFarm.java",
+    "extrait": ".beginStructureBlock(7, 7, 7, true)",
+    "fait": "Tree Growth Simulator : cube de 7 de côté",
+    "ligne": 165
+  },
+  "C14634": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTETreeFarm.java",
+    "extrait": "checkHasMufflerHatch(errors);",
+    "fait": "Tree Growth Simulator : un Muffler Hatch obligatoire",
+    "ligne": 210
+  },
+  "C14635": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/abstracts/CropBonsai.java",
+    "extrait": "this.addDrop(logDrop, 60_00);",
+    "fait": "Bonsai : 60 % de chance de donner 10 bûches",
+    "ligne": 33
+  },
+  "C14636": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/abstracts/CropBonsai.java",
+    "extrait": "this(id, color1, color2, creator, tier, sapling, log, 10);",
+    "fait": "Bonsai : 10 bûches par lot",
+    "ligne": 21
+  },
+  "C14637": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/abstracts/CropBonsai.java",
+    "extrait": "return 1600;",
+    "fait": "Bonsai : 1 600 points de croissance",
+    "ligne": 60
+  },
+  "C14638": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/tileentity/TileEntityCropSticks.java",
+    "extrait": "return baseSpeed * (100 + (nutrientPoints - need)) / 100;",
+    "fait": "CropsNH : vitesse de croissance",
+    "ligne": 921
+  },
+  "C14639": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/abstracts/CropBonsai.java",
+    "extrait": "return CropsNHSoilTypes.dirtGrass;",
+    "fait": "Bonsai : sol de Dirt ou de Grass",
+    "ligne": 40
+  },
+  "C14640": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/crops/abstracts/CropBonsai.java",
+    "extrait": "this.addDrop(sapling, 30_00);",
+    "fait": "Bonsai : 30 % de chance de donner une pousse",
+    "ligne": 32
+  },
+  "C14641": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:farmAxeActionEnergyUseRF=1000",
+    "fait": "Farming Station : 1 000 RF par bûche",
+    "ligne": 375
+  },
+  "C14642": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:farmDefaultSize=3",
+    "fait": "Farming Station : 3 blocs autour d’elle au départ",
+    "ligne": 393
+  },
+  "C14643": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": "getModItem(EnderIO.ID, \"blockFarmStation\", 1, 0),",
+    "fait": "Farming Station : 2 Robot Arms HV",
+    "ligne": 544
+  },
+  "C14644": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CompressorRecipes.java",
+    "extrait": ".itemInputs(new OreDictItemStack(\"treeSapling\", 8))",
+    "fait": "Compressor : 8 pousses donnent 1 Plantball",
+    "ligne": 293
+  },
+  "C14645": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MaceratorRecipes.java",
+    "extrait": ".outputChances(10000, 10000, 5000, 2500).duration(10 * SECONDS).eut(TierEU.RECIPE_LV)",
+    "fait": "Macerator : 2 Plantballs donnent 2,75 Macerated Plantmass en moyenne",
+    "ligne": 53
+  },
+  "C14646": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CentrifugeRecipes.java",
+    "extrait": ".itemOutputs(ItemList.IC2_BioChaff.get(1)).duration(15 * SECONDS).eut(4).addTo(centrifugeRecipes);",
+    "fait": "Centrifuge : 1 Macerated Plantmass donne 1 Bio Chaff",
+    "ligne": 571
+  },
+  "C14647": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/PyrolyseRecipes.java",
+    "extrait": ".fluidOutputs(Materials.FermentedBiomass.getFluid(1_500))",
+    "fait": "Pyrolyse Oven : 1 Bio Chaff et 1 500 L d’eau donnent 1 500 L de Fermented Biomass en 10 s",
+    "ligne": 199
+  },
+  "C14648": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Ammonia.getGas(100),",
+    "fait": "Distillation Tower MV : 1 000 L de Fermented Biomass donnent 600 L de Methane, 100 L d’Ammonia, 150 L d’Ethanol et 150 L de Methanol",
+    "ligne": 590
+  },
+  "C14649": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/arboriculture/genetics/TreeDefinition.java",
+    "extrait": "registerMutation(Larch, Pine, 5);",
+    "fait": "Coast Sequoia : Mundane Larch + Bull Pine, 5 %",
+    "ligne": 445
+  },
+  "C14650": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/arboriculture/genetics/TreeDefinition.java",
+    "extrait": "registerMutation(Sequioa, Baobab, 1);",
+    "fait": "Giant Sequoia : Coast Sequoia + Grandidier’s Baobab, 1 %",
+    "ligne": 470
+  },
+  "C14651": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/arboriculture/genetics/TreeDefinition.java",
+    "extrait": "AlleleHelper.instance.set(alleles, EnumTreeChromosome.HEIGHT, EnumAllele.Height.LARGEST);",
+    "fait": "Coast Sequoia : hauteur 1,75 et largeur 3",
+    "ligne": 436
+  },
+  "C14652": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/arboriculture/genetics/TreeDefinition.java",
+    "extrait": "AlleleHelper.instance.set(alleles, EnumTreeChromosome.HEIGHT, EnumAllele.Height.GIGANTIC);",
+    "fait": "Giant Sequoia : hauteur 2 et largeur 4",
+    "ligne": 461
+  },
+  "C14653": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/arboriculture/genetics/TreeDefinition.java",
+    "extrait": "registerMutation(Spruce, Oak, 10);",
+    "fait": "Mundane Larch : Spruce + Oak, 10 %",
+    "ligne": 397
+  },
+  "C14654": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/arboriculture/genetics/TreeDefinition.java",
+    "extrait": "registerMutation(Spruce, Larch, 10);",
+    "fait": "Bull Pine : Spruce + Mundane Larch, 10 %",
+    "ligne": 420
+  },
+  "C14655": {
+    "depot": "forestrymc",
+    "fichier": "src/main/java/forestry/arboriculture/genetics/TreeDefinition.java",
+    "extrait": "registerMutation(Balsa, Wenge, 10);",
+    "fait": "Grandidier’s Baobab : Balsa + Wenge, 10 %",
+    "ligne": 811
+  },
+  "C14658": {
+    "depot": "pack",
+    "fichier": "config/forestry/gamemodes/HARD.cfg",
+    "extrait": "I:sapling=50",
+    "fait": "Fermenter : 50 L de Biomass par pousse avant bonus",
+    "ligne": 117
+  },
+  "C14659": {
+    "depot": "cropsnh",
+    "fichier": "src/main/java/com/gtnewhorizon/cropsnh/compatibility/forestry/CropsNHFarmLogic.java",
+    "extrait": "return 40;",
+    "fait": "Mode CropsNH du Multifarm : 40 points d’engrais",
+    "ligne": 52
+  },
+  "C14660": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/PyrolyseRecipes.java",
+    "extrait": ".circuit(9)",
+    "fait": "Pyrolyse Oven : 16 bûches donnent 20 Charcoal et 1 500 L de Wood Tar en 32 s",
+    "ligne": 102
+  },
+  "C14661": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/FluidExtractorRecipes.java",
+    "extrait": ".itemInputs(new ItemStack(Items.coal, 1, 1))",
+    "fait": "Fluid Extractor : 1 Charcoal donne 100 L de Wood Tar",
+    "ligne": 95
+  },
+  "C14662": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "new FluidStack[] { Materials.Creosote.getFluid(250), Materials.Phenol.getFluid(100),",
+    "fait": "Distillation Tower : 1 000 L de Wood Tar donnent 400 L de Benzene et quatre autres fluides",
+    "ligne": 645
+  },
+  "Q14700": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/TheMultifarm-AAAAAAAAAAAAAAAAAAACRg==.json",
+    "extrait": "It will search 6 blocks above these for dirt/farmland/sand/soul sand/humus",
+    "fait": "Multifarm : 6 blocs de recherche au-dessus de la terrasse, 36 à 100 blocs",
+    "ligne": 24
+  },
+  "Q14701": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/IntricateFarmLog-AAAAAAAAAAAAAAAAAAACUw==.json",
+    "extrait": "This circuit allows you to configure 4/4 areas of your farm.",
+    "fait": "Intricate Farm Logic : les quatre côtés, saute les autres",
+    "ligne": 20
+  },
+  "Q14702": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/MultifarmGearbox-AAAAAAAAAAAAAAAAAAACUA==.json",
+    "extrait": "needs only 6A ULV to keep up",
+    "fait": "Multifarm de plantes 31/31/31 : 6 A ULV, plusieurs gearboxes",
+    "ligne": 20
+  },
+  "Q14703": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/U238TuWaitSeriou-AAAAAAAAAAAAAAAAAAAK0w==.json",
+    "extrait": "The largest size supports ~1100 crops, while the smallest supports ~600",
+    "fait": "Multifarm : environ 600 à 1 100 plantes, tube à l’U-238",
+    "ligne": 20
+  },
+  "Q14704": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/TheCarpenter-AAAAAAAAAAAAAAAAAAACQg==.json",
+    "extrait": "just make one for each thing you want to make",
+    "fait": "Carpenter : pénible à automatiser, un par recette",
+    "ligne": 20
+  },
+  "Q14705": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/WhyNoThisisNotFi-AAAAAAAAAAAAAAAAAAAIBA==.json",
+    "extrait": "Not really worth it for power, but useful if you want to turn it into ethylene",
+    "fait": "Ethanol de Forestry : pas rentable pour l’énergie",
+    "ligne": 20
+  },
+  "Q14706": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/SpeakFortheTrees-AAAAAAAAAAAAAAAAAAAISg==.json",
+    "extrait": "To convert them directly to Forestry trees, you can use a Treealyzer",
+    "fait": "Croiser les arbres : Treealyzer ou abeilles autour d’arbres ordinaires",
+    "ligne": 20
+  },
+  "Q14707": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/MultifarmHatch-AAAAAAAAAAAAAAAAAAACTQ==.json",
+    "extrait": "is automatically ejected by the farm hatches into inventories or pipes",
+    "fait": "Farm Hatch : éjecte seule les récoltes",
+    "ligne": 20
+  },
+  "Q14708": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/MultifarmValve-AAAAAAAAAAAAAAAAAAACTg==.json",
+    "extrait": "the required water will go up, up to 1500%",
+    "fait": "Farm Valve : eau, jusqu’à 1500 % sans pluie",
+    "ligne": 20
+  },
+  "Q14709": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BiofortheMasses-AAAAAAAAAAAAAAAAAAAAFQ==/TreesGrowingFast-AAAAAAAAAAAAAAAAAAAMJA==.json",
+    "extrait": "however it is only available in IV",
+    "fait": "Tree Growth Simulator : seulement en IV ; Farming Station ou bonsaïs avant",
+    "ligne": 24
+  },
+  "Q14710": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BiofortheMasses-AAAAAAAAAAAAAAAAAAAAFQ==/SourcingYourWood-AAAAAAAAAAAAAAAAAAAMFw==.json",
+    "extrait": "in LV you only have one option: the LV Crop Manager",
+    "fait": "Bois en LV : Crop Manager et bonsaïs, ou Lumber Axe à la main",
+    "ligne": 20
+  },
+  "Q14711": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BiofortheMasses-AAAAAAAAAAAAAAAAAAAAFQ==/SaplingPower-AAAAAAAAAAAAAAAAAAAMJQ==.json",
+    "extrait": "You will need a Compressor, a Pulverizer and a Pyrolyse Oven for this route.",
+    "fait": "Pousses vers Fermented Biomass",
+    "ligne": 24
+  },
+  "Q14712": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/AnEndToDeforesta-fLH_QDPRR6mgCK0PL5iWmA==.json",
+    "extrait": "You will need 16 ZPM circuits and some fancy alloys.",
+    "fait": "Tree Growth Simulator : 16 circuits ZPM, cher en début d’IV",
+    "ligne": 29
+  },
+  "Q14713": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/FarmingaLittleEa-AAAAAAAAAAAAAAAAAAAGyw==.json",
+    "extrait": "CropsNH crops do not",
+    "fait": "Farming Station : arbres et plantes ordinaires, pas CropsNH",
+    "ligne": 24
+  },
+  "Q14714": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/BetterGrafterThr-AAAAAAAAAAAAAAAAAAAISQ==.json",
+    "extrait": "The GT Branch Cutter is much better than the forestry grafters.",
+    "fait": "Branch Cutter de GregTech plutôt que les grafters",
+    "ligne": 20
+  },
+  "Q14715": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/GiantSequoia-AAAAAAAAAAAAAAAAAAALMQ==.json",
+    "extrait": "you should also be able to trade a forestry villager for it",
+    "fait": "Giant Sequoia : aussi par échange avec un villageois de Forestry",
+    "ligne": 24
+  },
+  "Q14716": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/GoldenRaspberry-AAAAAAAAAAAAAAAAAAALOQ==.json",
+    "extrait": "faster to make more multifarms or farming stations instead",
+    "fait": "Croiser les arbres : construire plus de fermes va plus vite",
+    "ligne": 24
+  },
+  "Q14717": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/MultifarmControl-AAAAAAAAAAAAAAAAAAACTw==.json",
+    "extrait": "applying a redstone signal",
+    "fait": "Farm Control : un signal de redstone arrête la ferme ou un seul côté",
+    "ligne": 20
+  }
+}

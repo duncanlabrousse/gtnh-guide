@@ -1,0 +1,46 @@
+{
+  "flux-forestry-benzene": {
+    "titre": "Du bois au Benzene",
+    "alt": "Les bûches passent au Pyrolyse Oven, qui donne du Wood Tar et du Charcoal. Le Charcoal devient du Wood Tar au Fluid Extractor, et la Distillation Tower en tire le Benzene.",
+    "noeuds": {
+      "b": { "t": "Bûches", "s": "16", "g": "entree" },
+      "p": { "t": "Pyrolyse Oven", "s": "circuit 9" },
+      "c": { "t": "Charcoal", "s": "20", "g": "produit" },
+      "f": { "t": "Fluid Extractor", "s": "100 L par Charcoal" },
+      "w": { "t": "Wood Tar", "s": "3 500 L au total", "g": "produit" },
+      "d": { "t": "Distillation Tower" },
+      "z": { "t": "Benzene", "s": "1 400 L", "g": "sortie" },
+      "a": { "t": "Creosote, Phenol, Toluene…", "g": "sortie" }
+    },
+    "liens": [["b", "p"], ["p", "c"], ["p", "w", "1 500 L"], ["c", "f"], ["f", "w", "2 000 L"], ["w", "d"], ["d", "z"], ["d", "a"]]
+  },
+  "flux-forestry-pousses": {
+    "titre": "Des pousses à la Fermented Biomass",
+    "alt": "Seize pousses deviennent deux Plantballs, puis du Macerated Plantmass, puis du Bio Chaff. Le Pyrolyse Oven le change en Fermented Biomass, que la Distillation Tower sépare en Methane, Ammonia, Ethanol et Methanol.",
+    "noeuds": {
+      "s": { "t": "Pousses", "s": "16", "g": "entree" },
+      "k": { "t": "Compressor", "s": "2 Plantballs" },
+      "m": { "t": "Macerator", "s": "2,75 Macerated Plantmass" },
+      "c": { "t": "Centrifuge", "s": "2,75 Bio Chaff" },
+      "p": { "t": "Pyrolyse Oven", "s": "circuit 2, avec de l'eau" },
+      "f": { "t": "Fermented Biomass", "s": "4 125 L", "g": "produit" },
+      "d": { "t": "Distillation Tower", "s": "MV" },
+      "g": { "t": "Methane", "s": "2 475 L", "g": "sortie" },
+      "a": { "t": "Ammonia", "s": "412 L", "g": "sortie" },
+      "e": { "t": "Ethanol, Methanol", "s": "619 L de chaque", "g": "sortie" }
+    },
+    "liens": [["s", "k"], ["k", "m"], ["m", "c"], ["c", "p"], ["p", "f"], ["f", "d"], ["d", "g"], ["d", "a"], ["d", "e"]]
+  },
+  "flux-forestry-sequoia": {
+    "titre": "L'arbre de croisement du Coast Sequoia",
+    "alt": "Spruce et Oak donnent le Mundane Larch. Le Larch croisé avec Spruce donne le Bull Pine. Larch et Bull Pine donnent enfin le Coast Sequoia.",
+    "noeuds": {
+      "o": { "t": "Oak", "g": "entree" },
+      "s": { "t": "Spruce", "g": "entree" },
+      "l": { "t": "Mundane Larch", "s": "10 %" },
+      "p": { "t": "Bull Pine", "s": "10 %" },
+      "q": { "t": "Coast Sequoia", "s": "5 %, 9 bûches de base", "g": "sortie" }
+    },
+    "liens": [["o", "l"], ["s", "l"], ["s", "p"], ["l", "p"], ["l", "q"], ["p", "q"]]
+  }
+}

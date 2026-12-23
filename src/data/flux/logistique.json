@@ -1,0 +1,43 @@
+{
+  "flux-logistique-choix": {
+    "titre": "Quel transport choisir ?",
+    "alt": "On part de ce qu'il faut déplacer. Un réseau AE2 à portée passe avant tout, un cover suffit entre deux blocs voisins, un conduit sert un petit groupe de machines, un tuyau GregTech sert les gros débits de fluide, et le courant EU reste dans des câbles GregTech.",
+    "noeuds": {
+      "quoi": { "t": "Que déplacer ?", "g": "choix" },
+      "eu": { "t": "Énergie EU", "g": "entree" },
+      "of": { "t": "Objets ou fluides", "g": "entree" },
+      "cable": { "t": "Câble GregTech", "s": "jamais un conduit", "g": "sortie" },
+      "dist": { "t": "Quelle distance ?", "g": "choix" },
+      "cover": { "t": "Cover GregTech", "s": "Conveyor, Pump, Robot Arm", "g": "sortie" },
+      "ligne": { "t": "AE2 sait-il le faire ?", "g": "choix" },
+      "loin": { "t": "Pipeline ou P2P", "s": "plus de 64 blocs", "g": "sortie" },
+      "ae": { "t": "AE2", "s": "patterns, stock, bus", "g": "sortie" },
+      "debit": { "t": "Gros débit continu ?", "g": "choix" },
+      "tuyau": { "t": "Fluid Pipe GregTech", "s": "turbines, multiblocs", "g": "sortie" },
+      "conduit": { "t": "Conduits EnderIO", "s": "petit groupe de machines", "g": "sortie" }
+    },
+    "liens": [
+      ["eu", "quoi"], ["of", "quoi"], ["quoi", "cable", "EU"], ["quoi", "dist", "le reste"],
+      ["dist", "cover", "collé"], ["dist", "ligne", "même base"], ["dist", "loin", "loin"],
+      ["ligne", "ae", "oui"], ["ligne", "debit", "non"], ["debit", "tuyau", "oui"], ["debit", "conduit", "non"]
+    ]
+  },
+  "flux-logistique-panne": {
+    "titre": "Un conduit ne transporte rien",
+    "alt": "On vérifie dans l'ordre le côté source, le réglage de redstone, le côté destination, le canal de couleur puis le filtre. Chaque réponse négative donne le réglage à corriger.",
+    "noeuds": {
+      "a": { "t": "Source en Extract ?", "g": "choix" },
+      "a2": { "t": "Règle Extract", "g": "verrou" },
+      "b": { "t": "Always active ?", "g": "choix" },
+      "b2": { "t": "Change le mode redstone", "g": "verrou" },
+      "c": { "t": "Machine en Insert ?", "g": "choix" },
+      "c2": { "t": "Règle Insert", "g": "verrou" },
+      "d": { "t": "Même canal ?", "g": "choix" },
+      "d2": { "t": "Aligne les couleurs", "g": "verrou" },
+      "e": { "t": "Regarde le filtre", "s": "puis la place à l'arrivée", "g": "sortie" }
+    },
+    "liens": [
+      ["a", "a2", "non"], ["a", "b", "oui"], ["b", "b2", "non"], ["b", "c", "oui"], ["c", "c2", "non"], ["c", "d", "oui"], ["d", "d2", "non"], ["d", "e", "oui"]
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "logistique-interface-conduit": {
+    "alt": "À gauche, un contrôleur AE2, un câble dense et un câble smart. Une ME Interface pousse les ingrédients dans deux blocs de conduits, qui les amènent à une machine. La machine rend ses produits à une seconde ME Interface, reliée au même câble.",
+    "canaux": 2,
+    "symboles": { "J": "interface" },
+    "noms": { "f": "Item Conduit + Ender Fluid Conduit", "G": "Machine GregTech", "I": "ME Interface avec les patterns", "J": "ME Interface de retour, vide" },
+    "vues": [
+      {
+        "titre": "Une Interface, un conduit, une machine",
+        "etages": [["CDSIffGJ", "..SSSSSS"]],
+        "etiquettes": [
+          { "x": 3, "y": 1.6, "z": 0, "texte": "Extract + Never active" },
+          { "x": 5, "y": 2.3, "z": 0, "texte": "Insert" },
+          { "x": 7, "y": 1.6, "z": 0, "texte": "Retour des produits" }
+        ]
+      }
+    ]
+  },
+  "logistique-tuyau-tank": {
+    "alt": "Un Super Tank est relié par une rangée de Fluid Pipes à trois machines alignées. Un Electric Pump est posé sur le tank et un Fluid Regulator sur chaque machine.",
+    "symboles": {},
+    "noms": { "f": "Fluid Pipe", "T": "Super Tank", "G": "Machine GregTech" },
+    "vues": [
+      {
+        "titre": "Un tank, un tuyau, trois machines",
+        "etages": [["..G.G.G", "Tffffff"]],
+        "etiquettes": [
+          { "x": 0, "y": 1.7, "z": 1, "texte": "Electric Pump côté tuyau" },
+          { "x": 4, "y": 1.7, "z": 0, "texte": "Fluid Regulator sur chaque machine" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+---
+title: Forestry et l'exploitation du bois
+description: Multifarm, croisement d'arbres, machines Forestry et Tree Growth Simulator en GTNH 2.9, avec le débit de bois à chaque tier et la chaîne vers le Benzene.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : produire du bois et des pousses en continu, pour le Benzene, le Charcoal et la biomasse.
+- **Tier conseillé** : bonsaïs dès LV<Ref id="Q14710" />, Industrial Farm dès MV, Tree Growth Simulator en IV.<Ref id="Q14709" />
+- **Prérequis** : aucun pour les bonsaïs. Un Carpenter pour le Multifarm.<Ref id="C14617" />
+- **À retenir** : en EV, une petite Industrial Farm de bonsaïs suffit à toute ta centrale au bois. Le Multifarm et les croisements d'arbres sont facultatifs. <Conseil />
+
+Cette page laisse de côté les abeilles, qui ont les leurs : voir [Débuter les abeilles](/abeilles/debuter/).
+
+## Faut-il ce mod ?
+
+| Partie de Forestry | Verdict | Pourquoi |
+|---|---|---|
+| Multifarm | **Facultatif** | Solide, mais l'Industrial Farm fait plus en moins de place |
+| Carpenter | **Utile** si tu fais des abeilles ou un Multifarm | Il fabrique leurs blocs |
+| Thermionic Fabricator | **Tu peux l'ignorer** | Le Circuit Assembler LV fait les Electron Tubes par 4<Ref id="C14620" /> |
+| Squeezer, Fermenter, Still | **Tu peux les ignorer** | La quête dit que leur Ethanol ne vaut pas la peine pour l'énergie<Ref id="Q14705" /> |
+| Croisement d'arbres | **Tu peux l'ignorer** avant l'IV | Seul le Tree Growth Simulator en profite vraiment |
+
+## Combien de bois te faut-il ?
+
+La page [Gaz et turbines](/energie/gaz-et-turbines/) donne le besoin : environ 1 bûche par seconde pour démarrer, 0,7 pour la cible EV au Nitrobenzene et 3,4 pour 4 A en IV.
+
+| Source de bois | Dès | Débit | Source |
+|---|---|---|---|
+| Lumber Axe à la main | LV | Dépend de toi | <Ref id="Q14710" /> |
+| Crop Manager et bonsaïs | LV | Dépend du champ | <Ref id="Q14710" /> |
+| **Industrial Farm MV**, bonsaïs 1/1/1 | MV | 1,35 bûche/s | <Ref id="C14635 C8027" /> |
+| **Industrial Farm MV**, bonsaïs 31/31/31 | MV | 18 bûches/s | <Ref id="C14635 C8027" /> |
+| Industrial Farm EV, bonsaïs 31/31/31 | EV | 55 bûches/s | <Ref id="C14635 C8027" /> |
+| Farming Station d'EnderIO | HV | À vérifier en jeu | <Ref id="Q14709" /> |
+| Multifarm en mode arbres | LV | 4 blocs/s au plus par gearbox | <Ref id="C14613" /> |
+| Tree Growth Simulator, Oak | IV | 180 bûches/s | <Ref id="C14624" /> |
+| Tree Growth Simulator, Redwood | IV | 900 bûches/s | <Ref id="C14630" /> |
+
+Autrement dit, une Industrial Farm **MV** pleine de bonsaïs non sélectionnés couvre déjà la cible EV.
+
+## Les bonsaïs, le choix du MV à l'EV
+
+Un bonsaï est une plante de CropsNH : tu poses une pousse d'arbre ordinaire sur des crop sticks. Il pousse sur de la Dirt ou de la Grass, pas sur de la terre labourée.<Ref id="C14639" /> Chaque récolte a 60 % de chance de donner 10 bûches<Ref id="C14635 C14636" /> et 30 % de donner une pousse.<Ref id="C14640" />
+
+### Le calcul du débit
+
+1. **Bûches par récolte** = (10 + (Gain + 1) %) × 60 % × 0,95 × 1,03 puissance Gain × (1 + 0,2 × tier du Seed Bed).<Ref id="C8033 C8029" />
+2. **Vitesse de croissance** = (6 + Growth) × 225 %, arrondie en dessous, avec eau et engrais et sans biome aimé.<Ref id="C14638" />
+3. **Pas de croissance** = 1 600 ÷ vitesse, arrondi au-dessus.<Ref id="C14637" />
+4. **Part de croissance par cycle de 5 s** = (100 ÷ 256) ÷ nombre de pas.<Ref id="C8032 C8020" />
+
+*Calcul, EV en 31/31/31 : 10,32 × 0,6 × 0,95 × 2,50 × 1,8 = 26,5 bûches ; vitesse 83, soit 20 pas ; 529 × 26,5 × 1,95 % = 274 par cycle, donc 55 par seconde.*
+
+*Calcul, MV en 1/1/1 : 10,02 × 0,6 × 0,95 × 1,03 × 1,4 = 8,24 bûches ; vitesse 15, soit 107 pas ; 225 × 8,24 × 0,365 % = 6,8 par cycle, donc 1,35 par seconde.*
+
+Le montage, l'eau et le sous-réseau sont dans [Automatiser les cultures](/cultures/automatiser/). Prends **Oak** ou **Spruce** : leurs pousses sont partout. <Conseil />
+
+**Mets un plafond.** 55 bûches par seconde font près de 200 000 bûches par heure. Un réseau sans limite se remplit en une nuit. <Conseil />
+
+### Et la Farming Station ?
+
+C'est la machine d'EnderIO qui plante et coupe de vrais arbres. Elle demande deux Robot Arms HV.<Ref id="C14643" /> Elle travaille 3 blocs autour d'elle au départ<Ref id="C14642" />, consomme 1 000 RF par bûche<Ref id="C14641" /> et refuse les plantes CropsNH.<Ref id="Q14713" /> Simple à poser, mais plus lourde pour le serveur que des bonsaïs. <Conseil />
+
+## Le Multifarm
+
+C'est la ferme multibloc de Forestry : un bloc central et quatre terrasses qu'elle plante, arrose et récolte seule.
+
+<Schema id="forestry-multifarm" legende="Vue raccourcie : les terrasses d'une vraie ferme de 3 × 3 vont jusqu'à 7 blocs. Les textures des pièces de Forestry sont génériques." />
+
+### La forme
+
+- **Taille** : de 3 × 3 à 5 × 5 au sol, toujours 4 de haut. Il faut donc 36 à 100 blocs.<Ref id="C14600 C14601 Q14700" />
+- **Pièces spéciales** : au moins un Farm Gearbox.<Ref id="C14603" /> Le troisième étage et tout l'intérieur n'acceptent que des Farm Blocks simples.<Ref id="C14602 C14604" />
+- **Terrasses** : en Stone Bricks, Bricks, Sandstone, Nether Brick ou Quartz.<Ref id="C14607" /> Elles s'étendent sur 7 blocs pour une ferme de 3 × 3, et sur 11 pour une ferme de 5 × 5.<Ref id="C14605 C14606" />
+
+*Calcul : 3 × 2 + 1 = 7 ; 5 × 2 + 1 = 11.*
+
+### Les pièces
+
+| Pièce | Rôle | Fabrication |
+|---|---|---|
+| **Farm Block** | Structure | Carpenter, par 4 : 1 Stone Bricks, 1 Apatite Electron Tube, 4 Steel Screws, 4 Copper Item Casings, 500 L de Creosote<Ref id="C14617" /> |
+| **Farm Gearbox** | Énergie | Carpenter, par 2 : 1 Farm Block, 4 Bronze Electron Tubes, 4 Steel Gears, 1 Electric Motor LV, 1 000 L de Creosote<Ref id="C14618" /> |
+| **Farm Hatch** | Éjecte seul les récoltes<Ref id="Q14707" /> | Carpenter |
+| **Farm Valve** | Reçoit l'eau<Ref id="Q14708" /> | Carpenter |
+| **Farm Control** | S'arrête au signal de redstone<Ref id="Q14717" /> | Carpenter |
+
+### Montage pas à pas
+
+1. **Monte la ferme**, avec les pièces spéciales au quatrième étage : elles restent accessibles. <Conseil />
+2. **Pose les terrasses** en Stone Bricks, contre la base.
+3. **Alimente les gearboxes** par un câble GregTech. Répartis les ampères : quatre gearboxes à 1 A ULV valent mieux qu'un seul à 1 A LV.<Ref id="Q14702" />
+4. **Branche l'eau** sur le Farm Valve. Sans pluie, le besoin grimpe jusqu'à 15 fois.<Ref id="C14622 Q14708" />
+5. **Donne des pousses, de la Dirt et du Fertilizer** par le Farm Hatch. La ferme transforme elle-même la Dirt en Humus.<Ref id="C14608" />
+6. **Vide le Farm Hatch** vers un coffre ou un Import Bus.
+
+**Tu dois voir** : l'Humus apparaître sur les terrasses, puis les pousses.
+
+Sans circuit, les quatre côtés sont en mode arbres.<Ref id="C14614" /> Pour autre chose, prends directement l'**Intricate Farm Logic**, qui règle les quatre côtés.<Ref id="Q14701" />
+
+### Ce qu'il consomme
+
+- **Énergie** : 200 RF par action, 4 actions par seconde au plus, soit environ 11 EU/t par gearbox à plein régime.<Ref id="C14612 C14613 C14419" /> *Calcul : 800 RF/s ÷ 20 = 40 RF/t ; 40 ÷ 3,6 = 11,1.*
+- **Engrais** : 10 points par action en mode arbres<Ref id="C14609" />, et un Fertilizer en vaut 750.<Ref id="C14610 C14611" /> Un Fertilizer couvre donc 75 plantations. *Calcul : 750 ÷ 10.*
+- **Fertilizer** : au Carpenter, 1 Apatite Dust, 2 Sand et 100 L d'eau en donnent 5.<Ref id="C14619" />
+
+### Le mode CropsNH
+
+Avec un **Uranium Electron Tube**, le Multifarm récolte aussi les plantes sur crop sticks.<Ref id="C14615 C14616" /> Il couvre environ 600 plantes en petite taille et 1 100 en grande.<Ref id="Q14703" /> Pour une grande ferme en 31/31/31, compte 6 A ULV.<Ref id="Q14702" /> Il mange plus d'engrais : 40 points par action.<Ref id="C14659" /> C'est une bonne alternative à l'Industrial Farm si tu manques d'énergie. <Conseil />
+
+## Le Tree Growth Simulator, en IV
+
+Ce multibloc donne des bûches, des pousses, des feuilles et des fruits sans faire pousser d'arbre. Son contrôleur contient 4 Field Generators IV<Ref id="C14631" /> : la quête parle de 16 circuits ZPM.<Ref id="Q14712" /> Rien ne presse.
+
+<Schema id="forestry-tree-growth-simulator" legende="Les textures du verre, du sol et de l'armature sont génériques. Garde un Input Bus, un Output Bus, un Energy Hatch, un Maintenance Hatch et un Muffler Hatch dans les casings." />
+
+- **Structure** : 7 × 7 × 7.<Ref id="C14633" /> Les Sterile Farm Casings se font à l'Assembler MV.<Ref id="C14632" /> Un Muffler Hatch est obligatoire.<Ref id="C14634" />
+- **Pousse** : dans la case du contrôleur. Une seule suffit.
+- **Outils** : dans l'Input Bus. Chainsaw pour les bûches (× 4)<Ref id="C14625" />, Branch Cutter ou grafter pour les pousses, Wire Cutter pour les feuilles, Knife pour les fruits.
+- **Usure** : les outils s'abîment. Un **Stocking Input Bus (ME)** est refusé<Ref id="C14627" /> : utilise un Input Bus ordinaire et remplace les outils par AE2.
+
+### Son débit
+
+Bûches par cycle de 5 s = bûches de base × 5 × outil × (2 × tier² - 2 × tier + 5).<Ref id="C14623 C14624 C14626" />
+
+| Pousse | Bûches de base | En IV, avec une Chainsaw | Source |
+|---|---|---|---|
+| Oak | 1 | 180/s | <Ref id="C14624" /> |
+| Redwood (Natura) | 5 | 900/s | <Ref id="C14630" /> |
+| Coast Sequoia (Forestry) | 9 | 1 620/s | <Ref id="C14628 C14629 C14651" /> |
+| Giant Sequoia (Forestry) | 16 | 2 880/s | <Ref id="C14628 C14629 C14652" /> |
+
+*Calcul, Oak en IV : 1 × 5 × 4 × 45 = 900 par cycle, soit 180 par seconde.*
+
+*Calcul, Coast Sequoia : (3 × 0,75 + 1) × 3 = 9,75, arrondi à 9.*
+
+Un Redwood se plante sans aucun croisement. C'est la bonne pousse pour commencer. <Conseil />
+
+## Croiser les arbres : utile ou non ?
+
+**Presque jamais.** Une quête le dit elle-même : construire plus de fermes aurait été plus rapide.<Ref id="Q14716" /> Le seul gain clair est une pousse à grand tronc pour le Tree Growth Simulator.
+
+<Flux id="flux-forestry-sequoia" legende="Les pourcentages sont les chances de chaque croisement. Les Oak et Spruce de départ doivent être des arbres Forestry." />
+
+1. **Convertis des pousses ordinaires** avec un Treealyzer, ou entoure des arbres d'abeilles.<Ref id="Q14706" />
+2. **Récolte les feuilles pollinisées** avec un Branch Cutter GregTech, bien plus solide que les grafters de Forestry.<Ref id="Q14714" />
+3. **Suis la chaîne** : Mundane Larch<Ref id="C14653" />, Bull Pine<Ref id="C14654" />, puis Coast Sequoia.<Ref id="C14649" />
+
+Le Giant Sequoia demande en plus un Grandidier's Baobab et n'a que 1 % de chance.<Ref id="C14650 C14655" /> Un villageois de Forestry peut aussi le vendre.<Ref id="Q14715" />
+
+## Du bois au Benzene
+
+<Flux id="flux-forestry-benzene" legende="Pour 16 bûches, sans azote." />
+
+1. **Pyrolyse Oven**, circuit 9 : 16 bûches donnent 20 Charcoal et 1 500 L de Wood Tar.<Ref id="C14660" />
+2. **Fluid Extractor** : chaque Charcoal rend 100 L de Wood Tar.<Ref id="C14661" />
+3. **Distillation Tower** : 1 000 L de Wood Tar donnent 400 L de Benzene.<Ref id="C14662" />
+
+*Calcul : 1 500 + 20 × 100 = 3 500 L de Wood Tar, soit 1 400 L de Benzene.*
+
+Turbines, version à l'azote et Nitrobenzene : [Gaz et turbines](/energie/gaz-et-turbines/).
+
+## Que faire des pousses ?
+
+Tes bonsaïs en rendent beaucoup. La bonne sortie est la **Fermented Biomass**.<Ref id="Q14711" />
+
+<Flux id="flux-forestry-pousses" legende="Pour 16 pousses. Les quantités sont des moyennes : le Macerator a deux sorties au hasard." />
+
+| Étape | Recette | Source |
+|---|---|---|
+| Compressor | 8 pousses → 1 Plantball | <Ref id="C14644" /> |
+| Macerator | 2 Plantballs → 2,75 Macerated Plantmass en moyenne | <Ref id="C14645" /> |
+| Centrifuge | 1 Macerated Plantmass → 1 Bio Chaff | <Ref id="C14646" /> |
+| Pyrolyse Oven, circuit 2 | 1 Bio Chaff + 1 500 L d'eau → 1 500 L de Fermented Biomass, en 10 s | <Ref id="C14647" /> |
+| Distillation Tower MV | 1 000 L → 600 L de Methane, 100 L d'Ammonia, 150 L d'Ethanol, 150 L de Methanol | <Ref id="C14648" /> |
+
+*Calcul : 2 × 100 % + 50 % + 25 % = 2,75 ; 2,75 × 1 500 = 4 125 L ; × 0,6 = 2 475 L de Methane.*
+
+L'Ammonia et le Methanol valent plus que le Methane : ils servent à d'autres lignes. Voir [Plastiques](/lignes/plastiques/). <Conseil />
+
+Le Fermenter de Forestry part des mêmes pousses, mais il ne donne que 50 L de Biomass par pousse avant bonus.<Ref id="C14658" /> La voie GregTech en donne 258 L par pousse. *Calcul : 4 125 ÷ 16.*
+
+## Recommandé
+
+<Recommande>
+- **En EV, une Industrial Farm MV ou HV de bonsaïs.** Elle couvre déjà ta centrale. <Conseil />
+- **Un plafond de stock** sur les bûches et sur les pousses. <Conseil />
+- **Garder un seul Carpenter par recette** : la quête prévient qu'il s'automatise mal.<Ref id="Q14704" />
+- **En IV, un Tree Growth Simulator avec du Redwood**, si tes usages dépassent tes bonsaïs. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Construire un Multifarm pour du bois en EV.** Ses gearboxes plafonnent à 4 actions par seconde chacun.<Ref id="C14613" />
+- **Croiser des arbres avant d'avoir le Tree Growth Simulator.**<Ref id="Q14716" />
+- **Brûler l'Ethanol de Forestry** pour l'énergie.<Ref id="Q14705" />
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause | Solution |
+|---|---|---|
+| Le Multifarm ne se forme pas | Pièce spéciale au troisième étage ou à l'intérieur<Ref id="C14602 C14604" /> | Mets-y des Farm Blocks simples |
+| « No Farmland » | Terrasse dans un mauvais bloc<Ref id="C14607" /> | Stone Bricks ou Bricks |
+| L'Humus devient du sable | Il s'use près des arbres<Ref id="C14621" /> | Laisse toujours de la Dirt dans la ferme |
+| Le Multifarm s'arrête par temps sec | L'eau demandée a grimpé<Ref id="C14622" /> | Une vraie arrivée d'eau |
+| Il ignore tes crop sticks | Circuit sans tube à l'uranium<Ref id="C14615" /> | Uranium Electron Tube |
+| Le Tree Growth Simulator refuse son bus | Stocking Input Bus (ME)<Ref id="C14627" /> | Input Bus ordinaire |
+
+## Sources
+
+<Sources />

@@ -1,0 +1,548 @@
+{
+  "C14400": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": ".itemOutputs(getModItem(EnderIO.ID, \"itemItemConduit\", 1, 0))",
+    "fait": "Item Conduit : 1 small Electrum Item Pipe, 1 Pulsating Iron Plate, 144 L de plastique, Assembler MV",
+    "ligne": 1648
+  },
+  "C14401": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": ".itemOutputs(getModItem(EnderIO.ID, \"itemLiquidConduit\", 1, 0))",
+    "fait": "Fluid Conduit : 1 medium Copper Fluid Pipe, 1 Electrical Steel Plate, 144 L de plastique, Assembler MV",
+    "ligne": 1567
+  },
+  "C14402": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": ".itemOutputs(getModItem(EnderIO.ID, \"itemLiquidConduit\", 1, 2))",
+    "fait": "Ender Fluid Conduit : 1 tiny PTFE Fluid Pipe, 1 Vibrant Alloy Plate, 144 L de plastique, Assembler HV",
+    "ligne": 1581
+  },
+  "C14403": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": ".itemOutputs(getModItem(EnderIO.ID, \"itemPowerConduit\", 1, 0))",
+    "fait": "Energy Conduit : 1 Gold Wire, 1 Conductive Iron Plate, 144 L de plastique, Assembler MV",
+    "ligne": 1462
+  },
+  "C14404": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": ".itemOutputs(getModItem(EnderIO.ID, \"itemRedstoneConduit\", 1, 0)).duration(5 * SECONDS)",
+    "fait": "Redstone Conduit : 1 Red Alloy Wire, 1 Redstone Alloy Plate, Assembler MV",
+    "ligne": 1456
+  },
+  "C14405": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": "getModItem(AppliedEnergistics2.ID, \"item.ItemMultiPart\", 4, 16),",
+    "fait": "ME Conduit : 4 ME Glass Cables, 1 circuit MV, 144 L de Conductive Iron, Assembler HV, donne 4",
+    "ligne": 128
+  },
+  "C14406": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": ".circuit(2).itemOutputs(getModItem(EnderIO.ID, \"itemMEConduit\", 4, 1))",
+    "fait": "Dense ME Conduit : 16 ME Conduits, 1 circuit HV, 144 L d’Energetic Alloy, Assembler HV, donne 4",
+    "ligne": 139
+  },
+  "C14407": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": ".itemOutputs(getModItem(EnderIO.ID, \"itemConduitFacade\", 1, 0)).duration(5 * SECONDS)",
+    "fait": "Conduit Facade : 8 Conduit Binders, Assembler LV",
+    "ligne": 1438
+  },
+  "C14408": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": ".itemInputs(getModItem(EnderIO.ID, \"itemBasicFilterUpgrade\", 1, 0), ItemList.Electric_Piston_LV.get(1L))",
+    "fait": "Item Conduit Speed Upgrade : 1 Basic Item Filter et 1 Electric Piston LV",
+    "ligne": 1705
+  },
+  "C14409": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEnderIO.java",
+    "extrait": ".itemOutputs(getModItem(EnderIO.ID, \"itemBasicFilterUpgrade\", 1, 0)).duration(15 * SECONDS)",
+    "fait": "Basic Item Filter : un filtre de composant GregTech et des Iron Bars, Assembler LV",
+    "ligne": 1660
+  },
+  "C14410": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:fluidConduitExtractRate=50",
+    "fait": "Fluid Conduit : extrait 50 L par tick",
+    "ligne": 315
+  },
+  "C14411": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:advancedFluidConduitExtractRate=100",
+    "fait": "Pressurized Fluid Conduit : extrait 100 L par tick",
+    "ligne": 288
+  },
+  "C14412": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:enderFluidConduitExtractRate=200",
+    "fait": "Ender Fluid Conduit : extrait 200 L par tick",
+    "ligne": 306
+  },
+  "C14413": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:enderFluidConduitMaxIoRate=800",
+    "fait": "Ender Fluid Conduit : 800 L par tick au plus par raccord",
+    "ligne": 309
+  },
+  "C14414": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:crystallineEnderFluidConduitExtractRate=1000",
+    "fait": "Crystalline Ender Fluid Conduit : extrait 1 000 L par tick",
+    "ligne": 294
+  },
+  "C14415": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:powerConduitTierOneRF=640",
+    "fait": "Energy Conduit : 640 RF par tick",
+    "ligne": 841
+  },
+  "C14416": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:powerConduitTierTwoRF=5120",
+    "fait": "Enhanced Energy Conduit : 5 120 RF par tick",
+    "ligne": 847
+  },
+  "C14417": {
+    "depot": "pack",
+    "fichier": "config/GregTech/OverpoweredStuff.cfg",
+    "extrait": "B:inputRF=false",
+    "fait": "GregTech : les machines n’acceptent pas le RF",
+    "ligne": 17
+  },
+  "C14418": {
+    "depot": "pack",
+    "fichier": "config/GregTech/OverpoweredStuff.cfg",
+    "extrait": "B:outputRF=true",
+    "fait": "GregTech : un câble EU peut nourrir une machine RF",
+    "ligne": 20
+  },
+  "C14419": {
+    "depot": "pack",
+    "fichier": "config/GregTech/OverpoweredStuff.cfg",
+    "extrait": "I:howMuchRFWith100EUInInput=360",
+    "fait": "GregTech : 100 EU valent 360 RF",
+    "ligne": 11
+  },
+  "C14420": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/conduit/item/SpeedUpgrade.java",
+    "extrait": "BASE_MAX_EXTRACTED = 4;",
+    "fait": "Item Conduit : 4 objets par extraction sans amélioration",
+    "ligne": 20
+  },
+  "C14421": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/conduit/item/SpeedUpgrade.java",
+    "extrait": "BASE_MAX_EXTRACTED + Math.min(stackSize, maxStackSize) * 4;",
+    "fait": "Speed Upgrade : +4 objets par amélioration",
+    "ligne": 9
+  },
+  "C14422": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/conduit/item/ItemConduit.java",
+    "extrait": "float maxExtract = 10f / getMaximumExtracted(dir);",
+    "fait": "Item Conduit : le quota s’étale sur 10 ticks",
+    "ligne": 451
+  },
+  "C14423": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/conduit/item/ItemConduit.java",
+    "extrait": "return ConnectionMode.INPUT;",
+    "fait": "Item Conduit : raccord en mode Extract par défaut",
+    "ligne": 592
+  },
+  "C14424": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/conduit/item/ItemConduit.java",
+    "extrait": "res = RedstoneControlMode.ON;",
+    "fait": "Item Conduit : extraction seulement avec un signal de redstone par défaut",
+    "ligne": 373
+  },
+  "C14425": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/conduit/liquid/AbstractLiquidConduit.java",
+    "extrait": "return ConnectionMode.INPUT;",
+    "fait": "Fluid Conduit : raccord en mode Extract par défaut",
+    "ligne": 186
+  },
+  "C14426": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/conduit/item/ItemConduit.java",
+    "extrait": "} else if (!getConnectionMode(from).acceptsInput()) {",
+    "fait": "Item Conduit : un raccord doit accepter l’entrée pour recevoir un objet poussé par AE2",
+    "ligne": 252
+  },
+  "C14427": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/InventoryAdaptor.java",
+    "extrait": "if (invs && isEIOLoaded && te instanceof TileConduitBundle tcb) {",
+    "fait": "AE2 : une Interface sait pousser dans un conduit EnderIO",
+    "ligne": 240
+  },
+  "C14428": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/inv/AdaptorConduitBandle.java",
+    "extrait": "return itemConduit != null ? itemConduit.insertItem(toAdaptor, toBeAdded) : toBeAdded;",
+    "fait": "AE2 : les objets passent par l’Item Conduit",
+    "ligne": 68
+  },
+  "C14429": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/inv/AdaptorConduitBandle.java",
+    "extrait": "int inserted = fluidConduit.fill(toAdaptor, fs, doFill);",
+    "fait": "AE2 : les fluides passent par le Fluid Conduit",
+    "ligne": 100
+  },
+  "C14430": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/inv/AdaptorConduitBandle.java",
+    "extrait": "// cant check item conduit",
+    "fait": "AE2 : le mode bloquant ne voit pas les objets derrière un conduit",
+    "ligne": 115
+  },
+  "C14431": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/conduit/me/MEConduitGrid.java",
+    "extrait": "return AEColor.Transparent;",
+    "fait": "ME Conduit : sans couleur, il se relie à tous les câbles",
+    "ligne": 31
+  },
+  "C14432": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/conduit/me/MEConduitGrid.java",
+    "extrait": "GridFlags.DENSE_CAPACITY",
+    "fait": "ME Conduit : seule la version dense a la capacité dense",
+    "ligne": 47
+  },
+  "C14433": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "context -> new CoverPump(context, 32, TextureFactory.of(OVERLAY_PUMP)));",
+    "fait": "Electric Pump LV : 32 L par tick",
+    "ligne": 4217
+  },
+  "C14434": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "context -> new CoverPump(context, 128, TextureFactory.of(OVERLAY_PUMP)));",
+    "fait": "Electric Pump MV : 128 L par tick",
+    "ligne": 4221
+  },
+  "C14435": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "context -> new CoverPump(context, 512, TextureFactory.of(OVERLAY_PUMP)));",
+    "fait": "Electric Pump HV : 512 L par tick",
+    "ligne": 4225
+  },
+  "C14436": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "context -> new CoverPump(context, 2048, TextureFactory.of(OVERLAY_PUMP)));",
+    "fait": "Electric Pump EV : 2 048 L par tick",
+    "ligne": 4229
+  },
+  "C14437": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "context -> new CoverPump(context, 8192, TextureFactory.of(OVERLAY_PUMP)));",
+    "fait": "Electric Pump IV : 8 192 L par tick",
+    "ligne": 4233
+  },
+  "C14438": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.conveyor_module.lv.tooltip=1 stack of 16 items every 5 secs (as Cover)",
+    "fait": "Conveyor LV : 16 objets toutes les 5 s",
+    "ligne": 5805
+  },
+  "C14439": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.conveyor_module.mv.tooltip=1 stack of 64 items every 5 secs (as Cover)",
+    "fait": "Conveyor MV : 64 objets toutes les 5 s",
+    "ligne": 5807
+  },
+  "C14440": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.conveyor_module.hv.tooltip=1 stack of 64 items every 1 sec (as Cover)",
+    "fait": "Conveyor HV : 64 objets par seconde",
+    "ligne": 5809
+  },
+  "C14441": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.conveyor_module.ev.tooltip=1 stack of 64 items every 1/5 sec (as Cover)",
+    "fait": "Conveyor EV : 64 objets tous les cinquièmes de seconde",
+    "ligne": 5811
+  },
+  "C14442": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.conveyor_module.iv.tooltip=1 stack of 64 items every 1/20 sec (as Cover)",
+    "fait": "Conveyor IV : 64 objets par tick",
+    "ligne": 5813
+  },
+  "C14443": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.robot_arm.ev.tooltip=1 stack every 1/5 sec (as Cover)\\nGrabs from and inserts into specific slots",
+    "fait": "Robot Arm EV : 1 pile tous les cinquièmes de seconde, case par case",
+    "ligne": 5841
+  },
+  "C14444": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": "Math.max(invSlotsForHugePipe / 4, 1),",
+    "fait": "Item Pipe medium : un quart des piles de la version huge",
+    "ligne": 1410
+  },
+  "C14445": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": "Math.max(4 / invSlotsForHugePipe, 1) * 20).renameMaterial(displayName)",
+    "fait": "Item Pipe medium : délai en ticks",
+    "ligne": 1413
+  },
+  "C14446": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".invSlotsForHugePipe(2)",
+    "fait": "Tin Item Pipe huge : 2 piles par seconde",
+    "ligne": 788
+  },
+  "C14447": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".invSlotsForHugePipe(8)",
+    "fait": "Electrum Item Pipe huge : 8 piles par seconde",
+    "ligne": 798
+  },
+  "C14448": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".invSlotsForHugePipe(16)",
+    "fait": "Platinum et PVC Item Pipe huge : 16 piles par seconde",
+    "ligne": 803
+  },
+  "C14449": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".baseCapacity(240)",
+    "fait": "Steel Fluid Pipe medium : 240 L par tick",
+    "ligne": 625
+  },
+  "C14450": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".baseCapacity(360)",
+    "fait": "Stainless Steel et Plastic Fluid Pipe medium : 360 L par tick",
+    "ligne": 631
+  },
+  "C14451": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".baseCapacity(480)",
+    "fait": "Titanium et PTFE Fluid Pipe medium : 480 L par tick",
+    "ligne": 637
+  },
+  "C14452": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".heatCapacity(350)",
+    "fait": "Plastic Fluid Pipe : 350 K au plus",
+    "ligne": 701
+  },
+  "C14453": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".heatCapacity(5000)",
+    "fait": "Titanium Fluid Pipe : 5 000 K au plus",
+    "ligne": 638
+  },
+  "C14454": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Transfer rate is solely limited by input rate",
+    "fait": "Long Distance Pipeline : une entrée, une sortie, seules les extrémités à garder chargées, débit limité par l’entrée",
+    "ligne": 272
+  },
+  "C14455": {
+    "depot": "pack",
+    "fichier": "config/EnderStorage.cfg",
+    "extrait": "enderTankSize=256",
+    "fait": "Ender Tank : 256 seaux",
+    "ligne": 23
+  },
+  "C14456": {
+    "depot": "enderstorage",
+    "fichier": "src/main/java/codechicken/enderstorage/storage/liquid/TileEnderTank.java",
+    "extrait": "FluidStack liquid = drain(null, 100, false);",
+    "fait": "Ender Tank : pousse 100 L par tick et par face",
+    "ligne": 122
+  },
+  "C14457": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTranslocator.java",
+    "extrait": "\"pipeMediumBrass\",",
+    "fait": "Item Translocator : 4 Aluminium Item Casings, 2 Red Alloy Plates, 2 medium Brass Item Pipes et 1 Ender Pearl donnent 2",
+    "ligne": 30
+  },
+  "C14458": {
+    "depot": "pack",
+    "fichier": "config/StorageDrawers.cfg",
+    "extrait": "I:maxDrawers=50",
+    "fait": "Drawer Controller : 50 drawers au plus",
+    "ligne": 50
+  },
+  "C14459": {
+    "depot": "pack",
+    "fichier": "config/JABBA.cfg",
+    "extrait": "I:stacksSize=64",
+    "fait": "Better Barrel : 64 piles au départ",
+    "ligne": 91
+  },
+  "C14460": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".heatCapacity(3000)",
+    "fait": "Stainless Steel Fluid Pipe : 3 000 K au plus",
+    "ligne": 632
+  },
+  "C14461": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".heatCapacity(2500)",
+    "fait": "Steel Fluid Pipe : 2 500 K au plus",
+    "ligne": 626
+  },
+  "C14462": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".heatCapacity(600)",
+    "fait": "PTFE Fluid Pipe : 600 K au plus",
+    "ligne": 762
+  },
+  "C14463": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": "baseCapacity * 2,",
+    "fait": "Fluid Pipe : taille large, débit doublé",
+    "ligne": 1244
+  },
+  "C14464": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": "baseCapacity * 4,",
+    "fait": "Fluid Pipe : taille huge, débit quadruplé",
+    "ligne": 1256
+  },
+  "C14465": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEFluidPipe.java",
+    "extrait": "if (tTemperature > mHeatResistance) {",
+    "fait": "Fluid Pipe : un fluide plus chaud que la limite met le feu au tuyau",
+    "ligne": 354
+  },
+  "C14466": {
+    "depot": "enderio",
+    "fichier": "src/main/java/crazypants/enderio/conduit/item/NetworkedInventory.java",
+    "extrait": "return ItemConduitNetwork.compare(o.priority, priority);",
+    "fait": "Item Conduit : priorité la plus haute d’abord, puis distance la plus courte",
+    "ligne": 502
+  },
+  "Q14500": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HandleLogisticsw-mZBBLGPDQQGDVfcT_wh9AQ==/TheBackboneofthe-Ig-vbx9-R2alDVAybPGzLA==.json",
+    "extrait": "which is placed in the MV tier to help manage your chests, crafting and even fluid crafting",
+    "fait": "LogisticsPipes : mod placé au tier MV",
+    "ligne": 20
+  },
+  "Q14501": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HandleLogisticsw-mZBBLGPDQQGDVfcT_wh9AQ==/Remoterequests-MwRByyNxQt-LfGgUqm8QDQ==.json",
+    "extrait": "gated behind IV and Thaumcraft",
+    "fait": "Ender Chest : derrière l’IV et Thaumcraft",
+    "ligne": 28
+  },
+  "Q14502": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/ISeeEverything-AAAAAAAAAAAAAAAAAAAAow==.json",
+    "extrait": "obsolete once you get AE2",
+    "fait": "Inventory Panel : dépassé dès AE2",
+    "ligne": 24
+  },
+  "Q14503": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BasicAutomation-AAAAAAAAAAAAAAAAAAAADg==/LetsGetSomePipes-AAAAAAAAAAAAAAAAAAAGVw==.json",
+    "extrait": "Keep in mind PR automation is laggy",
+    "fait": "ProjectRed : automatisation lourde pour le serveur, attendre AE2",
+    "ligne": 20
+  },
+  "Q14504": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/EnderFluidCondui-Tccv2-B9QaS_8tS8kteSSg==.json",
+    "extrait": "large conduit networks with too many nodes can cause TPS lag",
+    "fait": "Ender Fluid Conduit : filtres et canaux de couleur dès HV, mais les grands réseaux ralentissent le serveur",
+    "ligne": 20
+  },
+  "Q14505": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/SimpleItemTransf-AAAAAAAAAAAAAAAAAAAAmQ==.json",
+    "extrait": "Translocators can only transfer items over a distance of 1 block.",
+    "fait": "Translocator : 1 bloc de distance, filtre simple inclus, accéléré par la glowstone",
+    "ligne": 20
+  },
+  "Q14506": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideExtern-AAAAAAAAAAAAAAAAAAAKwg==.json",
+    "extrait": "Using the drawer controller with large amounts of I/O will tank TPS!",
+    "fait": "Drawer Controller : un gros débit ralentit le serveur",
+    "ligne": 21
+  },
+  "Q14507": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/LongDistanceItem-AAAAAAAAAAAAAAAAAAALIg==.json",
+    "extrait": "This setup is lag-free in the pipe blocks",
+    "fait": "Long Distance Item Pipeline : plus de 64 blocs, sans ralentissement",
+    "ligne": 20
+  },
+  "Q14508": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/LongDistanceFlui-AAAAAAAAAAAAAAAAAAAJjA==.json",
+    "extrait": "the total distance between endpoints must be more than 64 blocks apart",
+    "fait": "Long Distance Fluid Pipeline : plus de 64 blocs entre les bouts",
+    "ligne": 20
+  },
+  "Q14509": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TipsandTricks-AAAAAAAAAAAAAAAAAAAALA==/AutomatingPowerO-AAAAAAAAAAAAAAAAAAAGdg==.json",
+    "extrait": "redstone conduits will go indef",
+    "fait": "Redstone Conduit : aucun affaiblissement du signal",
+    "ligne": 28
+  },
+  "Q14510": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/Conduits-AAAAAAAAAAAAAAAAAAAAhg==.json",
+    "extrait": "Probably the most awesome way to transport just about anything",
+    "fait": "Conduits : quête du MV",
+    "ligne": 26
+  }
+}
