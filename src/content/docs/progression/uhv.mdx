@@ -1,0 +1,309 @@
+---
+title: "UHV : le premier tier de fin de partie"
+description: "Traverser l'UHV en 2.9.3 : UHV Energy Hatch, fusée T8, circuits bio, Mutated Living Solder, premier Infinity, Xenoxene et Radox, jusqu'au Bioware Mainframe."
+---
+
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **Objectif de sortie** : le Bioware Mainframe, premier circuit UEV,<Ref id="Q10613" /> et une production régulière d'Infinity.<Ref id="Q10625" />
+- **Tier conseillé** : avoir fini l'[UV](/progression/uv/). Les pièces UHV se font encore en tension UV.<Ref id="C10603" />
+- **Prérequis** : Wetware Mainframe en autocraft, Cosmic Neutronium en stock, Research Station, fusion MK III, plaques T7.
+- **À retenir** : les pièces sont en Cosmic Neutronium.<Ref id="Q10600" /> Ensuite, tout passe par la fusée T8. Elle ramène les algues des circuits bio et l'Infinity Catalyst de la soudure. Ces deux lignes se rejoignent dans le Bioware Mainframe.
+
+Dans cette page, « circuit UEV » désigne le tier du circuit. Tu en fabriques donc avant d'avoir des machines UEV.
+Pour situer l'UHV dans la suite du jeu, lis [Après UV](/progression/apres-uv/).
+
+## L'ordre conseillé
+
+| Étape | Chantier | Il te faut d'abord |
+|---|---|---|
+| 1 | Coque, moteurs et pompes UHV | Cosmic Neutronium, supraconducteur UV |
+| 2 | Supraconducteur UHV, puis UHV Energy Hatch | Une pompe UHV,<Ref id="C10610 C10618" /> des puces QPIC |
+| 3 | Fusée T8 | Deux UHV Energy Hatches sur l'Assembly Line<Ref id="Q10601 C10613" /> |
+| 4 | Voyage : Vega B, T Ceti E, Barnarda C | La fusée T8 |
+| 5 | Milieu bio, Biocells, cartes bio | Les algues de T Ceti E |
+| 6 | Infinity Catalyst, puis premier Infinity | La poussière de Vega B, le Neutronium Compressor |
+| 7 | Chemical Plant en Botmium et Mutated Living Solder | Les étapes 5 et 6 |
+| 8 | Bioware Supercomputer, puis Mainframe | La soudure |
+| 9 | Field Generators UHV | **4 Bioware Mainframe par pièce**<Ref id="C10608" /> |
+
+Mène les étapes 5 et 6 en parallèle. Lance aussi la culture de Xenoxene dès le retour du voyage : elle dépend surtout de la chance.<Conseil />
+
+## Les pièces UHV
+
+| Objet | Ce qui coûte | Source |
+|---|---|---|
+| Coque | Supraconducteur UV 4x, plaques de Neutronium et de PBI (Polybenzimidazole) | <Ref id="C10600" /> |
+| Electric Motor (UHV) | 8 tiges longues de Cosmic Neutronium, 512 fils fins de Neutronium | <Ref id="C10606 C10607" /> |
+| Toute pièce UHV | 2 592 L de Naquadria et autant d'Indalloy 140 | <Ref id="C10604 C10605" /> |
+| UHV Energy Hatch | 2 puces QPIC, 2 circuits UHV, une pompe UHV, recette en tension UHV | <Ref id="C10609 C10610 C10611" /> |
+| Field Generator (UHV) | 4 circuits **UEV** | <Ref id="C10608" /> |
+
+*Calcul : 8 emplacements × 64 fils = 512. 18 lingots × 144 L = 2 592 L.*
+
+Chaque pièce demande 24 000 de calcul en Research Station avant sa première fabrication.<Ref id="C10601" />
+
+### Le supraconducteur UHV
+
+1. Mélange 7 Cosmic Neutronium, 5 Tritanium, 6 Draconium et 6 Americium : tu obtiens 24 poussières.<Ref id="C10615 C10616" />
+2. Cuis le lingot : 9 minutes à 10 500 K.<Ref id="C10617" /> Des bobines Fluxed Electrum suffisent si l'EBF (Electric Blast Furnace) reçoit de l'énergie UV : la tension ajoute de la chaleur.<Ref id="Q10602" />
+3. Assemble 24 fils avec une Electric Pump (UHV) et 24 000 L d'hélium liquide. La pompe est consommée.<Ref id="C10618 C10619" />
+
+N'essaie pas le Volcanus : il ne convient pas.<Ref id="Q10603" /> Le reste de la famille est dans [Supraconducteurs](/avance/supraconducteurs/).
+
+### Le piège du hatch unique
+
+Un multibloc accepte une recette du tier au-dessus,<Ref id="C10614" /> s'il a assez d'ampères. Une Energy Hatch simple en accepte 2,<Ref id="C10612" /> mais **seule sur un multibloc, elle n'en compte qu'un**.<Ref id="C10613" />
+Pose donc toujours deux UHV Energy Hatches. Trois recettes de ce tier en dépendent.
+
+| Recette | Puissance | Une hatch UHV | Deux hatches UHV |
+|---|---|---|---|
+| Mutated Living Solder | 3 842 160 EU/t<Ref id="C10688" /> | refusée | acceptée |
+| Xenoxene | tension UEV<Ref id="C10711" /> | refusée | acceptée |
+| Lingot de la fusée T8 | tension UEV<Ref id="C10621" /> | refusée | acceptée |
+
+*Calcul : 1 A UHV = 2 097 152 EU/t. Deux hatches × 2 A = 8 388 608 EU/t. Une recette UEV demande 8 388 608 × 30/32 = 7 864 320 EU/t.*
+
+Pour l'Assembly Line, les règles exactes sont dans [Assembly Line](/avance/assembly-line/).
+
+## L'espace : la fusée T8
+
+Le lingot T8 part d'une plaque T7 et se fait à l'Assembly Line.<Ref id="C10620 C10622" /> Voir [Espace](/progression/espace/) pour la fusée elle-même.
+
+Prépare ta liste pour ne pas devoir repartir. Rapporte :
+
+- [ ] sur **Vega B**, les petits minerais d'Infinity Catalyst ;<Ref id="Q10604" />
+- [ ] sur **T Ceti E**, des algues. Tu peux en cultiver ensuite, mais il en faut pour démarrer ;<Ref id="Q10605" />
+- [ ] sur **Barnarda C**, des pousses et de la terre, pour le Radox ;<Ref id="Q10606" />
+- [ ] sur **Barnarda C** aussi, le liquide inconnu, qui nourrit les cultures d'algues.<Ref id="Q10607" />
+
+Remplis des cellules de liquide inconnu avant de repartir : chaque essai de culture en consomme 8 000 L.<Ref id="C10713" />
+
+## Les circuits bio
+
+Il faut une Circuit Assembling Machine UV, ou une UHV Energy Hatch sur ton multibloc d'assemblage de circuits.<Ref id="Q10612" />
+
+### 1. Le milieu bio
+
+La Bacterial Vat propose trois recettes de Raw Bio Medium.
+
+| Recette | Entrée biologique | Raw Growth Medium → Raw Bio Medium | Tension et verre |
+|---|---|---|---|
+| 1 | 64 Stemcells | 8 L → 2 L<Ref id="C10640 C10641" /> | LuV, verre 6<Ref id="C10642" /> |
+| 2 | 16 Stemcells et de l'Infinity Catalyst | 5 L → 5 L<Ref id="C10643" /> | ZPM, verre 7<Ref id="C10644" /> |
+| 3 | 8 Biocells et de l'Infinity Catalyst | 5 L → 10 L<Ref id="C10645 C10647" /> | UV, verre 8<Ref id="C10646" /> |
+
+- Démarre avec la recette 1, juste assez pour tes premières Biocells. Passe ensuite à la recette 3.<Conseil />
+- Les recettes 2 et 3 demandent une autre culture que la première.<Ref id="Q10631" />
+- **La cuve multiplie les fluides, pas les objets.**<Ref id="C10648 C10649" /> Un lot plein coûte donc les mêmes 64 Stemcells qu'un lot de 2 L. Garde l'entrée bien remplie.
+- La radioactivité de ces recettes doit être exacte.<Ref id="C10650" /> Réserve une cuve par recette.<Conseil />
+
+Stérilise ensuite au Fluid Heater : 1 000 L donnent 1 000 L.<Ref id="C10651" />
+
+### 2. Les algues
+
+La culture d'algue ne réussit que 2,5 % du temps, au Bio Lab UV.<Ref id="C10713 C10714" />
+*Calcul : 1 ÷ 0,025 = 40 essais en moyenne, soit 320 000 L de liquide inconnu.*
+Une fois la culture obtenue, tu produis du Seaweed Broth, puis des algues.<Ref id="Q10621" />
+
+### 3. Biocells et cartes
+
+- **Biocells** : 32 Stemcells, 4 poussières de Cosmic Neutronium et 2 000 L de milieu stérilisé en donnent 32.<Ref id="C10652 C10653 C10654 C10655" />
+- La recette rend aussi 2 000 L de **Mutagen**.<Ref id="C10656" /> Prévois une Output Hatch et un tank pour lui.
+- **Cartes bio** : la PCB Factory avec sa Bio Chamber en grave 8 par plaque de PBI, avec 4 000 L de milieu stérilisé et des feuilles de base supraconductrice UV.<Ref id="C10657 C10658 C10659 C10660 C10661 C10662" />
+
+### 4. De la Bio Processing Unit au Mainframe
+
+| Circuit | Entrées principales | Tier du circuit | Source |
+|---|---|---|---|
+| Bio Processing Unit | 1 carte, 16 Biocells, 500 L d'UU-Matter | aucun | <Ref id="C10663 C10665" /> |
+| Bioware Processor | 6 Bio Processing Units, en salle blanche | ZPM | <Ref id="C10666 C10669" /> |
+| Bioware Assembly | 6 cartes, 2 Processors | UV | <Ref id="C10667 C10668" /> |
+| Bioware Supercomputer | 2 cartes, 2 Assemblies, 1 440 L de living solder | UHV | <Ref id="C10670 C10671" /> |
+| Bioware Mainframe | 2 Supercomputers, 4 frames de Tritanium, 2 880 L de living solder | **UEV** | <Ref id="C10674 C10675 C10676" /> |
+
+Les deux derniers se font à l'Assembly Line, en tension UV puis UHV.<Ref id="C10673 C10678" /> La recherche du Mainframe veut 256 de calcul par seconde.<Ref id="C10679" />
+
+**Le prix d'un Mainframe**, tout compris :
+
+| Ressource | Total | Calcul |
+|---|---|---|
+| Bio Processing Units | 48 | 2 Supercomputers × 2 Assemblies × 2 Processors × 6 |
+| Biocells | 768 | 48 × 16 |
+| Cartes bio | 76, soit 10 lots | 48 + 4 × 6 + 2 × 2 |
+| Living solder | 5 760 L | 2 × 1 440 + 2 880 |
+| Milieu stérilisé | 117 760 L | voir ci-dessous |
+
+*Milieu : 48 × 500 L pour les Bio Processing Units,<Ref id="C10664" /> 24 lots × 2 000 L pour les Biocells, 10 lots × 4 000 L pour les cartes, 2 × 1 440 L et 2 880 L pour les deux derniers circuits.<Ref id="C10672 C10677" /> Total : 24 000 + 48 000 + 40 000 + 2 880 + 2 880 = 117 760 L.*
+
+Avec la recette 1, cela fait 471 040 L de Raw Growth Medium par Mainframe. Avec la recette 3, 58 880 L. C'est la raison de passer vite à la troisième.
+
+## L'Infinity
+
+### Trouver le catalyseur
+
+| Source | Quand | Détail |
+|---|---|---|
+| Petits minerais de Vega B | Dès la fusée T8 | Pour démarrer<Ref id="Q10604" /> |
+| Astéroïde d'Infinity Catalyst | Fin d'UHV | 50 % Infinity Catalyst, 30 % Cosmic Neutronium, 20 % Neutronium<Ref id="C10627 C10628" /> |
+
+L'astéroïde demande des drones UV et un module minier MK-II.<Ref id="C10629 C10630 C10631" /> Ce module coûte 4 Field Generators UHV et 16 circuits UHV,<Ref id="C10632" /> sous tension UEV.<Ref id="C10633" />
+*Calcul : 4 Field Generators × 4 circuits = 16 Bioware Mainframe.* C'est un investissement de sortie de tier, mais il nourrit tout l'UEV.<Conseil />
+
+### Faire le lingot
+
+1. Compresse 64 poussières d'Infinity Catalyst au Neutronium Compressor : 3 secondes, en HV.<Ref id="C10623 C10624" />
+2. Termine à la Dire Crafting Table.<Ref id="Q10608" /> Le motif complet : à vérifier dans NEI.
+3. Automatise tout de suite : une version automatique de cette table existe.<Ref id="Q10609" />
+
+Évite de réduire l'Infinity en poussière. Refondre un seul lingot prend 30 minutes à 10 800 K, en tension UHV.<Ref id="C10625" /> Il faut alors des bobines Awakened Draconium.<Ref id="Q10627" />
+
+Le livre te demande 64 blocs d'Infinity avant l'UEV.<Ref id="Q10625" /> *Calcul : 64 × 9 = 576 lingots.*
+
+## Le Mutated Living Solder
+
+Cette soudure entre dans le Supercomputer, le Mainframe et toutes les pièces UEV. Un lot en Chemical Plant :
+
+| Entrée | Quantité | Source |
+|---|---|---|
+| Biocells | 64 | <Ref id="C10680" /> |
+| Gravi Stars | 8 | <Ref id="C10681" /> |
+| Infinity Catalyst Dust | 2 | <Ref id="C10682" /> |
+| Plasma d'étain et plasma de bismuth | 18 000 L de chaque | <Ref id="C10683 C10684" /> |
+| Gelid Cryotheum | 4 000 L | <Ref id="C10685" /> |
+
+Sortie : 40 320 L en 13 min 20 s.<Ref id="C10686 C10687" /> *Calcul : 40 320 ÷ 5 760 = 7 Mainframe par lot.*
+
+### Préparer la Chemical Plant
+
+1. **Casings solides** : Rugged Botmium Casings.<Ref id="Q10610 C10689" /> Chacun coûte 8 plaques de Botmium et 2 lingots d'Advanced Nitinol fondu.<Ref id="C10696 C10697 C10698" /> Il se fait dans une Chemical Plant du palier précédent.<Ref id="C10699" />
+2. **Advanced Nitinol** : 2 blocs de Nitinol 60 au Laser Engraver, avec une Quantum Anomaly qui n'est pas consommée.<Ref id="C10700" />
+3. **Machine casings** : 57 blocs,<Ref id="C10693" /> au moins du tier de ta meilleure hatch.<Ref id="C10692" /> Avec des UHV Energy Hatches, il te faut donc 57 casings **UHV**.
+4. **Pipe casings** : 18 Tungstensteel. **Bobines** : 27 Awakened Draconium.<Ref id="C10694 C10695" /> Ensemble, elles empêchent le catalyseur de s'user.<Ref id="Q10611" />
+5. **Catalyseur** : l'Infinite Mutation Catalyst prend une poussière d'Infinity et 10 Naquadria pour 5 pièces.<Ref id="C10690 C10691" />
+
+*Pourquoi pas des hatches UV : la limite est de quatre fois leur tension, soit 4 × 524 288 = 2 097 152 EU/t. La recette en demande 3 842 160.*
+
+## Xenoxene, SMD optiques et Radox
+
+Ces lignes servent surtout au tier suivant. Lance-les ici, car elles sont lentes.<Conseil />
+
+**La culture de Xenoxene** sert au Radox et aux SMD optiques (XSMD, les composants soudés en surface).<Ref id="Q10614" />
+
+1. Passe par la culture, l'échantillon d'ADN, puis le Data Orb de Barnardafis.<Ref id="Q10632" />
+2. Croise le plasmide avec la culture d'algue : 38,7 % de réussite.<Ref id="Q10615" />
+3. Une fois le premier Xenoxene obtenu, multiplie les cultures au Beam Crafter.<Ref id="Q10616" />
+
+**Le Xenoxene** : 16 Antimony Trioxide, 16 Osmium et de l'Oil, dans une cuve à verre 8.<Ref id="C10710 C10711 C10712" /> La recette est en tension UEV, alors que sa quête est en UHV : il faut deux hatches UHV sur la cuve.
+
+**Les SMD optiques** : 288 L de Xenoxene pour 64 résistances,<Ref id="C10715 C10716" /> 144 L pour 32 transistors, en tension ZPM.<Ref id="C10717 C10718" /> Ils seront obligatoires au-delà de l'UEV.<Ref id="Q10617" />
+
+**Le Radox**, dernier plastique avant l'UIV :
+
+| Étape | Entrée → sortie | Source |
+|---|---|---|
+| Pyrolyse | 64 bûches de Barnarda C + 1 000 L de Xenoxene → 1 000 L de Raw Radox | <Ref id="C10720 C10721 C10722" /> |
+| Distillation, tension UHV | 5 000 L de Raw Radox → 500 L de Super Light Radox, entre autres | <Ref id="C10723 C10724" /> |
+| Craquage | 100 L + 1 L de plasma d'argent → 100 L | <Ref id="C10726" /> |
+| Seconde distillation | 1 000 L craqués → 100 L de Radox Gas | <Ref id="C10727" /> |
+| Polymérisation | 2 160 L de Radox Gas + plasmas d'oxygène et de titane → 720 L | <Ref id="C10728 C10729" /> |
+
+*Calcul : 720 L, soit 5 lingots, demandent 2 160 × 10 × 10 = 216 000 L de Raw Radox, donc autant de Xenoxene et 13 824 bûches.* Une ferme d'arbres automatique est indispensable.
+Garde le Super Heavy Radox de la première distillation : 100 L par lot.<Ref id="C10725 Q10618" />
+
+## Énergie
+
+- La sortie maximale de chaque turbine à plasma quadruple à ce tier.<Ref id="Q10622" />
+- Une Huge Turbine en Infinity donne 6 451 200 EU/t, contre 1 236 480 en Infinity Catalyst.<Ref id="Q10623 Q10624" /> *Calcul : 5,2 fois plus.* Garde tes premiers lingots pour le catalyseur de la soudure, puis équipe les turbines.<Conseil />
+- Compte 4 A UHV par grosse machine, à cause des recettes UEV vues plus haut.<Conseil />
+
+Pour choisir ta source, voir [Nucléaire et fusion](/energie/nucleaire-et-fusion/) et [TecTech et lasers](/avance/tectech-et-lasers/).
+
+## AE2 et Space Assembler
+
+Le **Space Assembler MK-I** est un module du Space Elevator. Il demande 8 Robot Arms et 16 Conveyors UHV, 4 Assembling Machines UV, mais pas d'Infinity.<Ref id="C10755 C10757" /> Sa recette est en tension UEV.<Ref id="C10756" /> Construis-le en fin d'UHV : tout l'optique en dépend.<Conseil />
+
+| Bloc | Coût notable | Quand |
+|---|---|---|
+| Advanced Stocking Input Hatch (ME) | 4 Quadruple Input Hatches UHV, 4 composants fluides 16384k, 2 304 L de living solder<Ref id="C10750 C10751 C10753" /> | Fin d'UHV, au MK-I<Ref id="C10752" /> |
+| Pattern Optimization Matrix | 16 Optical Processors<Ref id="C10754" /> | [UEV](/progression/uev/) |
+
+Donne un [sous-réseau](/ae2/sous-reseaux/) à la biologie et un autre à la soudure. La méthode est dans [Intégrer une ligne au réseau](/lignes/integrer-au-reseau/).<Conseil /> Pour la suite, voir [AE2 de fin de partie](/avance/ae2-fin-de-partie/).
+
+## Quoi stocker
+
+Ces seuils sont des points de départ, à ajuster.<Conseil />
+
+| Stock | Seuil | Raison |
+|---|---|---|
+| Sterilized Bio Medium | 240 000 L | Deux Mainframe |
+| Biocells | 1 600 | Deux Mainframe et un lot de soudure |
+| Mutated Living Solder | 40 000 L | Un lot d'avance |
+| Infinity Catalyst Dust | 2 000 | Infinity et soudure |
+| Cosmic Neutronium | 1 000 lingots | Pièces, Biocells, supraconducteur |
+| Plasmas d'étain et de bismuth | 36 000 L de chaque | Deux lots de soudure |
+| Super Heavy Radox | Tout garder | Superfluide de l'UEV |
+
+Règle-les en maintien automatique : [Stocks minimum](/ae2/stocks-minimum/).
+
+## Ce qui change en 2.9
+
+- La 2.9.1 corrige un mauvais fil dans la recette du Bioware Assembly.<Ref id="W10600" /> Refais ce pattern s'il date d'avant.
+- La 2.9.0 corrige les objets rendus par le recyclage des circuits UEV.<Ref id="W10601" />
+
+<Recommande>
+
+- Réserve les 16 premiers Bioware Mainframe aux Field Generators du module minier MK-II.<Ref id="C10632" /><Conseil />
+- Fabrique tes Wetware Processors avec des crystal living chips : ils coûtent moins cher.<Ref id="Q10626" />
+- Monte le moteur MK-II du Space Elevator : 4 moteurs UHV et 16 vis en Infinity.<Ref id="C10740 C10741" />
+- Mets un Bioware Mainframe dans le Quantum Computer : il vaut 260 de calcul de base.<Ref id="C10758" /><Conseil />
+
+</Recommande>
+
+<AEviter>
+
+- Poser une seule UHV Energy Hatch sur un multibloc.<Ref id="C10613" />
+- Attendre du Neutron Collector une vraie production : il est extrêmement lent.<Ref id="Q10628" />
+- Rester sur la première recette de milieu bio.<Ref id="C10641 C10645" />
+- Jeter le Mutagen ou le Super Heavy Radox.<Ref id="C10656 Q10618" />
+
+</AEviter>
+
+### Pertes de temps classiques
+
+- Chercher à faire un Field Generator UHV avant le premier Bioware Mainframe.<Ref id="C10608" />
+- Revenir du voyage T8 sans terre ni pousses de Barnarda C : il faut repartir.<Ref id="Q10606" />
+- Attendre l'UEV pour commencer la culture de Xenoxene. Les probabilités s'enchaînent.<Ref id="Q10620 Q10615" />
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Quoi faire |
+|---|---|---|
+| La Chemical Plant ne se forme pas | Machine casings sous le tier des hatches | Pose 57 casings UHV.<Ref id="C10692 C10693" /> |
+| Elle se forme, mais refuse la soudure | Une seule Energy Hatch, ou casings sans Botmium | Ajoute une hatch.<Ref id="C10613 C10689" /> |
+| Le catalyseur s'use | Pipe casings ou bobines trop faibles | Tungstensteel et Awakened Draconium.<Ref id="Q10611" /> |
+| La cuve annonce une mauvaise radioactivité | Barre d'une autre recette | Une cuve par recette.<Ref id="C10650" /> |
+| La cuve produit très peu | Hatch d'entrée presque vide | Remplis-la avant de lancer.<Ref id="C10648 C10649" /> |
+| La ligne de Biocells s'arrête | Mutagen plein | Vide-le vers un tank.<Ref id="C10656" /> |
+
+## Tu es prêt pour l'UEV si…
+
+- [ ] le Bioware Mainframe sort en autocraft ;
+- [ ] un lot de Mutated Living Solder est toujours en réserve ;
+- [ ] tu tiens 64 blocs d'Infinity ;<Ref id="Q10625" />
+- [ ] l'Infinity Catalyst arrive sans voyage à la main ;
+- [ ] la culture de Xenoxene est faite et les SMD optiques sont en stock ;
+- [ ] le Space Assembler MK-I est posé ;
+- [ ] le Radox est lancé et le Super Heavy Radox est conservé.<Ref id="Q10619" />
+
+La suite : [UEV](/progression/uev/).
+
+## Sources
+
+<Sources />
