@@ -1,0 +1,1100 @@
+{
+  "C3600": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": "Materials.Clay, 16L",
+    "fait": "Electrolyzer : 16 Clay Dust",
+    "ligne": 157
+  },
+  "C3601": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": "Materials.Aluminiumoxide, 5L",
+    "fait": "Électrolyse de l’argile : 5 Alumina Dust",
+    "ligne": 161
+  },
+  "C3602": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Water.getFluid(2000L)).duration(8 * SECONDS).eut(TierEU.RECIPE_MV)",
+    "fait": "Électrolyse de l’argile : 8 s, recette MV",
+    "ligne": 163
+  },
+  "C3603": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": "Materials.Ruby, 6L",
+    "fait": "Electrolyzer : 6 Ruby Dust",
+    "ligne": 192
+  },
+  "C3604": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": "Materials.Chrome, 1L",
+    "fait": "Électrolyse du Ruby : 1 Chrome Dust",
+    "ligne": 194
+  },
+  "C3605": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": "Materials.Aluminiumoxide, 5L",
+    "fait": "Électrolyse du Ruby : 5 Alumina Dust",
+    "ligne": 195
+  },
+  "C3606": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".duration(7 * SECONDS + 4 * TICKS).eut(TierEU.RECIPE_MV / 2)",
+    "fait": "Électrolyse du Ruby : 7,2 s à 60 EU/t",
+    "ligne": 196
+  },
+  "C3607": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "Materials.Aluminiumoxide, 10L",
+    "fait": "EBF : 10 Alumina Dust avec la Cryolite",
+    "ligne": 464
+  },
+  "C3608": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "Materials.Cryolite, 5L",
+    "fait": "EBF : 5 Cryolite Dust",
+    "ligne": 465
+  },
+  "C3609": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "Materials.Aluminium, 4L",
+    "fait": "EBF, voie Cryolite : 4 Aluminium Ingot",
+    "ligne": 466
+  },
+  "C3610": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 20 * SECONDS).eut(TierEU.RECIPE_MV).metadata(COIL_HEAT, 963)",
+    "fait": "Voie Cryolite : 80 s, MV, 963 K",
+    "ligne": 467
+  },
+  "C3611": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "Materials.Carbon, 3L",
+    "fait": "EBF, voie carbone : 3 Carbon Dust pour 10 Alumina Dust",
+    "ligne": 456
+  },
+  "C3612": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "Materials.Aluminium, 4L",
+    "fait": "EBF, voie carbone : 4 Aluminium Ingot",
+    "ligne": 457
+  },
+  "C3613": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".fluidOutputs(Materials.CarbonDioxide.getGas(3000L)).duration(60 * SECONDS).eut(TierEU.RECIPE_MV)",
+    "fait": "Voie carbone : 60 s, MV, avec du CO2 en sortie",
+    "ligne": 458
+  },
+  "C3614": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 2054)",
+    "fait": "Voie carbone : 2 054 K",
+    "ligne": 459
+  },
+  "C3615": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(60 * SECONDS).eut(TierEU.RECIPE_HV).metadata(COIL_HEAT, 2054)",
+    "fait": "Aluminium Dust à l’EBF : HV et 2 054 K",
+    "ligne": 472
+  },
+  "C3616": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "Materials.Ruby.getDust(1), GTOreDictUnificator.get(OrePrefixes.dust, Materials.Carbon, 1L)",
+    "fait": "EBF : Ruby Dust et carbone, sans chrome en sortie",
+    "ligne": 775
+  },
+  "C3617": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "Materials.Aluminiumoxide.getDust(1), Materials.AshDark.getDust(1)",
+    "fait": "EBF, Ruby et carbone : 1 Alumina Dust, le chrome est perdu",
+    "ligne": 776
+  },
+  "C3618": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.Aluminium, 8)",
+    "fait": "MV Machine Casing : 8 plaques d’aluminium",
+    "ligne": 2603
+  },
+  "C3619": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.cableGt01.get(Materials.Copper), 'H', OrePrefixes.plate.get(Materials.Aluminium), 'P',",
+    "fait": "MV Machine Hull à la table : une plaque d’aluminium de plus",
+    "ligne": 2517
+  },
+  "C3620": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Polyethylene.getMolten(2 * INGOTS))",
+    "fait": "MV Machine Hull à l’Assembler : du Molten Polyethylene (2 lingots)",
+    "ligne": 2871
+  },
+  "C3621": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "Materials.Iron, 6L",
+    "fait": "Stainless Steel, circuit 2 : 6 Iron Dust",
+    "ligne": 657
+  },
+  "C3622": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "Materials.Nickel, 1L",
+    "fait": "Stainless Steel : 1 Nickel Dust",
+    "ligne": 658
+  },
+  "C3623": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "Materials.Manganese, 1L",
+    "fait": "Stainless Steel : 1 Manganese Dust",
+    "ligne": 659
+  },
+  "C3624": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": "Materials.Chrome, 1L",
+    "fait": "Stainless Steel : 1 Chrome Dust",
+    "ligne": 660
+  },
+  "C3625": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": ".circuit(2).itemOutputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.StainlessSteel, 9L))",
+    "fait": "Stainless Steel : 9 poudres, circuit 2",
+    "ligne": 661
+  },
+  "C3626": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/MixerRecipes.java",
+    "extrait": ".duration(45 * SECONDS).eut(TierEU.RECIPE_MV)",
+    "fait": "Mélange du Stainless Steel : 45 s, MV",
+    "ligne": 662
+  },
+  "C3627": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 25 * SECONDS).eut(TierEU.RECIPE_HV).metadata(COIL_HEAT, 1700)",
+    "fait": "Stainless Steel sans gaz : 85 s, HV, 1 700 K",
+    "ligne": 614
+  },
+  "C3628": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".fluidInputs(Materials.Oxygen.getGas(1000L)).duration(60 * SECONDS).eut(TierEU.RECIPE_HV)",
+    "fait": "Stainless Steel avec 1 000 L d’Oxygen : 60 s, HV",
+    "ligne": 619
+  },
+  "C3629": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(60 * SECONDS).eut(TierEU.RECIPE_HV).metadata(COIL_HEAT, 1800)",
+    "fait": "Kanthal à l’EBF : HV, 1 800 K",
+    "ligne": 721
+  },
+  "C3630": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalBathRecipes.java",
+    "extrait": "FluidRegistry.getFluid(\"ic2coolant\"), 250",
+    "fait": "Refroidir un Hot Kanthal Ingot : 250 L de Coolant",
+    "ligne": 98
+  },
+  "C3631": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalBathRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_MV).addTo(chemicalBathRecipes)",
+    "fait": "Refroidir le Kanthal : Chemical Bath MV",
+    "ligne": 100
+  },
+  "C3632": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt02, Materials.Kanthal, 8L)",
+    "fait": "Kanthal Coil Block : 8 fils 2x de Kanthal",
+    "ligne": 8295
+  },
+  "C3633": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "NHItemList.MicaInsulatorFoil.get(12)",
+    "fait": "Kanthal Coil Block : 12 Mica Insulator Foil",
+    "ligne": 8296
+  },
+  "C3634": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "Materials.Aluminium, 1)",
+    "fait": "Kanthal Dust : fer, aluminium et chrome à parts égales",
+    "ligne": 108
+  },
+  "C3635": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".fluidInputs(GTModHandler.getDistilledWater(1_000))",
+    "fait": "Coolant : 1 Lapis Dust et 1 000 L d’eau distillée",
+    "ligne": 663
+  },
+  "C3636": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Water.getFluid(125))",
+    "fait": "Coolant : 1 Lapis Dust ne traite que 125 L d’eau ordinaire",
+    "ligne": 654
+  },
+  "C3637": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_ULPIC.get(2))",
+    "fait": "MV Energy Hatch : 2 Ultra Low Power IC",
+    "ligne": 1321
+  },
+  "C3638": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_ULPIC.get(6L)).duration(45 * SECONDS).eut(TierEU.RECIPE_MV)",
+    "fait": "Découpe du wafer ULPIC : 6 puces, recette MV",
+    "ligne": 61
+  },
+  "C3639": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Wafer_ULPIC.get(2))",
+    "fait": "Gravure ULPIC : 2 wafers par Wafer, en LV",
+    "ligne": 364
+  },
+  "C3640": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Good.get(1L))",
+    "fait": "Good Electronic Circuit au Circuit Assembler",
+    "ligne": 166
+  },
+  "C3641": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "getModItem(IndustrialCraft2.ID, \"itemPartCircuit\", 2, 0)",
+    "fait": "Good Electronic Circuit : 2 Electronic Circuit",
+    "ligne": 163
+  },
+  "C3642": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Basic.get(2L)",
+    "fait": "Good Integrated Circuit : 2 Integrated Logic Circuit",
+    "ligne": 186
+  },
+  "C3643": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireFine, Materials.Gold, 4)",
+    "fait": "Good Integrated Circuit : 4 fils fins d’or",
+    "ligne": 189
+  },
+  "C3644": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Integrated_Good.get(1L)",
+    "fait": "Advanced Circuit : 1 Good Integrated Circuit",
+    "ligne": 210
+  },
+  "C3645": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_ILC.get(2L)",
+    "fait": "Advanced Circuit : 2 puces ILC",
+    "ligne": 211
+  },
+  "C3646": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_Ram.get(2L)",
+    "fait": "Advanced Circuit : 2 puces RAM",
+    "ligne": 212
+  },
+  "C3647": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Parts_Transistor.get(4L)",
+    "fait": "Advanced Circuit : 4 transistors",
+    "ligne": 213
+  },
+  "C3648": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_ILC.get(1L)",
+    "fait": "Integrated Logic Circuit : 1 puce ILC",
+    "ligne": 173
+  },
+  "C3650": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_MV)",
+    "fait": "Gravure ILC : recette MV",
+    "ligne": 310
+  },
+  "C3651": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_MV)",
+    "fait": "Gravure RAM : recette MV",
+    "ligne": 252
+  },
+  "C3652": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_ILC.get(8L)",
+    "fait": "Un wafer ILC donne 8 puces",
+    "ligne": 30
+  },
+  "C3653": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_Ram.get(32L)).duration(45 * SECONDS).eut(96)",
+    "fait": "Un wafer RAM donne 32 puces, à 96 EU/t",
+    "ligne": 34
+  },
+  "C3654": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".circuit(2).itemOutputs(ItemList.Circuit_Parts_Transistor.get(6L))",
+    "fait": "Transistors à l’Assembler : 6 par lot",
+    "ligne": 4114
+  },
+  "C3655": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.SiliconSG, 1)",
+    "fait": "Transistors : une plaque de Silicon Solar Grade par lot",
+    "ligne": 4112
+  },
+  "C3656": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 20 * SECONDS).eut(TierEU.RECIPE_MV).metadata(COIL_HEAT, 2273)",
+    "fait": "Silicon Solar Grade à l’EBF : MV, 2 273 K",
+    "ligne": 434
+  },
+  "C3657": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": "Materials.SiliconSG, 32)",
+    "fait": "Boule de silicium : 32 Silicon Solar Grade Dust",
+    "ligne": 396
+  },
+  "C3658": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(7 * MINUTES + 30 * SECONDS)",
+    "fait": "Boule de silicium : 450 s",
+    "ligne": 400
+  },
+  "C3659": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 1784)",
+    "fait": "Boule de silicium : 1 784 K",
+    "ligne": 402
+  },
+  "C3660": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CuttingRecipes.java",
+    "extrait": "ItemList.Circuit_Silicon_Wafer.get(16)",
+    "fait": "Une boule donne 16 Wafer",
+    "ligne": 66
+  },
+  "C3661": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.SulfuricHeavyFuel.getFluid(30), Materials.SulfuricLightFuel.getFluid(100)",
+    "fait": "100 L d’Oil : 30 L de Sulfuric Heavy Fuel, 100 L de Sulfuric Light Fuel",
+    "ligne": 671
+  },
+  "C3662": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.SulfuricNaphtha.getFluid(40), Materials.SulfuricGas.getGas(120)",
+    "fait": "100 L d’Oil : 40 L de Sulfuric Naphtha, 120 L de Sulfuric Gas",
+    "ligne": 672
+  },
+  "C3663": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".circuit(i + 1);",
+    "fait": "Distillery : un circuit par produit, dans l’ordre de la liste",
+    "ligne": 1216
+  },
+  "C3664": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": ".eut(aEUt / 4)",
+    "fait": "Distillery : un quart de la puissance de la Distillation Tower",
+    "ligne": 1232
+  },
+  "C3665": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.SulfuricHeavyFuel.getFluid(100), Materials.SulfuricLightFuel.getFluid(45)",
+    "fait": "100 L de Heavy Oil : 100 L de Sulfuric Heavy Fuel",
+    "ligne": 679
+  },
+  "C3666": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "288);",
+    "fait": "Heavy Oil : 288 EU/t à la tour, donc 72 EU/t à la Distillery",
+    "ligne": 683
+  },
+  "C3667": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.SulfuricLightFuel.getFluid(12_000)",
+    "fait": "Désulfuration : 12 000 L de Light Fuel pour 2 cellules d’Hydrogen",
+    "ligne": 266
+  },
+  "C3668": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.SulfuricHeavyFuel.getFluid(8_000)",
+    "fait": "Désulfuration : 8 000 L de Heavy Fuel pour 2 cellules d’Hydrogen",
+    "ligne": 288
+  },
+  "C3669": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "Materials.Hydrogen, 2)",
+    "fait": "Désulfuration : 2 cellules d’Hydrogen",
+    "ligne": 261
+  },
+  "C3670": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LV)",
+    "fait": "Désulfuration du Light Fuel : recette LV",
+    "ligne": 269
+  },
+  "C3671": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".fluidInputs(Materials.LightFuel.getFluid(5_000))",
+    "fait": "Diesel : 5 000 L de Light Fuel pour 1 cellule de Heavy Fuel",
+    "ligne": 634
+  },
+  "C3672": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Diesel.getFluid(6_000))",
+    "fait": "Diesel : 6 000 L par lot",
+    "ligne": 635
+  },
+  "C3673": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_MV)",
+    "fait": "Diesel : Mixer MV",
+    "ligne": 637
+  },
+  "C3674": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setFuel(MaterialBuilder.FuelType.Diesel, 480)",
+    "fait": "Diesel : 480 EU par litre",
+    "ligne": 4878
+  },
+  "C3675": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setFuel(MaterialBuilder.FuelType.Diesel, 305)",
+    "fait": "Light Fuel : 305 EU par litre",
+    "ligne": 7862
+  },
+  "C3676": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setFuel(MaterialBuilder.FuelType.Gas, 160)",
+    "fait": "Refinery Gas : 160 EU par litre, en Gas Turbine",
+    "ligne": 7838
+  },
+  "C3677": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".setFuel(MaterialBuilder.FuelType.SemiFluid, 240)",
+    "fait": "Heavy Fuel : 240 EU par litre, en Semi-Fluid Generator",
+    "ligne": 7850
+  },
+  "C3678": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 40 * SECONDS)",
+    "fait": "Électrolyse de l’eau : 100 s",
+    "ligne": 35
+  },
+  "C3679": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Hydrogen.getGas(2_000))",
+    "fait": "Électrolyse de 1 000 L d’eau : 2 000 L d’Hydrogen",
+    "ligne": 34
+  },
+  "C3680": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTProxy.java",
+    "extrait": ".fluidOutputs(new FluidStack(crackedFluids[i], 800))",
+    "fait": "Craquage au Chemical Reactor : 800 L pour 1 000 L",
+    "ligne": 1582
+  },
+  "C3681": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTProxy.java",
+    "extrait": ".circuit(i + 1)",
+    "fait": "Craquage à la vapeur : le circuit 3 donne le craquage sévère",
+    "ligne": 1579
+  },
+  "C3682": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Ethylene.getGas(300)",
+    "fait": "1 000 L de Severely Steam-Cracked Refinery Gas : 300 L d’Ethylene, troisième produit",
+    "ligne": 1042
+  },
+  "C3683": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(new FluidStack(aPolymer, 3 * HALF_INGOTS))",
+    "fait": "Avec de l’Oxygen, 144 L d’Ethylene donnent 216 L de plastique",
+    "ligne": 3957
+  },
+  "C3684": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "addDefaultPolymerizationRecipes(Materials.Ethylene.mGas, Materials.Polyethylene.mStandardMoltenFluid);",
+    "fait": "Cette recette s’applique au Polyethylene",
+    "ligne": 4009
+  },
+  "C3685": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrillBase.java",
+    "extrait": ".addCasing(\"15\", OrePrefixes.frameGt",
+    "fait": "Fluid Drilling Rig : 15 cadres",
+    "ligne": 288
+  },
+  "C3686": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrillBase.java",
+    "extrait": ".addCasing(\"7-8\", casings, false)",
+    "fait": "Fluid Drilling Rig : 7 à 8 casings",
+    "ligne": 289
+  },
+  "C3687": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrillBase.java",
+    "extrait": "checkOneEnergyHatch(errors);",
+    "fait": "Fluid Drilling Rig : une seule Energy Hatch",
+    "ligne": 185
+  },
+  "C3688": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrillBase.java",
+    "extrait": "this.mEUt = -7 << (tier << 1);",
+    "fait": "Fluid Drilling Rig : 7 × 4^tier EU/t, soit 112 en MV",
+    "ligne": 122
+  },
+  "C3689": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrillBase.java",
+    "extrait": "return .5F + (GTUtility.getTier(getMaxInputVoltage()) - getMinTier()) * .25F;",
+    "fait": "Débit par cycle : 0,5, plus 0,25 par tier d’Energy Hatch",
+    "ligne": 460
+  },
+  "C3690": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrillBase.java",
+    "extrait": ": 120) / GTUtility.powInt(2, tier))",
+    "fait": "Durée du cycle divisée par deux à chaque tier",
+    "ligne": 132
+  },
+  "C3691": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilDrill1.java",
+    "extrait": "return 1;",
+    "fait": "Fluid Drilling Rig de base : 1 chunk",
+    "ligne": 41
+  },
+  "C3692": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.gearGt, Materials.Cobalt, 4L)",
+    "fait": "Fluid Drilling Rig : 4 engrenages en Cobalt",
+    "ligne": 686
+  },
+  "C3693": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/UndergroundOil.java",
+    "extrait": "(chunkX >> 3) + 8267L * (chunkZ >> 3)",
+    "fait": "Un gisement couvre 8 × 8 chunks",
+    "ligne": 135
+  },
+  "C3694": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "Materials.Polytetrafluoroethylene, 2L",
+    "fait": "Large Chemical Reactor : tuyaux en PTFE",
+    "ligne": 1787
+  },
+  "C3695": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "'C', OrePrefixes.circuit.get(Materials.EV)",
+    "fait": "Distillation Tower : circuits EV",
+    "ligne": 3605
+  },
+  "C3696": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "'H', ItemList.Hull_HV, 'F', ItemList.Component_Filter",
+    "fait": "Cleanroom : contrôleur à coque HV",
+    "ligne": 3816
+  },
+  "C3697": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAdvancedBackpacks.java",
+    "extrait": "ItemList.Electric_Motor_MV.get(1L)",
+    "fait": "Copterpack : un MV Electric Motor",
+    "ligne": 249
+  },
+  "C3698": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.HV), 'M', ItemList.Electric_Motor_HV, 'B',",
+    "fait": "Electric Jetpack : circuit et moteurs HV",
+    "ligne": 1437
+  },
+  "C3699": {
+    "depot": "pack",
+    "fichier": "config/StorageDrawers.cfg",
+    "extrait": "I:baseStorage=64",
+    "fait": "Tiroir simple : 64 piles",
+    "ligne": 13
+  },
+  "C3700": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:fluidConduitMaxIoRate=200",
+    "fait": "Fluid Conduit : 200 L/t par connexion",
+    "ligne": 318
+  },
+  "C3701": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:advancedFluidConduitMaxIoRate=400",
+    "fait": "Pressurized Fluid Conduit : 400 L/t par connexion",
+    "ligne": 291
+  },
+  "C3703": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEMiner.java",
+    "extrait": "RADIUS = { 8, 8, 16, 24, 32 }",
+    "fait": "Miner : rayon 16 en MV, 8 en LV",
+    "ligne": 45
+  },
+  "C3704": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.Aluminium, 3)",
+    "fait": "Super Chest I : 3 plaques d’aluminium",
+    "ligne": 2447
+  },
+  "C3705": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "90).getStackForm(1L)",
+    "fait": "Combustion Generator MV : rendement de 90 %",
+    "ligne": 9098
+  },
+  "Q3600": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/Tier2MV-AAAAAAAAAAAAAAAAAAAEfA==.json",
+    "extrait": "MV Electrolyzer makes getting aluminium easier",
+    "fait": "Par où commencer en MV : Electrolyzer, Extruder, Miner",
+    "ligne": 32
+  },
+  "Q3601": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/Tier2MV-AAAAAAAAAAAAAAAAAAAEfA==.json",
+    "extrait": "use 4x power but complete 2x faster",
+    "fait": "Un overclock : 4 fois la puissance, 2 fois plus vite",
+    "ligne": 32
+  },
+  "Q3602": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/MVEnergyHatch-AAAAAAAAAAAAAAAAAAAC8g==.json",
+    "extrait": "Craft a minimum of two MV hatches",
+    "fait": "EBF en HV : au moins deux MV Energy Hatches",
+    "ligne": 33
+  },
+  "Q3603": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessSteelEB-AAAAAAAAAAAAAAAAAAAC8Q==.json",
+    "extrait": "A single DT uses several stacks",
+    "fait": "Les multiblocs HV demandent des piles entières de Stainless Steel",
+    "ligne": 24
+  },
+  "Q3604": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/AreYouPreparedFo-AAAAAAAAAAAAAAAAAAAC7Q==.json",
+    "extrait": "Manganese can be acquired as ore byproducts from spessartine",
+    "fait": "Sources de manganèse et de chrome pour le Stainless Steel",
+    "ligne": 20
+  },
+  "Q3605": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/RubyElectrolyzin-AAAAAAAAAAAAAAAAAAAC9Q==.json",
+    "extrait": "you can centrifuge Redstone to get more",
+    "fait": "Du Ruby en centrifugeant du Redstone",
+    "ligne": 20
+  },
+  "Q3606": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/DidYouRunLowOnGo-AAAAAAAAAAAAAAAAAAAERQ==.json",
+    "extrait": "need tons of gold for HV",
+    "fait": "Prévoir beaucoup d’or avant HV",
+    "ligne": 20
+  },
+  "Q3607": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/MoreHeatKanthalC-AAAAAAAAAAAAAAAAAAAATg==.json",
+    "extrait": "You can even reuse the old coils",
+    "fait": "Kanthal : on remplace les coils en place et on recycle les anciens",
+    "ligne": 24
+  },
+  "Q3608": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/SolarGradeIngots-AAAAAAAAAAAAAAAAAAAC6g==.json",
+    "extrait": "you need to use an EBF with kanthal coils",
+    "fait": "Silicon Solar Grade : coils Kanthal, puis Chemical Bath",
+    "ligne": 32
+  },
+  "Q3609": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/MVPrecisionLaser-AAAAAAAAAAAAAAAAAAADFw==.json",
+    "extrait": "Advanced circuits need an MV precision laser engraver",
+    "fait": "Le Precision Laser Engraver MV est nécessaire aux Advanced Circuits",
+    "ligne": 25
+  },
+  "Q3610": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessTakingT-AAAAAAAAAAAAAAAAAAAF1g==.json",
+    "extrait": "Time for a second EBF",
+    "fait": "Un second EBF accélère le Stainless Steel",
+    "ligne": 20
+  },
+  "Q3611": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessTakingT-AAAAAAAAAAAAAAAAAAAF1g==.json",
+    "extrait": "pollution will be very high with two EBFs",
+    "fait": "Deux EBF polluent beaucoup",
+    "ligne": 20
+  },
+  "Q3612": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/OilDrillingRig-AAAAAAAAAAAAAAAAAAALqw==.json",
+    "extrait": "It becomes difficult to use Steam as the only power source",
+    "fait": "En MV, la vapeur seule devient difficile",
+    "ligne": 24
+  },
+  "Q3613": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/BasicCracking-AAAAAAAAAAAAAAAAAAALsQ==.json",
+    "extrait": "To crack the fuels, they must not be sulfuric",
+    "fait": "Désulfurer avant de craquer",
+    "ligne": 20
+  },
+  "Q3614": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/EarlyEthylene-AAAAAAAAAAAAAAAAAAALsg==.json",
+    "extrait": "severely steam-crack Refinery Gas",
+    "fait": "Ethylene : craquage sévère du Refinery Gas à la vapeur",
+    "ligne": 20
+  },
+  "Q3615": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/SulfuricAcid-AAAAAAAAAAAAAAAAAAALsw==.json",
+    "extrait": "give back Diluted Sulfuric Acid",
+    "fait": "Hydrogen Sulfide et eau : Diluted Sulfuric Acid, à distiller",
+    "ligne": 20
+  },
+  "Q3616": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/MoreHydrogen-AAAAAAAAAAAAAAAAAAALtQ==.json",
+    "extrait": "Build at least an MV one to continue",
+    "fait": "Hydrogen : Electrolyzer MV au moins",
+    "ligne": 20
+  },
+  "Q3617": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/SimpleDistillati-AAAAAAAAAAAAAAAAAAALqA==.json",
+    "extrait": "only one of the fractions can be obtained at a time",
+    "fait": "Distillery : une seule fraction à la fois",
+    "ligne": 20
+  },
+  "Q3618": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/Diesel-AAAAAAAAAAAAAAAAAAALtw==.json",
+    "extrait": "the optimal choice all the way up to EV",
+    "fait": "Le Diesel tient jusqu’en EV",
+    "ligne": 20
+  },
+  "Q3619": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/MoreOilOptions-AAAAAAAAAAAAAAAAAAALuA==.json",
+    "extrait": "The Oilberry crop can produce it indefinitely",
+    "fait": "Sources renouvelables de pétrole",
+    "ligne": 20
+  },
+  "Q3620": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TimetoDrillforOi-AAAAAAAAAAAAAAAAAAAC_Q==.json",
+    "extrait": "remember to protect them (and their power sources!) from rain",
+    "fait": "Protéger le Fluid Drilling Rig de la pluie",
+    "ligne": 20
+  },
+  "Q3621": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TimetoDrillforOi-AAAAAAAAAAAAAAAAAAAC_Q==.json",
+    "extrait": "using a seismic prospector",
+    "fait": "Chercher le gisement avec un Seismic Prospector",
+    "ligne": 20
+  },
+  "Q3622": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/WelcometotheChur-AAAAAAAAAAAAAAAAAAAIXQ==.json",
+    "extrait": "Benzene is made from Wood Tar",
+    "fait": "La voie du bois : Benzene tiré du Wood Tar",
+    "ligne": 20
+  },
+  "Q3623": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/ConduitProbe-uNAVBi_eSNy8pRBGcjgHkg==.json",
+    "extrait": "copy its settings",
+    "fait": "Conduit Probe : copier les réglages d’une connexion",
+    "ligne": 20
+  },
+  "Q3624": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/ImprovingConduit-AAAAAAAAAAAAAAAAAAAAiA==.json",
+    "extrait": "By using filters and speed upgrades",
+    "fait": "Conduits : filtres et améliorations de vitesse",
+    "ligne": 20
+  },
+  "Q3625": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/PipesPipesEveryw-AAAAAAAAAAAAAAAAAAAGyA==.json",
+    "extrait": "allow you to prioritize destinations",
+    "fait": "Restrictive Item Pipes : détourner le trop-plein",
+    "ligne": 20
+  },
+  "Q3626": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/BetterThanBarrel-AAAAAAAAAAAAAAAAAAAC1w==.json",
+    "extrait": "you can only access the contents from the front",
+    "fait": "Tiroirs : accès à la main par l’avant, automatisation par toutes les faces",
+    "ligne": 24
+  },
+  "Q3627": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/ControllingYourD-AAAAAAAAAAAAAAAAAAAJaA==.json",
+    "extrait": "Now that you have MV Circuits and Stainless Steel",
+    "fait": "Drawer Controller : circuits MV et Stainless Steel",
+    "ligne": 24
+  },
+  "Q3628": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/ControllingYourD-AAAAAAAAAAAAAAAAAAAJaA==.json",
+    "extrait": "place your Controller last",
+    "fait": "Poser le Drawer Controller en dernier",
+    "ligne": 24
+  },
+  "Q3629": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/TooManyItemsImpo-AAAAAAAAAAAAAAAAAAAJbg==.json",
+    "extrait": "will be automatically voided for you",
+    "fait": "Void Upgrade : le surplus est détruit",
+    "ligne": 20
+  },
+  "Q3630": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HandleLogisticsw-mZBBLGPDQQGDVfcT_wh9AQ==/TheBackboneofthe-Ig-vbx9-R2alDVAybPGzLA==.json",
+    "extrait": "placed in the MV tier",
+    "fait": "Logistics Pipes : prévu pour MV",
+    "ligne": 20
+  },
+  "Q3631": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HandleLogisticsw-mZBBLGPDQQGDVfcT_wh9AQ==/TheBackboneofthe-Ig-vbx9-R2alDVAybPGzLA==.json",
+    "extrait": "Do NOT form junctions with the Unrouted Transport Pipes",
+    "fait": "Logistics Pipes : pas de croisement en Unrouted Transport Pipe",
+    "ligne": 20
+  },
+  "Q3632": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HandleLogisticsw-mZBBLGPDQQGDVfcT_wh9AQ==/GetThoseMachines-N8isBrjBRNe-3f-IHVymDg==.json",
+    "extrait": "do NOT use auto-output",
+    "fait": "Logistics Pipes : couper la sortie automatique des machines",
+    "ligne": 20
+  },
+  "Q3633": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HandleLogisticsw-mZBBLGPDQQGDVfcT_wh9AQ==/CraftingonDemand-8CwALDydSAaz9GGQm5tB-g==.json",
+    "extrait": "get a crafting module",
+    "fait": "Logistics Pipes : fabrication à la demande",
+    "ligne": 20
+  },
+  "Q3634": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/BetterTools-AAAAAAAAAAAAAAAAAAAHdg==.json",
+    "extrait": "Vanadiumsteel head parts with Damascus Steel rods",
+    "fait": "Marteau MV : tête en Vanadiumsteel, manche en Damascus Steel",
+    "ligne": 20
+  },
+  "Q3635": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/SometimesLifeisS-AAAAAAAAAAAAAAAAAAAIQA==.json",
+    "extrait": "Now that you are MV, you can make an Adventure Backpack",
+    "fait": "Adventure Backpack dès MV",
+    "ligne": 20
+  },
+  "Q3636": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/SometimesLifeisS-AAAAAAAAAAAAAAAAAAAIQA==.json",
+    "extrait": "same slot as the Coal Jetpack and the Copterpack",
+    "fait": "Sac et Copterpack prennent le même emplacement",
+    "ligne": 20
+  },
+  "Q3637": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/CopterpackMoreHo-AAAAAAAAAAAAAAAAAAACig==.json",
+    "extrait": "the first jetpack with a hover mode",
+    "fait": "Copterpack : vol stationnaire, plafond Y 200, plusieurs carburants",
+    "ligne": 20
+  },
+  "Q3638": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/GettingAround-bAal8kZ3R8eRTwaHgbYkKA==/StepAssistant-AAAAAAAAAAAAAAAAAAAG8w==.json",
+    "extrait": "allow the wearer to step up a single block",
+    "fait": "Piston Boots : saut, vitesse et marche automatique",
+    "ligne": 24
+  },
+  "Q3639": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/DislocatorInhibi-epVKHW7jSUiiLW4BPCqv9g==.json",
+    "extrait": "up to 16 blocks",
+    "fait": "Dislocator Inhibitor : limite l’aimant autour de la base",
+    "ligne": 20
+  },
+  "Q3640": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/PassiveChunkload-AAAAAAAAAAAAAAAAAAAEnA==.json",
+    "extrait": "Passive anchors will run for 1 hour off of an ender pearl",
+    "fait": "Passive Anchor : 3 × 3 chunks, une heure par ender pearl",
+    "ligne": 20
+  },
+  "Q3641": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/Plantballs-AAAAAAAAAAAAAAAAAAAC2w==.json",
+    "extrait": "you end up with an EU deficit",
+    "fait": "Trop d’overclock sur une chaîne de carburant la rend déficitaire",
+    "ligne": 20
+  },
+  "Q3642": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/SafetyFirst-AAAAAAAAAAAAAAAAAAAIcQ==.json",
+    "extrait": "Machines don",
+    "fait": "Pluie, surtension et câbles : les causes d’explosion",
+    "ligne": 20
+  },
+  "Q3643": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/EBFTime-AAAAAAAAAAAAAAAAAAAATQ==.json",
+    "extrait": "will void the currently-running recipe",
+    "fait": "EBF à court d’énergie : la recette est perdue",
+    "ligne": 25
+  },
+  "Q3644": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/TantalumOre-AAAAAAAAAAAAAAAAAAAHKw==.json",
+    "extrait": "You can find Tantalite at Y 20-30",
+    "fait": "Tantalite : Y 20-30, Overworld et Nether",
+    "ligne": 20
+  },
+  "Q3645": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/ElectrolyzingAll-AAAAAAAAAAAAAAAAAAAAfg==.json",
+    "extrait": "biome with tons of Terracotta",
+    "fait": "La Terracotta se transforme en Aluminium",
+    "ligne": 20
+  },
+  "Q3646": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/MVSteamTurbine-AAAAAAAAAAAAAAAAAAAAWQ==.json",
+    "extrait": "not a great idea to stay here",
+    "fait": "Vapeur en MV : possible, déconseillé",
+    "ligne": 20
+  },
+  "Q3647": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/Tier2MV-AAAAAAAAAAAAAAAAAAAEfA==.json",
+    "extrait": "Sending MV to an LV machine causes it to explode",
+    "fait": "Du MV fait exploser une machine LV et fondre un câble LV",
+    "ligne": 32
+  },
+  "C3706": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Cupronickel.getMolten(144L)).duration(15 * SECONDS).eut(TierEU.RECIPE_MV)",
+    "fait": "Kanthal Coil Block : Assembler MV",
+    "ligne": 8298
+  },
+  "C3707": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": "ItemList.GalliumArsenideCrystalSmallPart.get(1))",
+    "fait": "Boule de silicium : un petit cristal de Gallium Arsenide",
+    "ligne": 397
+  },
+  "C3708": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".duration(20 * SECONDS).eut(TierEU.RECIPE_MV).addTo(assemblerRecipes);",
+    "fait": "Fluid Drilling Rig : Assembler MV",
+    "ligne": 688
+  },
+  "Q3648": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/EBFTime-AAAAAAAAAAAAAAAAAAAATQ==.json",
+    "extrait": "enable fluid voiding in the EBF controller",
+    "fait": "EBF : une recette à sortie de fluide veut une Output Hatch ou la destruction du fluide",
+    "ligne": 25
+  },
+  "W3600": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
+    "titre": "Journal des changements de la 2.8.4 à la 2.9.0",
+    "consulte": "2026-12-23",
+    "fait": "Nouveautés 2.9 : pose des tiroirs vers le haut ou le bas, recettes d’Assembler des Dynamo Hatches jusqu’en MV, Raw Silicon à l’EBF affaibli, signal redstone sur les Item Conduits, mods CropsNH et VendingMachine"
+  }
+}
