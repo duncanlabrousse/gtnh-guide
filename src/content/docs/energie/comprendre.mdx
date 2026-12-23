@@ -1,0 +1,301 @@
+---
+title: "Comprendre l'énergie"
+description: "Tension, ampères, pertes, câbles, overclock, Energy Hatches, explosions, puis vapeur, RF, IC2 et AE : la page de référence sur l'énergie dans GTNH 2.9.3."
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : lire un chiffre d'énergie, choisir le bon câble et la bonne hatch, et relier les autres mods au courant GregTech.
+- **Tier conseillé** : tous. Les exemples sont en HV et en EV.
+- **Prérequis** : aucun. Pour poser la ligne bloc par bloc, va sur [Alimentation](/montages/alimentation/).
+- **À retenir** : trop de tension détruit. Trop d'ampères offerts ne détruit que le câble.<Ref id="Q12000 C2212" />
+
+## Tension, ampères, EU/t
+
+L'EU est l'unité d'énergie. Un tick dure un vingtième de seconde.
+
+- **La tension** est la taille d'un paquet, en EU.
+- **L'ampère** (A) est un paquet par tick.
+- **La puissance** est le produit des deux, en EU/t.
+
+*Calcul : 3 A en EV = 3 × 2 048 = 6 144 EU/t.*
+
+| Tier | Nom | EU par ampère | Recette de ce tier, au plus |
+|---|---|---|---|
+| ULV | Ultra Low Voltage | 8 | 7 |
+| LV | Low Voltage | 32 | 30 |
+| MV | Medium Voltage | 128 | 120 |
+| HV | High Voltage | 512 | 480 |
+| **EV** | Extreme Voltage | 2 048 | 1 920 |
+| IV | Insane Voltage | 8 192 | 7 680 |
+| LuV | Ludicrous Voltage | 32 768 | 30 720 |
+| ZPM | ZPM Voltage | 131 072 | 122 880 |
+| UV | Ultimate Voltage | 524 288 | 491 520 |
+| UHV | Highly Ultimate Voltage | 2 097 152 | 1 966 080 |
+| UEV | Extremely Ultimate Voltage | 8 388 608 | 7 864 320 |
+| UIV | Insanely Ultimate Voltage | 33 554 432 | 31 457 280 |
+| UMV | Mega Ultimate Voltage | 134 217 728 | 125 829 120 |
+| UXV | Extended Mega Ultimate Voltage | 536 870 912 | 503 316 480 |
+| MAX | Maximum Voltage | 2 147 483 640 | environ 2 milliards |
+
+*Sources : <Ref id="C2200 C12000 C12001 C12017" />.* Chaque tier vaut quatre fois le précédent, sauf MAX. La dernière colonne vaut 30/32 de la tension.<Ref id="C12001" /> Cette marge couvre les pertes. C'est un usage : quelques recettes prennent une autre valeur, et NEI fait foi.
+
+## Câbles
+
+### Lequel prendre
+
+| Tier | Câble isolé, en 1x | Ampères | Perte par bloc et par ampère | Source |
+|---|---|---|---|---|
+| LV | Tin | 1 | 1 | <Ref id="C12002" /> |
+| MV | Copper | 1 | 2 | <Ref id="C12011" /> |
+| MV | Annealed Copper | 1 | 1 | <Ref id="C12003" /> |
+| HV | Gold | 3 | 2 | <Ref id="C2204" /> |
+| HV | Electrum | 2 | 1 | <Ref id="C12004" /> |
+| HV | Blue Alloy | 2 | 1 | <Ref id="C12005" /> |
+| EV | Aluminium | 1 | 1 | <Ref id="C2201" /> |
+| EV | Black Steel | 4 | 1 | <Ref id="C2203" /> |
+| EV | TPV-Alloy | 6 | 1 | <Ref id="C12006" /> |
+| IV | Platinum | 2 | 1 | <Ref id="C2205" /> |
+| IV | Tungsten | 6 | 2 | <Ref id="C12007" /> |
+| LuV | Niobium-Titanium | 4 | 2 | <Ref id="C12008" /> |
+| ZPM | Naquadah | 4 | 2 | <Ref id="C12009" /> |
+| UV | Naquadah Alloy | 6 | 4 | <Ref id="C12010" /> |
+
+Un câble accepte toute tension inférieure ou égale à la sienne.<Ref id="C2211" />
+
+### Ampérage par épaisseur
+
+L'épaisseur multiplie l'ampérage. La perte par ampère ne change pas.<Ref id="C2206 C2207" />
+
+| Câble EV | 1x | 2x | 4x | 8x | 12x | 16x |
+|---|---|---|---|---|---|---|
+| Aluminium | 1 A | 2 A | 4 A | 8 A | 12 A | 16 A |
+| Black Steel | 4 A | 8 A | 16 A | 32 A | 48 A | 64 A |
+| TPV-Alloy | 6 A | 12 A | 24 A | 48 A | 72 A | 96 A |
+
+Un fil nu (wire) blesse quand le courant passe.<Ref id="C12012" /> Dans cette liste, il perd aussi le double du câble isolé. Isole toujours tes lignes. <Conseil />
+
+### Supraconducteurs
+
+Un fil supraconducteur fini ne perd rien en route. Son fil de base, lui, perd énormément : 64 EU par bloc et par ampère en IV.<Ref id="C9531" /> Ampérages et recettes : [Supraconducteurs](/avance/supraconducteurs/). En EV, garde-les pour les recettes. Du Black Steel suffit pour la base. <Conseil />
+
+### La perte à la sortie d'un bloc
+
+Le câble n'est pas la seule perte. Chaque bloc qui émet du courant paie un surplus par ampère : générateur, Transformer, Battery Buffer, Dynamo Hatch.<Ref id="C12013" />
+
+| Tier | LV | MV | HV | EV | IV | LuV |
+|---|---|---|---|---|---|---|
+| Surplus par ampère | 1 EU | 2 EU | 4 EU | 8 EU | 16 EU | 32 EU |
+| Part du courant | 3,1 % | 1,6 % | 0,8 % | 0,4 % | 0,2 % | 0,1 % |
+
+*Calcul, EV : 8 ÷ 2 048 = 0,4 %.* En LV, trois buffers en série coûtent donc près de 10 %. En EV, tu peux l'oublier.
+
+## Transformers
+
+| Bloc | Abaisseur | Élévateur | Source |
+|---|---|---|---|
+| Transformer | 1 A → 4 A | 4 A → 1 A | <Ref id="C2215 C2216" /> |
+| Hi-Amp Transformer | 4 A → 16 A | 16 A → 4 A | <Ref id="Q2206" /> |
+| Power Transformer | 16 A → 64 A | 64 A → 16 A | <Ref id="C12014 C12016" /> |
+| Power Transformer, demi-mode au tournevis | 8 A → 32 A | 32 A → 8 A | <Ref id="C12015" /> |
+
+La grande face reçoit la tension haute. Le Soft Mallet inverse le sens.<Ref id="C2217" /> Ne l'inverse jamais avec des câbles branchés : débranche, casse, repose.<Ref id="Q12001" />
+
+## Overclock
+
+Une machine plus puissante que la recette la fait plus vite. C'est l'overclock. Chaque tier d'écart multiplie les EU/t par 4.<Ref id="C12020" />
+
+| Type | Durée par tier | EU par recette | Source |
+|---|---|---|---|
+| Normal, dit 2/4 | ÷ 2 | × 2 | <Ref id="C12021 Q12002" /> |
+| Parfait, dit 4/4 | ÷ 4 | Inchangé | <Ref id="C12022" /> |
+| Fusion, dit 2/2 | ÷ 2 pour EU/t × 2 | Inchangé | <Ref id="C12027 Q12005" /> |
+
+Exemple : une recette HV de 480 EU/t et 20 s, dans une machine EV.
+
+| | EU/t | Durée | Total |
+|---|---|---|---|
+| Sans overclock | 480 | 20 s | 192 000 EU |
+| Overclock normal | 1 920 | 10 s | 384 000 EU |
+| Overclock parfait | 1 920 | 5 s | 192 000 EU |
+
+*Calcul : 480 × 400 ticks ; 1 920 × 200 ; 1 920 × 100.*
+
+**Qui a l'overclock parfait ?** Entre autres le Large Chemical Reactor, l'IsaMill et la Circuit Assembly Line.<Ref id="C12024 C12026 C12025" /> Un four à coils en gagne un par tranche de 1 800 K au-dessus de la recette.<Ref id="C12023" />
+
+**Ce que ça change pour toi.** Overclocke sans compter dans un Large Chemical Reactor. Ailleurs, préfère les recettes en parallèle ou une seconde machine : même débit, moitié moins d'EU. <Conseil />
+
+## Energy Hatches des multiblocs
+
+Une Energy Hatch normale tire 2 A.<Ref id="C2227" /> Mais un multibloc ordinaire ne compte pas toujours les deux :
+
+- **Une seule hatch normale : 1 A utile.**<Ref id="C12030" /> Le second ampère sert à remplir la réserve.
+- **Deux hatches : tous les ampères comptent**, donc 4 A.<Ref id="C12031" /> Quatre ampères font un ampère du tier au-dessus : tu gagnes un overclock.<Ref id="C12033" />
+- **La tension retenue est la moyenne.**<Ref id="C12032" /> Ne mélange pas deux tiers.
+- **Une recette peut dépasser d'un tier la tension des hatches**, si la puissance totale suffit.<Ref id="C12034 C12035" />
+
+<Flux id="flux-energie-hatches" legende="Quelle Energy Hatch poser sur un multibloc ordinaire." />
+
+| Hatches | Puissance utile | Recette la plus haute |
+|---|---|---|
+| 1 hatch HV | 512 EU/t | HV |
+| 2 hatches HV | 2 048 EU/t | EV |
+| 1 hatch EV | 2 048 EU/t | EV |
+| 2 hatches EV | 8 192 EU/t | IV |
+| 1 hatch EV 4A | 8 192 EU/t | IV |
+| 1 hatch EV 16A | 32 768 EU/t | IV |
+
+*Calcul : 2 hatches HV = 2 × 2 A × 512 = 2 048 EU/t.* La quête de l'Electric Blast Furnace utilise déjà cette règle, avec deux hatches LV.<Ref id="Q12004" />
+
+Des machines font exception. Les machines TecTech comptent 1 A par hatch normale.<Ref id="C10112" /> L'[Assembly Line](/avance/assembly-line/) a ses propres règles.
+
+### Hatches 4A, 16A et 64A
+
+Elles existent dès l'EV, mais tous les multiblocs ne les acceptent pas. Lis l'infobulle du contrôleur :
+
+- « Supports Multi-Amp Hatches! » : multi-ampères seulement.<Ref id="C12038" />
+- « Supports Multi-Amp and Laser Hatches! » : les deux.<Ref id="C12039" />
+- Rien : hatches normales.
+
+Certaines machines refusent alors toute seconde Energy Hatch.<Ref id="C12040" /> Une hatch 4A peut tirer 5 A : elle prend un quart de plus pour compenser les pertes.<Ref id="C12037" /> Prends un câble qui les porte. Prix et recettes : [Stocker et transporter](/energie/stocker-et-transporter/).
+
+## Explosions et incendies
+
+| Cause | Effet | Source |
+|---|---|---|
+| Tension trop haute dans une machine | Explosion immédiate | <Ref id="C2214" /> |
+| Tension trop haute dans un câble | Le câble brûle | <Ref id="C2211" /> |
+| Trop d'ampères dans un câble | Le câble brûle après un court délai | <Ref id="C2212 C2213" /> |
+| Pluie sur une machine | Feu, ou explosion une fois sur dix | <Ref id="C12050 C12056 C12057" /> |
+| Orage sur une machine | Explosion | <Ref id="C12051" /> |
+| Feu contre une machine | Explosion | <Ref id="C12052" /> |
+| Machine cassée sans Wrench | Explosion | <Ref id="C12053" /> |
+| Multibloc qui produit plus que ses Dynamo Hatches | Explosion | <Ref id="C5229" /> |
+
+La pluie est tirée au sort une fois sur 1 000 par tick : en moyenne toutes les 50 secondes.<Ref id="C12056" /> Pluie, orage et feu ne font exploser qu'une machine chargée à un cinquième au moins.<Ref id="C12055" />
+
+:::caution[Une explosion en entraîne d'autres]
+La machine qui explose envoie sa réserve dans les câbles, en paquets IV.<Ref id="C12054" /> Tout ce qui est sous l'IV sur cette ligne risque de suivre. Sépare tes ateliers par des Battery Buffers ou des Transformers. <Conseil />
+:::
+
+## Les autres énergies
+
+<Flux id="flux-energie-conversions" legende="Les conversions actives dans le pack. Aucune flèche ne ramène le RF vers l'EU." />
+
+| Énergie | Mod | Conversion | Pour toi |
+|---|---|---|---|
+| Vapeur | GregTech, Railcraft | 0,5 EU par litre, fois le rendement<Ref id="C12068" /> | Facultatif en EV |
+| Vapeur surchauffée | GregTech | 1 EU par litre, fois le rendement<Ref id="C12067" /> | Utile avec le nucléaire |
+| EU d'IC2 | IndustrialCraft 2 | Même unité | Utile pour les réacteurs |
+| RF | EnderIO, Forestry, Gendustry | 1 EU donne 3,6 RF<Ref id="C12060" /> | Utile pour quelques machines |
+| AE | Applied Energistics 2 | 1 EU donne 2 AE<Ref id="C13" /> | Indispensable |
+| LP | Blood Magic | Aucune ici | Voir [Blood Magic](/mods/blood-magic/) |
+| Mana | Botania | Aucune ici | Voir [Botania](/mods/botania/) |
+| Vis | Thaumcraft | Aucune ici | Voir [Thaumcraft](/thaumcraft/debuter/) |
+
+### Vapeur
+
+Une Steam Turbine simple tire 3 EU de 6 litres, plus un litre par tier.<Ref id="C5200 C5201" /> Une Large HP Steam Turbine prend la vapeur surchauffée et rend de la vapeur normale : place une Large Steam Turbine derrière.<Ref id="C12067" /> Voir [Gaz et turbines](/energie/gaz-et-turbines/) et [Nucléaire et fusion](/energie/nucleaire-et-fusion/).
+
+### EU d'IC2
+
+Un câble GregTech alimente une machine IC2, et accepte le courant d'une source IC2.<Ref id="C12064 C12065" /> La tension supportée par chaque machine IC2 est à vérifier dans NEI.
+
+### RF
+
+Un câble GregTech touche un bloc RF et l'alimente : aucun convertisseur à fabriquer.<Ref id="C12062 C12063" /> Le retour est coupé : le RF ne redevient jamais de l'EU.<Ref id="C12061" /> Les moteurs et générateurs RF ne servent donc pas à ta base GregTech.
+
+Le branchement direct marche mal : un bloc RF peut avaler un paquet entier pour 1 RF.<Ref id="Q12006" /> Place un **Capacitor Bank** d'EnderIO entre les deux.<Ref id="Q12006 Q12007" />
+
+<Schema id="energie-rf" legende="Le câble GregTech remplit le Capacitor Bank. Un Energy Conduit d'EnderIO distribue ensuite le RF aux machines." />
+
+- Le Basic Capacitor Bank garde 1 000 000 RF.<Ref id="C12069" /> *Calcul : 1 000 000 ÷ 3,6 ≈ 278 000 EU.*
+- L'Energy Conduit de base passe 640 RF/t.<Ref id="C12070" /> *Calcul : 640 ÷ 3,6 ≈ 178 EU/t.*
+- Tu en auras besoin pour la Centrifuge de Forestry et pour les machines Gendustry.<Ref id="Q12013 Q12007" />
+
+### AE
+
+L'Energy Acceptor convertit l'EU en AE, sans tester la tension.<Ref id="C2242" /> Le RF y entre à 0,5 AE pour 1 RF.<Ref id="C12066" /> Passer par le RF perd donc un dixième : *1 EU → 3,6 RF → 1,8 AE, au lieu de 2*. Branche l'EU en direct. Le montage est dans [Alimentation](/montages/alimentation/).
+
+### LP, mana, vis
+
+- **LP** : l'énergie de Blood Magic. Elle vit dans le réseau de ton orbe.<Ref id="Q12012" />
+- **Mana et vis** : les énergies de Botania et de Thaumcraft. Elles ne passent pas dans un câble.
+- Seul pont à connaître : le Magic Energy Converter brûle des objets magiques pour faire de l'EU.<Ref id="C12071" /> Tu peux l'ignorer. <Conseil />
+
+## Mesurer sa consommation
+
+| Outil | Ce qu'il montre | Quand |
+|---|---|---|
+| Viser un câble | Débit et moyenne sur 20 ticks, en EU/t et en ampères<Ref id="C12075" /> | Tout de suite, gratuit |
+| GT EU Meter | Câbles et machines<Ref id="Q12008" /> | Dès le LV : Steel, Copper, verre et un Cupronickel Coil Block<Ref id="C12076" /> |
+| Portable Scanner | Machines en détail<Ref id="Q12009" /> | MV |
+| Energy Detector Cover | Signal redstone selon la réserve<Ref id="C12078" /> | LV<Ref id="C12077" /> |
+| Power Goggles | Réserve du Lapotronic Supercapacitor à l'écran<Ref id="Q12011" /> | Un Sensor IV<Ref id="C12079" /> |
+
+L'Energy Detector Cover démarre un générateur quand la batterie descend. C'est le plus rentable de la liste. <Conseil />
+
+## Dimensionner en cinq étapes
+
+1. **Liste les recettes qui tournent ensemble**, avec leurs EU/t après overclock.
+2. **Additionne**, puis ajoute le réseau ME.
+3. **Ajoute un quart de marge** pour les pertes et la recharge. <Conseil />
+4. **Divise par la tension de la ligne**, arrondis au-dessus. Tu as les ampères du câble principal.
+5. **Vérifie chaque branche** avec les ampères tirés : 2 A par Energy Hatch.<Ref id="C2227" />
+
+Exemple en EV :
+
+| Poste | EU/t |
+|---|---|
+| 2 Electric Blast Furnaces à 1 920 | 3 840 |
+| 4 machines HV à 480 | 1 920 |
+| Réseau ME de 750 AE/t<Ref id="C13" /> | 375 |
+| **Total** | **6 135** |
+| Avec un quart de marge | 7 669 |
+
+*Calcul : 7 669 ÷ 2 048 = 3,7, donc 4 A EV, soit 8 192 EU/t de production.* Un câble Black Steel 1x les porte.<Ref id="C2203" /> Ses 50 premiers blocs perdent 4 × 1 × 50 = 200 EU/t.
+
+La source se choisit dans [Quelle énergie à quel tier](/energie/choisir/).
+
+## Recommandé
+
+<Recommande>
+- **Deux Energy Hatches du même tier** sur chaque multibloc ordinaire.<Ref id="C12030 C12031" />
+- **Du Black Steel pour la ligne EV.** 4 A en 1x pour 1 de perte.<Ref id="C2203" />
+- **Un toit sur toutes les machines**, et rien d'inflammable autour.<Ref id="C12050 C12052" />
+- **Un Capacitor Bank devant tout bloc RF.**<Ref id="Q12006" />
+- **La Wrench pour démonter.**<Ref id="C12053" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Une seule Energy Hatch EV pour une recette IV.** La puissance manque.<Ref id="C12030 C12035" />
+- **Une hatch HV à côté d'une hatch EV.** La moyenne baisse la tension retenue.<Ref id="C12032" />
+- **Overclocker un four sans chaleur en trop.** Chaque tier double l'énergie par lingot.<Ref id="C12021" />
+- **Un fil nu dans un couloir.**<Ref id="C12012" />
+- **Produire du RF en espérant de l'EU.**<Ref id="C12061" />
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Que faire |
+|---|---|---|
+| Un multibloc s'arrête en pleine recette | Le courant a manqué<Ref id="C12036" /> | Les ingrédients sont perdus :<Ref id="Q12003" /> pose un buffer devant |
+| Alerte dans le chat et sur la carte | Coupure d'un multibloc<Ref id="Q12010" /> | Va lire le contrôleur |
+| Recette refusée avec une hatch du bon tier | 1 A utile seulement<Ref id="C12030" /> | Ajoute une seconde hatch |
+| Une machine en bout de ligne ne reçoit rien | La perte atteint la tension<Ref id="C2210" /> | Monte la tension ou raccourcis |
+| Tout explose après une seule erreur | Paquets IV dans les câbles<Ref id="C12054" /> | Sépare les ateliers |
+| Une machine Forestry vide la ligne | RF branché en direct<Ref id="Q12006" /> | Capacitor Bank |
+
+## Sources
+
+<Sources />

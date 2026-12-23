@@ -1,0 +1,139 @@
+{
+  "lsc-minimal": {
+    "alt": "Lapotronic Supercapacitor de quatre étages. Deux étages de casings portent le contrôleur et la Maintenance Hatch devant, une Energy Hatch à l’ouest, un Dynamo Hatch à l’est. Au-dessus, neuf condensateurs entourés de verre, puis un toit de verre.",
+    "symboles": {
+      "b": "casing",
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "N": "hatch-energie:o",
+      "O": "hatch-energie:e",
+      "c": "coil",
+      "g": "tank"
+    },
+    "noms": {
+      "b": "Lapotronic Super Capacitor Casing",
+      "K": "Lapotronic Supercapacitor",
+      "N": "Energy Hatch",
+      "O": "Dynamo Hatch",
+      "c": "Lapotron Capacitor (EV)",
+      "g": "Verre au choix",
+      "e": "Câble EV"
+    },
+    "vues": [
+      {
+        "titre": "Le plus petit modèle, 5 × 5 × 4",
+        "etages": [
+          [
+            "..bbbbb..",
+            "..bbbbb..",
+            "eeNbbbOee",
+            "..bbbbb..",
+            "..bbKmb.."
+          ],
+          [
+            "..bbbbb..",
+            "..bbbbb..",
+            "..bbbbb..",
+            "..bbbbb..",
+            "..bbbbb.."
+          ],
+          [
+            "..ggggg..",
+            "..gcccg..",
+            "..gcccg..",
+            "..gcccg..",
+            "..ggggg.."
+          ],
+          [
+            "..ggggg..",
+            "..ggggg..",
+            "..ggggg..",
+            "..ggggg..",
+            "..ggggg.."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 0.8,
+            "y": 1.7,
+            "z": 2.5,
+            "texte": "Entrée"
+          },
+          {
+            "x": 8.2,
+            "y": 1.7,
+            "z": 2.5,
+            "texte": "Sortie"
+          }
+        ]
+      }
+    ]
+  },
+  "pss-minimal": {
+    "alt": "Power Sub-Station de quatre étages, fermée de casings. Le contrôleur est au centre de la face avant, au rez-de-chaussée. Une Energy Hatch à l’ouest, un Dynamo Hatch à l’est, et deux étages de neuf cellules à l’intérieur.",
+    "symboles": {
+      "b": "casing",
+      "K": "controleur-multibloc:s",
+      "N": "hatch-energie:o",
+      "O": "hatch-energie:e",
+      "c": "coil"
+    },
+    "noms": {
+      "b": "Sub-Station External Casing",
+      "K": "Power Station Control Node",
+      "N": "Energy Hatch",
+      "O": "Dynamo Hatch",
+      "c": "Vanadium Redox Power Cell (EV)",
+      "e": "Câble EV"
+    },
+    "vues": [
+      {
+        "titre": "Le plus petit modèle, 5 × 5 × 4",
+        "etages": [
+          [
+            "..bbbbb..",
+            "..bbbbb..",
+            "eeNbbbOee",
+            "..bbbbb..",
+            "..bbKbb.."
+          ],
+          [
+            "..bbbbb..",
+            "..bcccb..",
+            "..bcccb..",
+            "..bcccb..",
+            "..bbbbb.."
+          ],
+          [
+            "..bbbbb..",
+            "..bcccb..",
+            "..bcccb..",
+            "..bcccb..",
+            "..bbbbb.."
+          ],
+          [
+            "..bbbbb..",
+            "..bbbbb..",
+            "..bbbbb..",
+            "..bbbbb..",
+            "..bbbbb.."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 0.8,
+            "y": 1.7,
+            "z": 2.5,
+            "texte": "Entrée"
+          },
+          {
+            "x": 8.2,
+            "y": 1.7,
+            "z": 2.5,
+            "texte": "Sortie"
+          }
+        ]
+      }
+    ]
+  }
+}

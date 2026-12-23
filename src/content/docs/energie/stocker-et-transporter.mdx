@@ -1,0 +1,244 @@
+---
+title: "Stocker et transporter l'énergie"
+description: "Batteries, Battery Buffers, Energy Buffer, Lapotronic Supercapacitor, Power Sub-Station, hatches multi-ampères, lasers et réseau sans fil dans GTNH 2.9.3 : prix, pertes et ordre."
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : garder de l'énergie d'avance, et l'amener aux machines sans la perdre.
+- **Tier conseillé** : Battery Buffer dès le LV, multibloc de stockage en fin d'EV ou en IV.
+- **Prérequis** : les règles du courant, dans [Comprendre l'énergie](/energie/comprendre/).
+- **À retenir** : en EV, un Huge Battery Buffer suffit. Le premier grand stockage attend deux circuits LuV.<Ref id="C12220" />
+
+Le câblage bloc par bloc est dans [Alimentation](/montages/alimentation/).
+
+## Quel stockage, à quel moment
+
+<Flux id="flux-stockage-tier" legende="L'ordre conseillé. Les chiffres sont détaillés plus bas." />
+
+| Stockage | Capacité | Tient 8 192 EU/t pendant | Perte permanente |
+|---|---|---|---|
+| Huge Battery Buffer HV, 16 batteries au Lithium | 25,6 millions | 2 min 36 | Aucune |
+| Huge Battery Buffer EV, 16 batteries au Lithium | 102,4 millions | 10 min | Aucune |
+| Energy Buffer EV<Ref id="C12212" /> | 512 millions | 52 min | Aucune |
+| Lapotronic Supercapacitor, 9 condensateurs EV | 540 millions | 55 min | 3 EU/t |
+| Power Sub-Station, 18 cellules EV | 1,8 milliard | 3 h 03 | 26 EU/t avec des hatches HV |
+| Lapotronic Supercapacitor, 9 condensateurs IV | 5,4 milliards | 9 h 09 | 31 EU/t |
+
+*Calculs : capacité ÷ 8 192 ÷ 20 secondes. 16 × 1,6 million = 25,6 millions. 16 × 6,4 millions = 102,4 millions. 9 × 60 millions = 540 millions. 18 × 100 millions = 1,8 milliard. Perte du Supercapacitor : 1 % ÷ 1 728 000 ticks. Perte de la Sub-Station : 512 × 5 % = 25,6.*<Ref id="C2228 C2229 C2232 C2235 C2236 C2237" />
+
+Combien viser ? Une heure de ta consommation laisse le temps de réparer une panne. <Conseil />
+
+## Batteries
+
+| Tier | Batterie au Lithium | Autre choix | Source |
+|---|---|---|---|
+| LV | Small Lithium Battery, 100 000 | | <Ref id="C12200" /> |
+| MV | Medium Lithium Battery, 400 000 | | <Ref id="C12201" /> |
+| HV | Large Lithium Battery, 1,6 million | | <Ref id="C12202" /> |
+| EV | Quad Cell Lithium Battery, 6,4 millions | Small Sunnarium Battery, 6,4 millions | <Ref id="C12203 C12207" /> |
+| IV | | Lapotronic Energy Orb, 100 millions | <Ref id="C12204" /> |
+| LuV | | Lapotronic Energy Orb Cluster, 1 milliard | <Ref id="C12205" /> |
+| ZPM | | Energy Module, 10 milliards | <Ref id="C12206" /> |
+
+- **Batterie HV** : 32 Lithium Dust dans une coque vide, à la Canning Machine.<Ref id="C12209" />
+- **Batterie EV** : 4 batteries HV du même type, 2 câbles Gold 4x, 2 circuits HV et 1 High Voltage Transformer.<Ref id="C12208" />
+- **Orbe IV** : 24 Engraved Lapotron Chips et 8 plaques de Platinum, en Cleanroom.<Ref id="C12228" />
+
+Ne vise pas l'orbe pour remplir un buffer : garde-le pour un condensateur IV, qui stocke six fois plus.<Ref id="C2229 C12204" />
+
+Une batterie posée dans une machine sert aussi de petite réserve.<Ref id="Q12206" />
+
+## Battery Buffers
+
+Un Battery Buffer sort 1 A et accepte 2 A par batterie.<Ref id="C2220 C2221" /> Les batteries fixent donc le débit autant que la capacité.
+
+| Batteries EV | Sortie | Entrée | Câble de sortie |
+|---|---|---|---|
+| 4 | 8 192 EU/t | 8 A | Black Steel 1x |
+| 9 | 18 432 EU/t | 18 A | Black Steel 4x |
+| 16 | 32 768 EU/t | 32 A | Black Steel 4x |
+
+*Calcul : 16 × 2 048 = 32 768. Un câble Black Steel porte 4 A en 1x, 16 A en 4x.*<Ref id="C2203 C2206" />
+
+**Prix d'un Huge Battery Buffer EV** : 1 Hull EV, 4 fils Aluminium 16x et 1 coffre.<Ref id="C12210" /> Le buffer coûte peu, ce sont les batteries qui comptent : 16 batteries EV en demandent 64 en HV.<Ref id="C12208" />
+
+Vide, il garde une petite réserve propre : 64 fois la tension par case.<Ref id="C12211" />
+
+**Quand le quitter.** Dès que tu veux plus d'une heure d'avance, ou plus de 16 A sur une seule ligne. <Conseil />
+
+### Energy Buffer : tu peux l'ignorer
+
+Ce bloc de GT++ stocke 512 millions d'EU en EV, sans batterie. Il est transportable et sort de 1 à 16 A.<Ref id="C12212 C12214 Q12203" />
+Son prix casse l'intérêt : 4 Energy Cores EV, 4 circuits EV, des tiges d'Arcanite et 80 lingots d'Inconel-625, à l'Assembler EV.<Ref id="C12213" /> Il sert surtout à un chantier dans une autre dimension. <Conseil />
+
+L'AFSU d'IC2 stocke 1 milliard, mais perd une part de sa réserve quand tu la déplaces.<Ref id="Q12200 Q12201" /> Ignore-la aussi. <Conseil />
+
+## Lapotronic Supercapacitor
+
+C'est le meilleur investissement à long terme : tu gardes le contrôleur et le socle, tu changes les condensateurs. <Conseil />
+
+<Schema id="lsc-minimal" legende="Le plus petit modèle, avec un étage de neuf condensateurs. Les hatches vont dans les deux étages du socle." />
+
+### Forme
+
+1. **Socle** : deux étages de 5 × 5. Le contrôleur est au centre de la face avant, tout en bas.<Ref id="C12225" />
+2. **Hatches** : dans le socle seulement. Il doit garder 17 casings au moins.<Ref id="C12224" />
+3. **Étages** : 9 condensateurs entourés de 16 blocs de verre, de 1 à 47 étages.<Ref id="C12226 C2233" />
+4. **Toit** : 25 blocs de verre.
+5. **Verre** : 3 tiers au plus sous le meilleur condensateur.<Ref id="C10133" />
+
+### Prix du plus petit modèle
+
+<Flux id="flux-lsc-pieces" legende="Ce qu'il faut fabriquer. Le vrai verrou est le circuit LuV." />
+
+| Bloc | Quantité | Prix |
+|---|---|---|
+| Contrôleur | 1 | 4 Lapotron Crystals, 2 puces PIC, 2 circuits LuV, 1 casing<Ref id="C12220" /> |
+| Casing | 46 | 4 plaques Tantalum, 2 cadres et 2 longues tiges Tungstensteel, 1 bloc de Lapis<Ref id="C12221" /> |
+| Lapotron Capacitor (EV) | 5 à 9 | 1 Lapotron Crystal, 4 plaques et 4 vis de Lapis<Ref id="C12222" /> |
+| Verre | 41 | 16 autour, 25 au toit |
+| Energy Hatch, Dynamo Hatch, Maintenance Hatch | 1 de chaque | Voir plus bas |
+
+*Calcul, casings : 50 positions − 1 contrôleur − 3 hatches = 46, plus 1 dans le contrôleur. Soit 188 plaques de Tantalum et 94 cadres de Tungstensteel. Lapotron Crystals : 4 + 9 = 13.*
+
+- Un Lapotron Crystal se fait à l'Assembler EV, avec 2 circuits HV.<Ref id="C12227" />
+- Un circuit LuV se fait dès l'EV : c'est le Nano Mainframe, en Cleanroom.<Ref id="C4329 C4330" /> Passe d'abord la fusée de tier 2, qui en demande 8.<Ref id="Q4004" />
+- Cinq condensateurs sur neuf suffisent : la moitié des places peut rester vide.<Ref id="C2234" /> Les autres prennent un Empty Capacitor.
+
+### Faire grandir
+
+| Condensateur | Par bloc | 1 étage | Perte par étage | Pièce chère |
+|---|---|---|---|---|
+| EV | 60 millions<Ref id="C2228" /> | 540 millions | 3 EU/t | Lapotron Crystal |
+| IV | 600 millions<Ref id="C2229" /> | 5,4 milliards | 31 EU/t | Lapotronic Energy Orb<Ref id="C12223" /> |
+| LuV | 6 milliards<Ref id="C10130" /> | 54 milliards | 313 EU/t | Orb Cluster, Osmiridium<Ref id="C10137" /> |
+| ZPM | 60 milliards<Ref id="C10131" /> | 540 milliards | 3 125 EU/t | à vérifier dans NEI |
+| UV | 600 milliards<Ref id="C10132" /> | 5 400 milliards | 31 250 EU/t | à vérifier dans NEI |
+
+*Calcul : 5,4 milliards × 1 % ÷ 1 728 000 = 31 EU/t.*<Ref id="C2232" /> La perte dépend de la capacité, pas du contenu. Ne construis pas dix étages pour en remplir un.
+
+Tu peux mélanger les tiers. Remplace les condensateurs par étage. L'Unpackager rend le cristal d'un condensateur retiré.<Ref id="Q12208" />
+
+Chaque problème de maintenance augmente la perte.<Ref id="C10135" /> Dans le code, un seul problème la double. La quête parle de 20 %.<Ref id="Q12202" /> Répare donc sans attendre.
+
+## Power Sub-Station
+
+<Schema id="pss-minimal" legende="Le plus petit modèle : deux étages de neuf cellules, enfermés dans les casings. Pas de Maintenance Hatch." />
+
+- **Forme** : 5 × 5, de 4 à 18 de haut, 9 cellules par étage de cellules.<Ref id="C12234 C10121 C10122" /> Contrôleur au centre de la face avant, en bas.<Ref id="C12235" />
+- **Hatches** : sur n'importe quel casing, du HV au tier des cellules.<Ref id="C10124" />
+- **Cellules** : toutes du même tier.<Ref id="C10123" />
+- **Maintenance** : aucune.<Ref id="C10125" />
+
+| Bloc | Quantité au minimum | Prix unitaire |
+|---|---|---|
+| Power Station Control Node | 1 | 1 LFTR Control Circuit, 2 casings, 1 cellule EV, 5 plaques d'Incoloy<Ref id="C12230" /> |
+| LFTR Control Circuit | 1, dans le contrôleur | 1 circuit LuV et 1 Field Generator HV<Ref id="C12231" /> |
+| Sub-Station External Casing | 79 | 4 vis Titanium, 4 plaques Incoloy-020, 1 cadre Incoloy-MA956<Ref id="C12232" /> |
+| Vanadium Redox Power Cell (EV) | 18 | 4 plaques denses de Lead, 4 circuits HV, 2 fils supraconducteurs HV, 1 Half Complete Casing II, 16 000 L d'oxygène<Ref id="C12233" /> |
+
+*Calcul, casings : 25 + 16 + 16 + 25 = 82 positions, moins 1 contrôleur et 2 hatches = 79. Circuits HV : 18 × 4 = 72. Oxygène : 18 × 16 000 = 288 000 L.*
+
+La perte dépend de la **tension** des hatches, pas du débit.<Ref id="C2237" /> Avec des hatches HV, elle est de 26 EU/t. Avec des hatches EV, de 102. Avec des hatches IV, de 410.
+
+### Laquelle choisir
+
+| Ton cas | Choix |
+|---|---|
+| Tu veux un seul stockage pour toute la partie | Lapotronic Supercapacitor |
+| Tu ne veux jamais de maintenance | Power Sub-Station<Ref id="C10125" /> |
+| Tu veux passer au sans fil plus tard | Lapotronic Supercapacitor<Ref id="C10149" /> |
+
+**Le choix par défaut** : le Lapotronic Supercapacitor. Il demande 13 cristaux au lieu de 79 casings en alliage et 18 cellules, et les tiers suivants multiplient sa capacité par 10, contre 4 pour l'autre.<Ref id="C2229 C10120" /> <Conseil />
+
+La comparaison jusqu'à l'UV est dans [TecTech et lasers](/avance/tectech-et-lasers/).
+
+## Hatches : entrer et sortir
+
+La capacité ne sert à rien si le débit manque. Un Dynamo Hatch normal sort 1 A. En EV, cela fait 2 048 EU/t.
+
+| Bloc EV | Prix | Recette |
+|---|---|---|
+| Energy Hatch 4A | Energy Hatch EV, 2 fils Aluminium 4x, 2 plaques Titanium, 1 lingot de Nichrome<Ref id="C12240" /> | HV |
+| Dynamo Hatch 4A | Dynamo Hatch EV, mêmes ajouts<Ref id="C12241" /> | HV |
+| Dynamo Hatch 16A | Version 4A, 1 Extreme Voltage Transformer, 2 fils Aluminium 8x, 4 plaques Titanium, 4 lingots de Nichrome<Ref id="C12242" /> | HV |
+| Dynamo Hatch 64A | Version 16A, 1 Power Transformer, 2 fils Aluminium 12x, 6 plaques Titanium, 16 lingots de Nichrome<Ref id="C12243" /> | HV |
+
+L'Extreme Voltage Transformer demande un câble Tungsten.<Ref id="C12245" /> Le prix du Power Transformer est à vérifier dans NEI.
+
+- **Un Dynamo Hatch 4A va partout** où va le normal.<Ref id="Q12204" /> Au-delà de 4 A, un multibloc ordinaire refuse.<Ref id="C5230" />
+- **Le Lapotronic Supercapacitor accepte 16A, 64A et lasers.**<Ref id="Q12205" />
+- **Une sortie multi-ampères demande le câble qui va avec.** 16 A EV passent dans un Black Steel 4x.<Ref id="C2203" />
+
+Pour débuter : une Energy Hatch 4A et un Dynamo Hatch 4A. Le tout passe 8 192 EU/t, soit une base EV entière. <Conseil />
+
+## Transporter
+
+| Moyen | Quand | Perte | Prix |
+|---|---|---|---|
+| Câble Black Steel | EV | 1 EU par bloc et par ampère<Ref id="C2203" /> | Faible |
+| Monter d'un tier, puis abaisser | Au-delà de 50 blocs <Conseil /> | Quatre fois moins d'ampères<Ref id="Q2205" /> | 2 Transformers |
+| Fil supraconducteur | IV et au-delà | Aucune en route | Élevé, voir [Supraconducteurs](/avance/supraconducteurs/) |
+| Laser | UV | 1 EU par ampère réglé, chaque seconde<Ref id="C10096" /> | Très élevé |
+| Sans fil | UIV | 1 000 000 EU/t par condensateur UHV<Ref id="C10136" /> | Très élevé |
+
+*Calcul, 100 blocs pour 8 192 EU/t : en EV, 4 A × 1 × 100 = 400 EU/t, soit 4,9 %. En IV, par du Platinum, 1 A × 1 × 100 = 100 EU/t, soit 1,2 %.*<Ref id="C2205" />
+
+**Les lasers en bref.** Une source, un tuyau en ligne droite, une cible du même tier.<Ref id="C10091 C10093" /> Rien à faire avant l'UV. Règles et montage : [TecTech et lasers](/avance/tectech-et-lasers/).
+
+### Le réseau sans fil
+
+Chaque équipe a une réserve d'EU commune, sans câble.<Ref id="C10143" />
+
+| Pièce | Rôle | Débit | Recette |
+|---|---|---|---|
+| Wireless Energy Hatch | Alimente un multibloc | 2 A en continu, versés toutes les 100 s<Ref id="C10140 C10141" /> | UIV<Ref id="C10144" /> |
+| Wireless Energy Cover | Alimente une machine simple | 2 A en continu, versés toutes les 100 s<Ref id="C12250" /> | UMV<Ref id="C12251" /> |
+| Lapotronic Supercapacitor | Remplit et vide la réserve | Rééquilibrage toutes les 5 min<Ref id="C10146" /> | Condensateur UHV requis<Ref id="C10149" /> |
+
+Le Wireless Energy Cover coûte une hatch sans fil du même tier et un Active Transformer.<Ref id="C12251" /> En EV, retiens une seule chose : ton Supercapacitor d'aujourd'hui servira encore ce jour-là.
+
+Le Wireless Charger de GT++ n'a rien à voir : il recharge ton armure et tes outils à distance.<Ref id="Q12207" />
+
+## Recommandé
+
+<Recommande>
+- **En EV : un Huge Battery Buffer et 16 Quad Cell Lithium Batteries.**<Ref id="C12203 C12210" />
+- **Mettre de côté 2 Nano Mainframes** après la fusée, pour le Supercapacitor.<Ref id="C12220 C4329" />
+- **Deux Dynamo Hatches 4A sur un Supercapacitor** : une branche par moitié de base. <Conseil />
+- **Un Battery Buffer réservé au réseau ME**, même derrière un Supercapacitor.<Ref id="C2222" />
+- **Une Energy Detector Cover sur la réserve**, pour lancer les générateurs quand elle baisse. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Des buffers en série.** Chaque étage réémet le courant et paie sa perte.<Ref id="Q2201" />
+- **Une Power Sub-Station avec des hatches IV pour stocker peu.** La taxe suit la tension, même au repos.<Ref id="C2236 C2237" />
+- **Un Supercapacitor géant et vide.** La perte suit la capacité.<Ref id="C2232" />
+- **Un Dynamo Hatch 1 A en sortie d'un grand stockage.** Il étrangle toute la base.
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Que faire |
+|---|---|---|
+| La batterie est pleine et les machines ralentissent | Pas assez d'ampères en sortie<Ref id="C2220" /> | Ajoute des batteries ou un Dynamo Hatch 4A |
+| Le câble brûle derrière le nouveau stockage | Sortie plus forte que le câble<Ref id="C2212" /> | Compte les ampères de la hatch |
+| Le Supercapacitor ne se forme pas | Trop de places vides, ou verre trop faible<Ref id="C2234 C10133" /> | Remplis la moitié des places, change le verre |
+| Il refuse une hatch laser | Verre sous l'UV<Ref id="C10134" /> | Verre UV partout |
+| La Sub-Station ne se forme pas | Cellules de deux tiers, ou hatch hors limites<Ref id="C10123 C10124" /> | Un seul tier de cellules |
+| La réserve baisse sans rien alimenter | Maintenance<Ref id="C10135" /> | Répare |
+
+## Sources
+
+<Sources />

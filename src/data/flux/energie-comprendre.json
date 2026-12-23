@@ -1,0 +1,160 @@
+{
+  "flux-energie-hatches": {
+    "titre": "Choisir ses Energy Hatches",
+    "alt": "Si une seule hatch du bon tier suffit, elle donne 1 A utile. Pour monter d’un tier, pose deux hatches, puis une hatch multi-ampères si la machine l’accepte.",
+    "noeuds": {
+      "r": {
+        "t": "Recette choisie",
+        "s": "EU/t lus dans NEI",
+        "g": "entree"
+      },
+      "q1": {
+        "t": "1 A des hatches suffit ?",
+        "g": "choix"
+      },
+      "un": {
+        "t": "1 Energy Hatch",
+        "s": "1 A utile",
+        "g": "sortie"
+      },
+      "q2": {
+        "t": "4 A suffisent ?",
+        "g": "choix"
+      },
+      "deux": {
+        "t": "2 Energy Hatches",
+        "s": "même tier, 4 A",
+        "g": "sortie"
+      },
+      "q3": {
+        "t": "Multi-ampères accepté ?",
+        "s": "lis l’infobulle",
+        "g": "choix"
+      },
+      "multi": {
+        "t": "1 hatch 16A ou 64A",
+        "s": "dès l’EV",
+        "g": "sortie"
+      },
+      "tier": {
+        "t": "2 hatches du tier supérieur",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "r",
+        "q1"
+      ],
+      [
+        "q1",
+        "un",
+        "oui"
+      ],
+      [
+        "q1",
+        "q2",
+        "non"
+      ],
+      [
+        "q2",
+        "deux",
+        "oui"
+      ],
+      [
+        "q2",
+        "q3",
+        "non"
+      ],
+      [
+        "q3",
+        "multi",
+        "oui"
+      ],
+      [
+        "q3",
+        "tier",
+        "non"
+      ]
+    ]
+  },
+  "flux-energie-conversions": {
+    "titre": "D’une énergie à l’autre",
+    "alt": "La vapeur et le courant IC2 deviennent de l’EU. L’EU devient de l’AE par l’Energy Acceptor, ou du RF au contact d’un bloc RF. Le RF ne redevient pas de l’EU.",
+    "noeuds": {
+      "vap": {
+        "t": "Vapeur",
+        "s": "0,5 EU par litre",
+        "g": "entree"
+      },
+      "ic2": {
+        "t": "Source IC2",
+        "s": "même unité",
+        "g": "entree"
+      },
+      "turb": {
+        "t": "Turbine à vapeur"
+      },
+      "eu": {
+        "t": "EU GregTech",
+        "s": "dans les câbles",
+        "g": "produit"
+      },
+      "acc": {
+        "t": "Energy Acceptor"
+      },
+      "cap": {
+        "t": "Capacitor Bank",
+        "s": "EnderIO"
+      },
+      "ae": {
+        "t": "AE",
+        "s": "1 EU = 2 AE",
+        "g": "sortie"
+      },
+      "rf": {
+        "t": "RF",
+        "s": "1 EU = 3,6 RF",
+        "g": "sortie"
+      },
+      "gt": {
+        "t": "Machines GregTech",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "vap",
+        "turb"
+      ],
+      [
+        "turb",
+        "eu"
+      ],
+      [
+        "ic2",
+        "eu"
+      ],
+      [
+        "eu",
+        "acc"
+      ],
+      [
+        "eu",
+        "cap"
+      ],
+      [
+        "eu",
+        "gt"
+      ],
+      [
+        "acc",
+        "ae"
+      ],
+      [
+        "cap",
+        "rf"
+      ]
+    ]
+  }
+}

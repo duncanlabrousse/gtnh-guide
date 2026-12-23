@@ -1,0 +1,534 @@
+{
+  "C12000": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "33_554_432L",
+    "fait": "Tensions UV à UXV : UHV 2 097 152, UEV 8 388 608, UIV 33 554 432, UMV 134 217 728, UXV 536 870 912, puis MAX",
+    "ligne": 93
+  },
+  "C12001": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": ".multiply(BigInteger.valueOf(30))",
+    "fait": "Recettes : 30/32 de la tension du tier, soit 480 EU/t en HV et 1 920 en EV",
+    "ligne": 105
+  },
+  "C12002": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Tin)",
+    "fait": "Câble Tin : LV, perte 1, 1 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 97
+  },
+  "C12003": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.AnnealedCopper)",
+    "fait": "Câble Annealed Copper : MV, perte 1, 1 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 155
+  },
+  "C12004": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Electrum)",
+    "fait": "Câble Electrum : HV, perte 1, 2 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 181
+  },
+  "C12005": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.BlueAlloy)",
+    "fait": "Câble Blue Alloy : HV, perte 1, 2 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 197
+  },
+  "C12006": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.TPV)",
+    "fait": "Câble TPV : EV, perte 1, 6 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 247
+  },
+  "C12007": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Tungsten)",
+    "fait": "Câble Tungsten : IV, perte 2, 6 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 282
+  },
+  "C12008": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.NiobiumTitanium)",
+    "fait": "Câble Niobium-Titanium : LuV, perte 2, 4 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 308
+  },
+  "C12009": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Naquadah)",
+    "fait": "Câble Naquadah : ZPM, perte 2, 4 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 334
+  },
+  "C12010": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.NaquadahAlloy)",
+    "fait": "Câble Naquadah Alloy : UV, perte 4, 6 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 344
+  },
+  "C12011": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Copper)",
+    "fait": "Câble Copper : MV, perte 2, 1 A en 1x (réglages aux lignes suivantes du même bloc)",
+    "ligne": 147
+  },
+  "C12012": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTECable.java",
+    "extrait": "GTUtility.applyElectricityDamage(livingEntity, voltage, amperage);",
+    "fait": "Un fil nu sous tension blesse",
+    "ligne": 205
+  },
+  "C12013": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "long outputVoltage = Math.max(oldOutput, oldOutput + (1L << voltageTier));",
+    "fait": "Chaque bloc qui émet du courant paie un surplus par ampère : 1 EU en LV, doublé à chaque tier",
+    "ligne": 470
+  },
+  "C12014": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEWetTransformer.java",
+    "extrait": "return getBaseMetaTileEntity().isAllowedToWork() ? 64 : 16;",
+    "fait": "Power Transformer : 64 A en sortie, 16 A inversé",
+    "ligne": 100
+  },
+  "C12015": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEWetTransformer.java",
+    "extrait": "return getBaseMetaTileEntity().isAllowedToWork() ? 32 : 8;",
+    "fait": "Power Transformer en demi-mode, au tournevis : 32 A en sortie, 8 A inversé",
+    "ligne": 98
+  },
+  "C12016": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.blockmachines.wettransformer.name=%1$s Power Transformer",
+    "fait": "Nom exact : Power Transformer",
+    "ligne": 342
+  },
+  "C12017": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.voltage_names.ultimate_extended_mega_voltage=Extended Mega Ultimate Voltage",
+    "fait": "Noms des tiers, tels qu’affichés en jeu",
+    "ligne": 9120
+  },
+  "C12020": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "protected double eutIncreasePerOC = 4;",
+    "fait": "Overclock : EU/t × 4 par tier",
+    "ligne": 33
+  },
+  "C12021": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "protected double durationDecreasePerOC = 2;",
+    "fait": "Overclock normal : durée ÷ 2 par tier",
+    "ligne": 35
+  },
+  "C12022": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "this.durationDecreasePerOC = 4;",
+    "fait": "Overclock parfait : durée ÷ 4 par tier",
+    "ligne": 136
+  },
+  "C12023": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "HEAT_OVERCLOCK_THRESHOLD = 1800;",
+    "fait": "Four à coils : un overclock parfait par tranche de 1 800 K en trop",
+    "ligne": 86
+  },
+  "C12024": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "return new ProcessingLogic().enablePerfectOverclock();",
+    "fait": "Large Chemical Reactor : overclock parfait",
+    "ligne": 157
+  },
+  "C12025": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/tileentities/multis/MTECircuitAssemblyLine.java",
+    "extrait": "}.enablePerfectOverclock();",
+    "fait": "Circuit Assembly Line : overclock parfait",
+    "ligne": 381
+  },
+  "C12026": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/processing/MTEIsaMill.java",
+    "extrait": "}.enablePerfectOverclock();",
+    "fait": "IsaMill : overclock parfait",
+    "ligne": 563
+  },
+  "C12027": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/overclockdescriber/FusionOverclockDescriber.java",
+    "extrait": "return 2.0;",
+    "fait": "Fusion Reactor : EU/t × 2 et durée ÷ 2 par overclock",
+    "ligne": 36
+  },
+  "C12030": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "boolean useSingleAmp = !debugEnergyPresent && mEnergyHatches.size() == 1 && mExoticEnergyHatches.isEmpty();",
+    "fait": "Multibloc : une seule Energy Hatch normale ne compte que pour 1 A",
+    "ligne": 1176
+  },
+  "C12031": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "logic.setAvailableAmperage(useSingleAmp ? 1 : getMaxInputAmps());",
+    "fait": "Multibloc : avec plusieurs hatches, tous les ampères comptent",
+    "ligne": 1178
+  },
+  "C12032": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "logic.setAvailableVoltage(getAverageInputVoltage());",
+    "fait": "Multibloc : la tension retenue est la moyenne des hatches",
+    "ligne": 1177
+  },
+  "C12033": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "logic.setAmperageOC(true);",
+    "fait": "Multibloc : les ampères en trop servent à overclocker",
+    "ligne": 1179
+  },
+  "C12034": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "protected int maxTierSkip = 1;",
+    "fait": "Une recette peut dépasser d’un tier la tension des hatches",
+    "ligne": 23
+  },
+  "C12035": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/ParallelHelper.java",
+    "extrait": "result = CheckRecipeResultRegistry.insufficientPower(tRecipeEUt);",
+    "fait": "La puissance totale des hatches doit couvrir la recette",
+    "ligne": 401
+  },
+  "C12036": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "stopMachine(ShutDownReasonRegistry.POWER_LOSS);",
+    "fait": "Un multibloc privé de courant en pleine recette s’arrête",
+    "ligne": 1086
+  },
+  "C12037": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchEnergyMulti.java",
+    "extrait": "return Amperes + (Amperes >> 2);",
+    "fait": "Energy Hatch multi-ampères : tire jusqu’à 25 % d’ampères en plus pour compenser les pertes",
+    "ligne": 143
+  },
+  "C12038": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.MBTT.SupportMultiAmp=Supports Multi-Amp Hatches!",
+    "fait": "Mention de l’infobulle : hatches multi-ampères acceptées",
+    "ligne": 1951
+  },
+  "C12039": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.MBTT.SupportAny=Supports Multi-Amp and Laser Hatches!",
+    "fait": "Mention de l’infobulle : hatches multi-ampères et laser acceptées",
+    "ligne": 1953
+  },
+  "C12040": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "one_energy_hatch_on_laser=Only one energy hatch if using Multi-Amp or Laser Hatches",
+    "fait": "Message d’erreur : une seule Energy Hatch si elle est multi-ampères ou laser",
+    "ligne": 3626
+  },
+  "C12050": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:machineRainExplosions=true",
+    "fait": "Machines sous la pluie : dégâts actifs dans le pack",
+    "ligne": 389
+  },
+  "C12051": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:machineThunderExplosions=true",
+    "fait": "Machines à l’orage : explosions actives",
+    "ligne": 392
+  },
+  "C12052": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:machineFireExplosions=true",
+    "fait": "Machine à côté du feu : explosion active",
+    "ligne": 377
+  },
+  "C12053": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:machineNonWrenchExplosions=true",
+    "fait": "Machine démontée sans Wrench : explosion active",
+    "ligne": 386
+  },
+  "C12054": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "IEnergyConnected.Util.emitEnergyToNetwork(V[5], Math.max(1, getStoredEU() / V[5]), this);",
+    "fait": "Une machine qui explose envoie sa réserve dans les câbles en paquets IV",
+    "ligne": 1392
+  },
+  "C12055": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "getUniversalEnergyStored() >= getUniversalEnergyCapacity() / 5",
+    "fait": "Pluie, feu, orage : l’explosion demande une réserve d’au moins un cinquième",
+    "ligne": 1366
+  },
+  "C12056": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (getRandomNumber(1000) != 0 || !isRainPossible()) {",
+    "fait": "Pluie : un tirage sur 1 000 par tick",
+    "ligne": 523
+  },
+  "C12057": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (getRandomNumber(10) == 0) {",
+    "fait": "Pluie : une fois sur dix l’explosion, sinon le feu",
+    "ligne": 531
+  },
+  "C12060": {
+    "depot": "pack",
+    "fichier": "config/GregTech/OverpoweredStuff.cfg",
+    "extrait": "I:howMuchRFWith100EUInInput=360",
+    "fait": "100 EU donnent 360 RF",
+    "ligne": 11
+  },
+  "C12061": {
+    "depot": "pack",
+    "fichier": "config/GregTech/OverpoweredStuff.cfg",
+    "extrait": "B:inputRF=false",
+    "fait": "Pas de conversion de RF en EU",
+    "ligne": 17
+  },
+  "C12062": {
+    "depot": "pack",
+    "fichier": "config/GregTech/OverpoweredStuff.cfg",
+    "extrait": "B:outputRF=true",
+    "fait": "Conversion d’EU en RF active",
+    "ligne": 20
+  },
+  "C12063": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/graphs/GenerateNodeMapPower.java",
+    "extrait": "} else if (GregTechAPI.mOutputRF && aTileEntity instanceof IEnergyReceiver receiver) {",
+    "fait": "Un câble GregTech alimente directement un bloc RF",
+    "ligne": 79
+  },
+  "C12064": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/graphs/GenerateNodeMapPower.java",
+    "extrait": "} else if (aTileEntity instanceof IEnergySink sink) {",
+    "fait": "Un câble GregTech alimente directement une machine IC2",
+    "ligne": 66
+  },
+  "C12065": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:ic2EnergySourceCompat=true",
+    "fait": "Un câble GregTech accepte le courant d’une source IC2",
+    "ligne": 169
+  },
+  "C12066": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "D:ThermalExpansion=0.5",
+    "fait": "1 RF = 0,5 AE",
+    "ligne": 373
+  },
+  "C12067": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbineHPSteam.java",
+    "extrait": "tEU = totalFlow;",
+    "fait": "Large HP Steam Turbine : 1 EU par litre, avant le rendement du rotor ; elle rend de la vapeur normale (lignes suivantes)",
+    "ligne": 139
+  },
+  "C12068": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbineSteam.java",
+    "extrait": "turbine.getSteamEfficiency()) * 0.5f));",
+    "fait": "Large Steam Turbine : 0,5 EU par litre de vapeur, fois le rendement du rotor",
+    "ligne": 150
+  },
+  "C12069": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:capacitorBankTierOneMaxStorageRF=1000000",
+    "fait": "Basic Capacitor Bank : 1 000 000 RF par bloc",
+    "ligne": 775
+  },
+  "C12070": {
+    "depot": "pack",
+    "fichier": "config/enderio/EnderIO.cfg",
+    "extrait": "I:powerConduitTierOneRF=640",
+    "fait": "Energy Conduit : 640 RF/t",
+    "ligne": 841
+  },
+  "C12071": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.recipe.magicfuels=Magic Energy Converter Fuels",
+    "fait": "Le Magic Energy Converter tire des EU d’objets magiques",
+    "ligne": 2827
+  },
+  "C12075": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.waila.cable.avg=Avg (20t):",
+    "fait": "Un câble visé affiche sa moyenne sur 20 ticks",
+    "ligne": 7257
+  },
+  "C12076": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Crafting.java",
+    "extrait": "new ItemStack(ItemEuMeterGT.INSTANCE, 1),",
+    "fait": "GT EU Meter : plaques doubles de Steel, verre, câbles Copper, un Cupronickel Coil Block, trois teintures",
+    "ligne": 30
+  },
+  "C12077": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Cover_EnergyDetector.get(1))",
+    "fait": "Energy Detector Cover : un EC-Mètre IC2 et une plaque ; Assembler LV",
+    "ligne": 3148
+  },
+  "C12078": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.interact.desc.eu_batt_normal=Normal Electricity Storage (Including Batteries)",
+    "fait": "Energy Detector Cover : mesure la réserve, batteries comprises",
+    "ligne": 1393
+  },
+  "C12079": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/recipes/CraftingRecipes.java",
+    "extrait": "ItemList.Sensor_IV.get(1)",
+    "fait": "Power Goggles : 1 Sensor IV, plaques de Polytetrafluoroethylene, lentilles",
+    "ligne": 534
+  },
+  "Q12000": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/LowVoltageTransf-AAAAAAAAAAAAAAAAAAAE8g==.json",
+    "extrait": "machines don\\u0027t blow up if they are given more amps than they can consume",
+    "fait": "Trop d’ampères offerts ne fait pas exploser une machine ; trop de tension, si",
+    "ligne": 20
+  },
+  "Q12001": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/LowVoltageTransf-AAAAAAAAAAAAAAAAAAAE8g==.json",
+    "extrait": "then do not change the mode with stuff connected",
+    "fait": "Ne change pas le sens d’un Transformer branché",
+    "ligne": 20
+  },
+  "Q12002": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MultiblockRevolu-hEsmeH74S4aOOrROI1AHxQ==.json",
+    "extrait": "the machine will be 2x faster at the cost of 4x the energy",
+    "fait": "Overclock normal : 2 fois plus vite pour 4 fois plus d’EU/t",
+    "ligne": 20
+  },
+  "Q12003": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MultiblockRevolu-hEsmeH74S4aOOrROI1AHxQ==.json",
+    "extrait": "your inputs will be lost forever",
+    "fait": "Multibloc coupé en pleine recette : les ingrédients sont perdus",
+    "ligne": 20
+  },
+  "Q12004": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/EBFTime-AAAAAAAAAAAAAAAAAAAATQ==.json",
+    "extrait": "installing two LV energy hatches will overclock the EBF to MV power",
+    "fait": "Deux Energy Hatches LV donnent une puissance MV à l’EBF",
+    "ligne": 25
+  },
+  "Q12005": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PowerfulNuclearP-AAAAAAAAAAAAAAAAAAAAGg==/TheOverclockingo-AAAAAAAAAAAAAAAAAAAMdA==.json",
+    "extrait": "the Fusion Reactor\\u0027s overclock is 2/2 OC",
+    "fait": "Fusion Reactor : overclock 2/2, même énergie par recette",
+    "ligne": 20
+  },
+  "Q12006": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BuildingBetterBa-AAAAAAAAAAAAAAAAAAAADQ==/LightingUpaLarge-AAAAAAAAAAAAAAAAAAAHuw==.json",
+    "extrait": "will draw a whole EU packet for a single RF",
+    "fait": "Un bloc RF branché en direct peut avaler un paquet entier pour 1 RF : passe par un Capacitor Bank EnderIO",
+    "ligne": 24
+  },
+  "Q12007": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoBee-AAAAAAAAAAAAAAAAAAAAFA==/WelcometoBiology-AAAAAAAAAAAAAAAAAAAIIQ==.json",
+    "extrait": "provide power to an Ender IO capacitor and power these machines with RF",
+    "fait": "Machines Gendustry : un Capacitor Bank EnderIO entre le courant GregTech et elles",
+    "ligne": 20
+  },
+  "Q12008": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/ANotSoUsefulScan-pd68ySXjTD6yW1MN6x6swg==.json",
+    "extrait": "GT EU Meter will give you basic information about electricity in your cables and machines",
+    "fait": "Le GT EU Meter lit câbles et machines",
+    "ligne": 20
+  },
+  "Q12009": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AVeryUsefulScann-AAAAAAAAAAAAAAAAAAADrQ==.json",
+    "extrait": "It can hold up to 400k EU and accept 128 EU/t or less",
+    "fait": "Portable Scanner : objet MV, 400 000 EU de réserve",
+    "ligne": 28
+  },
+  "Q12010": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/PowerfailNotific-a59175-ZS16kxwUW_BCuEQ==.json",
+    "extrait": "you will receive a notification in §5chat§r",
+    "fait": "Une coupure de multibloc s’affiche dans le chat, à l’écran et sur la carte",
+    "ligne": 20
+  },
+  "Q12011": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/PowerGoggles-GvlZG9IESmW2qsEMw-hkIw==.json",
+    "extrait": "to see your energy storage straight from the HUD",
+    "fait": "Power Goggles : la réserve du Lapotronic Supercapacitor à l’écran",
+    "ligne": 20
+  },
+  "Q12012": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/PayingtheHighest-AAAAAAAAAAAAAAAAAAAAHA==/PortableBattery-AAAAAAAAAAAAAAAAAAAApA==.json",
+    "extrait": "You can draw upon the soul network for anything that needs LP",
+    "fait": "LP : l’énergie de Blood Magic, dans le réseau de l’orbe lié",
+    "ligne": 24
+  },
+  "Q12013": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/ForestryandMulti-AAAAAAAAAAAAAAAAAAAAEg==/TheCentrifuge-AAAAAAAAAAAAAAAAAAAD4g==.json",
+    "extrait": "It uses RF energy",
+    "fait": "La Centrifuge de Forestry marche en RF",
+    "ligne": 20
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "flux-stockage-tier": {
+    "titre": "Quel stockage à quel moment",
+    "alt": "En HV puis en EV, un Huge Battery Buffer suffit. Dès le premier circuit LuV disponible, le Lapotronic Supercapacitor prend la suite, puis ses condensateurs montent de tier jusqu’au réseau sans fil.",
+    "noeuds": {
+      "hv": {
+        "t": "Huge Battery Buffer HV",
+        "s": "25,6 millions d’EU",
+        "g": "entree"
+      },
+      "ev": {
+        "t": "Huge Battery Buffer EV",
+        "s": "102,4 millions d’EU"
+      },
+      "q": {
+        "t": "2 circuits LuV en trop ?",
+        "s": "Nano Mainframes",
+        "g": "choix"
+      },
+      "att": {
+        "t": "Garde les buffers",
+        "s": "ajoute un second buffer",
+        "g": "verrou"
+      },
+      "lsc": {
+        "t": "Lapotronic Supercapacitor",
+        "s": "dès 300 millions d’EU"
+      },
+      "iv": {
+        "t": "Condensateurs IV, puis LuV",
+        "s": "600 millions, 6 milliards"
+      },
+      "uhv": {
+        "t": "Condensateurs UHV",
+        "s": "mode sans fil"
+      },
+      "wl": {
+        "t": "Hatches sans fil",
+        "s": "recettes UIV",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "hv",
+        "ev"
+      ],
+      [
+        "ev",
+        "q"
+      ],
+      [
+        "q",
+        "att",
+        "non"
+      ],
+      [
+        "q",
+        "lsc",
+        "oui"
+      ],
+      [
+        "lsc",
+        "iv"
+      ],
+      [
+        "iv",
+        "uhv"
+      ],
+      [
+        "uhv",
+        "wl"
+      ]
+    ]
+  },
+  "flux-lsc-pieces": {
+    "titre": "Les pièces du Lapotronic Supercapacitor",
+    "alt": "Le contrôleur demande des Lapotron Crystals, des puces PIC et deux circuits LuV. Les casings demandent du Tantalum et du Tungstensteel. Les condensateurs EV demandent un Lapotron Crystal chacun.",
+    "noeuds": {
+      "ta": {
+        "t": "Tantalum, Tungstensteel",
+        "s": "et bloc de Lapis",
+        "g": "entree"
+      },
+      "cr": {
+        "t": "Lapotron Crystal",
+        "s": "Assembler EV",
+        "g": "entree"
+      },
+      "luv": {
+        "t": "2 circuits LuV",
+        "s": "Nano Mainframes",
+        "g": "verrou"
+      },
+      "lap": {
+        "t": "Plaques et vis de Lapis",
+        "g": "entree"
+      },
+      "cas": {
+        "t": "Casing",
+        "s": "47 pour le petit modèle"
+      },
+      "ctl": {
+        "t": "Contrôleur",
+        "s": "4 cristaux, 2 puces PIC"
+      },
+      "cap": {
+        "t": "Lapotron Capacitor (EV)",
+        "s": "1 cristal chacun"
+      },
+      "lsc": {
+        "t": "Lapotronic Supercapacitor",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "ta",
+        "cas"
+      ],
+      [
+        "cas",
+        "ctl",
+        "1"
+      ],
+      [
+        "luv",
+        "ctl"
+      ],
+      [
+        "cr",
+        "ctl",
+        "4"
+      ],
+      [
+        "cr",
+        "cap",
+        "5 à 9"
+      ],
+      [
+        "lap",
+        "cap"
+      ],
+      [
+        "cas",
+        "lsc",
+        "46"
+      ],
+      [
+        "ctl",
+        "lsc"
+      ],
+      [
+        "cap",
+        "lsc"
+      ]
+    ]
+  }
+}
