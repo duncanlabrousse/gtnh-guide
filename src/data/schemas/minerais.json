@@ -1,0 +1,32 @@
+{
+  "tri-minerais": {
+    "alt": "Un sous-réseau vert de tri. À gauche, une ME Interface d’entrée. Quatre machines en rangée et un coffre de rebut sont servis par des Storage Bus posés dessous. Une conduite d’objets ramène la sortie des machines à l’Interface. À droite, un dernier Storage Bus vise une ME Interface du réseau principal, en cyan. Une Quartz Fiber apporte l’énergie.",
+    "symboles": {
+      "J": "interface@B",
+      "u": "smart@B+storage-bus:n",
+      "v": "smart@B+storage-bus:e",
+      "K": "interface",
+      "q": "smart@B+fibre:e"
+    },
+    "noms": { "G": "Macerator, Ore Washer, Thermal Centrifuge, Macerator", "V": "Coffre de rebut", "f": "Conduite d’objets" },
+    "vues": [
+      {
+        "titre": "Trier sans passer par le réseau principal",
+        "etages": [
+          [
+            "ffffff......",
+            "J.GGGGV.....",
+            "bbuuuuuvKSDC",
+            ".......qSS.."
+          ]
+        ],
+        "etiquettes": [
+          { "x": 0.5, "y": 1.7, "z": 1.5, "texte": "Entrée des minerais" },
+          { "x": 3.6, "y": 1.9, "z": 0.4, "texte": "Retour des sorties" },
+          { "x": 4.2, "y": 1.5, "z": 2.9, "texte": "Un filtre par machine" },
+          { "x": 8.7, "y": 1.8, "z": 2.3, "texte": "Poussières → principal" }
+        ]
+      }
+    ]
+  }
+}

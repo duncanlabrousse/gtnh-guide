@@ -1,0 +1,271 @@
+---
+title: Traitement automatique des minerais
+description: Chaînes de traitement, machines simples, multiblocs et leur tier réel, extraction et tri des minerais avec AE2 en 2.9.3, avec la Bauxite en exemple chiffré.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : vider un coffre de minerais bruts et ne recevoir que des poussières utiles dans le réseau principal.
+- **Tier conseillé** : machines simples dès le HV, tri par AE2 et premiers multiblocs en EV.<Ref id="Q7400 Q17" />
+- **Prérequis** : un réseau AE2, de l'eau distillée, un Universal Macerator. Lis d'abord [Sous-réseaux](/ae2/sous-reseaux/) et [Intégrer une ligne au réseau](/lignes/integrer-au-reseau/).
+- **À retenir** : le minerai brut n'entre jamais dans le réseau principal. Il tourne dans un petit réseau à part, jusqu'à devenir une poussière.
+
+## Les étapes de base
+
+Chaque minerai a une liste ordonnée de sous-produits. Chaque machine en vise un numéro précis. Si la liste est trop courte, le dernier est repris.<Ref id="C7406" />
+
+| Étape | Machine | Entrée → sortie | Sous-produit | Durée | EU/t | Source |
+|---|---|---|---|---|---|---|
+| 1 | Macerator | Raw Ore → 2 Crushed Ore | n° 1, 5 % | 20 s | 2 | <Ref id="C7400 C7401 C7402 C7403" /> |
+| 2a | Ore Washer | Crushed → Purified Ore | n° 1, 11,11 % | 25 s à l'eau, 15 s à l'eau distillée | 15 | <Ref id="C7409 C7410 C7412 C7414 C7415" /> |
+| 2b | Chemical Bath | Crushed → Purified Ore | un métal précis, 70 ou 99 % | 40 s | 7 | <Ref id="C7427 C7429 C7430 C7431 C2054" /> |
+| 3a | Thermal Centrifuge | Crushed ou Purified → Centrifuged Ore | n° 2, 11,11 % | 25 s | 48 | <Ref id="C7416 C7417 C7418 C7419 C7420" /> |
+| 3b | Macerator | Purified Ore → Purified Dust | n° 2, 10 % | 20 s | 2 | <Ref id="C7423 C7424" /> |
+| 3c | Sifter | Purified Ore → gemmes | aucun | 40 s | 15 | <Ref id="C7433 C7434 C7435 Q7413" /> |
+| 4a | Macerator | Centrifuged Ore → Dust | n° 3, 10 % | 20 s | 2 | <Ref id="C7421 C7422" /> |
+| 4b | Centrifuge | Purified ou Impure Dust → Dust | n° 2 ou n° 1, 11,11 % | selon la masse | 5 | <Ref id="C7425 C7426" /> |
+
+Les valeurs du Macerator montent avec certains minerais, qui ont un multiplicateur propre. Un bloc de minerai broyé directement a 10 % de sous-produit au lieu de 5 %.<Ref id="C7404" />
+
+Le lavage prend **1 000 L d'eau ou 200 L d'eau distillée**.<Ref id="C7411 C7413" /> L'eau distillée est donc plus rapide et cinq fois plus économe.
+
+## Quelle chaîne pour quel minerai
+
+| Chaîne | Étapes | Sous-produits | Bon pour |
+|---|---|---|---|
+| **A. Complète** | 1, 2a, 3a, 4a | n° 1, 2 et 3 | Le cas général |
+| **B. Bain** | 1, 2b, 3a, 4a | un métal à 70 ou 99 %, puis n° 2 et 3 | Un métal précieux caché dans le minerai |
+| **C. Gemmes** | 1, 2a, 3c | n° 1 | Diamant, rubis, saphir, émeraude |
+| **D. Courte** | 1, 4b sur l'Impure Dust | n° 1 | Un minerai dont seul le métal compte |
+
+En chaîne D, le minerai passe deux fois au Macerator avant la Centrifuge : Raw Ore, puis Crushed Ore. La première poussière donne déjà le n° 1 à 10 %.<Ref id="C7407 C7408" />
+
+### Les minerais qui méritent un réglage
+
+| Minerai | Chaîne | Ce que tu gagnes, par Crushed Ore | Source |
+|---|---|---|---|
+| Sphalerite | A | Gallium Dust, 10 % à l'étape 4a | <Ref id="C7443 C7422 Q7401" /> |
+| Sphalerite | B, Sodium Persulfate | Zinc Dust, 70 % | <Ref id="C7444 C7442 C7431" /> |
+| Galena | B, Mercury | Silver Dust, 99 % | <Ref id="C7447 C7438 C7430" /> |
+| Chalcopyrite, Copper | B, Mercury | Gold Dust, 70 % | <Ref id="C7446 C7449 C7436 C7427" /> |
+| Chalcopyrite | B, Sodium Persulfate | Cobalt Dust, 70 % | <Ref id="C7445 C7439 C7431" /> |
+| Nickel | B, Mercury | 2 Platinum Metallic Powder, 70 % | <Ref id="C7448 C7437 C7427 C6976 C6975" /> |
+| Copper, Nickel | B, Sodium Persulfate | Le métal lui-même, 70 % en plus | <Ref id="C7440 C7441 C7431" /> |
+| Pentlandite | B, Sodium Persulfate | Cobalt Dust, 70 % | <Ref id="C7450 C7439 C7431" /> |
+| Gemmes | C | 45 % de gemme, 12 % de Flawless, 3 % d'Exquisite | <Ref id="C7433" /> |
+| Bauxite, Ilmenite | à part | Voir plus bas et [Ligne de rutile](/lignes/rutile/) | |
+| Minerais du groupe platine | à part | Voir [Ligne de platine](/lignes/platine/) | |
+
+Un bain prend 1 000 L de Mercury ou 100 L de Sodium Persulfate par minerai.<Ref id="C7428 C7432" /> Le Mercury n'est pas rendu : garde-le pour le platine, l'or et l'argent. <Conseil />
+
+Pour les gemmes hors de la première liste, les chances tombent à 15, 4 et 1 %.<Ref id="C7434" /> Vérifie ta gemme dans NEI.
+
+## Avec des machines simples
+
+- **Macerator** : une case de sortie de plus en HV, puis en EV, puis en IV.<Ref id="Q7400" /> Sous le HV, tu perds tous les sous-produits du broyage.
+- **Thermal Centrifuge** : elle devient intéressante avec le Macerator HV, qui lit l'étape 4a.<Ref id="Q7414" />
+- **Simple Washer** : plus rapide, mais sans sous-produit.<Ref id="Q7402" /> Garde-la pour les minerais pauvres.
+
+### Combien de chaque
+
+Pour des machines EV en chaîne A, à l'eau distillée :
+
+| Machine | Temps par objet en EV | Objets par Raw Ore | Temps par Raw Ore | Pour 1 Macerator d'entrée |
+|---|---|---|---|---|
+| Macerator, étape 1 | 2,5 s | 1 | 2,5 s | 1 |
+| Ore Washer | 1,875 s | 2 | 3,75 s | 2 |
+| Thermal Centrifuge | 6,25 s | 2 | 12,5 s | 5 |
+| Macerator, étape 4a | 2,5 s | 2 | 5 s | 2 |
+
+*Calcul : l'overclock divise la durée par 2 à chaque tier.*<Ref id="C2053 C7453" /> *2 et 15 EU/t comptent comme LV, donc 3 overclocks en EV : 20 ÷ 8 et 15 ÷ 8. 48 EU/t est une recette MV, donc 2 overclocks : 25 ÷ 4. La dernière colonne divise par 2,5 s et arrondit au-dessus.*
+
+Cette rangée traite 24 Raw Ores par minute. *Calcul : 60 ÷ 2,5.* La Thermal Centrifuge est le goulot : c'est elle qu'il faut multiplier.
+
+## Avec des multiblocs
+
+Le tier vient de la recette du contrôleur, pas du chapitre de quête.
+
+| Multibloc | Tier réel | Remplace | Gain | Source |
+|---|---|---|---|---|
+| Large Sifter | HV | Sifter | Vitesse × 5, 4 parallèles par tier, 75 % des EU | <Ref id="C7474 C7475 C7476 C7477 C7478" /> |
+| Industrial Maceration Stack | EV | Macerator | Vitesse × 1,6, 2 parallèles par tier | <Ref id="C7460 C7461 C7462" /> |
+| Ore Washing Plant | EV | Ore Washer | Vitesse × 5, 4 parallèles par tier | <Ref id="C7465 Q7403" /> |
+| Industrial Chemical Bath | EV | Chemical Bath | Vitesse × 5, 4 parallèles par tier | <Ref id="C7466 C7467 C7468" /> |
+| Large Thermal Refinery | EV | Thermal Centrifuge | Vitesse × 2,5 au moins, 8 parallèles par tier, 80 % des EU | <Ref id="C7469 C7470 C7471 C7472 C7473" /> |
+| Industrial Centrifuge | EV | Centrifuge | Vitesse × 2 à × 3, 4 à 8 parallèles par tier, 90 % des EU | <Ref id="C7479 C7480 C7481 C7482 C7483 C7484" /> |
+| Maceration Stack T2 | IV, avec des circuits LuV | le T1 | 4 fois la vitesse et les parallèles du T1 | <Ref id="C7463 C7464 Q7404" /> |
+| Integrated Ore Factory | **UHV et plus** | Toute la chaîne | Parallèles illimités, une seule machine | <Ref id="C7488 C7489 C7490 C7491 C7494" /> |
+
+L'Integrated Ore Factory n'est donc pas pour toi en EV ni en IV. Elle demande 200 L d'eau distillée et 2 L de Lubricant par minerai.<Ref id="C7492 C7493" />
+
+Ces multiblocs demandent un **Muffler Hatch** : ils polluent. Garde-les loin de la Cleanroom.<Ref id="C7485 C7486 C7487" />
+
+**Ordre d'achat en EV** : la Large Thermal Refinery d'abord, car la Thermal Centrifuge est le goulot. Puis l'Ore Washing Plant, puis la Maceration Stack. <Conseil />
+
+## Extraire
+
+| Machine | Tier réel | Zone maximale | Energy Hatch minimum | Source |
+|---|---|---|---|---|
+| Miner simple | LV, MV, HV | Rayon de 8, 16 ou 24 blocs | | <Ref id="C7517" /> |
+| Ore Drilling Plant | EV | 6 × 6 chunks (96 blocs) | MV | <Ref id="C7500 C7501 C7502 C7506 C7510" /> |
+| Ore Drilling Plant II | IV | 8 × 8 chunks (128 blocs) | HV | <Ref id="C7503 C7507 C7511" /> |
+| Ore Drilling Plant III | LuV | 12 × 12 chunks (192 blocs) | EV | <Ref id="C7504 C7508 C7512" /> |
+| Ore Drilling Plant IV | ZPM | 18 × 18 chunks (288 blocs) | IV | <Ref id="C7505 C7509 C7513" /> |
+| Void Miner I | après l'Ore Drilling Plant IV | Toute la dimension, sans creuser | | <Ref id="C7518" /> |
+
+*Calcul : largeur = 2 × rayon en chunks, puis × 16 blocs.* Le « Multiblock Miner » des quêtes est l'Ore Drilling Plant.<Ref id="Q7419" />
+
+L'Ore Drilling Plant broie déjà ses minerais et rend environ **3 fois plus de Crushed Ore** qu'un broyage normal.<Ref id="C7515" /> Tu sautes donc l'étape 1.
+
+1. Pose-la au-dessus d'un filon connu, à l'abri de la pluie.<Ref id="C7520" />
+2. Règle la zone au tournevis.<Ref id="C7519" />
+3. Fournis des Mining Pipes et du Drilling Fluid, à 2 000 L par opération.<Ref id="Q7406 C7514" />
+4. Charge son propre chunk. Elle charge la zone creusée, pas elle-même.<Ref id="Q7405" />
+5. Mets un Energy Hatch plus haut pour aller plus vite.<Ref id="Q7407" />
+6. Ajoute un Metrics Transmitter Cover pour la retrouver.<Ref id="Q7408" />
+
+Le bonus Fortune ne touche que les petits minerais.<Ref id="C7516" /> Dans une autre dimension, le Wireless Connector ne passe pas :<Ref id="C20" /> voir [Relier des bases](/ae2/relier-des-bases/).
+
+## Le tri par sous-réseau
+
+L'idée : un réseau « tuyau », où les **ME Storage Bus sont le seul stockage**.<Ref id="G902" /> Chaque bus vise une machine et n'accepte qu'une forme de minerai. Un objet qui entre va tout de suite dans la bonne machine. Sa sortie revient à l'entrée et se fait trier à nouveau.
+
+<Schema id="tri-minerais" />
+
+1. Pose une **ME Interface** d'entrée. Tout ce qui y est inséré entre dans le sous-réseau.<Ref id="G606" /> Verses-y les coffres de minerais.
+2. Pose un **ME Storage Bus** contre chaque machine, avec une **Ore Dictionary Filter Card**.<Ref id="C7530 C7531" /> Ouvre son réglage par le bouton en T.<Ref id="Q7412" />
+3. Active l'**Item Auto-Output** des machines vers une conduite d'objets qui ramène tout à l'Interface.<Ref id="C615 C616" />
+4. Pose un dernier Storage Bus contre une **ME Interface vierge du réseau principal** : c'est la seule porte de sortie.<Ref id="C900 C901" />
+5. Alimente le tout par une **Quartz Fiber**.<Ref id="Q24" />
+
+### Les filtres
+
+| Destination | Filtre | Priorité |
+|---|---|---|
+| Macerator 1 | `rawOre*` ou `ore*` | 10 |
+| Chemical Bath | `crushedGalena` ou `crushedNickel`, selon ton choix | 20 |
+| Ore Washer | `crushed* & !crushedPurified* & !crushedCentrifuged*` | 10 |
+| Sifter | `crushedPurifiedRuby` ou `crushedPurifiedDiamond`, etc. | 20 |
+| Thermal Centrifuge | `crushedPurified*` | 10 |
+| Macerator 2 | `crushedCentrifuged*` | 10 |
+| Réseau principal | `dust* & !dustImpure* & !dustPure* & !dustStone*` | 10 |
+| Coffre de rebut | aucun | 0 |
+
+Les priorités de ce tableau sont un choix de réglage, pas une règle du jeu : seul leur ordre compte. <Conseil />
+
+Pour écrire « ou » dans la carte, sépare les noms par une barre verticale.<Ref id="C7539" /> Le filtre du lavage vient de la quête.<Ref id="Q7411" /> Les autres suivent les noms de préfixes de GregTech.<Ref id="C7533 C7534 C7535 C7536 C7537 C7538" /> Pour les gemmes, ajoute `gem*` au réseau principal. Contrôle chaque nom dans NEI avant de lancer la ligne.
+
+L'insertion suit la priorité la plus haute : le bain passe avant le lavage, et le coffre de rebut ne reçoit que ce qui n'a pas trouvé de place ailleurs.<Ref id="C37" />
+
+**Canaux du schéma** : 1 Interface, 4 bus de machines, 1 coffre de rebut, 1 sortie. *Calcul : 1 + 4 + 1 + 1 = 7.* La limite sans contrôleur est de 8.<Ref id="C07" /> Avec le bain et le Sifter, tu arrives à 9 : ajoute un contrôleur au sous-réseau.
+
+### Pourquoi ça ne noie pas le réseau principal
+
+- Les formes intermédiaires n'ont aucun bus vers lui. Il ne reçoit que des poussières finies.
+- Si une machine est pleine, son bus refuse. Les objets restent en amont, jusqu'au coffre de minerais.
+- Il ne perd qu'**un canal**, celui de l'Interface de liaison.<Ref id="C29" />
+
+Attention au coffre de rebut : quand une machine est pleine, il ramasse aussi ses minerais. Donne-lui un filtre inversé ou vide-le vers l'entrée. <Conseil />
+
+**Avec des multiblocs**, le principe reste le même. Le Storage Bus vise l'Input Bus, et un Output Bus (ME) branché sur le **sous-réseau** remplace la conduite. Il prend un canal et existe dès l'EV.<Ref id="C800 C806 C828 Q800" />
+
+## Exemple : Bauxite et aluminium
+
+La veine de Bauxite existe sur la Lune, entre Y 10 et 80. Elle porte aussi de l'Ilmenite et du minerai d'Aluminium.<Ref id="C7582 C7583 C7584 C7585 C7586 Q7418" />
+
+Dans la chaîne A, la Bauxite donne un peu de Rutile et de Gallium.<Ref id="C7451 C7452" /> La voie chimique en rend bien plus.<Ref id="Q7415" />
+
+| Étape | Machine | Entrées | Sorties | Durée, tier | Source |
+|---|---|---|---|---|---|
+| 1 | Mixer, circuit 8 | 32 Crushed Bauxite, 9 Sodium Hydroxide, 4 Quicklime, 5 000 L d'eau | 8 000 L de Bauxite Slurry | 10 s, MV | <Ref id="C7550 C7551 C7552 C7589 C7553 C7554 C7555 C7556" /> |
+| 2 | Fluid Heater | 2 000 L de Bauxite Slurry | 2 000 L de Heated Bauxite Slurry | 2 s, HV | <Ref id="C7557 C7590 C7558 C7559" /> |
+| 3 | Large Chemical Reactor | 8 000 L de Heated Bauxite Slurry, 1 Aluminium Hydroxide, 5 000 L de Carbon Dioxide | 80 Alumina, 16 Bauxite Slag, 9 Sodium Carbonate, 10 Calcite, 5 000 L de Sluice Juice | 15 s, HV | <Ref id="C7560 C7561 C7562 C7563 C7587 C7588 C7564 C7565 C7566 C7567 C7568" /> |
+| 4 | Centrifuge | 1 Bauxite Slag | Rutile 100 %, Silicon Dioxide 90 %, Iron 80 %, Gallium 30 %, Quicklime 20 % | 2 s, MV | <Ref id="C7569 C7570 C7571" /> |
+| 5 | EBF, 2 054 K | 10 Alumina, 3 Carbon Dust | 4 Aluminium Ingots, 3 000 L de Carbon Dioxide | 60 s, MV | <Ref id="C7572 C7573 C7574 C7575 C7576" /> |
+
+Un bain de Sodium Persulfate avant l'étape 1 rend en plus 1 Rutile Dust, une fois sur deux.<Ref id="C2058 C2059" /> Le détail est dans [Ligne de rutile](/lignes/rutile/).
+
+Le Kanthal suffit pour l'étape 5.<Ref id="C2045" />
+
+### Bilan pour 16 Raw Bauxite
+
+| Matière | Quantité | Calcul |
+|---|---|---|
+| Crushed Bauxite | 32 | 16 × 2 |
+| Alumina | 80 | une réaction |
+| **Aluminium Ingot** | **32** | 80 ÷ 10 × 4 |
+| Carbon Dust consommé | 24 | 80 ÷ 10 × 3 |
+| **Rutile Dust** | **16** | 16 Bauxite Slag × 100 % |
+| Gallium Dust | 4,8 en moyenne | 16 × 30 % |
+| Quicklime | 3,2 rendus sur 4 | 16 × 20 % |
+| Carbon Dioxide | 24 000 L rendus pour 5 000 L pris | 8 × 3 000 |
+
+L'EBF rend assez de Carbon Dioxide pour la réaction suivante. Il faut juste amorcer la boucle.
+
+### Quelle fin pour l'Alumina
+
+| Voie | Pour 80 Alumina | Temps d'EBF | Source |
+|---|---|---|---|
+| EBF avec carbone | 32 Aluminium Ingots | 8 × 60 s = 480 s, MV | <Ref id="C7574 C7575" /> |
+| Electrolyzer, puis EBF | 32 Aluminium Dust et 48 000 L d'Oxygen, puis 32 lingots | 32 × 60 s = 1 920 s, HV, avec du Nitrogen | <Ref id="C7577 C7578 C7579 C7580 C7591" /> |
+| EBF avec 40 Cryolite Dust | 32 Aluminium Ingots | 8 × 80 s = 640 s, MV, 963 K | <Ref id="C7581" /> |
+
+*Calcul, Electrolyzer : 80 ÷ 5 = 16 passages, donc 16 × 2 poudres et 16 × 3 000 L.* Prends la voie au carbone. L'Electrolyzer ne sert que si tu cherches de l'oxygène ou de la poudre.
+
+L'Aluminium Hydroxide se tire du Sodium Aluminate.<Ref id="Q7416" /> Le Sluice Juice passe à la Centrifuge pour quelques sous-produits.<Ref id="Q7417" /> Le Rutile part vers la [ligne de titane](/montages/ligne-titane/).
+
+**Dans le tri** : ajoute un bus `crushedBauxite`, priorité 20, vers un coffre tampon. La ligne de Bauxite y prend ses lots de 32.
+
+## Plafonds et surplus
+
+Une ligne de minerais ne s'arrête jamais seule. Choisis ce qui se passe quand c'est plein.
+
+| Cas | Solution | Source |
+|---|---|---|
+| Poussière courante, à garder en quantité limitée | Super Chest avec Overflow Voiding Mode | <Ref id="C424" /> |
+| Beaucoup de poussières différentes | Cellules avec Equal Distribution Card et Overflow Void Card | <Ref id="G15 C408 C409" /> |
+| Stone Dust | Void ME Storage Cell filtrée sur `dustStone` | <Ref id="C415 C7532 Q7410" /> |
+| Sortie inutile d'un multibloc | Void Bus | <Ref id="Q7409" /> |
+| Métal rare | Aucun plafond | |
+
+Le lavage rend une Stone Dust par minerai.<Ref id="C7410" /> C'est le premier objet qui bouche une ligne : règle son sort avant de démarrer.
+
+## Recommandé
+
+<Recommande>
+- **De l'eau distillée au lavage.** 15 s au lieu de 25, et cinq fois moins d'eau.<Ref id="C7412 C7413 C7414" />
+- **Un filtre par forme de minerai, pas par métal.** Tu n'y touches plus quand un nouveau minerai arrive. <Conseil />
+- **Un coffre tampon avant la ligne.** Il absorbe un retour de mine entier. <Conseil />
+- **Les bains réservés à quelques minerais.** Commence par le Nickel et la Galena. <Conseil />
+- **Un seul Macerator par étape au début**, puis multiplie la Thermal Centrifuge.
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Verser les Raw Ores dans le réseau principal.** Chaque forme de chaque minerai y prend un type.<Ref id="C432" />
+- **Écrire un pattern pour un sous-produit à chance.** Le pattern attendrait un objet qui ne vient pas.<Ref id="Q603" />
+- **Une Void Cell sans filtre.** Elle détruit tout ce qu'elle reçoit.<Ref id="Q7410" />
+- **Le Simple Washer sur la Sphalerite ou la Galena.** Tu perds le sous-produit du lavage.<Ref id="Q7402" />
+- **Viser l'Integrated Ore Factory comme objectif d'IV.** Son contrôleur demande des composants UHV.<Ref id="C7488" />
+</AEviter>
+
+## Pièges et pannes
+
+- **La ligne se fige.** Un objet n'a pas de destination et bloque la conduite. Regarde ce qui dort dans la sortie des machines, puis ajoute un filtre.
+- **Pas de Gallium avec la Sphalerite.** Il faut la chaîne A jusqu'au bout et un Macerator HV au moins.<Ref id="C7443 Q7400" />
+- **Le Purified Ore repart au lavage.** Le filtre `crushed*` seul accepte aussi les formes lavées. Ajoute les deux exclusions.<Ref id="Q7411" />
+- **Le Storage Bus ne livre pas la machine.** Il touche la face avant : rien n'y entre.<Ref id="C618" />
+- **Tout le sous-réseau s'éteint.** Tu as posé un 9ᵉ appareil à canal sans contrôleur.<Ref id="C08" />
+- **La foreuse s'est arrêtée.** Vérifie dans l'ordre le Drilling Fluid, les Mining Pipes, le chunk et la sortie pleine.<Ref id="Q7405 Q7406" />
+
+## Sources
+
+<Sources />

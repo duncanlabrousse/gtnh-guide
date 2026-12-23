@@ -1,0 +1,1269 @@
+{
+  "C7400": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingRawOre.java",
+    "extrait": "GTUtility.mul(2, tCrushed),",
+    "fait": "Macerator : 2 Crushed Ore par Raw Ore, multipliés par le minerai",
+    "ligne": 222
+  },
+  "C7401": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingRawOre.java",
+    "extrait": ".outputChances(10000, chanceOre2, 5000)",
+    "fait": "Macerator : produit garanti, sous-produit à chance, poussière de pierre à 50 %",
+    "ligne": 239
+  },
+  "C7402": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingRawOre.java",
+    "extrait": ".duration(20 * SECONDS)",
+    "fait": "Macerator : 20 s par Raw Ore",
+    "ligne": 240
+  },
+  "C7403": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingRawOre.java",
+    "extrait": ": tPrimaryByProduct.stackSize * 5 * aMaterial.mByProductMultiplier;",
+    "fait": "Raw Ore : 5 % de sous-produit de base",
+    "ligne": 215
+  },
+  "C7404": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingOre.java",
+    "extrait": ": tPrimaryByProduct.stackSize * 10 * aMultiplier * aMaterial.mByProductMultiplier;",
+    "fait": "Bloc de minerai : 10 % de sous-produit de base",
+    "ligne": 256
+  },
+  "C7406": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtility.java",
+    "extrait": "if (aList.size() <= aIndex) return aList.get(aList.size() - 1);",
+    "fait": "Si la liste de sous-produits est trop courte, le dernier est repris",
+    "ligne": 2367
+  },
+  "C7407": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": "GTUtility.selectItemInList(0, aMaterial.mMacerateInto, aMaterial.mOreByProducts),",
+    "fait": "Crushed Ore au Macerator : sous-produit n° 1",
+    "ligne": 63
+  },
+  "C7408": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".outputChances(10000, 1000)",
+    "fait": "Crushed Ore au Macerator : 10 %",
+    "ligne": 65
+  },
+  "C7409": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": "GTUtility.selectItemInList(0, aMaterial.mMacerateInto, aMaterial.mOreByProducts),",
+    "fait": "Ore Washer : sous-produit n° 1",
+    "ligne": 81
+  },
+  "C7410": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".outputChances(100_00, 11_11, 100_00)",
+    "fait": "Ore Washer : 11,11 % de sous-produit, poussière de pierre à chaque fois",
+    "ligne": 84
+  },
+  "C7411": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".fluidInputs(Materials.Water.getFluid(1_000))",
+    "fait": "Ore Washer : 1 000 L de Water",
+    "ligne": 85
+  },
+  "C7412": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".duration(25 * SECONDS)",
+    "fait": "Ore Washer à l’eau : 25 s",
+    "ligne": 86
+  },
+  "C7413": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".fluidInputs(GTModHandler.getDistilledWater(200))",
+    "fait": "Ore Washer : 200 L de Distilled Water",
+    "ligne": 105
+  },
+  "C7414": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".duration(15 * SECONDS)",
+    "fait": "Ore Washer à l’eau distillée : 15 s",
+    "ligne": 106
+  },
+  "C7415": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".eut(TierEU.RECIPE_LV / 2)",
+    "fait": "Ore Washer : 15 EU/t",
+    "ligne": 107
+  },
+  "C7416": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": "GTUtility.selectItemInList(1, aMaterial.mMacerateInto, aMaterial.mOreByProducts),",
+    "fait": "Thermal Centrifuge sur Crushed Ore : sous-produit n° 2",
+    "ligne": 120
+  },
+  "C7417": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCrushedOre.java",
+    "extrait": "GTUtility.selectItemInList(1, aMaterial.mMacerateInto, aMaterial.mOreByProducts),",
+    "fait": "Thermal Centrifuge sur Purified Ore : sous-produit n° 2",
+    "ligne": 74
+  },
+  "C7418": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCrushedOre.java",
+    "extrait": ".outputChances(10000, 1111)",
+    "fait": "Thermal Centrifuge : 11,11 %",
+    "ligne": 76
+  },
+  "C7419": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCrushedOre.java",
+    "extrait": ".duration(25 * SECONDS)",
+    "fait": "Thermal Centrifuge : 25 s",
+    "ligne": 77
+  },
+  "C7420": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCrushedOre.java",
+    "extrait": ".eut(48)",
+    "fait": "Thermal Centrifuge : 48 EU/t",
+    "ligne": 78
+  },
+  "C7421": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCrushedOre.java",
+    "extrait": "GTUtility.selectItemInList(2, aMaterial.mMacerateInto, aMaterial.mOreByProducts),",
+    "fait": "Centrifuged Ore au Macerator : sous-produit n° 3",
+    "ligne": 54
+  },
+  "C7422": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCrushedOre.java",
+    "extrait": ".outputChances(10000, 1000)",
+    "fait": "Centrifuged Ore au Macerator : 10 %",
+    "ligne": 56
+  },
+  "C7423": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingPure.java",
+    "extrait": "GTUtility.selectItemInList(1, aMaterial.mMacerateInto, aMaterial.mOreByProducts),",
+    "fait": "Purified Ore au Macerator : sous-produit n° 2",
+    "ligne": 53
+  },
+  "C7424": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingPure.java",
+    "extrait": ".outputChances(10000, 1000)",
+    "fait": "Purified Ore au Macerator : 10 %",
+    "ligne": 55
+  },
+  "C7425": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDust.java",
+    "extrait": "aPrefix == OrePrefixes.dustRefined ? 2 : aPrefix == OrePrefixes.dustPure ? 1 : 0,",
+    "fait": "Centrifuge : sous-produit n° 1 pour l’Impure Dust, n° 2 pour la Purified Dust",
+    "ligne": 404
+  },
+  "C7426": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDust.java",
+    "extrait": ".outputChances(10000, 1111)",
+    "fait": "Centrifuge : 11,11 % de sous-produit",
+    "ligne": 567
+  },
+  "C7427": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".outputChances(10000, 7000, 4000)",
+    "fait": "Chemical Bath au Mercury : 70 % du métal visé",
+    "ligne": 152
+  },
+  "C7428": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".fluidInputs(Materials.Mercury.getFluid(1_000))",
+    "fait": "Chemical Bath : 1 000 L de Mercury",
+    "ligne": 153
+  },
+  "C7429": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".duration(40 * SECONDS)",
+    "fait": "Chemical Bath : 40 s",
+    "ligne": 154
+  },
+  "C7430": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".outputChances(10000, 9900, 4000)",
+    "fait": "Mercury sur l’argent : 99 %",
+    "ligne": 169
+  },
+  "C7431": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".outputChances(10000, 7000, 4000)",
+    "fait": "Chemical Bath au Sodium Persulfate : 70 % du métal visé",
+    "ligne": 186
+  },
+  "C7432": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDirty.java",
+    "extrait": ".fluidInputs(Materials.SodiumPersulfate.getFluid(100L))",
+    "fait": "Chemical Bath : 100 L de Sodium Persulfate",
+    "ligne": 187
+  },
+  "C7433": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCrushedOre.java",
+    "extrait": ".outputChances(300, 1200, 4500, 1400, 2800, 3500)",
+    "fait": "Sifter, liste des grandes gemmes : 3 % exquisite, 12 % flawless, 45 % gemme",
+    "ligne": 104
+  },
+  "C7434": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCrushedOre.java",
+    "extrait": ".outputChances(100, 400, 1500, 2000, 4000, 5000)",
+    "fait": "Sifter, autres gemmes : 1 % exquisite, 4 % flawless, 15 % gemme",
+    "ligne": 119
+  },
+  "C7435": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCrushedOre.java",
+    "extrait": ".duration(40 * SECONDS)",
+    "fait": "Sifter : 40 s",
+    "ligne": 105
+  },
+  "C7436": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addSubTag(SubTag.WASHING_MERCURY)",
+    "fait": "Gold : lavage au Mercury",
+    "ligne": 753
+  },
+  "C7437": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addSubTag(SubTag.WASHING_MERCURY)",
+    "fait": "Platinum : lavage au Mercury",
+    "ligne": 1425
+  },
+  "C7438": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addSubTag(SubTag.WASHING_MERCURY_99_PERCENT)",
+    "fait": "Silver : lavage au Mercury à 99 %",
+    "ligne": 1633
+  },
+  "C7439": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addSubTag(SubTag.WASHING_SODIUMPERSULFATE)",
+    "fait": "Cobalt : lavage au Sodium Persulfate",
+    "ligne": 496
+  },
+  "C7440": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addSubTag(SubTag.WASHING_SODIUMPERSULFATE)",
+    "fait": "Copper : lavage au Sodium Persulfate",
+    "ligne": 528
+  },
+  "C7441": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addSubTag(SubTag.WASHING_SODIUMPERSULFATE)",
+    "fait": "Nickel : lavage au Sodium Persulfate",
+    "ligne": 1237
+  },
+  "C7442": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addSubTag(SubTag.WASHING_SODIUMPERSULFATE)",
+    "fait": "Zinc : lavage au Sodium Persulfate",
+    "ligne": 2009
+  },
+  "C7443": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Gallium)",
+    "fait": "Sphalerite : sous-produit n° 3, Gallium",
+    "ligne": 9363
+  },
+  "C7444": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Zinc)",
+    "fait": "Sphalerite : sous-produit n° 4, Zinc",
+    "ligne": 9364
+  },
+  "C7445": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Cobalt)",
+    "fait": "Chalcopyrite : sous-produit n° 2, Cobalt",
+    "ligne": 6042
+  },
+  "C7446": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Gold)",
+    "fait": "Chalcopyrite : sous-produit n° 4, Gold",
+    "ligne": 6044
+  },
+  "C7447": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Silver)",
+    "fait": "Galena : sous-produit n° 2, Silver",
+    "ligne": 6467
+  },
+  "C7448": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Platinum)",
+    "fait": "Nickel : sous-produit n° 2, Platinum",
+    "ligne": 1231
+  },
+  "C7449": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Gold)",
+    "fait": "Copper : sous-produit n° 2, Gold",
+    "ligne": 522
+  },
+  "C7450": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Cobalt)",
+    "fait": "Pentlandite : sous-produit n° 3, Cobalt",
+    "ligne": 11144
+  },
+  "C7451": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Rutile)",
+    "fait": "Bauxite : sous-produit n° 2, Rutile",
+    "ligne": 10041
+  },
+  "C7452": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addOreByproduct(() -> Materials.Gallium)",
+    "fait": "Bauxite : sous-produit n° 3, Gallium",
+    "ligne": 10042
+  },
+  "C7453": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/OverclockCalculator.java",
+    "extrait": "// Treat ULV (tier 0) as LV (tier 1) for overclocking calculations.",
+    "fait": "Une recette ULV compte comme LV pour l’overclock",
+    "ligne": 450
+  },
+  "C7460": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "ItemList.Machine_EV_Macerator, 'C', \"circuitData\" });",
+    "fait": "Industrial Maceration Stack : Macerators EV et circuit EV",
+    "ligne": 490
+  },
+  "C7461": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMacerator.java",
+    "extrait": "private static final int PARALLEL_T1 = 2;",
+    "fait": "Maceration Stack T1 : 2 parallèles par tier",
+    "ligne": 94
+  },
+  "C7462": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMacerator.java",
+    "extrait": "private static final double SPEED_T1 = 1.6D;",
+    "fait": "Maceration Stack T1 : vitesse × 1,6",
+    "ligne": 97
+  },
+  "C7463": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMacerator.java",
+    "extrait": "private static final int PARALLEL_T2 = PARALLEL_T1 * (2 * 2);",
+    "fait": "Maceration Stack T2 : 4 fois plus de parallèles",
+    "ligne": 95
+  },
+  "C7464": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "ItemList.Machine_IV_Macerator, 'C', \"circuitUltimate\" });",
+    "fait": "Upgrade Chip : Macerators IV et circuit LuV",
+    "ligne": 497
+  },
+  "C7465": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "ItemList.Machine_EV_OreWasher, 'T', MaterialsAlloy.TALONITE.getPlate(1), 'C', \"circuitData\" });",
+    "fait": "Ore Washing Plant : Ore Washer EV et circuit EV",
+    "ligne": 721
+  },
+  "C7466": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "MaterialsAlloy.TALONITE.getPlate(1), 'C', \"circuitData\", 'B', ItemList.Machine_EV_ChemicalBath });",
+    "fait": "Industrial Chemical Bath : Chemical Bath EV et circuit EV",
+    "ligne": 728
+  },
+  "C7467": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialChemicalBath.java",
+    "extrait": ".setSpeedBonus(1.0D / 5.0D)",
+    "fait": "Industrial Chemical Bath : vitesse × 5",
+    "ligne": 218
+  },
+  "C7468": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialChemicalBath.java",
+    "extrait": "return (4 * GTUtility.getTier(this.getMaxInputVoltage()));",
+    "fait": "Industrial Chemical Bath : 4 parallèles par tier",
+    "ligne": 224
+  },
+  "C7469": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "MaterialsAlloy.TALONITE.getRod(1), 'M', ItemList.Machine_EV_ThermalCentrifuge, 'G',",
+    "fait": "Large Thermal Refinery : Thermal Centrifuge EV",
+    "ligne": 693
+  },
+  "C7470": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "new Object[] { \"PCP\", \"RMR\", \"PGP\", 'P', OrePrefixes.plate.get(Materials.RedSteel), 'C', \"circuitData\", 'R',",
+    "fait": "Large Thermal Refinery : circuit EV",
+    "ligne": 692
+  },
+  "C7471": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialThermalCentrifuge.java",
+    "extrait": "private static final int BASE_PARALLELS = 8;",
+    "fait": "Large Thermal Refinery : 8 parallèles par tier",
+    "ligne": 73
+  },
+  "C7472": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialThermalCentrifuge.java",
+    "extrait": "private static final double BASE_SPEED_BONUS = 2.5;",
+    "fait": "Large Thermal Refinery : vitesse × 2,5 de base",
+    "ligne": 71
+  },
+  "C7473": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialThermalCentrifuge.java",
+    "extrait": "private static final double BASE_EU_MULTIPLIER = 0.8;",
+    "fait": "Large Thermal Refinery : 80 % des EU",
+    "ligne": 72
+  },
+  "C7474": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "new Object[] { \"PCP\", \"WMW\", \"PCP\", 'P', MaterialsAlloy.EGLIN_STEEL.getPlate(1), 'C', \"circuitAdvanced\",",
+    "fait": "Large Sifter : circuit HV et Eglin Steel",
+    "ligne": 634
+  },
+  "C7475": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "'W', OrePrefixes.cableGt04.get(Materials.Gold), 'M', ItemList.Machine_HV_Sifter });",
+    "fait": "Large Sifter : Sifter HV",
+    "ligne": 635
+  },
+  "C7476": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialSifter.java",
+    "extrait": ".setSpeedBonus(1.0D / 5.0D)",
+    "fait": "Large Sifter : vitesse × 5",
+    "ligne": 210
+  },
+  "C7477": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialSifter.java",
+    "extrait": "return (4 * GTUtility.getTier(this.getMaxInputVoltage()));",
+    "fait": "Large Sifter : 4 parallèles par tier",
+    "ligne": 217
+  },
+  "C7478": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialSifter.java",
+    "extrait": ".setEuModifier(0.75D)",
+    "fait": "Large Sifter : 75 % des EU",
+    "ligne": 211
+  },
+  "C7479": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"ABA\", \"CDC\", \"EFE\", 'A', \"circuitData\", 'B',",
+    "fait": "Industrial Centrifuge : circuit EV",
+    "ligne": 1558
+  },
+  "C7480": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.Machine_EV_Centrifuge, 'E', MaterialsAlloy.INCONEL_792.getPlate(1), 'F', ItemList.Casing_EV });",
+    "fait": "Industrial Centrifuge : Centrifuge EV",
+    "ligne": 1560
+  },
+  "C7481": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "return BASE_PARALLEL_PER_TIER + BASE_PARALLEL_PER_TIER * momentum / MOMENTUM_MAX;",
+    "fait": "Industrial Centrifuge : 4 à 8 parallèles par tier selon l’élan",
+    "ligne": 250
+  },
+  "C7482": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "private static final double SPEED = 2.0D;",
+    "fait": "Industrial Centrifuge : vitesse × 2 au départ",
+    "ligne": 82
+  },
+  "C7483": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "private static final double EU_EFFICIENCY = 0.9D;",
+    "fait": "Industrial Centrifuge : 90 % des EU",
+    "ligne": 84
+  },
+  "C7484": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "private static final double EXTRA_SPEED = 1.0D;",
+    "fait": "Industrial Centrifuge : jusqu’à × 1 de vitesse en plus",
+    "ligne": 83
+  },
+  "C7485": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialMacerator.java",
+    "extrait": "checkHasMufflerHatch(errors);",
+    "fait": "Maceration Stack : Muffler Hatch obligatoire",
+    "ligne": 239
+  },
+  "C7486": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreWashingPlant.java",
+    "extrait": "checkHasMufflerHatch(errors);",
+    "fait": "Ore Washing Plant : Muffler Hatch obligatoire",
+    "ligne": 177
+  },
+  "C7487": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java",
+    "extrait": "checkHasMufflerHatch(errors);",
+    "fait": "Industrial Centrifuge : Muffler Hatch obligatoire",
+    "ligne": 291
+  },
+  "C7488": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "ItemList.Hull_MAX.get(1),",
+    "fait": "Integrated Ore Factory : Hull UHV",
+    "ligne": 972
+  },
+  "C7489": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UEV), 4 },",
+    "fait": "Integrated Ore Factory : 4 circuits UEV",
+    "ligne": 978
+  },
+  "C7490": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblyLineRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_UV)",
+    "fait": "Integrated Ore Factory : recette UV en Assembly Line",
+    "ligne": 991
+  },
+  "C7491": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/integrated-ore-factory.md",
+    "extrait": "{color_parallel:Unlimited} Parallels",
+    "fait": "Integrated Ore Factory : parallèles illimités",
+    "ligne": 2
+  },
+  "C7492": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIntegratedOreFactory.java",
+    "extrait": "private static final int WATER_PER_ORE = 200;",
+    "fait": "Integrated Ore Factory : 200 L de Distilled Water par minerai",
+    "ligne": 87
+  },
+  "C7493": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEIntegratedOreFactory.java",
+    "extrait": "private static final int LUBRICANT_PER_ORE = 2;",
+    "fait": "Integrated Ore Factory : 2 L de Lubricant par minerai",
+    "ligne": 86
+  },
+  "C7494": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "ItemList.Hull_MAX.set(new MTEBasicHull(HULL_UHV.ID, \"hull.tier.09\", \"\", 9).getStackForm(1L));",
+    "fait": "Hull_MAX : le Hull du tier 9",
+    "ligne": 2307
+  },
+  "C7500": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Hull_EV.get(1L),",
+    "fait": "Ore Drilling Plant : Hull EV",
+    "ligne": 726
+  },
+  "C7501": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.EV, 4L),",
+    "fait": "Ore Drilling Plant : 4 circuits EV",
+    "ligne": 728
+  },
+  "C7502": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".duration(20 * SECONDS).eut(TierEU.RECIPE_EV).addTo(assemblerRecipes);",
+    "fait": "Ore Drilling Plant : recette EV",
+    "ligne": 734
+  },
+  "C7503": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".duration(20 * SECONDS).eut(TierEU.RECIPE_IV).addTo(assemblerRecipes);",
+    "fait": "Ore Drilling Plant II : recette IV",
+    "ligne": 746
+  },
+  "C7504": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".duration(20 * SECONDS).eut(TierEU.RECIPE_LuV).addTo(assemblerRecipes);",
+    "fait": "Ore Drilling Plant III : recette LuV",
+    "ligne": 758
+  },
+  "C7505": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".duration(20 * SECONDS).eut(TierEU.RECIPE_ZPM).addTo(assemblerRecipes);",
+    "fait": "Ore Drilling Plant IV : recette ZPM",
+    "ligne": 770
+  },
+  "C7506": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant1.java",
+    "extrait": "return 3;",
+    "fait": "Ore Drilling Plant : rayon de 3 chunks",
+    "ligne": 43
+  },
+  "C7507": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant2.java",
+    "extrait": "return 4;",
+    "fait": "Ore Drilling Plant II : rayon de 4 chunks",
+    "ligne": 43
+  },
+  "C7508": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant3.java",
+    "extrait": "return 6;",
+    "fait": "Ore Drilling Plant III : rayon de 6 chunks",
+    "ligne": 43
+  },
+  "C7509": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant4.java",
+    "extrait": "return 9;",
+    "fait": "Ore Drilling Plant IV : rayon de 9 chunks",
+    "ligne": 43
+  },
+  "C7510": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant1.java",
+    "extrait": "return 2;",
+    "fait": "Ore Drilling Plant : Energy Hatch MV au minimum",
+    "ligne": 48
+  },
+  "C7511": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant2.java",
+    "extrait": "return 3;",
+    "fait": "Ore Drilling Plant II : Energy Hatch HV au minimum",
+    "ligne": 48
+  },
+  "C7512": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant3.java",
+    "extrait": "return 4;",
+    "fait": "Ore Drilling Plant III : Energy Hatch EV au minimum",
+    "ligne": 48
+  },
+  "C7513": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant4.java",
+    "extrait": "return 5;",
+    "fait": "Ore Drilling Plant IV : Energy Hatch IV au minimum",
+    "ligne": 48
+  },
+  "C7514": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "return depleteInput(new FluidStack(ItemList.sDrillingFluid, 2000), simulate);",
+    "fait": "Ore Drilling Plant : 2 000 L de Drilling Fluid par opération",
+    "ligne": 955
+  },
+  "C7515": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "private static final int ORE_MULTIPLIER = 3;",
+    "fait": "Ore Drilling Plant : environ 3 fois plus de Crushed Ore",
+    "ligne": 79
+  },
+  "C7516": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/ore-drilling-plant.md",
+    "extrait": "Fortune bonus of {color_amount:{var:fortune}}. Only works on small ores",
+    "fait": "Le bonus Fortune ne vaut que pour les petits minerais",
+    "ligne": 5
+  },
+  "C7517": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEMiner.java",
+    "extrait": "static final int[] RADIUS = { 8, 8, 16, 24, 32 }; // Miner radius per tier",
+    "fait": "Miner simple : rayon de 8, 16 et 24 blocs en LV, MV et HV",
+    "ligne": 45
+  },
+  "C7518": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/recipes/AssemblyLine.java",
+    "extrait": "ItemList.OreDrill4.get(1L),",
+    "fait": "Void Miner I : fabriqué avec un Ore Drilling Plant IV",
+    "ligne": 31
+  },
+  "C7519": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/ore-drilling-plant.md",
+    "extrait": "Use a {white:Screwdriver} to configure working area",
+    "fait": "Le tournevis règle la zone",
+    "ligne": 8
+  },
+  "C7520": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": ".addStructureFooter(StatCollector.translateToLocal(\"GT5U.MBTT.Structure.Rain\"))",
+    "fait": "Ore Drilling Plant : à protéger de la pluie",
+    "ligne": 523
+  },
+  "C7530": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/Registration.java",
+    "extrait": "Upgrades.ORE_FILTER.registerItem(parts.storageBus(), 1);",
+    "fait": "ME Storage Bus : accepte l’Ore Dictionary Filter Card",
+    "ligne": 765
+  },
+  "C7531": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "item.appliedenergistics2.ItemMaterial.CardOreFilter.name=Ore Dictionary Filter Card",
+    "fait": "Nom en jeu : Ore Dictionary Filter Card",
+    "ligne": 1012
+  },
+  "C7532": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/Registration.java",
+    "extrait": "Upgrades.ORE_FILTER.registerItem(items.cellVoid(), 1);",
+    "fait": "Void ME Storage Cell : accepte l’Ore Dictionary Filter Card",
+    "ligne": 721
+  },
+  "C7533": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OrePrefixes.java",
+    "extrait": "public static final OrePrefixes crushed = new OrePrefixBuilder(\"crushed\").withDefaultLocalName(\"Crushed Ores\")",
+    "fait": "Préfixe crushed : Crushed Ore",
+    "ligne": 592
+  },
+  "C7534": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OrePrefixes.java",
+    "extrait": "public static final OrePrefixes crushedPurified = new OrePrefixBuilder(\"crushedPurified\")",
+    "fait": "Préfixe crushedPurified : Purified Ore",
+    "ligne": 581
+  },
+  "C7535": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OrePrefixes.java",
+    "extrait": "public static final OrePrefixes crushedCentrifuged = new OrePrefixBuilder(\"crushedCentrifuged\")",
+    "fait": "Préfixe crushedCentrifuged : Centrifuged Ore",
+    "ligne": 570
+  },
+  "C7536": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OrePrefixes.java",
+    "extrait": "public static final OrePrefixes dustImpure = new OrePrefixBuilder(\"dustImpure\").withDefaultLocalName(\"Impure Dusts\")",
+    "fait": "Préfixe dustImpure : Impure Pile of Dust",
+    "ligne": 766
+  },
+  "C7537": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OrePrefixes.java",
+    "extrait": "public static final OrePrefixes dustPure = new OrePrefixBuilder(\"dustPure\").withDefaultLocalName(\"Purified Dusts\")",
+    "fait": "Préfixe dustPure : Purified Pile of Dust",
+    "ligne": 789
+  },
+  "C7538": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OrePrefixes.java",
+    "extrait": "public static final OrePrefixes rawOre = new OrePrefixBuilder(\"rawOre\").withDefaultLocalName(\"Raw Ore\")",
+    "fait": "Préfixe rawOre : Raw Ore",
+    "ligne": 602
+  },
+  "C7539": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/prioitylist/OreFilteredList.java",
+    "extrait": "boolean or = f.substring(endLast, operands.start()).contains(\"|\");",
+    "fait": "Filtre Ore Dictionary : la barre verticale veut dire « ou »",
+    "ligne": 152
+  },
+  "C7550": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.crushed, Materials.Bauxite, 32),",
+    "fait": "Bauxite Slurry : 32 Crushed Bauxite",
+    "ligne": 26
+  },
+  "C7551": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": "Materials.SodiumHydroxide.getDust(9),",
+    "fait": "Bauxite Slurry : 9 Sodium Hydroxide Dust",
+    "ligne": 27
+  },
+  "C7552": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": "Materials.Quicklime.getDust(4))",
+    "fait": "Bauxite Slurry : 4 Quicklime Dust",
+    "ligne": 28
+  },
+  "C7553": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidInputs(Materials.Water.getFluid(5_000))",
+    "fait": "Bauxite Slurry : 5 000 L de Water",
+    "ligne": 30
+  },
+  "C7554": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidOutputs(Materials.BauxiteSlurry.getFluid(8_000))",
+    "fait": "Bauxite Slurry : 8 000 L",
+    "ligne": 31
+  },
+  "C7555": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".duration(10 * SECONDS)",
+    "fait": "Bauxite Slurry : 10 s",
+    "ligne": 32
+  },
+  "C7556": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".eut(TierEU.RECIPE_MV)",
+    "fait": "Bauxite Slurry : recette MV",
+    "ligne": 33
+  },
+  "C7557": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidInputs(Materials.BauxiteSlurry.getFluid(2_000))",
+    "fait": "Fluid Heater : 2 000 L de Bauxite Slurry",
+    "ligne": 49
+  },
+  "C7558": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".duration(2 * SECONDS)",
+    "fait": "Fluid Heater : 2 s",
+    "ligne": 51
+  },
+  "C7559": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "Fluid Heater : recette HV",
+    "ligne": 52
+  },
+  "C7560": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".itemInputs(Materials.Aluminiumhydroxide.getDust(1))",
+    "fait": "Séparation : 1 Aluminium Hydroxide Dust",
+    "ligne": 56
+  },
+  "C7561": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": "Materials.Aluminiumoxide.getDust(64),",
+    "fait": "Séparation : 64 Alumina Dust",
+    "ligne": 58
+  },
+  "C7562": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": "Materials.Aluminiumoxide.getDust(16),",
+    "fait": "Séparation : 16 Alumina Dust de plus",
+    "ligne": 59
+  },
+  "C7563": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": "Materials.BauxiteSlag.getDust(16))",
+    "fait": "Séparation : 16 Bauxite Slag",
+    "ligne": 62
+  },
+  "C7564": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidInputs(Materials.CarbonDioxide.getGas(5_000), Materials.HeatedBauxiteSlurry.getFluid(8_000))",
+    "fait": "Séparation : 5 000 L de Carbon Dioxide et 8 000 L de Heated Bauxite Slurry",
+    "ligne": 63
+  },
+  "C7565": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidOutputs(Materials.SluiceJuice.getFluid(5_000))",
+    "fait": "Séparation : 5 000 L de Sluice Juice",
+    "ligne": 64
+  },
+  "C7566": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".duration(15 * SECONDS)",
+    "fait": "Séparation : 15 s",
+    "ligne": 65
+  },
+  "C7567": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".eut(TierEU.RECIPE_HV)",
+    "fait": "Séparation : recette HV",
+    "ligne": 66
+  },
+  "C7568": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".addTo(multiblockChemicalReactorRecipes);",
+    "fait": "Séparation : Large Chemical Reactor seulement",
+    "ligne": 67
+  },
+  "C7569": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".outputChances(10000, 3000, 2000, 9000, 8000)",
+    "fait": "Bauxite Slag : Rutile 100 %, Gallium 30 %, Quicklime 20 %, Silicon Dioxide 90 %, Iron 80 %",
+    "ligne": 77
+  },
+  "C7570": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".duration(2 * SECONDS)",
+    "fait": "Bauxite Slag : 2 s",
+    "ligne": 78
+  },
+  "C7571": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".eut(TierEU.RECIPE_MV)",
+    "fait": "Bauxite Slag : recette MV",
+    "ligne": 79
+  },
+  "C7572": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Aluminiumoxide, 10L),",
+    "fait": "Alumina à l’EBF : 10 Alumina Dust",
+    "ligne": 455
+  },
+  "C7573": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Carbon, 3L))",
+    "fait": "Alumina à l’EBF : 3 Carbon Dust",
+    "ligne": 456
+  },
+  "C7574": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.ingot, Materials.Aluminium, 4L))",
+    "fait": "Alumina à l’EBF : 4 Aluminium Ingots",
+    "ligne": 457
+  },
+  "C7575": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".fluidOutputs(Materials.CarbonDioxide.getGas(3000L)).duration(60 * SECONDS).eut(TierEU.RECIPE_MV)",
+    "fait": "Alumina à l’EBF : 60 s, recette MV",
+    "ligne": 458
+  },
+  "C7576": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 2054).addTo(blastFurnaceRecipes);",
+    "fait": "Alumina à l’EBF : 2 054 K",
+    "ligne": 459
+  },
+  "C7577": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": "GTValues.RA.stdBuilder().itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Aluminiumoxide, 5L))",
+    "fait": "Alumina à l’Electrolyzer : 5 Alumina Dust",
+    "ligne": 60
+  },
+  "C7578": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Aluminium, 2L))",
+    "fait": "Alumina à l’Electrolyzer : 2 Aluminium Dust",
+    "ligne": 61
+  },
+  "C7579": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Oxygen.getGas(3000L)).duration(5 * SECONDS).eut(TierEU.RECIPE_HV)",
+    "fait": "Alumina à l’Electrolyzer : 3 000 L d’Oxygen, 5 s, recette HV",
+    "ligne": 62
+  },
+  "C7580": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(60 * SECONDS).eut(TierEU.RECIPE_HV).metadata(COIL_HEAT, 2054).metadata(ADDITIVE_AMOUNT, 1000)",
+    "fait": "Aluminium Dust à l’EBF : 60 s, HV, 2 054 K",
+    "ligne": 472
+  },
+  "C7581": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 20 * SECONDS).eut(TierEU.RECIPE_MV).metadata(COIL_HEAT, 963)",
+    "fait": "Alumina et Cryolite à l’EBF : 963 K, 80 s",
+    "ligne": 467
+  },
+  "C7582": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".primary(Materials.Bauxite)",
+    "fait": "Veine de Bauxite : minerai principal",
+    "ligne": 242
+  },
+  "C7583": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".secondary(Materials.Ilmenite)",
+    "fait": "Veine de Bauxite : Ilmenite en second",
+    "ligne": 243
+  },
+  "C7584": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".inBetween(Materials.Aluminium)",
+    "fait": "Veine de Bauxite : Aluminium entre les deux",
+    "ligne": 244
+  },
+  "C7585": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "Moon,",
+    "fait": "La Lune porte la veine de Bauxite",
+    "ligne": 230
+  },
+  "C7586": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(10, 80)",
+    "fait": "Veine de Bauxite : hauteur 10 à 80",
+    "ligne": 224
+  },
+  "C7589": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".circuit(8)",
+    "fait": "Bauxite Slurry : circuit 8",
+    "ligne": 29
+  },
+  "C7590": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": ".fluidOutputs(Materials.HeatedBauxiteSlurry.getFluid(2_000))",
+    "fait": "Fluid Heater : 2 000 L de Heated Bauxite Slurry",
+    "ligne": 50
+  },
+  "C7591": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/BlastFurnaceGasStat.java",
+    "extrait": "Nitrogen(Materials.Nitrogen.getGas(1L), 1.0, 1.0),",
+    "fait": "Nitrogen à l’EBF : durée de base",
+    "ligne": 14
+  },
+  "C7587": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": "Materials.SodiumCarbonate.getDust(9),",
+    "fait": "Séparation : 9 Sodium Carbonate Dust",
+    "ligne": 60
+  },
+  "C7588": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/chains/BauxiteRefineChain.java",
+    "extrait": "Materials.Calcite.getDust(10),",
+    "fait": "Séparation : 10 Calcite Dust",
+    "ligne": 61
+  },
+  "Q7400": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ElectricMacerato-AAAAAAAAAAAAAAAAAAAAXg==.json",
+    "extrait": "You get the first extra slot at HV, then +1 for EV and IV.",
+    "fait": "Macerator : une case de sortie de plus en HV, puis en EV, puis en IV",
+    "ligne": 20
+  },
+  "Q7401": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/UniversalMacerat-AAAAAAAAAAAAAAAAAAAEjA==.json",
+    "extrait": "you can say goodbye to your Gallium worries",
+    "fait": "Universal Macerator HV : règle le manque de Gallium",
+    "ligne": 20
+  },
+  "Q7402": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/SimpleOreWasher-AAAAAAAAAAAAAAAAAAADgg==.json",
+    "extrait": "Of course, you don",
+    "fait": "Simple Washer : plus rapide, sans sous-produit",
+    "ligne": 20
+  },
+  "Q7403": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/TheRocksInTheWas-AAAAAAAAAAAAAAAAAAAFjg==.json",
+    "extrait": "speed boost and",
+    "fait": "Ore Washing Plant : vitesse × 5 et 4 parallèles par tier",
+    "ligne": 20
+  },
+  "Q7404": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/T2MacerationStac-A4rEQOAXQsaa26Ib_nzkHg==.json",
+    "extrait": "the speed and",
+    "fait": "Maceration Stack T2 : 4 fois la vitesse et les parallèles du T1",
+    "ligne": 29
+  },
+  "Q7405": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TimetoDrillForOr-AAAAAAAAAAAAAAAAAAAGCQ==.json",
+    "extrait": "They will NOT chunkload themselves however.",
+    "fait": "Ore Drilling Plant : charge la zone creusée, mais pas elle-même",
+    "ligne": 20
+  },
+  "Q7406": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TimetoDrillForOr-AAAAAAAAAAAAAAAAAAAGCQ==.json",
+    "extrait": "You need mining pipes in the controller and drilling fluid in the fluid hatch.",
+    "fait": "Ore Drilling Plant : Mining Pipes et Drilling Fluid",
+    "ligne": 20
+  },
+  "Q7407": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TimetoDrillForOr-AAAAAAAAAAAAAAAAAAAGCQ==.json",
+    "extrait": "Higher tiers of power will drill faster.",
+    "fait": "Ore Drilling Plant : un hatch plus haut creuse plus vite",
+    "ligne": 20
+  },
+  "Q7408": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/DontLoseThatMult-b_Ll4zvSRfCMgmqiBa4Xkw==.json",
+    "extrait": "Metrics Transmitter Cover",
+    "fait": "Metrics Transmitter Cover : suivre la foreuse à distance",
+    "ligne": 20
+  },
+  "Q7419": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/DontLoseThatMult-b_Ll4zvSRfCMgmqiBa4Xkw==.json",
+    "extrait": "This makes it perfect for the Ore Drilling Plant",
+    "fait": "Le multiblock miner de la quête est l’Ore Drilling Plant",
+    "ligne": 20
+  },
+  "Q7409": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/VoidBuses-kYGqUPpnQqq4aQJJTQakqw==.json",
+    "extrait": "to create a Void Bus or Void Hatch",
+    "fait": "Void Bus et Void Hatch : détruire une sortie de multibloc",
+    "ligne": 28
+  },
+  "Q7410": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ItemVoidCell-AAAAAAAAAAAAAAAAAAABdg==.json",
+    "extrait": "It deletes everything you put on there.",
+    "fait": "Void Cell : à utiliser avec un filtre précis",
+    "ligne": 20
+  },
+  "Q7411": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OreDictionaryOut-AAAAAAAAAAAAAAAAAAAFMg==.json",
+    "extrait": "Use crushed* \\u0026 !crushedPurified* \\u0026 !crushedCentrifuged* to get any crushed ore",
+    "fait": "Filtre des Crushed Ores non lavés",
+    "ligne": 20
+  },
+  "Q7412": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/OreDictionaryOut-AAAAAAAAAAAAAAAAAAAFMg==.json",
+    "extrait": "Put it inside a bus and set the filter using the T looking button that appears.",
+    "fait": "La carte se règle par le bouton en T du bus",
+    "ligne": 20
+  },
+  "Q7413": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/SiftingMachine-AAAAAAAAAAAAAAAAAAADZQ==.json",
+    "extrait": "The Sifter only takes Purified ores",
+    "fait": "Le Sifter ne prend que des Purified Ores",
+    "ligne": 20
+  },
+  "Q7414": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ThermalCentrifug-AAAAAAAAAAAAAAAAAAACVw==.json",
+    "extrait": "only becomes really important in HV when you can combine it with the HV macerator",
+    "fait": "Thermal Centrifuge : utile à partir du Macerator HV",
+    "ligne": 20
+  },
+  "Q7415": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Gettingthemostou-AAAAAAAAAAAAAAAAAAALog==.json",
+    "extrait": "You will also get large amounts of Rutile and Alumina.",
+    "fait": "Bauxite en slurry : plus de Gallium, du Rutile et de l’Alumina",
+    "ligne": 20
+  },
+  "Q7416": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/BauxiteSlag-AAAAAAAAAAAAAAAAAAALng==.json",
+    "extrait": "You can get it from Sodium Aluminate",
+    "fait": "Aluminium Hydroxide : depuis le Sodium Aluminate",
+    "ligne": 20
+  },
+  "Q7417": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/BauxiteSlag-AAAAAAAAAAAAAAAAAAALng==.json",
+    "extrait": "You can also centrifuge the Sluice Juice for some extra byproducts.",
+    "fait": "Sluice Juice : sous-produits à la Centrifuge",
+    "ligne": 20
+  },
+  "Q7418": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/FindBauxite-AAAAAAAAAAAAAAAAAAAD8w==.json",
+    "extrait": "Bauxite and Ilmenite. Bauxite also contains Aluminium",
+    "fait": "La veine de Bauxite : Titanium et Aluminium",
+    "ligne": 20
+  }
+}
