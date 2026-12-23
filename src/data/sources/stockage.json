@@ -1,0 +1,359 @@
+{
+  "C400": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.perType = 8;",
+    "fait": "Cellule 1k : 8 octets réservés par type",
+    "ligne": 80
+  },
+  "C401": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.perType = 32;",
+    "fait": "Cellule 4k : 32 octets réservés par type",
+    "ligne": 84
+  },
+  "C402": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.perType = 128;",
+    "fait": "Cellule 16k : 128 octets réservés par type",
+    "ligne": 88
+  },
+  "C403": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/storage/ItemAdvancedStorageCell.java",
+    "extrait": "this.perType = 2048;",
+    "fait": "Cellule 256k : 2 048 octets réservés par type",
+    "ligne": 30
+  },
+  "C404": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/util/item/AEItemStackType.java",
+    "extrait": "return 8;",
+    "fait": "Un octet contient 8 objets",
+    "ligne": 184
+  },
+  "C405": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/CellInventory.java",
+    "extrait": "return this.getStoredItemTypes() * this.getBytesPerType() + bytesForItemCount;",
+    "fait": "Octets utilisés : types × coût par type, plus les objets",
+    "ligne": 523
+  },
+  "C406": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/api/definitions/ApiItems.java",
+    "extrait": "new ItemExtremeStorageCell(\"Quantum\", Integer.MAX_VALUE / 16, 1, 8, 1000D)",
+    "fait": "Quantum ME Storage Cell : 1 seul type",
+    "ligne": 185
+  },
+  "C407": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/api/definitions/ApiItems.java",
+    "extrait": "new ItemExtremeStorageCell(\"Singularity\", Long.MAX_VALUE / 16, 1, 4096, 15000D)",
+    "fait": "Digital Singularity ME Storage Cell : 1 seul type",
+    "ligne": 187
+  },
+  "C408": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/CellInventory.java",
+    "extrait": "return cardVoidOverflow ? null : r;",
+    "fait": "Overflow Void Card : ce qui dépasse de la cellule est détruit",
+    "ligne": 234
+  },
+  "C409": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/CellInventory.java",
+    "extrait": "this.distTypesCount = types == 0 ? this.maxTypes : Math.min(types, this.maxTypes);",
+    "fait": "Equal Distribution Card : partage entre les types de la partition, ou entre 63 sans partition",
+    "ligne": 131
+  },
+  "C410": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/CellInventory.java",
+    "extrait": "remaining = (((getTotalBytes() / this.distTypesCount) - getBytesPerType()) * this.typeWeight)",
+    "fait": "Equal Distribution Card : chaque type reçoit une part égale des octets",
+    "ligne": 565
+  },
+  "C411": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/CellInventoryHandler.java",
+    "extrait": "this.setWhitelist(hasInverter ? IncludeExclude.BLACKLIST : IncludeExclude.WHITELIST);",
+    "fait": "Inverter Card : la partition devient une liste d’exclusion",
+    "ligne": 65
+  },
+  "C412": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/MEInventoryHandler.java",
+    "extrait": "return this.myPartitionList.isListed(input) && this.internal.canAccept(input);",
+    "fait": "Un stockage partitionné n’accepte que les objets listés",
+    "ligne": 234
+  },
+  "C413": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/NetworkInventoryHandler.java",
+    "extrait": "result = Boolean.compare(o2.getSticky(), o1.getSticky());",
+    "fait": "Les stockages Sticky passent avant le tri par priorité",
+    "ligne": 68
+  },
+  "C414": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/NetworkInventoryHandler.java",
+    "extrait": "&& (inv.isPrioritized(input) || inv.extractItems(input, Actionable.SIMULATE, src) != null)) {",
+    "fait": "À priorité égale : d’abord le stockage filtré sur l’objet ou qui en contient déjà",
+    "ligne": 161
+  },
+  "C415": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.appliedenergistics2.VoidCellTooltip=Deletes",
+    "fait": "Void ME Storage Cell : détruit tout ce qu’elle reçoit",
+    "ligne": 481
+  },
+  "C416": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/Registration.java",
+    "extrait": "Upgrades.INVERTER.registerItem(items.cellVoid(), 1);",
+    "fait": "La Void ME Storage Cell accepte des cartes de filtre, donc une partition",
+    "ligne": 720
+  },
+  "C417": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartStorageBus.java",
+    "extrait": "final int slotsToUse = 18 + this.getInstalledUpgrades(Upgrades.CAPACITY) * 9;",
+    "fait": "ME Storage Bus : 18 cases de filtre, 9 de plus par Capacity Card",
+    "ligne": 740
+  },
+  "C418": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/Registration.java",
+    "extrait": "Upgrades.CAPACITY.registerItem(parts.storageBus(), 5);",
+    "fait": "ME Storage Bus : 5 Capacity Cards au plus",
+    "ligne": 764
+  },
+  "C419": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalChestBase.java",
+    "extrait": "case 1 -> 4000000;",
+    "fait": "Super Chest I : 4 000 000 objets",
+    "ligne": 248
+  },
+  "C420": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalChestBase.java",
+    "extrait": "case 5 -> 64000000;",
+    "fait": "Super Chest V : 64 000 000 objets",
+    "ligne": 252
+  },
+  "C421": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalChestBase.java",
+    "extrait": "case 6 -> 128000000;",
+    "fait": "Quantum Chest I : 128 000 000 objets",
+    "ligne": 253
+  },
+  "C422": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalChestBase.java",
+    "extrait": "case 10 -> 2147483640;",
+    "fait": "Quantum Chest V : 2 147 483 640 objets",
+    "ligne": 257
+  },
+  "C423": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "new MTEQuantumChest(QUANTUM_CHEST_LV.ID, \"quantum.chest.tier.06\", \"\", 6)",
+    "fait": "Les Quantum Chests occupent les paliers 6 à 10, après les Super Chests",
+    "ligne": 8254
+  },
+  "C424": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Voids all item excess if the chest is full",
+    "fait": "Super et Quantum Chest : Overflow Voiding Mode",
+    "ligne": 3009
+  },
+  "C425": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Locks to the stored item, or the first item stored when empty",
+    "fait": "Super et Quantum Chest : Lock Item Mode",
+    "ligne": 3016
+  },
+  "C426": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalChestBase.java",
+    "extrait": "implements IMEMonitor<IAEItemStack>, IMEAwareItemInventory, IDataCopyable, IItemLockable {",
+    "fait": "Le coffre GregTech expose lui-même son contenu à AE2",
+    "ligne": 78
+  },
+  "C427": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "Configures partitioning based on currently stored items.",
+    "fait": "Cell Workbench : bouton Partition Storage",
+    "ligne": 633
+  },
+  "C428": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/CellInventory.java",
+    "extrait": "if (restrictionTypes > 0) return restrictionTypes;",
+    "fait": "Cell Restriction : nombre de types plafonné",
+    "ligne": 528
+  },
+  "C429": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "Reorganizes ME storage based on priority",
+    "fait": "ME Storage Reshuffle : range le stockage selon les priorités",
+    "ligne": 200
+  },
+  "C430": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/Registration.java",
+    "extrait": "Upgrades.STICKY.registerItem(parts.storageBus(), 1);",
+    "fait": "ME Storage Bus : accepte une Sticky Card",
+    "ligne": 766
+  },
+  "C431": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/core/Registration.java",
+    "extrait": "Upgrades.DISTRIBUTION.registerItem(items.cell64k(), 1);",
+    "fait": "Les cellules acceptent l’Equal Distribution Card",
+    "ligne": 689
+  },
+  "C432": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/me/storage/CellInventory.java",
+    "extrait": "final StackType l = this.getCellStacks().findPrecise(input);",
+    "fait": "Dans une cellule, chaque variante exacte reste un type à part, avec ou sans Fuzzy Card",
+    "ligne": 207
+  },
+  "G400": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/storage_bus.md",
+    "extrait": "For equal priorities, a storage that already contains the item is preferred",
+    "fait": "À priorité égale, le stockage qui contient déjà l’objet passe devant",
+    "ligne": 34
+  },
+  "G401": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/items_blocks/cell_workbench.md",
+    "extrait": "Limits the number of different item types the cell can store.",
+    "fait": "Cell Restriction : limiter le nombre de types",
+    "ligne": 35
+  },
+  "G402": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/storage_types.md",
+    "extrait": "To actively move items, use an",
+    "fait": "Les priorités ne déplacent rien : il faut un ME IO Port",
+    "ligne": 23
+  },
+  "G403": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/storage_types.md",
+    "extrait": "mob drops that cannot enter the cells in the drive will overflow to here, and be disposed of",
+    "fait": "Un Storage Bus de priorité basse sur une poubelle reçoit le trop-plein",
+    "ligne": 74
+  },
+  "G404": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/storage_types.md",
+    "extrait": "make sure to filter this storage bus or it will start trashing",
+    "fait": "Une destruction non filtrée avale tout le réseau",
+    "ligne": 68
+  },
+  "G405": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/ae2_mechanics/bytes_and_types.md",
+    "extrait": "since you use more resources but don't get any extra type storage",
+    "fait": "Une grosse cellule n’ajoute aucun type",
+    "ligne": 58
+  },
+  "Q400": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ItemVoidCell-AAAAAAAAAAAAAAAAAAABdg==.json",
+    "extrait": "It deletes everything you put on there",
+    "fait": "Void Cell : à réserver à un flux maîtrisé",
+    "ligne": 20
+  },
+  "Q401": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DeckofCards-AAAAAAAAAAAAAAAAAAAJ6w==.json",
+    "extrait": "items with different NBT or damage data to be counted as the same",
+    "fait": "Fuzzy Card : regroupe les variantes d’usure ou de NBT",
+    "ligne": 21
+  },
+  "Q402": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/EvenMoreBasicCar-suQSf7Z-QICknl3I1RfymA==.json",
+    "extrait": "void excess inputs",
+    "fait": "Overflow Void Card : détruit le surplus",
+    "ligne": 20
+  },
+  "Q403": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/EvenMoreBasicCar-suQSf7Z-QICknl3I1RfymA==.json",
+    "extrait": "in one location across your entire network",
+    "fait": "Sticky Card : un seul emplacement pour l’objet filtré",
+    "ligne": 20
+  },
+  "Q404": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/QuantumStorage-AAAAAAAAAAAAAAAAAAAB0g==.json",
+    "extrait": "It only takes a single item type",
+    "fait": "Quantum ME Storage Cell : un type, plus d’un milliard d’objets",
+    "ligne": 24
+  },
+  "Q405": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/16384kItemStorag-AAAAAAAAAAAAAAAAAAAJpw==.json",
+    "extrait": "use Quantum Chests with storage buses",
+    "fait": "Au-delà de la cellule 16384k : Quantum Chest et Storage Bus",
+    "ligne": 20
+  },
+  "Q406": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/SpringCleaning-AAAAAAAAAAAAAAAAAAAJ4g==.json",
+    "extrait": "more item types mean less space overall",
+    "fait": "Cell Workbench et ME IO Port : formater et vider des cellules",
+    "ligne": 20
+  },
+  "Q407": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ShortGuideExtern-AAAAAAAAAAAAAAAAAAAKwg==.json",
+    "extrait": "set the priority to +1",
+    "fait": "Storage Bus sur un stockage externe : priorité plus haute",
+    "ligne": 21
+  },
+  "Q408": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/InterfacingwithI-AAAAAAAAAAAAAAAAAAAFFw==.json",
+    "extrait": "this selection has no effect on what items can be extracted",
+    "fait": "Le filtre du Storage Bus agit sur l’entrée, pas sur la sortie",
+    "ligne": 20
+  },
+  "Q409": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/GetYourPrioritie-Hbq2zJcoQbWK20-2A-kI1Q==.json",
+    "extrait": "set many buses to the same priority with a single click",
+    "fait": "Priority Card : régler les priorités en série",
+    "ligne": 21
+  },
+  "Q410": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/ADigitalSingular-AAAAAAAAAAAAAAAAAAAB1A==.json",
+    "extrait": "can store more than 4 quintillion items",
+    "fait": "Digital Singularity : capacité",
+    "ligne": 32
+  },
+  "C433": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalChestBase.java",
+    "extrait": "aNBT.setTag(\"mItemStack\", getItemStack().writeToNBT(new NBTTagCompound()))",
+    "fait": "Un Super Chest ou Quantum Chest n’enregistre qu’un seul objet",
+    "ligne": 1101
+  }
+}

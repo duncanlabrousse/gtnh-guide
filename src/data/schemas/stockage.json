@@ -1,0 +1,27 @@
+{
+  "stockage-trois-niveaux": {
+    "alt": "Un contrôleur, une dorsale dense et trois branches : huit Super Chests lus chacun par un Storage Bus, quatre ME Drives de cellules partitionnées, huit ME Drives de cellules libres.",
+    "canaux": 20,
+    "symboles": { "t": "smart+storage-bus:o+storage-bus:e", "M": "drive:o", "N": "drive:e" },
+    "vues": [
+      {
+        "titre": "Trois niveaux, trois priorités",
+        "etages": [
+          [
+            "....VtV.....MSN",
+            "....VtV.....MSN",
+            "....VtV.MSN.MSN",
+            "....VtV.MSN.MSN",
+            ".....S...S...S.",
+            "BECDDDDDDDDDDD."
+          ]
+        ],
+        "etiquettes": [
+          { "x": 5.5, "y": 1.7, "z": 0.5, "texte": "Vrac : priorité 100" },
+          { "x": 9.5, "y": 1.7, "z": 2.5, "texte": "Partitionné : priorité 10" },
+          { "x": 13.5, "y": 2.3, "z": 0.5, "texte": "Général : priorité 0" }
+        ]
+      }
+    ]
+  }
+}

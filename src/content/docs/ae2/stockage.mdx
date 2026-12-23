@@ -1,0 +1,149 @@
+---
+title: Stockage
+description: Cellules, Storage Bus sur Super Chests, partitions et priorités pour un stockage AE2 qui ne sature pas en 2.9.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : ranger chaque objet au bon endroit, sans manquer de types ni de place.
+- **Tier conseillé** : EV, dès tes premières cellules.<Ref id="Q17" /> Recettes des Super Chests et des grosses cellules : à vérifier dans NEI.
+- **Prérequis** : un réseau avec des canaux libres. Voir [Contrôleur et câblage](/ae2/controleur-et-cablage/).
+- **À retenir** : le vrac dans des coffres filtrés et prioritaires, les familles d'objets dans des cellules partitionnées, le reste dans des cellules libres.
+
+## Types contre octets
+
+Une cellule standard accepte 63 types, quelle que soit sa taille.<Ref id="C40" />
+Chaque type réserve des octets dès le premier objet. Ensuite, un octet contient 8 objets.<Ref id="C404 C405" />
+
+| Cellule | Octets réservés par type | Avec 1 type | Avec 63 types | Source |
+|---|---|---|---|---|
+| 1k | 8 | 8 128 objets | 4 160 objets | <Ref id="C400" /> |
+| 4k | 32 | 32 512 | 16 640 | <Ref id="C401" /> |
+| 16k | 128 | 130 048 | 66 560 | <Ref id="C402" /> |
+| 64k | 512 | 520 192 | 266 240 | <Ref id="C41" /> |
+| 256k | 2 048 | 2 080 768 | 1 064 960 | <Ref id="C403" /> |
+
+*Calcul : (octets de la cellule − types × octets réservés) × 8.*
+
+Une cellule plus grosse ajoute de la place, jamais des types.<Ref id="G405" />
+Un ME Drive contient 10 cellules, donc 630 types pour un canal.<Ref id="Q12 C28" />
+Beaucoup d'objets différents : multiplie les petites cellules. Un seul objet en masse : sors-le des cellules.
+
+## Cellule ou Storage Bus ?
+
+| Solution | Types | Capacité | Source |
+|---|---|---|---|
+| ME Storage Cell, dans un ME Drive | 63 par cellule | voir le tableau | <Ref id="C40" /> |
+| Storage Bus sur un Super Chest I à V | 1 par coffre | 4 000 000 à 64 000 000 | <Ref id="C419 C420 C433" /> |
+| Storage Bus sur un Quantum Chest I à V | 1 par coffre | 128 000 000 à 2 147 483 640 | <Ref id="C421 C422 C423 C433" /> |
+| Quantum ME Storage Cell | 1 | plus d'un milliard | <Ref id="C406 Q404" /> |
+| Digital Singularity ME Storage Cell | 1 | plus de 4 × 10¹⁸ | <Ref id="C407 Q410" /> |
+
+Un Super Chest I contient déjà près de huit fois une cellule 64k remplie d'un seul objet.
+En échange, chaque Storage Bus prend un canal, pour un seul type.<Ref id="C27" />
+Le livre de quêtes conseille le Quantum Chest avec Storage Bus quand la plus grosse cellule ne suffit plus.<Ref id="Q405" />
+
+Les coffres GregTech donnent eux-mêmes leur contenu à AE2.<Ref id="C426" />
+Ce n'est pas le cas d'un grand coffre à nombreuses cases, mauvais pour les performances.<Ref id="G14" />
+
+## Les priorités
+
+À l'entrée, AE2 essaie dans cet ordre :
+
+1. les stockages Sticky qui acceptent l'objet ;<Ref id="C413" />
+2. la priorité la plus haute ;<Ref id="C37" />
+3. à priorité égale, le stockage filtré sur cet objet ou qui en contient déjà.<Ref id="C414 G400" />
+
+À la sortie, c'est l'inverse : la priorité la plus basse se vide d'abord.<Ref id="C38" />
+Ton stockage général s'use donc en premier, et le vrac glisse peu à peu vers les coffres.
+
+Les priorités ne déplacent rien toutes seules. Pour vider une cellule vers le bon niveau, passe-la dans un ME IO Port.<Ref id="G402 Q406" />
+Le ME Storage Reshuffle range tout le stockage selon les priorités. Recette : à vérifier dans NEI.<Ref id="C429" />
+
+La priorité se règle sur le ME Drive, pour toutes ses cellules, et sur chaque Storage Bus.<Ref id="Q12" />
+La Priority Card applique la même valeur à toute une rangée de bus.<Ref id="Q409" />
+
+## Partitionner au Cell Workbench
+
+Le Cell Workbench ne se branche pas au réseau et ne prend aucun canal.<Ref id="Q406" />
+
+1. **Pose la cellule** dans le Cell Workbench.
+2. **Remplis les cases de filtre**, à la main ou depuis NEI. Le bouton **Partition Storage** recopie ce que la cellule contient déjà.<Ref id="C427" />
+3. **Ajoute les cartes** utiles.
+4. **Plafonne si besoin** avec **Cell Restriction** : nombre de types ou nombre d'objets.<Ref id="G401 C428" />
+
+Une cellule partitionnée refuse tout ce qui n'est pas dans sa liste.<Ref id="C412" />
+
+| Carte | Se pose dans | Effet |
+|---|---|---|
+| Fuzzy Card | cellule, Storage Bus | Le filtre accepte les variantes d'usure ou de NBT.<Ref id="Q401" /> |
+| Inverter Card | cellule, Storage Bus | La liste devient une liste d'exclusion.<Ref id="C411" /> |
+| Equal Distribution Card | cellule | Chaque type de la partition reçoit la même part.<Ref id="C409 C410 C431" /> |
+| Overflow Void Card | cellule | Ce qui dépasse est détruit au lieu d'être refusé.<Ref id="C408 Q402" /> |
+| Sticky Card | cellule, Storage Bus | L'objet filtré ne va plus que là.<Ref id="Q403 C430" /> |
+| Capacity Card | Storage Bus | 9 cases de filtre de plus par carte : de 18 à 63.<Ref id="C417 C418" /> |
+
+Sans partition, l'Equal Distribution Card divise la cellule en 63 parts.<Ref id="C409" /> Partitionne d'abord.
+
+## Montage : un stockage à trois niveaux
+
+<Schema id="stockage-trois-niveaux" legende="À gauche, huit Super Chests lus chacun par un Storage Bus. Au centre, quatre ME Drives de cellules partitionnées. À droite, huit ME Drives de cellules libres. 20 canaux sur une dorsale." />
+
+1. **Tire une dorsale dense** depuis une face du contrôleur, puis trois branches en ME Smart Cable.
+2. **Niveau vrac.** Pose un Storage Bus contre chaque Super Chest. Mets l'objet dans le filtre du bus et donne-lui la priorité la plus haute.<Ref id="Q407" />
+3. **Verrouille chaque coffre** avec son Lock Item Mode. Vidé, il gardera son objet.<Ref id="C425" />
+4. **Niveau partitionné.** Une cellule par famille : minerais, lingots, poussières. Ajoute une Equal Distribution Card, puis règle le ME Drive sur une priorité moyenne.<Ref id="G15" />
+5. **Niveau général.** De petites cellules sans partition, en priorité 0.<Ref id="G06" />
+6. **Teste.** Dépose un stack de vrac dans un terminal : il doit arriver dans son coffre.
+
+Les valeurs 100, 10 et 0 sont un exemple. Seul l'ordre compte. <Conseil />
+
+## Les objets à NBT
+
+Chaque mélange d'usure et d'enchantements compte pour un type.<Ref id="G04" />
+La Fuzzy Card n'y change rien : elle élargit un filtre, mais chaque variante reste un type dans la cellule.<Ref id="C432" />
+
+- **Trie avant le réseau.** Une ferme à monstres mérite son propre tri. Voir [Sous-réseaux](/ae2/sous-reseaux/).
+- **Détruis le reste.** Une Void ME Storage Cell supprime tout ce qu'elle reçoit. Elle se partitionne comme une autre cellule.<Ref id="C415 C416" />
+- **Ou pose un Storage Bus de priorité basse sur une poubelle.** Il ne reçoit que ce que les autres stockages refusent.<Ref id="G403" />
+
+## Recommandé
+
+<Recommande>
+- **Un coffre par objet de masse.** Cobble, poussières courantes, produits de ferme : ils libèrent tes cellules.<Ref id="G06" />
+- **Des petites cellules en nombre pour le tout-venant.** 63 types chacune, peu d'octets perdus par type.<Ref id="C40 C400 C401" />
+- **Une Overflow Void Card sur le vrac sans valeur.** La ferme tourne, la cellule ne déborde pas ailleurs.<Ref id="C408" />
+- **L'Overflow Voiding Mode du Super Chest** pour le même usage côté coffre.<Ref id="C424" />
+- **Un ME Drive de réserve en priorité 0.** Un objet imprévu trouve toujours une place. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Une Void Cell sans partition.** Selon sa priorité, elle détruit tout ce qui entre dans le réseau.<Ref id="Q400 G404" />
+- **Une Sticky Card sur un stockage qui peut se remplir.** Le surplus n'est rangé nulle part ailleurs et la chaîne se bloque.<Ref id="C39 Q15" />
+- **Une grosse cellule pour 63 objets rares.** Chaque type y réserve beaucoup d'octets pour rien.<Ref id="C41 C403" />
+- **Un Storage Bus sans filtre sur un Super Chest.** Le coffre ne garde qu'un objet : dis au réseau lequel. <Conseil />
+- **Un Drawer Controller sous gros débit.** Le livre de quêtes annonce des TPS en chute et un risque de sanction sur un serveur.<Ref id="Q09" />
+</AEviter>
+
+## Pièges fréquents
+
+- **Le vrac reste dans les cellules générales.** Normal : il y était avant le coffre. Passe ces cellules dans un ME IO Port.<Ref id="G402" />
+- **Un objet filtré reste visible et se retire quand même.** Par défaut, le filtre d'un Storage Bus n'agit qu'à l'entrée.<Ref id="Q408" />
+- **Le ME Drive passe à l'orange.** Il reste des octets, mais plus de type libre.<Ref id="Q12" />
+- **Une cellule partitionnée est pleine et l'objet part ailleurs.** Il descend au niveau suivant. Avec une Sticky Card, il serait refusé.<Ref id="C39" />
+- **Tu veux recycler une vieille cellule.** Vide-la d'abord : le ME IO Port la reverse dans le réseau.<Ref id="Q406" />
+
+Pour arrêter une production avant le trop-plein, lis [Stocks minimum](/ae2/stocks-minimum/).
+
+## Sources
+
+<Sources />
