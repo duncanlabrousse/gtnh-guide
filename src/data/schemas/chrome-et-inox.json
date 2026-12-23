@@ -1,0 +1,219 @@
+{
+  "poste-inox": {
+    "alt": "Le poste de Stainless Steel : un Electric Blast Furnace avec son sous-réseau, puis un Electrolyzer et un Mixer de l’autre côté du câble principal, un ME Level Maintainer et le contrôleur du réseau.",
+    "canaux": 5,
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "u": "muffler",
+      "n": "hatch-energie:n",
+      "w": "maintenance:o",
+      "1": "hatch-entree-fluide:e",
+      "2": "bus-entree:e",
+      "O": "hatch-me-sortie:s",
+      "x": "smart@B+storage-bus-fluide:o",
+      "y": "smart@B+storage-bus:o+fibre:e",
+      "z": "smart@B+interface:s",
+      "G": "machine:o",
+      "H": "machine:o",
+      "a": "batterie",
+      "L": "level-maintainer"
+    },
+    "noms": {
+      "G": "Electrolyzer HV",
+      "H": "Mixer HV",
+      "I": "ME Dual Interface",
+      "K": "Electric Blast Furnace",
+      "#": "Heat Proof Machine Casing",
+      "a": "Battery Buffer HV"
+    },
+    "vues": [
+      {
+        "titre": "Le poste de Stainless Steel : 5 canaux",
+        "etages": [
+          [
+            "e........",
+            "n#1x.....",
+            "w#2yS....",
+            "OK#zS....",
+            "S..IS....",
+            "SSSSSSSSC",
+            "..I.I.L..",
+            "..G.H....",
+            "..eeeea.."
+          ]
+        ],
+        "ajouts": [
+          {
+            "x": 0,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 2,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "z": 3,
+            "s": "o"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 1,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "z": 2,
+            "s": "u"
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 2,
+            "s": "#"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "z": 3,
+            "s": "#"
+          }
+        ],
+        "etiquettes": [
+          {
+            "x": 1.5,
+            "y": 4.6,
+            "z": 2.5,
+            "texte": "EBF, coils Nichrome"
+          },
+          {
+            "x": 3.5,
+            "y": 1.9,
+            "z": 7.5,
+            "texte": "Electrolyzer, Mixer"
+          }
+        ],
+        "angle": [
+          0.6,
+          0.7
+        ]
+      }
+    ]
+  }
+}
