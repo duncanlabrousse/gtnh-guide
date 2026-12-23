@@ -1,0 +1,919 @@
+{
+  "C10000": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": ".beginVariableStructureBlock(2, 2, 4, 4, 5, 16, false)",
+    "fait": "Quantum Computer : 2 de large, 4 de haut, 5 à 16 de long",
+    "ligne": 385
+  },
+  "C10001": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": ".addCasing(\"6-17\", translateToLocal(\"gt.blockcasingsTT.1.name\"), false)",
+    "fait": "Quantum Computer minimal : 6 à 17 Computer Casing",
+    "ligne": 395
+  },
+  "C10002": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": ".addCasing(\"10\", translateToLocal(\"gt.blockcasingsTT.3.name\"), false)",
+    "fait": "Quantum Computer minimal : 10 Advanced Computer Casing",
+    "ligne": 396
+  },
+  "C10003": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": ".addCasing(\"6\", translateToLocal(\"gt.blockcasingsTT.2.name\"), false)",
+    "fait": "Quantum Computer minimal : 6 Computer Heat Vent",
+    "ligne": 397
+  },
+  "C10004": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": ".addMiscHatch(\"2\", translateToLocal(\"gt.blockmachines.hatch.rack.tier.08.name\")",
+    "fait": "Deux Computer Racks par tranche",
+    "ligne": 398
+  },
+  "C10005": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": "Math.min(stackSize.stackSize, 12)",
+    "fait": "12 tranches de racks au plus",
+    "ligne": 516
+  },
+  "C10006": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": ".addMiscHatch(\"1\", translateToLocal(\"gt.blockmachines.hatch.certain.tier.07.name\")",
+    "fait": "Un seul Uncertainty Resolver, sur la première ou la dernière tranche",
+    "ligne": 387
+  },
+  "C10007": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": ".addMiscHatch(\"1+\", translateToLocal(\"tt.keyword.Structure.DataOutput\")",
+    "fait": "Au moins un Optical Transmission Connector, sur la première ou la dernière tranche",
+    "ligne": 388
+  },
+  "C10008": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": "eCertainMode = (byte) Math.min(totalLen / 3, 5);",
+    "fait": "Le puzzle dépend de la longueur de la machine",
+    "ligne": 233
+  },
+  "C10009": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": "float eut = Math.max(V[6], V[7] * (float) overClockRatio * (float) overVoltageRatio);",
+    "fait": "Quantum Computer : 1 A ZPM multiplié par overclock et overvolt",
+    "ligne": 303
+  },
+  "C10010": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": "eAmpereFlow = 1 + (thingsActive >> 2);",
+    "fait": "Quantum Computer : 1 A, plus 1 A par groupe de 4 unités actives",
+    "ligne": 343
+  },
+  "C10011": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": "thingsActive += 4;",
+    "fait": "Un rack qui calcule compte pour 4 unités",
+    "ligne": 320
+  },
+  "C10012": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": "if (thingsActive > 0 && eCertainStatus == 0) {",
+    "fait": "Pas de calcul tant que l’Uncertainty Resolver n’est pas résolu",
+    "ligne": 341
+  },
+  "C10013": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEQuantumComputer.java",
+    "extrait": "long packetSize = pack.getContent() / eOutputData.size();",
+    "fait": "Le calcul est partagé à parts égales entre les sorties",
+    "ligne": 370
+  },
+  "C10014": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "heat += (1f + comp.coolConstant * this.heat / 100000f)",
+    "fait": "Chaleur d’un composant : corrigée par sa constante et la chaleur du rack",
+    "ligne": 197
+  },
+  "C10015": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "computation += comp.computation * (1 + overclock * overclock)",
+    "fait": "Calcul d’un composant : base × (1 + OC²) / (1 + (OC − OV)²)",
+    "ligne": 201
+  },
+  "C10016": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "if (overvolt > TecTech.RANDOM.nextFloat()) {",
+    "fait": "Sous 1 d’overvolt, une partie du calcul est perdue au hasard",
+    "ligne": 200
+  },
+  "C10017": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "* (comp.heatConstant > 0 ? comp.heatConstant * overclock * overvolt * overvolt : -10f);",
+    "fait": "Chaleur d’un circuit : constante × OC × OV² ; base d’un refroidisseur : −10",
+    "ligne": 198
+  },
+  "C10018": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "heat -= Math.max(heat / 1000, 20);",
+    "fait": "Un rack perd au moins 20 de chaleur par seconde",
+    "ligne": 243
+  },
+  "C10019": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "if (this.heat > comp.maxHeat) {",
+    "fait": "Un composant trop chaud est détruit",
+    "ligne": 194
+  },
+  "C10020": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "return heat > 2000 || getBaseMetaTileEntity().isActive() ? 0 : mInventory.length;",
+    "fait": "Rack actif ou au-dessus de 2 000 : le contenu est verrouillé et ne tombe pas à la casse",
+    "ligne": 168
+  },
+  "C10021": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "new RackComponent(getModItem(OpenComputers.ID, \"item\", 1, 102), 120, 42, -1f, 2000, true); // APU T3",
+    "fait": "APU (Tier 3) : 120 de calcul, 42 de chaleur, limite 2 000",
+    "ligne": 300
+  },
+  "C10022": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "new RackComponent(ItemList.Circuit_Crystalmainframe.get(1), 120, 50, -1f, 2000, true); // UV",
+    "fait": "Crystal Mainframe : 120, 50, 2 000",
+    "ligne": 266
+  },
+  "C10025": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "new RackComponent(ItemList.Circuit_Wetwaremainframe.get(1), 220, 40, -1f, 4000, true); // UHV",
+    "fait": "Wetware Mainframe : 220, 40, 4 000",
+    "ligne": 271
+  },
+  "C10026": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "new RackComponent(getModItem(GraviSuite.ID, \"itemSimpleItem\", 1, 2), 0, -1, 200f, 10000, false); // CC",
+    "fait": "Cooling Core : constante 200, limite 10 000",
+    "ligne": 305
+  },
+  "C10027": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchRack.java",
+    "extrait": "new RackComponent(GTModHandler.getIC2Item(\"reactorVentDiamond\", 1), 0, -1, 160f, 8000, false); // Advanced Heat",
+    "fait": "Advanced Heat Vent : constante 160, limite 8 000",
+    "ligne": 277
+  },
+  "C10028": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(getModItem(GraviSuite.ID, \"itemSimpleItem\", 1, 2)).duration(5 * SECONDS)",
+    "fait": "Cooling Core : 2 Advanced Heat Vent, 2 échangeurs, 1 plaque de Callisto Ice, 2 cellules NaK ou He, 2 plaques de réacteur ; recette HV",
+    "ligne": 1870
+  },
+  "C10030": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchUncertainty.java",
+    "extrait": "return inequality < masses.length << 7;",
+    "fait": "Le puzzle tolère un écart de 128 par case comparée",
+    "ligne": 253
+  },
+  "C10031": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchUncertainty.java",
+    "extrait": "matrix[i] = (short) TecTech.RANDOM.nextInt(1000);",
+    "fait": "Chaque case part d’une valeur sous 1 000",
+    "ligne": 258
+  },
+  "C10032": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchUncertainty.java",
+    "extrait": "matrix[i] = (short) Math.max(0, matrix[i] - 1);",
+    "fait": "Chaque case perd 1 à chaque passage",
+    "ligne": 352
+  },
+  "C10033": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchUncertainty.java",
+    "extrait": "if (aBaseMetaTileEntity.isServerSide() && aTick % 320 == 0) {",
+    "fait": "Un passage tous les 320 ticks",
+    "ligne": 126
+  },
+  "C10034": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchUncertainty.java",
+    "extrait": "if (newMode == mode) {",
+    "fait": "La matrice n’est refaite que si le mode change",
+    "ligne": 360
+  },
+  "C10036": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/pipe/MTEPipeData.java",
+    "extrait": "if (tColor != myColor) {",
+    "fait": "Deux pièces optiques de couleurs différentes ne se relient pas",
+    "ligne": 146
+  },
+  "C10037": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/pipe/MTEPipeData.java",
+    "extrait": "if (connectionCount != 2) {",
+    "fait": "Une fibre doit avoir exactement deux connexions",
+    "ligne": 241
+  },
+  "C10038": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchDataOutput.java",
+    "extrait": "while ((next = current.getNext(source)) != null && range++ < 1000) {",
+    "fait": "Portée d’une ligne optique : 1 000 blocs",
+    "ligne": 108
+  },
+  "C10039": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/pipe/MTEPipeData.java",
+    "extrait": "if (aBaseMetaTileEntity.getColorization() < 0) {",
+    "fait": "Une fibre non peinte ne se connecte pas",
+    "ligne": 137
+  },
+  "C10041": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": ".beginStructureBlock(3, 7, 7, false)",
+    "fait": "Research Station : 3 × 7 × 7",
+    "ligne": 263
+  },
+  "C10042": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": ".addCasing(\"52-59\", new ItemStack(TTCasingsContainer.sBlockCasingsTT, 1, 1).getDisplayName(), false)",
+    "fait": "Research Station : 52 à 59 Computer Casing",
+    "ligne": 265
+  },
+  "C10043": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": ".addCasing(\"21-23\", new ItemStack(TTCasingsContainer.sBlockCasingsTT, 1, 3).getDisplayName(), false)",
+    "fait": "Research Station : 21 à 23 Advanced Computer Casing",
+    "ligne": 266
+  },
+  "C10044": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": ".addCasing(\"14\", new ItemStack(TTCasingsContainer.sBlockCasingsTT, 1, 2).getDisplayName(), false)",
+    "fait": "Research Station : 14 Computer Heat Vent",
+    "ligne": 267
+  },
+  "C10045": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": ".addMiscHatch(\"1+\", StatCollector.translateToLocal(\"tt.keyword.Structure.DataInput\")",
+    "fait": "Optical Reception Connector : au centre de la face arrière",
+    "ligne": 269
+  },
+  "C10046": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": ".addOutputBus(\"1+\",",
+    "fait": "Research Station : au moins un Output Bus",
+    "ligne": 273
+  },
+  "C10047": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": "aSpecialStack.stackSize -= 1;",
+    "fait": "Le data stick est consommé au lancement",
+    "ligne": 589
+  },
+  "C10048": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": "this.mOutputItems = new ItemStack[] { output };",
+    "fait": "Le data stick écrit sort par l’Output Bus",
+    "ligne": 598
+  },
+  "C10049": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": "PACKET_LOSS_GRACE_WINDOW = 20;",
+    "fait": "Coupure de calcul : 20 ticks sans conséquence",
+    "ligne": 96
+  },
+  "C10050": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": "PACKET_LOSS_DECAY_WINDOW = 80;",
+    "fait": "Puis la progression fond pendant 80 ticks",
+    "ligne": 97
+  },
+  "C10051": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": "this.eRequiredData = assRecipe.mComputationRequiredPerSec;",
+    "fait": "Débit minimal exigé par la recherche",
+    "ligne": 601
+  },
+  "C10052": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": "this.eAmpereFlow = assRecipe.mAmperage;",
+    "fait": "L’ampérage de la recherche multiplie sa tension",
+    "ligne": 602
+  },
+  "C10053": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/research-station.md",
+    "extrait": "{color_note:Does not consume the item until the Data Stick is written}",
+    "fait": "L’objet étudié n’est consommé qu’à la fin",
+    "ligne": 3
+  },
+  "C10054": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/research-station.md",
+    "extrait": "{color_formula:Recipe duration in ticks * (2 ^ (Recipe Voltage Tier - 1))}",
+    "fait": "Mode Scanner : durée en ticks × 2^(tier − 1)",
+    "ligne": 6
+  },
+  "C10055": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": "return Math.max(Math.abs(eut), (int) TierEU.RECIPE_UV);",
+    "fait": "Mode Scanner : au moins la puissance d’une recette UV",
+    "ligne": 563
+  },
+  "C10056": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "4,",
+    "fait": "Wetware Mainframe : recherche sous 4 ampères",
+    "ligne": 428
+  },
+  "C10057": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": "if (!ItemList.Tool_DataStick.isStackEqual(aSpecialStack, false, true))",
+    "fait": "Un data stick dans l’emplacement du contrôleur",
+    "ligne": 568
+  },
+  "C10060": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEDataBank.java",
+    "extrait": ".beginStructureBlock(5, 3, 3, false)",
+    "fait": "Data Bank : 5 × 3 × 3",
+    "ligne": 121
+  },
+  "C10061": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEDataBank.java",
+    "extrait": "mEUt = -(int) V[slave ? 6 : 4];",
+    "fait": "Data Bank : tension EV, ou LuV si elle reçoit d’une autre banque",
+    "ligne": 160
+  },
+  "C10062": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEDataBank.java",
+    "extrait": "+ (long) (eStacksDataOutputs.size() + eWirelessStacksDataOutputs.size()) * eDataAccessHatches.size();",
+    "fait": "Data Bank : 1 A, plus sorties × hatches de données",
+    "ligne": 162
+  },
+  "C10063": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchDataAccess.java",
+    "extrait": "super(aName, aTier, aTier == 4 ? 4 : 16, aDescription, aTextures);",
+    "fait": "Data Access Hatch EV : 4 data sticks ; au-dessus : 16",
+    "ligne": 55
+  },
+  "C10064": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/data-bank.md",
+    "extrait": "and give multiple Assembly Lines access to the same Data Stick",
+    "fait": "La Data Bank partage un data stick entre plusieurs Assembly Lines",
+    "ligne": 3
+  },
+  "C10065": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/AssemblyLine.java",
+    "extrait": ".itemOutputs(CustomItemList.Machine_Multi_DataBank.get(1))",
+    "fait": "Data Bank : 1 Static Network Switch, 2 circuits LuV, 1 Data Orb, 1 écran ; recette LuV, 2 min",
+    "ligne": 37
+  },
+  "C10066": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.dataInAss_Hatch.get(1))",
+    "fait": "Assembly Line Reception Connector : Data Access Hatch EV et Optical Reception Connector",
+    "ligne": 62
+  },
+  "C10070": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.eM_Power.get(1))",
+    "fait": "High Power Casing : 1 circuit LuV, recette LuV",
+    "ligne": 82
+  },
+  "C10071": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.eM_Computer_Casing.get(1))",
+    "fait": "Computer Casing : 1 High Power Casing et 1 circuit ZPM, recette ZPM",
+    "ligne": 94
+  },
+  "C10072": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.eM_Computer_Bus.get(1))",
+    "fait": "Advanced Computer Casing : 1 Computer Casing et 1 circuit ZPM, recette ZPM en Cleanroom",
+    "ligne": 2704
+  },
+  "C10073": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.rack_Hatch.get(1))",
+    "fait": "Computer Rack : 1 Advanced Computer Casing, 1 Input Bus ZPM, 2 circuits LuV, 4 fibres",
+    "ligne": 2743
+  },
+  "C10074": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.UncertaintyX_Hatch.get(1))",
+    "fait": "Uncertainty Resolver X : 1 Computer Casing, 1 circuit ZPM, 16 fibres, 16 boutons de pierre",
+    "ligne": 2758
+  },
+  "C10075": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.dataOut_Hatch.get(1))",
+    "fait": "Optical Transmission Connector : 1 Computer Casing, 1 Output Bus LuV, 1 circuit LuV, 2 fibres",
+    "ligne": 2730
+  },
+  "C10076": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.dataIn_Hatch.get(1))",
+    "fait": "Optical Reception Connector : 1 Computer Casing, 1 Input Bus LuV, 1 circuit LuV, 2 fibres",
+    "ligne": 2717
+  },
+  "C10077": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.DATApipe.get(1))",
+    "fait": "Optical Fiber Cable : 8 Glass Fiber et 8 feuilles d’argent, recette LuV en Cleanroom",
+    "ligne": 2660
+  },
+  "C10078": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/AssemblyLine.java",
+    "extrait": ".itemOutputs(CustomItemList.holder_Hatch.get(1))",
+    "fait": "Object Holder : 1 Advanced Computer Casing, 8 Emitters ZPM, 1 circuit UV, 2 fibres ; recette UV",
+    "ligne": 104
+  },
+  "C10079": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/AssemblyLine.java",
+    "extrait": ".itemOutputs(CustomItemList.Machine_Multi_Computer.get(1))",
+    "fait": "Quantum Computer : 1 Static Network Switch, 2 circuits UV, 8 fibres ; 100 000 EU/t, 60 s",
+    "ligne": 127
+  },
+  "C10080": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/AssemblyLine.java",
+    "extrait": ".itemOutputs(CustomItemList.Machine_Multi_Research.get(1))",
+    "fait": "Research Station : 1 Static Network Switch, 4 circuits UV, 16 fibres ; recette UV, 3 min",
+    "ligne": 150
+  },
+  "C10081": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "itemOutputs(Machine_Multi_Switch_Adv.get(1))",
+    "fait": "Static Network Switch With QoS : 1 Active Transformer, 4 circuits LuV, 4 fibres ; recette ZPM",
+    "ligne": 9773
+  },
+  "C10082": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/network-switch-adv.md",
+    "extrait": "Consumes {color_eu_usage:524,288 {EU/t}} per middle slice while active.",
+    "fait": "Static Network Switch : 524 288 EU/t par tranche du milieu",
+    "ligne": 3
+  },
+  "C10090": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchDynamoTunnel.java",
+    "extrait": "if (maxEUOutput() > ((MTEHatchEnergyTunnel) aMetaTileEntity).maxEUInput()) {",
+    "fait": "Source de tier supérieur à la cible : explosion",
+    "ligne": 164
+  },
+  "C10091": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchDynamoTunnel.java",
+    "extrait": "} else if (maxEUOutput() == ((MTEHatchEnergyTunnel) aMetaTileEntity).maxEUInput()) {",
+    "fait": "L’énergie ne passe que si les deux tiers sont égaux",
+    "ligne": 168
+  },
+  "C10092": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchDynamoTunnel.java",
+    "extrait": "aMetaTileEntity.doExplosion(maxEUOutput());",
+    "fait": "C’est la hatch cible qui explose",
+    "ligne": 165
+  },
+  "C10093": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchDynamoTunnel.java",
+    "extrait": "for (short dist = 1; dist < 1000; dist++) {",
+    "fait": "Laser : ligne droite, moins de 1 000 blocs",
+    "ligne": 144
+  },
+  "C10094": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchDynamoTunnel.java",
+    "extrait": "if (((MTEPipeLaser) aMetaTileEntity).connectionCount < 2) {",
+    "fait": "Chaque tuyau laser doit avoir au moins deux connexions",
+    "ligne": 185
+  },
+  "C10095": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchDynamoTunnel.java",
+    "extrait": "if (tGTTileEntity != null && tGTTileEntity.getColorization() == color) {",
+    "fait": "Laser : une seule couleur sur toute la ligne",
+    "ligne": 148
+  },
+  "C10096": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchDynamoTunnel.java",
+    "extrait": "setEUVar(aBaseMetaTileEntity.getStoredEU() - Amperes);",
+    "fait": "Hatch laser : perte de 1 EU par ampère réglé, chaque seconde",
+    "ligne": 108
+  },
+  "C10097": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/hatch/MTEHatchDynamoTunnel.java",
+    "extrait": "Amperes * 20L * maxEUOutput(),",
+    "fait": "Laser : un transfert par seconde, de 20 ticks de débit",
+    "ligne": 170
+  },
+  "C10098": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.LASERpipe.get(1))",
+    "fait": "Laser Vacuum Pipe : 1 fibre, 1 verre renforcé, 2 feuilles d’Osmiridium ; recette UV en Cleanroom",
+    "ligne": 2680
+  },
+  "C10099": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.eM_dynamoTunnel1_IV.get(1))",
+    "fait": "IV 256A Laser Source Hatch : 1 Emitter, 1 pompe, 1 lentille de diamant ; recette IV",
+    "ligne": 1221
+  },
+  "C10100": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.eM_energyTunnel1_IV.get(1))",
+    "fait": "IV 256A Laser Target Hatch : 1 Sensor, 1 pompe, 1 lentille de diamant ; recette IV",
+    "ligne": 1763
+  },
+  "C10101": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/tectech/lang/en_US.lang",
+    "extrait": "gt.blockmachines.pipe.energymirror.desc.1=Can turn but not split",
+    "fait": "Laser Vacuum Mirror : tourne, mais ne divise pas",
+    "ligne": 1069
+  },
+  "C10102": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.MBTT.SupportAny=Supports Multi-Amp and Laser Hatches!",
+    "fait": "L’infobulle annonce les machines qui acceptent les lasers",
+    "ligne": 1953
+  },
+  "C10103": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEResearchStation.java",
+    "extrait": ".addEnergyHatch(\"1+\", StatCollector.translateToLocal(\"gt.mbtt.structure.any_back_center_casing\"), 1)",
+    "fait": "Energy Hatch de la Research Station : au centre de la face arrière",
+    "ligne": 270
+  },
+  "C10105": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEActiveTransformer.java",
+    "extrait": ".beginStructureBlock(3, 3, 3, false)",
+    "fait": "Active Transformer : 3 × 3 × 3",
+    "ligne": 184
+  },
+  "C10106": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEActiveTransformer.java",
+    "extrait": ".addCasing(\"5-24\", StatCollector.translateToLocal(\"gt.blockcasingsTT.0.name\"), false)",
+    "fait": "Active Transformer : 5 High Power Casing au minimum",
+    "ligne": 186
+  },
+  "C10107": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/MTEActiveTransformer.java",
+    "extrait": ".addCasing(\"1\", StatCollector.translateToLocal(\"tt.keyword.Structure.SuperconductingCoilBlock\"), false)",
+    "fait": "Un Superconducting Coil Block au centre",
+    "ligne": 187
+  },
+  "C10108": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/active-transformer.md",
+    "extrait": "Can transform to and from any voltage",
+    "fait": "Active Transformer : de toute tension vers toute tension",
+    "ligne": 1
+  },
+  "C10109": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/base/TTMultiblockBase.java",
+    "extrait": "long withInefficiency = euToInject + Math.max(euToInject / 24576, hatch.maxAmperesOut());",
+    "fait": "Active Transformer : perte de 1/24 576, au moins 1 EU par ampère",
+    "ligne": 1206
+  },
+  "C10110": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/Assembler.java",
+    "extrait": ".itemOutputs(CustomItemList.Machine_Multi_Transformer.get(1))",
+    "fait": "Active Transformer : transformateur ZPM/LuV, 16 fils supraconducteurs LuV, 2 puces UHPIC ; recette LuV",
+    "ligne": 2647
+  },
+  "C10111": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/base/TTMultiblockBase.java",
+    "extrait": "public final void explodeMultiblock() {}",
+    "fait": "Les multiblocs TecTech n’explosent plus : la méthode est vide",
+    "ligne": 1544
+  },
+  "C10112": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/thing/metaTileEntity/multi/base/TTMultiblockBase.java",
+    "extrait": "// Regular energy hatches are rated at one amp of their voltage here",
+    "fait": "Machines TecTech : une Energy Hatch normale compte pour 1 A",
+    "ligne": 1163
+  },
+  "C10120": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/storage/MTEPowerSubStation.java",
+    "extrait": "private static final long CELL_TIER_MULTIPLIER = 4;",
+    "fait": "Power Sub-Station : capacité × 4 par tier",
+    "ligne": 496
+  },
+  "C10121": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/storage/MTEPowerSubStation.java",
+    "extrait": "public static final int CELL_HEIGHT_MAX = 16;",
+    "fait": "16 étages de cellules au plus",
+    "ligne": 222
+  },
+  "C10122": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/storage/MTEPowerSubStation.java",
+    "extrait": "public static final int CELL_HEIGHT_MIN = 2;",
+    "fait": "2 étages de cellules au moins",
+    "ligne": 223
+  },
+  "C10123": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/storage/MTEPowerSubStation.java",
+    "extrait": "GT5U.gui.text.structure_error.pss_cell",
+    "fait": "Toutes les cellules doivent être du même tier",
+    "ligne": 439
+  },
+  "C10124": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/tileentities/machines/multi/storage/MTEPowerSubStation.java",
+    "extrait": "if (hatch.mTier > tier || hatch.mTier < 3) {",
+    "fait": "Hatches : du HV au tier des cellules",
+    "ligne": 447
+  },
+  "C10125": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/power-sub-station.md",
+    "extrait": "Does not require {color_name:maintenance}",
+    "fait": "Power Sub-Station : pas de maintenance",
+    "ligne": 2
+  },
+  "C10126": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesCustom.java",
+    "extrait": ".itemOutputs(GregtechItemList.Casing_Vanadium_Redox_LuV.get(1))",
+    "fait": "Cellule LuV : cellule IV, 4 plaques denses de TungstenSteel, 4 circuits IV ; recette IV",
+    "ligne": 696
+  },
+  "C10130": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/itemBlocks/ItemBlockLapotronicEnergyUnit.java",
+    "extrait": "public static final long LUV_CAP_STORAGE = 6_000_000_000L;",
+    "fait": "Lapotronic Capacitor (LuV) : 6 milliards d’EU",
+    "ligne": 76
+  },
+  "C10131": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/itemBlocks/ItemBlockLapotronicEnergyUnit.java",
+    "extrait": "public static final long ZPM_CAP_STORAGE = 60_000_000_000L;",
+    "fait": "Lapotronic Capacitor (ZPM) : 60 milliards d’EU",
+    "ligne": 77
+  },
+  "C10132": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/itemBlocks/ItemBlockLapotronicEnergyUnit.java",
+    "extrait": "public static final long UV_CAP_STORAGE = 600_000_000_000L;",
+    "fait": "Lapotronic Capacitor (UV) : 600 milliards d’EU",
+    "ligne": 78
+  },
+  "C10133": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/tileentities/MTELapotronicSuperCapacitor.java",
+    "extrait": "GLASS_TIERS_BELOW_CELL_ALLOWED = 3;",
+    "fait": "Le verre peut être 3 tiers sous le meilleur condensateur",
+    "ligne": 125
+  },
+  "C10134": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/tileentities/MTELapotronicSuperCapacitor.java",
+    "extrait": "if (glassTier < 8) {",
+    "fait": "Verre UV obligatoire avec des hatches laser",
+    "ligne": 549
+  },
+  "C10135": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/tileentities/MTELapotronicSuperCapacitor.java",
+    "extrait": "return temp_capacity_divided * (getIdealStatus() - repairStatus + 1);",
+    "fait": "Chaque problème de maintenance multiplie la perte",
+    "ligne": 821
+  },
+  "C10136": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/tileentities/MTELapotronicSuperCapacitor.java",
+    "extrait": "MAX_PASSIVE_DRAIN_EU_PER_TICK_PER_UHV_CAP = 1_000_000;",
+    "fait": "1 000 000 EU/t de perte par condensateur UHV",
+    "ligne": 116
+  },
+  "C10137": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/recipeLoaders/Assembler.java",
+    "extrait": ".itemOutputs(new ItemStack(Blocks.lscLapotronicEnergyUnit, 1, 2))",
+    "fait": "Condensateur LuV : 1 orbe, 4 cadres et 24 vis d’Osmiridium ; recette IV",
+    "ligne": 168
+  },
+  "C10140": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/misc/WirelessNetworkManager.java",
+    "extrait": "ticks_between_energy_addition = 100L * 20L;",
+    "fait": "Réseau sans fil : un échange toutes les 100 s",
+    "ligne": 65
+  },
+  "C10141": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEWirelessEnergy.java",
+    "extrait": ".valueOf(2 * V[mTier] * ticks_between_energy_addition);",
+    "fait": "Hatch sans fil simple : l’équivalent de 2 A en continu",
+    "ligne": 29
+  },
+  "C10142": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/misc/WirelessNetworkManager.java",
+    "extrait": "// There is insufficient EU so cancel the operation and return false.",
+    "fait": "Réseau insuffisant : rien n’est transféré",
+    "ligne": 51
+  },
+  "C10143": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/misc/WirelessNetworkManager.java",
+    "extrait": "return GlobalEnergy.getOrDefault(SpaceProjectManager.getLeader(user_uuid), BigInteger.ZERO);",
+    "fait": "Un seul réseau par équipe",
+    "ligne": 77
+  },
+  "C10144": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(wirelessHatchBase[i])",
+    "fait": "Hatch sans fil ULV à UV : 1 hatch normale, 2 fils de SpaceTime, 1 plaque dense d’Infinity, 1 Energised Tesseract, 4 circuits ; recette UIV",
+    "ligne": 7054
+  },
+  "C10145": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/itemBlocks/ItemBlockLapotronicEnergyUnit.java",
+    "extrait": "public static final BigInteger LSC_WIRELESS_EU_CAP = BigInteger.valueOf(60 * pow(10, 12));",
+    "fait": "Mode sans fil : seuil de 60 000 milliards d’EU par condensateur UHV",
+    "ligne": 44
+  },
+  "C10146": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/itemBlocks/ItemBlockLapotronicEnergyUnit.java",
+    "extrait": "LSC_TIME_BETWEEN_WIRELESS_REBALANCE_IN_TICKS = 5L * 60L * 20L;",
+    "fait": "Mode sans fil : rééquilibrage toutes les 5 minutes",
+    "ligne": 41
+  },
+  "C10147": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/thing/MachineLoader.java",
+    "extrait": "\"Energized Wireless Dynamo Hatch\",",
+    "fait": "Energized Wireless Dynamo Hatch : sortie vers le réseau sans fil",
+    "ligne": 1039
+  },
+  "C10148": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/recipeLoaders/Assembler.java",
+    "extrait": ".itemOutputs(new ItemStack(Blocks.lscLapotronicEnergyUnit, 1, 5))",
+    "fait": "Ultimate Capacitor (UHV) : 1 batterie, 4 cadres et 24 vis de Cosmic Neutronium ; recette UV",
+    "ligne": 204
+  },
+  "C10149": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/kekztech/common/tileentities/MTELapotronicSuperCapacitor.java",
+    "extrait": "return wirelessCapableCapacitors() != 0;",
+    "fait": "Mode sans fil : il faut un condensateur UHV ou mieux",
+    "ligne": 1100
+  },
+  "Q10000": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/QuantumMechanics-AAAAAAAAAAAAAAAAAAAKiw==.json",
+    "extrait": "1,920 computation/s for just 393,215 EU/t",
+    "fait": "La quête annonce 1 920 de calcul par seconde pour le montage de départ",
+    "ligne": 20
+  },
+  "Q10001": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/QuantumMechanics-AAAAAAAAAAAAAAAAAAAKiw==.json",
+    "extrait": "adjust the overclock and overvolt values to 1.44 and 1.03",
+    "fait": "La quête conseille 1,44 et 1,03",
+    "ligne": 20
+  },
+  "Q10002": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/QuantumComputer-AAAAAAAAAAAAAAAAAAAH1w==.json",
+    "extrait": "There is also a mandatory air block in front of the computer heat vents.",
+    "fait": "De l’air est obligatoire devant les Computer Heat Vents",
+    "ligne": 24
+  },
+  "Q10003": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/QuantumComputer-AAAAAAAAAAAAAAAAAAAH1w==.json",
+    "extrait": "There is no storing computation",
+    "fait": "Le calcul ne se stocke pas",
+    "ligne": 24
+  },
+  "Q10004": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/QuantumMechanics-AAAAAAAAAAAAAAAAAAAKiw==.json",
+    "extrait": "The QC will explode if the heat exceeds 10,000",
+    "fait": "La quête annonce une explosion au-dessus de 10 000",
+    "ligne": 20
+  },
+  "Q10005": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/ResearchStation-AAAAAAAAAAAAAAAAAAAH2A==.json",
+    "extrait": "will be inside the Multiblock Interface",
+    "fait": "La quête place le data stick écrit dans l’interface",
+    "ligne": 20
+  },
+  "Q10006": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/ResearchStation-AAAAAAAAAAAAAAAAAAAH2A==.json",
+    "extrait": "ALWAYS COLOR THE OPTICAL HATCHES AND FIBERS!",
+    "fait": "Peindre les hatches optiques et les fibres",
+    "ligne": 20
+  },
+  "Q10007": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/LasersSolveEvery-AAAAAAAAAAAAAAAAAAAKqg==.json",
+    "extrait": "only a few machines support them outside",
+    "fait": "Peu de machines hors TecTech : LSC, ExH, EnF, PSS",
+    "ligne": 20
+  },
+  "Q10008": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/LasersSolveEvery-AAAAAAAAAAAAAAAAAAAKqg==.json",
+    "extrait": "Laser hatches can have their operational amperage adjusted in their GUI.",
+    "fait": "L’ampérage d’une hatch laser se règle",
+    "ligne": 20
+  },
+  "Q10009": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/LasersSolveEvery-AAAAAAAAAAAAAAAAAAAKqg==.json",
+    "extrait": "use an [note]Active Transformer[/note]",
+    "fait": "Un Active Transformer fait tourner un laser",
+    "ligne": 20
+  },
+  "Q10010": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/QuantumComputer-AAAAAAAAAAAAAAAAAAAH1w==.json",
+    "extrait": "Clicking on one button and then another will switch the states",
+    "fait": "Puzzle : cliquer deux boutons échange deux cases",
+    "ligne": 24
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "tectech-calcul-recherche": {
+    "alt": "À gauche, un Quantum Computer minimal, 2 de large, 4 de haut et 5 de long, contrôleur au sud. À droite, une Research Station de 3 × 7 × 7, contrôleur au centre et Object Holder devant lui. Une fibre optique de cinq blocs passe derrière les deux machines et relie leurs faces arrière.",
+    "symboles": {
+      "a": "casing",
+      "d": "coil",
+      "v": "muffler",
+      "r": "machine:o",
+      "K": "controleur-multibloc:s",
+      "Q": "controleur-multibloc:s",
+      "u": "bus-entree:s",
+      "m": "maintenance:s",
+      "n": "hatch-energie:n",
+      "t": "hatch-energie:n",
+      "q": "hatch-energie:n",
+      "f": "cable-eu",
+      "H": "coffre:n",
+      "O": "bus-sortie:s"
+    },
+    "noms": {
+      "a": "Computer Casing",
+      "d": "Advanced Computer Casing",
+      "v": "Computer Heat Vent",
+      "r": "Computer Rack",
+      "K": "Quantum Computer",
+      "Q": "Research Station",
+      "u": "Uncertainty Resolver X",
+      "t": "Optical Transmission Connector",
+      "q": "Optical Reception Connector",
+      "f": "Optical Fiber Cable",
+      "H": "Object Holder"
+    },
+    "vues": [
+      {
+        "titre": "Calcul à gauche, recherche à droite",
+        "etages": [
+          [
+            "........",
+            ".an..aaa",
+            ".va..aaa",
+            ".va..aaa",
+            ".va..aaa",
+            ".ma...a.",
+            "......a.",
+            "........",
+            "........"
+          ],
+          [
+            "........",
+            ".aa..vvv",
+            ".dd..vdv",
+            ".rd..vdv",
+            ".dd..ada",
+            ".Ku..ada",
+            ".....ada",
+            ".....aaa",
+            "........"
+          ],
+          [
+            "..fffff.",
+            ".at..aqa",
+            ".dd..ddd",
+            ".rd..aOa",
+            ".dd.....",
+            ".aa.....",
+            "......d.",
+            "........",
+            "........"
+          ],
+          [
+            "........",
+            ".aa..ana",
+            ".va..ddd",
+            ".va..aQa",
+            ".va.....",
+            ".aa.....",
+            "......H.",
+            "........",
+            "........"
+          ],
+          [
+            "........",
+            ".....aaa",
+            ".....ddd",
+            ".....ama",
+            "........",
+            "........",
+            "......d.",
+            "........",
+            "........"
+          ],
+          [
+            "........",
+            ".....vvv",
+            ".....vdv",
+            ".....vdv",
+            ".....ada",
+            ".....ada",
+            ".....ada",
+            ".....aaa",
+            "........"
+          ],
+          [
+            "........",
+            ".....aaa",
+            ".....aaa",
+            ".....aaa",
+            ".....aaa",
+            "......a.",
+            "......a.",
+            "........",
+            "........"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2,
+            "y": 4.6,
+            "z": 3,
+            "texte": "Quantum Computer"
+          },
+          {
+            "x": 6,
+            "y": 7.6,
+            "z": 3,
+            "texte": "Research Station"
+          },
+          {
+            "x": 4,
+            "y": 3.4,
+            "z": 0,
+            "texte": "Fibre optique"
+          }
+        ],
+        "angle": [
+          2.5,
+          0.45
+        ]
+      }
+    ]
+  },
+  "tectech-ligne-laser": {
+    "alt": "Un premier Active Transformer reçoit le courant à l'ouest et l'envoie en laser vers l'est, à travers quatre Laser Vacuum Pipes en ligne droite. Un second Active Transformer reçoit le laser, sert une Dynamo Hatch à l'est et repart en laser vers le nord, jusqu'à la hatch cible d'une machine.",
+    "symboles": {
+      "h": "casing",
+      "c": "coil",
+      "K": "controleur-multibloc:s",
+      "n": "hatch-energie:o",
+      "L": "hatch-energie:e",
+      "S": "hatch-energie:n",
+      "X": "hatch-energie:o",
+      "Y": "hatch-energie:s",
+      "D": "hatch-energie:e",
+      "l": "cable-eu",
+      "G": "casing"
+    },
+    "noms": {
+      "h": "High Power Casing",
+      "c": "Superconducting Coil Block",
+      "K": "Active Transformer",
+      "n": "Energy Hatch",
+      "L": "Laser Source Hatch",
+      "S": "Laser Source Hatch",
+      "X": "Laser Target Hatch",
+      "Y": "Laser Target Hatch",
+      "D": "Dynamo Hatch",
+      "l": "Laser Vacuum Pipe",
+      "G": "Casing de la machine servie"
+    },
+    "vues": [
+      {
+        "titre": "Une ligne laser et son virage",
+        "etages": [
+          [
+            "..........",
+            "..........",
+            "..........",
+            "hhh....hhh",
+            "hhh....hhh",
+            "hhh....hhh"
+          ],
+          [
+            ".......GYG",
+            "........l.",
+            "........l.",
+            "hhh....hSh",
+            "ncLllllXcD",
+            "hKh....hKh"
+          ],
+          [
+            "..........",
+            "..........",
+            "..........",
+            "hhh....hhh",
+            "hhh....hhh",
+            "hhh....hhh"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 1,
+            "y": 3.6,
+            "z": 4,
+            "texte": "Départ"
+          },
+          {
+            "x": 8,
+            "y": 3.6,
+            "z": 4,
+            "texte": "Virage et sortie"
+          },
+          {
+            "x": 8,
+            "y": 2.6,
+            "z": 0,
+            "texte": "Machine servie"
+          }
+        ],
+        "angle": [
+          0.6,
+          0.6
+        ]
+      }
+    ]
+  }
+}
