@@ -3,10 +3,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { lireVue, bilan, voisin, oppose, pieces, objets, reseaux as listeReseaux } from '../src/lib/vue.mjs';
-import { schemas } from '../src/data/tout.mjs';
 import { construire } from '../src/scripts/geometrie.js';
 
 const lireJson = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url)));
+// PAGE=rutile : ne contrôle que les schémas de cette page.
+const schemas = process.env.PAGE ? lireJson(`../src/data/schemas/${process.env.PAGE}.json`) : (await import('../src/data/tout.mjs')).schemas;
 const AXES = [['e', 'o'], ['h', 'b'], ['s', 'n']];
 
 for (const [id, schema] of Object.entries(schemas)) {

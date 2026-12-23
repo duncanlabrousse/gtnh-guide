@@ -25,6 +25,12 @@ export const depots = {
     dossier: '2.9.3/NewHorizonsCoreMod',
     url: `${GH}/NewHorizonsCoreMod/blob/2.9.108`,
   },
+  cropsnh: {
+    nom: 'CropsNH',
+    tag: '2.0.143',
+    dossier: '2.9.3/CropsNH',
+    url: `${GH}/CropsNH/blob/2.0.143`,
+  },
   pack: {
     nom: 'Modpack',
     tag: '2.9.3',
