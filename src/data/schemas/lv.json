@@ -1,0 +1,39 @@
+{
+  "lv-ebf": {
+    "alt": "Un premier Electric Blast Furnace de 3 × 3 × 4. Au nord, quatre générateurs LV et trois blocs de câble servent les deux Energy Hatches de la base. L'Input Bus est à l'ouest, l'Output Bus à l'est, le contrôleur au sud avec la Maintenance Hatch. Deux anneaux de coils, puis un toit avec le Muffler Hatch au centre.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "o": "coil",
+      "u": "muffler",
+      "n": "hatch-energie:n",
+      "m": "maintenance:s",
+      "2": "bus-entree:o",
+      "O": "bus-sortie:e",
+      "N": "generateur"
+    },
+    "noms": {
+      "K": "Electric Blast Furnace",
+      "#": "Heat Proof Machine Casing",
+      "o": "Cupronickel Coil Block",
+      "n": "LV Energy Hatch",
+      "N": "Générateur LV",
+      "e": "Câble Tin 4x"
+    },
+    "vues": [
+      {
+        "titre": "Un EBF et ses quatre générateurs",
+        "etages": [
+          [".N.N.", "NeeeN", ".n#n.", ".2#O.", ".#Km."],
+          [".....", ".....", ".ooo.", ".o.o.", ".ooo."],
+          [".....", ".....", ".ooo.", ".o.o.", ".ooo."],
+          [".....", ".....", ".###.", ".#u#.", ".###."]
+        ],
+        "etiquettes": [
+          { "x": 2.5, "y": 1.6, "z": 0.5, "texte": "4 A LV" },
+          { "x": 2.5, "y": 4.5, "z": 3.5, "texte": "Muffler Hatch" }
+        ],
+        "angle": [1.0, 0.6]
+      }
+    ]
+  }
+}

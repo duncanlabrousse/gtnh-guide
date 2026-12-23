@@ -1,0 +1,287 @@
+---
+title: "LV : les premières machines électriques"
+description: De la première LV Steam Turbine au premier aluminium dans GTNH 2.9. Ordre des machines, câbles, circuits, Electric Blast Furnace, automatisations et critères de passage en MV.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **Objectif de sortie** : un Electric Blast Furnace (EBF) qui tourne et tes premiers lingots d'aluminium. La MV Machine Hull en demande, comme toutes les pièces MV.<Ref id="Q3426" />
+- **Tier conseillé** : LV, 32 EU par ampère.<Ref id="C3400" />
+- **Prérequis** : la phase [vapeur](/progression/steam/) terminée, avec de l'acier et une production de vapeur stable.
+- **À retenir** : Wiremill et Bending Machine d'abord. Pour l'EBF, deux LV Energy Hatches, 4 A, et des générateurs collés au four.
+
+## L'ordre conseillé
+
+1. **Courant** : une ou deux LV Steam Turbines, sous un toit. Garde tes machines à vapeur.
+2. **Wiremill**, puis **Bending Machine**.
+3. **Polarizer**, **Assembler**, **Lathe**.
+4. **Chemical Reactor** et **Fluid Solidifier**, pour le caoutchouc.
+5. **Twilight Forest** : Nickel et Cryolite, en un seul voyage.
+6. **Lubricant** : quelques cellules, pour les Energy Hatches.
+7. **Coils, casings, hatches**, puis l'EBF.
+8. **Aluminium**, puis Diodes et premiers Good Electronic Circuits.
+9. **Passage en MV**.
+
+Les étapes 2 à 4 suivent les quêtes.<Ref id="Q3400 Q3401" /> Pour la suite, prépare l'étape 5 dès que l'Assembler tourne : c'est lui, avec la quête Silverwood, qui ouvre la Twilight Forest.<Ref id="Q3406" />
+
+## Les premières machines
+
+| Machine | Ce qu'elle change | Priorité |
+|---|---|---|
+| Wiremill | 2 fils par lingot<Ref id="Q3403" />, puis 4 fils fins par fil<Ref id="C3456" /> | 1 |
+| Bending Machine | 1 lingot par plaque, au lieu de 3 lingots pour 2 plaques<Ref id="Q3404" /> | 1 |
+| Assembler | Des recettes moins chères, et d'autres impossibles à la main<Ref id="Q3405" /> | 2 |
+| Polarizer, Lathe | Les pièces des moteurs et pistons, moins chères<Ref id="Q3401" /> | 2 |
+| Chemical Reactor, Fluid Solidifier | Le caoutchouc fondu<Ref id="Q3401" /> | 3 |
+| Compressor | Aluminium Dust vers Raw Aluminum<Ref id="C3443" /> | Avant l'EBF |
+| Miner | Mine seul une zone de 17 × 17, pour 8 EU/t<Ref id="Q3421 Q3420" /> | Dès que possible |
+| Thermal Centrifuge | Demande 2 A en LV<Ref id="Q3422" /> | Attends MV |
+| Extruder | Peu utile en LV<Ref id="Q3423" /> | Attends MV |
+
+Sur 60 plaques, la Bending Machine économise 30 lingots. *Calcul : 60 × 3 ÷ 2 = 90 lingots à la main, contre 60.*
+
+Fais tes pièces par lots : une série de moteurs, puis de pistons, puis de bras. Tu changes moins souvent de recette. <Conseil />
+
+Le numéro de circuit programmé se choisit en bas à droite de l'interface de la machine. Aucun objet à fabriquer pour ça.<Ref id="Q3435" />
+
+## L'énergie LV en bref
+
+Le choix détaillé est dans [Choisir son énergie](/energie/choisir/). Voici ce qui compte ici.
+
+| Source | Pour qui | À savoir |
+|---|---|---|
+| LV Steam Turbine | Le départ | 85 % de rendement, contre 50 % pour une machine à vapeur<Ref id="Q3402" /> |
+| Semifluid Generator | Tu as des Coke Ovens | Brûle le Creosote 6 fois mieux qu'un Combustion Generator<Ref id="Q3428" /> |
+| Combustion Generator | Tu as du pétrole | Light Fuel à désulfurer d'abord ; prévois 4 générateurs pour l'EBF<Ref id="Q3445 Q3429" /> |
+
+Un générateur simple sort 1 A.<Ref id="C3458" /> Pour 4 A, il en faut donc quatre, ou un **Battery Buffer** : 2 A en entrée et 1 A en sortie par batterie.<Ref id="Q3432" />
+
+## Câbles et pertes
+
+| Câble 1x | Tension | Ampères | Perte par bloc, isolé | Perte par bloc, nu |
+|---|---|---|---|---|
+| Red Alloy<Ref id="C3402" /> | ULV | 1 | 0 | 1 |
+| Tin<Ref id="C3403" /> | LV | 1 | 1 | 2 |
+| Cobalt<Ref id="C3404" /> | LV | 2 | 1 | 2 |
+| Lead<Ref id="C3405" /> | LV | 2 | 2 | 4 |
+| Redstone Alloy<Ref id="C3407" /> | LV | 1 | 0 | 2 |
+| Copper<Ref id="C3406" /> | MV | 1 | 2 | 4 |
+| Annealed Copper<Ref id="C3408" /> | MV | 1 | 1 | 2 |
+
+La perte s'ajoute à chaque bloc et la machine reçoit ce qui reste.<Ref id="C2208 C2210" /> En LV, elle pèse lourd :
+
+| Câble Tin isolé | Reçu par ampère | Perdu |
+|---|---|---|
+| 2 blocs | 30 EU | 6 % |
+| 10 blocs | 22 EU | 31 % |
+| 32 blocs | 0 EU | 100 % |
+
+*Calcul : 32 − 1 × nombre de blocs.*
+
+Trois conséquences :
+
+- Transporte la **vapeur ou le carburant**, pas le courant. Pose les générateurs contre les machines.
+- **Isole** tout : un fil nu perd deux fois plus.
+- Un câble 4x porte quatre fois l'ampérage du 1x, avec la même perte par bloc.<Ref id="C2206" />
+
+Le **Redstone Alloy** supprime la perte, mais il demande l'EBF.<Ref id="Q3418" /> Ne le confonds pas avec le Red Alloy, limité à l'ULV.
+
+La 2.9 ajoute le **Network Analyzer**.<Ref id="W3400" /> Il dessine tout le réseau électrique dans le monde et montre les câbles qui vont brûler.<Ref id="Q3424" /> Il coûte un LV Sensor, un LV Emitter, deux Diodes et un circuit LV, entre autres.<Ref id="C3461" /> Fais-le avant de brancher l'EBF. <Conseil />
+
+## Caoutchouc et premier plastique
+
+Le caoutchouc fondu isole les câbles sans Rubber Sheet :
+
+1. Passe ta Sticky Resin à l'Extractor : 3 Raw Rubber Dust par résine.<Ref id="C3449" />
+2. Dans le Chemical Reactor : 9 Raw Rubber Dust et 1 Sulfur Dust donnent 1 296 L en 30 s.<Ref id="C3447" />
+3. À l'Assembler, circuit 24 : 1 fil 1x et 144 L donnent 1 câble.<Ref id="C3448" />
+
+Donc 3 résines donnent 9 câbles 1x. *Calcul : 3 × 3 = 9 Raw Rubber Dust, et 1 296 ÷ 144 = 9.*
+
+Colle le Chemical Reactor à l'Assembler et active sa sortie automatique de fluide : aucun tuyau à poser.<Ref id="Q3419" /> En 2.9, macérer un câble ne rend plus son caoutchouc.<Ref id="W3402" /> N'isole que ce que tu vas poser.
+
+Le **Polyethylene** peut déjà se faire en LV : 144 L d'Ethylene et une cellule d'Oxygen donnent 216 L.<Ref id="C3450 C3451" /> Le plus dur est l'Ethylene, tiré du pétrole par craquage à la vapeur.<Ref id="Q3443" /> Tu peux attendre la MV. <Conseil /> La suite est dans [Plastiques](/lignes/plastiques/).
+
+## Les circuits
+
+| Circuit | Pièces au Circuit Assembler | Durée |
+|---|---|---|
+| Electronic Circuit (LV) | 1 Circuit Board, 2 Resistor, 2 Vacuum Tube, 2 fils Red Alloy, 72 L de soudure<Ref id="C3452" /> | 10 s |
+| Good Electronic Circuit (MV) | 1 Good Circuit Board, 2 circuits LV, 2 Diode, 2 fils Copper, 72 L de soudure<Ref id="C3453" /> | 15 s |
+
+Le Good Electronic Circuit entre dans toutes les machines MV.<Ref id="Q3425" /> Il se fait aussi à la main ; compare les deux recettes dans NEI avant une grosse série.
+
+Pour les Vacuum Tubes, l'Assembler en sort 4 avec du Red Alloy fondu, et 8 avec du Redstone Alloy, pour les mêmes pièces.<Ref id="C3454 C3455" /> Refais ton stock après l'EBF.
+
+Les Diodes demandent un Gallium Arsenide Crystal, qui se fait à l'EBF : 1 Gallium Dust et 1 Arsenic Dust, 60 s, 1 511 K.<Ref id="C3462" /> Le circuit MV vient donc après le four. Mets de côté tout Gallium que tes minerais te donnent. <Conseil /> Vois [Circuits et cleanroom](/lignes/circuits-et-cleanroom/) pour la suite.
+
+## L'Electric Blast Furnace
+
+<Schema id="lv-ebf" />
+
+### Ce qu'il faut fabriquer
+
+| Pièce | Quantité | Recette pour une pièce |
+|---|---|---|
+| Contrôleur | 1 | 3 Blast Furnace, 1 Heat Proof Machine Casing, 3 circuits LV, 2 câbles Tin<Ref id="C3424" /> |
+| Cupronickel Coil Block | 16<Ref id="C2048" /> | 8 fils 2x de Cupronickel, 8 Mica Insulator Foil, 144 L de Tin fondu<Ref id="C3425" /> |
+| Heat Proof Machine Casing | 11, plus 1 pour le contrôleur | 6 Invar Plate, 1 Invar Frame Box<Ref id="C3430" /> |
+| LV Energy Hatch | 2 | 1 LV Machine Hull, 2 câbles Tin, 1 circuit LV, 2 LV Coil, 2 cellules de Lubricant, 1 LV Electric Pump<Ref id="C3433" /> |
+| Maintenance Hatch | 1 | 1 LV Machine Hull et 8 outils<Ref id="C3434" /> |
+| Muffler Hatch | 1 | Au centre du toit<Ref id="C2040" /> ; recette dans NEI |
+| Input Bus, Output Bus | 1 de chaque | Recette dans NEI |
+
+*Calcul des casings : 9 cases de base et 9 de toit, moins le contrôleur, le Muffler Hatch et 5 hatches ou bus, soit 11.*
+
+Tous les hatches vont dans la couche du bas.<Ref id="C2038" />
+
+### Le Nickel, à prévoir tôt
+
+| Besoin | Calcul | Nickel |
+|---|---|---|
+| Cupronickel des 16 coils | 16 × 8 fils 2x = 256 fils 1x, soit 128 lingots ; moitié Copper, moitié Nickel<Ref id="C3431 C3467 Q3403" /> | 64 |
+| Plaques d'Invar de 12 casings | 12 × 6 = 72 lingots ; un tiers de Nickel<Ref id="C3432 Q3404" /> | 24 |
+
+Compte donc **88 Nickel**, plus celui des Invar Frame Boxes. Le filon est dans la Twilight Forest, entre Y 10 et 40.<Ref id="Q3411" />
+
+### Mica ou laine ?
+
+- **Mica** : 128 Mica Insulator Foil pour les 16 coils. *Calcul : 16 × 8.* Il faut 32 Mica Insulator Sheet, à raison de 4 Foil par Sheet.<Ref id="C3428" /> Pour trouver un filon, prends un morceau de Cassiterite Ore de la Twilight Forest et cherche avec un Ore Finder Wand dans l'Overworld.<Ref id="Q3416" />
+- **Sans mica** : 12 Alumino Silicate Wool et 288 L de Tin par coil.<Ref id="C3426" /> Un Ruby Dust et un Silicon Dioxide Dust donnent 2 laines en 60 s ; Sapphire et Green Sapphire marchent aussi.<Ref id="C3427" /> Pour 16 coils : 192 laines, 96 gemmes en poudre, et 1 h 36 sur un seul Alloy Smelter LV. *Calcul : 192 ÷ 2 = 96 cycles de 60 s.*
+
+Prends la laine si tu as déjà les gemmes. Sinon, cherche le mica. <Conseil />
+
+### La puissance : 4 A, sans marge
+
+Les recettes de ce stade demandent 120 EU/t.<Ref id="C3401 C3436" />
+
+| Montage | Ce que le four peut utiliser | Résultat |
+|---|---|---|
+| 1 LV Energy Hatch | 1 A, soit 32 EU/t<Ref id="C3419" /> | Aucune recette MV |
+| 2 LV Energy Hatches | 2 A chacune, soit 128 EU/t<Ref id="C3417" /> | Recettes MV, 1 801 K<Ref id="Q3412 Q3414" /> |
+
+Deux hatches additionnent leur tension : 64 EU, ce qui classe le four en MV.<Ref id="C3420" /> Sans cela, il perd 100 K.<Ref id="C3464 C2043" />
+
+La marge est de 8 EU/t. Avec quatre ampères et un câble Tin, elle disparaît au-delà de **2 blocs**. *Calcul : 4 × (32 − 2) = 120 EU/t ; à 3 blocs, 4 × 29 = 116.* La réserve d'une hatch, 768 EU, ne couvre qu'un court manque.<Ref id="C3418" />
+
+- Colle les générateurs au four, comme sur le schéma.
+- Ou ajoute une **troisième LV Energy Hatch** : 6 A possibles, et le four reste en MV. *Calcul : 3 × 32 = 96 EU, sous les 128 du MV.* Il te faut alors plus de générateurs.
+- Règle la maintenance avant de lancer. Chaque problème retire 10 % de rendement.<Ref id="C3422 C3421" /> Avec un seul, la recette passe à 133 EU/t, donc plus que tes 128. *Calcul : 120 ÷ 0,9.*
+
+:::caution[Une coupure mange la recette]
+Si le courant manque, le four s'arrête et la recette en cours est perdue, ingrédients compris.<Ref id="C3423 Q3413" /> Attends que les hatches soient pleines, et lance d'abord une recette bon marché.
+:::
+
+### L'aluminium : deux voies possibles
+
+Avec du Cupronickel et deux LV hatches, le four atteint 1 801 K.<Ref id="C2046 Q3414" /> Il refuse toute recette plus chaude.<Ref id="C2044" />
+
+| Voie | Pour 4 lingots | Durée | Chaleur | En LV |
+|---|---|---|---|---|
+| Alumina et Cryolite<Ref id="C3435 C3436" /> | 10 Alumina Dust, 5 Cryolite Dust | 80 s | 963 K | Oui |
+| Raw Aluminum, sans gaz, circuit 1<Ref id="C3439 C3440 C3441 C3442" /> | 4 Raw Aluminum | 300 s | 1 300 K | Oui |
+| Alumina et Carbon<Ref id="C3437" /> | 10 Alumina Dust, 3 Carbon Dust | 60 s | 2 054 K | Non |
+| Aluminium Dust direct<Ref id="C3438 Q3408" /> | 4 Aluminium Dust | Recette HV | 2 054 K | Non |
+
+*Calcul du Raw Aluminum : 60 s × 1,25 = 75 s par lingot.*
+
+La Cryolite est donc presque quatre fois plus rapide, et coûte autant de fois moins d'énergie. Garde le Raw Aluminum pour écouler la poussière d'aluminium que tu as déjà : passe-la au Compressor, 5 s par pièce.<Ref id="C3443" />
+
+- **Cryolite** : un filon de la Twilight Forest, entre Y 5 et 40.<Ref id="Q3410" />
+- **Alumina** : centrifuge tes poussières impures<Ref id="Q3409" />, ou passe 1 Ruby Dust avec 1 Carbon Dust à l'EBF, 30 s, 1 200 K. Sapphire et Green Sapphire marchent aussi.<Ref id="C3444" />
+
+Pour 64 lingots : 160 Alumina Dust, 80 Cryolite Dust, et un peu plus de 21 minutes. *Calcul : 16 cycles de 80 s = 1 280 s.*
+
+### L'acier passe aussi à l'EBF
+
+1 Iron Dust, 1 Carbon Dust et 1 000 L d'Oxygen donnent 1 acier en 25 s.<Ref id="C3445" /> Le Bricked Blast Furnace met 6 minutes.<Ref id="C3446" /> Garde quand même le vieux four : il ne prend pas de temps à l'EBF. <Conseil />
+
+## Automatisations rentables
+
+| Automatisation | Pourquoi maintenant |
+|---|---|
+| LV Miner | 8 EU/t, des batteries suffisent.<Ref id="Q3420" /> Protège-le de la pluie. |
+| Coke Ovens en rangée | Ils partagent leurs murs.<Ref id="Q3437" /> Coke pour l'acier, Creosote pour le courant. |
+| Chemical Reactor vers Assembler | Caoutchouc direct, sans tuyau.<Ref id="Q3419" /> |
+| Multiblocs à vapeur | Jusqu'à 8 objets à la fois.<Ref id="Q3439" /> Le Steam Purifier fait tous les lavages de minerai.<Ref id="Q3440" /> |
+| Tuyaux ProjectRed | Lourds pour un serveur : le strict minimum, en attendant [AE2](/ae2/comprendre/).<Ref id="Q3438" /> |
+
+Le Steam Grinder ne rend que le premier produit, sans sous-produits.<Ref id="Q3441" /> Réserve-le aux minerais dont tu veux la masse. Le détail du traitement est dans [Minerais](/lignes/minerais/).
+
+## Stocks à faire
+
+Ces quantités sont un ordre de grandeur, à ajuster à ton rythme. <Conseil />
+
+| Ressource | Stock visé | Usage |
+|---|---|---|
+| Steel | 4 stacks | Hulls, pièces, outils |
+| Tin, Copper | 4 stacks de chaque | Câbles, moteurs, fils |
+| Nickel | 3 stacks | Coils, Invar, puis encore du Cupronickel en MV |
+| Cryolite | 2 stacks de poudre | 100 lingots d'aluminium |
+| Electronic Circuits | 32 | Machines, hatches, circuits MV |
+| Aluminium | 1 stack avant la première machine MV | Hulls et pièces MV |
+| Cellules de Lubricant | 8 | Energy Hatches<Ref id="Q3417" /> |
+
+*Calcul de la Cryolite : 128 ÷ 5 = 25 cycles complets, à 4 lingots.*
+
+## Tu es prêt pour MV
+
+- [ ] L'EBF tourne plusieurs recettes de suite sans coupure.
+- [ ] Le réseau fournit 4 A LV à l'EBF, et tes autres machines ont leur propre courant.
+- [ ] Tu as passé la quête du Raw Aluminum : 8 suffisent.<Ref id="Q3446" />
+- [ ] Tu as une source d'Alumina et de Cryolite, pas seulement un fond de coffre.
+- [ ] Tu sais refaire des Good Electronic Circuits, Diodes comprises.
+- [ ] Wiremill, Bending Machine, Assembler, Lathe et Chemical Reactor sont en place.
+- [ ] Toutes les machines sont sous un toit.
+
+Commence la MV par l'Electrolyzer, l'Extruder et le Miner.<Ref id="Q3427" /> La suite est dans [MV](/progression/mv/).
+
+## Recommandé
+
+<Recommande>
+
+- **Regroupe Nickel et Cryolite** dans la même expédition en Twilight Forest.
+- **Pose l'EBF à sa place définitive**, avec de la place autour pour d'autres fours. <Conseil />
+- **Sépare l'EBF du reste** : ses générateurs ne servent que lui. <Conseil />
+- **Range les outils de maintenance dans une Toolbox** : un clic règle tout.<Ref id="Q3436" />
+- **Ajoute un LV Transformer** si une machine MV te tente déjà : 4 A LV donnent 1 A MV.<Ref id="C3457" />
+
+</Recommande>
+
+## À éviter
+
+<AEviter>
+
+- **Une seule Energy Hatch sur l'EBF.** Le four reste en LV et refuse l'aluminium.
+- **Une longue ligne en Tin.** À 10 blocs, presque un tiers du courant a disparu.
+- **Le fil nu**, même « provisoire ».
+- **L'Extruder et la Thermal Centrifuge** avant la MV.
+- **Attendre du mica pendant des heures** alors que tu as des gemmes en réserve. <Conseil />
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause | Remède |
+|---|---|---|
+| Une machine LV explose au branchement | Elle a reçu du MV<Ref id="C3409 Q3430" /> | Un Transformer entre les deux, et vérifie son sens |
+| Un Transformer tourné à la Wrench fait tout sauter | Il gardait du courant | Débranche, casse-le et repose-le<Ref id="Q3431" /> |
+| Une machine prend feu ou explose sous la pluie | Tirage à chaque tick : 1 sur 1 000, puis 1 sur 10 d'exploser, sinon le feu<Ref id="C3411 C3412 C3413" /> | Un toit, côtés compris |
+| Une machine explose près d'un feu | Le feu voisin suffit<Ref id="C3414 Q3433" /> | Aucun bois ni feu près des machines |
+| Une machine explose quand tu la casses | Démontage sans Wrench<Ref id="C3416" /> | Toujours la Wrench |
+| Un câble brûle | Trop d'ampères ou trop de tension<Ref id="C2211 C2212" /> | Câble plus épais, Network Analyzer |
+| L'EBF s'arrête en pleine recette | Courant insuffisant ou maintenance | Rapproche les générateurs, répare |
+| L'EBF ne démarre pas | Chaleur, circuit, ou sortie fluide absente<Ref id="C2044 Q3415" /> | En 2.9, regarde le four : l'infobulle affiche sa chaleur<Ref id="W3401" /> |
+
+L'orage ajoute un tirage : 1 chance sur 3 d'exploser en plus.<Ref id="C3466 C3415" /> En revanche, trop d'ampères disponibles ne gêne jamais une machine : elle prend ce qu'il lui faut.<Ref id="C3410 Q3434" /> Une machine simple peut tirer jusqu'à 2 × EU/t ÷ tension + 1 ampères ; compte-le pour choisir l'épaisseur du câble.<Ref id="C3460" />
+
+## Sources
+
+<Sources />

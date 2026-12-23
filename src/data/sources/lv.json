@@ -1,0 +1,776 @@
+{
+  "C3400": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "public static final long[] V = new long[] { 8L, 32L, 128L, 512L",
+    "fait": "Tension par tier : ULV 8, LV 32, MV 128, HV 512 EU par ampère",
+    "ligne": 92
+  },
+  "C3401": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": ".multiply(BigInteger.valueOf(30))",
+    "fait": "Une recette « LV » ou « MV » demande 30/32 de la tension du tier, soit 30 EU/t en LV et 120 EU/t en MV",
+    "ligne": 105
+  },
+  "C3402": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.RedAlloy)",
+    "fait": "Câble Red Alloy : ULV, perte 0 isolé et 1 nu, 1 A en 1x (lignes suivantes du même bloc)",
+    "ligne": 71
+  },
+  "C3403": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Tin)",
+    "fait": "Câble Tin : LV, perte 1 isolé et 2 nu, 1 A en 1x (lignes suivantes du même bloc)",
+    "ligne": 97
+  },
+  "C3404": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Cobalt)",
+    "fait": "Câble Cobalt : LV, perte 1 isolé et 2 nu, 2 A en 1x (lignes suivantes du même bloc)",
+    "ligne": 81
+  },
+  "C3405": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Lead)",
+    "fait": "Câble Lead : LV, perte 2 isolé et 4 nu, 2 A en 1x (lignes suivantes du même bloc)",
+    "ligne": 89
+  },
+  "C3406": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.Copper)",
+    "fait": "Câble Copper : MV, perte 2 isolé et 4 nu, 1 A en 1x (lignes suivantes du même bloc)",
+    "ligne": 147
+  },
+  "C3407": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/registration/gregtech/GregtechConduits.java",
+    "extrait": "wireFactory(\"RedstoneAlloy\", 32, BaseWireID + 45, 0, 2, 1,",
+    "fait": "Câble Redstone Alloy : 32 EU, perte 0 isolé et 2 nu, 1 A en 1x",
+    "ligne": 82
+  },
+  "C3408": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".material(Materials.AnnealedCopper)",
+    "fait": "Câble Annealed Copper : MV, perte 1 isolé et 2 nu, 1 A en 1x (lignes suivantes du même bloc)",
+    "ligne": 155
+  },
+  "C3409": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (aVoltage > getInputVoltage()) {",
+    "fait": "Une machine qui reçoit une tension supérieure à la sienne explose",
+    "ligne": 1911
+  },
+  "C3410": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "mMetaTileEntity.maxAmperesIn() <= mAcceptedAmperes) return 0;",
+    "fait": "Une machine refuse les ampères au-delà de son maximum, sans dégât",
+    "ligne": 1910
+  },
+  "C3411": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (getRandomNumber(1000) != 0 || !isRainPossible()) {",
+    "fait": "Pluie : un tirage sur 1 000 à chaque tick pour une machine exposée",
+    "ligne": 523
+  },
+  "C3412": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (getRandomNumber(10) == 0) {",
+    "fait": "Pluie : au tirage, une chance sur 10 d’exploser, sinon la machine met le feu autour d’elle",
+    "ligne": 531
+  },
+  "C3413": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:machineRainExplosions=true",
+    "fait": "Le pack laisse actives les explosions sous la pluie",
+    "ligne": 389
+  },
+  "C3414": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:machineFireExplosions=true",
+    "fait": "Le pack laisse actives les explosions dues au feu voisin",
+    "ligne": 377
+  },
+  "C3415": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:machineThunderExplosions=true",
+    "fait": "Le pack laisse actives les explosions par orage",
+    "ligne": 392
+  },
+  "C3416": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:machineNonWrenchExplosions=true",
+    "fait": "Une machine démontée sans Wrench peut exploser",
+    "ligne": 386
+  },
+  "C3417": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchEnergy.java",
+    "extrait": "return 2;",
+    "fait": "Energy Hatch : 2 A au plus",
+    "ligne": 87
+  },
+  "C3418": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchEnergy.java",
+    "extrait": "return 512L + V[mTier] * 8L;",
+    "fait": "Energy Hatch : réserve de 512 + 8 × tension, soit 768 EU en LV",
+    "ligne": 82
+  },
+  "C3419": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "boolean useSingleAmp = !debugEnergyPresent && mEnergyHatches.size() == 1",
+    "fait": "Multibloc avec une seule Energy Hatch : la recette ne dispose que de 1 A",
+    "ligne": 1176
+  },
+  "C3420": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "rVoltage += tHatch.getBaseMetaTileEntity()",
+    "fait": "Le tier de puissance vient de la somme des tensions des Energy Hatches",
+    "ligne": 1693
+  },
+  "C3421": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "return ((long) -mEUt * 10_000) / Math.max(1000, mEfficiency);",
+    "fait": "La consommation réelle est la consommation de la recette divisée par le rendement",
+    "ligne": 1094
+  },
+  "C3422": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "mEfficiency = (10000 - (getIdealStatus() - getRepairStatus()) * 1000);",
+    "fait": "Chaque problème de maintenance retire 10 points de rendement",
+    "ligne": 1139
+  },
+  "C3423": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "stopMachine(ShutDownReasonRegistry.POWER_LOSS);",
+    "fait": "Un multibloc qui manque de courant s’arrête",
+    "ligne": 1086
+  },
+  "C3424": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "getModItem(EtFuturumRequiem.ID, \"blast_furnace\", 3, 0),",
+    "fait": "Contrôleur de l’EBF à l’Assembler : 3 Blast Furnace, 1 Heat Proof Machine Casing, 3 circuits LV, 2 câbles Tin 1x, 10 s, LV (lignes suivantes du même bloc)",
+    "ligne": 1765
+  },
+  "C3425": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "NHItemList.MicaInsulatorFoil.get(8))",
+    "fait": "Cupronickel Coil Block : 8 fils 2x de Cupronickel, 8 Mica Insulator Foil, 144 L de Tin fondu, circuit 3, 10 s, LV (lignes voisines du même bloc)",
+    "ligne": 8288
+  },
+  "C3426": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "NHItemList.AluminoSilicateWool.get(12))",
+    "fait": "Cupronickel Coil Block sans mica : 8 fils 2x de Cupronickel, 12 Alumino Silicate Wool, 288 L de Tin fondu, circuit 3, 5 s, 7 EU/t (lignes voisines du même bloc)",
+    "ligne": 8279
+  },
+  "C3427": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AlloySmelterRecipes.java",
+    "extrait": "NHItemList.AluminoSilicateWool.get(2)).duration(60 * SECONDS)",
+    "fait": "2 Alumino Silicate Wool : 1 Ruby Dust et 1 Silicon Dioxide Dust, 60 s ; mêmes recettes avec Sapphire et Green Sapphire (blocs suivants)",
+    "ligne": 43
+  },
+  "C3428": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BendingMachineRecipes.java",
+    "extrait": "NHItemList.MicaInsulatorFoil.get(4)).duration(5 * SECONDS)",
+    "fait": "1 Mica Insulator Sheet donne 4 Mica Insulator Foil au Bending Machine, circuit 1",
+    "ligne": 29
+  },
+  "C3430": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.Invar, 6),",
+    "fait": "Heat Proof Machine Casing : 6 Invar Plate et 1 Invar Frame Box pour 1 casing (lignes suivantes du même bloc)",
+    "ligne": 2669
+  },
+  "C3431": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AlloySmelterRecipes.java",
+    "extrait": "new MaterialStack(Materials.Cupronickel, 2L) },",
+    "fait": "Cupronickel : 1 Copper et 1 Nickel donnent 2",
+    "ligne": 33
+  },
+  "C3432": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AlloySmelterRecipes.java",
+    "extrait": "new MaterialStack(Materials.Invar, 3L) },",
+    "fait": "Invar : 2 Iron et 1 Nickel donnent 3",
+    "ligne": 49
+  },
+  "C3433": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"COL\", \"XMP\", \"COL\", 'M', ItemList.Hull_LV,",
+    "fait": "LV Energy Hatch : 1 LV Machine Hull, 2 câbles Tin 1x, 1 circuit LV, 2 LV Coil, 2 cellules de Lubricant, 1 LV Electric Pump (lignes suivantes)",
+    "ligne": 2695
+  },
+  "C3434": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"dwx\", \"hMc\", \"fsr\", 'M', ItemList.Hull_LV });",
+    "fait": "Maintenance Hatch : 1 LV Machine Hull entourée de 8 outils",
+    "ligne": 2707
+  },
+  "C3435": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Cryolite, 5L))",
+    "fait": "Aluminium : 10 Alumina Dust et 5 Cryolite Dust donnent 4 lingots (lignes voisines du même bloc)",
+    "ligne": 465
+  },
+  "C3436": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 20 * SECONDS).eut(TierEU.RECIPE_MV).metadata(COIL_HEAT, 963)",
+    "fait": "Voie Cryolite : 80 s, 120 EU/t, 963 K",
+    "ligne": 467
+  },
+  "C3437": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 2054).addTo(blastFurnaceRecipes);",
+    "fait": "Voie Alumina et Carbon : 2 054 K",
+    "ligne": 459
+  },
+  "C3438": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(60 * SECONDS).eut(TierEU.RECIPE_HV).metadata(COIL_HEAT, 2054)",
+    "fait": "Aluminium Dust directement en lingot : recette HV, 2 054 K",
+    "ligne": 472
+  },
+  "C3439": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(COIL_HEAT, 1300).metadata(ADDITIVE_AMOUNT, 1000).metadata(NO_GAS, true)",
+    "fait": "Raw Aluminum vers 1 lingot : MV, 1 300 K, possible sans gaz (lignes voisines du même bloc)",
+    "ligne": 792
+  },
+  "C3440": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".itemOutputs(Materials.Aluminium.getIngots(1)).duration(60 * SECONDS).eut(TierEU.RECIPE_MV)",
+    "fait": "Raw Aluminum : durée de base 60 s à 120 EU/t",
+    "ligne": 791
+  },
+  "C3441": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(NO_GAS_CIRCUIT_CONFIG, 1).addTo(BlastFurnaceWithGas);",
+    "fait": "Raw Aluminum sans gaz : circuit 1",
+    "ligne": 793
+  },
+  "C3442": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": ".duration((int) Math.max(baseDuration * 1.25, 1))",
+    "fait": "Sans gaz, la durée de base est multipliée par 1,25",
+    "ligne": 718
+  },
+  "C3443": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CompressorRecipes.java",
+    "extrait": "\"materials\", 1, 12)).duration(5 * SECONDS).eut(2)",
+    "fait": "Aluminium Dust vers Raw Aluminum au Compressor : 5 s, 2 EU/t",
+    "ligne": 396
+  },
+  "C3444": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".outputChances(10000, 1111).duration(30 * SECONDS).eut(TierEU.RECIPE_MV).metadata(COIL_HEAT, 1200)",
+    "fait": "1 Ruby Dust et 1 Carbon Dust donnent 1 Alumina Dust : 30 s, MV, 1 200 K ; pareil avec Sapphire et Green Sapphire (blocs voisins)",
+    "ligne": 777
+  },
+  "C3445": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".fluidOutputs(Materials.CarbonDioxide.getGas(250)).duration(25 * SECONDS).eut(TierEU.RECIPE_MV)",
+    "fait": "Acier à l’EBF : 1 Iron Dust, 1 Carbon Dust, 1 000 L d’Oxygen, circuit 11, 25 s, MV, 1 000 K (lignes voisines du même bloc)",
+    "ligne": 489
+  },
+  "C3446": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(6 * MINUTES)",
+    "fait": "Bricked Blast Furnace : 1 Iron vers 1 Steel en 6 minutes",
+    "ligne": 745
+  },
+  "C3447": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Rubber.getMolten(9 * INGOTS))",
+    "fait": "9 Raw Rubber Dust et 1 Sulfur Dust donnent 1 296 L de Rubber fondu en 30 s, à 15 EU/t (lignes voisines du même bloc)",
+    "ligne": 495
+  },
+  "C3448": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingWire.java",
+    "extrait": ".fluidInputs(Materials.Rubber.getMolten((long) costMultiplier * INGOTS))",
+    "fait": "Isoler un fil 1x à l’Assembler : 144 L de Rubber fondu, circuit 24, 5 s (lignes voisines du même bloc)",
+    "ligne": 293
+  },
+  "C3449": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ExtractorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.RubberRaw, 3L));",
+    "fait": "1 Sticky Resin donne 3 Raw Rubber Dust à l’Extractor",
+    "ligne": 36
+  },
+  "C3450": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(new FluidStack(aPolymer, 3 * HALF_INGOTS))",
+    "fait": "Polymérisation : 144 L de monomère et 1 cellule d’Oxygen donnent 216 L de plastique, 8 s, LV (lignes voisines du même bloc)",
+    "ligne": 3957
+  },
+  "C3451": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": "addDefaultPolymerizationRecipes(Materials.Ethylene.mGas, Materials.Polyethylene.mStandardMoltenFluid);",
+    "fait": "Les recettes de polymérisation s’appliquent à Ethylene vers Polyethylene",
+    "ligne": 4009
+  },
+  "C3452": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Board_Coated_Basic.get(1L),",
+    "fait": "Circuit LV au Circuit Assembler : 1 Circuit Board, 2 Resistor, 2 fils Red Alloy, 2 Vacuum Tube, 72 L de soudure, 10 s, 15 EU/t (lignes suivantes du même bloc)",
+    "ligne": 151
+  },
+  "C3453": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "getModItem(IndustrialCraft2.ID, \"itemPartCircuit\", 2, 0),",
+    "fait": "Good Electronic Circuit au Circuit Assembler : 2 circuits LV, 2 Diode, 2 fils Copper, 1 Good Circuit Board, 72 L de soudure, 15 s, 30 EU/t (lignes voisines du même bloc)",
+    "ligne": 163
+  },
+  "C3454": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".circuit(5).itemOutputs(ItemList.Circuit_Parts_Vacuum_Tube.get(4L))",
+    "fait": "4 Vacuum Tube : 4 Glass Tube, 4 fils Copper, 4 Steel Rod, 72 L de Red Alloy fondu, circuit 5 (lignes voisines du même bloc)",
+    "ligne": 3930
+  },
+  "C3455": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".circuit(5).itemOutputs(ItemList.Circuit_Parts_Vacuum_Tube.get(8L))",
+    "fait": "8 Vacuum Tube avec les mêmes pièces et 72 L de Redstone Alloy fondu (lignes voisines du même bloc)",
+    "ligne": 3939
+  },
+  "C3456": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingWire.java",
+    "extrait": ".eut(calculateRecipeEU(aMaterial, 8))",
+    "fait": "Wiremill : 1 fil 1x donne 4 fils fins (lignes voisines du même bloc)",
+    "ligne": 89
+  },
+  "C3457": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTETransformer.java",
+    "extrait": "return getBaseMetaTileEntity().isAllowedToWork() ? 4 : 1;",
+    "fait": "Transformer : 4 A en sortie en abaisseur, 1 A en élévateur",
+    "ligne": 167
+  },
+  "C3458": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/MetaTileEntity.java",
+    "extrait": "return 1;",
+    "fait": "Un générateur simple sort 1 A",
+    "ligne": 381
+  },
+  "C3460": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "return ((long) mEUt * 2L) / V[mTier] + 1L;",
+    "fait": "Machine simple : jusqu’à 2 × EU/t de la recette ÷ tension, plus 1, en ampères",
+    "ligne": 387
+  },
+  "C3461": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "ItemList.NetworkAnalyzer.get(1),",
+    "fait": "Network Analyzer : LV Sensor, LV Emitter, vitre, 2 fils fins de Copper, Steel Plate, 2 Diode, 1 circuit LV (lignes suivantes)",
+    "ligne": 2781
+  },
+  "C3462": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".itemOutputs(ItemList.GalliumArsenideCrystal.get(1L)).duration(60 * SECONDS)",
+    "fait": "Gallium Arsenide Crystal à l’EBF : 1 Gallium Dust et 1 Arsenic Dust, 60 s, MV, 1 511 K (lignes voisines du même bloc)",
+    "ligne": 528
+  },
+  "C3466": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (getRandomNumber(3) != 0 || !isRainExposed()) {",
+    "fait": "Orage : au tirage, une chance sur 3 d’exploser en plus pour une machine exposée",
+    "ligne": 551
+  },
+  "C3467": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingWire.java",
+    "extrait": "new Object[] { OrePrefixes.wireGt01.get(aMaterial), OrePrefixes.wireGt01.get(aMaterial) });",
+    "fait": "2 fils 1x donnent 1 fil 2x",
+    "ligne": 155
+  },
+  "C3464": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": "public static final int HEAT_PER_VOLTAGE_TIER = 100;",
+    "fait": "EBF : 100 K par tier de tension d’écart avec MV",
+    "ligne": 75
+  },
+  "Q3400": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/WelcometoTier1LV-AAAAAAAAAAAAAAAAAAAAWA==.json",
+    "extrait": "focus on getting a wiremill and bender first",
+    "fait": "Wiremill et Bending Machine d’abord",
+    "ligne": 20
+  },
+  "Q3401": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/WelcometoTier1LV-AAAAAAAAAAAAAAAAAAAAWA==.json",
+    "extrait": "the polarizer, assembler, lathe, and chemical reactor+fluid solidifier (for rubber)",
+    "fait": "Ensuite : Polarizer, Assembler, Lathe, Chemical Reactor et Fluid Solidifier",
+    "ligne": 20
+  },
+  "Q3402": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/WelcometoTier1LV-AAAAAAAAAAAAAAAAAAAAWA==.json",
+    "extrait": "steam machines convert Steam to Power with 50% efficiency, when the starting LV Steam Turbine has 85% efficiency",
+    "fait": "Machines à vapeur : 50 % de rendement ; LV Steam Turbine : 85 %",
+    "ligne": 20
+  },
+  "Q3403": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/DarnYouWireCutte-AAAAAAAAAAAAAAAAAAAAWg==.json",
+    "extrait": "You get 2 wires for every ingot",
+    "fait": "Wiremill : 2 fils par lingot",
+    "ligne": 20
+  },
+  "Q3404": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/SavingMetalWithB-AAAAAAAAAAAAAAAAAAAAaQ==.json",
+    "extrait": "Instead of a 3:2 ratio of ingots to plates, this machine allows for 1:1",
+    "fait": "Bending Machine : 1 lingot par plaque au lieu de 3 pour 2",
+    "ligne": 20
+  },
+  "Q3405": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/AvengersAssemble-AAAAAAAAAAAAAAAAAAAAYQ==.json",
+    "extrait": "There are a number of recipes that take fewer materials to make in the assembler",
+    "fait": "Assembler : recettes moins chères, à faire tôt",
+    "ligne": 20
+  },
+  "Q3406": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/AvengersAssemble-AAAAAAAAAAAAAAAAAAAAYQ==.json",
+    "extrait": "you can go to the Twilight Forest after making your Assembler",
+    "fait": "Twilight Forest accessible après l’Assembler et la quête Silverwood",
+    "ligne": 20
+  },
+  "Q3408": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/GettingReadyforT-AAAAAAAAAAAAAAAAAAAAZw==.json",
+    "extrait": "you can not smelt that directly yet, even if you have an EBF",
+    "fait": "Aluminium Dust : pas de fonte directe à ce stade",
+    "ligne": 20
+  },
+  "Q3409": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/GettingReadyforT-AAAAAAAAAAAAAAAAAAAAZw==.json",
+    "extrait": "you can get it by centrifuging various impure piles from your ores",
+    "fait": "Alumina : centrifugation de poussières impures, ou gemmes à l’EBF",
+    "ligne": 20
+  },
+  "Q3410": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/NoviceThaumaturg-AAAAAAAAAAAAAAAAAAAAFg==/LeadGalenaSilver-AAAAAAAAAAAAAAAAAAACYg==.json",
+    "extrait": "find a Cryolite vein at Y 5-40",
+    "fait": "Filon de Cryolite : Twilight Forest, Y 5 à 40",
+    "ligne": 20
+  },
+  "Q3411": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/NoviceThaumaturg-AAAAAAAAAAAAAAAAAAAAFg==/SourceofNickel-AAAAAAAAAAAAAAAAAAAGTQ==.json",
+    "extrait": "is located at Y 10-40",
+    "fait": "Filon de Nickel : Twilight Forest, Y 10 à 40",
+    "ligne": 20
+  },
+  "Q3412": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/EBFTime-AAAAAAAAAAAAAAAAAAAATQ==.json",
+    "extrait": "2 LV energy input hatches receiving up to 4A of 32V total",
+    "fait": "EBF : 2 LV Energy Hatches, jusqu’à 4 A sous 32 V",
+    "ligne": 25
+  },
+  "Q3413": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/EBFTime-AAAAAAAAAAAAAAAAAAAATQ==.json",
+    "extrait": "The furnace will void the currently-running recipe it is processing if it runs out of power",
+    "fait": "Coupure de courant : la recette en cours est perdue",
+    "ligne": 25
+  },
+  "Q3414": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/EBFTime-AAAAAAAAAAAAAAAAAAAATQ==.json",
+    "extrait": "installing two LV energy hatches will overclock the EBF to MV power",
+    "fait": "Deux LV Energy Hatches donnent une puissance MV et 1 801 K",
+    "ligne": 25
+  },
+  "Q3415": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/EBFTime-AAAAAAAAAAAAAAAAAAAATQ==.json",
+    "extrait": "enable fluid voiding in the EBF controller block GUI or add an output hatch",
+    "fait": "Recette à sortie fluide : Output Hatch ou destruction du fluide à activer",
+    "ligne": 25
+  },
+  "Q3416": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/MicaOre-AAAAAAAAAAAAAAAAAAALpw==.json",
+    "extrait": "look for tin and cassiterite veins around Y 20-32",
+    "fait": "Repérer le mica : Cassiterite de la Twilight Forest dans un Ore Finder Wand",
+    "ligne": 20
+  },
+  "Q3417": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/Lubricant-AAAAAAAAAAAAAAAAAAAEPA==.json",
+    "extrait": "Lube cells are required to make low tier energy hatches",
+    "fait": "Lubricant : nécessaire aux Energy Hatches de bas tier",
+    "ligne": 24
+  },
+  "Q3418": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/LosslessLVCables-AAAAAAAAAAAAAAAAAAAEcA==.json",
+    "extrait": "Redstone alloy is a superconductor and will transfer your energy without any loss",
+    "fait": "Redstone Alloy : aucun EU perdu ; demande l’EBF",
+    "ligne": 25
+  },
+  "Q3419": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ChemicalRubberPr-AAAAAAAAAAAAAAAAAAAC1g==.json",
+    "extrait": "you can output the molten rubber directly to the assembling machine",
+    "fait": "Chemical Reactor collé à l’Assembler, sortie automatique du Rubber fondu",
+    "ligne": 20
+  },
+  "Q3420": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/AutoMining-AAAAAAAAAAAAAAAAAAADog==.json",
+    "extrait": "This machine only needs 8 EU/t to work",
+    "fait": "LV Miner : 8 EU/t",
+    "ligne": 20
+  },
+  "Q3421": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/AutoMining-AAAAAAAAAAAAAAAAAAADog==.json",
+    "extrait": "The miner searches for ores in a 17x17 block work area",
+    "fait": "LV Miner : zone de 17 × 17",
+    "ligne": 20
+  },
+  "Q3422": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ThermalCentrifug-AAAAAAAAAAAAAAAAAAACVw==.json",
+    "extrait": "wait until you get to MV and use transformers",
+    "fait": "Thermal Centrifuge : 2 A en LV, peut attendre MV",
+    "ligne": 20
+  },
+  "Q3423": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/LVExtruder-AAAAAAAAAAAAAAAAAAACoQ==.json",
+    "extrait": "The extruder is not very useful in LV",
+    "fait": "Extruder : peu utile en LV",
+    "ligne": 20
+  },
+  "Q3424": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ReadingtheGrid-dDgHg5ddQm2_3kX59SlROA==.json",
+    "extrait": "The Network Analyzer displays the entire connected EU network directly in the world",
+    "fait": "Network Analyzer : montre tout le réseau électrique et ses points dangereux",
+    "ligne": 24
+  },
+  "Q3425": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/GoodCircuits-AAAAAAAAAAAAAAAAAAACzQ==.json",
+    "extrait": "a component of all MV gregtech machines",
+    "fait": "Good Electronic Circuit : composant de toutes les machines MV",
+    "ligne": 24
+  },
+  "Q3426": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/Tier2MV-AAAAAAAAAAAAAAAAAAAEfA==.json",
+    "extrait": "The MV Machine Hull needs aluminium",
+    "fait": "La MV Machine Hull demande de l’aluminium",
+    "ligne": 32
+  },
+  "Q3427": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/Tier2MV-AAAAAAAAAAAAAAAAAAAEfA==.json",
+    "extrait": "MV Electrolyzer makes getting aluminium easier",
+    "fait": "Premières machines MV conseillées : Electrolyzer, Extruder, Miner",
+    "ligne": 32
+  },
+  "Q3428": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/PuttingtheSemiBa-AAAAAAAAAAAAAAAAAAAK5A==.json",
+    "extrait": "6x as efficient as Combustion Generators",
+    "fait": "Creosote : 6 fois mieux brûlée dans un Semifluid Generator que dans un Combustion Generator",
+    "ligne": 20
+  },
+  "Q3429": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/LightFuelPower-AAAAAAAAAAAAAAAAAAALsA==.json",
+    "extrait": "you will want 4 of these feeding it power",
+    "fait": "Light Fuel : 4 Combustion Generators pour le premier EBF",
+    "ligne": 20
+  },
+  "Q3430": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/LowVoltageTransf-AAAAAAAAAAAAAAAAAAAE8g==.json",
+    "extrait": "LV machines that receive MV power will explode",
+    "fait": "Une machine LV branchée sur du MV explose",
+    "ligne": 20
+  },
+  "Q3431": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/LowVoltageTransf-AAAAAAAAAAAAAAAAAAAE8g==.json",
+    "extrait": "break and place it again to get rid of the stored power rather than rotate it",
+    "fait": "Transformer : le casser et le reposer plutôt que le tourner",
+    "ligne": 20
+  },
+  "Q3432": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/StoringandTransf-AAAAAAAAAAAAAAAAAAAAIQ==/BatteryBuffer-AAAAAAAAAAAAAAAAAAACaw==.json",
+    "extrait": "They can draw 2A and output 1A per battery inserted",
+    "fait": "Battery Buffer : 2 A en entrée, 1 A en sortie par batterie",
+    "ligne": 36
+  },
+  "Q3433": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/SafetyFirst-AAAAAAAAAAAAAAAAAAAIcQ==.json",
+    "extrait": "Fires next to a machine have a random chance of an explosion",
+    "fait": "Un feu voisin peut faire exploser une machine",
+    "ligne": 20
+  },
+  "Q3434": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/SafetyFirst-AAAAAAAAAAAAAAAAAAAIcQ==.json",
+    "extrait": "Sending more amps than a machine can use doesn",
+    "fait": "Trop d’ampères disponibles ne gêne pas une machine",
+    "ligne": 20
+  },
+  "Q3435": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/CircuitProgrammi-AAAAAAAAAAAAAAAAAAAH_w==.json",
+    "extrait": "all singleblock GT machines now come with an icon in the GUI on the bottom-right that represents a ghost circuit",
+    "fait": "Le numéro de circuit se choisit dans l’interface, sans objet",
+    "ligne": 20
+  },
+  "Q3436": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/BetterThanDuctTa-AAAAAAAAAAAAAAAAAAAC8w==.json",
+    "extrait": "you can put all needed tools in a toolbox to fix all problems in one click",
+    "fait": "Maintenance : tous les outils dans une Toolbox, un seul clic",
+    "ligne": 24
+  },
+  "Q3437": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/WhyOneCokeOvenWh-AAAAAAAAAAAAAAAAAAACuw==.json",
+    "extrait": "it can wallshare bricks and hatches",
+    "fait": "Les Coke Ovens partagent leurs murs",
+    "ligne": 24
+  },
+  "Q3438": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BasicAutomation-AAAAAAAAAAAAAAAAAAAADg==/LetsGetSomePipes-AAAAAAAAAAAAAAAAAAAGVw==.json",
+    "extrait": "PR automation is laggy",
+    "fait": "ProjectRed : lourd pour un serveur, à garder au minimum en attendant AE2",
+    "ligne": 20
+  },
+  "Q3439": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/STEAMPOWEREDBREA-quLxATDCQFWsrZRuh_gspA==.json",
+    "extrait": "They process up to 8 items",
+    "fait": "Multiblocs à vapeur : jusqu’à 8 objets en parallèle",
+    "ligne": 20
+  },
+  "Q3440": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/PressureWashing-zorY0c3BQuqLJp7ThOLG-g==.json",
+    "extrait": "Since all ore washing recipes are LV, this Multiblock can run all of them",
+    "fait": "Steam Purifier : fait toutes les recettes de lavage de minerai",
+    "ligne": 20
+  },
+  "Q3441": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/SteamyMincer-AAAAAAAAAAAAAAAAAAAKzA==.json",
+    "extrait": "will only return the first item shown in the recipe output",
+    "fait": "Steam Grinder : premier produit seulement, sans sous-produits",
+    "ligne": 20
+  },
+  "Q3443": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/EarlyEthylene-AAAAAAAAAAAAAAAAAAALsg==.json",
+    "extrait": "the best way to go is to severely steam-crack Refinery Gas",
+    "fait": "Ethylene en LV : Refinery Gas craqué fortement à la vapeur",
+    "ligne": 20
+  },
+  "Q3445": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/SimpleDistillati-AAAAAAAAAAAAAAAAAAALqA==.json",
+    "extrait": "going for Sulfuric Light Fuel is the best option",
+    "fait": "Pétrole en LV : viser le Sulfuric Light Fuel, une fraction à la fois",
+    "ligne": 20
+  },
+  "Q3446": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/GettingReadyforT-AAAAAAAAAAAAAAAAAAAAZw==.json",
+    "extrait": "8 is enough to complete this quest",
+    "fait": "8 Raw Aluminum suffisent à la quête",
+    "ligne": 20
+  },
+  "W3400": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
+    "titre": "GT New Horizons, notes de version de 2.8.4 à 2.9.0",
+    "consulte": "2026-12-23",
+    "fait": "Notes de la 2.9.0 : ajout du Network Analyzer (GT5-Unofficial, PR 7044)"
+  },
+  "W3401": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
+    "titre": "GT New Horizons, notes de version de 2.8.4 à 2.9.0",
+    "consulte": "2026-12-23",
+    "fait": "Notes de la 2.9.0 : la chaleur de l’EBF s’affiche dans l’infobulle au regard (PR 7145)"
+  },
+  "W3402": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
+    "titre": "GT New Horizons, notes de version de 2.8.4 à 2.9.0",
+    "consulte": "2026-12-23",
+    "fait": "Notes de la 2.9.0 : macérer un câble ne rend plus son Rubber (PR 5518)"
+  }
+}
