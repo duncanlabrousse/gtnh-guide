@@ -1,0 +1,326 @@
+---
+title: "Steam : l'âge de la vapeur"
+description: Du premier boiler à la Basic Steam Turbine en 2.9.3. Quel boiler choisir, quelles machines fabriquer, comment produire l'acier et quoi stocker avant le LV.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : remplacer le mortier et la smeltery par des machines, puis produire l'acier qui ouvre l'électricité.
+- **Tier** : entre l'[âge de pierre](/progression/age-de-pierre/) et le [LV](/progression/lv/).
+- **Prérequis** : du bronze, une smeltery Tinkers et au moins un Coke Oven.
+- **Objectif de sortie** : une Basic Steam Turbine LV qui tourne. C'est la dernière étape que demande le livre de quêtes avant le LV.<Ref id="Q3228" />
+- **À retenir** : le goulot est l'acier, pas la vapeur. Lance le Bricked Blast Furnace (BBF) tôt et ne le laisse jamais vide. <Conseil />
+
+## L'ordre conseillé
+
+1. **De l'eau sans y penser.** Un Water Tank de Railcraft suffit au début. Sa recharge dépend de l'humidité du biome, et un de ses blocs doit voir le ciel.<Ref id="Q3233 Q3234" />
+2. **Un Small Coal Boiler et un Steam Alloy Smelter.** Le bronze y coûte moins cher qu'à la main.<Ref id="C3238 C3241" />
+3. **Deux diamants, puis le Steam Macerator.** Il double tes minerais. Cherche une veine de diamant entre Y 5 et 20.<Ref id="Q3205 Q3212" />
+4. **Steam Compressor**, puis une enclume et le **Steam Forge Hammer**.
+5. **Le BBF.** Commence à ramasser l'argile, le gypse et la calcite dès l'étape 2.
+6. **Les 8 premiers lingots d'acier**, puis le briquet et le Nether.<Ref id="Q3214" />
+7. **Le soufre du Nether et le Steam Extractor**, pour le Rubber.<Ref id="Q3213" />
+8. **De meilleurs boilers**, puis les câbles, le premier circuit et la turbine.
+
+Le chemin critique tient en une ligne : **BBF → acier → briquet → soufre → Rubber → câbles → moteurs → turbine**.
+Tout ce qui n'est pas dessus peut attendre. <Conseil />
+
+## Choisir son boiler
+
+| Boiler | Vapeur | Ce qu'il consomme | Matière principale | Source |
+|---|---|---|---|---|
+| Small Coal Boiler | 120 L/s | Combustible solide | 5 plaques de bronze, 2 blocs de brique, 1 Blast Furnace | <Ref id="C3200 C3231" /> |
+| Large Coal Boiler | 300 L/s | Combustible solide | La même recette, en acier | <Ref id="C3205 C3232" /> |
+| Reinforced Lava Boiler | 600 L/s | 3 L de lave par seconde, une fois chaud | 7 plaques d'acier, 1 Steel Hull, 1 Tank | <Ref id="C3209 C3210 C3233" /> |
+| Simple Solar Boiler | 120 L/s, puis 40 L/s entartré | Le soleil | Argent | <Ref id="C3214 C3215 Q3220" /> |
+| Advanced Solar Boiler | 360 L/s, puis 120 L/s entartré | Le soleil | Argent, dont une plaque triple | <Ref id="C3216 C3217 C3234" /> |
+
+Le « Blast Furnace » de ces recettes est le four amélioré d'Et Futurum, pas le BBF.
+
+Quel que soit le modèle, 1 L d'eau donne 160 L de vapeur.<Ref id="C3224" /> Un Large Coal Boiler ne boit donc qu'environ 2 L d'eau par seconde.
+
+### Combien dure un charbon
+
+Un boiler produit à plein régime dès qu'il dépasse 100 °C.<Ref id="C3220" /> Il continue pourtant de chauffer jusqu'à son maximum, et brûle plus pendant ce temps. Ensuite, il ne paie que ses pertes.
+
+| Boiler à température maximale | Durée d'un Coal | Vapeur obtenue | Source |
+|---|---|---|---|
+| Small Coal Boiler, 500 °C | environ 6 min | environ 44 000 L | <Ref id="C3201 C3202 C3203 C3204" /> |
+| Large Coal Boiler, 1 000 °C | environ 2 min 45 | environ 49 000 L | <Ref id="C3206 C3207 C3208" /> |
+
+*Calcul : un Coal de 1 600 ticks de four donne 160 unités. Small : 160 × 46 ticks = 368 s, à 120 L/s. Large : 80 × 41 ticks = 164 s, à 300 L/s.*
+La durée de four d'un objet s'affiche dans NEI. Vérifie-la pour ton combustible.
+
+Le Large Coal Boiler est donc à peine plus économe : tu le fabriques pour le débit. Garde tes boilers chauds plutôt que de les rallumer à chaque craft.
+
+### Le danger : un boiler à sec
+
+Un boiler chaud et vide n'explose pas tout de suite. **Il explose quand l'eau revient.**<Ref id="C3221 C3222 Q3200" />
+
+Si tu trouves un boiler à sec :
+
+1. **Coupe d'abord l'arrivée d'eau**, avant de chercher la panne.
+2. Retire le combustible.
+3. Attends que sa température retombe à 100 °C ou moins. Le manque d'eau est alors oublié.<Ref id="C3223" /> La température s'affiche quand tu regardes le bloc.<Ref id="C3336" />
+4. Remets l'eau, puis le combustible.
+
+L'attente est longue : environ 15 min pour un Small Coal Boiler à 500 °C, et 31 min pour un Large à 1 000 °C, une fois le feu éteint.<Ref id="C3201 C3202 C3206 C3207" />
+*Calcul : 400 degrés × 46 ticks = 920 s ; 900 degrés × 41 ticks = 1 845 s.*
+
+### Brancher
+
+- **L'eau entre par le dessous.** Un tuyau en bois convient.<Ref id="Q3201" />
+- **La vapeur sort par toutes les autres faces, sauf l'avant.**<Ref id="C3226" /> Elle détruit les tuyaux en bois et brûle si tu marches dessus.<Ref id="Q3202" />
+- **Le Lava Boiler ne sort sa vapeur qu'à l'arrière.** L'eau entre sur le côté et la lave par le dessus.<Ref id="Q3219" />
+- **Prends du bronze pour la vapeur.** Un tuyau moyen passe 120 L par tick, soit 2 400 L/s. Un petit en passe le tiers, un grand le double.<Ref id="C3318 C3319 C3320" />
+
+### Automatiser le charbon
+
+La quête affirme que ce boiler ne s'automatise pas.<Ref id="Q3223" /> L'option du pack est en effet désactivée.<Ref id="C3230" />
+Mais dans le code de la 2.9.3, cette option ne bloque ni l'entrée du combustible, ni la sortie des cendres.<Ref id="C3227 C3228" /> Essaie avec un hopper avant de construire un système plus lourd.
+
+<Recommande>
+- **Deux ou trois Small Coal Boilers au départ**, puis la lave dès que tu as l'acier. <Conseil />
+- **Le Reinforced Lava Boiler si tu as un accès à la lave.** Un seau tient plus de 5 min et donne environ 200 000 L de vapeur.<Ref id="C3209 C3210" /> *Calcul : 1 000 / 3 = 333 s, × 600 L/s.*
+- **Un tampon de vapeur** entre les boilers et les machines : un Tank, un ULV Fluid Tank de 32 000 L ou de gros tuyaux.<Ref id="Q3203 Q3251" />
+</Recommande>
+<AEviter>
+- **Le solaire en premier choix.** L'argent est rare à ce stade.<Ref id="Q3220" /> Le tartre arrive après 15 h de production. Casser et reposer le bloc l'enlève.<Ref id="C3218 C3219" /> *Calcul : 1 080 000 ticks / 20 / 3 600.*
+- **Une grosse chaudière Railcraft ou un Large Bronze Boiler** pour quelques machines simples. Ils se justifient quand tu veux beaucoup d'EU ; le tri est dans [Choisir son énergie](/energie/choisir/). <Conseil />
+</AEviter>
+
+## Les machines : lesquelles, dans quel ordre
+
+Une recette coûte 2 L de vapeur par EU.<Ref id="C3235" />
+La version bronze met deux fois le temps de la recette. La version High Pressure va deux fois plus vite, pour la même vapeur au total.<Ref id="C3236 C3237 Q3207" />
+
+| Machine | Verdict | Pourquoi |
+|---|---|---|
+| Steam Alloy Smelter | Indispensable, en premier | Bronze, Red Alloy, Rubber, verres |
+| Steam Macerator | Indispensable | Minerais doublés, poussières du BBF |
+| Steam Compressor | Indispensable | Briques du BBF, Cast Iron |
+| Steam Forge Hammer | Indispensable | 3 lingots donnent 2 plaques, sans user d'outil<Ref id="C3242 C3243" /> |
+| Steam Extractor | Indispensable, mais plus tard | Raw Rubber à partir de la Sticky Resin |
+| Steam Furnace | À sauter | Lent.<Ref id="Q3221" /> Un Nether Furnace cuit tout.<Ref id="Q3222" /> |
+
+Seule raison de faire le Steam Furnace : sa version High Pressure entre dans le contrôleur du Steam Hearth.<Ref id="C3335" />
+
+### Dimensionner la vapeur
+
+| Machine | Version bronze | Version High Pressure | Source |
+|---|---|---|---|
+| Alloy Smelter, bronze | 600 L/s, 4 lingots en 20 s | 1 200 L/s, 4 lingots en 10 s | <Ref id="C3239 C3240 C3330 C3235" /> |
+| Macerator, minerai | 80 L/s, 40 s | 160 L/s, 20 s | <Ref id="C3244 C3245 C3235" /> |
+
+*Calcul : 15 EU/t × 2 L × 20 ticks = 600 L/s ; 2 EU/t × 2 L × 20 ticks = 80 L/s. Doubles en High Pressure.*
+
+Un Steam Alloy Smelter qui tourne sans arrêt demande donc 5 Small Coal Boilers. D'où l'intérêt du tampon : il se remplit pendant que tu fais autre chose.
+
+<Recommande>
+- **Passe le Macerator et l'Alloy Smelter en High Pressure** une fois la vapeur suffisante. Pour le Macerator, l'amélioration demande 1 plaque d'acier et 5 plaques de Cast Iron.<Ref id="C3249" />
+- **Un hopper sous chaque machine** pour la vider.<Ref id="Q3204" />
+</Recommande>
+<AEviter>
+- **Fondre les minerais directement** quand tu as un Macerator : tu perds la moitié du métal.<Ref id="Q3205" />
+- **Attendre des sous-produits.** Le Macerator n'a qu'une sortie jusqu'en HV.<Ref id="Q3206" />
+- **Tout passer en High Pressure.** L'Extractor et le Compressor travaillent trop peu pour le justifier. <Conseil />
+</AEviter>
+
+## Bronze
+
+| Méthode | Entrée | Sortie | Source |
+|---|---|---|---|
+| Steam Alloy Smelter | 3 cuivre + 1 étain | 4 Bronze Ingot | <Ref id="C3238" /> |
+| Mélange à la main | 3 Copper Dust + 1 Tin Dust | 3 Bronze Dust | <Ref id="C3241" /> |
+
+Le mélange à la main perd donc un quart du métal. Limite-le au premier boiler et au premier Alloy Smelter.
+
+## L'acier : le Bricked Blast Furnace
+
+<Schema id="steam-bbf" legende="Le contrôleur est au milieu de la face avant, au deuxième étage. L'intérieur reste vide et le dessus est ouvert au centre." />
+
+Le four mesure 3 × 3 sur 4 de haut, avec 32 Firebricks autour du contrôleur.<Ref id="C3257 C3258" />
+Deux fours peuvent partager un mur.<Ref id="Q3231" /> Le second ne coûte alors que 20 Firebricks de structure au lieu de 32.
+
+### Ce qu'il faut réunir pour le premier
+
+Le contrôleur demande 4 Firebricks et 4 Blast Furnaces d'Et Futurum.<Ref id="C3259" /> Compte donc **36 blocs Firebricks**, plus 28 plaques de fer et 4 fours pour les Blast Furnaces.<Ref id="C3338" />
+
+| Matière | Pour 1 bloc | Pour 36 blocs | Source |
+|---|---|---|---|
+| Firebrick (la brique) | 6 | 216 | <Ref id="C3263" /> |
+| Gypsum Dust | 2 | 72 | <Ref id="C3263" /> |
+| Calcite Dust | 2 | 72 | <Ref id="C3264" /> |
+| Stone Dust | 1 | 36 | <Ref id="C3264" /> |
+| Quartz Sand Dust | 1 | 36 | <Ref id="C3264" /> |
+| Clay Dust, pour le Concrete | 1 | 36 | <Ref id="C3264" /> |
+
+Les 216 briques se font ainsi : 1 Brick Dust + 1 Clay Dust donnent 2 Fireclay Dust. Passe-les une à une au Compressor, puis au four.<Ref id="C3265 C3266 C3267" /> Il faut donc 108 Brick Dust et 108 Clay Dust de plus.
+
+1. **Gypse** : dans l'Overworld, entre Y 50 et 60.<Ref id="Q3210" />
+2. **Calcite** : dans les veines de lapis, entre Y 20 et 50.<Ref id="Q3208 Q3209" /> Ou dans les géodes : passe les blocs de calcite au Forge Hammer.<Ref id="Q3211" />
+3. **Seaux de Concrete** : utilise un Worktable de Forestry, qui accepte tous les seaux en un clic.<Ref id="Q3232" />
+
+### Produire
+
+| Combustible, pour 1 lingot de fer | Quantité | Durée | Source |
+|---|---|---|---|
+| Coal ou Charcoal | 4 | 6 min | <Ref id="C3250 C3251 C3252" /> |
+| Coal Coke | 2 | 4 min | <Ref id="C3253 C3254" /> |
+| Blocs de Coal ou de Charcoal, pour 10 lingots | 4 blocs | 60 min | <Ref id="C3255 C3256" /> |
+
+Le Coke Oven transforme 1 Coal en 1 Coal Coke en 90 s, avec 500 L de Creosote Oil.<Ref id="C3268 C3269 C3270" /> Passer par le Coal Coke divise donc par deux le charbon consommé, et fait gagner un tiers du temps.
+
+Le BBF se remplit et se vide à la main, par le contrôleur.<Ref id="C3260" /> La recette par blocs est idéale avant une longue absence.
+
+<Recommande>
+- **Deux BBF au moins, dès que possible.** Pour 68 lingots au Coal Coke, un four met 4 h 32, deux fours 2 h 16. *Calcul : 68 × 4 min = 272 min.*
+- **Plusieurs Coke Ovens avec des Coke Oven Hatches.** Elles automatisent l'entrée, la sortie et la Creosote Oil.<Ref id="Q3248" />
+- **Garde la Creosote Oil.** En LV, elle alimente un Semi-Fluid Generator.<Ref id="Q3247" />
+</Recommande>
+<AEviter>
+- **Coller les BBF à ta maison ou à tes cultures.** Chacun émet 200 de pollution par seconde, contre 10 pour un Coke Oven.<Ref id="C3261 C3262" /> Les effets sur toi vont du mal de tête à la nausée.<Ref id="Q3227" />
+- **Changer le mode d'une Coke Oven Hatch pleine.** Le fluide est perdu.<Ref id="Q3249" />
+</AEviter>
+
+## Les multiblocs à vapeur
+
+Ils existent bien en 2.9.3. Tous traitent 8 recettes à la fois, à 125 % de la vitesse d'une machine bronze, avec 62,5 % du débit de vapeur par recette en cours.<Ref id="C3272 C3273 C3276 C3279 C3282 C3285 C3288 C3291 C3294" />
+Au total, une recette y coûte donc deux fois moins de vapeur.<Ref id="C3333 C3334" /> *Calcul : 0,625 / 1,25 = 0,5.*
+Montés en acier, ils doublent la vitesse et la consommation.<Ref id="C3297" />
+
+| Multibloc | Rôle | Taille (L × H × P) | Bronze Plated Bricks | Avis | Source |
+|---|---|---|---|---|---|
+| Steam Grinder | Macerator | 3 × 4 × 3 | 14 à 17 | **Le premier à faire**, utile jusqu'en HV | <Ref id="C3274 C3275 Q3239" /> |
+| Steam Fuser | Alloy Smelter | 3 × 3 × 4 | 25 à 26 | **Le deuxième** ; le verre ordinaire convient | <Ref id="C3277 C3278 Q3240" /> |
+| Steam Hearth | Four, 8 à la fois | 3 × 3 × 3 | 2 à 6 | Bon marché, confortable | <Ref id="C3280 C3281 Q3243" /> |
+| Steam Squasher | Compressor | 3 × 3 × 7 | 14 à 27 | Seulement en gros volume | <Ref id="C3283 C3284" /> |
+| Steam Presser | Forge Hammer | 5 × 7 × 5 | 35 à 39 | À sauter | <Ref id="C3286 C3287" /> |
+| Steam Purifier | Lavage de minerais | 9 × 6 × 5 | 55 à 59 | Si tu traites beaucoup de minerais | <Ref id="C3289 C3290 Q3242" /> |
+| Steam Separator | Centrifuge, sans fluide en entrée | 5 × 5 × 5 | 60 à 65 | Cher, à comparer à une Centrifuge LV | <Ref id="C3292 C3293 Q3241" /> |
+| Steam Blender | Mixer | 5 × 4 × 5 | 25 à 37 | Peut attendre | <Ref id="C3295 C3296" /> |
+
+La colonne « Avis » donne un point de vue de joueur, sauf pour les usages sourcés. <Conseil />
+
+Trois points avant de te lancer :
+
+- **Il faut de l'or.** Le contrôleur du Steam Grinder demande une Tumbaga Frame Box.<Ref id="C3298" /> 10 Tumbaga Dust prennent 7 Gold Dust et 3 Copper Dust.<Ref id="C3299 C3300" />
+- **Il faut leurs propres hatches et bus**, ceux marqués « Steam ».<Ref id="Q3238" /> La Steam Hatch contient un ULV Fluid Tank.<Ref id="C3301" />
+- **Il faut du débit.** Un Steam Grinder plein tire 400 L/s, un Steam Fuser plein 3 000 L/s, en bronze. *Calcul : 8 × 80 × 0,625 et 8 × 600 × 0,625.* Le Fuser demande donc 5 Lava Boilers pour tourner sans pause. Si la vapeur manque, le multibloc s'arrête net.<Ref id="C3332" />
+
+Le Steam Water Pump est un cas à part. Il consomme 1 500 L de vapeur par seconde, et son débit dépend de l'humidité du biome.<Ref id="C3302 Q3235" /> Réserve-le à une base en biome sec.
+
+## Préparer l'électricité
+
+### Rubber et câbles
+
+1. Récolte la Sticky Resin et passe-la au Steam Extractor : 1 résine donne 3 Raw Rubber Dust.<Ref id="C3337" />
+2. Fais des Rubber Bars à l'Alloy Smelter : 3 Raw Rubber Dust et 1 Sulfur Dust.<Ref id="C3326" />
+3. Fabrique les moules en acier.<Ref id="Q3217" /> Celui des plaques sert aux Rubber Sheets.
+4. Isole tes câbles à la main avec ces feuilles. C'est plus rapide et moins cher que la recette de l'Alloy Smelter.<Ref id="Q3216" />
+
+Le câble d'étain porte 1 A et perd 1 EU par bloc.<Ref id="C3316 C3317" /> Prévois une ligne courte entre la turbine et les machines.
+
+### Le premier circuit
+
+L'Electronic Circuit utilise des tubes à vide. Voici la liste complète pour un seul :<Ref id="C3309" />
+
+| Pièce | Nombre | Pour chacune | Source |
+|---|---|---|---|
+| Vacuum Tube | 2 | 1 tube de verre, 3 fils de cuivre, 2 fils fins de cuivre, 2 Steel Rods, 1 Red Alloy Bolt | <Ref id="C3310 C3311" /> |
+| Resistor | 2 | 2 Sticky Resin, 2 fils de cuivre, 2 fils fins, 1 poussière de charbon | <Ref id="C3312" /> |
+| Circuit Board | 1 | 1 planche (plaque de bois), 2 Sticky Resin, 8 fils de cuivre | <Ref id="C3313 C3314" /> |
+| Câble de Red Alloy | 3 | Red Alloy : 1 cuivre + 4 redstone à l'Alloy Smelter | <Ref id="C3325" /> |
+| Boîtier d'acier (Steel Item Casing) | 1 | | <Ref id="C3309" /> |
+
+Au total, un circuit prend 18 fils de cuivre et 6 Sticky Resin. *Calcul : 2 × 3 + 2 × 2 + 8 fils ; 2 × 2 + 2 résines.*
+
+### La Basic Steam Turbine
+
+Elle demande 1 LV Machine Hull, 2 LV Electric Motors, 2 Tin Rotors, 2 tuyaux de bronze moyens, 1 circuit LV et 1 câble d'étain.<Ref id="C3306" />
+
+- **LV Machine Hull** : 9 plaques d'acier en tout, 2 plaques de Cast Iron et 2 câbles d'étain.<Ref id="C3307 C3308" />
+- **LV Electric Motor** : 1 tige de fer aimantée, 2 tiges de fer, 4 fils de cuivre et 2 câbles d'étain.<Ref id="C3315" /> La redstone suffit pour aimanter la tige.<Ref id="Q3226" />
+
+Une turbine transforme 7 L de vapeur en 3 EU.<Ref id="C3303 C3304" /> À pleine charge, elle avale environ 1 550 L/s.<Ref id="C3305" /> *Calcul : 4 000 × 33 / 85 = 1 552.*
+
+| Pour une turbine à pleine charge | Nombre |
+|---|---|
+| Small Coal Boiler | 13 |
+| Large Coal Boiler | 6 |
+| Reinforced Lava Boiler | 3 |
+
+D'autres générateurs valident aussi cette étape.<Ref id="Q3229" /> Avant d'investir plus loin dans la vapeur, lis [Choisir son énergie](/energie/choisir/).
+
+## Stocks à faire avant le LV
+
+Ces quantités sont une cible confortable, pas un minimum du jeu. <Conseil />
+
+| Stock | Cible | Pour quoi |
+|---|---|---|
+| Steel Ingot | 128 | 5 hulls en prennent déjà 68 |
+| Cast Iron Ingot | 32 | Plaques des hulls, machines High Pressure |
+| Bronze Ingot | 128 | Tuyaux, multiblocs |
+| Cuivre | 4 stacks | Fils des circuits et des moteurs |
+| Étain | 2 stacks | Câbles, rotors |
+| Redstone | 2 stacks | Red Alloy |
+| Rubber Sheets | 64 | Câbles |
+| Sticky Resin | 64 | Circuits, Rubber |
+| Coal Coke | 128 | Acier en continu |
+
+*Calcul : 5 hulls × 9 plaques = 45 plaques, à 3 lingots pour 2 plaques = 67,5 lingots.*
+
+Le Cast Iron se fait sans acier : des pépites de fer cuites au four, puis compressées en lingots.<Ref id="Q3218" /> Les anciens tutoriels l'appellent Wrought Iron : c'est le même matériau.<Ref id="C3324" />
+
+## Tu es prêt pour le LV
+
+- [ ] Une Basic Steam Turbine est posée et produit.
+- [ ] Tes boilers fournissent au moins 1 550 L/s, ou un tampon couvre les pointes.
+- [ ] L'eau arrive seule, et tu sais quoi faire si un boiler est à sec.
+- [ ] Deux BBF tournent en continu.
+- [ ] Tu as de l'acier pour 4 ou 5 LV Machine Hulls.
+- [ ] Les câbles d'étain et le Rubber ne te bloquent plus.
+- [ ] Tu as de quoi faire une dizaine d'Electronic Circuits.
+- [ ] Tes futures machines électriques sont à l'abri de la pluie. Elles la supportent mal.<Ref id="Q3230" />
+
+La suite : [LV](/progression/lv/). Le livre de quêtes conseille d'y commencer par le Wiremill et le Bender.<Ref id="Q3245" /> Garde tes machines à vapeur, elles servent encore un moment.<Ref id="Q3244" />
+Si tu restes à la vapeur, l'Advanced Boiler LV de GT++ donne 750 L/s et n'explose pas à sec.<Ref id="C3321 Q3246" />
+
+## Ce qui a changé en 2.9
+
+- **Le Coke Oven est maintenant un multibloc GregTech.** Celui de Railcraft est déprécié, et le bloc se fait avec 4 briques en 2 × 2.<Ref id="W3200" />
+- **Le Steam Hearth est nouveau**, et plusieurs multiblocs à vapeur ont changé de forme. Un plan plus ancien ne vaut plus rien : suis l'aperçu de NEI.<Ref id="W3200" />
+- **Le Water Tank a une nouvelle recette.** Un craft donne 1 bloc avec des tiges de fer et une Sticky Resin, mais 4 blocs avec des tiges de Cast Iron et une poussière de Rubber.<Ref id="W3200 C3322 C3323" />
+- **2.9.2** : le Steam Macerator peut broyer les os.<Ref id="W3201" />
+- **2.9.3** : le remplissage à la main du Lava Boiler et les hatches du Coke Oven ont été corrigés.<Ref id="W3202" />
+
+## Pièges et pannes
+
+| Symptôme | Cause | Solution |
+|---|---|---|
+| Le boiler explose au retour de l'eau | Il était chaud et vide<Ref id="C3221" /> | Laisse-le refroidir sous 100 °C avant de remettre l'eau |
+| Une machine garde sa recette sans avancer | Sa sortie de vapeur est bouchée<Ref id="C3246 Q3203" /> | Libère la face, ou tourne-la avec une clé |
+| Le Lava Boiler refroidit alors qu'il reste de la lave | Sa case d'obsidienne est pleine<Ref id="C3211 C3212" /> | Vide-la. Il en sort une tous les 1 000 L de lave<Ref id="C3213" /> |
+| Le boiler siffle et perd de la vapeur | Sa réserve est pleine : il en relâche un quart<Ref id="C3229" /> | Ajoute un Tank, ou coupe un boiler |
+| Un multibloc à vapeur s'arrête en pleine recette | Sa réserve de vapeur est vide<Ref id="C3332" /> | Ajoute un tampon ou un boiler, puis relance-le |
+| Un multibloc à vapeur ne se forme pas | Hatch ordinaire, ou plus d'une Steam Hatch<Ref id="Q3238 C3329" /> | Une seule Steam Hatch, et les bus « Steam » |
+| Un tuyau d'objets ne se retire pas | Il faut une clé en acier<Ref id="Q3224" /> | Attends l'acier pour poser tes tuyaux |
+
+## Ce qui fait perdre du temps
+
+- **Retarder le BBF.** Chaque lingot prend au moins 4 min : le four doit tourner pendant que tu explores.
+- **Aller au Nether sans préparation.** Ses monstres sont renforcés.<Ref id="Q3215" /> Un seul voyage bien équipé vaut mieux que trois morts. <Conseil />
+- **Construire tous les multiblocs à vapeur.** Le Grinder et le Fuser suffisent pour passer en LV. <Conseil />
+- **Faire tourner un seul petit boiler.** Tu passes ton temps à attendre la vapeur.
+- **Fabriquer les circuits un par un.** Prépare les tubes, résistances et cartes par lots de 8 ou 16. <Conseil />
+
+## Sources
+
+<Sources />

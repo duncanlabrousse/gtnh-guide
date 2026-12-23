@@ -1,0 +1,1280 @@
+{
+  "C3200": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerBronze.java",
+    "extrait": "return 120;",
+    "fait": "Small Coal Boiler : 120 L de vapeur par seconde",
+    "ligne": 169
+  },
+  "C3201": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerBronze.java",
+    "extrait": "return 500;",
+    "fait": "Small Coal Boiler : 500 °C au plus",
+    "ligne": 174
+  },
+  "C3202": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerBronze.java",
+    "extrait": "return 45;",
+    "fait": "Small Coal Boiler : perd 1 °C quand le compteur dépasse 45 ticks",
+    "ligne": 184
+  },
+  "C3203": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerBronze.java",
+    "extrait": "addProcessingEnergy(burnTime / 10);",
+    "fait": "Boilers à charbon : le combustible donne un dixième de sa durée de four en énergie",
+    "ligne": 193
+  },
+  "C3204": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerBronze.java",
+    "extrait": "return 1;",
+    "fait": "Small Coal Boiler : 1 unité d’énergie par degré gagné",
+    "ligne": 179
+  },
+  "C3205": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerSteel.java",
+    "extrait": "return 300;",
+    "fait": "Large Coal Boiler : 300 L de vapeur par seconde",
+    "ligne": 82
+  },
+  "C3206": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerSteel.java",
+    "extrait": "return 1000;",
+    "fait": "Large Coal Boiler : 1 000 °C au plus",
+    "ligne": 87
+  },
+  "C3207": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerSteel.java",
+    "extrait": "return 40;",
+    "fait": "Large Coal Boiler : perd 1 °C quand le compteur dépasse 40 ticks",
+    "ligne": 97
+  },
+  "C3208": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerSteel.java",
+    "extrait": "return 2;",
+    "fait": "Large Coal Boiler : 2 unités d’énergie par degré gagné",
+    "ligne": 92
+  },
+  "C3209": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerLava.java",
+    "extrait": "PRODUCTION_PER_SECOND = 600;",
+    "fait": "Reinforced Lava Boiler : 600 L de vapeur par seconde",
+    "ligne": 61
+  },
+  "C3210": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Consumes 3.0L of Lava every 20 ticks when fully heated up",
+    "fait": "Reinforced Lava Boiler : 3 L de lave par seconde une fois chaud",
+    "ligne": 372
+  },
+  "C3211": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerLava.java",
+    "extrait": "addStackToSlot(3, new ItemStack(Blocks.obsidian, 1))",
+    "fait": "Reinforced Lava Boiler : une obsidienne dans la case de sortie",
+    "ligne": 299
+  },
+  "C3212": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerLava.java",
+    "extrait": "if (!lavaToObsidian()) return;",
+    "fait": "Reinforced Lava Boiler : si l’obsidienne ne peut pas sortir, plus de lave consommée",
+    "ligne": 424
+  },
+  "C3213": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoilerLava.java",
+    "extrait": "this.mCooledLava >= 1000",
+    "fait": "Une obsidienne pour 1 000 L de lave refroidie",
+    "ligne": 298
+  },
+  "C3214": {
+    "depot": "pack",
+    "fichier": "config/GregTech/MachineStats.cfg",
+    "extrait": "I:maxOutputPerSecond=120",
+    "fait": "Simple Solar Boiler : 120 L/s au départ",
+    "ligne": 20
+  },
+  "C3215": {
+    "depot": "pack",
+    "fichier": "config/GregTech/MachineStats.cfg",
+    "extrait": "I:minOutputPerSecond=40",
+    "fait": "Simple Solar Boiler : 40 L/s entartré",
+    "ligne": 23
+  },
+  "C3216": {
+    "depot": "pack",
+    "fichier": "config/GregTech/MachineStats.cfg",
+    "extrait": "I:maxOutputPerSecond=360",
+    "fait": "Advanced Solar Boiler : 360 L/s au départ",
+    "ligne": 41
+  },
+  "C3217": {
+    "depot": "pack",
+    "fichier": "config/GregTech/MachineStats.cfg",
+    "extrait": "I:minOutputPerSecond=120",
+    "fait": "Advanced Solar Boiler : 120 L/s entartré",
+    "ligne": 44
+  },
+  "C3218": {
+    "depot": "pack",
+    "fichier": "config/GregTech/MachineStats.cfg",
+    "extrait": "I:calcificationTicks=1080000",
+    "fait": "Boilers solaires : le tartre commence après 1 080 000 ticks de production",
+    "ligne": 14
+  },
+  "C3219": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Break and replace to descale",
+    "fait": "Boilers solaires : casser et reposer le bloc enlève le tartre",
+    "ligne": 314
+  },
+  "C3220": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoiler.java",
+    "extrait": "if (this.mTemperature > 100) {",
+    "fait": "Un boiler produit dès qu’il dépasse 100 °C",
+    "ligne": 360
+  },
+  "C3221": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoiler.java",
+    "extrait": "\"Boiler had no water\"",
+    "fait": "Un boiler chaud qui a manqué d’eau explose quand l’eau revient",
+    "ligne": 365
+  },
+  "C3222": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoiler.java",
+    "extrait": "tile.doExplosion(2048L);",
+    "fait": "L’explosion du boiler",
+    "ligne": 384
+  },
+  "C3223": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoiler.java",
+    "extrait": "this.mHadNoWater = false;",
+    "fait": "À 100 °C ou moins, le manque d’eau est oublié",
+    "ligne": 373
+  },
+  "C3224": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "STEAM_PER_WATER = 160;",
+    "fait": "1 L d’eau donne 160 L de vapeur",
+    "ligne": 426
+  },
+  "C3226": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoiler.java",
+    "extrait": "direction == aBaseMetaTileEntity.getFrontFacing() || direction == ForgeDirection.DOWN",
+    "fait": "La vapeur sort par toutes les faces sauf l’avant et le dessous",
+    "ligne": 408
+  },
+  "C3227": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoiler.java",
+    "extrait": "|| (aIndex == 2 && isItemValidFuel(aStack));",
+    "fait": "Un tuyau ou un hopper peut insérer du combustible, quelle que soit l’option d’automatisation",
+    "ligne": 439
+  },
+  "C3228": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoiler.java",
+    "extrait": "return isAutomatable() && aIndex == 1 || aIndex == 3;",
+    "fait": "Les cendres peuvent être extraites",
+    "ligne": 432
+  },
+  "C3229": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoiler.java",
+    "extrait": "getSteamCapacity() * 3 / 4;",
+    "fait": "Réserve pleine : le boiler relâche un quart de sa vapeur",
+    "ligne": 351
+  },
+  "C3230": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:allowSmallBoilerAutomation=false",
+    "fait": "Option d’automatisation des petits boilers désactivée",
+    "ligne": 106
+  },
+  "C3231": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { aTextPlate, \"PwP\", \"BFB\", 'F', OreDictNames.craftingBlastFurnace, 'P',",
+    "fait": "Small Coal Boiler : 5 plaques, 2 blocs de brique, 1 Blast Furnace",
+    "ligne": 2789
+  },
+  "C3232": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.plate.get(Materials.Steel), 'B', new ItemStack(Blocks.brick_block, 1) });",
+    "fait": "Large Coal Boiler : les plaques sont en acier",
+    "ligne": 2795
+  },
+  "C3233": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { aTextPlate, \"PTP\", aTextPlateMotor, 'M', ItemList.Hull_HP, 'P',",
+    "fait": "Reinforced Lava Boiler : 7 plaques d’acier, un Tank, un Steel Hull",
+    "ligne": 2799
+  },
+  "C3234": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.pipeSmall.get(Materials.Steel), 'S', OrePrefixes.plateTriple.get(Materials.Silver), 'W',",
+    "fait": "Advanced Solar Boiler : une plaque triple d’argent",
+    "ligne": 2813
+  },
+  "C3235": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/overclockdescriber/SteamOverclockDescriber.java",
+    "extrait": "return 2 * eu;",
+    "fait": "1 EU de recette coûte 2 L de vapeur",
+    "ligne": 62
+  },
+  "C3236": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachineBronze.java",
+    "extrait": "new SteamOverclockDescriber(TieredVariant.BRONZE, 1, 2)",
+    "fait": "Machine bronze : durée doublée, puissance de la recette",
+    "ligne": 79
+  },
+  "C3237": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachineSteel.java",
+    "extrait": "new SteamOverclockDescriber(TieredVariant.STEEL, 2, 1)",
+    "fait": "Machine haute pression : durée normale, puissance doublée",
+    "ligne": 39
+  },
+  "C3238": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AlloySmelterRecipes.java",
+    "extrait": "new MaterialStack(Materials.Bronze, 4L) },",
+    "fait": "Alloy Smelter : 3 cuivre + 1 étain donnent 4 bronze",
+    "ligne": 29
+  },
+  "C3239": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AlloySmelterRecipes.java",
+    "extrait": ".duration((int) materials[2].mAmount * 50)",
+    "fait": "Alliages : 50 ticks par lingot produit",
+    "ligne": 86
+  },
+  "C3240": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AlloySmelterRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LV / 2)",
+    "fait": "Alliages : la moitié d’une recette LV",
+    "ligne": 87
+  },
+  "C3241": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/CraftingRecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Bronze, 3L),",
+    "fait": "À la main : 4 poussières donnent 3 poussières de bronze",
+    "ligne": 1347
+  },
+  "C3242": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingIngot.java",
+    "extrait": ".itemInputs(GTUtility.copyAmount(3, aStack))",
+    "fait": "Forge Hammer : 3 lingots",
+    "ligne": 112
+  },
+  "C3243": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingIngot.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, aMaterial, 2L)",
+    "fait": "Forge Hammer : 2 plaques",
+    "ligne": 113
+  },
+  "C3244": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingOre.java",
+    "extrait": ".duration(20 * SECONDS)",
+    "fait": "Broyer un minerai : 20 s de base",
+    "ligne": 262
+  },
+  "C3245": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingOre.java",
+    "extrait": ".eut(2)",
+    "fait": "Broyer un minerai : 2 EU/t",
+    "ligne": 264
+  },
+  "C3246": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachineBronze.java",
+    "extrait": "return !mNeedsSteamVenting;",
+    "fait": "Une machine à vapeur attend d’avoir évacué sa vapeur pour repartir",
+    "ligne": 185
+  },
+  "C3249": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"PSP\", \"XMX\", \"PPP\", 'M', ItemList.Machine_Bronze_Macerator, 'X',",
+    "fait": "High Pressure Steam Macerator : la version bronze, 5 plaques de Cast Iron, 1 plaque d’acier",
+    "ligne": 2836
+  },
+  "C3250": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".itemInputs(Materials.Iron.getIngots(1))",
+    "fait": "BBF : 1 lingot de fer",
+    "ligne": 743
+  },
+  "C3251": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(6 * MINUTES)",
+    "fait": "BBF : 6 minutes",
+    "ligne": 745
+  },
+  "C3252": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(ADDITIVE_AMOUNT, 4)",
+    "fait": "BBF : 4 charbons",
+    "ligne": 746
+  },
+  "C3253": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/RecipeMaps.java",
+    "extrait": "int aCokeAmount = aCoalAmount / 2;",
+    "fait": "BBF : moitié moins de Coal Coke que de charbon",
+    "ligne": 960
+  },
+  "C3254": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/RecipeMaps.java",
+    "extrait": ".setDuration(aDuration * 2 / 3)",
+    "fait": "BBF : le Coal Coke réduit la durée d’un tiers",
+    "ligne": 971
+  },
+  "C3255": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/RecipeMaps.java",
+    "extrait": "aInput1 = multiplyStack(10, aInput1);",
+    "fait": "BBF avec des blocs de charbon : 10 fois plus d’objets",
+    "ligne": 1001
+  },
+  "C3256": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/RecipeMaps.java",
+    "extrait": "coal.getBlocks(aCoalAmount)",
+    "fait": "BBF : 4 blocs de charbon pour 10 lingots",
+    "ligne": 1007
+  },
+  "C3257": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEBrickedBlastFurnace.java",
+    "extrait": ".addCasing(\"32\", Casings.Firebricks",
+    "fait": "BBF : 32 Firebricks",
+    "ligne": 140
+  },
+  "C3258": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEBrickedBlastFurnace.java",
+    "extrait": ".beginStructureBlock(3, 4, 3, true)",
+    "fait": "BBF : 3 × 4 × 3, creux",
+    "ligne": 138
+  },
+  "C3259": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"BFB\", \"FwF\", \"BFB\", 'B', ItemList.Casing_Firebricks, 'F',",
+    "fait": "Contrôleur de BBF : 4 Firebricks et 4 Blast Furnaces",
+    "ligne": 2476
+  },
+  "C3260": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/bricked-blast-furnace.md",
+    "extrait": "All input/output is done manually through the controller",
+    "fait": "BBF : entrées et sorties à la main",
+    "ligne": 2
+  },
+  "C3261": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionPrimitveBlastFurnacePerSecond=200",
+    "fait": "BBF : 200 de pollution par seconde",
+    "ligne": 255
+  },
+  "C3262": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:cokeOvenPollutionAmount=10",
+    "fait": "Coke Oven : 10 de pollution par seconde",
+    "ligne": 29
+  },
+  "C3263": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "new Object[] { \"BCB\", \"BWB\", \"BCB\", 'B', ItemList.Firebrick.get(1), 'C',",
+    "fait": "1 bloc Firebricks : 6 briques réfractaires, 2 gypses, 1 seau de Concrete",
+    "ligne": 1216
+  },
+  "C3264": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "new Object[] { \"CBS\", \"CWA\", \" Y \", 'C', OrePrefixes.dust.get(Materials.Calcite), 'S',",
+    "fait": "1 seau de Concrete : 2 Calcite, 1 Stone, 1 Quartz Sand, 1 Clay, 1 seau d’eau, 1 seau vide",
+    "ligne": 1226
+  },
+  "C3265": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/CraftingRecipeLoader.java",
+    "extrait": "new Object[] { Materials.Brick.getDust(1), Materials.Clay.getDust(1) });",
+    "fait": "2 Fireclay Dust : 1 Brick Dust + 1 Clay Dust",
+    "ligne": 1913
+  },
+  "C3266": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CompressorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.CompressedFireclay.get(1))",
+    "fait": "Compressor : 1 Fireclay Dust donne 1 Compressed Fireclay",
+    "ligne": 230
+  },
+  "C3267": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/SmelterRecipes.java",
+    "extrait": "ItemList.CompressedFireclay.get(1), ItemList.Firebrick.get(1)",
+    "fait": "Four : Compressed Fireclay donne Firebrick",
+    "ligne": 68
+  },
+  "C3268": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CokeOvenRecipes.java",
+    "extrait": ".itemOutputs(RailcraftToolItems.getCoalCoke(1))",
+    "fait": "Coke Oven : 1 Coal donne 1 Coal Coke",
+    "ligne": 28
+  },
+  "C3269": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CokeOvenRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Creosote.getFluid(500))",
+    "fait": "Coke Oven : 500 L de Creosote Oil par charbon",
+    "ligne": 29
+  },
+  "C3270": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CokeOvenRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 30 * SECONDS)",
+    "fait": "Coke Oven : 90 s",
+    "ligne": 30
+  },
+  "C3272": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/MultiblockTooltipBuilder.java",
+    "extrait": "return addStaticParallelInfo(parallels).addStaticSpeedInfo(speed)",
+    "fait": "Sens des trois valeurs : parallèles, vitesse, vapeur",
+    "ligne": 327
+  },
+  "C3273": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamMacerator.java",
+    "extrait": "addSteamBulkMachineInfo(8, 1.25f, 0.625f)",
+    "fait": "Steam Grinder : 8 recettes à la fois, 125 % de vitesse, 62,5 % du débit de vapeur",
+    "ligne": 346
+  },
+  "C3274": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamMacerator.java",
+    "extrait": "beginStructureBlock(3, 4, 3, true)",
+    "fait": "Steam Grinder : dimensions",
+    "ligne": 349
+  },
+  "C3275": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamMacerator.java",
+    "extrait": ".addCasing(\"14-17\"",
+    "fait": "Steam Grinder : nombre de Bronze Plated Bricks",
+    "ligne": 356
+  },
+  "C3276": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamAlloySmelter.java",
+    "extrait": "addSteamBulkMachineInfo(8, 1.25f, 0.625f)",
+    "fait": "Steam Fuser : 8 recettes à la fois, 125 % de vitesse, 62,5 % du débit de vapeur",
+    "ligne": 146
+  },
+  "C3277": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamAlloySmelter.java",
+    "extrait": "beginStructureBlock(3, 3, 4, false)",
+    "fait": "Steam Fuser : dimensions",
+    "ligne": 148
+  },
+  "C3278": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamAlloySmelter.java",
+    "extrait": ".addCasing(\"25-26\"",
+    "fait": "Steam Fuser : nombre de Bronze Plated Bricks",
+    "ligne": 155
+  },
+  "C3279": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamFurnaceMulti.java",
+    "extrait": "addSteamBulkMachineInfo(8, 1.25f, 0.625f)",
+    "fait": "Steam Hearth : 8 recettes à la fois, 125 % de vitesse, 62,5 % du débit de vapeur",
+    "ligne": 185
+  },
+  "C3280": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamFurnaceMulti.java",
+    "extrait": "beginStructureBlock(3, 3, 3, false)",
+    "fait": "Steam Hearth : dimensions",
+    "ligne": 192
+  },
+  "C3281": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamFurnaceMulti.java",
+    "extrait": ".addCasing(\"2-6\"",
+    "fait": "Steam Hearth : nombre de Bronze Plated Bricks",
+    "ligne": 199
+  },
+  "C3282": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamCompressor.java",
+    "extrait": "addSteamBulkMachineInfo(8, 1.25f, 0.625f)",
+    "fait": "Steam Squasher : 8 recettes à la fois, 125 % de vitesse, 62,5 % du débit de vapeur",
+    "ligne": 363
+  },
+  "C3283": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamCompressor.java",
+    "extrait": "beginStructureBlock(3, 3, 7, true)",
+    "fait": "Steam Squasher : dimensions",
+    "ligne": 365
+  },
+  "C3284": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamCompressor.java",
+    "extrait": ".addCasing(\"14-27\"",
+    "fait": "Steam Squasher : nombre de Bronze Plated Bricks",
+    "ligne": 373
+  },
+  "C3285": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamForgeHammer.java",
+    "extrait": "addSteamBulkMachineInfo(8, 1.25f, 0.625f)",
+    "fait": "Steam Presser : 8 recettes à la fois, 125 % de vitesse, 62,5 % du débit de vapeur",
+    "ligne": 323
+  },
+  "C3286": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamForgeHammer.java",
+    "extrait": "beginStructureBlock(5, 7, 5, false)",
+    "fait": "Steam Presser : dimensions",
+    "ligne": 325
+  },
+  "C3287": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamForgeHammer.java",
+    "extrait": ".addCasing(\"35-39\"",
+    "fait": "Steam Presser : nombre de Bronze Plated Bricks",
+    "ligne": 333
+  },
+  "C3288": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamWasher.java",
+    "extrait": "addSteamBulkMachineInfo(8, 1.25f, 0.625f)",
+    "fait": "Steam Purifier : 8 recettes à la fois, 125 % de vitesse, 62,5 % du débit de vapeur",
+    "ligne": 349
+  },
+  "C3289": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamWasher.java",
+    "extrait": "beginStructureBlock(9, 6, 5, false)",
+    "fait": "Steam Purifier : dimensions",
+    "ligne": 352
+  },
+  "C3290": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamWasher.java",
+    "extrait": ".addCasing(\"55-59\"",
+    "fait": "Steam Purifier : nombre de Bronze Plated Bricks",
+    "ligne": 360
+  },
+  "C3291": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamCentrifuge.java",
+    "extrait": "addSteamBulkMachineInfo(8, 1.25f, 0.625f)",
+    "fait": "Steam Separator : 8 recettes à la fois, 125 % de vitesse, 62,5 % du débit de vapeur",
+    "ligne": 317
+  },
+  "C3292": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamCentrifuge.java",
+    "extrait": "beginStructureBlock(5, 5, 5, false)",
+    "fait": "Steam Separator : dimensions",
+    "ligne": 319
+  },
+  "C3293": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamCentrifuge.java",
+    "extrait": ".addCasing(\"60-65\"",
+    "fait": "Steam Separator : nombre de Bronze Plated Bricks",
+    "ligne": 326
+  },
+  "C3294": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamMixer.java",
+    "extrait": "addSteamBulkMachineInfo(8, 1.25f, 0.625f)",
+    "fait": "Steam Blender : 8 recettes à la fois, 125 % de vitesse, 62,5 % du débit de vapeur",
+    "ligne": 390
+  },
+  "C3295": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamMixer.java",
+    "extrait": "beginStructureBlock(5, 4, 5, false)",
+    "fait": "Steam Blender : dimensions",
+    "ligne": 392
+  },
+  "C3296": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamMixer.java",
+    "extrait": ".addCasing(\"25-37\"",
+    "fait": "Steam Blender : nombre de Bronze Plated Bricks",
+    "ligne": 399
+  },
+  "C3297": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "High-Pressure Doubles §aSpeed§7 and §bSteam Usage",
+    "fait": "Multiblocs à vapeur, version acier : vitesse et vapeur doublées",
+    "ligne": 2049
+  },
+  "C3298": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "MaterialsAlloy.TUMBAGA.getFrameBox(1) });",
+    "fait": "Steam Grinder : le contrôleur demande une Tumbaga Frame Box",
+    "ligne": 249
+  },
+  "C3299": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGeneral.java",
+    "extrait": "new Object[] { \"dustGold\", \"dustGold\", \"dustCopper\" });",
+    "fait": "Tumbaga Mix : 2 or, 1 cuivre",
+    "ligne": 95
+  },
+  "C3300": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGeneral.java",
+    "extrait": "GregtechItemList.TumbagaMixDust.get(1), \"dustGold\" });",
+    "fait": "10 Tumbaga Dust : 3 Tumbaga Mix et 1 or",
+    "ligne": 100
+  },
+  "C3301": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "OrePrefixes.pipeMedium.get(Materials.Bronze), 'T', GregtechItemList.GTFluidTank_ULV.get(1) });",
+    "fait": "Steam Hatch : demande un ULV Fluid Tank",
+    "ligne": 323
+  },
+  "C3302": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamWaterPump.java",
+    "extrait": "BASE_STEAM_PER_SECOND = 1_500;",
+    "fait": "Steam Water Pump : 1 500 L de vapeur par seconde",
+    "ligne": 91
+  },
+  "C3303": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/generators/MTESteamTurbine.java",
+    "extrait": "return 6 + this.mTier;",
+    "fait": "Steam Turbine : 7 L de vapeur par opération en LV",
+    "ligne": 82
+  },
+  "C3304": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/generators/MTESteamTurbine.java",
+    "extrait": "return GTModHandler.isAnySteam(aLiquid) ? 3 : 0;",
+    "fait": "Steam Turbine : 3 EU par opération",
+    "ligne": 93
+  },
+  "C3305": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/generators/MTESteamTurbine.java",
+    "extrait": "(4000 * (8 * GTUtility.powInt(4, mTier) + GTUtility.powInt(2, Math.max(mTier - 1, 0)))",
+    "fait": "Steam Turbine : formule du débit maximal affiché",
+    "ligne": 71
+  },
+  "C3306": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { \"PCP\", \"RMR\", aTextMotorWire, 'M', ItemList.Hull_LV, 'E', ItemList.Electric_Motor_LV, 'R',",
+    "fait": "Basic Steam Turbine : 2 tuyaux, 1 circuit, 2 rotors, 1 hull, 2 moteurs, 1 câble",
+    "ligne": 3514
+  },
+  "C3307": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "new Object[] { aTextPlate, aTextPlateWrench, aTextPlate, 'P', OrePrefixes.plate.get(Materials.Steel) });",
+    "fait": "LV Machine Casing : 8 plaques d’acier",
+    "ligne": 2219
+  },
+  "C3308": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OrePrefixes.cableGt01.get(Materials.Tin), 'H', OrePrefixes.plate.get(Materials.Steel), 'P',",
+    "fait": "LV Machine Hull : 1 plaque d’acier, 2 câbles d’étain",
+    "ligne": 2511
+  },
+  "C3309": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/CraftingRecipeLoader.java",
+    "extrait": "new Object[] { \"RIR\", \"VBV\", \"CCC\", 'R', ItemList.Circuit_Parts_Resistor.get(1), 'C',",
+    "fait": "Electronic Circuit : 2 résistances, 1 boîtier, 2 tubes, 1 carte, 3 câbles",
+    "ligne": 1943
+  },
+  "C3310": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "new Object[] { \"WWW\", \"FGF\", \"SAS\", 'G', ItemList.Circuit_Parts_Glass_Tube.get(1, o), 'F',",
+    "fait": "Vacuum Tube : 3 fils, 2 fils fins, 1 tube de verre, 2 tiges, 1 boulon",
+    "ligne": 583
+  },
+  "C3311": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "'S', OrePrefixes.stick.get(Materials.Steel), 'A', OrePrefixes.bolt.get(Materials.RedAlloy) });",
+    "fait": "Vacuum Tube : tiges d’acier et boulon de Red Alloy",
+    "ligne": 585
+  },
+  "C3312": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "new Object[] { \"RPR\", \"FCF\", \" P \", 'F', OrePrefixes.wireGt01.get(Materials.Copper), 'P',",
+    "fait": "Resistor : 2 résines, 2 fils fins, 2 fils, 1 poussière de charbon",
+    "ligne": 543
+  },
+  "C3313": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "new Object[] { \"FFF\", \"FCF\", \"FFF\", 'C', ItemList.Circuit_Board_Coated.get(1, o), 'F',",
+    "fait": "Circuit Board : 1 Coated Circuit Board et 8 fils de cuivre",
+    "ligne": 528
+  },
+  "C3314": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/GT_CraftingRecipeLoader.java",
+    "extrait": "ItemList.IC2_Resin.get(1, o), ItemList.IC2_Resin.get(1, o) });",
+    "fait": "Coated Circuit Board : 1 planche et 2 Sticky Resin",
+    "ligne": 421
+  },
+  "C3315": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "new Object[] { \"CWR\", \"WIW\", \"RWC\", 'I', OrePrefixes.stick.get(Materials.IronMagnetic), 'R',",
+    "fait": "LV Electric Motor : 2 câbles, 4 fils, 2 tiges, 1 tige magnétique",
+    "ligne": 4721
+  },
+  "C3316": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".lossCable(1)",
+    "fait": "Câble d’étain : 1 EU perdu par bloc et par ampère",
+    "ligne": 99
+  },
+  "C3317": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".amperage(1)",
+    "fait": "Câble d’étain : 1 A",
+    "ligne": 101
+  },
+  "C3318": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": ".baseCapacity(120)",
+    "fait": "Tuyau de bronze moyen : 120 L par tick",
+    "ligne": 619
+  },
+  "C3319": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": "baseCapacity / 3,",
+    "fait": "Petit tuyau : le tiers du débit d’un tuyau moyen",
+    "ligne": 1220
+  },
+  "C3320": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": "baseCapacity * 2,",
+    "fait": "Grand tuyau : le double du débit d’un tuyau moyen",
+    "ligne": 1244
+  },
+  "C3321": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "electricboiler.1.tier.single.tooltip=Produces 750L",
+    "fait": "Advanced Boiler LV : 750 L de vapeur par seconde",
+    "ligne": 400
+  },
+  "C3322": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptRailcraft.java",
+    "extrait": "OrePrefixes.stick.get(Materials.CastIron), 'S', OrePrefixes.dust.get(Materials.Rubber) });",
+    "fait": "Water Tank : 4 blocs par craft avec des tiges de Cast Iron et une poussière de Rubber",
+    "ligne": 2088
+  },
+  "C3323": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptRailcraft.java",
+    "extrait": "getModItem(Railcraft.ID, \"machine.alpha\", 1, 14),",
+    "fait": "Water Tank : 1 bloc avec des tiges de fer et une Sticky Resin",
+    "ligne": 2072
+  },
+  "C3324": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": "Materials.WroughtIron = Materials.CastIron",
+    "fait": "Wrought Iron et Cast Iron sont le même matériau",
+    "ligne": 9276
+  },
+  "C3325": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AlloySmelterRecipes.java",
+    "extrait": "new MaterialStack(Materials.RedAlloy, 1L) },",
+    "fait": "Red Alloy : 1 cuivre + 4 redstone",
+    "ligne": 35
+  },
+  "C3326": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AlloySmelterRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.RubberRaw, 3L),",
+    "fait": "Rubber Bar : 3 Raw Rubber Dust et 1 Sulfur Dust",
+    "ligne": 114
+  },
+  "C3329": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamMacerator.java",
+    "extrait": ".addSteamHatch(\"1\", anyNormalCasing, 1)",
+    "fait": "Steam Grinder : une Steam Hatch exactement",
+    "ligne": 351
+  },
+  "C3330": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": ".multiply(BigInteger.valueOf(30))",
+    "fait": "Recette LV : 30 EU/t (32 × 30 / 32)",
+    "ligne": 105
+  },
+  "C3332": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/api/metatileentity/implementations/base/MTESteamMultiBlockBase.java",
+    "extrait": "stopMachine(ShutDownReasonRegistry.POWER_LOSS);",
+    "fait": "Un multibloc à vapeur qui manque de vapeur s’arrête",
+    "ligne": 244
+  },
+  "C3333": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamMacerator.java",
+    "extrait": ".setDurationModifier(1.6 / tierMachine);",
+    "fait": "Steam Grinder : durée × 1,6, contre × 2 pour une machine bronze",
+    "ligne": 330
+  },
+  "C3334": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/steam/MTESteamMacerator.java",
+    "extrait": ".setEUtDiscount(1.25 * tierMachine)",
+    "fait": "Steam Grinder : 1,25 L de vapeur par EU et par tick, contre 2 L",
+    "ligne": 329
+  },
+  "C3335": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesMulti.java",
+    "extrait": "ItemList.Machine_HP_Furnace,",
+    "fait": "Steam Hearth : le contrôleur contient un High Pressure Steam Furnace",
+    "ligne": 314
+  },
+  "C3336": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/boilers/MTEBoiler.java",
+    "extrait": "\"GT5U.waila.boiler.temperature\", temperature",
+    "fait": "La température du boiler s’affiche au survol",
+    "ligne": 570
+  },
+  "C3337": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ExtractorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.RubberRaw, 3L)",
+    "fait": "Extractor : 1 Sticky Resin donne 3 Raw Rubber Dust",
+    "ligne": 36
+  },
+  "C3338": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptEFR.java",
+    "extrait": "\"craftingToolWrench\",",
+    "fait": "Blast Furnace : 7 plaques de fer et 1 four",
+    "ligne": 1107
+  },
+  "Q3200": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/WelcometoTier05S-AAAAAAAAAAAAAAAAAAAALA==.json",
+    "extrait": "adding water to a dry hot boiler will cause it to explode!",
+    "fait": "Remettre de l’eau dans un boiler chaud et vide le fait exploser",
+    "ligne": 20
+  },
+  "Q3201": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/WelcometoTier05S-AAAAAAAAAAAAAAAAAAAALA==.json",
+    "extrait": "be sure to provide water from the bottom",
+    "fait": "L’eau entre par le dessous, la vapeur sort par les côtés",
+    "ligne": 20
+  },
+  "Q3202": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/WelcometoTier05S-AAAAAAAAAAAAAAAAAAAALA==.json",
+    "extrait": "It will destroy wooden pipes",
+    "fait": "La vapeur détruit les tuyaux en bois et brûle le joueur",
+    "ligne": 20
+  },
+  "Q3203": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/MoreAdvancedAllo-AAAAAAAAAAAAAAAAAAAALg==.json",
+    "extrait": "The Alloy Smelter recipes take a lot of steam",
+    "fait": "L’Alloy Smelter consomme beaucoup de vapeur",
+    "ligne": 20
+  },
+  "Q3204": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/MoreAdvancedAllo-AAAAAAAAAAAAAAAAAAAALg==.json",
+    "extrait": "You can empty the machine by putting a hopper beneath it",
+    "fait": "Un hopper sous la machine la vide",
+    "ligne": 20
+  },
+  "Q3205": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/Maceratorv10-AAAAAAAAAAAAAAAAAAAAMg==.json",
+    "extrait": "The macerator will double your ore output",
+    "fait": "Le Macerator double les minerais",
+    "ligne": 20
+  },
+  "Q3206": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/Maceratorv10-AAAAAAAAAAAAAAAAAAAAMg==.json",
+    "extrait": "each tier up to HV only have one output slot",
+    "fait": "Une seule sortie jusqu’en HV : pas de sous-produits",
+    "ligne": 20
+  },
+  "Q3207": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/UpgradeHighSpeed-AAAAAAAAAAAAAAAAAAAALw==.json",
+    "extrait": "It uses the same total amount of steam as its predecessor but does the job twice as fast",
+    "fait": "Version haute pression : même vapeur totale, deux fois plus vite",
+    "ligne": 30
+  },
+  "Q3208": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/LapisLazuriteSod-AAAAAAAAAAAAAAAAAAADYw==.json",
+    "extrait": "you need to find a lapis vein containing calcite",
+    "fait": "Calcite : veine de lapis",
+    "ligne": 20
+  },
+  "Q3209": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/LapisLazuriteSod-AAAAAAAAAAAAAAAAAAADYw==.json",
+    "extrait": "at Y 20-50",
+    "fait": "Veine de lapis : Y 20 à 50",
+    "ligne": 20
+  },
+  "Q3210": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/Gypsum-AAAAAAAAAAAAAAAAAAADZA==.json",
+    "extrait": "Y 50-60 and only in the overworld",
+    "fait": "Gypse : Y 50 à 60, Overworld",
+    "ligne": 20
+  },
+  "Q3211": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/UndergroundGeode-w00gbWZ4QG60V0neazNERw==.json",
+    "extrait": "you can put them into a Forge Hammer to obtain valuable calcite dust",
+    "fait": "Blocs de calcite des géodes au Forge Hammer",
+    "ligne": 20
+  },
+  "Q3212": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/OooShinyNotPlati-AAAAAAAAAAAAAAAAAAAB7w==.json",
+    "extrait": "To make your first macerator you need two diamonds",
+    "fait": "Deux diamants pour le premier Macerator, veine à Y 5-20",
+    "ligne": 20
+  },
+  "Q3213": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/HowtoMakeRubber-AAAAAAAAAAAAAAAAAAAB8A==.json",
+    "extrait": "Finding a sulfur vein in the Nether seems like a good idea",
+    "fait": "Le soufre du Nether pour le Rubber",
+    "ligne": 24
+  },
+  "Q3214": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/FlintandSteel-AAAAAAAAAAAAAAAAAAAB3g==.json",
+    "extrait": "After you make steel you are able to craft flint and steel",
+    "fait": "L’acier ouvre le briquet, donc le Nether",
+    "ligne": 20
+  },
+  "Q3215": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/THENETHER-AAAAAAAAAAAAAAAAAAAB3w==.json",
+    "extrait": "extra hardcore infernal mobs",
+    "fait": "Le Nether est dangereux",
+    "ligne": 20
+  },
+  "Q3216": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/RubberSheets-AAAAAAAAAAAAAAAAAAACGA==.json",
+    "extrait": "is faster and cheaper in power than the Alloy Smelter recipe for the cables",
+    "fait": "Câbles à la main avec des Rubber Sheets",
+    "ligne": 20
+  },
+  "Q3217": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/MoldsMoldsMolds-AAAAAAAAAAAAAAAAAAADZw==.json",
+    "extrait": "After you can make steel and have a tinkers smelter you can make molds",
+    "fait": "Les moules demandent l’acier",
+    "ligne": 20
+  },
+  "Q3218": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/BetterThanIron-AAAAAAAAAAAAAAAAAAADtA==.json",
+    "extrait": "With the Compressor, you can compress the nuggets into ingots",
+    "fait": "Cast Iron : pépites au four puis au Compressor",
+    "ligne": 20
+  },
+  "Q3219": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/AnotherUseforJav-AAAAAAAAAAAAAAAAAAAAPQ==.json",
+    "extrait": "Steam is only outputted in the back",
+    "fait": "Lava Boiler : vapeur à l’arrière, eau sur le côté, lave au-dessus",
+    "ligne": 30
+  },
+  "Q3220": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/AdvancedSolarBoi-AAAAAAAAAAAAAAAAAAAJVQ==.json",
+    "extrait": "need Silver from the Twilight Forest (LV+) or from small ores for this",
+    "fait": "Solaire : argent des petits minerais ou de la Twilight Forest",
+    "ligne": 30
+  },
+  "Q3221": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/UsingSteamtoCook-AAAAAAAAAAAAAAAAAAAAPw==.json",
+    "extrait": "A rather slow process, but it",
+    "fait": "Steam Furnace : lent mais économe",
+    "ligne": 20
+  },
+  "Q3222": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/LucifersLittleHe-AAAAAAAAAAAAAAAAAAAHdA==.json",
+    "extrait": "these can process every type of furnace recipe",
+    "fait": "Nether Furnace : toutes les recettes de four",
+    "ligne": 20
+  },
+  "Q3223": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/WelcometoTier05S-AAAAAAAAAAAAAAAAAAAALA==.json",
+    "extrait": "And no, you can",
+    "fait": "La quête dit que le boiler ne s’automatise pas",
+    "ligne": 20
+  },
+  "Q3224": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/BowlFullofSpaghe-AAAAAAAAAAAAAAAAAAAGxw==.json",
+    "extrait": "need a Steel Wrench to remove them",
+    "fait": "Tuyaux d’objets : une clé en acier pour les retirer",
+    "ligne": 20
+  },
+  "Q3226": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/BasicCraftingMot-AAAAAAAAAAAAAAAAAAAARw==.json",
+    "extrait": "you can use redstone to magnetize your iron rod",
+    "fait": "La redstone aimante la tige de fer",
+    "ligne": 24
+  },
+  "Q3227": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/PollutionWhat-AAAAAAAAAAAAAAAAAAACFg==.json",
+    "extrait": "you will sometimes get headaches, nausea and other weird effects",
+    "fait": "Pollution du BBF : effets sur le joueur",
+    "ligne": 20
+  },
+  "Q3228": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/Steamalicious-AAAAAAAAAAAAAAAAAAAARg==.json",
+    "extrait": "One last crafting step is required in order to advance to Tier 1",
+    "fait": "La turbine est la dernière étape avant LV",
+    "ligne": 28
+  },
+  "Q3229": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/Steamalicious-AAAAAAAAAAAAAAAAAAAARg==.json",
+    "extrait": "there are other options available to complete this quest",
+    "fait": "D’autres générateurs valident la quête",
+    "ligne": 28
+  },
+  "Q3230": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/SafetyFirst-AAAAAAAAAAAAAAAAAAAIcQ==.json",
+    "extrait": "t like being out in the rain",
+    "fait": "Les machines électriques craignent la pluie",
+    "ligne": 20
+  },
+  "Q3231": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TimetoGetSomeSte-AAAAAAAAAAAAAAAAAAAATA==.json",
+    "extrait": "can share walls with other ones",
+    "fait": "Les BBF partagent leurs murs",
+    "ligne": 20
+  },
+  "Q3232": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TimetoGetSomeSte-AAAAAAAAAAAAAAAAAAAATA==.json",
+    "extrait": "Crafting the Worktable from Forestry can make it easier",
+    "fait": "Worktable de Forestry pour les seaux de Concrete",
+    "ligne": 20
+  },
+  "Q3233": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TheWaterDilemma-AAAAAAAAAAAAAAAAAAAASw==.json",
+    "extrait": "provides enough water to last the early game",
+    "fait": "Water Tank Railcraft : assez d’eau pour le début",
+    "ligne": 20
+  },
+  "Q3234": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TheWaterDilemma-AAAAAAAAAAAAAAAAAAAASw==.json",
+    "extrait": "One block of the water siding tank must see sky for the maximum output",
+    "fait": "Water Tank : humidité du biome et vue du ciel",
+    "ligne": 20
+  },
+  "Q3235": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/DiggingDeepforWa-jreOZVXRQa2sGXViV7-3Gg==.json",
+    "extrait": "dependent on how humid the Biome you are in is",
+    "fait": "Steam Water Pump : dépend de l’humidité",
+    "ligne": 24
+  },
+  "Q3238": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/STEAMPOWEREDBREA-quLxATDCQFWsrZRuh_gspA==.json",
+    "extrait": "use only those that are part of the quest",
+    "fait": "Multiblocs à vapeur : bus et hatches particuliers",
+    "ligne": 20
+  },
+  "Q3239": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/SteamyMincer-AAAAAAAAAAAAAAAAAAAKzA==.json",
+    "extrait": "The main reason to switch from this is the HV Macerator",
+    "fait": "Steam Grinder : utile jusqu’en HV",
+    "ligne": 20
+  },
+  "Q3240": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/SteamFusing-WGhhKERfRTiJXKZEPoRf1Q==.json",
+    "extrait": "you can substitute any HV tier glass, such as regular glass",
+    "fait": "Steam Fuser : le verre ordinaire convient",
+    "ligne": 20
+  },
+  "Q3241": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/ASteamPoweredWhi-0rUmaWIPQPaL93q-_pgKXw==.json",
+    "extrait": "recipes which require Fluid Inputs",
+    "fait": "Steam Separator : pas de recette avec fluide en entrée",
+    "ligne": 20
+  },
+  "Q3242": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/PressureWashing-zorY0c3BQuqLJp7ThOLG-g==.json",
+    "extrait": "Simple Washers process ores considerably faster, but they do not give byproducts",
+    "fait": "Steam Purifier : deux modes de lavage",
+    "ligne": 20
+  },
+  "Q3243": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/SmeltAlltheThing-AAAAAAAAAAAAAAAAAAADZg==.json",
+    "extrait": "With a bit of bronze",
+    "fait": "Steam Hearth : 8 cuissons à la fois",
+    "ligne": 20
+  },
+  "Q3244": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/WelcometoTier1LV-AAAAAAAAAAAAAAAAAAAAWA==.json",
+    "extrait": "be so quick to throw away your steam machines",
+    "fait": "Garder les machines à vapeur en LV",
+    "ligne": 20
+  },
+  "Q3245": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/WelcometoTier1LV-AAAAAAAAAAAAAAAAAAAAWA==.json",
+    "extrait": "focus on getting a wiremill and bender first",
+    "fait": "LV : Wiremill et Bender d’abord",
+    "ligne": 20
+  },
+  "Q3246": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/LVAdvancedSteamB-AAAAAAAAAAAAAAAAAAAEbg==.json",
+    "extrait": "if you let it run dry",
+    "fait": "Boiler avancé LV : pas d’explosion à sec",
+    "ligne": 20
+  },
+  "Q3247": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ChoicesChoices-AAAAAAAAAAAAAAAAAAAIXw==.json",
+    "extrait": "Or you can use Creosote in a Semi-Fluid Generator",
+    "fait": "LV : la Creosote Oil dans un Semi-Fluid Generator",
+    "ligne": 20
+  },
+  "Q3248": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/AutomatedCokeOve-XABK1llCToa6KKcF5Z69GA==.json",
+    "extrait": "This hatch allows you to finally automate the Coke Oven",
+    "fait": "Coke Oven Hatch : automatise le Coke Oven",
+    "ligne": 20
+  },
+  "Q3249": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/AutomatedCokeOve-XABK1llCToa6KKcF5Z69GA==.json",
+    "extrait": "Switching modes voids stored fluid",
+    "fait": "Coke Oven Hatch : changer de mode vide le fluide",
+    "ligne": 20
+  },
+  "Q3251": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/TheGTTankULVVers-AAAAAAAAAAAAAAAAAAADeg==.json",
+    "extrait": "It stores 32 buckets or 32,000L",
+    "fait": "ULV Fluid Tank : 32 000 L",
+    "ligne": 20
+  },
+  "W3200": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
+    "titre": "Changelog 2.8.4 vers 2.9.0",
+    "consulte": "2026-12-23",
+    "fait": "GT Coke Oven ajouté, briques de Coke Oven en 2 × 2, Steam Hearth ajouté, recette du Water Tank refaite, multiblocs à vapeur restructurés"
+  },
+  "W3201": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.9.1%20to%202.9.2.md",
+    "titre": "Changelog 2.9.1 vers 2.9.2",
+    "consulte": "2026-12-23",
+    "fait": "Les os passent au Steam Macerator"
+  },
+  "W3202": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.9.2%20to%202.9.3.md",
+    "titre": "Changelog 2.9.2 vers 2.9.3",
+    "consulte": "2026-12-23",
+    "fait": "Hatches du Coke Oven alignées sur le tier vapeur, remplissage à la main du Lava Boiler réécrit"
+  }
+}
