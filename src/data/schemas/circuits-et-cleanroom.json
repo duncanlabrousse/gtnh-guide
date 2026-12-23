@@ -1,0 +1,33 @@
+{
+  "atelier-circuits": {
+    "alt": "À gauche, le réseau principal en cyan : un contrôleur et une ME Interface vierge. Un Storage Bus du réseau vert de l’atelier vise cette Interface. Sur le câble vert, un Crafting CPU, un ME Level Maintainer et trois ME Interfaces, chacune collée à un Laser Engraver qui garde sa lentille. Une Quartz Fiber relie les deux réseaux.",
+    "symboles": {
+      "j": "interface",
+      "t": "smart@B+storage-bus:o",
+      "f": "smart@B+fibre:o",
+      "K": "interface@B",
+      "P": "cpu-stockage@B",
+      "L": "level-maintainer@B"
+    },
+    "noms": { "G": "Laser Engraver" },
+    "vues": [
+      {
+        "titre": "Une Interface par lentille",
+        "etages": [
+          [
+            "......P.L..",
+            "CDSjtbbbbbb",
+            "..SSf.K.K.K",
+            "......G.G.G"
+          ]
+        ],
+        "etiquettes": [
+          { "x": 1.5, "y": 1.7, "z": 1.5, "texte": "Réseau principal" },
+          { "x": 4.3, "y": 1.9, "z": 1.4, "texte": "Storage Bus → Interface" },
+          { "x": 7.6, "y": 1.8, "z": 0.4, "texte": "CPU et Level Maintainer" },
+          { "x": 8.6, "y": 1.5, "z": 3.6, "texte": "Une lentille par machine" }
+        ]
+      }
+    ]
+  }
+}
