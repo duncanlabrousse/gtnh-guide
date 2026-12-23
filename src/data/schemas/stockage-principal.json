@@ -1,0 +1,114 @@
+{
+  "montage-stockage-mur": {
+    "alt": "Un mur de ME Drives sur deux étages : trois groupes de huit, séparés par une colonne vide, chacun relié à la dorsale dense par un seul câble normal. Au bout, deux terminaux.",
+    "canaux": 26,
+    "symboles": {
+      "M": "drive:s",
+      "t": "smart+terminal:s"
+    },
+    "vues": [
+      {
+        "titre": "Le mur : 24 ME Drives, 3 branches de 8",
+        "etages": [
+          [
+            "CDDDDDDDDDDDDDDDD.",
+            "...S....S....S..t.",
+            "..MMMM.MMMM.MMMM.."
+          ],
+          [
+            "C.................",
+            "................t.",
+            "..MMMM.MMMM.MMMM.."
+          ]
+        ],
+        "ajouts": [
+          {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "s": "E"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "z": 0,
+            "s": "B"
+          }
+        ],
+        "etiquettes": [
+          {
+            "x": 4,
+            "y": 2.6,
+            "z": 2.5,
+            "texte": "Général : priorité 0"
+          },
+          {
+            "x": 9,
+            "y": 2.6,
+            "z": 2.5,
+            "texte": "Familles : priorité 10"
+          },
+          {
+            "x": 14,
+            "y": 2.6,
+            "z": 2.5,
+            "texte": "Extension"
+          },
+          {
+            "x": 16.5,
+            "y": 2.5,
+            "z": 0.6,
+            "texte": "Accès"
+          }
+        ]
+      }
+    ]
+  },
+  "montage-stockage-vrac": {
+    "alt": "Le coin vrac : huit Super Chests sur deux étages, un ME Storage Bus devant chacun, tous sur une même branche de câble normal. À côté, deux ME Drives de quarantaine sur leur propre branche.",
+    "canaux": 10,
+    "symboles": {
+      "s": "smart+storage-bus:n",
+      "N": "drive:s"
+    },
+    "vues": [
+      {
+        "titre": "Le coin vrac : 8 Super Chests, 8 canaux",
+        "etages": [
+          [
+            "....VVVV",
+            "ECDDssss",
+            "...S....",
+            "...N...."
+          ],
+          [
+            "....VVVV",
+            "....ssss",
+            "........",
+            "...N...."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 6,
+            "y": 2.7,
+            "z": 0.5,
+            "texte": "Un objet par coffre"
+          },
+          {
+            "x": 6.5,
+            "y": 2.5,
+            "z": 1.7,
+            "texte": "Storage Bus : priorité 100"
+          },
+          {
+            "x": 3.5,
+            "y": 2.6,
+            "z": 3.5,
+            "texte": "Quarantaine : priorité 5"
+          }
+        ]
+      }
+    ]
+  }
+}

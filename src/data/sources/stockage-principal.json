@@ -1,0 +1,128 @@
+{
+  "C2400": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/AEBaseCell.java",
+    "extrait": "this.idleDrain = 1.5;",
+    "fait": "Cellule 16k : 1,5 de consommation permanente, avant multiplicateur",
+    "ligne": 87
+  },
+  "C2401": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/items/storage/ItemAdvancedStorageCell.java",
+    "extrait": "this.idleDrain = 2.5;",
+    "fait": "Cellule 256k : 2,5 de consommation permanente, avant multiplicateur",
+    "ligne": 29
+  },
+  "C2402": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/storage/TileIOPort.java",
+    "extrait": "this.cells = new AppEngInternalInventory(this, 12);",
+    "fait": "ME IO Port : 12 cases de cellules",
+    "ligne": 132
+  },
+  "C2403": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/storage/TileIOPort.java",
+    "extrait": "private static final int OUTPUT_SLOT_INDEX_TOP_LEFT = 6;",
+    "fait": "ME IO Port : 6 cases d’entrée, puis 6 cases de sortie",
+    "ligne": 80
+  },
+  "C2404": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/storage/TileIOPort.java",
+    "extrait": "this.getProxy().setFlags(GridFlags.REQUIRE_CHANNEL);",
+    "fait": "ME IO Port : un canal",
+    "ligne": 127
+  },
+  "C2405": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "gui.tooltips.appliedenergistics2.Read=Extract Only",
+    "fait": "Storage Bus : mode d’accès Extract Only",
+    "ligne": 614
+  },
+  "C2406": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/misc/PartStorageBus.java",
+    "extrait": "this.getConfigManager().registerSetting(Settings.ACCESS, AccessRestriction.READ_WRITE);",
+    "fait": "Storage Bus : accès dans les deux sens par défaut",
+    "ligne": 144
+  },
+  "C2407": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "D:WirelessBaseRange=16.0",
+    "fait": "ME Wireless Access Point : 16 blocs de portée de base",
+    "ligne": 437
+  },
+  "C2408": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/networking/TileWireless.java",
+    "extrait": "this.getProxy().setFlags(GridFlags.REQUIRE_CHANNEL);",
+    "fait": "ME Wireless Access Point : un canal",
+    "ligne": 57
+  },
+  "C2409": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/tile/misc/TileSecurity.java",
+    "extrait": "this.getProxy().setFlags(GridFlags.REQUIRE_CHANNEL);",
+    "fait": "ME Security Terminal : un canal",
+    "ligne": 84
+  },
+  "C2410": {
+    "depot": "ae2",
+    "fichier": "src/main/resources/assets/appliedenergistics2/lang/en_US.lang",
+    "extrait": "item.appliedenergistics2.ItemPart.CraftingTerminal.name=ME Crafting Terminal",
+    "fait": "Nom en jeu : ME Crafting Terminal",
+    "ligne": 1111
+  },
+  "Q2400": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/WirelessAppliedE-AAAAAAAAAAAAAAAAAAAFFA==.json",
+    "extrait": "After you link up the wireless terminal in the ME security terminal",
+    "fait": "Wireless Terminal : à lier dans le ME Security Terminal",
+    "ligne": 24
+  },
+  "Q2401": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/InterfacingwithI-AAAAAAAAAAAAAAAAAAAFFw==.json",
+    "extrait": "The storage bus will function with nearly any inventory block",
+    "fait": "Le Storage Bus lit presque n’importe quel inventaire, coffre compris",
+    "ligne": 20
+  },
+  "Q2402": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/InsertingItemsIn-AAAAAAAAAAAAAAAAAAAFHA==.json",
+    "extrait": "else it tries to pull out any item in the adjacent inventory",
+    "fait": "ME Import Bus sans filtre : il vide tout l’inventaire visé",
+    "ligne": 20
+  },
+  "Q2403": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/SpringCleaning-AAAAAAAAAAAAAAAAAAAJ4g==.json",
+    "extrait": "put in new drives, then empty old ones",
+    "fait": "Changer de cellules : poser les nouvelles, puis vider les anciennes",
+    "ligne": 20
+  },
+  "Q2404": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/WirelessAppliedE-AAAAAAAAAAAAAAAAAAAFFA==.json",
+    "extrait": "drains 1 AE/t for each block you are away from the nearest ME wireless access point",
+    "fait": "Wireless Terminal : il se vide plus vite loin du Wireless Access Point",
+    "ligne": 24
+  },
+  "G2400": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/main_network.md",
+    "extrait": "2-4 Drives worth of 4k or 16k",
+    "fait": "Stockage général : 2 à 4 ME Drives de cellules 4k ou 16k suffisent presque toujours",
+    "ligne": 46
+  },
+  "G2401": {
+    "depot": "guide",
+    "fichier": "fr_FR/config/txloader/load/appliedenergistics2/guidenh/_fr_fr/tricks_example/main_network.md",
+    "extrait": "The wireless access point is in the middle because its range is spherical.",
+    "fait": "Wireless Access Point : portée en sphère, à placer au centre",
+    "ligne": 72
+  }
+}

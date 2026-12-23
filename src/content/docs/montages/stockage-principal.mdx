@@ -1,0 +1,195 @@
+---
+title: Le stockage principal
+description: Construire le stockage d'une base EV, puis IV. Combien de ME Drives, quelles cellules, le mur, le coin vrac, les priorités exactes et la migration depuis tes coffres.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : ranger toute la base sur une seule dorsale, sans manquer de types, de place ni de canaux.
+- **Tier conseillé** : EV pour le premier mur. Les cellules 16k et 64k attendent l'Assembler EV.<Ref id="Q222" /> Les 256k arrivent en IV.<Ref id="Q105" />
+- **Prérequis** : un contrôleur et une face libre. C'est la phase 4 de [La base complète](/montages/base-complete/).
+- **À retenir** : compte d'abord tes **types**, ensuite tes octets. Le vrac sort des cellules.
+
+Les règles (types, octets, cartes) sont expliquées dans [Stockage](/ae2/stockage/). Ici, on construit.
+
+## Le cas concret
+
+Tu vides une salle de coffres : 900 objets différents. Parmi eux, 8 en très grande quantité et une centaine en quantité moyenne, comme les lingots et les poussières.
+
+| Niveau | Objets | Matériel | Calcul |
+|---|---|---|---|
+| Vrac | 8 | 8 Super Chests I | 4 000 000 objets par coffre<Ref id="C419" /> |
+| Familles | 100 | 5 cellules 64k, 20 objets chacune | (65 536 − 20 × 512) × 8 = 442 368 objets par cellule, soit 22 118 par objet<Ref id="C100 C41 C404" /> |
+| Général | 792 | 20 cellules 16k | 792 ÷ 63 = 13 cellules au moins ; 20 donnent 1 260 types<Ref id="C40" /> |
+
+Avec 20 cellules, il reste 468 types libres. C'est la marge qui compte : une base en EV découvre de nouveaux objets chaque jour. <Conseil />
+Pleine de 63 types, une cellule 16k garde encore 66 560 objets.<Ref id="C402 C405" />
+
+Le guide en jeu arrive au même ordre de grandeur : 2 à 4 ME Drives de cellules 4k ou 16k suffisent presque toujours au stockage général.<Ref id="G2400" />
+
+## Ce qu'il te faut
+
+| Bloc | Quantité | Canaux |
+|---|---|---|
+| ME Drive | 3 : deux pour le général, un pour les familles | 3<Ref id="C28" /> |
+| Cellule 16k | 20 | |
+| Cellule 64k, Equal Distribution Card | 5 + 5 | |
+| Super Chest I, ME Storage Bus | 8 + 8 | 8<Ref id="C27" /> |
+| ME Terminal, ME Crafting Terminal | 1 + 1 | 2<Ref id="C31 C2410" /> |
+| ME IO Port | 1 | 1<Ref id="C2404" /> |
+| ME Security Terminal, ME Wireless Access Point | 1 + 1 | 2<Ref id="C2409 C2408" /> |
+| Cell Workbench | 1 | 0<Ref id="Q406" /> |
+| ME Dense Smart Cable, ME Smart Cable | selon la longueur du mur | |
+| | **Total** | **16 sur 32** |
+
+Recettes et tiers des Super Chests : à vérifier dans NEI.
+
+Au repos, ce stockage consomme environ 550 AE/t, soit 275 EU/t : 60 pour les trois ME Drives, 300 pour les cellules 16k, 100 pour les 64k, 80 pour les Storage Bus et 10 pour les deux terminaux.<Ref id="C115 C2400 C114 C2300 C117 C12" />
+Les cellules pèsent le plus lourd. Ne remplis pas un ME Drive de cellules vides « pour plus tard ».
+
+## Plan d'ensemble
+
+<Schema id="montage-stockage-mur" quantites={false} legende="Le mur terminé : trois groupes de 8 ME Drives, une colonne vide entre eux, un seul câble normal par groupe. En EV, tu poses 2 ME Drives dans le premier groupe et 1 dans le deuxième ; les autres places attendent." />
+
+Un groupe de 8 ME Drives collés se partage les 8 canaux d'un câble normal : un ME Drive laisse passer les canaux vers son voisin.<Ref id="C56" />
+Deux groupes qui se touchent mélangent leurs canaux. La colonne vide les sépare.<Ref id="G13" />
+
+## Phase 1 : le mur de ME Drives
+
+1. **Tire la dorsale dense** depuis la face du contrôleur réservée au stockage, à deux cases du futur mur.
+2. **Pose un ME Smart Cable** entre la dorsale et le mur, au pied de chaque groupe. Un seul par groupe.
+3. **Pose le premier ME Drive contre ce câble**, puis les suivants collés à lui : 4 de large, 2 de haut, jamais plus de 8.
+4. **Laisse une colonne vide**, puis recommence pour le groupe suivant.
+5. **Glisse les cellules 16k** dans les deux ME Drives du premier groupe. Un ME Drive en contient 10.<Ref id="Q12" />
+
+**Tu dois voir** : sur le câble de chaque groupe, autant de traits que de ME Drives posés, et un voyant vert par cellule.<Ref id="Q22 Q12" /> Un voyant noir : pas de canal ou pas de courant.<Ref id="Q213" />
+
+## Phase 2 : le coin vrac
+
+<Schema id="montage-stockage-vrac" legende="Huit Super Chests sur deux rangs, huit ME Storage Bus sur une même branche : elle est pleine. À gauche, sur sa propre branche, les ME Drives de quarantaine pour les objets à NBT." />
+
+6. **Empile les Super Chests** sur deux rangs de quatre.
+7. **Tire un ME Smart Cable devant chaque rang.** Les deux câbles, l'un sur l'autre, se relient seuls. Pose un ME Storage Bus face à chaque coffre.
+8. **Mets l'objet dans le filtre** de chaque Storage Bus et règle sa priorité à 100.<Ref id="Q407" />
+9. **Verrouille chaque coffre** avec son Lock Item Mode : vidé, il garde son objet.<Ref id="C425" />
+10. **Active l'Overflow Voiding Mode** seulement sur le vrac sans valeur, comme la cobble.<Ref id="C424" />
+
+Un Super Chest donne lui-même son contenu à AE2 : c'est un bon candidat pour un Storage Bus.<Ref id="C426" />
+D'après le wiki, les Storage Bus sur stockage externe restent plus lourds pour le serveur que les cellules.<Ref id="W2300" /> Réserve-les aux objets vraiment massifs.
+
+**Tu dois voir** : un stack de cobble déposé dans le terminal arrive dans son coffre, pas dans une cellule.
+
+## Phase 3 : familles et priorités
+
+11. **Partitionne chaque cellule 64k** au Cell Workbench, 20 objets d'une même famille par cellule : lingots, poussières, plaques.
+12. **Ajoute une Equal Distribution Card** dans chacune. Aucun objet ne prend la place des autres.<Ref id="C410" />
+13. **Range-les dans le ME Drive du deuxième groupe** et règle ce ME Drive sur 10. La priorité d'un ME Drive vaut pour toutes ses cellules.<Ref id="Q12" />
+14. **Laisse les ME Drives du général à 0.**
+
+| Niveau | Appareil | Priorité | Filtre ou partition | Cartes | Mode |
+|---|---|---|---|---|---|
+| Stock local d'une ferme | Storage Bus sur la ME Interface du sous-réseau | 200 | les produits de la ferme | Capacity Card au-delà de 18 objets<Ref id="C417" /> | Bidirectional, Strict<Ref id="C2305" /> |
+| Vrac | Storage Bus sur Super Chest | 100 | l'objet du coffre | aucune | Bidirectional |
+| Familles | ME Drive, cellules 64k | 10 | 20 objets par cellule | Equal Distribution Card | |
+| Quarantaine | ME Drive, cellules 16k | 5 | les objets à variantes | Fuzzy Card | |
+| Général | ME Drives, cellules 16k | 0 | aucun | aucune | |
+| Anciens coffres | Storage Bus | −10 | aucun | aucune | Extract Only |
+
+Ce qui entre va d'abord à la priorité la plus haute. Ce qui sort vient d'abord de la plus basse.<Ref id="C37 C38" />
+Les nombres sont un exemple : seul l'ordre compte. La Priority Card règle toute une rangée de bus d'un clic.<Ref id="Q409" />
+
+**Tu dois voir** : un lingot partitionné entre dans le ME Drive des familles. Quand tu en retires, c'est le stockage général qui se vide en premier.
+
+## Phase 4 : les objets à NBT
+
+Chaque mélange d'usure et d'enchantements prend un type.<Ref id="G04 C432" /> Trois barrières, de la source au mur :
+
+15. **À la source.** Une ferme à butin reste sur son sous-réseau. Son Storage Bus de raccord, filtré et en mode Strict, ne montre au principal que la liste choisie.<Ref id="C2305 G906" />
+16. **Une quarantaine.** Dans un ME Drive à part, des cellules 16k partitionnées sur les objets à variantes que tu gardes, avec une Fuzzy Card : le filtre accepte alors toutes leurs variantes.<Ref id="Q401" /> En priorité 5, elles passent devant le général. Chaque variante y prend quand même un type : 63 par cellule.<Ref id="C432 C40" />
+17. **Un tri à la main** quand ce ME Drive passe à l'orange : plus de type libre.<Ref id="Q12" />
+
+Cette quarantaine protège tes 1 260 types du général. Elle ne remplace pas le tri. <Conseil />
+
+## Phase 5 : l'accès
+
+18. **Pose un ME Terminal et un ME Crafting Terminal** au bout du mur, sur leur propre câble.
+19. **Pose le ME IO Port** sur la même branche. Il vide ou remplit 6 cellules à la fois.<Ref id="C2402 C2403 Q406" />
+20. **Ajoute un ME Security Terminal** et lie ton Wireless Terminal dedans.<Ref id="Q2400" />
+21. **Place un ME Wireless Access Point au centre de la base.** Sa portée de base est de 16 blocs, en sphère.<Ref id="C2407 G2401" /> Loin de lui, le Wireless Terminal se vide plus vite.<Ref id="Q2404" />
+
+**Tu dois voir** : ton stockage depuis le Wireless Terminal, partout dans l'atelier.
+
+## Passer en IV
+
+- **Familles** : remplace les 64k par des 256k. Avec 20 objets, une cellule 256k garde (262 144 − 20 × 2 048) × 8 = 1 769 472 objets, soit 88 473 par objet.<Ref id="C100 C403" />
+- **Général** : garde tes 16k. Une cellule plus grosse n'ajoute aucun type.<Ref id="G405" /> Si elles manquent d'octets, c'est qu'un objet doit passer en familles. Ajoute plutôt un troisième ME Drive : 630 types de plus pour un canal.
+- **Vrac** : monte le tier des Super Chests, jusqu'à 64 000 000 objets au tier V.<Ref id="C420" /> Ouvre une seconde branche de 8 Storage Bus.
+- **Énergie** : une cellule 256k consomme 25 AE/t, contre 20 pour une 64k.<Ref id="C2401 C114 C12" />
+
+Change les cellules sans rien perdre : pose les nouvelles, puis vide les anciennes au ME IO Port.<Ref id="Q2403" />
+
+## Agrandir ensuite
+
+- **Le troisième groupe du mur** est déjà câblé : pose des ME Drives.
+- **Au-delà de 32 canaux**, ouvre une autre face du contrôleur. Ne rallonge pas la dorsale.<Ref id="C02" />
+- **Un objet devient massif** : sors-le vers un Super Chest, puis passe les cellules générales au ME IO Port. Les priorités ne déplacent rien toutes seules.<Ref id="G402" />
+- **Les produits d'une ferme** n'ont rien à faire ici : voir [Sous-réseaux](/ae2/sous-reseaux/).
+- **Les fluides** ont leur page : [Réserves de liquides](/montages/reserves-de-liquides/).
+
+## Migrer depuis tes coffres
+
+1. **Finis les phases 1 à 3** et teste-les. La migration ne commence qu'après.
+2. **Retire à la main les objets à NBT** : outils usés, armures, livres. Ils vont en quarantaine ou à la poubelle.
+3. **Pour garder l'accès pendant le chantier** : un ME Storage Bus sur chaque ancien coffre, en mode **Extract Only** et en priorité −10.<Ref id="C2405 Q2401" /> Le réseau voit le contenu et y puise en premier, mais n'y range plus rien.<Ref id="C38" /> Par défaut, un Storage Bus range aussi : change bien le mode.<Ref id="C2406" />
+4. **Pour vider** : un ME Import Bus sans filtre aspire tout le coffre.<Ref id="Q2402" /> Chaque objet entre dans le réseau et descend au bon niveau. Déplace le bus de coffre en coffre.
+5. **Tes vieilles cellules 1k et 4k** passent au ME IO Port.<Ref id="Q406" />
+6. **Démonte** les coffres vides et leurs bus. Tu récupères les canaux.
+
+Sur un même coffre, ne laisse pas un Storage Bus ouvert dans les deux sens et un Import Bus : ce qui sort peut y retourner. <Conseil />
+
+**Tu dois voir** : les coffres se vider, et aucun ME Drive du général à l'orange. Sinon, ajoute des cellules avant de continuer.
+
+## Recommandé
+
+<Recommande>
+- **Compte tes types avant d'acheter des cellules.** C'est le nombre de cellules qui donne des types, pas leur taille.<Ref id="G405" />
+- **Un câble par groupe de 8 ME Drives.** Les canaux ne débordent pas sur le groupe voisin.<Ref id="G13" />
+- **Un ME Drive de familles à part**, en priorité moyenne. Tu le fais évoluer sans toucher au général.<Ref id="G06" />
+- **Le ME IO Port à demeure près du mur.** Il sert à chaque réorganisation.<Ref id="G402" />
+- **Une branche d'accès séparée.** Tu coupes ou déplaces un terminal sans toucher aux ME Drives. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Neuf ME Drives collés.** Le neuvième reste sans canal.<Ref id="C01" />
+- **Payer des cellules 64k pour le général.** Elles coûtent plus cher sans offrir un type de plus.<Ref id="G104 G405" />
+- **Un ME Storage Bus sur un grand coffre à nombreuses cases.** C'est très mauvais pour les performances.<Ref id="G14" />
+- **Un Drawer Controller sous gros débit.** Le livre de quêtes annonce des TPS en chute et un risque de sanction sur un serveur.<Ref id="Q09" />
+- **Une Sticky Card sur le vrac.** Coffre plein, l'objet n'est rangé nulle part ailleurs et la chaîne se bloque.<Ref id="C39 Q15" />
+- **Laisser les anciens coffres branchés en Bidirectional.** Ils se remplissent de nouveau.<Ref id="C2406" />
+</AEviter>
+
+## Pièges et pannes
+
+- **Tout un groupe de ME Drives est noir.** Le câble du groupe n'a plus de canal : compte les appareils de la dorsale.<Ref id="Q213" />
+- **Le vrac reste dans les cellules.** Il y était avant le coffre. Passe ces cellules au ME IO Port.<Ref id="G402" />
+- **Un ME Drive est orange alors qu'il reste de la place.** Plus de type libre : ajoute des cellules, pas des octets.<Ref id="Q12" />
+- **Un coffre de vrac est plein et l'objet arrive dans le général.** Normal : il descend au niveau suivant. Monte le tier du coffre.
+- **Le Wireless Terminal ne répond pas.** Tu es hors de portée du ME Wireless Access Point, ou le terminal n'est pas lié.<Ref id="Q2400" />
+- **Un filtre de Storage Bus n'empêche pas de retirer l'objet.** Par défaut, il n'agit qu'à l'entrée.<Ref id="Q408" />
+
+:::note[Vérification]
+Les deux schémas sont contrôlés par les tests du site : 26 canaux sur la dorsale du mur, 10 sur celle du coin vrac, et jamais plus de 8 par câble normal.
+:::
+
+## Sources
+
+<Sources />
