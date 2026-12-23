@@ -40,6 +40,16 @@ export default defineConfig({
             'ae2/calculateur',
           ],
         },
+        {
+          label: 'Montages complets',
+          items: [
+            'montages/base-complete',
+            'montages/alimentation',
+            'montages/stockage-principal',
+            'montages/reserves-de-liquides',
+            'montages/ligne-titane',
+          ],
+        },
         { label: 'Sources et licences', slug: 'sources-et-licences' },
       ],
     }),

@@ -39,6 +39,7 @@ import Sources from '../../../components/Sources.astro';
 6. **Réserve** : laisse ce bras vide. Il servira au premier P2P ou Wireless Connector.
 
 Cette répartition est un point de départ, pas une règle du jeu. <Conseil />
+Le plan complet, phase par phase, est dans [La base complète](/montages/base-complete/).
 
 ## Canaux et câblage
 
@@ -54,6 +55,8 @@ Cette répartition est un point de départ, pas une règle du jeu. <Conseil />
 
 ## Énergie
 
+Le détail : [Alimentation](/montages/alimentation/).
+
 <Recommande>
 - **Pose une Energy Cell tôt.** Elle stocke 2 000 000 AE, encaisse les pics et ne prend aucun canal.<Ref id="Q05 C32 C12" />
 - **Passe à la Dense Energy Cell pour les gros crafts.** Elle stocke 16 000 000 AE.<Ref id="C33 C12" />
@@ -67,6 +70,7 @@ Cette répartition est un point de départ, pas une règle du jeu. <Conseil />
 
 Une cellule standard accepte 63 types d'objets, quelle que soit sa taille.<Ref id="C40" />
 Une grosse cellule ajoute de la place, pas des types.
+Le détail : [Stockage](/ae2/stockage/), et le montage [Stockage principal](/montages/stockage-principal/).
 
 <Recommande>
 - **Garde des cellules pour le tout-venant.** Le livre de quêtes les juge très performantes.<Ref id="Q11" />
@@ -85,6 +89,8 @@ Une grosse cellule ajoute de la place, pas des types.
 
 ## Autocraft
 
+Le détail : [les bases](/ae2/autocraft-bases/), puis [avec GregTech](/ae2/autocraft-gregtech/).
+
 <Recommande>
 - **Plusieurs Crafting CPU** : un ou deux gros, quelques petits. Un CPU occupé refuse une autre commande.<Ref id="G07 C58" />
 - **Des Co-Processing Units dans le gros CPU.** Elles lui permettent d'envoyer plus de lots à la fois. Le modèle de base compte pour 1, les suivants pour 4, 16… jusqu'à 4096.<Ref id="C43 C53" />
@@ -100,6 +106,8 @@ Une grosse cellule ajoute de la place, pas des types.
 
 ## Machines GregTech
 
+Le détail : [Multiblocs](/ae2/multiblocs/) et [Fluides](/ae2/fluides/).
+
 <Recommande>
 - **Remplace le couple bus GregTech + bus ME par un bus ou une hatch ME.** Même canal, nettement moins de lag. Le livre de quêtes demande de le faire au plus tôt sur un serveur.<Ref id="Q08" />
 - **Plus tard, utilise un Crafting Input Bus (ME) sur les multiblocs à recettes variées.** Il traite chaque pattern à part et ignore les autres bus. Il demande l'Assembly Line et refuse les fluides ; le Crafting Input Buffer (ME), qui les accepte, arrive en UEV.<Ref id="C46 Q26" />
@@ -110,6 +118,8 @@ Une grosse cellule ajoute de la place, pas des types.
 </AEviter>
 
 ## Sous-réseaux
+
+Les montages : [Sous-réseaux](/ae2/sous-reseaux/).
 
 <Recommande>
 - **Isole les fermes et le traitement des minerais.** Un sous-réseau garde ses produits chez lui, et le réseau principal les voit pour un seul canal.<Ref id="G08" />
@@ -122,6 +132,8 @@ Une grosse cellule ajoute de la place, pas des types.
 
 ## Stocks minimum
 
+Les réglages : [Stocks minimum](/ae2/stocks-minimum/).
+
 <Recommande>
 - **ME Level Maintainer pour les composants courants.** Il surveille 5 articles par bloc et ne prend qu'un canal.<Ref id="C35 C49" />
 - **Des lots adaptés à ton CPU.** Tu règles la taille de chaque commande.<Ref id="Q23" />
@@ -132,6 +144,8 @@ Une grosse cellule ajoute de la place, pas des types.
 </AEviter>
 
 ## Pièges fréquents
+
+Tous les symptômes sont dans [Dépannage](/ae2/depannage/).
 
 - **Tout s'éteint d'un coup.** Cherche un deuxième contrôleur, ou un réseau sans contrôleur passé à 9 appareils.<Ref id="C06 C08" />
 - **Un ME Drive montre un voyant orange.** Il reste de la place, mais plus aucun type libre. Le rouge signale une cellule pleine.<Ref id="Q12" />
