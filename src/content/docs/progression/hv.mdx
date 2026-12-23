@@ -1,0 +1,285 @@
+---
+title: "HV : inox, vide et cleanroom"
+description: L'ordre conseillé en HV pour GTNH 2.9. Cleanroom, circuits EV, Vacuum Freezer, Distillation Tower, première fusée et titane, jusqu'au passage en EV.
+---
+
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : le HV te mène au Titanium, donc à l'EV et à AE2. Le livre de quêtes en fait le but du tier, avec la Lune comme passage normal.<Ref id="Q3800" />
+- **Prérequis** : du Stainless Steel à l'EBF, des circuits HV et du plastique fondu. Ce sont les trois quêtes qui ouvrent le tier.<Ref id="Q3801" /> Si l'un manque, reviens à [MV](/progression/mv/).
+- **Objectif de sortie** : une première série de Titanium Ingots et des Workstations, le circuit EV. La quête « Tier 4 (EV) » demande les deux.<Ref id="Q3802 Q3803" />
+- **À retenir** : la Cleanroom passe avant presque tout. Sans elle, pas de Workstation, donc ni Vacuum Freezer ni Distillation Tower.<Ref id="C3800 C3801 C3802" />
+
+## L'ordre conseillé
+
+L'ordre ci-dessous suit les dépendances des recettes.
+
+1. **Monte le courant et l'inox.** Deux EBF, des coils Kanthal, un générateur HV qui tient la charge.
+2. **Fabrique les composants HV** : Electric Motor, Pump, Piston, Conveyor Module, Robot Arm. Ce sont les pièces les plus demandées du tier.<Ref id="Q3804" />
+3. **Construis la Cleanroom.** Elle ne demande que des circuits HV.<Ref id="C3803" />
+4. **Pose dedans** un Laser Engraver, une Cutting Machine et un Circuit Assembler.
+5. **Fabrique une première série de Workstations.** Vise-en 10, le compte est plus bas.
+6. **Construis le Vacuum Freezer, puis une Distillation Tower courte.**
+7. **Lance le PTFE**, puis le Large Chemical Reactor et l'Oil Cracker.
+8. **Fabrique 2 Mainframes et le NASA Workbench.** Prépare la fusée et son carburant.
+9. **Va sur la Lune** : Bauxite, Ilmenite et Neodymium.
+10. **Produis ton Titanium**, puis passe en EV.
+
+Les étapes 6 et 7 peuvent s'échanger. Le Large Chemical Reactor et l'Oil Cracker n'ont pas besoin de circuits EV.<Ref id="C3804 C3805" />
+
+## Les machines simples à faire en premier
+
+| Machine | Pourquoi | Source |
+|---|---|---|
+| Universal Macerator HV | une sortie de plus sur les minerais, donc du Gallium | <Ref id="Q3805" /> |
+| Cutting Machine HV | puces LPIC, NOR et NAND. La LPIC sert à l'Energy Hatch HV | <Ref id="Q3806 C3806 C3807" /> |
+| Circuit Assembler MV, puis HV | le MV suffit aux circuits EV, le HV sert aux circuits IV | <Ref id="Q3807 Q3808" /> |
+| Assembler HV | plaques de la fusée et NASA Workbench | <Ref id="C3808 C3809" /> |
+| Mixer HV | alliages, dont le Nichrome | <Ref id="Q3809 C3810" /> |
+| Polarizer HV | tiges magnétiques de Neodymium, pour les moteurs EV. À faire avant l'EV | <Ref id="Q3810" /> |
+
+Pour les minerais, voir [Traitement des minerais](/lignes/minerais/).
+
+## Kanthal, Nichrome et Energy Hatches
+
+La chaleur des coils décide de ce que ton EBF accepte.<Ref id="C2044" />
+
+| Produit | Chaleur | EU/t | Coils au minimum | Refroidissement | Source |
+|---|---|---|---|---|---|
+| Stainless Steel | 1 700 K | 480 (HV) | Cupronickel | aucun | <Ref id="C3811 C2046" /> |
+| Kanthal | 1 800 K | 480 (HV) | Cupronickel | Chemical Bath MV avec du Coolant | <Ref id="C3812 C3813 C2046" /> |
+| Titanium | 2 140 K | 480 (HV) | Kanthal | Vacuum Freezer | <Ref id="C2071 C2074 C2045" /> |
+| Nichrome | 2 700 K | 1 920 (EV) | Kanthal | Vacuum Freezer | <Ref id="C3814 C3815 C2045 C2054" /> |
+
+- **Kanthal d'abord.** Il ne demande pas de Vacuum Freezer.<Ref id="C3813" /> Un bloc prend 8 fils Kanthal 2x et 12 Mica Insulator Foil.<Ref id="C3816 C3817" />
+  *Calcul : un EBF a 16 coils, soit 128 fils 2x et 192 feuilles.*<Ref id="C2048" />
+- **Ajoute de l'Oxygen à l'inox.** Il cuit en 60 s au lieu de 85 s, au même EU/t.<Ref id="Q3811" />
+- **Pose deux Energy Hatches HV par EBF.** Avec un seul hatch, le four ne compte qu'un ampère. Avec deux, il additionne tout, à 2 A chacun.<Ref id="C3818 C3819 C2227" />
+  *Calcul : 512 × 4 = 2 048 EU/t, assez pour le Nichrome à 1 920 EU/t. Un seul hatch donne 512 EU/t.*
+- **Garde le Nichrome pour la suite.** Il ouvre des métaux comme le tungstène.<Ref id="Q3812" /> Le titane se contente du Kanthal.
+
+L'Energy Hatch HV prend deux puces LPIC et une cellule de refroidissement, au NaK ou à l'Helium.<Ref id="C3820 C3821 C3822" /> Le NaK s'obtient sans Vacuum Freezer, l'autre voie en demande un.<Ref id="Q3813" />
+
+Côté Mica, la quête conseille une version synthétique, le Fluorophlogopite.<Ref id="Q3814" /> Sa dernière étape passe par le Vacuum Freezer.<Ref id="C3823" /> Il aide donc pour le Nichrome, pas pour ton premier Kanthal.
+
+## La Cleanroom
+
+C'est une pièce creuse, dans laquelle tu poses tes machines.<Ref id="Q3815" /> Le montage détaillé est dans [Circuits et cleanroom](/lignes/circuits-et-cleanroom/).
+
+| Point | Valeur | Source |
+|---|---|---|
+| Contrôleur | 1 Hull HV, 1 circuit HV, 2 Electric Motors HV, 3 Item Filters, 1 rotor en Stainless Steel | <Ref id="C3803 C3824 C3825" /> |
+| Taille, murs compris | de 3 × 4 × 3 à 15 × 15 × 15 | <Ref id="Q3816 C3826" /> |
+| Plafond | Filter Machine Casings, bord en Plascrete, contrôleur au centre | <Ref id="Q3817" /> |
+| Blocs de Plascrete remplaçables | 30 % au plus | <Ref id="C3827" /> |
+| Consommation | 40 EU/t au démarrage, puis 4 EU/t | <Ref id="C3828 C3829" /> |
+| Énergie minimale | un Energy Hatch LV | <Ref id="Q3818" /> |
+
+- **Commence en 5 × 5 × 5.** C'est la taille du livre de quêtes, et tu pourras agrandir.<Ref id="Q3819" />
+- **Attends 100 % d'efficacité.** En dessous, une machine simple peut perdre ses produits.<Ref id="C3830" />
+- **Aucune pollution à l'intérieur.** L'efficacité retombe à zéro.<Ref id="C3831" />
+- **Ferme la porte.** Ouverte, elle fait baisser l'efficacité.<Ref id="C3832" />
+
+## Les circuits, du HV à l'IV
+
+Le premier circuit HV se fait sans Cleanroom, à partir de Good Integrated Circuits.<Ref id="C3833 Q3820" /> Il sert à construire la Cleanroom. Ensuite, passe à la lignée des processeurs.
+
+| Circuit | Tier | Se fait avec | Machine | Cleanroom | Source |
+|---|---|---|---|---|---|
+| Integrated Processor | MV | 1 puce CPU | Circuit Assembler MV | oui | <Ref id="C3834 C3835" /> |
+| Processor Assembly | HV | 2 Integrated Processors, 4 puces RAM | Circuit Assembler MV | oui | <Ref id="C3836 C3837" /> |
+| Workstation | EV | 2 Processor Assemblies, 8 puces RAM | Circuit Assembler MV | oui | <Ref id="C3800 C3838 Q3821" /> |
+| Mainframe | IV | 2 Workstations, 16 puces RAM | Circuit Assembler HV | oui | <Ref id="C3839 C3840 Q3822" /> |
+
+La puce CPU demande la Cleanroom deux fois : à la gravure et à la découpe.<Ref id="C3841 C3842" /> La puce RAM se découpe dehors.<Ref id="C3843" />
+
+### Combien en faire avant la Lune
+
+| Usage | Workstations | Mainframes | Source |
+|---|---|---|---|
+| Vacuum Freezer | 3 | 0 | <Ref id="C3801" /> |
+| Distillation Tower | 4 | 0 | <Ref id="C3802" /> |
+| NASA Workbench | 3, un par bras | 2 | <Ref id="C3844 C3845 C3846" /> |
+| **Total** | **10** | **2** | |
+
+*Calcul : une Workstation contient 4 puces CPU et 16 RAM. Un Mainframe contient 8 CPU et 48 RAM. Total : 10 × 4 + 2 × 8 = 56 CPU, et 10 × 16 + 2 × 48 = 256 RAM.*
+Un wafer donne 8 puces CPU ou 32 puces RAM.<Ref id="C3842 C3843" /> Il t'en faut donc 7 pour les CPU et 8 pour la RAM.
+Ce compte couvre ces trois machines seulement. Pour les autres pièces de la fusée, vérifie dans NEI.
+
+**Les composants SMD** se fabriquent en HV avec du Polyethylene fondu.<Ref id="Q3823 C3847" /> Les transistors prennent du Gallium : attends d'en avoir une source régulière.<Ref id="Q3824" />
+
+## Les multiblocs du tier
+
+| Multibloc | Tier réel | Circuits du contrôleur | À prévoir | Source |
+|---|---|---|---|---|
+| Vacuum Freezer | HV, après la Cleanroom | 3 EV | 3 Electric Pumps HV, 16 à 21 Frost Proof Machine Casings | <Ref id="C3801 C2051" /> |
+| Distillation Tower | HV, après la Cleanroom | 4 EV | 2 Electric Pumps HV, 16 à 79 Clean Stainless Steel Machine Casings | <Ref id="C3802 C3848" /> |
+| Large Chemical Reactor | HV | 4 HV | du PTFE, un coil quelconque | <Ref id="C3804 C3849 Q3825" /> |
+| Oil Cracker | HV | circuits HV | 16 coils, 18 à 20 Clean Stainless Steel Machine Casings | <Ref id="C3805 C3850 C3851" /> |
+
+### Vacuum Freezer
+
+Il refroidit les lingots chauds, dont le Titanium.<Ref id="Q3826 C2074" /> Un seul suffit longtemps : un lingot de Titanium y passe 7,2 s, contre 40 s dans l'EBF.<Ref id="C2074 C2071" />
+
+### Distillation Tower
+
+Elle sort toutes les fractions d'un coup, une par étage.<Ref id="Q3827" /> **Commence par une tour de 5 blocs de haut**, pour ton pétrole. La version complète fait 12 blocs et avale presque une douzaine de stacks d'inox.<Ref id="Q3828 Q3829" />
+
+### Large Chemical Reactor
+
+Ses overclocks sont parfaits : 4 fois plus vite pour 4 fois plus d'EU/t.<Ref id="C3852 C3853" /> Il accepte les fluides sans cellules, et compte comme une Cleanroom pour ses recettes.<Ref id="Q3830 Q3831" />
+Ses casings demandent chacun 216 L de PTFE fondu.<Ref id="C3854" /> *Calcul : 22 casings au plus, soit 4 752 L.*<Ref id="C3855" /> Lance donc le PTFE au Chemical Reactor simple d'abord : [Plastiques](/lignes/plastiques/).
+
+### Oil Cracker
+
+Face au Chemical Reactor, il sort 50 % de fluide en plus à la vapeur, ou 25 % en plus à l'hydrogène avec 20 % d'hydrogène en moins.<Ref id="C3856 C3857 C3858" /> Des coils Cupronickel suffisent pour le monter.<Ref id="C3851 Q3832" /> Il devient rentable quand tu craques en continu. <Conseil />
+
+## L'énergie en HV
+
+La comparaison complète est dans [Choisir son énergie](/energie/choisir/).
+
+- **Cetane-Boosted Diesel** : 1 000 000 EU par seau. Il fait aussi voler la fusée.<Ref id="Q3833 Q3834" />
+- **Benzene** : renouvelable à partir des arbres. Il ne s'améliore qu'en EV.<Ref id="Q3835 Q3836" />
+- **Vapeur** : à garder pour un atelier précis. La turbine HV n'a que 66 % de rendement, contre 85 % pour les autres générateurs.<Ref id="Q3837" />
+
+Prévois au moins **4 A en HV**, soit 2 048 EU/t : deux EBF, un Vacuum Freezer et une machine HV à 480 EU/t chacun. <Conseil />
+*Calcul : 4 × 480 = 1 920 EU/t. À 85 % de rendement, un seau de Cetane-Boosted Diesel tient 850 000 ÷ 1 920 ÷ 20 = 22 s.*
+
+## La Lune et la première fusée
+
+La fusée de tier 1 est bien une étape HV. Le contrôle d'entrée, lui, est plus haut : le NASA Workbench demande des circuits IV.<Ref id="C3846 Q3838" />
+
+### Préparer
+
+1. **Fabrique le NASA Workbench** : 3 Robot Arms de GalaxySpace, 2 circuits IV et un Assembler HV. Chaque bras prend un circuit EV et 2 plaques de Nether Star.<Ref id="C3844 C3845 C3846 C3809 C3859" /> *Calcul : 6 plaques en tout.*
+2. **Produis 37 Heavy Duty Plates.**<Ref id="Q3839" /> L'Assembler HV fait l'alliage en 15 s, l'Implosion Compressor le presse avec des explosifs.<Ref id="C3860 C3861" /> *Calcul : 37 × 15 s = 9 min 15 s d'Assembler.*
+3. **Assemble le Tier 1 Control Computer** dans la Cleanroom. Il prend un Emitter et un Sensor HV.<Ref id="C3862 C3863" />
+4. **Monte la fusée** : pointe, plaques, 4 ailerons, moteur, ordinateur, Moon Lander et 2 Small Fuel Canisters.<Ref id="Q3840" /> Le Lander prend un second moteur.<Ref id="Q3841" />
+5. **Prépare le pas de tir** : 9 Rocket Launch Pads en 3 × 3, un Fuel Loader à côté, et le ciel dégagé.<Ref id="Q3842 Q3843" />
+6. **Fais le plein** de Cetane-Boosted Diesel ou de RP-1 Rocket Fuel.<Ref id="Q3834" /> Un plein complet doit suffire pour l'aller-retour. La quête conseille d'en prendre en plus.<Ref id="Q3844" />
+
+### Emporter
+
+- Oxygen Mask, Oxygen Gear et deux Oxygen Tanks.<Ref id="Q3845 Q3846 Q3847" />
+- Un **Parachute**. Sans lui, le retour sur l'Overworld te tue.<Ref id="Q3848" />
+- Un enchantement Soulbind sur l'équipement important. Mort sur la Lune, tu reviens sans tes affaires.<Ref id="Q3849" />
+- Un Miner HV et de quoi l'alimenter. Il aide aussi pour le fer météorique.<Ref id="Q3850" />
+
+Pars au début du jour lunaire, à la pleine lune. Tu as alors 1 h 20 de lumière avant que des monstres apparaissent en surface.<Ref id="Q3851" />
+
+### Rapporter
+
+| Veine ou minerai | Hauteur | Pour quoi faire | Source |
+|---|---|---|---|
+| Bauxite, Ilmenite et Aluminium | Y 10 à 80 | Titanium, Gallium | <Ref id="C3864 C3865 C3866" /> |
+| Ilmenite et Chromite | Y 10 à 70 | Titanium, Chrome | <Ref id="C3867 C3868 C3869" /> |
+| Bastnasite, Monazite et Neodymium | Y 20 à 40 | moteurs EV, fluor | <Ref id="C3870 C3871 C3872 Q3852" /> |
+| Meteoric Iron, petits minerais | Y 50 à 70 | plaques de fusée de tier 2 | <Ref id="Q3853" /> |
+
+Le livre de quêtes annonce une veine de Neodymium pur sur la Lune.<Ref id="Q3852" /> Dans le code, cette veine n'en contient que de façon dispersée. La Rare Earth reste une source de secours.
+
+Le donjon lunaire donne aussi le schéma de la fusée de tier 2, utile en EV.<Ref id="Q3854" />
+
+## Le titane
+
+Le premier lot se fait à la main, avec un EBF HV en Kanthal et le Vacuum Freezer. Les recettes, le recyclage du chlore et l'automatisation sont dans [Ligne de titane](/montages/ligne-titane/). Pour les sources de minerai, voir [Rutile](/lignes/rutile/).
+
+Au départ, l'Ilmenite passe à l'EBF : 5 Ilmenite Dust et 1 Carbon Dust donnent 3 Rutile Dust.<Ref id="C2073" /> Le bain d'acide, lui, demande un Chemical Bath EV.<Ref id="C2064 Q2005" />
+
+À quoi servent tes premiers lingots :
+
+- **EV Machine Casing** : 8 Titanium Plates par bloc.<Ref id="C3873" />
+- **Electric Motor EV** : 2 Titanium Rods, plus une tige de Neodymium magnétique.<Ref id="C3874 C3875" />
+- **AE2** : la quête prévient qu'il en faut beaucoup.<Ref id="Q203" />
+
+## AE2 : se préparer sans se précipiter
+
+Le chapitre AE2 s'ouvre après la quête « Tier 4 (EV) ».<Ref id="Q200" /> En HV, tu peux déjà chercher les quatre presses dans les météorites.<Ref id="Q201 Q202" /> Mets aussi du Certus Quartz de côté. La suite est dans [Premier réseau](/ae2/premier-reseau/).
+
+## Stocks à tenir en HV
+
+Des seuils de confort, pas des minimums de recette. <Conseil />
+
+| Article | Seuil | Pourquoi |
+|---|---|---|
+| Stainless Steel Ingot | 512 | casings, Hulls et composants |
+| Kanthal Ingot | 128 | coils et rechange |
+| Polyethylene fondu | 64 000 L | Hulls et SMD |
+| PTFE fondu | 16 000 L | un Large Chemical Reactor et ses tuyaux |
+| Puces RAM | 256 | la série d'avant la Lune |
+| Puces CPU | 64 | la série d'avant la Lune |
+| Oxygen, Hydrogen, Chlorine | 64 000 L chacun | EBF, craquage, PTFE et titane |
+| Cetane-Boosted Diesel | 64 seaux | courant et fusée |
+
+L'inox part vite. *Calcul : une tour qui utilise 39 casings prend 234 Stainless Steel Plates et 39 Frame Boxes.*<Ref id="C3876 Q3855" /> Voir [Chrome et inox](/lignes/chrome-et-inox/).
+
+## Ce que la 2.9 change en HV
+
+| Changement | Effet pour toi | Source |
+|---|---|---|
+| Transistors SMD passés en HV | les transistors ordinaires restent utiles jusqu'à l'Assembler HV | <Ref id="W3800 C3847" /> |
+| Fluid Canner fusionné avec le Canner | une seule machine pour remplir objets et cellules | <Ref id="W3800" /> |
+| Lubricant depuis l'Oil à la Distillation Tower, circuit 2 | la tour sort du Lubricant directement depuis l'Oil | <Ref id="W3800" /> |
+| Machines Galacticraft acceptées par le réseau EU de GregTech | essaie de brancher le Fuel Loader sur tes câbles. Tension admise : à vérifier dans NEI | <Ref id="W3800" /> |
+| Anciennes Coolant Cells d'IC2 retirées des recettes en 2.9.3 | utilise les cellules de refroidissement de GregTech | <Ref id="W3801" /> |
+
+## Recommandé
+
+<Recommande>
+- **La Cleanroom dès les premiers composants HV.** Bientôt, tous les circuits la demanderont.<Ref id="Q3807" />
+- **Une série de Workstations plutôt qu'une à la fois.** Les dix premières ont déjà un emploi.
+- **Deux Energy Hatches HV par EBF.** Le livre de quêtes le conseille aussi.<Ref id="Q3856" />
+- **Des Cable Diodes ou des Machine Hulls** pour amener le courant dans la Cleanroom.<Ref id="Q3857" />
+- **Le Large Chemical Reactor avant la chimie lourde.** Il garde aussi le CO du titane, perdu en machine simple.<Ref id="C2007 C2008" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Une Distillation Tower de 12 blocs en premier.** L'inox manquera ailleurs.<Ref id="Q3829" />
+- **Tout alimenter à la vapeur.** La quête parle de cauchemar en approchant de l'EV.<Ref id="Q3858" />
+- **Stocker les métaux du groupe platine trop tôt.** Tu ne sauras les traiter correctement qu'en EV et en IV.<Ref id="Q3859" />
+- **Viser le Nichrome avant le titane.** Il coûte 16 feuilles par coil et ne sert pas à la recette du titane.<Ref id="C3877 C2071" />
+- **Fabriquer des RF Solar Panels pour la base.** Le premier sort 10 RF/t.<Ref id="Q3860" />
+</AEviter>
+
+## Pertes de temps classiques
+
+- **Partir sur la Lune pour un seul minerai.** Rapporte Bauxite, Ilmenite et Neodymium au même voyage. <Conseil />
+- **Oublier les Nether Stars.** Il en faut pour les bras du NASA Workbench. Lance-les pendant la production des circuits. <Conseil />
+- **Refaire chaque pièce de fusée pour valider les quêtes.** Tenir la fusée finie en main valide les quêtes précédentes.<Ref id="Q3861" />
+- **Oublier les explosifs.** Les plaques de tier 1 et de tier 2 en consomment beaucoup, et le Toluene vient du pétrole.<Ref id="Q3862 Q3863" />
+
+## Pièges et pannes
+
+- **Une machine refuse sa recette dans la Cleanroom.** L'efficacité est à zéro, ou la structure n'est plus valide.<Ref id="C3878" />
+- **Des puces disparaissent.** L'efficacité est sous 100 %. Vérifie la maintenance : chaque problème en retire 10 %.<Ref id="C3830 C3879" />
+- **L'EBF refuse le Nichrome.** Il manque les coils Kanthal ou le second Energy Hatch.<Ref id="C3814 C3818" />
+- **Une machine explose après un changement de tension.** Remplace aussi les Hulls et les diodes de la Cleanroom.<Ref id="Q3864 C2214" />
+- **La Distillation Tower s'arrête.** Une fraction est pleine. Vide-la, ou active la destruction du surplus dans le contrôleur.<Ref id="Q3865" />
+
+## Tu es prêt pour l'EV quand…
+
+- [ ] Tu produis des Workstations sans vider tes stocks.
+- [ ] Tu as au moins 64 Titanium Ingots, et du minerai pour la suite. <Conseil />
+- [ ] Ton Vacuum Freezer et tes deux EBF en Kanthal tournent ensemble sans coupure.
+- [ ] Une Distillation Tower traite ton pétrole ou ton benzène.
+- [ ] Tu as du Neodymium et un Polarizer HV pour les moteurs EV.<Ref id="Q3810 C3874" />
+- [ ] Tu tiens 4 A en HV en continu, avec une réserve de carburant. <Conseil />
+- [ ] Ton prochain générateur est choisi : [Choisir son énergie](/energie/choisir/).
+
+Tout est coché ? Passe à [EV](/progression/ev/).
+
+:::note[Sans fusée]
+Le livre de quêtes prévoit une partie sans fusée : tenir un stack de Titanium Ingots valide l'objectif lunaire.<Ref id="Q3866" /> Il faut alors une autre source de Rutile.
+:::
+
+## Sources
+
+<Sources />

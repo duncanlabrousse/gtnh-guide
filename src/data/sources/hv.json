@@ -1,0 +1,1043 @@
+{
+  "C3800": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".requiresCleanRoom().duration(20 * SECONDS).eut(TierEU.RECIPE_MV).addTo(circuitAssemblerRecipes);",
+    "fait": "Workstation : Cleanroom obligatoire, recette MV",
+    "ligne": 303
+  },
+  "C3801": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.EV, 3),",
+    "fait": "Vacuum Freezer : 3 circuits EV, 3 Electric Pumps HV (lignes voisines du même bloc)",
+    "ligne": 1777
+  },
+  "C3802": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/recipes/Assembler.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.EV, 4),",
+    "fait": "Distillation Tower : 4 circuits EV et 2 Electric Pumps HV (lignes voisines du même bloc)",
+    "ligne": 75
+  },
+  "C3803": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.HV, 1L))",
+    "fait": "Contrôleur de Cleanroom : 1 circuit HV et 1 Hull HV (lignes voisines du même bloc)",
+    "ligne": 574
+  },
+  "C3804": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.HV, 4),",
+    "fait": "Large Chemical Reactor : 4 circuits HV",
+    "ligne": 1788
+  },
+  "C3805": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "ItemList.Casing_Coil_Cupronickel, 'E', OrePrefixes.circuit.get(Materials.HV), 'C',",
+    "fait": "Oil Cracker : circuits HV et coils Cupronickel",
+    "ligne": 3744
+  },
+  "C3806": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_LPIC.get(4L)).duration(45 * SECONDS).eut(TierEU.RECIPE_HV)",
+    "fait": "Puce LPIC : découpe en HV, sans Cleanroom",
+    "ligne": 65
+  },
+  "C3807": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_NAND.get(32L)).requiresCleanRoom().duration(45 * SECONDS).eut(192)",
+    "fait": "Puce NAND : 192 EU/t, donc une Cutting Machine HV, en Cleanroom",
+    "ligne": 37
+  },
+  "C3808": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Ingot_Heavy1.get(1))",
+    "fait": "Alliage des Heavy Duty Plates de tier 1 : recette d’Assembler HV",
+    "ligne": 6806
+  },
+  "C3809": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGalaxySpace.java",
+    "extrait": "ItemList.Machine_HV_Assembler.get(1));",
+    "fait": "NASA Workbench : un Assembler HV",
+    "ligne": 766
+  },
+  "C3810": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.getDust(Materials.Nichrome, 5L * OrePrefixes.dust.getMaterialAmount()))",
+    "fait": "Nichrome Dust au Mixer, recette HV (lignes suivantes)",
+    "ligne": 340
+  },
+  "C3811": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.StainlessSteel, 1L))",
+    "fait": "Stainless Steel à l’EBF : HV, 1 700 K, 85 s ou 60 s avec de l’Oxygen (lignes suivantes)",
+    "ligne": 612
+  },
+  "C3812": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Kanthal, 1L)).circuit(1)",
+    "fait": "Kanthal à l’EBF : HV, 1 800 K (lignes suivantes)",
+    "ligne": 719
+  },
+  "C3813": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalBathRecipes.java",
+    "extrait": "// Cooling Hot Kanthal MV",
+    "fait": "Hot Kanthal Ingot refroidi au Chemical Bath MV avec du Coolant",
+    "ligne": 95
+  },
+  "C3814": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(60 * SECONDS).eut(TierEU.RECIPE_EV).metadata(COIL_HEAT, 2700).metadata(ADDITIVE_AMOUNT, 1000)",
+    "fait": "Nichrome à l’EBF : EV, 2 700 K",
+    "ligne": 609
+  },
+  "C3815": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/VacuumFreezerRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.ingot, Materials.Nichrome, 1L))",
+    "fait": "Hot Nichrome Ingot refroidi au Vacuum Freezer",
+    "ligne": 201
+  },
+  "C3816": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.wireGt02, Materials.Kanthal, 8L),",
+    "fait": "Coil Kanthal : 8 fils 2x",
+    "ligne": 8295
+  },
+  "C3817": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "NHItemList.MicaInsulatorFoil.get(12))",
+    "fait": "Coil Kanthal : 12 Mica Insulator Foil",
+    "ligne": 8296
+  },
+  "C3818": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "logic.setAvailableAmperage(useSingleAmp ? 1 : getMaxInputAmps());",
+    "fait": "Multibloc : un seul ampère compté avec un hatch unique, tous les ampères avec plusieurs",
+    "ligne": 1178
+  },
+  "C3819": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "boolean useSingleAmp = !debugEnergyPresent && mEnergyHatches.size() == 1 && mExoticEnergyHatches.isEmpty();",
+    "fait": "Le cas « un ampère » ne vaut que pour un seul Energy Hatch ordinaire",
+    "ligne": 1176
+  },
+  "C3820": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Chip_LPIC.get(2L),",
+    "fait": "Energy Hatch HV : 2 puces LPIC",
+    "ligne": 1022
+  },
+  "C3821": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Reactor_Coolant_NaK_1.get(1L),",
+    "fait": "Energy Hatch HV : une cellule de refroidissement au NaK",
+    "ligne": 1063
+  },
+  "C3822": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Reactor_Coolant_He_1.get(1L),",
+    "fait": "Energy Hatch HV : ou une cellule de refroidissement à l’Helium",
+    "ligne": 1024
+  },
+  "C3823": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/ArtificialMicaLine.java",
+    "extrait": ".addTo(vacuumFreezerRecipes);",
+    "fait": "Plaque de Fluorophlogopite : moulée au Vacuum Freezer",
+    "ligne": 173
+  },
+  "C3824": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Electric_Motor_HV.get(2L),",
+    "fait": "Contrôleur de Cleanroom : 2 Electric Motors HV",
+    "ligne": 573
+  },
+  "C3825": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Component_Filter.get(3L),",
+    "fait": "Contrôleur de Cleanroom : 3 filtres et un rotor en Stainless Steel (ligne suivante)",
+    "ligne": 571
+  },
+  "C3826": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECleanroom.java",
+    "extrait": ".beginVariableStructureBlock(3, MAX_WIDTH, 4, MAX_HEIGHT, 3, MAX_WIDTH, true)",
+    "fait": "Cleanroom : de 3 × 4 × 3 à 15 × 15 × 15",
+    "ligne": 160
+  },
+  "C3827": {
+    "depot": "pack",
+    "fichier": "config/GregTech/MachineStats.cfg",
+    "extrait": "I:maxReplacementPercentage=30",
+    "fait": "Cleanroom : 30 % de blocs de remplacement au plus",
+    "ligne": 154
+  },
+  "C3828": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECleanroom.java",
+    "extrait": "public static final int STARTUP_EU = 40;",
+    "fait": "Cleanroom : 40 EU/t au démarrage",
+    "ligne": 72
+  },
+  "C3829": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECleanroom.java",
+    "extrait": "public static final int IDLE_EU = 4;",
+    "fait": "Cleanroom : 4 EU/t une fois à 100 %",
+    "ligne": 73
+  },
+  "C3830": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "&& getBaseMetaTileEntity().getRandomNumber(10000) > cleanroom.getCleanness()) {",
+    "fait": "Machine simple : chaque produit peut être détruit si la Cleanroom est sous 100 %",
+    "ligne": 1136
+  },
+  "C3831": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECleanroom.java",
+    "extrait": "mEfficiency = 0;",
+    "fait": "Une pollution à l’intérieur remet l’efficacité à zéro",
+    "ligne": 136
+  },
+  "C3832": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECleanroom.java",
+    "extrait": "this.mEfficiency = Math.max(0, this.mEfficiency - 200);",
+    "fait": "Porte ouverte : l’efficacité baisse à chaque contrôle",
+    "ligne": 660
+  },
+  "C3833": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "// Advanced circuit",
+    "fait": "Premier circuit HV : 1 Good Integrated Circuit, sans Cleanroom (lignes suivantes)",
+    "ligne": 207
+  },
+  "C3834": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Processor.get(1L))",
+    "fait": "Integrated Processor : une puce CPU, Cleanroom, 60 EU/t (lignes voisines du même bloc)",
+    "ligne": 254
+  },
+  "C3835": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem03.java",
+    "extrait": "registerTieredTooltip(ItemList.Circuit_Processor.get(1), MV);",
+    "fait": "L’Integrated Processor est un circuit MV",
+    "ligne": 2140
+  },
+  "C3836": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Processor.get(2L),",
+    "fait": "Processor Assembly : 2 Integrated Processors, 4 puces RAM, Cleanroom, recette MV (lignes voisines du même bloc)",
+    "ligne": 274
+  },
+  "C3837": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "registerTieredTooltip(ItemList.Circuit_Advanced.get(1), HV);",
+    "fait": "Le Processor Assembly est un circuit HV",
+    "ligne": 5306
+  },
+  "C3838": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Advanced.get(2L),",
+    "fait": "Workstation : 2 Processor Assemblies et 8 puces RAM (lignes voisines du même bloc)",
+    "ligne": 297
+  },
+  "C3839": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": "ItemList.Circuit_Data.get(2),",
+    "fait": "Mainframe : 2 Workstations",
+    "ligne": 320
+  },
+  "C3840": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CircuitAssemblerRecipes.java",
+    "extrait": ".requiresCleanRoom().duration(1 * MINUTES + 20 * SECONDS).eut(TierEU.RECIPE_HV)",
+    "fait": "Mainframe : Cleanroom et recette HV, avec 16 puces RAM (lignes voisines du même bloc)",
+    "ligne": 326
+  },
+  "C3841": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Wafer_CPU.get(1))",
+    "fait": "Wafer CPU : gravure MV en Cleanroom (lignes suivantes)",
+    "ligne": 457
+  },
+  "C3842": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_CPU.get(8L)).requiresCleanRoom().duration(45 * SECONDS)",
+    "fait": "Un wafer donne 8 puces CPU, découpe en Cleanroom",
+    "ligne": 45
+  },
+  "C3843": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/CuttingMachineRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Chip_Ram.get(32L)).duration(45 * SECONDS).eut(96).addTo(cutterRecipes);",
+    "fait": "Un wafer donne 32 puces RAM, sans Cleanroom",
+    "ligne": 34
+  },
+  "C3844": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGalaxySpace.java",
+    "extrait": "\"RRR\",",
+    "fait": "NASA Workbench : 3 Robot Arms de GalaxySpace",
+    "ligne": 754
+  },
+  "C3845": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGalaxySpace.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.EV));",
+    "fait": "Robot Arm de GalaxySpace : 1 circuit EV",
+    "ligne": 749
+  },
+  "C3846": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGalaxySpace.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.IV),",
+    "fait": "NASA Workbench : 2 circuits IV",
+    "ligne": 760
+  },
+  "C3847": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".circuit(3).itemOutputs(ItemList.Circuit_Parts_TransistorSMD.get(16L))",
+    "fait": "Transistor SMD : feuille de Gallium, 288 L de Polyethylene, Assembler HV (lignes voisines)",
+    "ligne": 4164
+  },
+  "C3848": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDistillationTower.java",
+    "extrait": ".addCasing(\"16-79\", Casings.CleanStainlessSteelMachineCasing.getLocalizedName(), false)",
+    "fait": "Distillation Tower : 16 à 79 casings en inox",
+    "ligne": 155
+  },
+  "C3849": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.pipeLarge, Materials.Polytetrafluoroethylene, 2L),",
+    "fait": "Large Chemical Reactor : 2 gros tuyaux en PTFE",
+    "ligne": 1787
+  },
+  "C3850": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilCracker.java",
+    "extrait": ".addCasing(\"18-20\", Casings.CleanStainlessSteelMachineCasing.getLocalizedName(), false)",
+    "fait": "Oil Cracker : 18 à 20 casings en inox",
+    "ligne": 150
+  },
+  "C3851": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilCracker.java",
+    "extrait": ".addCasing(\"16\", StatCollector.translateToLocal(\"GT5U.structure.heating_coil\"), true)",
+    "fait": "Oil Cracker : 16 coils",
+    "ligne": 151
+  },
+  "C3852": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "return new ProcessingLogic().enablePerfectOverclock();",
+    "fait": "Large Chemical Reactor : overclock parfait",
+    "ligne": 157
+  },
+  "C3853": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/large-chemical-reactor.md",
+    "extrait": "Performs 4/4 Perfect Overclocks",
+    "fait": "Overclock 4/4 : 4 fois plus vite pour 4 fois plus d’EU/t",
+    "ligne": 3
+  },
+  "C3854": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Polytetrafluoroethylene.getMolten(216))",
+    "fait": "Chemically Inert Machine Casing : 216 L de PTFE fondu",
+    "ligne": 2838
+  },
+  "C3855": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": ".addCasing(\"8-22\", Casings.ChemicallyInertMachineCasing.getLocalizedName(), false)",
+    "fait": "Large Chemical Reactor : 8 à 22 casings",
+    "ligne": 117
+  },
+  "C3856": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilCracker.java",
+    "extrait": "STEAM_OUTPUT_BONUS_PERCENT = 50;",
+    "fait": "Oil Cracker à la vapeur : 50 % de fluide en plus",
+    "ligne": 68
+  },
+  "C3857": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilCracker.java",
+    "extrait": "HYDRO_OUTPUT_BONUS_PERCENT = 25;",
+    "fait": "Oil Cracker à l’hydrogène : 25 % de fluide en plus",
+    "ligne": 67
+  },
+  "C3858": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilCracker.java",
+    "extrait": "HYDRO_H2_SAVING_PERCENT = 20;",
+    "fait": "Oil Cracker : 20 % d’hydrogène en moins",
+    "ligne": 66
+  },
+  "C3859": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGalaxySpace.java",
+    "extrait": "\"NNL\",",
+    "fait": "Robot Arm de GalaxySpace : 2 plaques de Nether Star (N, défini aux lignes suivantes)",
+    "ligne": 733
+  },
+  "C3860": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".duration(15 * SECONDS)",
+    "fait": "Alliage des Heavy Duty Plates : 15 s, HV",
+    "ligne": 6808
+  },
+  "C3861": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ImplosionCompressorRecipes.java",
+    "extrait": ".itemInputs(ItemList.Ingot_Heavy1.get(1L))",
+    "fait": "Heavy Duty Plate de tier 1 : Implosion Compressor, avec des explosifs",
+    "ligne": 45
+  },
+  "C3862": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGalaxySpace.java",
+    "extrait": ".itemOutputs(getGSItem(\"item.RocketControlComputer\", 1, 1))",
+    "fait": "Tier 1 Control Computer : Cleanroom, recette HV (lignes suivantes)",
+    "ligne": 142
+  },
+  "C3863": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGalaxySpace.java",
+    "extrait": "ItemList.Emitter_HV.get(1),",
+    "fait": "Tier 1 Control Computer : un Emitter HV et un Sensor HV (ligne suivante)",
+    "ligne": 139
+  },
+  "C3864": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": "Bauxite(new OreMixBuilder().name(\"ore.mix.bauxite\")",
+    "fait": "Veine de Bauxite, présente sur la Lune (lignes suivantes du même bloc)",
+    "ligne": 223
+  },
+  "C3865": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(10, 80)",
+    "fait": "Veine de Bauxite : Y 10 à 80",
+    "ligne": 224
+  },
+  "C3866": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".secondary(Materials.Ilmenite)",
+    "fait": "Veine de Bauxite : Ilmenite en second, Aluminium entre les deux",
+    "ligne": 243
+  },
+  "C3867": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(MehenBelt, Moon, Asteroids, Callisto, Ganymede, Mercury, Miranda, Pluto, Proteus, TcetiE, Titan)",
+    "fait": "Veine d’Ilmenite et de Chromite, présente sur la Lune",
+    "ligne": 590
+  },
+  "C3868": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(10, 70)",
+    "fait": "Veine d’Ilmenite et de Chromite : Y 10 à 70",
+    "ligne": 586
+  },
+  "C3869": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".secondary(Materials.Chromite)",
+    "fait": "Veine d’Ilmenite : Chromite en second",
+    "ligne": 592
+  },
+  "C3870": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".enableInDim(Seth, Moon, BarnardF, Callisto, Deimos, Enceladus, Haumea, Io, MakeMake, Titan, Triton, Venus)",
+    "fait": "Veine de Bastnasite et de Monazite, présente sur la Lune",
+    "ligne": 328
+  },
+  "C3871": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".heightRange(20, 40)",
+    "fait": "Veine de Bastnasite et de Monazite : Y 20 à 40",
+    "ligne": 324
+  },
+  "C3872": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OreMixes.java",
+    "extrait": ".sporadic(Materials.Neodymium)",
+    "fait": "Veine de Bastnasite : Neodymium dispersé",
+    "ligne": 332
+  },
+  "C3873": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.plate, Materials.Titanium, 8))",
+    "fait": "EV Machine Casing : 8 Titanium Plates",
+    "ligne": 2619
+  },
+  "C3874": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stick, Materials.NeodymiumMagnetic, 1L),",
+    "fait": "Electric Motor EV : 1 tige de Neodymium magnétique",
+    "ligne": 3502
+  },
+  "C3875": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.stick, Materials.Titanium, 2L),",
+    "fait": "Electric Motor EV : 2 Titanium Rods",
+    "ligne": 3503
+  },
+  "C3876": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.StainlessSteel, 6),",
+    "fait": "Clean Stainless Steel Machine Casing : 6 plaques et 1 Frame Box (ligne suivante)",
+    "ligne": 2708
+  },
+  "C3877": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "NHItemList.MicaInsulatorFoil.get(16))",
+    "fait": "Coil Nichrome : 16 Mica Insulator Foil",
+    "ligne": 8304
+  },
+  "C3878": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicMachine.java",
+    "extrait": "if (cleanroom == null || !cleanroom.isValidCleanroom() || cleanroom.getCleanness() == 0) {",
+    "fait": "Machine simple : pas de recette sans Cleanroom valide, ou à 0 %",
+    "ligne": 1126
+  },
+  "C3879": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTECleanroom.java",
+    "extrait": "MAINTENANCE_PENALTY_PERCENT = 10.0f;",
+    "fait": "Cleanroom : 10 % d’efficacité en moins par problème de maintenance",
+    "ligne": 75
+  },
+  "Q3800": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/DimensionalGoalM-AAAAAAAAAAAAAAAAAAAAog==.json",
+    "extrait": "HV is about getting to the moon so you can get Titanium",
+    "fait": "But du HV : aller sur la Lune pour le Titanium, qui sert à l’EV et à AE2",
+    "ligne": 20
+  },
+  "Q3801": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Tier3HV-AAAAAAAAAAAAAAAAAAAAoA==.json",
+    "extrait": "Tier 3 (HV)",
+    "fait": "Quête d’entrée du HV ; ses trois prérequis sont l’inox à l’EBF, les Advanced Circuits et le plastique fondu",
+    "ligne": 40
+  },
+  "Q3802": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/TitaniumFinally-AAAAAAAAAAAAAAAAAAADXA==.json",
+    "extrait": "get your first Titanium",
+    "fait": "Premier Titanium, prérequis de la quête « Tier 4 (EV) »",
+    "ligne": 24
+  },
+  "Q3803": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/WorkstationsYour-AAAAAAAAAAAAAAAAAAAD9g==.json",
+    "extrait": "Your first EV circuit is the Workstation",
+    "fait": "La Workstation est le premier circuit EV, prérequis de la quête « Tier 4 (EV) »",
+    "ligne": 20
+  },
+  "Q3804": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/YoureGonnaHateTh-AAAAAAAAAAAAAAAAAAAEzw==.json",
+    "extrait": "are the most needed machine parts in HV",
+    "fait": "Pompes, pistons, convoyeurs et bras : les pièces les plus demandées en HV",
+    "ligne": 20
+  },
+  "Q3805": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/UniversalMacerat-AAAAAAAAAAAAAAAAAAAEjA==.json",
+    "extrait": "It has an additional output slot to get more materials when macerating ores",
+    "fait": "Universal Macerator : une sortie de plus, et la fin des soucis de Gallium",
+    "ligne": 20
+  },
+  "Q3806": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/HVCuttingMachine-AAAAAAAAAAAAAAAAAAAE1A==.json",
+    "extrait": "NOR, NAND and other high tier chips require an HV cutting machine",
+    "fait": "NOR, NAND et puces suivantes : Cutting Machine HV",
+    "ligne": 20
+  },
+  "Q3807": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/AdvancedCircuitA-AAAAAAAAAAAAAAAAAAAExQ==.json",
+    "extrait": "EV circuits need an MV Circuit Assembler",
+    "fait": "Circuits EV : Circuit Assembler MV, et bientôt une Cleanroom pour tous les circuits",
+    "ligne": 24
+  },
+  "Q3808": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/AdvancedCircuitA-AAAAAAAAAAAAAAAAAAAExg==.json",
+    "extrait": "This is needed for IV circuits",
+    "fait": "Le Circuit Assembler HV sert aux circuits IV",
+    "ligne": 25
+  },
+  "Q3809": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/MixingatHVLevel-AAAAAAAAAAAAAAAAAAADKA==.json",
+    "extrait": "Mixing better alloys needs a better Mixer",
+    "fait": "Mixer HV : pour de meilleurs alliages",
+    "ligne": 20
+  },
+  "Q3810": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/BetterMagneticRo-AAAAAAAAAAAAAAAAAAALZQ==.json",
+    "extrait": "need Magnetic Neodymium Rods, so make sure to make this before you start EV",
+    "fait": "Polarizer HV à faire avant l’EV, pour les moteurs EV",
+    "ligne": 20
+  },
+  "Q3811": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessSteelEB-AAAAAAAAAAAAAAAAAAAC8Q==.json",
+    "extrait": "It takes 85 seconds at 480 EU/t or 60 seconds at 480 EU/t by adding Oxygen gas",
+    "fait": "Inox : 85 s, ou 60 s avec de l’Oxygen, à 480 EU/t",
+    "ligne": 24
+  },
+  "Q3812": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/NichromeCoilUpgr-AAAAAAAAAAAAAAAAAAAATw==.json",
+    "extrait": "so you can process higher tier materials like tungsten",
+    "fait": "Coils Nichrome : pour les métaux comme le tungstène",
+    "ligne": 24
+  },
+  "Q3813": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Keepingyourenerg-pXRqb1HyQYSjtHp9dt1xZg==.json",
+    "extrait": "Either you followed the NaK quests or you made a vacuum freezer to cool helium",
+    "fait": "Deux voies : le NaK, ou l’Helium refroidi au Vacuum Freezer",
+    "ligne": 24
+  },
+  "Q3814": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Fluorowhonow-EnwtQDaiQEWhwc7G6oJHWQ==.json",
+    "extrait": "is the industrial answer to Mica-based foils",
+    "fait": "Fluorophlogopite : remplaçant industriel du Mica, facultatif mais conseillé",
+    "ligne": 20
+  },
+  "Q3815": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/Cleanroom-AAAAAAAAAAAAAAAAAAADrA==.json",
+    "extrait": "you will be placing other machines",
+    "fait": "La Cleanroom accueille d’autres machines à l’intérieur",
+    "ligne": 20
+  },
+  "Q3816": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/Cleanroom-AAAAAAAAAAAAAAAAAAADrA==.json",
+    "extrait": "The cleanroom is a hollow multiblock between 3x4x3 and 15x15x15",
+    "fait": "Cleanroom creuse, de 3 × 4 × 3 à 15 × 15 × 15",
+    "ligne": 20
+  },
+  "Q3817": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/Cleanroom-AAAAAAAAAAAAAAAAAAADrA==.json",
+    "extrait": "The top layer is built out of Filter Machine Casings, except for the edges, which are Plascrete Blocks",
+    "fait": "Plafond en Filter Machine Casings, bords en Plascrete, contrôleur au centre",
+    "ligne": 20
+  },
+  "Q3818": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/Cleanroom-AAAAAAAAAAAAAAAAAAADrA==.json",
+    "extrait": "a single LV energy hatch suffices",
+    "fait": "Un seul Energy Hatch LV suffit",
+    "ligne": 20
+  },
+  "Q3819": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/Cleanroom-AAAAAAAAAAAAAAAAAAADrA==.json",
+    "extrait": "build a 5x5x5 room for now",
+    "fait": "Commencer par une pièce de 5 × 5 × 5",
+    "ligne": 20
+  },
+  "Q3820": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/AdvancedCircuits-AAAAAAAAAAAAAAAAAAADRg==.json",
+    "extrait": "Finally, the HV circuit! To make it, you need good integrated circuits",
+    "fait": "Premier circuit HV, accessible dès le MV",
+    "ligne": 24
+  },
+  "Q3821": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/IntegratedProces-AAAAAAAAAAAAAAAAAAAD-A==.json",
+    "extrait": "you get your first EV",
+    "fait": "Cette lignée donne les premiers circuits EV et IV ; Cleanroom exigée",
+    "ligne": 24
+  },
+  "Q3822": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/MainframesYourFi-AAAAAAAAAAAAAAAAAAAEyQ==.json",
+    "extrait": "Mainframes are the first IV Circuits you can make",
+    "fait": "Le Mainframe est le premier circuit IV",
+    "ligne": 20
+  },
+  "Q3823": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/HangoverFromAllT-AAAAAAAAAAAAAAAAAAAKsA==.json",
+    "extrait": "You need an HV Assembler and some molten polyethylene",
+    "fait": "SMD : Assembler HV et Polyethylene fondu",
+    "ligne": 24
+  },
+  "Q3824": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/HangoverFromAllT-AAAAAAAAAAAAAAAAAAAKsA==.json",
+    "extrait": "It might not be worth it to use SMD transistors until you have a steady supply",
+    "fait": "Transistors SMD : attendre une source régulière de Gallium",
+    "ligne": 24
+  },
+  "Q3825": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/BringMeMyVatofPo-AAAAAAAAAAAAAAAAAAADbA==.json",
+    "extrait": "You can use any type of coil to form the structure",
+    "fait": "Large Chemical Reactor : n’importe quel coil, sans bonus",
+    "ligne": 24
+  },
+  "Q3826": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AttheEndof-AAAAAAAAAAAAAAAAAAAAUQ==.json",
+    "extrait": "will come out as hot ingots that need to be cooled",
+    "fait": "Vacuum Freezer : refroidit les lingots chauds",
+    "ligne": 24
+  },
+  "Q3827": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/DistillationTowe-AAAAAAAAAAAAAAAAAAALrA==.json",
+    "extrait": "since each output needs its own height level to successfully be extracted",
+    "fait": "Distillation Tower : un étage par fraction",
+    "ligne": 24
+  },
+  "Q3828": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/DistillationTowe-AAAAAAAAAAAAAAAAAAALrA==.json",
+    "extrait": "the first DT you should build is a 5-block tall one",
+    "fait": "Première tour conseillée : 5 blocs de haut",
+    "ligne": 24
+  },
+  "Q3829": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/DistillationTowe-AAAAAAAAAAAAAAAAAAALrA==.json",
+    "extrait": "A max-height, 12-block tall DT can cost almost a dozen stacks of stainless to build",
+    "fait": "Tour de 12 blocs : presque une douzaine de stacks d’inox",
+    "ligne": 24
+  },
+  "Q3830": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/BringMeMyVatofPo-AAAAAAAAAAAAAAAAAAADbA==.json",
+    "extrait": "you can just pipe in and out fluids",
+    "fait": "Large Chemical Reactor : fluides par tuyaux, sans cellules",
+    "ligne": 24
+  },
+  "Q3831": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/BringMeMyVatofPo-AAAAAAAAAAAAAAAAAAADbA==.json",
+    "extrait": "LCR also counts as a cleanroom for any cleanroom recipes",
+    "fait": "Le Large Chemical Reactor compte comme une Cleanroom",
+    "ligne": 24
+  },
+  "Q3832": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/LetsGetCrackin-AAAAAAAAAAAAAAAAAAAC_g==.json",
+    "extrait": "The 16 coils form 2 vertical rings of 8 on either side of the controller",
+    "fait": "Oil Cracker : 16 coils ; la quête demande des coils Cupronickel",
+    "ligne": 24
+  },
+  "Q3833": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/CetaneBoostedDie-AAAAAAAAAAAAAAAAAAALwQ==.json",
+    "extrait": "has a fuel value of 1 million EU per bucket",
+    "fait": "Cetane-Boosted Diesel : 1 000 000 EU par seau, générateurs simples à 85 %",
+    "ligne": 20
+  },
+  "Q3834": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketFuel-AAAAAAAAAAAAAAAAAAADOw==.json",
+    "extrait": "You can either use Cetane-Boosted Diesel or make RP-1 rocket fuel",
+    "fait": "Fusées de tier 1 et 2 : Cetane-Boosted Diesel ou RP-1",
+    "ligne": 20
+  },
+  "Q3835": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/TheChurchofBenze-AAAAAAAAAAAAAAAAAAAHTQ==.json",
+    "extrait": "Benzene is renewable from trees",
+    "fait": "Le Benzene se renouvelle avec des arbres",
+    "ligne": 20
+  },
+  "Q3836": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/HowManyForestsDi-AAAAAAAAAAAAAAAAAAAK4g==.json",
+    "extrait": "get upgraded in HV, only in EV",
+    "fait": "Benzene : pas d’amélioration avant l’EV",
+    "ligne": 20
+  },
+  "Q3837": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/HVSteamTurbine-AAAAAAAAAAAAAAAAAAAFew==.json",
+    "extrait": "the final efficiency of HV Steam Turbines is 66%",
+    "fait": "Steam Turbine HV : 66 %, contre 85 % pour les autres générateurs",
+    "ligne": 24
+  },
+  "Q3838": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/DimensionalGoalM-AAAAAAAAAAAAAAAAAAAAog==.json",
+    "extrait": "You need IV circuits and the HV assembler to start the tab though",
+    "fait": "Chapitre Space Race : circuits IV et Assembler HV",
+    "ligne": 20
+  },
+  "Q3839": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/Tier1HeavyDutyPl-AAAAAAAAAAAAAAAAAAADLA==.json",
+    "extrait": "craft 37 of these plates",
+    "fait": "Fusée de tier 1 : 37 Heavy Duty Plates",
+    "ligne": 24
+  },
+  "Q3840": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier1-AAAAAAAAAAAAAAAAAAADKg==.json",
+    "extrait": "your first rocket is finally ready",
+    "fait": "Fusée de tier 1 : la liste des pièces est dans les objets demandés",
+    "ligne": 40
+  },
+  "Q3841": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketEngine-AAAAAAAAAAAAAAAAAAADLw==.json",
+    "extrait": "Better craft two, because the Moon lander also needs one",
+    "fait": "Deux moteurs : un pour la fusée, un pour le Lander",
+    "ligne": 20
+  },
+  "Q3842": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketLaunchPad-AAAAAAAAAAAAAAAAAAADNA==.json",
+    "extrait": "Build a 3x3 launch pad and place your rocket on top of it",
+    "fait": "Pas de tir de 3 × 3, ciel dégagé",
+    "ligne": 20
+  },
+  "Q3843": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/GasErUp-AAAAAAAAAAAAAAAAAAADNQ==.json",
+    "extrait": "To pump fuel into your rocket you need a fuel loader",
+    "fait": "Le Fuel Loader se pose contre le pas de tir",
+    "ligne": 20
+  },
+  "Q3844": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketFuel-AAAAAAAAAAAAAAAAAAADOw==.json",
+    "extrait": "a full rocket leaving from the Overworld should have enough fuel left to make it back",
+    "fait": "Un plein suffit normalement pour l’aller-retour lunaire",
+    "ligne": 20
+  },
+  "Q3845": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/OxygenMask-AAAAAAAAAAAAAAAAAAADNw==.json",
+    "extrait": "part of the system used to breathe on planets without oxygen",
+    "fait": "Oxygen Mask : pour respirer hors de l’Overworld",
+    "ligne": 24
+  },
+  "Q3846": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/OxygenGear-AAAAAAAAAAAAAAAAAAADNg==.json",
+    "extrait": "Oxygen gear is used to attach oxygen tanks to the oxygen mask",
+    "fait": "Oxygen Gear : relie les réservoirs au masque",
+    "ligne": 24
+  },
+  "Q3847": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/OxygenTanks-AAAAAAAAAAAAAAAAAAADOA==.json",
+    "extrait": "Up to two oxygen tanks can be worn at a time",
+    "fait": "Deux Oxygen Tanks au plus",
+    "ligne": 24
+  },
+  "Q3848": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/Parachute-AAAAAAAAAAAAAAAAAAADPg==.json",
+    "extrait": "A parachute is used to prevent death upon re-entry",
+    "fait": "Parachute : évite la mort au retour",
+    "ligne": 20
+  },
+  "Q3849": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/AreYouPrepared-AAAAAAAAAAAAAAAAAAAELA==.json",
+    "extrait": "If you die on the moon you will be returned to earth without your stuff",
+    "fait": "Mort sur la Lune : retour sans les affaires, sauf Soulbind",
+    "ligne": 20
+  },
+  "Q3850": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/AutoMiningHV-AAAAAAAAAAAAAAAAAAADpA==.json",
+    "extrait": "take one with you to the Moon to gather meteoric iron",
+    "fait": "Emporter un Miner HV sur la Lune",
+    "ligne": 20
+  },
+  "Q3851": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/MoonDayandNightt-AAAAAAAAAAAAAAAAAAAFpQ==.json",
+    "extrait": "The daytime on the moon lasts from a full moon to the next new moon",
+    "fait": "Jour lunaire : de la pleine lune à la nouvelle lune, 1 h 20",
+    "ligne": 20
+  },
+  "Q3852": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/FindBastnasiteMo-AAAAAAAAAAAAAAAAAAAGTA==.json",
+    "extrait": "EV motors need Neodymium",
+    "fait": "Neodymium pour les moteurs EV ; la Bastnasite est une bonne source de fluor",
+    "ligne": 20
+  },
+  "Q3853": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/FindSomeMeteoric-AAAAAAAAAAAAAAAAAAAFkg==.json",
+    "extrait": "Small meteoric iron is only from Y 50-70",
+    "fait": "Petits minerais de Meteoric Iron : Y 50 à 70, pour les plaques de tier 2",
+    "ligne": 20
+  },
+  "Q3854": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/MoonDungeon-AAAAAAAAAAAAAAAAAAAFmQ==.json",
+    "extrait": "the schematics for tier 2 rockets",
+    "fait": "Donjon lunaire : schéma de la fusée de tier 2",
+    "ligne": 35
+  },
+  "Q3855": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MassProcessing-AAAAAAAAAAAAAAAAAAAAEQ==/YouSmellLikeaDis-AAAAAAAAAAAAAAAAAAADAA==.json",
+    "extrait": "You Smell Like a Distillery",
+    "fait": "La quête de la Distillation Tower demande 39 casings en inox",
+    "ligne": 40
+  },
+  "Q3856": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/HVEnergyHatch-AAAAAAAAAAAAAAAAAAAHbw==.json",
+    "extrait": "You will probably want to make at least two",
+    "fait": "Energy Hatch HV : au moins deux",
+    "ligne": 34
+  },
+  "Q3857": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/Cleanroom-AAAAAAAAAAAAAAAAAAADrA==.json",
+    "extrait": "you can use Cable Diodes or Machine Hulls",
+    "fait": "Cable Diodes ou Machine Hulls pour traverser les murs",
+    "ligne": 20
+  },
+  "Q3858": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/HowtoGeneratePow-AAAAAAAAAAAAAAAAAAAACQ==/HVSteamTurbine-AAAAAAAAAAAAAAAAAAAFew==.json",
+    "extrait": "as you progress toward EV is a nightmare",
+    "fait": "Tout alimenter avec des turbines à vapeur simples : déconseillé",
+    "ligne": 24
+  },
+  "Q3859": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/SomeRareHighTier-AAAAAAAAAAAAAAAAAAAFgw==.json",
+    "extrait": "Proper Platinum processing is EV",
+    "fait": "Platine : traitement correct en EV, le reste du groupe en IV",
+    "ligne": 24
+  },
+  "Q3860": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/RFSolarPanel-AAAAAAAAAAAAAAAAAAAD6A==.json",
+    "extrait": "It outputs 10 RF/t",
+    "fait": "RF Solar Panel : 10 RF/t",
+    "ligne": 24
+  },
+  "Q3861": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/NASAWorkbench-AAAAAAAAAAAAAAAAAAAKuA==.json",
+    "extrait": "you can simply hold the completed rocket and those quests will autocomplete",
+    "fait": "Tenir la fusée finie valide les quêtes de pièces",
+    "ligne": 28
+  },
+  "Q3862": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/LetsGetCrackin-AAAAAAAAAAAAAAAAAAAC_g==.json",
+    "extrait": "you are going to need TONS of industrial TNT",
+    "fait": "Industrial TNT en grande quantité pour les fusées",
+    "ligne": 24
+  },
+  "Q3863": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/UsingAlltheFract-AAAAAAAAAAAAAAAAAAALuQ==.json",
+    "extrait": "you will need many buckets of it when making your first rocket",
+    "fait": "Toluene : nombreux seaux pour la première fusée",
+    "ligne": 20
+  },
+  "Q3864": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/Cleanroom-AAAAAAAAAAAAAAAAAAADrA==.json",
+    "extrait": "replace them with the new power tier",
+    "fait": "Changement de tension : remplacer Hulls et diodes",
+    "ligne": 20
+  },
+  "Q3865": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/UsingAlltheFract-AAAAAAAAAAAAAAAAAAALuQ==.json",
+    "extrait": "the Distillation Tower stops when it fills up",
+    "fait": "La tour s’arrête quand une sortie est pleine, sauf destruction activée",
+    "ligne": 20
+  },
+  "Q3866": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/DimensionalGoalM-AAAAAAAAAAAAAAAAAAAAog==.json",
+    "extrait": "hold a stack of Titanium Ingots to proceed",
+    "fait": "Partie sans fusée : un stack de Titanium Ingots",
+    "ligne": 20
+  },
+  "W3800": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.8.4%20to%202.9.0.md",
+    "titre": "Changelog 2.8.4 vers 2.9.0 (DreamAssemblerXXL)",
+    "consulte": "2026-12-23",
+    "fait": "Transistors SMD en HV, Fluid Canner fusionné avec le Canner, Lubricant au circuit 2, machines Galacticraft sur le réseau EU"
+  },
+  "W3801": {
+    "url": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/master/releases/changelogs/changelog%20from%202.9.2%20to%202.9.3.md",
+    "titre": "Changelog 2.9.2 vers 2.9.3 (DreamAssemblerXXL)",
+    "consulte": "2026-12-23",
+    "fait": "IC2 Coolant Cell retirée des recettes"
+  }
+}
