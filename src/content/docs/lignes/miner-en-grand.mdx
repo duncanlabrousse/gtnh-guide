@@ -1,0 +1,260 @@
+---
+title: Miner en grand
+description: "D'où vient le minerai de la HV à l'UV en GTNH 2.9.3 : trouver un filon, Miner simple, Ore Drilling Plant, Void Miner, cultures, et le retour vers le tri de la base."
+---
+
+import Flux from '../../../components/Flux.astro';
+import Schema from '../../../components/Schema.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : remplir ta ligne de minerais sans creuser toi-même, de la HV à l'UV.
+- **Tier conseillé** : Miner HV pour un filon, Ore Drilling Plant en EV pour une région, Void Miner en fin de LuV ou en ZPM.
+- **Prérequis** : une [ligne de minerais](/lignes/minerais/) qui suit le débit, et du Lubricant pour les foreuses.
+- **À retenir** : en EV, un Miner HV creuse un filon plus vite qu'une foreuse à deux hatches HV. La foreuse gagne par sa zone et par ses sous-produits.
+
+## Quelle voie choisir
+
+<Flux id="flux-minage-choix" legende="Le choix dépend du métal, puis du nombre de filons à vider." />
+
+Une culture ne remplace pas tout : elle ne couvre que quelques métaux. Pour le reste, il te faut un filon. <Conseil />
+
+## Trouver le filon
+
+Les filons suivent une grille : un tous les 3 chunks.<Ref id="Q16408" /> La méthode, la carte et les prospecteurs portables sont dans [NEI et quêtes](/methode/nei-et-quetes/). Voici ce qui s'y ajoute.
+
+| Outil | Zone lue | Source |
+|---|---|---|
+| Advanced Seismic Prospector HV | 9 × 9 chunks | <Ref id="C19650" /> |
+| Advanced Seismic Prospector EV | 11 × 11 chunks | <Ref id="C19649" /> |
+| Electric Prospector | selon son tier et son matériau, dès le LuV | <Ref id="Q19601" /> |
+
+Le Seismic Prospector consomme des explosifs et écrit sur un Data Stick.<Ref id="C18118" />
+Pour savoir quelle planète porte ton minerai, lis [Espace](/progression/espace/) et [Dimensions et boss](/mods/dimensions-et-boss/).
+
+### Combien contient un filon
+
+Un filon compte 9 couches.<Ref id="C19646" /> Il mesure 16 blocs de côté, plus un tirage au hasard de chaque côté.<Ref id="C19645" />
+
+| Filon | Minerais, environ | Miner HV | Ore Drilling Plant à 3 s | Drilling Fluid |
+|---|---|---|---|---|
+| Tungstate ou PlatinumChrome | 1 800 | 1 h | 1 h 30 | 3 600 000 L |
+| Bauxite | 3 000 | 1 h 40 | 2 h 30 | 6 000 000 L |
+| Naquadah | 4 800 | 2 h 40 | 4 h | 9 600 000 L |
+
+*Estimation : moyenne de 60 filons tirés avec les formules du code, pour un filon entier dans la roche.*<Ref id="C19644 C19645 C19646" /> Un filon coupé par une grotte ou par le vide en contient moins.
+*Calcul : minerais × 2 s ou × 3 s ; minerais × 2 000 L.*
+
+## Les Miners simples
+
+| Miner | Zone | Temps par bloc | Énergie | Raw Ore par minerai |
+|---|---|---|---|---|
+| LV | 17 × 17 | 8 s | 8 EU/t | 1,33 |
+| MV | 33 × 33 | 4 s | 32 EU/t | 1,75 |
+| HV | 49 × 49 | 2 s | 128 EU/t | 2,2 |
+
+*Zone, temps et énergie : lus dans le code.*<Ref id="C7517 C19637 C19638" /> La dernière colonne vient de la fortune, égale au tier de la machine.<Ref id="C19640 C19641 C19642" />
+*Calcul en HV : le bonus vaut 0, 0, 1, 2 ou 3, soit 1,2 en moyenne ; 1 + 1,2 = 2,2.*
+
+Un Raw Ore donne ensuite 2 Crushed Ore au Macerator, ou plus selon le minerai.<Ref id="C7400" /> Un Miner HV vaut donc environ **7 900 Crushed Ore par heure**.
+*Calcul : 3 600 ÷ 2 = 1 800 minerais ; 1 800 × 2,2 × 2 = 7 920.*
+
+- **Vide ses deux cases de sortie.** Si l'une est occupée, il s'arrête.<Ref id="C19639" />
+- **Charge son chunk.** Il ne le fait pas lui-même.<Ref id="Q19600" />
+- **Au fond**, il s'éteint et remonte ses tuyaux.<Ref id="C19643" /> Déplace-le alors vers le filon suivant.
+
+## Les Ore Drilling Plants
+
+### Ce que fait chaque modèle
+
+| Modèle | Casing | Vitesse EV | Vitesse IV | Vitesse LuV |
+|---|---|---|---|---|
+| I | Solid Steel<Ref id="C19625" /> | 3 s | 1,5 s | 0,75 s |
+| II | Stable Titanium<Ref id="C19626" /> | 2,5 s | 1,25 s | 0,6 s |
+| III | Robust Tungstensteel<Ref id="C19627" /> | 2 s | 1 s | 0,5 s |
+| IV | Mining Osmiridium<Ref id="C19628" /> | trop faible<Ref id="C7513" /> | 0,75 s | 0,35 s |
+| **Énergie** | | **768 EU/t** | **3 072 EU/t** | **12 288 EU/t** |
+
+*Calcul : 960, 800, 640 ou 480 ticks ÷ 2 puissance tier ; énergie = 3 × 4 puissance tier. EV = 4, IV = 5, LuV = 6.*<Ref id="C19600 C19601 C19602 C19603 C19604 C19605" />
+
+La machine sort **un minerai par cycle**.<Ref id="C19610" /> Les tiers de fabrication, les zones et les hatches minimum sont dans [Ligne de minerais](/lignes/minerais/).
+
+**Deux hatches égales valent le tier du dessus.** La vitesse suit le tier du courant,<Ref id="Q19602" /> et les tensions s'additionnent.<Ref id="C19606 C19607" /> Deux Energy Hatches HV donnent la vitesse EV ; deux EV donnent la vitesse IV. *Calcul : 2 × 512 = 1 024 V, au-dessus de la HV.*
+C'est utile au début de l'EV : une Energy Hatch EV demande déjà du Tungstensteel.<Ref id="C4054 C4060 C4061" />
+
+:::caution[Pas avant ton premier tungstène]
+La recette du modèle I demande 4 Tungsten Gears.<Ref id="C19629" /> *Calcul : 4 × 4 = 16 lingots de Tungsten.*<Ref id="C19630" /> Passe par l'End Stone d'abord : voir [Tungstène](/lignes/tungstene/). En attendant, le Miner HV fait le travail.
+:::
+
+### Ce qui sort de la foreuse
+
+- **Du Crushed Ore**, 1 à 4 fois la quantité normale.<Ref id="C19608" /> Le jeu annonce « environ 3 fois ».<Ref id="C7515" /> La moyenne du code est de 2,5. *Calcul : (1 + 2 + 3 + 4) ÷ 4.*
+- **Le premier sous-produit à chaque minerai.** La chance de 10 % ne décide que du multiplicateur.<Ref id="C7404 C19609" /> Un Macerator normal ne le donne qu'une fois sur dix.
+- **De la poudre de roche à chaque minerai**, du type de la pierre : Stone, Moon, Mars, Endstone.<Ref id="C19609 C19656" /> Prévois sa sortie, sinon elle remplit tout.
+
+Pour un minerai ordinaire, la foreuse donne **6 000 Crushed Ore par heure** à 3 s, et 12 000 avec deux hatches EV.
+*Calcul : 1 200 minerais × 2 × 2,5 = 6 000.*
+
+### Les consommables
+
+| Consommable | Quantité | Comment l'obtenir |
+|---|---|---|
+| Drilling Fluid | 2 000 L par minerai, au moins<Ref id="C7514" /> | Mixer LV : 5 Water Cells, 1 Stone Dust, 20 L de Lubricant, soit 5 000 L en 3,2 s<Ref id="C19631 C19632 C19633 C19634" /> |
+| Mining Pipe | 1 par bloc de profondeur | Extruder MV, forme Tiny Pipe : 1 Tiny Stainless Steel Fluid Pipe donne 8 Mining Pipes<Ref id="C19635 C19636" /> |
+
+- **Un Mixer LV suffit** à une foreuse à 3 s. *Calcul : 5 000 ÷ 3,2 = 1 562 L/s, pour 667 L/s demandés.*
+- **Un minerai coûte 8 L de Lubricant.** *Calcul : 20 × 2 000 ÷ 5 000.* Un filon de Bauxite en demande 24 000 L.
+- **Un Super Tank IV plein couvre 16 000 minerais.** *Calcul : 32 000 000 ÷ 2 000.*<Ref id="C2101" /> Il garde son contenu quand tu le démontes.<Ref id="C19651" /> Remplis-le à la base, puis emporte-le.
+
+Les Mining Pipes vont dans le contrôleur ou dans un Input Bus. Ils reviennent à la fin.<Ref id="C19657" />
+
+### Monter un poste en EV
+
+<Schema id="poste-forage-ev" legende="Le réseau vert est le sous-réseau de tri de la base, prolongé par le pont. Les deux Energy Hatches HV donnent la vitesse EV." />
+
+1. **Place le contrôleur près d'un coin de chunk**, au-dessus de la région à vider. Le centre de la zone est le coin de chunk le plus proche.<Ref id="C19612" />
+2. **Monte la base** : 3 × 3 blocs, contrôleur au milieu de la face avant.<Ref id="C19624" /> Il faut 5 à 7 casings et 15 frames d'acier.<Ref id="C19622 C19623" />
+3. **Garde un casing simple au centre de la base** : le tuyau descend par là.
+4. **Pose les hatches** autour : une ou deux Energy Hatches, Input Hatch, Output Bus, Maintenance Hatch.<Ref id="C19607" />
+5. **Couvre le tout.** La pluie et les météores l'abîment.<Ref id="C7520" />
+6. **Règle la zone au tournevis avant de lancer.** En marche, elle refuse.<Ref id="C19615" />
+7. **Pose une ancre** sur son chunk. Voir plus bas.
+8. **Laisse les Energy Hatches se remplir, puis démarre.** Sans réserve, la machine s'éteint. *Calcul avec deux hatches HV : 512 + 4 × 1 024 = 4 608 EU.*<Ref id="C19616" />
+
+**Aucun Programmed Circuit à mettre.** Les réglages se font à l'outil :
+
+| Outil | Effet |
+|---|---|
+| Tournevis | Taille de la zone<Ref id="C7519" /> |
+| Fer à souder, face avant | Mode chunk activé ou coupé<Ref id="C19620" /> |
+| Wire Cutters | Cobblestone à la place du minerai, ou non<Ref id="C19619" /> |
+
+**Tu dois voir** : les tuyaux descendent, puis du Crushed Ore arrive dans l'Output Bus.
+
+### La fin du filon
+
+La foreuse vide d'abord son propre chunk en descendant. Au fond, elle passe les autres chunks un par un.<Ref id="C19611" />
+La zone maximale du modèle I fait 6 × 6 chunks,<Ref id="C7506" /> soit jusqu'à 4 emplacements de filon. *Calcul : 36 ÷ 9.*
+
+Quand tout est vide, elle remonte ses tuyaux et s'arrête avec le message « Drill has exhausted all resources ».<Ref id="C19613 C19614" /> Démonte-la et change de région. Un Metrics Transmitter Cover te prévient depuis la base, même d'une autre dimension.<Ref id="Q14210" />
+
+## Quand le Void Miner prend le relais
+
+Le Void Miner I demande un Ore Drilling Plant IV et 36 vis d'Europium.<Ref id="C7518 C10317" /> Or cette foreuse IV se fabrique en tension ZPM.<Ref id="C7505" /> Il tourne en LuV,<Ref id="C10312" /> mais compte plutôt sur lui en **fin de LuV ou en ZPM**. <Conseil />
+Le montage et les gaz sont dans [Espace](/progression/espace/).
+
+Il tire au sort dans toute la dimension. Les deux minerais principaux d'une veine ont son poids entier, les deux autres un huitième.<Ref id="C19647" /> NEI affiche le poids total.<Ref id="C19648" />
+
+| Cible | Dimension | Part du tirage | Avec du Neon, par heure |
+|---|---|---|---|
+| Ilmenite | Moon | 14,5 % | 4 180 minerais |
+| Naquadah | Venus | 5,2 % | 1 490 minerais |
+| Scheelite et Tungstate | Ganymede | 2,4 % | 690 minerais |
+| Platinum | Ganymede | 0,8 % | 240 minerais |
+
+*Calcul : 2 × 4 × 3 600 = 28 800 minerais par heure avec du Neon.*<Ref id="C10310 C10311" />
+*Parts : Ilmenite (80 + 16 + 80 ÷ 8) ÷ 730 ; Naquadah (30 + 30 + 30 ÷ 8 + 8) ÷ 1 390 ; Scheelite et Tungstate (10 + 10 + 10 ÷ 8 + 8) ÷ 1 220 ; Platinum 10 ÷ 1 220.*<Ref id="C10220 C10222 C10223 C10224 C10225" /> Les 8 sont les petits minerais. Les totaux sont la somme du code : compare-les à NEI.
+
+**Ce que ça change** : un métal rare reste rare. Pour lui, garde une foreuse sur son filon. <Conseil />
+
+## Comparer par matériau, de l'EV à l'IV
+
+| Métal | Filon | Culture, ferme EV | Autre voie | Mon choix |
+|---|---|---|---|---|
+| **Titane** | Bauxite et Ilmenite sur la Lune<Ref id="C4032 C4036" /> | Titania, 16 400 feuilles/h | Abeille : 384 L de Phthalic Acid par minerai<Ref id="C13066" /> | Un filon, multiplié par Titania |
+| **Aluminium** | Bauxite sur la Lune<Ref id="C4036" /> | Bauxia, 34 200 feuilles/h | | Le même filon que le titane |
+| **Tungstène** | Mars, Deimos<Ref id="C10222" /> | Scheelinium, 8 200 feuilles/h | End Stone à la Centrifuge<Ref id="C4025" /> | End Stone, puis Mars, puis Scheelinium |
+| **Platine** | End Asteroids, poids 5<Ref id="C10221" /> | Platina, 3 500 feuilles/h | Sous-produit du Nickel<Ref id="C7448" /> | La [ligne de platine](/lignes/platine/), puis Platina |
+| **Naquadah** | End Asteroids, Venus, Titan<Ref id="C10220" /> | Stargatium, en IV<Ref id="C7833 C7875" /> | Abeille, en IV<Ref id="C13073" /> | Une foreuse sur le filon |
+
+*Les débits des fermes viennent de [Industrial Farm](/cultures/automatiser/), avec engrais et statistiques 31/31/31.* Les choix sont des avis. <Conseil />
+
+**Une feuille multiplie ton filon.** 1 feuille et 1 minerai broyé donnent 4 minerais purifiés.<Ref id="C7883 C7884" /> Une heure de foreuse I nourrit donc 24 000 minerais purifiés, avec 6 000 feuilles. *Calcul : 6 000 × 4.* Une seule ferme Titania EV suffit largement. Les graines sont dans [Graines](/cultures/graines/).
+
+## Ramener le minerai à la base
+
+<Flux id="flux-minage-chemin" legende="Le pont prolonge le sous-réseau de tri, pas le réseau principal." />
+
+| Situation | Moyen | Tier |
+|---|---|---|
+| Même dimension, plus de 64 blocs | Long Distance Item Pipeline<Ref id="Q14507 C14454" /> | voir [Logistique](/mods/logistique/) |
+| Même dimension, réseau ME | Wireless Connector<Ref id="C20" /> | HV<Ref id="C19353" /> |
+| Autre dimension, un seul filon | Un petit réseau ME sur place, puis tu rapportes la cellule | EV |
+| Autre dimension, en continu | Quantum Bridge<Ref id="Q1100" /> | HV pour les blocs<Ref id="C19351 C19352" /> |
+| Autre dimension, plus tard | Ender Chest, par Thaumcraft | IV<Ref id="Q14501 C19655" /> |
+
+**Pour un seul filon, la cellule suffit.** Un filon de Bauxite donne environ 15 000 Crushed Ore. *Calcul : 3 000 × 5.* Une cellule 16k contient environ 130 000 objets.<Ref id="C404 C402" /> *Calcul : 16 × 1 024 × 8 = 131 072, moins les octets réservés par type.*
+
+**Avec le pont, suis cet ordre :**
+
+1. Remplace l'Output Bus par un **Output Bus (ME)**. Il prend un canal et existe dès l'EV.<Ref id="C800 C806 C828" />
+2. Relie-le au Quantum Bridge. Le montage est dans [Relier des bases](/ae2/relier-des-bases/).
+3. À la base, branche l'autre anneau sur le **sous-réseau de tri**, jamais sur le réseau principal. Le tri est dans [Ligne de minerais](/lignes/minerais/).
+4. Le Crushed Ore est déjà broyé : il va droit au lavage.<Ref id="Q7411" />
+5. Envoie la poudre de roche au rebut. Garde un peu de Stone Dust pour le Drilling Fluid.
+
+Si le tri est plein, la foreuse s'arrête de creuser sans rien perdre, tant que sa protection contre la perte reste activée.<Ref id="C19621" />
+
+## Énergie et chunks sur place
+
+### Le courant
+
+| Poste | Consommation |
+|---|---|
+| Miner HV | 128 EU/t<Ref id="C19638" /> |
+| Ore Drilling Plant, vitesse EV | 768 EU/t<Ref id="C19605" /> |
+| Les deux anneaux du Quantum Bridge | environ 1 980 EU/t<Ref id="C50 C12 C13" /> |
+
+**Le pont coûte plus que la foreuse.** Ne le monte que pour plusieurs filons. <Conseil />
+
+- **Au début** : un générateur sur place et son carburant en tank. Voir [Quelle énergie choisir](/energie/choisir/).
+- **Avec le pont** : un P2P Tunnel EU envoie le courant de la base. Il se fait au Circuit Assembler MV et perd 5 % de la tension.<Ref id="C19652 C19653 C19654" /> Le livre de quêtes prévoit des P2P à travers le pont ;<Ref id="Q1103" /> pour l'EU entre deux dimensions, teste-le avant de partir.
+- **En ZPM** : le Miniature Wormhole Generator relie deux dimensions.<Ref id="Q10274" />
+
+### Les chunks
+
+La foreuse charge **le chunk qu'elle creuse, pas le sien**.<Ref id="Q7405 C19617 C19618" /> Si son chunk se décharge, elle s'arrête. Il faut donc une ancre, qui couvre aussi le générateur et l'anneau.
+
+- **Personal Anchor** : chargée tant que tu es connecté.<Ref id="Q1115" />
+- **Passive Anchor** : chargée jusqu'au redémarrage du serveur.<Ref id="Q16608" />
+- **World Anchor** : toujours chargée, mais désactivée sur les serveurs officiels.<Ref id="Q1113 Q1114" />
+
+Les carburants et les durées sont dans [Relier des bases](/ae2/relier-des-bases/).
+
+## Recommandé
+
+<Recommande>
+- **Un Miner HV par filon isolé**, avec un Personal Anchor. Pas de Drilling Fluid, peu de courant. <Conseil />
+- **Une foreuse I avec deux hatches HV** dès ton premier tungstène.<Ref id="C19606 C19629" />
+- **Une foreuse pour les minerais à bon premier sous-produit** : il sort à chaque fois.<Ref id="C19609" />
+- **Un Super Tank IV de Drilling Fluid** rempli avant le départ.<Ref id="C2101 C19651" />
+- **Un Metrics Transmitter Cover** sur chaque foreuse lointaine.<Ref id="Q7408" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Une foreuse sans ancre.** Elle s'arrête quand tu t'éloignes.<Ref id="Q7405" />
+- **Le pont sur le réseau principal.** La poudre de roche et le minerai brut rempliraient tes cellules. <Conseil />
+- **Élever l'abeille Titanium pour le titane.** Elle demande de l'acide, alors que multiplier un minerai avec Titania ne demande que de l'eau.<Ref id="C13066 C7885" />
+- **Attendre le Void Miner pour le platine ou le tungstène.** Leur part du tirage est faible.<Ref id="C19647" />
+- **L'Astro Miner.** Il perd la moitié du minerai ou plus.<Ref id="Q10252" />
+</AEviter>
+
+## Pièges et pannes
+
+- **La foreuse s'éteint dès le départ.** Ses hatches n'ont pas assez de réserve. Attends, puis relance.<Ref id="C19616" />
+- **« Drill has exhausted all resources » trop tôt.** La zone est réglée trop petite, ou centrée sur le mauvais coin de chunk.<Ref id="C19612 C19613" />
+- **La zone ne change pas au tournevis.** Arrête d'abord la machine.<Ref id="C19615" />
+- **Rien n'avance après un redémarrage du serveur.** Son chunk n'est plus chargé. Retourne sur place ou pose une World Anchor.<Ref id="C19617 C19618" />
+- **La sortie est pleine de poudre de roche.** Il manque un filtre de rebut dans le tri.<Ref id="C19656" />
+- **Le Miner simple reste immobile.** Une de ses cases de sortie est occupée.<Ref id="C19639" />
+
+## Sources
+
+<Sources />

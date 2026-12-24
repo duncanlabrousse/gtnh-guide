@@ -1,0 +1,583 @@
+{
+  "C19700": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (aPlayer.isSneaking() && CoverRegistry.isCover(tCurrentItem)) {",
+    "fait": "Poser une cover : accroupi, clic droit avec la cover",
+    "ligne": 1469
+  },
+  "C19701": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "if (aPlayer.isSneaking() && GTUtility.isStackInList(tCurrentItem, GregTechAPI.sCrowbarList)) {",
+    "fait": "Retirer une cover : accroupi, clic droit au crowbar",
+    "ligne": 1488
+  },
+  "C19702": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "} else if (aPlayer.isSneaking()) { // Sneak click, no tool -> open cover config if possible.",
+    "fait": "Ouvrir les réglages : accroupi, clic droit main vide",
+    "ligne": 1666
+  },
+  "C19703": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "toggleStrongRedstone(wrenchingSide) ? \"GT5U.chat.machine.redstone_output_set.strong\"",
+    "fait": "Soldering iron : bascule la sortie redstone de la face entre faible et forte",
+    "ligne": 1623
+  },
+  "C19705": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/behaviors/BehaviourCoverTool.java",
+    "extrait": "} else if (targetCover.getCoverID() == copiedCoverId) {",
+    "fait": "Copy/Paste tool : ne colle que sur une cover du même type",
+    "ligne": 94
+  },
+  "C19706": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/behaviors/BehaviourCoverTool.java",
+    "extrait": "double useCost = isCopyMode ? 100.0D : 25.00;",
+    "fait": "Copy/Paste tool : accroupi copie pour 100 EU, debout colle pour 25 EU",
+    "ligne": 68
+  },
+  "C19707": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "ItemList.Tool_Cover_Copy_Paste.get",
+    "fait": "Cover Copy/Paste tool : recette à l’établi",
+    "ligne": 4986
+  },
+  "C19708": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverControlsWork.java",
+    "extrait": "if (coverable.getCoverAtSide(tSide) instanceof CoverControlsWork) {",
+    "fait": "Une seule Machine Controller Cover par machine",
+    "ligne": 30
+  },
+  "C19709": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverControlsWork.java",
+    "extrait": "coverData = State.DISABLED.ordinal();",
+    "fait": "Safe Mode : après un arrêt critique, la cover passe en Disable machine",
+    "ligne": 118
+  },
+  "C19710": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/shutdown/ShutDownReasonRegistry.java",
+    "extrait": "SimpleShutDownReason.ofCritical(\"power_loss\");",
+    "fait": "Manque de courant : arrêt critique",
+    "ligne": 51
+  },
+  "C19711": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/shutdown/ShutDownReasonRegistry.java",
+    "extrait": "SimpleShutDownReason.ofNormal(\"no_repair\");",
+    "fait": "Défaut de maintenance : arrêt normal, pas critique",
+    "ligne": 76
+  },
+  "C19712": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "if (mMaxProgresstime > 0 && doRandomMaintenanceDamage()) {",
+    "fait": "Une recette en cours continue, même machine désactivée",
+    "ligne": 837
+  },
+  "C19713": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "stopMachine(ShutDownReasonRegistry.POWER_LOSS);",
+    "fait": "Un multibloc sans assez de courant s’arrête et perd sa recette",
+    "ligne": 1086
+  },
+  "C19714": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverDoesWork.java",
+    "extrait": "signal = inverted == (mProgress.getMaxProgress() == 0) ? 0 : 15;",
+    "fait": "Activity Detector, mode Machine idle : 15 quand aucune recette ne tourne",
+    "ligne": 80
+  },
+  "C19715": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverDoesWork.java",
+    "extrait": "signal = inverted == mProgress.isAllowedToWork() ? 0 : 15;",
+    "fait": "Activity Detector, mode Machine enabled : 15 quand la machine a le droit de travailler",
+    "ligne": 78
+  },
+  "C19716": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverDoesWork.java",
+    "extrait": "int tScale = mProgress.getMaxProgress() / 15;",
+    "fait": "Activity Detector, mode Recipe progress : la recette est découpée en 15 parts",
+    "ligne": 82
+  },
+  "C19717": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverEUMeter.java",
+    "extrait": "redstoneSignal = (byte) (1 + (14 * stored) / capacity);",
+    "fait": "Energy Detector : signal de 1 à 14 selon la réserve, 0 à vide, 15 à plein",
+    "ligne": 138
+  },
+  "C19718": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverEUMeter.java",
+    "extrait": "} else if (!inverted && stored < threshold) {",
+    "fait": "Energy Detector normal : aucun signal sous le seuil",
+    "ligne": 148
+  },
+  "C19719": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverEUMeter.java",
+    "extrait": "if (inverted && stored >= threshold) {",
+    "fait": "Energy Detector inversé : aucun signal à partir du seuil",
+    "ligne": 146
+  },
+  "C19720": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverEUMeter.java",
+    "extrait": "return buffer.getStoredEnergy()[0];",
+    "fait": "Energy Detector, type EU stored : compte les batteries d’un Battery Buffer",
+    "ligne": 277
+  },
+  "C19721": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverEUMeter.java",
+    "extrait": "type = EnergyType.UNIVERSAL_STORAGE;",
+    "fait": "Energy Detector : type Universal par défaut",
+    "ligne": 42
+  },
+  "C19722": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtility.java",
+    "extrait": "signal = (byte) (1 + (14 * used) / max);",
+    "fait": "Fluid et Item Detector : même échelle, 0 à vide et 15 à plein",
+    "ligne": 3806
+  },
+  "C19723": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtility.java",
+    "extrait": "} else if (!inverted && used < threshold) {",
+    "fait": "Fluid et Item Detector normaux : aucun signal sous le seuil",
+    "ligne": 3816
+  },
+  "C19724": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTUtility.java",
+    "extrait": "if (inverted && used >= threshold) {",
+    "fait": "Fluid et Item Detector inversés : aucun signal à partir du seuil",
+    "ligne": 3814
+  },
+  "C19725": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverItemMeter.java",
+    "extrait": "if (mte instanceof MTEDigitalChestBase dc) {",
+    "fait": "Item Detector : lit le vrai contenu d’un Super Chest",
+    "ligne": 106
+  },
+  "C19726": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverNeedMaintainance.java",
+    "extrait": "if (mTileEntity instanceof MTEMultiBlockBase multi) {",
+    "fait": "Needs Maintenance : ne marche que sur un contrôleur de multibloc",
+    "ligne": 76
+  },
+  "C19727": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.interact.desc.need_maint_count=Emit if %s Maintenance Needed%s",
+    "fait": "Needs Maintenance : nombre de pannes réglable",
+    "ligne": 1395
+  },
+  "C19728": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverIOBase.java",
+    "extrait": "if (machine.isAllowedToWork() != this.coverData % 6 < 4) {",
+    "fait": "Pump et Conveyor conditionnels : ils suivent l’état du bloc qui les porte",
+    "ligne": 92
+  },
+  "C19729": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverFluidRegulator.java",
+    "extrait": "this.speed = 0;",
+    "fait": "Fluid Regulator : débit nul à la pose",
+    "ligne": 46
+  },
+  "C19730": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverShutter.java",
+    "extrait": "return ShutterMode.OPEN_IF_ENABLED;",
+    "fait": "Shutter : ouvert si la machine est activée, par défaut",
+    "ligne": 32
+  },
+  "C19731": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.cover.shutter.tooltip=Blocks Inventory/Tank Side. Use together with Machine Controller.",
+    "fait": "Shutter : à combiner avec un Machine Controller",
+    "ligne": 6048
+  },
+  "C19732": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Cover_Shutter.get(1L))",
+    "fait": "Shutter Module Cover : 1 Drain Module Cover et 1 plaque de fer, fonte ou aluminium",
+    "ligne": 308
+  },
+  "C19733": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.FluidFilter.get(1L))",
+    "fait": "Fluid Filter Cover : 1 Shutter et 1 circuit LV",
+    "ligne": 586
+  },
+  "C19734": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.ItemFilterCover.get(1L))",
+    "fait": "Item Filter Cover : 1 Shutter, 1 circuit LV et 1 Item Filter",
+    "ligne": 597
+  },
+  "C19735": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".itemOutputs(ItemList.FluidRegulator_EV.get(1))",
+    "fait": "Fluid Regulator EV : 1 Electric Pump EV et 2 circuits EV, Assembler EV",
+    "ligne": 788
+  },
+  "C19736": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/covers/CoverOverflowValve.java",
+    "extrait": "if (fluid != null && fluid.amount > overflowPoint)",
+    "fait": "Overflow Valve : ne détruit que ce qui dépasse le point réglé",
+    "ligne": 161
+  },
+  "C19737": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/covers/CoverOverflowValve.java",
+    "extrait": "this.voidingRate = maxOverflowPoint / 10;",
+    "fait": "Overflow Valve : détruit par défaut un dixième du maximum à chaque passage",
+    "ligne": 41
+  },
+  "C19738": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/items/MetaGeneratedGregtechItems.java",
+    "extrait": "registerOverflowValveCover(GregtechItemList.Cover_Overflow_Valve_HV, 5, 4_096_000);",
+    "fait": "Overflow Valve HV : point réglable jusqu’à 4 096 000 L",
+    "ligne": 384
+  },
+  "C19739": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/items/MetaGeneratedGregtechItems.java",
+    "extrait": "registerOverflowValveCover(GregtechItemList.Cover_Overflow_Valve_MV, 5, 512_000);",
+    "fait": "Overflow Valve MV : point réglable jusqu’à 512 000 L",
+    "ligne": 383
+  },
+  "C19740": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesTiered.java",
+    "extrait": ".itemOutputs(GregtechItemList.Cover_Overflow_Valve_HV.get(1))",
+    "fait": "Overflow Valve HV : 2 Electric Pumps HV, 2 Electric Motors HV, 4 plaques de Tantalum Carbide",
+    "ligne": 674
+  },
+  "C19741": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachinesTiered.java",
+    "extrait": ".itemOutputs(GregtechItemList.Cover_Overflow_Valve_MV.get(1))",
+    "fait": "Overflow Valve MV : 2 Electric Pumps MV, 2 Electric Motors MV, 4 plaques d’Eglin Steel",
+    "ligne": 661
+  },
+  "C19742": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/covers/CoverOverflowValve.java",
+    "extrait": "if (tile instanceof MTEBasicTank fluidTank) {",
+    "fait": "Overflow Valve : marche sur les tanks et les hatches, et sur un tuyau relié",
+    "ligne": 176
+  },
+  "C19743": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/covers/CoverOverflowValve.java",
+    "extrait": "if (overflowPoint == 0 || voidingRate == 0) return;",
+    "fait": "Overflow Valve : un point ou un débit nul la désactive",
+    "ligne": 172
+  },
+  "C19744": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "OrePrefixes.ring.get(Materials.AnyRubber), 'X', OrePrefixes.rotor.get(Materials.StainlessSteel), 'S',",
+    "fait": "Electric Pump EV : 1 Electric Motor EV, 1 rotor et 1 vis de Stainless Steel, 1 anneau de caoutchouc, 1 câble Aluminium, 1 tuyau Titanium",
+    "ligne": 4813
+  },
+  "C19745": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "OrePrefixes.cableGt01.get(Materials.Gold), 'R', OrePrefixes.plate.get(Materials.AnyRubber) });",
+    "fait": "Conveyor Module HV : 2 Electric Motors HV, 1 câble Gold, 6 plaques de caoutchouc",
+    "ligne": 4838
+  },
+  "C19746": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem01.java",
+    "extrait": "new Object[] { \"CCC\", \"MSM\", \"PES\", 'S', OrePrefixes.stick.get(Materials.Titanium), 'M',",
+    "fait": "Robot Arm EV : 2 Electric Motors EV, 1 Electric Piston EV, 1 circuit EV, 2 tiges de Titanium, 3 câbles Aluminium",
+    "ligne": 4872
+  },
+  "C19747": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverRedstoneTransmitterExternal.java",
+    "extrait": "GregTechAPI.sWirelessRedstone.put(getMapFrequency(), aInputRedstone);",
+    "fait": "Transmitter simple : une seule valeur par fréquence, le dernier écrase les autres",
+    "ligne": 29
+  },
+  "C19748": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverRedstoneWirelessBase.java",
+    "extrait": "public static final int MAX_CHANNEL = 65535;",
+    "fait": "Sans fil simple : fréquences de 0 à 65 535",
+    "ligne": 31
+  },
+  "C19749": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverRedstoneWirelessBase.java",
+    "extrait": "this.frequency + (this.privateChannel ? MAX_CHANNEL + 1 : 0)",
+    "fait": "Sans fil simple : le mode privé décale la fréquence, sans tenir compte du joueur",
+    "ligne": 173
+  },
+  "C19750": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/redstone/CoverAdvancedWirelessRedstoneBase.java",
+    "extrait": ".computeIfAbsent(uuid == null ? \"null\" : uuid.toString(), (k) -> new ConcurrentHashMap<>())",
+    "fait": "Sans fil avancé : le mode privé est lié au joueur",
+    "ligne": 67
+  },
+  "C19751": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/redstone/CoverAdvancedWirelessRedstoneBase.java",
+    "extrait": "this.frequency = \"0\";",
+    "fait": "Sans fil avancé : fréquence 0, publique, à la pose",
+    "ligne": 39
+  },
+  "C19752": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/redstone/CoverAdvancedRedstoneReceiverBase.java",
+    "extrait": "this.mode = GateMode.AND;",
+    "fait": "Advanced Redstone Receiver : porte AND par défaut",
+    "ligne": 26
+  },
+  "C19753": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/redstone/CoverAdvancedWirelessRedstoneBase.java",
+    "extrait": ".reduce(false, (signalA, signalB) -> signalA || signalB) ? 15 : 0);",
+    "fait": "Porte OR : 15 dès qu’un émetteur est allumé, 0 sans émetteur",
+    "ligne": 141
+  },
+  "C19754": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/redstone/CoverAdvancedWirelessRedstoneBase.java",
+    "extrait": ".reduce(true, (signalA, signalB) -> signalA && signalB) ? 15 : 0);",
+    "fait": "Porte AND : 15 si tous les émetteurs sont allumés, et aussi sans aucun émetteur",
+    "ligne": 129
+  },
+  "C19755": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "Turns Machines ON/OFF wirelessly\\nDoes NOT include Logic Gates, will only accept a single signal source!",
+    "fait": "Wireless Machine Controller Cover : un seul émetteur, et seulement de la famille avancée",
+    "ligne": 6080
+  },
+  "C19756": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.cover.advanced_wireless_controller.tooltip=Turns Machines ON/OFF wirelessly\\nIncludes Logic Gates",
+    "fait": "Advanced Wireless Machine Controller Cover : portes logiques",
+    "ligne": 6082
+  },
+  "C19757": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverWirelessController.java",
+    "extrait": "private State state = State.DISABLED;",
+    "fait": "Wireless Machine Controller Cover : coupe la machine dès la pose",
+    "ligne": 39
+  },
+  "C19758": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/GTProxy.java",
+    "extrait": "GregTechAPI.sAdvancedWirelessRedstone.clear();",
+    "fait": "L’arrêt du serveur efface les signaux sans fil",
+    "ligne": 913
+  },
+  "C19759": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/redstone/CoverWirelessMaintenanceDetector.java",
+    "extrait": "this.mode = MaintenanceMode.ONE_ISSUE;",
+    "fait": "Wireless Needs Maintenance : signal dès la première panne, par défaut",
+    "ligne": 35
+  },
+  "C19760": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem02.java",
+    "extrait": ".itemOutputs(ItemList.Cover_AdvancedRedstoneTransmitter.get(1L))",
+    "fait": "Advanced Redstone Transmitter : 1 Redstone Transmitter et 1 circuit EV, Assembler MV",
+    "ligne": 3653
+  },
+  "C19761": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem02.java",
+    "extrait": ".itemOutputs(ItemList.Cover_AdvancedRedstoneReceiver.get(1L))",
+    "fait": "Advanced Redstone Receiver : 1 Redstone Receiver et 1 circuit EV, Assembler MV",
+    "ligne": 3662
+  },
+  "C19762": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem02.java",
+    "extrait": ".itemOutputs(ItemList.Cover_WirelessController.get(1L))",
+    "fait": "Wireless Machine Controller Cover : 1 Machine Controller Cover et 1 Sensor EV, Assembler MV",
+    "ligne": 3669
+  },
+  "C19763": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem02.java",
+    "extrait": ".itemOutputs(ItemList.Cover_AdvancedWirelessController.get(1L))",
+    "fait": "Advanced Wireless Machine Controller Cover : 1 Wireless Machine Controller Cover et 1 Advanced Redstone Receiver",
+    "ligne": 3676
+  },
+  "C19764": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem02.java",
+    "extrait": ".itemOutputs(ItemList.Cover_WirelessFluidDetector.get(1L))",
+    "fait": "Wireless Fluid Detector Cover : 1 Fluid Detector Cover et 1 Emitter EV",
+    "ligne": 3683
+  },
+  "C19765": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/items/MetaGeneratedItem02.java",
+    "extrait": ".itemOutputs(ItemList.Cover_WirelessNeedsMaintainance.get(1L))",
+    "fait": "Wireless Needs Maintenance Cover : 1 Needs Maintenance Cover et 1 Emitter EV",
+    "ligne": 3697
+  },
+  "C19766": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptProjectRed.java",
+    "extrait": ".circuit(11).itemOutputs(getModItem(ProjectRedIntegration.ID, \"projectred.integration.gate\", 1, 12))",
+    "fait": "RS Latch : 1 Circuit Plate, 4 Conductive Plates, 2 Anodes, 2 Cathodes, Assembler LV",
+    "ligne": 1983
+  },
+  "C19767": {
+    "depot": "projectred",
+    "fichier": "src/main/scala/mrtjp/projectred/integration/gatepartseq.scala",
+    "extrait": "var output = shiftMask(stateInput, 1)",
+    "fait": "RS Latch : chaque entrée allume sa propre sortie, et la garde",
+    "ligne": 189
+  },
+  "C19768": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEBasicGenerator.java",
+    "extrait": "return getBaseMetaTileEntity().isAllowedToWork() ? V[mTier] : 0L;",
+    "fait": "Un générateur désactivé ne sort plus d’EU",
+    "ligne": 163
+  },
+  "C19769": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeBoilerBase.java",
+    "extrait": "GTLog.writeExplosionLog(this, \"Boiler had no water\");",
+    "fait": "Large Boiler : explosion si l’eau manque pendant la chauffe",
+    "ligne": 437
+  },
+  "C19770": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeBoilerBase.java",
+    "extrait": "this.mMaxProgresstime = 1;",
+    "fait": "Large Boiler : il travaille par pas d’un tick",
+    "ligne": 394
+  },
+  "C19771": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeBoilerTitanium.java",
+    "extrait": "public static final int EUT_GENERATED = 4800;",
+    "fait": "Large Titanium Boiler : 4 800 EU/t",
+    "ligne": 11
+  },
+  "C19772": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "public static final int STEAM_PER_WATER = 160;",
+    "fait": "1 L d’eau donne 160 L de vapeur",
+    "ligne": 426
+  },
+  "C19773": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInput.java",
+    "extrait": "return 8000 * (1 << mTier);",
+    "fait": "Input Hatch : 8 000 L, doublés à chaque tier",
+    "ligne": 211
+  },
+  "C19774": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchOutput.java",
+    "extrait": "return 8000 * (1 << mTier);",
+    "fait": "Output Hatch : 8 000 L, doublés à chaque tier",
+    "ligne": 313
+  },
+  "C19775": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeBoilerBase.java",
+    "extrait": "int tGeneratedEU = GTUtility.safeInt(this.lEUt * 2L * this.mEfficiency / 10000L);",
+    "fait": "Large Boiler : la vapeur vaut deux fois l’EU/t affiché, à pleine chauffe",
+    "ligne": 425
+  },
+  "C19776": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/automation/PartLevelEmitter.java",
+    "extrait": "if (!this.getProxy().isActive()) {",
+    "fait": "Level Emitter hors réseau : aucun signal",
+    "ligne": 169
+  },
+  "C19777": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/covers/CoverArm.java",
+    "extrait": "private boolean export;",
+    "fait": "Robot Arm : sens Export désactivé à la pose",
+    "ligne": 29
+  },
+  "C19778": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/covers/CoverOverflowValve.java",
+    "extrait": "return 5;",
+    "fait": "Overflow Valve : un passage tous les 5 ticks",
+    "ligne": 193
+  },
+  "C19779": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/blocks/BlockMachines.java",
+    "extrait": "public boolean isNormalCube(IBlockAccess aWorld, int aX, int aY, int aZ) {",
+    "fait": "Une machine GregTech n’est pas un bloc plein : elle ne conduit pas la redstone",
+    "ligne": 231
+  },
+  "C19780": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/BaseMetaTileEntity.java",
+    "extrait": "final ForgeDirection effectiveSide = !hasCoverAtSide(side) ? wrenchingSide : side;",
+    "fait": "Une cover se pose sur la face visée par la grille, même cachée",
+    "ligne": 1461
+  },
+  "C19781": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/common/covers/CoverOverflowValve.java",
+    "extrait": "this.overflowPoint = maxOverflowPoint;",
+    "fait": "Overflow Valve : le point de trop-plein vaut le maximum à la pose",
+    "ligne": 40
+  },
+  "Q19701": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TipsandTricks-AAAAAAAAAAAAAAAAAAAALA==/AutomatingPowerO-AAAAAAAAAAAAAAAAAAAGdg==.json",
+    "extrait": "When set to Strong it can go through a casing, but not hatches, buses, or other blocks",
+    "fait": "Signal fort : il traverse un casing, pas un hatch ni un bus",
+    "ligne": 28
+  },
+  "Q19700": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/TipsandTricks-AAAAAAAAAAAAAAAAAAAALA==/AutomatingPowerO-AAAAAAAAAAAAAAAAAAAGdg==.json",
+    "extrait": "30 percent of capacity and OFF strength to about 90 percent",
+    "fait": "Seuils conseillés : marche à 30 %, arrêt vers 90 %",
+    "ligne": 28
+  }
+}

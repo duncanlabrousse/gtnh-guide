@@ -1,0 +1,300 @@
+---
+title: Covers et redstone
+description: Piloter et protéger ses machines GregTech dans GTNH 2.9.3. Covers utiles, recettes, réglages, signaux, sans fil, Level Emitters et six montages avec leurs seuils et leurs pannes.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : arrêter une machine au bon moment, démarrer les générateurs seuls, être prévenu d'une panne.
+- **Tier conseillé** : détecteurs dès le LV, sans fil dès l'EV. <Conseil />
+- **Prérequis** : un Assembler, un crowbar, un screwdriver. Un réseau AE2 pour le premier montage.
+- **À retenir** : règle tes machines pour qu'elles s'arrêtent quand le signal disparaît. Un câble coupé ou un serveur redémarré ne cause alors aucun dégât. <Conseil />
+
+## Quelle cover choisir
+
+<Flux id="flux-covers-choix" legende="Un signal part d'un détecteur et finit sur une Machine Controller Cover. Le sans fil évite le câble." />
+
+### Commander et surveiller
+
+La plaque est au choix en fer, en fonte ou en aluminium pour les cinq premières.
+
+| Cover | Assembler | Recette | Rôle |
+|---|---|---|---|
+| **Machine Controller Cover** | LV | 1 levier, 1 plaque<Ref id="C14240" /> | Autorise ou interdit le travail |
+| **Activity Detector Cover** | LV | 1 torche de redstone, 1 plaque<Ref id="C14241" /> | Dit si la machine travaille |
+| **Fluid Detector Cover** | LV | 1 plaque de pression en fer, 1 plaque<Ref id="C14242" /> | Mesure le fluide |
+| **Item Detector Cover** | LV | 1 plaque de pression en or, 1 plaque<Ref id="C14243" /> | Mesure les objets |
+| **Energy Detector Cover** | LV | 1 EU-Reader, 1 plaque<Ref id="C14244" /> | Mesure l'énergie |
+| **Needs Maintenance Cover** | LV | 1 Emitter MV, 1 plaque d'aluminium<Ref id="C14245" /> | Signale une panne de multibloc |
+
+### Déplacer, filtrer, fermer
+
+Le débit de chaque tier est dans [Transporter objets et fluides](/mods/logistique/). Voici le tier utile en EV.
+
+| Cover | Fabrication | Ce qu'elle fait |
+|---|---|---|
+| **Electric Pump EV** | Établi : 1 Electric Motor EV, rotor, vis, anneau, câble, tuyau<Ref id="C19744" /> | 2 048 L par tick<Ref id="C14436" /> |
+| **Conveyor Module HV** | Établi : 2 Electric Motors HV, 1 câble Gold, 6 plaques de caoutchouc<Ref id="C19745" /> | 64 objets par seconde<Ref id="C14440" /> |
+| **Robot Arm EV** | Établi : 2 Electric Motors EV, 1 Electric Piston EV, 1 circuit EV<Ref id="C19746" /> | Vise une case précise<Ref id="C14443" /> |
+| **Fluid Regulator EV** | Assembler EV : 1 Electric Pump EV, 2 circuits EV<Ref id="C19735" /> | Débit exact, réglé à la main |
+| **Overflow Valve MV** | Assembler MV : 2 Electric Pumps MV, 2 Electric Motors MV, 4 plaques d'Eglin Steel<Ref id="C19741" /> | Détruit le fluide au-dessus d'un point |
+| **Shutter Module Cover** | Assembler LV : 1 Drain Module Cover, 1 plaque<Ref id="C19732" /> | Ferme une face |
+| **Fluid Filter Cover** | Assembler LV : 1 Shutter, 1 circuit LV<Ref id="C19733" /> | Laisse passer un fluide choisi |
+| **Item Filter Cover** | Assembler LV : 1 Shutter, 1 circuit LV, 1 Item Filter<Ref id="C19734" /> | Laisse passer un objet choisi |
+
+### Le sans fil
+
+Il existe deux familles, et **elles ne se parlent pas**.<Ref id="C19755" />
+
+| | Simple | Avancée |
+|---|---|---|
+| Fréquence | Un nombre de 0 à 65 535<Ref id="C19748" /> | Un texte, comme « maintenance » |
+| Plusieurs émetteurs | Le dernier écrase les autres<Ref id="C19747" /> | Portes AND, OR, NAND, NOR<Ref id="C19752 C19753" /> |
+| Mode privé | Commun à tous les joueurs<Ref id="C19749" /> | Lié à ton compte<Ref id="C19750" /> |
+
+Prends la famille avancée dès l'EV. <Conseil /> Toutes ces recettes passent dans un Assembler MV :
+
+| Cover | Recette |
+|---|---|
+| **Advanced Redstone Transmitter** | 1 Redstone Transmitter, 1 circuit EV<Ref id="C19760" /> |
+| **Advanced Redstone Receiver** | 1 Redstone Receiver, 1 circuit EV<Ref id="C19761" /> |
+| **Wireless Machine Controller Cover** | 1 Machine Controller Cover, 1 Sensor EV<Ref id="C19762" /> |
+| **Advanced Wireless Machine Controller Cover** | La précédente, 1 Advanced Redstone Receiver<Ref id="C19763" /> |
+| **Wireless Fluid Detector** | 1 Fluid Detector Cover, 1 Emitter EV<Ref id="C19764" /> |
+| **Wireless Needs Maintenance** | 1 Needs Maintenance Cover, 1 Emitter EV<Ref id="C19765" /> |
+
+Le Transmitter simple demande lui-même un Emitter EV, le Receiver simple un Sensor EV.<Ref id="C14246 C14247" />
+
+## Poser, régler, copier
+
+1. **Pose** : accroupi, clic droit avec la cover en main.<Ref id="C19700" /> Une face porte une seule cover.
+2. **Vise la bonne face.** Une grille apparaît sur le bloc. Le centre désigne la face visée, un bord désigne la face voisine, même cachée par un casing.<Ref id="C19780" />
+3. **Règle** : accroupi, clic droit main vide.<Ref id="C19702" />
+4. **Retire** : accroupi, clic droit au crowbar.<Ref id="C19701" />
+
+La face avant d'un contrôleur de multibloc refuse toute cover.<Ref id="C18933" /> Passe par un bord de la grille.
+
+**Copier un réglage.** Le Cover Copy/Paste tool se fait à l'établi : 6 plaques d'aluminium, 1 Data Stick, 1 Computer Monitor Cover, 1 batterie MV au lithium.<Ref id="C19707" />
+
+1. Accroupi, clic droit sur la cover modèle : il copie, pour 100 EU.<Ref id="C19706" />
+2. Debout, clic droit sur chaque cible : il colle, pour 25 EU.<Ref id="C19706" />
+
+La cible doit déjà porter une cover du même type.<Ref id="C19705" /> La fréquence sans fil est copiée aussi.
+
+## Lire et inverser un signal
+
+Un signal de redstone va de 0 à 15. Les détecteurs de fluide, d'objets et d'énergie suivent la même échelle :
+
+| Contenu | Signal normal | Signal inversé |
+|---|---|---|
+| Vide | 0 | 15 |
+| Entre les deux | 1 à 14 | 14 à 1 |
+| Plein | 15 | 0 |
+
+*Calcul : 1 + 14 × contenu ÷ capacité, arrondi en dessous. Inversé : 15 moins ce résultat.*<Ref id="C19717 C19722" />
+
+Le **seuil** coupe une partie de cette échelle. Zéro le désactive.<Ref id="C2133" />
+
+- **Normal** : aucun signal sous le seuil.<Ref id="C19718 C19723" />
+- **Inversé** : aucun signal à partir du seuil.<Ref id="C19719 C19724" />
+
+La Machine Controller Cover ne regarde pas la force : 1 ou 15, c'est un signal.<Ref id="C1035" /> Mais la poudre de redstone perd un point par bloc. Un tank à 10 % donne 2, et le signal meurt au bout de deux blocs. Utilise un Redstone Conduit, qui ne perd rien.<Ref id="Q14509" />
+*Calcul : 1 + 14 × 0,1 = 2,4, arrondi à 2.*
+
+**Chaque détecteur a son piège :**
+
+- **Energy Detector** : sur un Battery Buffer, choisis le type **EU stored**. Lui seul compte les batteries.<Ref id="C19720 C12078" /> À la pose, il est sur Universal.<Ref id="C19721" />
+- **Activity Detector** : trois modes. **Machine idle** émet quand rien ne tourne,<Ref id="C19714" /> **Machine enabled** quand la machine a le droit de travailler,<Ref id="C19715" /> **Recipe progress** suit la recette de 0 à 15.<Ref id="C19716" />
+- **Item Detector** : il lit bien un Super Chest entier.<Ref id="C19725" />
+- **Needs Maintenance** : uniquement sur un contrôleur de multibloc.<Ref id="C19726" /> Tu choisis le nombre de pannes qui déclenche.<Ref id="C19727" />
+
+### Ce que fait la Machine Controller Cover
+
+- **Une seule par machine.**<Ref id="C19708" />
+- **Elle laisse finir la recette en cours.** Elle empêche seulement la suivante.<Ref id="C19712" />
+- **Elle agit sur le bloc qui la porte.** Sur un multibloc, pose-la donc sur le contrôleur, pas sur un hatch.
+- **Sans signal, une cover neuve arrête la machine** : elle est en **Enable with Redstone**. La version sans fil coupe aussi, car elle est posée en position désactivée.<Ref id="C19757" />
+- **La retirer rallume la machine.**<Ref id="C14251" />
+
+Avec **Safe Mode**, un arrêt critique fait passer la cover en **Disable machine**.<Ref id="C14250 C19709" /> Après l'incident, remets toi-même le mode et le Safe Mode. Un manque de courant est critique, un défaut de maintenance ne l'est pas.<Ref id="C19710 C19711" />
+
+### Pump, Conveyor, Regulator et Shutter
+
+- **Pump et Conveyor** ont un mode **Use Machine Processing State** : ils suivent l'état du bloc qui les porte.<Ref id="C19728" /> Avec une Machine Controller Cover sur ce même bloc, tu obtiens une pompe commandée par redstone.
+- **Robot Arm** : à la pose, il prend au lieu de donner.<Ref id="C19777" /> Règle le sens et les cases dans l'interface.
+- **Fluid Regulator** : son débit vaut 0 à la pose, donc rien ne bouge.<Ref id="C19729" /> Un débit positif sort le fluide, un débit négatif le fait entrer.<Ref id="C5508" />
+- **Shutter** : ouvert quand la machine est activée, fermé sinon.<Ref id="C19730" /> Il s'utilise avec une Machine Controller Cover sur le même bloc.<Ref id="C19731" />
+
+### Amener le signal à un contrôleur
+
+Une machine GregTech ne conduit pas la redstone comme un bloc plein.<Ref id="C19779" /> Un casing, si.<Ref id="Q19701" />
+
+- **Vers le contrôleur** : pose la cover sur une face qui touche un casing, et amène le signal contre ce casing.
+- **Depuis le contrôleur** : passe la sortie en fort avec un Soldering Iron.<Ref id="C19703" /> Le signal traverse alors un casing, pas un hatch ni un bus.<Ref id="Q19701" />
+
+Le sans fil évite tout cela.
+
+## Montage 1 : arrêter une ligne quand le stock est plein
+
+Pour une seule machine, suis [Stocks minimum](/ae2/stocks-minimum/). Voici la version pour toute une ligne.
+
+1. **Pose un ME Level Emitter** sur un câble du réseau, face à la première machine. Règle le produit, le seuil **10 000**, et **Emit when levels are below the limit**.<Ref id="C1017" />
+2. **Pose un Advanced Redstone Transmitter** sur la face que l'émetteur touche. Fréquence : `ligne-1`, en privé.
+3. **Pose une Wireless Machine Controller Cover** sur chaque machine. Même fréquence, privé, mode **Enable with Redstone**, avec **Safe Mode**.
+4. **Vérifie** : baisse le seuil sous ton stock actuel. Toute la ligne s'arrête à la fin des recettes en cours.
+
+À 10 000, le signal tombe et la ligne s'arrête. Un émetteur sans courant ou sans canal n'émet rien non plus : la ligne s'arrête au lieu de déborder.<Ref id="C19776 C27" />
+
+**Panne la plus probable** : la fréquence. Chaque cover neuve est sur « 0 », en public.<Ref id="C19751" /> Une seule oubliée, et sa machine écoute autre chose.
+
+## Montage 2 : démarrer les générateurs quand la batterie baisse
+
+Avec un seul seuil, les générateurs s'allument et s'éteignent sans arrêt. Il en faut deux : c'est l'**hystérésis**. Le livre de quêtes conseille 30 % et 90 %.<Ref id="Q19700" />
+
+<Flux id="flux-covers-hysteresis" legende="La RS Latch retient le dernier ordre reçu. Entre les deux seuils, rien ne change." />
+
+<Schema id="covers-hysteresis" legende="Les deux détecteurs sont sur deux faces du buffer. La sortie de la RS Latch commande tous les générateurs." />
+
+La **RS Latch** de ProjectRed mémorise un état. Elle se fait dans un Assembler LV : 1 Circuit Plate, 4 Conductive Plates, 2 Anodes, 2 Cathodes.<Ref id="C19766" />
+
+Exemple avec un Huge Battery Buffer EV et 16 Quad Cell Lithium Batteries :<Ref id="C12203 C12210" />
+
+| Cover sur le buffer | Type | Mode | Seuil | Envoie |
+|---|---|---|---|---|
+| Energy Detector 1 | EU stored | Inversé | 30 720 000 | L'ordre de marche |
+| Energy Detector 2 | EU stored | Normal | 92 160 000 | L'ordre d'arrêt |
+
+*Calcul : 16 × 6 400 000 = 102 400 000 EU. × 0,3 = 30 720 000. × 0,9 = 92 160 000.*
+
+1. **Pose les deux détecteurs** sur deux faces libres et règle-les.
+2. **Relie chacun à un côté de la RS Latch**, par deux lignes de Redstone Conduit qui ne se touchent pas.
+3. **Trouve la bonne sortie.** Chaque entrée allume sa propre sortie, et la garde.<Ref id="C19767" /> Essaie d'abord avec deux leviers.
+4. **Mène la sortie « marche »** à une Machine Controller Cover sur chaque générateur, en **Enable with Redstone**.
+5. **Vérifie** : sous 30 % les générateurs partent, à 90 % ils s'arrêtent.
+
+Un générateur désactivé ne donne plus d'EU, même s'il lui en reste.<Ref id="C19768" /> Garde donc une vraie réserve sous le seuil bas.
+
+**Panne la plus probable** : le type **Universal** laissé en place. Le détecteur ignore alors les batteries, et la latch ne bascule pas au bon moment.
+
+## Montage 3 : couper avant un accident
+
+### La chaudière sans eau
+
+Un Large Boiler qui chauffe sans eau explose.<Ref id="C19769" /> Il travaille tick par tick : une fois coupé, il cesse aussitôt de consommer de l'eau.<Ref id="C19770" />
+
+<Schema id="covers-chaudiere" legende="Le détecteur est sur l'Input Hatch, pas sur le tank. Il voit aussi un tuyau bouché ou une pompe arrêtée." />
+
+1. **Donne à l'eau une Input Hatch EV**, qui contient 128 000 L.<Ref id="C19773" />
+2. **Pose un Wireless Fluid Detector** sur cette hatch : normal, seuil **64 000**, fréquence `eau-chaudiere`, privé.
+3. **Pose une Wireless Machine Controller Cover** sur le contrôleur : même fréquence, **Enable with Redstone**, avec **Safe Mode**.
+4. **Vérifie avant de chauffer** : coupe l'arrivée d'eau, sans combustible. Sous 64 000 L, le contrôleur doit passer en désactivé.
+
+Un Large Titanium Boiler boit au plus 60 L par tick à pleine chauffe. Il te reste donc au moins 53 secondes de marge.<Ref id="C19771 C19772 C19775" />
+*Calculs : 8 000 × 2⁴ = 128 000 L. 4 800 × 2 ÷ 160 = 60 L par tick. 64 000 ÷ 60 ÷ 20 = 53 s.*
+
+**Panne la plus probable** : le détecteur posé sur le grand tank. Le tank est plein, la hatch est vide, et la chaudière explose quand même.
+
+### Le multibloc sans courant
+
+Un multibloc qui manque de courant s'arrête et perd sa recette.<Ref id="C19713" /> Coupe-le avant.
+
+1. **Pose un Energy Detector** sur la batterie : **EU stored**, normal, seuil **10 240 000**, soit 10 % de l'exemple précédent.
+2. **Mène le signal** à une Machine Controller Cover sur chaque multibloc cher, en **Enable with Redstone** avec **Safe Mode**.
+3. **Compare le seuil à ta recette la plus longue.** À 8 192 EU/t, cette réserve tient 62 secondes.
+
+*Calcul : 10 240 000 ÷ 8 192 ÷ 20 = 62,5 s.*
+
+**Panne la plus probable** : une recette plus longue que la réserve. La cover empêche la suivante, elle n'arrête pas celle en cours.<Ref id="C19712" /> Monte le seuil.
+
+## Montage 4 : une alarme de maintenance centrale
+
+1. **Pose un Wireless Needs Maintenance** sur le contrôleur de chaque multibloc. Il émet dès la première panne.<Ref id="C19759" />
+2. **Donne à tous la même fréquence** : `maintenance`, en privé.
+3. **Au poste de commande, pose un Advanced Redstone Receiver** sur un LV Machine Hull, avec la même fréquence.
+4. **Passe-le en OR Gate.** Il est en AND à la pose.<Ref id="C19752" />
+5. **Colle une Redstone Lamp** ou une Howler Alarm contre cette face.<Ref id="Q14218" />
+
+Un seul multibloc en panne allume la lampe.<Ref id="C19753" /> Pour savoir lequel, donne une fréquence et une lampe à chaque salle. <Conseil />
+
+**Panne la plus probable** : le Receiver resté en AND. La lampe attend alors que tous les multiblocs soient en panne.<Ref id="C19754" />
+
+## Montage 5 : l'arrêt général d'un atelier
+
+<Schema id="covers-arret-general" legende="Le levier commande l'atelier. La lampe du montage 4 partage le même LV Machine Hull. Rien ne relie le poste aux multiblocs." />
+
+1. **Pose un Advanced Redstone Transmitter** sur un LV Machine Hull, contre un bloc qui porte un levier. Fréquence : `atelier`, en privé.
+2. **Pose une Wireless Machine Controller Cover** sur chaque machine : `atelier`, privé, **Enable with Redstone**, avec **Safe Mode**.
+3. **Vérifie** : levier levé, tout travaille. Levier baissé, tout s'arrête après la recette en cours.
+
+L'arrêt du serveur efface les signaux sans fil.<Ref id="C19758" /> Avec **Enable with Redstone**, l'atelier attend simplement que le poste soit chargé. Avec **Disable with Redstone**, il repartirait sans ton accord.
+
+**Une machine qui dépend aussi d'un stock** : prends une Advanced Wireless Machine Controller Cover en AND.<Ref id="C19756" /> Mets sur sa fréquence deux émetteurs : le Level Emitter du montage 1 et un second Transmitter contre le levier.
+
+**Panne la plus probable** : une porte AND sans aucun émetteur vaut 15.<Ref id="C19754" /> Après un redémarrage, elle peut autoriser le travail tant que les émetteurs ne sont pas chargés. Garde le poste dans un chunk chargé.
+
+## Montage 6 : le débordement de fluide
+
+Une Overflow Valve détruit ce qui dépasse un point, et jamais ce qui est dessous.<Ref id="C19736" /> Elle marche sur un tank, un hatch ou un tuyau relié.<Ref id="C19742" />
+
+| Bloc | Contenance | Valve | Point à régler |
+|---|---|---|---|
+| Output Hatch EV | 128 000 L<Ref id="C19774" /> | MV, 512 000 L au plus<Ref id="C19739" /> | **100 000** |
+| Super Tank I | 4 000 000 L<Ref id="Q17002" /> | HV, 4 096 000 L au plus<Ref id="C19738" /> | **3 600 000** |
+
+1. **Pose la valve** sur une face du bloc.
+2. **Écris le point** dans l'interface. Garde le débit de destruction par défaut.
+3. **Vérifie** : le niveau monte, dépasse un peu le point, puis y revient.
+
+La valve MV détruit alors jusqu'à 204 800 L par seconde.<Ref id="C19737 C19778" />
+*Calcul : 512 000 ÷ 10 = 51 200 L tous les 5 ticks, soit 4 fois par seconde.*
+
+La valve HV demande 2 Electric Pumps HV, 2 Electric Motors HV et 4 plaques de Tantalum Carbide.<Ref id="C19740" />
+
+**Panne la plus probable** : le point laissé au maximum de la valve.<Ref id="C19781" /> Sur une Output Hatch EV, 512 000 L n'arrivent jamais : rien n'est détruit et la Distillation Tower se bloque. Un point ou un débit à 0 désactive aussi la valve.<Ref id="C19743" />
+
+## Recommandé
+
+<Recommande>
+- **Enable with Redstone partout**, pour qu'un signal perdu arrête la machine. <Conseil />
+- **Safe Mode sur chaque multibloc cher.**<Ref id="C14250" />
+- **Des fréquences en mots et en privé** : `eau-chaudiere`, `ligne-1`, `atelier`. <Conseil />
+- **Un Cover Copy/Paste tool** dès la troisième machine identique.<Ref id="C19705" />
+- **Un essai à la main** de chaque sécurité, avant de lui confier une machine. <Conseil />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Mélanger les deux familles sans fil.** Un Redstone Transmitter simple ne commande pas une Wireless Machine Controller Cover.<Ref id="C19755" />
+- **Plusieurs Transmitters simples sur une fréquence.** Un seul gagne.<Ref id="C19747" />
+- **Le mode privé simple sur un serveur** : les autres joueurs le partagent.<Ref id="C19749" />
+- **Protéger une chaudière par le seul niveau du grand tank.** <Conseil />
+- **Un seul seuil pour des générateurs.** Ils clignotent. <Conseil />
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause | Solution |
+|---|---|---|
+| La machine s'arrête dès que tu poses la cover | Mode **Enable with Redstone** sans signal<Ref id="C1035" /> | Amène le signal ou change de mode |
+| La machine reste coupée après une panne de courant | Safe Mode a joué<Ref id="C19709" /> | Remets le mode et Safe Mode |
+| La machine perd ses objets en boucle | Sans Safe Mode, la cover la rallume<Ref id="Q16217" /> | Active Safe Mode |
+| Le détecteur émet, la machine ne réagit pas | Signal trop faible en bout de câble | Redstone Conduit<Ref id="Q14509" /> ou sans fil |
+| Impossible de poser la cover sur le contrôleur | Face avant<Ref id="C18933" /> | Clique sur un bord de la grille<Ref id="C19780" /> |
+| Le Copy/Paste tool ne colle rien | Cible sans cover, ou d'un autre type<Ref id="C19705" /> | Pose d'abord la même cover |
+| Le Fluid Regulator ne bouge rien | Débit à 0<Ref id="C19729" /> | Écris un débit |
+| Le sans fil ne répond plus après un redémarrage | L'émetteur n'est pas chargé<Ref id="C19758" /> | Charge son chunk |
+
+Une fréquence perdue se retrouve avec le Redstone Sniffer, décrit dans [Ordinateurs et contrôle](/mods/ordinateurs/).
+
+## Sources
+
+<Sources />

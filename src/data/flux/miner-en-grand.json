@@ -1,0 +1,179 @@
+{
+  "flux-minage-choix": {
+    "titre": "Quelle voie pour ton minerai",
+    "alt": "On part du métal voulu. S’il a une culture à feuilles, la ferme passe devant ; sinon on cherche le filon, puis on choisit le Miner HV pour un seul filon, l’Ore Drilling Plant pour plusieurs, et le Void Miner dès que ses pièces sont prêtes.",
+    "noeuds": {
+      "m": {
+        "t": "Métal voulu",
+        "g": "entree"
+      },
+      "c": {
+        "t": "Une culture ?",
+        "s": "titane, tungstène",
+        "g": "choix"
+      },
+      "f": {
+        "t": "Industrial Farm",
+        "s": "feuilles en continu",
+        "g": "sortie"
+      },
+      "v": {
+        "t": "Void Miner prêt ?",
+        "s": "après la foreuse IV",
+        "g": "choix"
+      },
+      "vm": {
+        "t": "Void Miner",
+        "s": "sans filon à chercher",
+        "g": "sortie"
+      },
+      "p": {
+        "t": "Prospecter",
+        "s": "carte et sismique"
+      },
+      "k": {
+        "t": "Combien de filons ?",
+        "g": "choix"
+      },
+      "h": {
+        "t": "Miner HV",
+        "s": "128 EU/t",
+        "g": "sortie"
+      },
+      "o": {
+        "t": "Ore Drilling Plant",
+        "s": "768 EU/t",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "m",
+        "c"
+      ],
+      [
+        "c",
+        "f",
+        "oui"
+      ],
+      [
+        "c",
+        "v",
+        "non"
+      ],
+      [
+        "v",
+        "vm",
+        "oui"
+      ],
+      [
+        "v",
+        "p",
+        "non"
+      ],
+      [
+        "p",
+        "k"
+      ],
+      [
+        "k",
+        "h",
+        "un seul"
+      ],
+      [
+        "k",
+        "o",
+        "plusieurs"
+      ]
+    ]
+  },
+  "flux-minage-chemin": {
+    "titre": "Le chemin du minerai",
+    "alt": "La foreuse reçoit le courant, les tuyaux et le Drilling Fluid, puis livre du Crushed Ore à l’Output Bus (ME). Le Quantum Bridge l’amène au sous-réseau de tri, qui ne rend au réseau principal que des poussières finies.",
+    "noeuds": {
+      "e": {
+        "t": "Énergie",
+        "s": "768 EU/t",
+        "g": "entree"
+      },
+      "d": {
+        "t": "Drilling Fluid",
+        "s": "2 000 L par minerai",
+        "g": "entree"
+      },
+      "t": {
+        "t": "Mining Pipes",
+        "s": "1 par bloc de fond",
+        "g": "entree"
+      },
+      "o": {
+        "t": "Ore Drilling Plant",
+        "s": "sur le filon"
+      },
+      "b": {
+        "t": "Output Bus (ME)",
+        "s": "1 canal"
+      },
+      "q": {
+        "t": "Quantum Bridge",
+        "s": "deux anneaux chargés"
+      },
+      "s": {
+        "t": "Sous-réseau de tri",
+        "s": "filtres par forme"
+      },
+      "l": {
+        "t": "Lavage et suite"
+      },
+      "r": {
+        "t": "Coffre de rebut",
+        "s": "poudre de roche",
+        "g": "sortie"
+      },
+      "p": {
+        "t": "Réseau principal",
+        "s": "poussières finies",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "e",
+        "o"
+      ],
+      [
+        "d",
+        "o"
+      ],
+      [
+        "t",
+        "o"
+      ],
+      [
+        "o",
+        "b",
+        "Crushed Ore"
+      ],
+      [
+        "b",
+        "q"
+      ],
+      [
+        "q",
+        "s"
+      ],
+      [
+        "s",
+        "l"
+      ],
+      [
+        "s",
+        "r"
+      ],
+      [
+        "l",
+        "p"
+      ]
+    ]
+  }
+}

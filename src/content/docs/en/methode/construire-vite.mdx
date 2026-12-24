@@ -1,0 +1,262 @@
+---
+title: Build fast
+description: Hologram projector, wands, Dolly and Matter Manipulator to place, copy and move big builds in GTNH 2.9.3.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: put up a multiblock, a wall or a row of machines without placing every block by hand.
+- **Recommended tier**: the projector and the wands are useful right now, in EV. Copy-pasting machines waits for the Matter Manipulator MKII, so 2 UV circuits.<Ref id="C19834 C19848" />
+- **Prerequisites**: an AE2 network and a wireless terminal in your inventory.
+- **Remember**: the material list first, placing second. A paste can't be undone.<Ref id="C19865" />
+
+## Which tool to pick
+
+<Flux id="flux-construire-outil" legende="In EV, three branches out of four are already open." />
+
+| Job | Now, in EV | Later |
+|---|---|---|
+| New multiblock | Projector and auto placement | The same tool |
+| Floor, wall, ceiling | Wand | Manipulator, Geometry mode |
+| Row of machines | By hand, with the Memory Card for the AE2 settings<Ref id="Q18701" /> | Manipulator MKII, Copying mode<Ref id="C19834" /> |
+| Long line of cables | By hand | Manipulator MKI, Cables mode<Ref id="C19841" /> |
+| Swap all casings or coils | Thaumcraft's Equal Trade focus | Manipulator MKI, Exchanging mode<Ref id="C19841" /> |
+| Full chest or barrel | Dolly<Ref id="Q19803" /> | Manipulator MKII, Moving mode<Ref id="C19834" /> |
+
+The Equal Trade focus is covered in [Foci, wands and gear](/en/thaumcraft/foci-et-equipement/). The wrench, the Toolbox and the Vajra are in [Tools, armor and travel](/en/mods/outils-et-armures/).
+
+## The hologram projector
+
+The **Multiblock Structure Hologram Projector** is crafted with 2 blue dyes, 1 Paper Plate and 1 white dye.<Ref id="C19800" /> It's the best value tool on this page. <Conseil />
+
+| Action | Effect |
+|---|---|
+| Right-click the controller | Shows the hologram<Ref id="W19801" /> for 20 s<Ref id="W19800" /> |
+| Sneak and right-click the controller | Places blocks<Ref id="W19801" /> |
+| Right-click the air | Opens the Sub Channels window<Ref id="W19802" /> |
+| Sneak and right-click the air | Sets the inventory order<Ref id="W19802" /> |
+
+*Math: 400 ticks ÷ 20 = 20 s.*
+
+One click places at most 25 elements by default, with a 300 ms wait between two clicks. A server can change these values, and some big multiblocks exceed them.<Ref id="W19800" /> So click several times, until the message "This multiblock has completed!".<Ref id="W19804" />
+
+The projector takes blocks from your inventory. It also pulls from your ME network if you carry an AE2 wireless terminal.<Ref id="Q19800" />
+
+### Channels
+
+A channel is a projector setting: a name and a number. It picks a variant of the structure. A missing channel takes the number of projectors you hold in your hand.<Ref id="W19803" />
+
+| Channel | What it sets | Values |
+|---|---|---|
+| `gt_hatch` | Auto placement of hatches<Ref id="C19801" /> | 1 |
+| `coil` | Coil tier | 1 Cupronickel, 14 Eternal<Ref id="C19803" /> |
+| `machine_casing` | Machine Casing tier | 1 ULV, 10 UHV<Ref id="C19804" /> |
+| `pipe` | Pipe Casing tier | 1 Bronze, 4 Tungstensteel<Ref id="C19805" /> |
+| `glass` | Glass tier | Tooltip of each glass<Ref id="C19808" /> |
+| `height`, `length` | Height, length | Depends on the multiblock<Ref id="C19806 C19807" /> |
+| `show_errors` | Shows wrong blocks<Ref id="W19804" /> | 1 |
+
+1. Right-click the air, projector in hand.
+2. Type the channel name in **Key** and the number in **Value**.
+3. Click **Add**.<Ref id="W19804" />
+
+:::caution[No hatch without gt_hatch]
+Without this channel, the projector places no hatch. Only spots reserved for a hatch are the exception.<Ref id="C19802" /> Set `gt_hatch` to 1 before the first placement, or casings take the free spots.
+:::
+
+Hatches placed this way often face you.<Ref id="Q19801" /> Check their face before you wire them. The rest of the assembly is in [Building and running a multiblock](/en/methode/multiblocs/).
+
+## Preparing a big multiblock ahead of time
+
+The method works for all of them. The example is a 12-layer Distillation Tower, the maximum height.<Ref id="C19811" />
+
+1. **Read the controller tooltip** while holding Shift. It gives the casings and hatches. Here: at least 79 casings<Ref id="C19813" /> and 11 Output Hatches.<Ref id="C19814" />
+2. **Count the spots.** Hatches replace casings, so the exact count depends on your hatches: here 83 casings, see the table.
+3. **Order everything on AE2**, casings then hatches. Keep a margin of a few casings. <Conseil />
+4. **Clear the area** and place the controller.
+5. **Set the channels**: `height` to 12 and `gt_hatch` to 1.
+6. **Show the hologram** and check that nothing sticks into a wall.
+7. **Sneak-click** until the completion message.
+8. **Add the missing hatches by hand**, then wire.
+
+| Part, for 12 layers | Amount |
+|---|---|
+| Output Hatch | 11 |
+| Input Hatch, Energy Hatch, Maintenance Hatch | 1 of each<Ref id="C19815" /> |
+| Clean Stainless Steel Machine Casing | 83 |
+
+*Math: base 8 + 10 layers × 8 + top 9 = 97 spots, without the controller. 97 − 14 hatches = 83 casings.*
+
+This tower stops at the end of each layer: one click never places two layers.<Ref id="C19812" /> Expect at least 12 clicks. Once the structure is formed, auto placement does nothing anymore.<Ref id="C19810" />
+
+## Building wands
+
+A wand extends the face you aim at. It places the same block, or the one in your off hand if you hold one.<Ref id="W19809" />
+
+| Wand | Blocks per click | Recipe |
+|---|---|---|
+| Iron Wand | 9<Ref id="W19805" /> | LV Assembler or Crafting Table<Ref id="C19820" /> |
+| Diamond Wand | A large surface<Ref id="W19805" />, durability 10,000<Ref id="C19824" /> | MV Assembler<Ref id="C19821" /> |
+| Unbreakable Wand, first version | 16<Ref id="W19806" /> | MV Assembler, with the Builder's Wand from Extra Utilities<Ref id="C19822" /> |
+| Unbreakable Wand, advanced version | 4,096<Ref id="W19806" /> | HV Assembler, with the Super Builder's Wand<Ref id="C19823" /> |
+
+- The wand takes blocks from the ME network before your inventory.<Ref id="W19807" /> It needs a linked wireless terminal, on you or in Baubles.<Ref id="W19808" />
+- The `/wandoops` command undoes the last placement.<Ref id="Q19802" /> Keep the wand in your hand to type it.
+- The **Change Mode** and **Change Fluid Mode** keys have no default binding. Set them in the options.
+
+In EV, take the Diamond Wand. It's enough for a workshop floor. <Conseil />
+
+## Moving a full chest
+
+The **Dolly** picks up a chest, a barrel or a drawer with its contents.<Ref id="Q19803" /> It takes iron rods, rubber, minecart wheels, a steel plate and a wrench.<Ref id="C19825" /> You are slowed while it's loaded.<Ref id="C19826" />
+
+For a GregTech machine, take it down with the wrench. The rest of a move is in [Organising your base](/en/methode/organiser-sa-base/).
+
+## The Matter Manipulator
+
+### The four models
+
+| Model | Range and speed | Storage and charge | What it adds | Recipe | What blocks you |
+|---|---|---|---|---|---|
+| Prototype | 32 blocks, 16/s<Ref id="C19836" /> | 10 million EU, HV<Ref id="C19830" /> | Geometry only<Ref id="C19840" /> | HV Assembler<Ref id="C19842" /> | 2 IV circuits, Equal Trade focus<Ref id="C19846 C19851" /> |
+| MKI | 64 blocks, 64/s<Ref id="C19837" /> | 100 million, IV<Ref id="C19831" /> | Removal, Cables, Exchanging, AE2<Ref id="C19841" /> | IV Assembler<Ref id="C19843" /> | 2 ZPM circuits<Ref id="C19847" /> |
+| MKII | 128 blocks, 256/s<Ref id="C19838" /> | 1 billion, LuV<Ref id="C19832" /> | **Copying, Moving**<Ref id="C19834" /> | LuV<Ref id="C19844" /> | 2 UV circuits<Ref id="C19848" /> |
+| MKIII | Unlimited<Ref id="C19839" />, 1,024/s<Ref id="Q19804" /> | 10 billion, ZPM<Ref id="C19833" /> | Quantum Uplink<Ref id="C19835" /> | ZPM<Ref id="C19845" /> | 4 more UV circuits<Ref id="C19849" /> |
+
+*Math: 32 blocks per 10 ticks = 64/s. 64 blocks per 5 ticks = 256/s.*
+
+Check the other ingredients in NEI. The listed speed only counts for Geometry. A copy goes slower, because the tool places blocks type by type.<Ref id="C19883" />
+
+**Should you go for the Prototype in EV?** Only if you're already far into Thaumcraft. A Diamond Wand does almost the same job. <Conseil />
+
+### The modes
+
+| Mode | From | What it does |
+|---|---|---|
+| Geometry | Prototype | Line, cube, sphere, cylinder, in simple blocks without settings<Ref id="C19882" /> |
+| Cables | MKI | Places and connects cables and pipes. A replaced cable keeps its connections<Ref id="C19880" /> |
+| Exchanging | MKI | Replaces one block type with another in an area<Ref id="C19881" /> |
+| Copying | MKII | Copies an area of machines, with rotation, mirroring and repetition<Ref id="C19867" /> |
+| Moving | MKII | Moves an area with its contents<Ref id="C19869" /> |
+
+Right-clicking the air opens the menu. The shortcuts are Ctrl+C to copy, Ctrl+X to cut, Ctrl+V to paste, and middle-click to pick a block.<Ref id="C19868" />
+
+### Power
+
+A block costs 128 EU, multiplied by its hardness, by 16 for a machine, then by the distance.<Ref id="C19855" />
+
+*Math, for a machine of hardness 4: 128 × (1 + √4) × 16 = 6,144 EU at 1 block. At 10 blocks: 6,144 × 10^1.25 ≈ 109,000 EU.*
+
+So stay in the middle of the build site.
+
+### The link with AE2
+
+1. Place an ME Security Terminal and an ME Wireless Access Point on your network. See [Main storage](/en/montages/stockage-principal/).
+2. Put the Manipulator in the ME Security Terminal.<Ref id="Q19806" />
+3. Stay in range of the Wireless Access Point, with the network powered.<Ref id="C19861" />
+4. Check your permissions: you must be able to extract **and** inject.<Ref id="C19860" />
+
+| Direction | Order followed |
+|---|---|
+| Taking a block | Your inventory, the ME network, the uplink<Ref id="C19862" /> |
+| Storing a removed block | The ME network, the uplink, your inventory, the ground<Ref id="C19863" /> |
+
+So empty your inventory of the machines you want to keep.
+
+### Plans and the Uplink
+
+The **Planning** menu works out what a paste needs. It writes the list in chat, with the amounts.<Ref id="C19885" /> **All** counts the whole area. **Missing** only counts what's missing, and needs a paste point.<Ref id="C19887 C19888" />
+
+- **With an MKII**, you get the list, then an error message: there is no uplink.<Ref id="C19886" /> The list is still valid. Order the parts by hand in your terminal.
+- **With a linked MKIII**, the plan becomes an ME pattern.<Ref id="C19892" /> In **Auto**, the tool starts the craft itself. In **Manual**, you start it yourself.
+
+The **Matter Manipulator Quantum Uplink** is an endgame multiblock, with 2 UHV circuits.<Ref id="C19850" /> It links the tool to the network at any distance, even across dimensions.<Ref id="C19892" /> Put the MKIII in its running controller to link it.<Ref id="Q19805" /> It draws 1 A of ZPM<Ref id="C19890" /> and 131,072 EU of plasma per item or per 1,000 L.<Ref id="C19889" />
+
+## Copying an AE2 row and pasting it
+
+The example reuses the four-machine cell from [Scaling up a GregTech workshop](/en/ae2/agrandir-un-atelier/). You need an MKII.
+
+<Schema id="construire-copie" legende="The copied area runs from A to B and takes one empty column. Pasted at C, the copy extends the ME cable and the EV cable." />
+
+The empty column matters: without it, the HV cables of the two cells would touch.
+
+<Flux id="flux-construire-coller" legende="Read the plan again after each order. Run the paste again as long as blocks are skipped." />
+
+1. **Set up the first cell completely.** Test it with a real order. A copied mistake has to be fixed several times.
+2. **Back up the world**, or warn the server admin. <Conseil />
+3. **Pick Copying mode**, then Ctrl+C. Mark A and B. Sneak to aim at an existing block.<Ref id="C19866" />
+4. **Open Advanced Options.** Switch **Copy-AE2 Patterns** to ON if the copy must keep the patterns. This setting is off by default.<Ref id="C19857 C19858" />
+5. **Mark the paste** with Ctrl+V. C receives corner A. Read the preview block by block.
+6. **Choose Set Remove Mode.** Take **Remove None** on empty ground.
+7. **Run Plan (Missing, Manual)** and order the missing parts. Add one Blank Pattern per copied pattern.<Ref id="C19859" />
+8. **Cut the power** to the new area while you paste. <Conseil />
+9. **Paste**: aim at the air, sneaking, and hold right-click.<Ref id="C19865" />
+10. **Run it again** if blocks were skipped.<Ref id="C19874" />
+11. **Check** the network channels, the machine faces and the Transformer. Then turn the power back on and do a test craft.
+
+For a long row, set the repetition in **Edit Stack**, then **Mark**.<Ref id="C19867" /> Paste a single copy first. <Conseil />
+
+### What follows the copy, and what doesn't
+
+| Element | Copied? |
+|---|---|
+| Covers, faces, color, ghost circuit, locks, mode | Yes<Ref id="C19877" /> |
+| AE2 configuration, upgrades, cells | Yes, if you have the items<Ref id="C19878" /> |
+| AE2 patterns | Not by default<Ref id="C19857" /> |
+| Machines from other mods | Not guaranteed: only GregTech, AE2 and simple blocks are handled<Ref id="C19864" /> |
+| Maintenance and stored power of a multiblock | Check after the paste |
+
+The source must stay in place: the tool reads it again when pasting. It must be in the same dimension as the copy.<Ref id="C19875" />
+
+## Moving an area with Moving
+
+Moving takes the machines with their contents and settings.<Ref id="C19869" /> Ctrl+X marks the area, Ctrl+V the destination.
+
+- The two areas must not overlap.<Ref id="C19872" /> To shift by two blocks, go through a temporary spot.
+- An occupied destination also costs power.<Ref id="C19879" /> Clear it first.
+- Charge the tool fully and hold the click. Stopping leaves part of the blocks on each side.
+- Stop the machines and crafts before you start. <Conseil />
+
+<Recommande>
+
+- **Craft the projector and a Diamond Wand right away.** With a wireless terminal, they cover almost everything up to LuV. <Conseil />
+- **Design your workshops as identical cells**, with an empty column. You'll be able to copy them later.
+- **Run a plan before every paste.** It places nothing and shows what you lack.<Ref id="C19885" />
+
+</Recommande>
+
+<AEviter>
+
+- **Pasting in Remove All near an existing room.** It's the default setting.<Ref id="C19856" /> The empty space of the source also erases blocks at the destination.<Ref id="C19891" />
+- **Removing ores or full tanks with the tool.** Ores are destroyed.<Ref id="C19870" /> A fluid without a tank is lost.<Ref id="C19871" />
+- **Pasting from the edge of the area.** Blocks out of range are ignored.<Ref id="C19876" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| "Nothing found to place" | Nothing left to place, or hatches aren't enabled<Ref id="C19809" /> | `gt_hatch` to 1 |
+| The projector stops midway | Block limit per click<Ref id="W19800" /> | Click again |
+| Wrong coil tier placed | Missing channel: the number of projectors counts<Ref id="W19803" /> | Set `coil` |
+| Pasted Interfaces without patterns | Copy-AE2 Patterns on OFF<Ref id="C19857" /> | ON, Blank Patterns in stock, then paste again in the same spot |
+| "Could not find item" | Part missing from stock<Ref id="C19874" /> | Order it, then run again |
+| Part of the copy is missing | Out of range<Ref id="C19876" /> or chunk not loaded<Ref id="C19873" /> | Move closer, then run again |
+| The tool doesn't see the network | Too far from the antenna<Ref id="C19861" /> or missing permissions<Ref id="C19860" /> | Get closer, check the ME Security Terminal |
+| The storage drains all at once | Distance and machines<Ref id="C19855" /> | Paste from the center |
+| Pasted devices are off | Network out of channels | See [Controller and cabling](/en/ae2/controleur-et-cablage/) |
+
+To choose what to build big, read [Big builds and subnets](/en/montages/grosses-constructions/).
+
+## Sources
+
+<Sources />

@@ -1,0 +1,262 @@
+---
+title: Construire vite
+description: Projecteur d'hologramme, baguettes, Dolly et Matter Manipulator pour poser, copier et déplacer de grosses constructions dans GTNH 2.9.3.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : monter un multibloc, un mur ou une rangée de machines sans poser chaque bloc à la main.
+- **Tier conseillé** : le projecteur et les baguettes servent dès maintenant, en EV. Le copier-coller de machines attend le Matter Manipulator MKII, donc 2 circuits UV.<Ref id="C19834 C19848" />
+- **Prérequis** : un réseau AE2 et un terminal sans fil dans ton inventaire.
+- **À retenir** : la liste des matériaux d'abord, la pose ensuite. Un collage ne s'annule pas.<Ref id="C19865" />
+
+## Quel outil choisir
+
+<Flux id="flux-construire-outil" legende="En EV, trois branches sur quatre sont déjà ouvertes." />
+
+| Chantier | Maintenant, en EV | Plus tard |
+|---|---|---|
+| Multibloc neuf | Projecteur et pose automatique | Le même outil |
+| Sol, mur, plafond | Baguette | Manipulator, mode Geometry |
+| Rangée de machines | À la main, avec la Memory Card pour les réglages AE2<Ref id="Q18701" /> | Manipulator MKII, mode Copying<Ref id="C19834" /> |
+| Longue ligne de câbles | À la main | Manipulator MKI, mode Cables<Ref id="C19841" /> |
+| Changer tous les casings ou coils | Focus Equal Trade de Thaumcraft | Manipulator MKI, mode Exchanging<Ref id="C19841" /> |
+| Coffre ou baril plein | Dolly<Ref id="Q19803" /> | Manipulator MKII, mode Moving<Ref id="C19834" /> |
+
+Le focus Equal Trade est décrit dans [Foci et équipement](/thaumcraft/foci-et-equipement/). La clé, la Toolbox et le Vajra sont dans [Outils et armures](/mods/outils-et-armures/).
+
+## Le projecteur d'hologramme
+
+Le **Multiblock Structure Hologram Projector** se fabrique avec 2 colorants bleus, 1 Paper Plate et 1 colorant blanc.<Ref id="C19800" /> C'est l'outil le plus rentable de cette page. <Conseil />
+
+| Geste | Effet |
+|---|---|
+| Clic droit sur le contrôleur | Montre l'hologramme<Ref id="W19801" /> pendant 20 s<Ref id="W19800" /> |
+| Accroupi, clic droit sur le contrôleur | Pose des blocs<Ref id="W19801" /> |
+| Clic droit en l'air | Ouvre la fenêtre Sub Channels<Ref id="W19802" /> |
+| Accroupi, clic droit en l'air | Règle l'ordre des inventaires<Ref id="W19802" /> |
+
+*Calcul : 400 ticks ÷ 20 = 20 s.*
+
+Un clic pose 25 éléments au plus par défaut, avec 300 ms d'attente entre deux clics. Un serveur peut changer ces valeurs, et certains grands multiblocs les dépassent.<Ref id="W19800" /> Clique donc plusieurs fois, jusqu'au message « This multiblock has completed! ».<Ref id="W19804" />
+
+Le projecteur prend les blocs dans ton inventaire. Il puise aussi dans ton réseau ME si tu portes un terminal sans fil AE2.<Ref id="Q19800" />
+
+### Les canaux
+
+Un canal est un réglage du projecteur : un nom et un nombre. Il choisit une variante de la structure. Un canal absent prend le nombre de projecteurs que tu tiens en main.<Ref id="W19803" />
+
+| Canal | Ce qu'il règle | Valeurs |
+|---|---|---|
+| `gt_hatch` | Pose automatique des hatches<Ref id="C19801" /> | 1 |
+| `coil` | Tier des coils | 1 Cupronickel, 14 Eternal<Ref id="C19803" /> |
+| `machine_casing` | Tier du Machine Casing | 1 ULV, 10 UHV<Ref id="C19804" /> |
+| `pipe` | Tier du Pipe Casing | 1 Bronze, 4 Tungstensteel<Ref id="C19805" /> |
+| `glass` | Tier du verre | Infobulle de chaque verre<Ref id="C19808" /> |
+| `height`, `length` | Hauteur, longueur | Selon le multibloc<Ref id="C19806 C19807" /> |
+| `show_errors` | Montre les blocs faux<Ref id="W19804" /> | 1 |
+
+1. Fais un clic droit en l'air, projecteur en main.
+2. Écris le nom du canal dans **Key** et le nombre dans **Value**.
+3. Clique sur **Add**.<Ref id="W19804" />
+
+:::caution[Pas de hatch sans gt_hatch]
+Sans ce canal, le projecteur ne pose aucun hatch. Seules les places réservées à un hatch font exception.<Ref id="C19802" /> Règle `gt_hatch` à 1 avant la première pose, sinon des casings prennent les places libres.
+:::
+
+Les hatches posés ainsi regardent souvent vers toi.<Ref id="Q19801" /> Vérifie leur face avant de câbler. La suite du montage est dans [Comprendre les multiblocs](/methode/multiblocs/).
+
+## Préparer un grand multibloc à l'avance
+
+La méthode vaut pour tous. L'exemple est une Distillation Tower de 12 étages, la hauteur maximale.<Ref id="C19811" />
+
+1. **Lis l'infobulle du contrôleur** en tenant Maj. Elle donne les casings et les hatches. Ici : 79 casings au minimum<Ref id="C19813" /> et 11 Output Hatches.<Ref id="C19814" />
+2. **Compte les places.** Les hatches remplacent des casings, donc le compte exact dépend de tes hatches : ici 83 casings, voir le tableau.
+3. **Commande tout sur AE2**, casings puis hatches. Garde une marge de quelques casings. <Conseil />
+4. **Vide la zone** et pose le contrôleur.
+5. **Règle les canaux** : `height` à 12 et `gt_hatch` à 1.
+6. **Affiche l'hologramme** et vérifie que rien ne dépasse dans un mur.
+7. **Clique accroupi** jusqu'au message de fin.
+8. **Complète à la main** les hatches manquants, puis câble.
+
+| Pièce, pour 12 étages | Quantité |
+|---|---|
+| Output Hatch | 11 |
+| Input Hatch, Energy Hatch, Maintenance Hatch | 1 de chaque<Ref id="C19815" /> |
+| Clean Stainless Steel Machine Casing | 83 |
+
+*Calcul : base 8 + 10 étages × 8 + sommet 9 = 97 places, sans le contrôleur. 97 − 14 hatches = 83 casings.*
+
+Cette tour s'arrête à la fin de chaque étage : un clic ne pose jamais deux étages.<Ref id="C19812" /> Prévois au moins 12 clics. Une fois la structure formée, la pose automatique ne fait plus rien.<Ref id="C19810" />
+
+## Les baguettes de construction
+
+Une baguette prolonge la face que tu vises. Elle pose le même bloc, ou celui de ta seconde main si tu en tiens un.<Ref id="W19809" />
+
+| Baguette | Blocs par clic | Recette |
+|---|---|---|
+| Iron Wand | 9<Ref id="W19805" /> | Assembler LV ou table de craft<Ref id="C19820" /> |
+| Diamond Wand | Une grande surface<Ref id="W19805" />, durabilité 10 000<Ref id="C19824" /> | Assembler MV<Ref id="C19821" /> |
+| Unbreakable Wand, première version | 16<Ref id="W19806" /> | Assembler MV, avec la Builder's Wand d'Extra Utilities<Ref id="C19822" /> |
+| Unbreakable Wand, version avancée | 4 096<Ref id="W19806" /> | Assembler HV, avec la Super Builder's Wand<Ref id="C19823" /> |
+
+- La baguette prend les blocs dans le réseau ME avant ton inventaire.<Ref id="W19807" /> Il lui faut un terminal sans fil lié, sur toi ou en Baubles.<Ref id="W19808" />
+- La commande `/wandoops` annule la dernière pose.<Ref id="Q19802" /> Garde la baguette en main pour la taper.
+- Les touches **Change Mode** et **Change Fluid Mode** n'ont pas de raccourci par défaut. Règle-les dans les options.
+
+En EV, prends la Diamond Wand. Elle suffit pour un sol d'atelier. <Conseil />
+
+## Déplacer un coffre plein
+
+La **Dolly** soulève un coffre, un baril ou un tiroir avec son contenu.<Ref id="Q19803" /> Elle demande des tiges de fer, du caoutchouc, des roues de wagonnet, une plaque d'acier et une clé.<Ref id="C19825" /> Tu es ralenti tant qu'elle est chargée.<Ref id="C19826" />
+
+Pour une machine GregTech, démonte à la clé. Le reste d'un déménagement est dans [Organiser sa base](/methode/organiser-sa-base/).
+
+## Le Matter Manipulator
+
+### Les quatre modèles
+
+| Modèle | Portée et vitesse | Réserve et charge | Ce qu'il ajoute | Recette | Ce qui bloque |
+|---|---|---|---|---|---|
+| Prototype | 32 blocs, 16/s<Ref id="C19836" /> | 10 millions d'EU, HV<Ref id="C19830" /> | Geometry seul<Ref id="C19840" /> | Assembler HV<Ref id="C19842" /> | 2 circuits IV, focus Equal Trade<Ref id="C19846 C19851" /> |
+| MKI | 64 blocs, 64/s<Ref id="C19837" /> | 100 millions, IV<Ref id="C19831" /> | Retrait, Cables, Exchanging, AE2<Ref id="C19841" /> | Assembler IV<Ref id="C19843" /> | 2 circuits ZPM<Ref id="C19847" /> |
+| MKII | 128 blocs, 256/s<Ref id="C19838" /> | 1 milliard, LuV<Ref id="C19832" /> | **Copying, Moving**<Ref id="C19834" /> | LuV<Ref id="C19844" /> | 2 circuits UV<Ref id="C19848" /> |
+| MKIII | Illimitée<Ref id="C19839" />, 1 024/s<Ref id="Q19804" /> | 10 milliards, ZPM<Ref id="C19833" /> | Quantum Uplink<Ref id="C19835" /> | ZPM<Ref id="C19845" /> | 4 circuits UV de plus<Ref id="C19849" /> |
+
+*Calcul : 32 blocs par 10 ticks = 64/s. 64 blocs par 5 ticks = 256/s.*
+
+Les autres ingrédients sont à lire dans NEI. La vitesse affichée ne compte que pour Geometry. Une copie va moins vite, car l'outil pose les blocs type par type.<Ref id="C19883" />
+
+**Faut-il viser le Prototype en EV ?** Seulement si Thaumcraft est déjà avancé chez toi. Une Diamond Wand rend presque le même service. <Conseil />
+
+### Les modes
+
+| Mode | Dès | Ce qu'il fait |
+|---|---|---|
+| Geometry | Prototype | Ligne, cube, sphère, cylindre, en blocs simples sans réglage<Ref id="C19882" /> |
+| Cables | MKI | Pose et relie les câbles et tuyaux. Un câble remplacé garde ses connexions<Ref id="C19880" /> |
+| Exchanging | MKI | Remplace un type de bloc par un autre dans une zone<Ref id="C19881" /> |
+| Copying | MKII | Copie une zone de machines, avec rotation, miroir et répétition<Ref id="C19867" /> |
+| Moving | MKII | Déplace une zone avec son contenu<Ref id="C19869" /> |
+
+Un clic droit en l'air ouvre le menu. Les raccourcis sont Ctrl+C pour copier, Ctrl+X pour couper, Ctrl+V pour coller, et le clic du milieu pour choisir un bloc.<Ref id="C19868" />
+
+### L'énergie
+
+Un bloc coûte 128 EU, multipliés par sa dureté, par 16 pour une machine, puis par la distance.<Ref id="C19855" />
+
+*Calcul, pour une machine de dureté 4 : 128 × (1 + √4) × 16 = 6 144 EU à 1 bloc. À 10 blocs : 6 144 × 10^1,25 ≈ 109 000 EU.*
+
+Reste donc au milieu du chantier.
+
+### Le lien avec AE2
+
+1. Pose un ME Security Terminal et un ME Wireless Access Point sur ton réseau. Voir [Le stockage principal](/montages/stockage-principal/).
+2. Place le Manipulator dans le ME Security Terminal.<Ref id="Q19806" />
+3. Reste à portée du Wireless Access Point, réseau alimenté.<Ref id="C19861" />
+4. Vérifie tes droits : il faut pouvoir extraire **et** injecter.<Ref id="C19860" />
+
+| Sens | Ordre suivi |
+|---|---|
+| Prendre un bloc | Ton inventaire, le réseau ME, l'uplink<Ref id="C19862" /> |
+| Ranger un bloc retiré | Le réseau ME, l'uplink, ton inventaire, le sol<Ref id="C19863" /> |
+
+Vide donc ton inventaire des machines que tu veux garder.
+
+### Les plans et l'Uplink
+
+Le menu **Planning** calcule ce qu'un collage demande. Il écrit la liste dans le chat, avec les quantités.<Ref id="C19885" /> **All** compte toute la zone. **Missing** ne compte que ce qui manque, et demande un point de collage.<Ref id="C19887 C19888" />
+
+- **Avec un MKII**, tu obtiens la liste, puis un message d'erreur : il n'y a pas d'uplink.<Ref id="C19886" /> La liste reste valable. Commande les pièces à la main dans ton terminal.
+- **Avec un MKIII lié**, le plan devient un pattern ME.<Ref id="C19892" /> En **Auto**, l'outil lance lui-même le craft. En **Manual**, tu le lances toi-même.
+
+Le **Matter Manipulator Quantum Uplink** est un multibloc de fin de partie, avec 2 circuits UHV.<Ref id="C19850" /> Il relie l'outil au réseau à toute distance, même entre dimensions.<Ref id="C19892" /> Pose le MKIII dans son contrôleur en marche pour le lier.<Ref id="Q19805" /> Il consomme 1 A ZPM<Ref id="C19890" /> et 131 072 EU de plasma par objet ou par 1 000 L.<Ref id="C19889" />
+
+## Copier une rangée AE2 et la coller
+
+L'exemple reprend la cellule de quatre machines d'[Agrandir un atelier](/ae2/agrandir-un-atelier/). Il faut un MKII.
+
+<Schema id="construire-copie" legende="La zone copiée va de A à B et prend une colonne vide. Collée en C, la copie prolonge le câble ME et le câble EV." />
+
+La colonne vide compte : sans elle, les câbles HV des deux cellules se toucheraient.
+
+<Flux id="flux-construire-coller" legende="Le plan se relit après chaque commande. Le collage se relance tant qu'il reste des blocs sautés." />
+
+1. **Règle la première cellule à fond.** Teste-la avec une vraie commande. Une erreur copiée se répare plusieurs fois.
+2. **Sauvegarde le monde**, ou préviens l'administrateur du serveur. <Conseil />
+3. **Choisis le mode Copying**, puis Ctrl+C. Marque A et B. Accroupis-toi pour viser un bloc existant.<Ref id="C19866" />
+4. **Ouvre Advanced Options.** Passe **Copy-AE2 Patterns** sur ON si la copie doit garder les patterns. Ce réglage est coupé par défaut.<Ref id="C19857 C19858" />
+5. **Marque le collage** avec Ctrl+V. C reçoit le coin A. Lis l'aperçu bloc par bloc.
+6. **Choisis Set Remove Mode.** Prends **Remove None** sur un terrain vide.
+7. **Lance Plan (Missing, Manual)** et commande les pièces absentes. Ajoute un Blank Pattern par pattern copié.<Ref id="C19859" />
+8. **Coupe le courant** de la nouvelle zone le temps du collage. <Conseil />
+9. **Colle** : vise le vide, accroupi, et garde le clic droit enfoncé.<Ref id="C19865" />
+10. **Relance** si des blocs ont été sautés.<Ref id="C19874" />
+11. **Contrôle** les canaux du réseau, les faces des machines et le Transformer. Puis remets le courant et fais un craft d'essai.
+
+Pour une longue rangée, la répétition se règle dans **Edit Stack**, puis **Mark**.<Ref id="C19867" /> Colle d'abord une seule copie. <Conseil />
+
+### Ce qui suit la copie, et ce qui ne suit pas
+
+| Élément | Copié ? |
+|---|---|
+| Covers, faces, couleur, circuit fantôme, verrous, mode | Oui<Ref id="C19877" /> |
+| Configuration AE2, upgrades, cellules | Oui, si tu as les objets<Ref id="C19878" /> |
+| Patterns AE2 | Non par défaut<Ref id="C19857" /> |
+| Machines d'autres mods | Non garanti : seuls GregTech, AE2 et les blocs simples sont gérés<Ref id="C19864" /> |
+| Entretien et énergie stockée d'un multibloc | À contrôler après le collage |
+
+La source doit rester en place : l'outil la relit au moment du collage. Elle doit être dans la même dimension que la copie.<Ref id="C19875" />
+
+## Déplacer une zone avec Moving
+
+Moving emporte les machines avec leur contenu et leurs réglages.<Ref id="C19869" /> Ctrl+X marque la zone, Ctrl+V la destination.
+
+- Les deux zones ne doivent pas se chevaucher.<Ref id="C19872" /> Pour décaler de deux blocs, passe par un emplacement provisoire.
+- Une destination occupée coûte aussi de l'énergie.<Ref id="C19879" /> Vide-la avant.
+- Charge l'outil à fond et garde le clic. Un arrêt laisse une partie des blocs de chaque côté.
+- Arrête les machines et les crafts avant de commencer. <Conseil />
+
+<Recommande>
+
+- **Fabrique le projecteur et une Diamond Wand tout de suite.** Avec un terminal sans fil, ils couvrent presque tout jusqu'en LuV. <Conseil />
+- **Dessine tes ateliers en cellules identiques**, avec une colonne vide. Tu pourras les copier plus tard.
+- **Lance un plan avant chaque collage.** Il ne pose rien et montre tes manques.<Ref id="C19885" />
+
+</Recommande>
+
+<AEviter>
+
+- **Coller en Remove All près d'une salle existante.** C'est le réglage par défaut.<Ref id="C19856" /> Le vide de la source efface aussi les blocs de la destination.<Ref id="C19891" />
+- **Retirer des minerais ou des cuves pleines avec l'outil.** Les minerais sont détruits.<Ref id="C19870" /> Un fluide sans réservoir est perdu.<Ref id="C19871" />
+- **Coller depuis le bord de la zone.** Les blocs hors de portée sont ignorés.<Ref id="C19876" />
+
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause | Remède |
+|---|---|---|
+| « Nothing found to place » | Il ne reste rien à poser, ou les hatches ne sont pas activés<Ref id="C19809" /> | `gt_hatch` à 1 |
+| Le projecteur s'arrête en route | Limite de blocs par clic<Ref id="W19800" /> | Reclique |
+| Mauvais tier de coil posé | Canal absent : c'est le nombre de projecteurs qui compte<Ref id="W19803" /> | Règle `coil` |
+| Interfaces collées sans patterns | Copy-AE2 Patterns sur OFF<Ref id="C19857" /> | ON, Blank Patterns en stock, puis recolle au même endroit |
+| « Could not find item » | Pièce absente du stock<Ref id="C19874" /> | Commande, puis relance |
+| Une partie de la copie manque | Hors de portée<Ref id="C19876" /> ou chunk non chargé<Ref id="C19873" /> | Avance, puis relance |
+| L'outil ne voit pas le réseau | Trop loin de l'antenne<Ref id="C19861" /> ou droits absents<Ref id="C19860" /> | Rapproche-toi, vérifie le ME Security Terminal |
+| La réserve se vide d'un coup | Distance et machines<Ref id="C19855" /> | Colle depuis le centre |
+| Appareils collés éteints | Canaux du réseau épuisés | Voir [Contrôleur et câblage](/ae2/controleur-et-cablage/) |
+
+Pour choisir quoi monter en grand, lis [Grosses constructions](/montages/grosses-constructions/).
+
+## Sources
+
+<Sources />

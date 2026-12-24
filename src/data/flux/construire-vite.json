@@ -1,0 +1,165 @@
+{
+ "flux-construire-outil": {
+  "titre": "Quel outil pour quel chantier",
+  "alt": "Selon le chantier, tu prends le projecteur, une baguette, la Dolly ou le Matter Manipulator. Les trois premiers servent dès maintenant, la copie de machines attend le MKII.",
+  "noeuds": {
+   "q": {
+    "t": "Que veux-tu faire ?",
+    "g": "choix"
+   },
+   "mb": {
+    "t": "Un multibloc",
+    "g": "entree"
+   },
+   "sol": {
+    "t": "Un sol, un mur",
+    "g": "entree"
+   },
+   "cof": {
+    "t": "Bouger un coffre plein",
+    "g": "entree"
+   },
+   "rang": {
+    "t": "Recopier des machines",
+    "g": "entree"
+   },
+   "proj": {
+    "t": "Projecteur",
+    "s": "dès maintenant",
+    "g": "sortie"
+   },
+   "bag": {
+    "t": "Builder’s wand",
+    "s": "dès maintenant",
+    "g": "sortie"
+   },
+   "dol": {
+    "t": "Dolly",
+    "s": "dès maintenant",
+    "g": "sortie"
+   },
+   "mk2": {
+    "t": "Manipulator MKII",
+    "s": "2 circuits UV",
+    "g": "verrou"
+   }
+  },
+  "liens": [
+   [
+    "q",
+    "mb"
+   ],
+   [
+    "q",
+    "sol"
+   ],
+   [
+    "q",
+    "cof"
+   ],
+   [
+    "q",
+    "rang"
+   ],
+   [
+    "mb",
+    "proj"
+   ],
+   [
+    "sol",
+    "bag"
+   ],
+   [
+    "cof",
+    "dol"
+   ],
+   [
+    "rang",
+    "mk2"
+   ]
+  ]
+ },
+ "flux-construire-coller": {
+  "titre": "Copier puis coller sans surprise",
+  "alt": "Tu marques la source et le point de collage, puis tu lis la liste des objets. Tu commandes ce qui manque, tu colles, et tu relances tant qu’il reste des blocs.",
+  "noeuds": {
+   "src": {
+    "t": "Marquer la source",
+    "s": "coins A et B",
+    "g": "entree"
+   },
+   "dst": {
+    "t": "Marquer le collage",
+    "s": "point C"
+   },
+   "plan": {
+    "t": "Plan (Missing)",
+    "s": "liste dans le chat"
+   },
+   "ok": {
+    "t": "Il manque des objets ?",
+    "g": "choix"
+   },
+   "cmd": {
+    "t": "Commander sur AE2"
+   },
+   "col": {
+    "t": "Coller",
+    "s": "accroupi, clic droit"
+   },
+   "re": {
+    "t": "Des blocs sautés ?",
+    "g": "choix"
+   },
+   "fin": {
+    "t": "Contrôler et allumer",
+    "g": "sortie"
+   }
+  },
+  "liens": [
+   [
+    "src",
+    "dst"
+   ],
+   [
+    "dst",
+    "plan"
+   ],
+   [
+    "plan",
+    "ok"
+   ],
+   [
+    "ok",
+    "cmd",
+    "oui"
+   ],
+   [
+    "cmd",
+    "plan",
+    "",
+    "retour"
+   ],
+   [
+    "ok",
+    "col",
+    "non"
+   ],
+   [
+    "col",
+    "re"
+   ],
+   [
+    "re",
+    "col",
+    "oui",
+    "retour"
+   ],
+   [
+    "re",
+    "fin",
+    "non"
+   ]
+  ]
+ }
+}

@@ -17,6 +17,7 @@ import Sources from '../../../../components/Sources.astro';
 - **Recommended tier**: EV, because the ME outputs are EV hatches.<Ref id="C800 C801 C806" />
 - **Prerequisites**: an AE2 network with its controller, and the pages [Multiblocks and AE2](/en/ae2/multiblocs/) and [Subnets](/en/ae2/sous-reseaux/).
 - **Remember**: a recipe with items **and** fluids goes through a small subnet. It takes one channel on the main network, however many buses it has.<Ref id="G905" />
+- **To place fast**: see [Build fast](/en/methode/construire-vite/).
 
 ## The chosen builds
 
@@ -107,7 +108,7 @@ A subnet without a controller carries 8 channels.<Ref id="C07" /> This one takes
 2. **Add a Redstone Card** to the Export Bus.<Ref id="C18931" /> Set it to run with a signal.
 3. **Place the ME Level Emitter** facing the Export Bus cable, set to the product and **Emit when levels are below the limit**.<Ref id="C1017 C1038" /> That's your cap: without fluid, the LCR stops.
 
-Don't try to put a Machine Controller Cover on the controller: the front face refuses it,<Ref id="C18933" /> and in an LCR the other faces are hidden.
+The front face of the controller refuses a Machine Controller Cover.<Ref id="C18933" /> Aim at an edge of the grid to place it on a neighbouring face, even a hidden one.<Ref id="C19780" /> Details in [Covers and redstone](/en/methode/covers-et-redstone/).
 
 **On demand, LuV then UEV.** The Crafting Input Bus (ME) is LuV and refuses a pattern with a fluid.<Ref id="C804 C807 C839 C840" /> So on an LCR, it's almost never useful. You need the Crafting Input Buffer (ME), at UEV.<Ref id="C810 Q26" /> Each pattern in it is isolated from the others.<Ref id="C46" /> It's made in the Space Assembler MK-I: 1 Crafting Input Bus (ME), 1 UEV Quadruple Input Hatch, 8 16384k item components and 8 fluid ones.<Ref id="C19363" />
 

@@ -149,6 +149,7 @@ export const motifs = [
   [/^(Dissolution Tank|Oil Crack)/, controleur(cas('CLEAN_STAINLESSSTEEL'), gt('OVERLAY_FRONT_OIL_CRACKER'))],
   [/^Pyrolyse Oven/, controleur(cas('SOLID_STEEL'), gt('OVERLAY_FRONT_PYROLYSE_OVEN'))],
   [/^Fluid Drilling Rig/, controleur(cas('SOLID_STEEL'), gt('OVERLAY_FRONT_OIL_DRILL'))],
+  [/^Ore Drilling Plant/, controleur(cas('SOLID_STEEL'), gt('OVERLAY_FRONT_ORE_DRILL'))],
   [/^Contrôleur de l'Assembly Line/, controleur(cas('SOLID_STEEL'), gt('OVERLAY_FRONT_ASSEMBLY_LINE'))],
   [/^Bricked Blast Furnace/, { cote: cas('DENSEBRICKS'), face: cas('BRICKEDBLASTFURNACE_INACTIVE') }],
   [/^Coke Oven/, controleur('gt:COKE_OVEN_CASING', gt('COKE_OVEN_OVERLAY_INACTIVE'))],

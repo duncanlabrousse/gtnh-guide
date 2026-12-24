@@ -1,0 +1,54 @@
+{
+  "covers-hysteresis": {
+    "alt": "Vue de haut. Deux générateurs alimentent un Battery Buffer par un câble. Deux covers du buffer envoient chacune un signal à un côté d’une RS Latch. La sortie de la RS Latch revient aux deux générateurs.",
+    "symboles": { "N": "generateur", "H": "batterie", "r": "tuyau", "L": "cadre" },
+    "noms": { "N": "Générateur EV", "H": "Huge Extreme Voltage Battery Buffer", "e": "Câble EV", "G": "Machine EV ou Energy Hatch EV", "r": "Redstone Conduit", "L": "RS Latch" },
+    "vues": [{
+      "titre": "Batterie, RS Latch et générateurs",
+      "etages": [
+        ["eeeHeeG", "NN.r.r.", "rr.r.r.", ".r.rLr.", ".r..r..", ".rrrr.."],
+        ["...rrr.", ".....r.", ".......", ".......", ".......", "......."]
+      ],
+      "etiquettes": [
+        { "x": 3, "y": 2.7, "z": 0.2, "texte": "Dessus : seuil haut, 90 %" },
+        { "x": 2.7, "y": 1.3, "z": 2, "texte": "Côté : seuil bas, 30 %" },
+        { "x": 5, "y": 1.5, "z": 4, "texte": "RS Latch" },
+        { "x": 0.5, "y": 1.7, "z": 2, "texte": "Machine Controller Covers" }
+      ],
+      "angle": [0.5, 0.95]
+    }]
+  },
+  "covers-chaudiere": {
+    "alt": "Le bas d’un Large Titanium Boiler. Un Super Tank d’eau alimente par un tuyau l’Input Hatch du coin. L’Input Hatch porte un Wireless Fluid Detector Cover sur sa face sud, et le contrôleur, au deuxième étage, porte un Wireless Machine Controller Cover.",
+    "symboles": { "h": "hatch-entree-fluide:o", "K": "controleur-multibloc:s", "o": "coil" },
+    "noms": { "h": "Input Hatch EV, pour l’eau", "K": "Large Titanium Boiler", "#": "Titanium Firebox Casing", "o": "Titanium Machine Casing", "T": "Super Tank d’eau" },
+    "vues": [{
+      "titre": "Le niveau d’eau coupe la chauffe",
+      "etages": [
+        ["..###", "..###", "Tfh##"],
+        ["..ooo", "..ooo", "..oKo"]
+      ],
+      "etiquettes": [
+        { "x": 2, "y": 0.3, "z": 3.4, "texte": "Wireless Fluid Detector : 64 000 L" },
+        { "x": 3.5, "y": 2.6, "z": 2.5, "texte": "Contrôleur : cover sur une face libre" },
+        { "x": 0.5, "y": 1.6, "z": 2.5, "texte": "Réserve d’eau" }
+      ],
+      "angle": [0.5, 0.6]
+    }]
+  },
+  "covers-arret-general": {
+    "alt": "À gauche, le poste de commande : un bloc avec un levier, une Machine Hull et une Redstone Lamp. À droite, trois multiblocs sans aucun câble de redstone vers le poste.",
+    "symboles": { "K": "controleur-multibloc:s", "p": "pierre", "L": "verre" },
+    "noms": { "G": "Machine Hull LV", "p": "Bloc de pierre taillée avec un levier", "L": "Redstone Lamp", "K": "Contrôleur de multibloc" },
+    "vues": [{
+      "titre": "Le poste de commande et l’atelier",
+      "etages": [["pGL..K.K.K"]],
+      "etiquettes": [
+        { "x": 0.6, "y": 1.6, "z": 0.5, "texte": "Levier : arrêt général" },
+        { "x": 2.5, "y": 2.2, "z": 0.5, "texte": "Lampe : maintenance" },
+        { "x": 7.5, "y": 1.7, "z": 0.5, "texte": "Deux covers par contrôleur" }
+      ],
+      "angle": [0.4, 0.6]
+    }]
+  }
+}

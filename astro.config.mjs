@@ -42,6 +42,8 @@ export default defineConfig({
             'methode/nei-et-quetes',
             'methode/organiser-sa-base',
             'methode/multiblocs',
+            'methode/construire-vite',
+            'methode/covers-et-redstone',
             'methode/automatiser',
             'methode/glossaire',
           ],
@@ -109,6 +111,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             'lignes/integrer-au-reseau',
+            'lignes/miner-en-grand',
             'lignes/minerais',
             'lignes/petrole',
             'lignes/rutile',

@@ -1,0 +1,260 @@
+---
+title: Mining at scale
+description: "Where ore comes from between HV and UV in GTNH 2.9.3: finding a vein, basic Miners, the Ore Drilling Plant, the Void Miner, crops, and getting it back to your base's sorting."
+---
+
+import Flux from '../../../../components/Flux.astro';
+import Schema from '../../../../components/Schema.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: filling your ore processing line without digging yourself, from HV to UV.
+- **Suggested tier**: HV Miner for one vein, Ore Drilling Plant at EV for a region, Void Miner in late LuV or ZPM.
+- **Prerequisites**: an [ore processing line](/en/lignes/minerais/) that keeps up with the flow rate, and Lubricant for the drills.
+- **Remember**: at EV, an HV Miner digs out a vein faster than a drill with two HV hatches. The drill wins on its area and its byproducts.
+
+## Which route to choose
+
+<Flux id="flux-minage-choix" legende="The choice depends on the metal, then on the number of veins to empty." />
+
+A crop doesn't replace everything: it only covers a few metals. For the rest, you need a vein. <Conseil />
+
+## Finding the vein
+
+Veins follow a grid: one every 3 chunks.<Ref id="Q16408" /> The method, the map and the portable prospectors are in [NEI and the quest book](/en/methode/nei-et-quetes/). Here is what comes on top.
+
+| Tool | Area read | Source |
+|---|---|---|
+| Advanced Seismic Prospector HV | 9 × 9 chunks | <Ref id="C19650" /> |
+| Advanced Seismic Prospector EV | 11 × 11 chunks | <Ref id="C19649" /> |
+| Electric Prospector | depends on its tier and material, from LuV | <Ref id="Q19601" /> |
+
+The Seismic Prospector uses up explosives and writes to a Data Stick.<Ref id="C18118" />
+To find out which planet has your ore, read [Space](/en/progression/espace/) and [Dimensions and bosses](/en/mods/dimensions-et-boss/).
+
+### How much a vein holds
+
+A vein has 9 layers.<Ref id="C19646" /> It is 16 blocks wide, plus a random roll on each side.<Ref id="C19645" />
+
+| Vein | Ores, roughly | HV Miner | Ore Drilling Plant at 3 s | Drilling Fluid |
+|---|---|---|---|---|
+| Tungstate or PlatinumChrome | 1,800 | 1 h | 1 h 30 | 3,600,000 L |
+| Bauxite | 3,000 | 1 h 40 | 2 h 30 | 6,000,000 L |
+| Naquadah | 4,800 | 2 h 40 | 4 h | 9,600,000 L |
+
+*Estimate: average of 60 veins rolled with the formulas from the code, for a whole vein inside rock.*<Ref id="C19644 C19645 C19646" /> A vein cut by a cave or by the void holds less.
+*Math: ores × 2 s or × 3 s; ores × 2,000 L.*
+
+## Basic Miners
+
+| Miner | Area | Time per block | Power | Raw Ore per ore |
+|---|---|---|---|---|
+| LV | 17 × 17 | 8 s | 8 EU/t | 1.33 |
+| MV | 33 × 33 | 4 s | 32 EU/t | 1.75 |
+| HV | 49 × 49 | 2 s | 128 EU/t | 2.2 |
+
+*Area, time and power: read in the code.*<Ref id="C7517 C19637 C19638" /> The last column comes from fortune, equal to the machine's tier.<Ref id="C19640 C19641 C19642" />
+*Math at HV: the bonus is 0, 0, 1, 2 or 3, so 1.2 on average; 1 + 1.2 = 2.2.*
+
+One Raw Ore then gives 2 Crushed Ore in the Macerator, or more depending on the ore.<Ref id="C7400" /> So an HV Miner is worth about **7,900 Crushed Ore per hour**.
+*Math: 3,600 ÷ 2 = 1,800 ores; 1,800 × 2.2 × 2 = 7,920.*
+
+- **Empty its two output slots.** If one is occupied, it stops.<Ref id="C19639" />
+- **Chunkload its chunk.** It doesn't do it itself.<Ref id="Q19600" />
+- **At the bottom**, it switches off and pulls up its pipes.<Ref id="C19643" /> Then move it to the next vein.
+
+## Ore Drilling Plants
+
+### What each model does
+
+| Model | Casing | EV speed | IV speed | LuV speed |
+|---|---|---|---|---|
+| I | Solid Steel<Ref id="C19625" /> | 3 s | 1.5 s | 0.75 s |
+| II | Stable Titanium<Ref id="C19626" /> | 2.5 s | 1.25 s | 0.6 s |
+| III | Robust Tungstensteel<Ref id="C19627" /> | 2 s | 1 s | 0.5 s |
+| IV | Mining Osmiridium<Ref id="C19628" /> | too low<Ref id="C7513" /> | 0.75 s | 0.35 s |
+| **Power** | | **768 EU/t** | **3,072 EU/t** | **12,288 EU/t** |
+
+*Math: 960, 800, 640 or 480 ticks ÷ 2 to the power of the tier; power = 3 × 4 to the power of the tier. EV = 4, IV = 5, LuV = 6.*<Ref id="C19600 C19601 C19602 C19603 C19604 C19605" />
+
+The machine outputs **one ore per cycle**.<Ref id="C19610" /> Crafting tiers, areas and minimum hatches are in [Automated ore processing](/en/lignes/minerais/).
+
+**Two equal hatches count as the tier above.** Speed follows the tier of the power,<Ref id="Q19602" /> and the voltages add up.<Ref id="C19606 C19607" /> Two HV Energy Hatches give EV speed; two EV ones give IV speed. *Math: 2 × 512 = 1,024 V, above HV.*
+This is useful in early EV: an EV Energy Hatch already needs Tungstensteel.<Ref id="C4054 C4060 C4061" />
+
+:::caution[Not before your first tungsten]
+The model I recipe needs 4 Tungsten Gears.<Ref id="C19629" /> *Math: 4 × 4 = 16 Tungsten ingots.*<Ref id="C19630" /> Go through End Stone first: see [Tungsten](/en/lignes/tungstene/). Until then, the HV Miner does the job.
+:::
+
+### What comes out of the drill
+
+- **Crushed Ore**, 1 to 4 times the normal amount.<Ref id="C19608" /> The game says "about 3 times".<Ref id="C7515" /> The average in the code is 2.5. *Math: (1 + 2 + 3 + 4) ÷ 4.*
+- **The first byproduct on every ore.** The 10% chance only decides the multiplier.<Ref id="C7404 C19609" /> A normal Macerator only gives it one time in ten.
+- **Rock dust on every ore**, matching the type of stone: Stone, Moon, Mars, Endstone.<Ref id="C19609 C19656" /> Plan an output for it, or it fills everything.
+
+For an ordinary ore, the drill gives **6,000 Crushed Ore per hour** at 3 s, and 12,000 with two EV hatches.
+*Math: 1,200 ores × 2 × 2.5 = 6,000.*
+
+### Consumables
+
+| Consumable | Amount | How to get it |
+|---|---|---|
+| Drilling Fluid | 2,000 L per ore, at least<Ref id="C7514" /> | LV Mixer: 5 Water Cells, 1 Stone Dust, 20 L of Lubricant, giving 5,000 L in 3.2 s<Ref id="C19631 C19632 C19633 C19634" /> |
+| Mining Pipe | 1 per block of depth | MV Extruder, Tiny Pipe shape: 1 Tiny Stainless Steel Fluid Pipe gives 8 Mining Pipes<Ref id="C19635 C19636" /> |
+
+- **One LV Mixer is enough** for a drill at 3 s. *Math: 5,000 ÷ 3.2 = 1,562 L/s, for 667 L/s needed.*
+- **One ore costs 8 L of Lubricant.** *Math: 20 × 2,000 ÷ 5,000.* A Bauxite vein needs 24,000 L.
+- **A full Super Tank IV covers 16,000 ores.** *Math: 32,000,000 ÷ 2,000.*<Ref id="C2101" /> It keeps its contents when you break it.<Ref id="C19651" /> Fill it at base, then take it with you.
+
+Mining Pipes go in the controller or in an Input Bus. You get them back at the end.<Ref id="C19657" />
+
+### Building a station at EV
+
+<Schema id="poste-forage-ev" legende="The green network is the base's sorting subnet, extended by the bridge. The two HV Energy Hatches give EV speed." />
+
+1. **Place the controller near a chunk corner**, above the region to empty. The center of the area is the nearest chunk corner.<Ref id="C19612" />
+2. **Build the base**: 3 × 3 blocks, controller in the middle of the front face.<Ref id="C19624" /> You need 5 to 7 casings and 15 steel frames.<Ref id="C19622 C19623" />
+3. **Keep a plain casing at the center of the base**: the pipe goes down through there.
+4. **Place the hatches** around it: one or two Energy Hatches, Input Hatch, Output Bus, Maintenance Hatch.<Ref id="C19607" />
+5. **Cover the whole thing.** Rain and meteors damage it.<Ref id="C7520" />
+6. **Set the area with a screwdriver before starting.** While running, it refuses.<Ref id="C19615" />
+7. **Place an anchor** on its chunk. See below.
+8. **Let the Energy Hatches fill up, then start.** With no reserve, the machine shuts down. *Math with two HV hatches: 512 + 4 × 1,024 = 4,608 EU.*<Ref id="C19616" />
+
+**No Programmed Circuit to insert.** Settings are done with tools:
+
+| Tool | Effect |
+|---|---|
+| Screwdriver | Size of the area<Ref id="C7519" /> |
+| Soldering iron, front face | Chunk mode on or off<Ref id="C19620" /> |
+| Wire Cutters | Cobblestone in place of the ore, or not<Ref id="C19619" /> |
+
+**You should see**: the pipes go down, then Crushed Ore arrives in the Output Bus.
+
+### The end of the vein
+
+The drill first empties its own chunk on the way down. At the bottom, it moves through the other chunks one by one.<Ref id="C19611" />
+The model I's maximum area is 6 × 6 chunks,<Ref id="C7506" /> so up to 4 vein spots. *Math: 36 ÷ 9.*
+
+When everything is empty, it pulls up its pipes and stops with the message "Drill has exhausted all resources".<Ref id="C19613 C19614" /> Break it down and change region. A Metrics Transmitter Cover warns you from base, even from another dimension.<Ref id="Q14210" />
+
+## When the Void Miner takes over
+
+The Void Miner I needs an Ore Drilling Plant IV and 36 Europium screws.<Ref id="C7518 C10317" /> And that drill IV is crafted at ZPM voltage.<Ref id="C7505" /> It runs at LuV,<Ref id="C10312" /> but count on it rather in **late LuV or at ZPM**. <Conseil />
+The build and the gases are in [Space](/en/progression/espace/).
+
+It draws at random from the whole dimension. The two main ores of a vein have its full weight, the other two one eighth.<Ref id="C19647" /> NEI shows the total weight.<Ref id="C19648" />
+
+| Target | Dimension | Share of the draw | With Neon, per hour |
+|---|---|---|---|
+| Ilmenite | Moon | 14.5% | 4,180 ores |
+| Naquadah | Venus | 5.2% | 1,490 ores |
+| Scheelite and Tungstate | Ganymede | 2.4% | 690 ores |
+| Platinum | Ganymede | 0.8% | 240 ores |
+
+*Math: 2 × 4 × 3,600 = 28,800 ores per hour with Neon.*<Ref id="C10310 C10311" />
+*Shares: Ilmenite (80 + 16 + 80 ÷ 8) ÷ 730; Naquadah (30 + 30 + 30 ÷ 8 + 8) ÷ 1,390; Scheelite and Tungstate (10 + 10 + 10 ÷ 8 + 8) ÷ 1,220; Platinum 10 ÷ 1,220.*<Ref id="C10220 C10222 C10223 C10224 C10225" /> The 8s are the small ores. The totals are the sum from the code: compare them with NEI.
+
+**What this changes**: a rare metal stays rare. For it, keep a drill on its vein. <Conseil />
+
+## Comparing by material, from EV to IV
+
+| Metal | Vein | Crop, EV farm | Other route | My pick |
+|---|---|---|---|---|
+| **Titanium** | Bauxite and Ilmenite on the Moon<Ref id="C4032 C4036" /> | Titania, 16,400 leaves/h | Bee: 384 L of Phthalic Acid per ore<Ref id="C13066" /> | A vein, multiplied with Titania |
+| **Aluminium** | Bauxite on the Moon<Ref id="C4036" /> | Bauxia, 34,200 leaves/h | | The same vein as titanium |
+| **Tungsten** | Mars, Deimos<Ref id="C10222" /> | Scheelinium, 8,200 leaves/h | End Stone in the Centrifuge<Ref id="C4025" /> | End Stone, then Mars, then Scheelinium |
+| **Platinum** | End Asteroids, weight 5<Ref id="C10221" /> | Platina, 3,500 leaves/h | Nickel byproduct<Ref id="C7448" /> | The [platinum line](/en/lignes/platine/), then Platina |
+| **Naquadah** | End Asteroids, Venus, Titan<Ref id="C10220" /> | Stargatium, at IV<Ref id="C7833 C7875" /> | Bee, at IV<Ref id="C13073" /> | A drill on the vein |
+
+*Farm flow rates come from [Industrial Farm](/en/cultures/automatiser/), with fertilizer and 31/31/31 stats.* The picks are opinions. <Conseil />
+
+**A leaf multiplies your vein.** 1 leaf and 1 crushed ore give 4 purified ores.<Ref id="C7883 C7884" /> So one hour of drill I feeds 24,000 purified ores, with 6,000 leaves. *Math: 6,000 × 4.* A single EV Titania farm is more than enough. The seeds are in [Seeds](/en/cultures/graines/).
+
+## Bringing the ore back to base
+
+<Flux id="flux-minage-chemin" legende="The bridge extends the sorting subnet, not the main network." />
+
+| Situation | Method | Tier |
+|---|---|---|
+| Same dimension, more than 64 blocks | Long Distance Item Pipeline<Ref id="Q14507 C14454" /> | see [Logistics](/en/mods/logistique/) |
+| Same dimension, ME network | Wireless Connector<Ref id="C20" /> | HV<Ref id="C19353" /> |
+| Other dimension, a single vein | A small ME network on site, then you bring the cell back | EV |
+| Other dimension, continuously | Quantum Bridge<Ref id="Q1100" /> | HV for the blocks<Ref id="C19351 C19352" /> |
+| Other dimension, later | Ender Chest, through Thaumcraft | IV<Ref id="Q14501 C19655" /> |
+
+**For a single vein, the cell is enough.** A Bauxite vein gives about 15,000 Crushed Ore. *Math: 3,000 × 5.* A 16k cell holds about 130,000 items.<Ref id="C404 C402" /> *Math: 16 × 1,024 × 8 = 131,072, minus the bytes reserved per type.*
+
+**With the bridge, follow this order:**
+
+1. Replace the Output Bus with an **Output Bus (ME)**. It takes one channel and exists from EV.<Ref id="C800 C806 C828" />
+2. Connect it to the Quantum Bridge. The build is in [Linking bases](/en/ae2/relier-des-bases/).
+3. At base, plug the other ring into the **sorting subnet**, never into the main network. Sorting is in [Automated ore processing](/en/lignes/minerais/).
+4. The Crushed Ore is already macerated: it goes straight to washing.<Ref id="Q7411" />
+5. Send the rock dust to the trash. Keep a little Stone Dust for the Drilling Fluid.
+
+If the sorting is full, the drill stops digging without losing anything, as long as its loss protection stays enabled.<Ref id="C19621" />
+
+## Power and chunks on site
+
+### Power
+
+| Station | Consumption |
+|---|---|
+| HV Miner | 128 EU/t<Ref id="C19638" /> |
+| Ore Drilling Plant, EV speed | 768 EU/t<Ref id="C19605" /> |
+| Both Quantum Bridge rings | about 1,980 EU/t<Ref id="C50 C12 C13" /> |
+
+**The bridge costs more than the drill.** Only build it for several veins. <Conseil />
+
+- **At the start**: a generator on site and its fuel in a tank. See [Which power at which tier](/en/energie/choisir/).
+- **With the bridge**: an EU P2P Tunnel sends power from base. It is made in the MV Circuit Assembler and loses 5% of the voltage.<Ref id="C19652 C19653 C19654" /> The quest book expects P2Ps across the bridge;<Ref id="Q1103" /> for EU between two dimensions, test it before leaving.
+- **At ZPM**: the Miniature Wormhole Generator links two dimensions.<Ref id="Q10274" />
+
+### Chunks
+
+The drill loads **the chunk it is digging, not its own**.<Ref id="Q7405 C19617 C19618" /> If its chunk unloads, it stops. So you need an anchor, which also covers the generator and the ring.
+
+- **Personal Anchor**: loaded as long as you are online.<Ref id="Q1115" />
+- **Passive Anchor**: loaded until the server restarts.<Ref id="Q16608" />
+- **World Anchor**: always loaded, but disabled on official servers.<Ref id="Q1113 Q1114" />
+
+Fuels and durations are in [Linking bases](/en/ae2/relier-des-bases/).
+
+## Recommended
+
+<Recommande>
+- **One HV Miner per isolated vein**, with a Personal Anchor. No Drilling Fluid, little power. <Conseil />
+- **A drill I with two HV hatches** as soon as you have your first tungsten.<Ref id="C19606 C19629" />
+- **A drill for ores with a good first byproduct**: it comes out every time.<Ref id="C19609" />
+- **A Super Tank IV of Drilling Fluid** filled before you leave.<Ref id="C2101 C19651" />
+- **A Metrics Transmitter Cover** on every distant drill.<Ref id="Q7408" />
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **A drill without an anchor.** It stops when you walk away.<Ref id="Q7405" />
+- **The bridge on the main network.** Rock dust and raw ore would fill your cells. <Conseil />
+- **Breeding the Titanium bee for titanium.** It needs acid, while multiplying an ore with Titania only takes water.<Ref id="C13066 C7885" />
+- **Waiting for the Void Miner for platinum or tungsten.** Their share of the draw is low.<Ref id="C19647" />
+- **The Astro Miner.** It loses half of the ore or more.<Ref id="Q10252" />
+</AEviter>
+
+## Pitfalls and failures
+
+- **The drill shuts down right at the start.** Its hatches don't have enough reserve. Wait, then restart it.<Ref id="C19616" />
+- **"Drill has exhausted all resources" too early.** The area is set too small, or centered on the wrong chunk corner.<Ref id="C19612 C19613" />
+- **The area doesn't change with the screwdriver.** Stop the machine first.<Ref id="C19615" />
+- **Nothing progresses after a server restart.** Its chunk is no longer loaded. Go back there or place a World Anchor.<Ref id="C19617 C19618" />
+- **The output is full of rock dust.** The sorting is missing a trash filter.<Ref id="C19656" />
+- **The basic Miner doesn't move.** One of its output slots is occupied.<Ref id="C19639" />
+
+## Sources
+
+<Sources />

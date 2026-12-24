@@ -1,0 +1,429 @@
+{
+  "C19600": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant1.java",
+    "extrait": "return 960;",
+    "fait": "Ore Drilling Plant : 960 ticks de base par minerai",
+    "ligne": 53
+  },
+  "C19601": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant2.java",
+    "extrait": "return 800;",
+    "fait": "Ore Drilling Plant II : 800 ticks de base par minerai",
+    "ligne": 53
+  },
+  "C19602": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant3.java",
+    "extrait": "return 640;",
+    "fait": "Ore Drilling Plant III : 640 ticks de base par minerai",
+    "ligne": 53
+  },
+  "C19603": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant4.java",
+    "extrait": "return 480;",
+    "fait": "Ore Drilling Plant IV : 480 ticks de base par minerai",
+    "ligne": 53
+  },
+  "C19604": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": ": 80) / GTUtility.powInt(2, tier));",
+    "fait": "Durée : base divisée par 2 puissance tier ; 80 ticks de base pour remonter les tuyaux",
+    "ligne": 138
+  },
+  "C19605": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "this.mEUt = -3 * (1 << (tier << 1));",
+    "fait": "Consommation : 3 × 4 puissance tier, en EU/t",
+    "ligne": 265
+  },
+  "C19606": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "for (MTEHatchEnergy tHatch : validMTEList(mEnergyHatches)) rVoltage += tHatch.getBaseMetaTileEntity()",
+    "fait": "Les tensions des Energy Hatches s’additionnent, sans compter les ampères",
+    "ligne": 1693
+  },
+  "C19607": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": ".addEnergyHatch(\"1-2\"",
+    "fait": "Ore Drilling Plant : 1 ou 2 Energy Hatches, sur la base",
+    "ligne": 517
+  },
+  "C19608": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "itemStack.stackSize *= base.getRandomNumber(4) + 1;",
+    "fait": "Chaque sortie tirée est multipliée par 1, 2, 3 ou 4 au hasard",
+    "ligne": 778
+  },
+  "C19609": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "outputItems.add(recipeOutput);",
+    "fait": "Toutes les sorties du Macerator sont rendues ; la chance ne décide que du multiplicateur",
+    "ligne": 645
+  },
+  "C19610": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "mOutputItems = toOutput;",
+    "fait": "Un seul minerai traité par cycle",
+    "ligne": 860
+  },
+  "C19611": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "if (!moveToNextChunk(xDrill >> 4, zDrill >> 4)) {",
+    "fait": "Fond atteint, la foreuse passe les chunks un par un",
+    "ligne": 328
+  },
+  "C19612": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "// use corner closest to the drill as mining area center",
+    "fait": "Centre de la zone : le coin de chunk le plus proche de la foreuse",
+    "ligne": 604
+  },
+  "C19613": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "setShutdownReason(\"GT5U.gui.text.drill_exhausted\");",
+    "fait": "Zone finie : la machine s’arrête avec ce message",
+    "ligne": 351
+  },
+  "C19614": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.gui.text.drill_exhausted=§dDrill has exhausted all resources",
+    "fait": "Message de fin de filon",
+    "ligne": 3492
+  },
+  "C19615": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.machines.workarea_fail=Can't adjust work area while running",
+    "fait": "La zone ne se règle pas pendant la marche",
+    "ligne": 2956
+  },
+  "C19616": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDrillerBase.java",
+    "extrait": "long requiredEnergy = 512 + getMaxInputVoltage() * 4;",
+    "fait": "Énergie à avoir en réserve dans les hatches, sinon la machine s’éteint",
+    "ligne": 387
+  },
+  "C19617": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/objects/GTChunkManager.java",
+    "extrait": "if (!GTValues.alwaysReloadChunkloaders && chunkXZ == null) return false;",
+    "fait": "La foreuse ne peut pas charger son propre chunk avec ce réglage",
+    "ligne": 116
+  },
+  "C19618": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "B:alwaysReloadChunkloaders=false",
+    "fait": "Le pack ne recharge pas les machines après un redémarrage",
+    "ligne": 263
+  },
+  "C19619": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "replaceWithCobblestone = !replaceWithCobblestone;",
+    "fait": "Wire Cutters : remplacer ou non le minerai par du cobblestone",
+    "ligne": 236
+  },
+  "C19620": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDrillerBase.java",
+    "extrait": "if (side == getBaseMetaTileEntity().getFrontFacing()) {",
+    "fait": "Fer à souder sur la face avant : mode chunk activé ou coupé",
+    "ligne": 245
+  },
+  "C19621": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": "setRuntimeFailureReason(CheckRecipeResultRegistry.ITEM_OUTPUT_FULL);",
+    "fait": "Sortie pleine : la foreuse attend, sans perdre le minerai",
+    "ligne": 854
+  },
+  "C19622": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": ".addCasing(\"15\"",
+    "fait": "15 frames",
+    "ligne": 515
+  },
+  "C19623": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlantBase.java",
+    "extrait": ".addCasing(\"5-7\"",
+    "fait": "5 à 7 casings",
+    "ligne": 516
+  },
+  "C19624": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDrillerBase.java",
+    "extrait": "{ \"b~b\", \"bbb\", \"bbb\" }, }))",
+    "fait": "Base de 3 × 3, contrôleur au milieu de la face avant ; au-dessus, un mât",
+    "ligne": 94
+  },
+  "C19625": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant1.java",
+    "extrait": "return ItemList.Casing_SolidSteel;",
+    "fait": "Ore Drilling Plant : Solid Steel Machine Casing",
+    "ligne": 28
+  },
+  "C19626": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant2.java",
+    "extrait": "return ItemList.Casing_StableTitanium;",
+    "fait": "Ore Drilling Plant II : Stable Titanium Machine Casing",
+    "ligne": 28
+  },
+  "C19627": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant3.java",
+    "extrait": "return ItemList.Casing_RobustTungstenSteel;",
+    "fait": "Ore Drilling Plant III : Robust Tungstensteel Machine Casing",
+    "ligne": 28
+  },
+  "C19628": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant4.java",
+    "extrait": "return ItemList.Casing_MiningOsmiridium;",
+    "fait": "Ore Drilling Plant IV : Mining Osmiridium Casing",
+    "ligne": 28
+  },
+  "C19629": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.gearGt, Materials.Tungsten, 4L))",
+    "fait": "Ore Drilling Plant : 4 Tungsten Gears",
+    "ligne": 732
+  },
+  "C19630": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OrePrefixes.java",
+    "extrait": "public static final OrePrefixes gearGt = new OrePrefixBuilder(\"gearGt\").withDefaultLocalName(\"Gears\")",
+    "fait": "Un Gear vaut 4 lingots (ligne materialAmount(M * 4) du même bloc)",
+    "ligne": 1071
+  },
+  "C19631": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".fluidOutputs(new FluidStack(ItemList.sDrillingFluid, 5_000))",
+    "fait": "Mixer : 5 000 L de Drilling Fluid",
+    "ligne": 646
+  },
+  "C19632": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Lubricant.getFluid(20))",
+    "fait": "Drilling Fluid : 20 L de Lubricant",
+    "ligne": 645
+  },
+  "C19633": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Stone, 1))",
+    "fait": "Drilling Fluid : 1 Stone Dust, avec 5 Water Cells",
+    "ligne": 643
+  },
+  "C19634": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/MixerRecipes.java",
+    "extrait": ".duration(3 * SECONDS + 4 * TICKS)",
+    "fait": "Drilling Fluid : 3,2 s, en LV",
+    "ligne": 647
+  },
+  "C19635": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialCraft.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.pipeTiny, Materials.StainlessSteel, 1L),",
+    "fait": "Extruder : un Tiny Stainless Steel Fluid Pipe et la forme Tiny Pipe",
+    "ligne": 1429
+  },
+  "C19636": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptIndustrialCraft.java",
+    "extrait": ".itemOutputs(getModItem(IndustrialCraft2.ID, \"blockMiningPipe\", 8, 0)).duration(4).eut(TierEU.RECIPE_MV)",
+    "fait": "Extruder MV : 8 Mining Pipes",
+    "ligne": 1431
+  },
+  "C19637": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEMiner.java",
+    "extrait": "static final int[] SPEED = { 160, 160, 80, 40, 20 };",
+    "fait": "Miner : 160, 80 et 40 ticks par bloc en LV, MV et HV",
+    "ligne": 46
+  },
+  "C19638": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEMiner.java",
+    "extrait": "static final int[] ENERGY = { 8, 8, 32, 128, 512 };",
+    "fait": "Miner : 8, 32 et 128 EU/t en LV, MV et HV",
+    "ligne": 47
+  },
+  "C19639": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/basic/MTEMiner.java",
+    "extrait": "/** Both output slots must be free to work */",
+    "fait": "Miner : les deux cases de sortie doivent être vides",
+    "ligne": 192
+  },
+  "C19640": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/misc/DrillingLogicDelegate.java",
+    "extrait": "OreManager.mineBlock(rng, te.getWorld(), x, y, z, false, owner.getMachineTier(), false, true);",
+    "fait": "Miner : fortune égale au tier, minerai remplacé par du cobblestone",
+    "ligne": 198
+  },
+  "C19641": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/ores/GTOreAdapter.java",
+    "extrait": "int addedDrops = random.nextInt(fortune + 2) - 1;",
+    "fait": "Fortune : bonus de Raw Ore tiré au hasard",
+    "ligne": 325
+  },
+  "C19642": {
+    "depot": "pack",
+    "fichier": "config/GregTech/GregTech.cfg",
+    "extrait": "S:setting=FortuneItem",
+    "fait": "Le pack applique la fortune aux Raw Ores",
+    "ligne": 418
+  },
+  "C19643": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/misc/DrillingLogicDelegate.java",
+    "extrait": "// Disable and start retracting process.",
+    "fait": "Miner arrivé au fond : il s’éteint et remonte ses tuyaux",
+    "ligne": 63
+  },
+  "C19644": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/WorldgenGTOreLayer.java",
+    "extrait": "int chanceX = Math.max(1, Math.max(Math.abs(veinWestX - tX), Math.abs(veinEastX - tX)) / localDensity);",
+    "fait": "Densité du filon : la formule qui place chaque minerai",
+    "ligne": 477
+  },
+  "C19645": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/WorldgenGTOreLayer.java",
+    "extrait": "int veinEastX = seedX + 16 + rng.nextInt(mSize);",
+    "fait": "Un filon mesure 16 blocs, plus un tirage de chaque côté",
+    "ligne": 302
+  },
+  "C19646": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/WorldgenGTOreLayer.java",
+    "extrait": "generator.generateLayer(false, false, true); // layer 7",
+    "fait": "Un filon compte 9 couches",
+    "ligne": 399
+  },
+  "C19647": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bwcrossmod/galacticgreg/VoidMinerUtility.java",
+    "extrait": "map.addDrop(layer.mBetween, layer.mWeight / 8f);",
+    "fait": "Void Miner : poids plein pour les deux minerais principaux d’une veine, un huitième pour les deux autres",
+    "ligne": 245
+  },
+  "C19648": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.nei.voidminer.total_weight=Total Weight: %s",
+    "fait": "NEI affiche le poids total de la dimension",
+    "ligne": 5050
+  },
+  "C19649": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "11 * 16 / 2,",
+    "fait": "Advanced Seismic Prospector EV : 11 × 11 chunks",
+    "ligne": 2037
+  },
+  "C19650": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "9 * 16 / 2,",
+    "fait": "Advanced Seismic Prospector HV : 9 × 9 chunks",
+    "ligne": 2029
+  },
+  "C19651": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/storage/MTEDigitalTankBase.java",
+    "extrait": "aNBT.setTag(\"mFluid\", mFluid.writeToNBT(new NBTTagCompound()));",
+    "fait": "Un Super Tank démonté garde son contenu",
+    "ligne": 132
+  },
+  "C19652": {
+    "depot": "ae2",
+    "fichier": "src/main/java/appeng/parts/p2p/PartP2PGT5Power.java",
+    "extrait": "long outvoltage = (long) (voltage * (1 - AEConfig.TUNNEL_POWER_LOSS));",
+    "fait": "P2P Tunnel EU : la tension perd un pourcentage, pas les ampères",
+    "ligne": 103
+  },
+  "C19653": {
+    "depot": "pack",
+    "fichier": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
+    "extrait": "D:TunnelPowerLoss=0.05",
+    "fait": "Perte du P2P Tunnel : 5 %",
+    "ligne": 374
+  },
+  "C19654": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAppliedEnergistics2.java",
+    "extrait": "\"item.ItemMultiPart\", 16, 470)).duration(10 * SECONDS)",
+    "fait": "P2P Tunnel EU : Circuit Assembler MV, 16 P2P Tunnels et 1 câble de Redstone Alloy",
+    "ligne": 162
+  },
+  "C19655": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptTCCoreMod.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plateDense, Materials.Enderium, 1L),",
+    "fait": "Ender Chest et Ender Tank : plaques denses d’Enderium, Sensor IV et Emitter IV, par Thaumcraft",
+    "ligne": 841
+  },
+  "C19656": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingOre.java",
+    "extrait": "stoneDust = info.stoneType.getDust(true, 1);",
+    "fait": "La poudre de roche suit la pierre du minerai : Stone, Moon, Mars, Endstone…",
+    "ligne": 247
+  },
+  "C19657": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDrillerBase.java",
+    "extrait": "mOutputItems = new ItemStack[] { GTUtility.copyAmount(1, MINING_PIPE) };",
+    "fait": "En remontant, la foreuse rend ses Mining Pipes",
+    "ligne": 369
+  },
+  "Q19600": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/AutoMining-AAAAAAAAAAAAAAAAAAADog==.json",
+    "extrait": "need to chunkload the miner",
+    "fait": "Miner simple : charger son chunk soi-même",
+    "ligne": 20
+  },
+  "Q19601": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/PanningForGoldis-AAAAAAAAAAAAAAAAAAAIFw==.json",
+    "extrait": "The Electric Prospector",
+    "fait": "Electric Prospector : à partir du LuV",
+    "ligne": 20
+  },
+  "Q19602": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/TimetoDrillForOr-AAAAAAAAAAAAAAAAAAAGCQ==.json",
+    "extrait": "You need to upgrade the energy hatch corresponding to the power tier",
+    "fait": "La vitesse suit le tier du hatch",
+    "ligne": 20
+  }
+}

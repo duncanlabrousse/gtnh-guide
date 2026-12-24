@@ -1,0 +1,120 @@
+{
+ "construire-copie": {
+  "alt": "Une cellule de quatre Bending Machines autour d’une ME Interface, avant et après un collage. Les coins A et B encadrent la cellule, le point C touche son bord, et la copie prolonge le câble ME et le câble EV.",
+  "symboles": {
+   "n": "machine:n",
+   "o": "machine:o",
+   "p": "machine:e",
+   "s": "machine:s",
+   "h": "cable-eu",
+   "t": "transformateur:h",
+   "e": "cable-eu"
+  },
+  "noms": {
+   "n": "Bending Machine HV",
+   "o": "Bending Machine HV",
+   "p": "Bending Machine HV",
+   "s": "Bending Machine HV",
+   "h": "Câble HV",
+   "e": "Câble EV",
+   "t": "Transformer EV vers HV",
+   "S": "ME Smart Cable"
+  },
+  "vues": [
+   {
+    "titre": "Avant : coins A et B, collage en C",
+    "etages": [
+     [
+      ".........",
+      "CSSSS....",
+      "........."
+     ],
+     [
+      "..n......",
+      ".oIp.....",
+      "..s......"
+     ],
+     [
+      "..h......",
+      ".hhh.....",
+      "..h......"
+     ],
+     [
+      ".........",
+      "..t......",
+      "........."
+     ],
+     [
+      ".........",
+      "eeeee....",
+      "........."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 1.2,
+      "y": 0.3,
+      "z": 2.9,
+      "texte": "A"
+     },
+     {
+      "x": 4.8,
+      "y": 5.2,
+      "z": 0.3,
+      "texte": "B"
+     },
+     {
+      "x": 5.5,
+      "y": 0.3,
+      "z": 2.9,
+      "texte": "C"
+     }
+    ]
+   },
+   {
+    "titre": "Après : 2 cellules, 2 canaux",
+    "etages": [
+     [
+      ".........",
+      "CSSSSSSSS",
+      "........."
+     ],
+     [
+      "..n...n..",
+      ".oIp.oIp.",
+      "..s...s.."
+     ],
+     [
+      "..h...h..",
+      ".hhh.hhh.",
+      "..h...h.."
+     ],
+     [
+      ".........",
+      "..t...t..",
+      "........."
+     ],
+     [
+      ".........",
+      "eeeeeeeee",
+      "........."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 2.5,
+      "y": 5.4,
+      "z": 1.5,
+      "texte": "Source"
+     },
+     {
+      "x": 6.5,
+      "y": 5.4,
+      "z": 1.5,
+      "texte": "Copie"
+     }
+    ]
+   }
+  ]
+ }
+}

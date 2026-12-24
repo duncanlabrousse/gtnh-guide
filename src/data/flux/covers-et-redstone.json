@@ -1,0 +1,34 @@
+{
+  "flux-covers-choix": {
+    "titre": "Quelle cover pour ce signal ?",
+    "alt": "On part de ce qu’on veut surveiller : un stock du réseau, un niveau, une panne ou une activité. Le signal va ensuite à la Machine Controller Cover, par câble ou sans fil.",
+    "noeuds": {
+      "d": { "t": "Que surveilles-tu ?", "g": "choix" },
+      "a": { "t": "Un stock ME", "s": "ME Level Emitter" },
+      "b": { "t": "Un niveau", "s": "Fluid, Item, Energy Detector" },
+      "c": { "t": "Une panne", "s": "Needs Maintenance" },
+      "e": { "t": "Une activité", "s": "Activity Detector" },
+      "p": { "t": "Machine proche ?", "g": "choix" },
+      "f": { "t": "Redstone Conduit", "s": "+ Machine Controller Cover", "g": "sortie" },
+      "w": { "t": "Fréquence sans fil", "s": "+ Wireless Machine Controller", "g": "sortie" }
+    },
+    "liens": [
+      ["d", "a"], ["d", "b"], ["d", "c"], ["d", "e"],
+      ["a", "p"], ["b", "p"], ["c", "p"], ["e", "p"],
+      ["p", "f", "oui"], ["p", "w", "non"]
+    ]
+  },
+  "flux-covers-hysteresis": {
+    "titre": "Deux seuils, un seul état",
+    "alt": "Sous 30 %, la RS Latch s’allume et les générateurs démarrent. Elle reste allumée jusqu’à 90 %, puis les générateurs s’arrêtent jusqu’à la prochaine baisse.",
+    "noeuds": {
+      "b": { "t": "Réserve sous 30 %", "s": "détecteur inversé", "g": "entree" },
+      "s": { "t": "RS Latch allumée", "s": "elle garde cet état" },
+      "g": { "t": "Générateurs en marche", "s": "la réserve remonte", "g": "produit" },
+      "h": { "t": "Réserve à 90 %", "s": "détecteur normal", "g": "entree" },
+      "r": { "t": "RS Latch éteinte", "s": "elle garde cet état" },
+      "a": { "t": "Générateurs à l’arrêt", "s": "la réserve baisse", "g": "sortie" }
+    },
+    "liens": [["b", "s"], ["s", "g"], ["g", "h"], ["h", "r"], ["r", "a"], ["a", "b", "", "retour"]]
+  }
+}

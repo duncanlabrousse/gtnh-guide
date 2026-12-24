@@ -1,0 +1,685 @@
+{
+  "C19800": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptGregtech.java",
+    "extrait": "getModItem(StructureLib.ID, \"item.structurelib.constructableTrigger\", 1, 0),",
+    "fait": "Projecteur : craft sans forme, 2 colorants bleus, 1 Paper Plate, 1 colorant blanc (lignes voisines)",
+    "ligne": 614
+  },
+  "C19801": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "channels.gregtech.gt_hatch=Enables automatic hatch placement",
+    "fait": "Canal gt_hatch : pose automatique des hatches",
+    "ligne": 3320
+  },
+  "C19802": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/HatchElementBuilder.java",
+    "extrait": "if (!GTStructureChannels.HATCH.hasValue(trigger) && !mExclusive) {",
+    "fait": "Sans le canal gt_hatch, aucun hatch n’est posé, sauf aux places réservées",
+    "ligne": 683
+  },
+  "C19803": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "channels.gregtech.coil=Decides the tier of heating coil.",
+    "fait": "Canal coil : 1 pour Cupronickel, 14 pour Eternal",
+    "ligne": 3302
+  },
+  "C19804": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "channels.gregtech.machine_casing=Decides the tier of Machine Casing.",
+    "fait": "Canal machine_casing : 1 pour ULV, 10 pour UHV",
+    "ligne": 3307
+  },
+  "C19805": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "channels.gregtech.pipe=Decides the tier of Pipe Casing.",
+    "fait": "Canal pipe : 1 pour Bronze, 4 pour Tungstensteel",
+    "ligne": 3312
+  },
+  "C19806": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "channels.gregtech.height=Decides the height of repeatable slices.",
+    "fait": "Canal height : hauteur des étages répétés",
+    "ligne": 3310
+  },
+  "C19807": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "channels.gregtech.length=Decides the length of repeatable slices.",
+    "fait": "Canal length : longueur des tranches répétées",
+    "ligne": 3311
+  },
+  "C19808": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "channels.gregtech.glass=Decides the tier of glass.",
+    "fait": "Canal glass : la valeur se lit dans l’infobulle du verre",
+    "ligne": 3304
+  },
+  "C19809": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "GT5U.autoplace.error.no_placeable=",
+    "fait": "Message quand il ne reste rien à poser : essayer gt_hatch 1",
+    "ligne": 1902
+  },
+  "C19810": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDistillationTower.java",
+    "extrait": "if (mMachine) return -1;",
+    "fait": "Distillation Tower : plus de pose automatique une fois la structure formée",
+    "ligne": 336
+  },
+  "C19811": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDistillationTower.java",
+    "extrait": "int tTotalHeight = GTStructureChannels.STRUCTURE_HEIGHT.getValueLimited(stackSize, 3, 12);",
+    "fait": "Distillation Tower : hauteur de 3 à 12 par le canal height",
+    "ligne": 327
+  },
+  "C19812": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDistillationTower.java",
+    "extrait": "if (built >= 0) return built;",
+    "fait": "Distillation Tower : un clic s’arrête à la fin de chaque étage",
+    "ligne": 339
+  },
+  "C19813": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDistillationTower.java",
+    "extrait": ".addCasing(\"16-79\", Casings.CleanStainlessSteelMachineCasing.getLocalizedName(), false)",
+    "fait": "Distillation Tower : de 16 à 79 casings au minimum, selon la hauteur",
+    "ligne": 155
+  },
+  "C19814": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDistillationTower.java",
+    "extrait": ".addOutputHatch(\"2-11\", StatCollector",
+    "fait": "Distillation Tower : 2 à 11 Output Hatches, un par étage sauf la base",
+    "ligne": 161
+  },
+  "C19815": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDistillationTower.java",
+    "extrait": ".addEnergyHatch(\"1+\", StatCollector",
+    "fait": "Distillation Tower : au moins 1 Energy Hatch ; 1 Maintenance Hatch et 1 Input Hatch aux lignes voisines",
+    "ligne": 156
+  },
+  "W19800": {
+    "url": "https://github.com/GTNewHorizons/StructureLib/blob/1.4.47/src/main/java/com/gtnewhorizon/structurelib/ConfigurationHandler.java",
+    "titre": "StructureLib 1.4.47, réglages par défaut",
+    "consulte": "2026-12-24",
+    "fait": "Hologramme visible 400 ticks ; 25 éléments au plus par pose ; 300 ms entre deux poses"
+  },
+  "W19801": {
+    "url": "https://github.com/GTNewHorizons/StructureLib/blob/1.4.47/src/main/java/com/gtnewhorizon/structurelib/alignment/constructable/ConstructableUtility.java",
+    "titre": "StructureLib 1.4.47, gestes du projecteur",
+    "consulte": "2026-12-24",
+    "fait": "Clic droit : hologramme ; accroupi et clic droit : pose automatique"
+  },
+  "W19802": {
+    "url": "https://github.com/GTNewHorizons/StructureLib/blob/1.4.47/src/main/java/com/gtnewhorizon/structurelib/item/ItemConstructableTrigger.java",
+    "titre": "StructureLib 1.4.47, projecteur",
+    "consulte": "2026-12-24",
+    "fait": "Clic droit en l’air : fenêtre des canaux ; accroupi : ordre des inventaires"
+  },
+  "W19803": {
+    "url": "https://github.com/GTNewHorizons/StructureLib/blob/1.4.47/src/main/java/com/gtnewhorizon/structurelib/alignment/constructable/ChannelDataAccessor.java",
+    "titre": "StructureLib 1.4.47, canaux",
+    "consulte": "2026-12-24",
+    "fait": "Un canal non réglé prend le nombre de projecteurs tenus en main"
+  },
+  "W19804": {
+    "url": "https://github.com/GTNewHorizons/StructureLib/blob/1.4.47/src/main/resources/assets/structurelib/lang/en_US.lang",
+    "titre": "StructureLib 1.4.47, textes",
+    "consulte": "2026-12-24",
+    "fait": "Canal show_errors ; clic du milieu pour régler un canal ; message de fin"
+  },
+  "W19805": {
+    "url": "https://github.com/GTNewHorizons/BetterBuildersWands/blob/0.13.12-GTNH/src/main/java/portablejim/bbw/BetterBuildersWandsMod.java",
+    "titre": "Better Builder’s Wands 0.13.12, limites",
+    "consulte": "2026-12-24",
+    "fait": "Stone Wand : 5 blocs ; Iron Wand : 9 blocs ; Diamond Wand : durabilité du diamant"
+  },
+  "W19806": {
+    "url": "https://github.com/GTNewHorizons/BetterBuildersWands/blob/0.13.12-GTNH/src/main/java/portablejim/bbw/core/wands/UnbreakingWand.java",
+    "titre": "Better Builder’s Wands 0.13.12, Unbreakable Wand",
+    "consulte": "2026-12-24",
+    "fait": "Limite : 2 puissance la valeur de l’objet, donc 16, 32, 64, puis 4 096, 8 192 et 16 384"
+  },
+  "W19807": {
+    "url": "https://github.com/GTNewHorizons/BetterBuildersWands/blob/0.13.12-GTNH/src/main/java/portablejim/bbw/shims/BasicPlayerShim.java",
+    "titre": "Better Builder’s Wands 0.13.12, inventaire",
+    "consulte": "2026-12-24",
+    "fait": "La baguette prend dans le réseau ME puis dans l’inventaire"
+  },
+  "W19808": {
+    "url": "https://github.com/GTNewHorizons/BetterBuildersWands/blob/0.13.12-GTNH/src/main/java/portablejim/bbw/core/MEHandler.java",
+    "titre": "Better Builder’s Wands 0.13.12, réseau ME",
+    "consulte": "2026-12-24",
+    "fait": "Le lien passe par un terminal sans fil porté sur soi ou en Baubles"
+  },
+  "W19809": {
+    "url": "https://github.com/GTNewHorizons/BetterBuildersWands/blob/0.13.12-GTNH/src/main/java/portablejim/bbw/core/WandWorker.java",
+    "titre": "Better Builder’s Wands 0.13.12, pose",
+    "consulte": "2026-12-24",
+    "fait": "La baguette prolonge la face visée et pose le bloc de la seconde main s’il y en a un"
+  },
+  "Q19800": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/ExpertMBConstruc-AAAAAAAAAAAAAAAAAAAL1g==.json",
+    "extrait": "ME networks connected via any AE2 wireless terminal",
+    "fait": "Le projecteur puise dans le réseau ME par un terminal sans fil",
+    "ligne": 20
+  },
+  "Q19801": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/ExpertMBConstruc-AAAAAAAAAAAAAAAAAAAL1g==.json",
+    "extrait": "will usually orient the hatches towards you",
+    "fait": "Les hatches posés regardent vers le joueur",
+    "ligne": 20
+  },
+  "Q19802": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BuildingBetterBa-AAAAAAAAAAAAAAAAAAAADQ==/BasicBuildersWan-AAAAAAAAAAAAAAAAAAAHmQ==.json",
+    "extrait": "/wandoops will undo any block placements",
+    "fait": "/wandoops annule la dernière pose",
+    "ligne": 24
+  },
+  "Q19803": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/MovingYourTanksC-AAAAAAAAAAAAAAAAAAACcQ==.json",
+    "extrait": "you can carry your full chests, barrels or storage drawers anywhere",
+    "fait": "Dolly : coffres, barils et tiroirs pleins, avec un ralentissement",
+    "ligne": 25
+  },
+  "Q19804": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MatterManipulato-_zwtTNh-SG6B4wp221XPcQ==.json",
+    "extrait": "can handle placing §21024 Blocks / Second",
+    "fait": "MKIII : 1 024 blocs par seconde",
+    "ligne": 29
+  },
+  "Q19805": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/QuantumUplink-jZURYQZlSuitTiiasN4J8A==.json",
+    "extrait": "by placing it into the controller while the uplink is active",
+    "fait": "Uplink : poser l’outil dans le contrôleur actif pour le lier",
+    "ligne": 24
+  },
+  "Q19806": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MatterManipulato-Y4bRCOWFTgyxdTJXWXjFfA==.json",
+    "extrait": "link the tool in your security terminal",
+    "fait": "MKI : lien par le ME Security Terminal",
+    "ligne": 25
+  },
+  "C19820": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBetterBuildersWands.java",
+    "extrait": ".itemOutputs(getModItem(BetterBuildersWands.ID, \"wandIron\", 1, 0)).duration(30 * SECONDS)",
+    "fait": "Iron Wand : Assembler LV, 30 s, ou table de craft",
+    "ligne": 60
+  },
+  "C19821": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBetterBuildersWands.java",
+    "extrait": ".itemOutputs(getModItem(BetterBuildersWands.ID, \"wandDiamond\", 1, 0)).duration(30 * SECONDS)",
+    "fait": "Diamond Wand : Assembler MV, 30 s, Tough Rod et Large Plate en diamant",
+    "ligne": 65
+  },
+  "C19822": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBetterBuildersWands.java",
+    "extrait": "getModItem(ExtraUtilities.ID, \"builderswand\", 1, 0))",
+    "fait": "Unbreakable Wand : part de la Builder’s Wand d’Extra Utilities, Assembler MV",
+    "ligne": 70
+  },
+  "C19823": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptBetterBuildersWands.java",
+    "extrait": "getModItem(ExtraUtilities.ID, \"creativebuilderswand\", 1, 0))",
+    "fait": "Unbreakable Wand de 4 096 blocs : demande la Super Builder’s Wand, Assembler HV",
+    "ligne": 88
+  },
+  "C19824": {
+    "depot": "pack",
+    "fichier": "config/betterbuilderswands.cfg",
+    "extrait": "I:general=10000",
+    "fait": "Diamond Wand : durabilité de 10 000",
+    "ligne": 5
+  },
+  "C19825": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptJABBA.java",
+    "extrait": "getModItem(JABBA.ID, \"mover\", 1),",
+    "fait": "Dolly : tiges de fer, caoutchouc, roues de wagonnet, plaque d’acier et clé",
+    "ligne": 168
+  },
+  "C19826": {
+    "depot": "jabba",
+    "fichier": "src/main/java/mcp/mobius/betterbarrels/common/items/dolly/ItemBarrelMover.java",
+    "extrait": "addPotionEffect(new PotionEffect(Potion.moveSlowdown.id, 10, amplifier));",
+    "fait": "Dolly chargée : ralentissement",
+    "ligne": 744
+  },
+  "C19830": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "10_000_000L,",
+    "fait": "Prototype : réserve de 10 000 000 EU, charge en HV",
+    "ligne": 182
+  },
+  "C19831": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "100_000_000L,",
+    "fait": "MKI : réserve de 100 000 000 EU, charge en IV",
+    "ligne": 191
+  },
+  "C19832": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "1_000_000_000L,",
+    "fait": "MKII : réserve de 1 000 000 000 EU, charge en LuV",
+    "ligne": 200
+  },
+  "C19833": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "10_000_000_000L,",
+    "fait": "MKIII : réserve de 10 000 000 000 EU, charge en ZPM",
+    "ligne": 209
+  },
+  "C19834": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "ALLOW_CABLES | ALLOW_COPYING | ALLOW_MOVING,",
+    "fait": "MKII : premier modèle qui copie et déplace",
+    "ligne": 201
+  },
+  "C19835": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "ALLOW_MOVING | CONNECTS_TO_UPLINK | ALLOW_SMART_COPY,",
+    "fait": "MKIII : seul modèle lié au Quantum Uplink",
+    "ligne": 210
+  },
+  "C19836": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "16, 20,",
+    "fait": "Prototype : portée 32 blocs, 16 blocs toutes les 20 ticks",
+    "ligne": 180
+  },
+  "C19837": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "32, 10,",
+    "fait": "MKI : portée 64 blocs, 32 blocs toutes les 10 ticks",
+    "ligne": 189
+  },
+  "C19838": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "64, 5,",
+    "fait": "MKII : portée 128 blocs, 64 blocs toutes les 5 ticks",
+    "ligne": 198
+  },
+  "C19839": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "It has an unlimited range and can place up to 1,024 blocks per second",
+    "fait": "MKIII : portée illimitée",
+    "ligne": 154
+  },
+  "C19840": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "It can only use the geometry mode and cannot remove blocks",
+    "fait": "Prototype : mode Geometry seul, sans retrait",
+    "ligne": 148
+  },
+  "C19841": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "It supports the geometry, cable, and exchanging modes",
+    "fait": "MKI : modes Geometry, Cables et Exchanging ; lien AE2 et retrait",
+    "ligne": 150
+  },
+  "C19842": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": ".itemOutputs(MMItemList.MK0.get(1)).eut((int) TierEU.RECIPE_HV)",
+    "fait": "Prototype : Assembler HV, 30 s",
+    "ligne": 141
+  },
+  "C19843": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": ".itemOutputs(MMItemList.MK1.get(1)).eut((int) TierEU.RECIPE_IV)",
+    "fait": "MKI : Assembler IV, 30 s",
+    "ligne": 211
+  },
+  "C19844": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": ".itemOutputs(MMItemList.MK2.get(1)).eut((int) TierEU.RECIPE_LuV)",
+    "fait": "MKII : recette LuV, 30 s",
+    "ligne": 295
+  },
+  "C19845": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": ".itemOutputs(MMItemList.MK3.get(1)).eut((int) TierEU.RECIPE_ZPM)",
+    "fait": "MKIII : recette ZPM, 30 s",
+    "ligne": 415
+  },
+  "C19846": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.IV), 2 }",
+    "fait": "Prototype : 2 circuits IV",
+    "ligne": 94
+  },
+  "C19847": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.ZPM), 2 }",
+    "fait": "MKI : 2 circuits ZPM",
+    "ligne": 164
+  },
+  "C19848": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.UV), 2 }",
+    "fait": "MKII : 2 circuits UV",
+    "ligne": 238
+  },
+  "C19849": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.UV), 4 })",
+    "fait": "MKIII : 4 circuits UV dans son lien ME",
+    "ligne": 399
+  },
+  "C19850": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "OrePrefixes.circuit.get(Materials.UHV), 2 }",
+    "fait": "Quantum Uplink : 2 circuits UHV",
+    "ligne": 454
+  },
+  "C19851": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "getModItem(Thaumcraft.ID, \"FocusTrade\", 1), // equal trade focus",
+    "fait": "Prototype : la lentille demande un focus Equal Trade",
+    "ligne": 124
+  },
+  "C19855": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/building/AbstractBuildable.java",
+    "extrait": "EU_PER_BLOCK = 128.0, TE_PENALTY = 16.0, EU_DISTANCE_EXP = 1.25;",
+    "fait": "Coût : 128 EU de base, ×16 pour une machine, distance puissance 1,25",
+    "ligne": 95
+  },
+  "C19856": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/MMConfig.java",
+    "extrait": "public BlockRemoveMode removeMode = BlockRemoveMode.ALL;",
+    "fait": "Mode de retrait par défaut : Remove All",
+    "ligne": 28
+  },
+  "C19857": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/MMConfig.java",
+    "extrait": "public boolean shouldCopyAEPatterns = false;",
+    "fait": "Copie des patterns AE2 coupée par défaut",
+    "ligne": 71
+  },
+  "C19858": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "mm.gui.smart_copy.copy_ae_patterns=",
+    "fait": "Réglage Copy-AE2 Patterns du menu Advanced Options",
+    "ligne": 108
+  },
+  "C19859": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/building/providers/PatternItemProvider.java",
+    "extrait": "An item provider that creates encoded AE patterns from blank patterns.",
+    "fait": "Chaque pattern copié prend un Blank Pattern",
+    "ligne": 17
+  },
+  "C19860": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/MMState.java",
+    "extrait": "sec.hasPermission(player, SecurityPermissions.EXTRACT)",
+    "fait": "Lien AE2 : droits d’extraction et d’injection exigés",
+    "ligne": 310
+  },
+  "C19861": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "the player must be in range of a wireless access point",
+    "fait": "Lien AE2 : à portée d’un ME Wireless Access Point, réseau alimenté",
+    "ligne": 127
+  },
+  "C19862": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/building/MMInventory.java",
+    "extrait": "consumeItemsFromPlayer(simulated, extracted, flags | CONSUME_SIMULATED);",
+    "fait": "Ordre de prise : inventaire, puis réseau ME, puis uplink",
+    "ligne": 88
+  },
+  "C19863": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "1. It inserts into the ME system",
+    "fait": "Ordre de rangement : réseau ME, uplink, inventaire, sol",
+    "ligne": 139
+  },
+  "C19864": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "Currently, it only supports basic blocks, GT machines, and AE machines.",
+    "fait": "La copie gère les blocs simples, GregTech et AE2",
+    "ligne": 44
+  },
+  "C19865": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "hold shift + right click for 10 ticks",
+    "fait": "Lancer : accroupi, clic droit maintenu 10 ticks ; pas d’annulation",
+    "ligne": 123
+  },
+  "C19866": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "but the player can select an existing block by sneaking",
+    "fait": "Viser un bloc existant : accroupi",
+    "ligne": 118
+  },
+  "C19867": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "you can rotate, flip, or stack the copied blocks",
+    "fait": "Copie : rotation, miroir, répétition",
+    "ligne": 44
+  },
+  "C19868": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "specifically cutting (ctrl + x), copying (ctrl + c), pasting (ctrl + v)",
+    "fait": "Raccourcis Ctrl+X, Ctrl+C, Ctrl+V et clic du milieu",
+    "ligne": 116
+  },
+  "C19869": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "since it effectively just saves the tile entity and loads it in another location",
+    "fait": "Moving : le contenu et les réglages suivent",
+    "ligne": 42
+  },
+  "C19870": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "the tool will always void ore",
+    "fait": "Les minerais retirés sont détruits",
+    "ligne": 62
+  },
+  "C19871": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "If there are no cells, the fluid will be voided",
+    "fait": "Fluide sans réservoir : perdu",
+    "ligne": 131
+  },
+  "C19872": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "mm.info.error.move_overlapping=",
+    "fait": "Moving : les deux zones ne doivent pas se chevaucher",
+    "ligne": 170
+  },
+  "C19873": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/building/fsm/FSMBuild.java",
+    "extrait": "if this block's chunk isn't loaded, ignore it completely",
+    "fait": "Chunk non chargé : blocs ignorés",
+    "ligne": 337
+  },
+  "C19874": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "mm.info.warning.could_not_find=",
+    "fait": "Objet absent : blocs sautés pour l’instant",
+    "ligne": 117
+  },
+  "C19875": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/Location.java",
+    "extrait": "if (a.worldId != c.worldId) return false;",
+    "fait": "Source et destination : même dimension",
+    "ligne": 121
+  },
+  "C19876": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/building/fsm/FSMAnalyzer.java",
+    "extrait": "return block.distanceTo2(playerLocation) > maxRange * maxRange;",
+    "fait": "Blocs hors de portée : ignorés",
+    "ligne": 150
+  },
+  "C19877": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "- Ghost circuits",
+    "fait": "Réglages GregTech copiés : covers, faces, couleurs, circuits fantômes, modes, verrous",
+    "ligne": 80
+  },
+  "C19878": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "- Any stored cells (will also automatically configure cells",
+    "fait": "Réglages AE2 copiés : configuration, upgrades, cellules",
+    "ligne": 95
+  },
+  "C19879": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/building/fsm/FSMMove.java",
+    "extrait": "!target.getBlock().isAir(world, d.x, d.y, d.z) && !pendingMove.tryConsumePower(",
+    "fait": "Moving : une destination occupée coûte aussi de l’énergie",
+    "ligne": 316
+  },
+  "C19880": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "It will automatically connect GT cables/pipes together properly",
+    "fait": "Mode Cables : connexions automatiques, anciennes connexions gardées",
+    "ligne": 38
+  },
+  "C19881": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "You can set one or more blocks to replace, then set the block to replace with",
+    "fait": "Mode Exchanging : liste de blocs à remplacer, bloc de remplacement",
+    "ligne": 40
+  },
+  "C19882": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "It can only place standard blocks and it does not configure them in any way",
+    "fait": "Mode Geometry : blocs simples, sans réglage",
+    "ligne": 35
+  },
+  "C19883": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "so the block place limit is only relevant for geometry",
+    "fait": "La vitesse maximale ne vaut que pour Geometry",
+    "ligne": 58
+  },
+  "C19885": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/utils/MMUtils.java",
+    "extrait": "sendInfoToPlayer(player, \"mm.info.required_items\");",
+    "fait": "Un plan affiche la liste des objets requis, avant de chercher un uplink",
+    "ligne": 1493
+  },
+  "C19886": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "mm.info.error.not_connected=",
+    "fait": "Sans uplink : pas de pattern, seulement la liste",
+    "ligne": 163
+  },
+  "C19887": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "mm.gui.plan_missing_auto=Plan (Missing, Auto)",
+    "fait": "Menu Planning : All ou Missing, Auto ou Manual",
+    "ligne": 88
+  },
+  "C19888": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "mm.info.error.must_have_paste_region=",
+    "fait": "Plan Missing : il faut un point de collage",
+    "ligne": 160
+  },
+  "C19889": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/uplink/MTEMMUplink.java",
+    "extrait": "BASE_PLASMA_EU_COST = 131_072;",
+    "fait": "Uplink : 131 072 EU de plasma par objet ou par 1 000 L",
+    "ligne": 96
+  },
+  "C19890": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US/tooltip/quantum-uplink.md",
+    "extrait": "Consumes 1A ZPM while active.",
+    "fait": "Uplink : 1 A ZPM en marche",
+    "ligne": 5
+  },
+  "C19891": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/building/fsm/FSMBuild.java",
+    "extrait": "case ALL -> true;",
+    "fait": "Remove All : tout bloc de la destination cède la place, même à du vide",
+    "ligne": 413
+  },
+  "C19892": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US/tooltip/quantum-uplink.md",
+    "extrait": "Allows manipulators to convert plans into AE patterns.",
+    "fait": "Uplink : transforme un plan en pattern ME, à toute distance et entre dimensions",
+    "ligne": 2
+  }
+}
