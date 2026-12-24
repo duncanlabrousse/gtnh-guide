@@ -97,6 +97,8 @@ export default defineConfig({
             'montages/alimentation',
             'montages/stockage-principal',
             'montages/reserves-de-liquides',
+            'montages/gaz',
+            'montages/grosses-constructions',
           ],
         },
         {

@@ -1,0 +1,261 @@
+{
+  "C18900": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": ".atLeast(InputHatch, OutputHatch, InputBus, OutputBus, Maintenance, Energy)",
+    "fait": "Large Chemical Reactor : hatches permis, sans Muffler Hatch",
+    "ligne": 77
+  },
+  "C18901": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java",
+    "extrait": ".atLeast(InputHatch, OutputHatch, InputBus, OutputBus, Maintenance, Energy)",
+    "fait": "EBF : tous les hatches vont dans la couche du bas",
+    "ligne": 104
+  },
+  "C18902": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEVacuumFreezer.java",
+    "extrait": ".atLeast(InputHatch, OutputHatch, InputBus, OutputBus, Maintenance, Energy)",
+    "fait": "Vacuum Freezer : hatches permis partout, sans Muffler Hatch",
+    "ligne": 97
+  },
+  "C18903": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMultiFurnace.java",
+    "extrait": "transpose(new String[][] { { \"ccc\", \"cmc\", \"ccc\" }, { \"CCC\", \"C-C\", \"CCC\" }, { \"b~b\", \"bbb\", \"bbb\" } }))",
+    "fait": "Multi Smelter : base, un anneau de 8 coils, toit avec Muffler Hatch au centre",
+    "ligne": 76
+  },
+  "C18904": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMultiFurnace.java",
+    "extrait": "buildHatchAdder(MTEMultiFurnace.class).atLeast(Maintenance, InputBus, OutputBus, Energy)",
+    "fait": "Multi Smelter : bus, énergie et maintenance dans la base",
+    "ligne": 90
+  },
+  "C18905": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMultiFurnace.java",
+    "extrait": "this.mLevel = 4 << (getCoilLevel().ordinal() - 1);",
+    "fait": "Multi Smelter : 8 objets avec des coils Cupronickel, puis le double à chaque coil",
+    "ligne": 293
+  },
+  "C18906": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMultiFurnace.java",
+    "extrait": "private static final long RECIPE_EUT = 4;",
+    "fait": "Multi Smelter : 4 EU/t par objet",
+    "ligne": 68
+  },
+  "C18907": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMultiFurnace.java",
+    "extrait": "private static final int RECIPE_DURATION = 128;",
+    "fait": "Multi Smelter : 128 ticks par lot, avant overclock",
+    "ligne": 69
+  },
+  "C18908": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEMultiFurnace.java",
+    "extrait": "currentParallel += Math.min(item.stackSize, parallelsLeft);",
+    "fait": "Multi Smelter : plusieurs piles différentes dans le même lot",
+    "ligne": 207
+  },
+  "C18909": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEImplosionCompressor.java",
+    "extrait": ".atLeast(InputBus, OutputBus, Maintenance, Energy, Muffler)",
+    "fait": "Implosion Compressor : objets seuls, Muffler Hatch permis partout",
+    "ligne": 97
+  },
+  "C18910": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEImplosionCompressor.java",
+    "extrait": ".addCasing(\"16-20\", Casings.SolidSteelMachineCasing.getLocalizedName(), false)",
+    "fait": "Implosion Compressor : 16 Solid Steel Machine Casings au moins",
+    "ligne": 115
+  },
+  "C18911": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionImplosionCompressorPerSecond=10000",
+    "fait": "Implosion Compressor : pollution de 10 000 par seconde",
+    "ligne": 96
+  },
+  "C18912": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionMultiSmelterPerSecond=400",
+    "fait": "Multi Smelter : pollution de 400 par seconde",
+    "ligne": 117
+  },
+  "C18913": {
+    "depot": "pack",
+    "fichier": "config/GregTech/Pollution.cfg",
+    "extrait": "I:pollutionEBFPerSecond=400",
+    "fait": "EBF : pollution de 400 par seconde",
+    "ligne": 70
+  },
+  "C18914": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ImplosionCompressorRecipes.java",
+    "extrait": ".metadata(GTRecipeConstants.ADDITIVE_AMOUNT, 8)",
+    "fait": "Heavy Duty Plate de tier 1 : quantité d’explosif 8",
+    "ligne": 27
+  },
+  "C18915": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/RecipeMaps.java",
+    "extrait": "int tGunpowder = tExplosives << 1; // Worst",
+    "fait": "Implosion : deux fois plus de Powderbarrels que de TNT",
+    "ligne": 1085
+  },
+  "C18916": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/RecipeMaps.java",
+    "extrait": "int tDynamite = Math.max(1, tExplosives >> 1); // good",
+    "fait": "Implosion : deux fois moins de Dynamite que de TNT",
+    "ligne": 1086
+  },
+  "C18917": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/RecipeMaps.java",
+    "extrait": "int tITNT = Math.max(1, tExplosives >> 2); // the best",
+    "fait": "Implosion : quatre fois moins d’Industrial TNT que de TNT",
+    "ligne": 1089
+  },
+  "C18918": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilCracker.java",
+    "extrait": "new String[][] { { \"lcmcr\", \"lcmcr\", \"lcmcr\" }, { \"lc~cr\", \"l---r\", \"lcmcr\" },",
+    "fait": "Oil Cracking Unit : 5 de large, deux anneaux de coils, trois zones de hatches",
+    "ligne": 79
+  },
+  "C18919": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilCracker.java",
+    "extrait": ".addCasing(\"18-20\", Casings.CleanStainlessSteelMachineCasing.getLocalizedName(), false)",
+    "fait": "Oil Cracking Unit : 18 casings au moins",
+    "ligne": 150
+  },
+  "C18920": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEOilCracker.java",
+    "extrait": ".addCasing(\"16\", StatCollector.translateToLocal(\"GT5U.structure.heating_coil\"), true)",
+    "fait": "Oil Cracking Unit : 16 coils",
+    "ligne": 151
+  },
+  "C18921": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDistillationTower.java",
+    "extrait": "checkCasingMin(errors, mCasing, 7 * (mHeight + 1) - 5);",
+    "fait": "Distillation Tower : nombre minimal de casings selon la hauteur",
+    "ligne": 299
+  },
+  "C18922": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDistillationTower.java",
+    "extrait": ".atLeast(Energy, OutputBus, InputHatch, InputBus, Maintenance)",
+    "fait": "Distillation Tower : hatches permis à la base",
+    "ligne": 88
+  },
+  "C18923": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaTileEntities.java",
+    "extrait": "new MTEHatchMultiInput(QUADRUPLE_INPUT_HATCHES_EV.ID, 4, \"hatch.multi.input.tier.01\", \"\", 4)",
+    "fait": "Quadruple Input Hatch : 4 fluides, dès le tier EV",
+    "ligne": 8022
+  },
+  "C18924": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInput.java",
+    "extrait": "return (int) (8000L * (1L << aTier) / aSlot);",
+    "fait": "Capacité d’une cuve d’Input Hatch selon le tier et le nombre de cuves",
+    "ligne": 66
+  },
+  "C18925": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.pipeQuadruple, Materials.StainlessSteel, 1L),",
+    "fait": "Quadruple Input Hatch EV : 1 Quadruple Stainless Steel Fluid Pipe et 1 Machine Hull EV",
+    "ligne": 1222
+  },
+  "C18926": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchMultiInput.java",
+    "extrait": "FTI[i] = new FluidTankInfo(mStoredFluid[i], mCapacityPer);",
+    "fait": "Quadruple Input Hatch : ses quatre cuves sont visibles pour un seul bus",
+    "ligne": 301
+  },
+  "C18927": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInput.java",
+    "extrait": "return side == aBaseMetaTileEntity.getFrontFacing() && aIndex == 0",
+    "fait": "Un Input Hatch accepte aussi des objets par sa face avant",
+    "ligne": 203
+  },
+  "C18928": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Benzene.getFluid(400), Materials.Toluene.getFluid(100),",
+    "fait": "Wood Tar : 400 L de Benzene et 100 L de Toluene",
+    "ligne": 646
+  },
+  "C18929": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Dimethylbenzene.getFluid(150) },",
+    "fait": "Wood Tar : 150 L de Dimethylbenzene",
+    "ligne": 647
+  },
+  "C18930": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Ethylene.getGas(300), Materials.Methane.getGas(700), Materials.Helium.getGas(100) },",
+    "fait": "Refinery Gas sévèrement vapocraqué : 300 L d’Ethylene, 700 L de Methane, 100 L d’Helium pour 1 000 L",
+    "ligne": 1042
+  },
+  "C18931": {
+    "depot": "ae2fc",
+    "fichier": "src/main/java/com/glodblock/github/proxy/CommonProxy.java",
+    "extrait": "Upgrades.REDSTONE.registerItem(new ItemStack(ItemAndBlockHolder.FLUID_EXPORT_BUS), 1);",
+    "fait": "ME Fluid Export Bus : accepte une Redstone Card",
+    "ligne": 194
+  },
+  "C18932": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDust.java",
+    "extrait": "GTModHandler.addSmeltingRecipe(aStack, convertSmelting(aMaterial, aPrefix, tDustStack));",
+    "fait": "Une poudre dont le métal n’exige pas l’EBF fond en lingot dans un four",
+    "ligne": 121
+  },
+  "C18933": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEMultiBlockBase.java",
+    "extrait": "return side != getBaseMetaTileEntity().getFrontFacing();",
+    "fait": "Contrôleur de multibloc : pas de cover sur la face avant",
+    "ligne": 302
+  },
+  "C18934": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": "ItemList.Block_ReinforcedConcrete.get(3L),",
+    "fait": "Implosion Compressor : 3 Reinforced Concrete, 1 Solid Steel Machine Casing, 3 circuits HV, 2 câbles Gold",
+    "ligne": 2599
+  },
+  "C18935": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/MTERecipeLoader.java",
+    "extrait": "OreDictNames.craftingBlastFurnace, 'C', OrePrefixes.circuit.get(Materials.HV), 'W',",
+    "fait": "Multi Smelter : circuits HV",
+    "ligne": 3437
+  },
+  "C18936": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java",
+    "extrait": "checkCasingMin(errors, mCasingAmount, 8);",
+    "fait": "Large Chemical Reactor : chaque contrôleur compte ses propres 8 casings au moins",
+    "ligne": 175
+  }
+}

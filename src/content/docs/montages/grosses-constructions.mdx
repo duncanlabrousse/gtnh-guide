@@ -1,0 +1,261 @@
+---
+title: Grosses constructions et sous-réseaux
+description: Large Chemical Reactor, four et freezer, tour, cracker, fonderie, dessinés bloc par bloc avec leur raccordement AE2, et comment choisir entre branchement direct et sous-réseau.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : construire les gros multiblocs utiles de EV à IV, et les relier à AE2 sans gaspiller de canaux.
+- **Tier conseillé** : EV, car les sorties ME sont des hatches EV.<Ref id="C800 C801 C806" />
+- **Prérequis** : un réseau AE2 avec son contrôleur, et les pages [Multiblocs et AE2](/ae2/multiblocs/) et [Sous-réseaux](/ae2/sous-reseaux/).
+- **À retenir** : une recette avec objets **et** fluides passe par un petit sous-réseau. Il prend un canal au réseau principal, quel que soit le nombre de bus.<Ref id="G905" />
+
+## Les constructions choisies
+
+Le LCR (Large Chemical Reactor) vient d'abord : il fait toute la chimie. Les suivantes sont dessinées avec leur raccordement AE2.
+
+| Construction | Pourquoi elle est ici | Exemple utile | Vaut le coup dès |
+|---|---|---|---|
+| **LCR** | Quatre branchements possibles | Sulfuric Acid | HV, puis EV avec AE2 |
+| **Electric Blast Furnace et Vacuum Freezer** | Une étape nourrit l'autre | Tungstensteel | Fin EV |
+| **Distillation Tower** | Une sortie ME par étage | Wood Tar en 5 fluides | EV |
+| **Oil Cracking Unit** | Chaque fluide a son côté | Ethylene | HV, puis EV avec AE2 |
+| **Multi Smelter** | Beaucoup d'objets par lot | Poudres en lingots | EV, avec de bons coils |
+| **Implosion Compressor** | Objet et explosif ensemble | Heavy Duty Plate | HV |
+
+La colonne de droite est un avis. <Conseil />
+
+## Le LCR, bloc par bloc
+
+<Schema id="gc-lcr-forme" legende="La première vue retire le dessus pour montrer le cœur. La seconde montre la machine fermée. Les hatches de cet exemple peuvent changer de place." />
+
+| Pièce | Règle |
+|---|---|
+| **Taille** | 3 × 3 × 3, pleine. Contrôleur au milieu de la face avant<Ref id="C6484" /> |
+| **Cœur** | 1 PTFE Pipe Casing<Ref id="C6485" /> |
+| **Coil** | 1 seul, de n'importe quel tier, au centre d'une face<Ref id="C6486 C6489" /> |
+| **Casings** | 8 Chemically Inert Machine Casings au moins<Ref id="C6487" /> |
+| **Hatches et bus** | À la place de n'importe quel casing<Ref id="C18900" /> |
+| **Muffler Hatch** | Aucun : la structure ne l'accepte pas<Ref id="C18900" /> |
+
+Le contrôleur demande 4 circuits HV et 2 gros tuyaux en PTFE.<Ref id="C3804 C3849" /> L'overclock est parfait.<Ref id="C6488" />
+
+1. **Pose la couche du bas** avec deux Energy Hatches. Avec un seul hatch ordinaire, la machine ne compte qu'un ampère.<Ref id="C8200 C8201" />
+2. **Pose le tuyau** au centre, puis le contrôleur devant lui.
+3. **Ferme le dessus** avec le coil au milieu.
+4. **Remplace des casings** par les entrées, les sorties et le Maintenance Hatch.
+
+## Quatre façons de piloter le même LCR
+
+<Flux id="flux-gc-pilotage" legende="Réponds dans l'ordre. Les canaux sont ceux du réseau principal, sorties comprises." />
+
+| Méthode | Tier | Canaux au principal | Pour | Limite |
+|---|---|---|---|---|
+| **Dual Interface directe** | EV | 3 | Rien d'autre à monter | Fluides seuls |
+| **Sous-réseau dédié** | EV | 3, et 3 dans le vert | Objets et fluides, toutes recettes | Plus de réglages |
+| **Stocking Input Bus et Export Bus** | EV<Ref id="C802" /> | 5 | Tourne sans CPU ni pattern | Une seule recette, plafond à régler |
+| **Crafting Input Buffer (ME)** | UEV<Ref id="C804 C810" /> | 3 | Patterns dans le hatch, sans mélange | Très tardif |
+
+*Calcul : l'entrée, un Output Hatch (ME) et un Output Bus (ME) font 3. En continu : Stocking Bus, Export Bus, Level Emitter et deux sorties font 5.* Chaque appareil prend un canal.<Ref id="C27 C29 C34" /> Retire l'Output Bus si la recette ne rend que des fluides : tu gagnes un canal.
+
+### Méthode 1 : la ME Dual Interface contre le hatch
+
+<Schema id="gc-lcr-dual" legende="La ME Dual Interface touche le Quadruple Input Hatch. L'Input Bus du dessus ne contient que le circuit programmé." />
+
+**Exemple, en LV** : 1 000 L de Hydrogen Sulfide et 4 000 L d'Oxygen donnent 1 000 L de Sulfuric Acid en 24 s, circuit 24.<Ref id="C7052 C7053 C7054" />
+
+1. **Pose un Quadruple Input Hatch.** Il existe dès EV et garde 4 fluides.<Ref id="C18923" /> Sa recette prend 1 Quadruple Stainless Steel Fluid Pipe et 1 Machine Hull EV.<Ref id="C18925" /> Chaque cuve contient 32 000 L.<Ref id="C18924" /> *Calcul : 8 000 × 16 ÷ 4.*
+2. **Colle une ME Dual Interface** contre lui. Une ME Interface ordinaire enverrait des Fluid Packets.<Ref id="C709" />
+3. **Mets le circuit** dans la case de circuit de l'Input Bus.<Ref id="C2049" />
+4. **Active Blocking Mode.** Le lot suivant attend que les cuves soient vides.<Ref id="C715" />
+
+**Pourquoi fluides seuls ?** Un bloc posé contre un cube n'en touche qu'un seul bloc. L'Interface ne peut donc pas toucher l'Input Bus et l'Input Hatch d'un même LCR.
+
+### Méthode 2 : le sous-réseau dédié
+
+C'est le raccordement complet, et le choix par défaut. <Conseil />
+
+<Schema id="gc-lcr-sous-reseau" legende="Le câble vert est le sous-réseau, le cyan le réseau principal. La plaque verte face à la Dual Interface doit être, elle aussi, une ME Dual Interface." />
+
+**Exemple, en LV** : 1 Sulfur Dust, 3 000 L d'Oxygen et 1 000 L de Water donnent 1 000 L de Sulfuric Acid en 24 s, circuit 24.<Ref id="C7055 C7056 C7057 C7058" />
+
+1. **Pose la ME Dual Interface aux patterns** sur le réseau principal.
+2. **Face à elle, pose une ME Dual Interface en plaque** sur le câble vert. Tout ce qu'elle reçoit entre dans le sous-réseau.<Ref id="C904 C714" />
+3. **Vise l'Input Bus** avec un ME Storage Bus : il ne traite que les objets.<Ref id="C718" />
+4. **Vise le Quadruple Input Hatch** avec un seul ME Fluid Storage Bus.<Ref id="C918" /> Il voit les quatre cuves.<Ref id="C18926" />
+5. **Relie l'énergie** par une Quartz Fiber. Elle ne transporte aucun canal.<Ref id="Q24 C48" />
+6. **Contre les mélanges** : une Advanced Blocking Card dans la plaque verte, et Blocking Mode dans l'Interface d'en face.<Ref id="Q905 C917" /> Règle les Storage Bus sur Report Inaccessible Items : **Yes**.<Ref id="C6005 C6006" />
+7. **Pose les sorties ME** sur le câble cyan. Le produit doit rentrer dans le réseau principal pour finir la commande.<Ref id="G12" />
+
+Un sous-réseau sans contrôleur porte 8 canaux.<Ref id="C07" /> Celui-ci en prend 3 : il en reste 5.
+
+### Méthode 3 : les hatches ME
+
+<Schema id="gc-lcr-me" legende="Première vue : la marche en continu, dès EV. Seconde vue : le Crafting Input Buffer (ME), en UEV, qui remplace toutes les entrées." />
+
+**En continu, EV.** Le Stocking Input Bus (ME) prend les objets directement dans le réseau, 16 types au plus.<Ref id="C830" /> Sa version pour les fluides, le Stocking Input Hatch (ME), n'arrive qu'en UV.<Ref id="C803 C808" /> D'ici là, un ME Fluid Export Bus remplit l'Input Hatch.
+
+1. **Marque** l'objet dans le Stocking Input Bus et les fluides dans l'Export Bus.
+2. **Ajoute une Redstone Card** à l'Export Bus.<Ref id="C18931" /> Règle-le pour marcher avec un signal.
+3. **Pose le ME Level Emitter** face au câble de l'Export Bus, sur le produit et **Emit when levels are below the limit**.<Ref id="C1017 C1038" /> C'est ton plafond : sans fluide, le LCR s'arrête.
+
+N'essaie pas de poser un Machine Controller Cover sur le contrôleur : la face avant le refuse,<Ref id="C18933" /> et dans un LCR les autres faces sont cachées.
+
+**Sur commande, LuV puis UEV.** Le Crafting Input Bus (ME) est en LuV et refuse un pattern avec un fluide.<Ref id="C804 C807 C839 C840" /> Sur un LCR, il ne sert donc presque jamais. Il faut le Crafting Input Buffer (ME), en UEV.<Ref id="C810 Q26" /> Chaque pattern y est isolé des autres.<Ref id="C46" /> Recette : à vérifier dans NEI.
+
+## Deux ou quatre LCR côte à côte
+
+Deux LCR peuvent partager un mur entier : casings, bus, hatches et maintenance.<Ref id="Q16809 Q18106" /> Le centre du mur commun est permis pour le coil des deux machines : un seul suffit. Ce dernier point est déduit du code, pas d'un essai en jeu.
+
+<Schema id="gc-lcr-groupe" legende="Une paire est l'unité à répéter : ses entrées sont dans le mur commun, donc un seul sous-réseau nourrit les deux machines. À quatre, chaque paire a sa couleur." />
+
+| Groupe | Largeur | Blocs hors contrôleurs, tuyaux et coils | Séparés |
+|---|---|---|---|
+| **2 LCR** | 5 | 40 | 48 |
+| **4 LCR** | 9 | 71 | 96 |
+
+*Calcul, paire : 5 × 3 × 3 = 45, moins 2 contrôleurs, 2 tuyaux et 1 coil. Quatre : 81, moins 4, 4 et 2. Un LCR seul : 27 − 3 = 24.*
+
+1. **Mets les entrées dans le mur commun.** Les deux LCR lisent le même bus et les mêmes cuves. Le premier libre prend le lot.
+2. **Garde le même circuit** pour la paire : l'Input Bus est commun.
+3. **Donne ses Energy Hatches à chaque machine.** Un hatch partagé doit fournir la puissance des deux.<Ref id="Q16810" />
+4. **Partage la maintenance**, mais répare chaque machine à part.<Ref id="G16808" />
+5. **Vérifie les 8 casings** de chaque contrôleur.<Ref id="C18936" /> Ceux du mur comptent des deux côtés.
+
+La paire prend 5 canaux, les quatre LCR en prennent 9. Un câble normal en porte 8 : passe au ME Dense Smart Cable. *Calcul, quatre : 2 Interfaces, 4 Output Hatches (ME) et 3 Output Buses (ME), dont un commun aux machines du milieu.*
+
+## Four et freezer dans un seul sous-réseau
+
+<Schema id="gc-four-freezer" legende="L'Output Bus (ME) du four est sur le câble vert. Celui du Vacuum Freezer est sur le câble cyan. Le lingot chaud ne passe jamais par ton réseau principal." />
+
+**Exemple** : le Tungstensteel. Le four rend 1 Hot Tungstensteel Ingot en 125 s, en EV, à 4 000 K, circuit 11, avec 1 000 L d'azote (Nitrogen).<Ref id="C6441 C6442 C6443 C6445" /> Le Vacuum Freezer le refroidit en 17,85 s.<Ref id="C6448" />
+
+<Flux id="flux-gc-lingot" legende="Une seule commande, deux machines. Le pattern annonce directement le lingot froid." />
+
+- **Coils** : TPV, 4 501 K.<Ref id="C6458" /> Nichrome ne suffit pas en EV. *Calcul : 3 601 + 2 × 100 = 3 801 K.*<Ref id="C6457 C2043" />
+- **Four** : tous les hatches vont en bas, le Muffler Hatch au centre du toit.<Ref id="C18901 C2040" /> Il lui faut de l'air devant.<Ref id="C8361" />
+- **Freezer** : cube creux, 16 Frost Proof Machine Casings au moins, hatches où tu veux, sans Muffler.<Ref id="C2050 C2051 C18902" />
+
+1. **Encode un seul pattern** : la poudre et l'azote en entrée, le lingot **froid** en sortie.
+2. **Filtre le Storage Bus du Freezer** sur le Hot Tungstensteel Ingot.
+3. **Filtre celui du four** sur la poudre. Sans ce filtre, un lingot chaud peut revenir dans l'Input Bus du four.
+4. **Compte les canaux** : 5 dans le vert, 2 sur le cyan. *Calcul, vert : 3 Storage Bus, la plaque et l'Output Bus du four.*
+
+Un Freezer suit 7 fours sans overclock. *Calcul : 125 ÷ 17,85 = 7.* Ajoute donc des fours avant un second Freezer. Le détail est dans [Tungstène](/lignes/tungstene/).
+
+## Distillation Tower : une sortie ME par étage
+
+<Schema id="gc-tour-me" legende="Une seule colonne de câble relie les cinq sorties. Garde une case libre devant le contrôleur." />
+
+**Exemple** : 1 000 L de Wood Tar donnent 250 L de Creosote, 100 L de Phenol, 400 L de Benzene, 100 L de Toluene et 150 L de Dimethylbenzene.<Ref id="C7051 C18928 C18929" />
+
+- **Hauteur** : un étage par fluide, plus la base. Cinq fluides font donc 6 blocs. Les sorties suivent l'ordre de NEI, de bas en haut.<Ref id="C18150" />
+- **Un fluide sans étage est perdu.**<Ref id="C18151" />
+- **La base** porte l'énergie, l'entrée, la maintenance et l'Output Bus.<Ref id="C18922" />
+- **Casings** : 37 au moins pour 6 blocs.<Ref id="C18921" /> *Calcul : 7 × 6 − 5.*
+- **Canaux** : 6, soit 5 sorties et l'Export Bus. Une tour de 12 blocs a 11 sorties : deux câbles, ou un câble dense.
+- **Contrôleur** : 4 circuits EV et 2 Electric Pumps HV.<Ref id="C3802" />
+- **Un tank par fluide** plutôt que le réseau : voir [Réserves de liquides](/montages/reserves-de-liquides/).
+
+## Oil Cracking Unit
+
+<Schema id="gc-cracker-me" legende="Hydrocarbure à l'ouest, Steam au milieu, gaz craqué à l'est. Le côté d'entrée et le côté de sortie peuvent s'échanger." />
+
+**Exemple** : l'Ethylene. Avec le circuit 3, 1 000 L de Refinery Gas et 1 000 L de Steam font 1 200 L de gaz sévèrement craqué, en 3 s, à 240 EU/t.<Ref id="C7042 C7043 C7045 C18161 C18162" /> Une tour en tire 300 L d'Ethylene par 1 000 L.<Ref id="C18930" /> *Calcul : 1 200 × 0,3 = 360 L d'Ethylene pour 1 000 L de gaz.*
+
+- **Forme** : 5 × 3 × 3, deux anneaux de coils, intérieur vide.<Ref id="C18918" /> 16 coils au total.<Ref id="C18920" />
+- **Places imposées** : Steam ou Hydrogen au milieu, hydrocarbure sur un côté, sortie en face.<Ref id="C18163 C18164" />
+- **Hatches** : 7 au plus, comme sur le schéma, car il faut 18 casings.<Ref id="C18919" /> *Calcul : 45 − 16 coils − 3 cases vides − 1 contrôleur = 25, et 25 − 18 = 7.*
+- **Circuit** : dans l'Input Bus ou dans le contrôleur.<Ref id="C18165" />
+- **Coils** : chaque tier retire 10 % d'énergie.<Ref id="C18166" />
+
+Pas besoin de pattern : c'est une machine à faire tourner en continu, avec un plafond. La suite est dans [Pétrole](/lignes/petrole/).
+
+## Multi Smelter et Implosion Compressor
+
+Ces deux machines n'utilisent que des objets. Une ME Interface en bloc contre l'Input Bus suffit : 2 canaux, sans sous-réseau.
+
+<Schema id="gc-objets" legende="Le même branchement pour les deux : ME Interface contre l'Input Bus, Output Bus (ME) devant. Le Muffler Hatch du dessus doit rester à l'air libre." />
+
+### Multi Smelter
+
+- **Forme** : base de casings, un anneau de 8 coils, un toit avec le Muffler Hatch au centre.<Ref id="C18903" /> Bus et énergie vont dans la base.<Ref id="C18904" />
+- **Exemple** : fondre les poudres de métaux qui n'exigent pas l'Electric Blast Furnace, au sortir d'une [ligne de minerais](/lignes/minerais/).<Ref id="C18932" />
+- **Mélange permis** : un lot peut contenir plusieurs poudres différentes.<Ref id="C18908" />
+- **Contrôleur** : il demande des circuits HV.<Ref id="C18935" />
+
+| Coils | Objets par lot<Ref id="C18905 C2046 C2045 C6457 C6458" /> | EU/t<Ref id="C18906" /> | Objets par heure, sans overclock<Ref id="C18907" /> |
+|---|---|---|---|
+| **Cupronickel** | 8 | 32 | 4 500 |
+| **Kanthal** | 16 | 64 | 9 000 |
+| **Nichrome** | 32 | 128 | 18 000 |
+| **TPV** | 64 | 256 | 36 000 |
+
+*Calcul : 128 ticks = 6,4 s, soit 562,5 lots par heure ; 8 × 562,5 = 4 500.*
+
+### Implosion Compressor
+
+- **Forme** : cube creux, 16 Solid Steel Machine Casings au moins, hatches où tu veux.<Ref id="C18909 C18910" />
+- **Exemple** : la Heavy Duty Plate de tier 1, pour la fusée.<Ref id="C3861" />
+- **Explosif au choix**<Ref id="C18914 C18915 C18916 C18917" /> : 8 TNT, 16 Powderbarrels, 4 Dynamites ou 2 Industrial TNT. Encode un pattern par explosif, pas un mélange.
+- **Pollution** : 10 000 par seconde, contre 400 pour un Multi Smelter ou un four.<Ref id="C18911 C18912 C18913" /> *Calcul : 25 fois plus.* Éloigne-le de ta base et ne le laisse pas tourner sans fin.
+- **Contrôleur** : 3 Reinforced Concrete et 3 circuits HV.<Ref id="C18934" />
+
+## Un atelier, un ou plusieurs sous-réseaux ?
+
+<Flux id="flux-gc-partage" legende="Dans le doute, sépare : une Interface de plus ne coûte qu'un canal." />
+
+| Élément | Partager ? | Pourquoi |
+|---|---|---|
+| **Interface d'entrée et plaque verte** | Oui | Un canal pour tout l'atelier<Ref id="G905" /> |
+| **Produit intermédiaire** | Oui, avec un filtre | Le lingot chaud reste entre les deux machines |
+| **Input Bus de deux circuits différents** | Non | La case de circuit vaut pour tout le bus |
+| **Fluides de deux recettes** | Non | Un reste occupe une cuve et bloque la suivante |
+| **Blocking Mode** | Non, si tu veux du parallèle | Avec la carte, une machine pleine bloque tout l'atelier<Ref id="C917" /> |
+
+**Sépare** dans trois cas : plus de 8 canaux verts,<Ref id="C08" /> deux recettes à lancer en même temps, ou deux circuits sur la même machine.
+
+**Exemple d'atelier** : le four et le freezer dans un sous-réseau, la paire de LCR dans un second, la tour et le cracker directement sur le principal. *Calcul : 2 + 5 + 6 + 3 = 16 canaux, soit deux câbles normaux ou un câble dense.*
+
+## Recommandé
+
+<Recommande>
+- **Commence par la méthode 2** pour un LCR qui change de recette. <Conseil />
+- **Un LCR par famille de circuit.** Tu n'auras plus de reste à vider. <Conseil />
+- **Construis par paires** et garde une paire de cases libres au bout de la rangée. <Conseil />
+- **Filtre chaque Storage Bus** dès que deux machines partagent un sous-réseau.
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Une ME Dual Interface contre un Input Hatch, avec un objet dans le pattern.** Le hatch accepte aussi un objet par sa face avant.<Ref id="C18927" /> L'objet y reste coincé.
+- **Un tuyau entre l'Interface et les hatches.** Un fluide qui revient dans la Dual Interface rentre dans ton réseau,<Ref id="C714" /> et la recette attend.
+- **Lancer une chimie sans réserve de gaz.** Voir [Gaz](/montages/gaz/). <Conseil />
+- **Un Energy Hatch commun à deux LCR** sans la puissance des deux.<Ref id="Q16810" />
+</AEviter>
+
+## Pièges et pannes
+
+| Symptôme | Cause probable | Remède |
+|---|---|---|
+| Le LCR ne se forme pas | Deux coils, ou moins de 8 casings<Ref id="C6486 C18936" /> | Un seul coil, remets des casings |
+| Une paire : un seul LCR se forme | Le hatch de l'autre est hors de sa structure | Entrées dans le mur commun, énergie à chacun |
+| L'Interface garde des objets et n'envoie plus rien | Elle refuse tout pattern tant qu'il lui reste à livrer<Ref id="C623" /> | Vide le bus ou la cuve pleine |
+| Le LCR attend avec tous ses fluides | Mauvais circuit, ou une cuve prise par un reste | Regarde les 4 cuves |
+| Tout le sous-réseau tombe à zéro canal | Plus de 8 canaux sans contrôleur<Ref id="C08" /> | Sépare en deux |
+| Le lingot chaud ne va pas au Freezer | Output Bus (ME) relié au câble cyan | Relie sa face avant au câble vert<Ref id="C823" /> |
+| Un fluide de la tour manque | Pas d'étage pour lui<Ref id="C18151" /> | Ajoute un étage |
+| Le multibloc à Muffler ne démarre pas | Bloc posé devant le Muffler Hatch<Ref id="C8361" /> | Libère la case |
+
+## Sources
+
+<Sources />

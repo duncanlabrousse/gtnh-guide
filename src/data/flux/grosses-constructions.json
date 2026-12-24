@@ -1,0 +1,201 @@
+{
+ "flux-gc-pilotage": {
+  "titre": "Comment nourrir ce LCR ?",
+  "alt": "Un produit fabriqué sans arrêt passe par un Stocking Input Bus et un Export Bus. Une recette à la demande tout en fluides passe par une Dual Interface directe. Avec des objets, elle passe par un sous-réseau, ou par un Crafting Input Buffer en UEV.",
+  "noeuds": {
+   "d": {
+    "t": "Une recette de LCR",
+    "g": "entree"
+   },
+   "a": {
+    "t": "Production sans arrêt ?",
+    "g": "choix"
+   },
+   "b": {
+    "t": "Fluides seulement ?",
+    "g": "choix"
+   },
+   "c": {
+    "t": "Tu es en UEV ?",
+    "g": "choix"
+   },
+   "s": {
+    "t": "Stocking Input Bus",
+    "s": "et Export Bus, 5 canaux",
+    "g": "sortie"
+   },
+   "i": {
+    "t": "Dual Interface directe",
+    "s": "3 canaux",
+    "g": "sortie"
+   },
+   "r": {
+    "t": "Sous-réseau dédié",
+    "s": "3 canaux au principal",
+    "g": "sortie"
+   },
+   "u": {
+    "t": "Crafting Input Buffer",
+    "s": "3 canaux",
+    "g": "sortie"
+   }
+  },
+  "liens": [
+   [
+    "d",
+    "a"
+   ],
+   [
+    "a",
+    "s",
+    "oui"
+   ],
+   [
+    "a",
+    "b",
+    "non"
+   ],
+   [
+    "b",
+    "i",
+    "oui"
+   ],
+   [
+    "b",
+    "c",
+    "non"
+   ],
+   [
+    "c",
+    "u",
+    "oui"
+   ],
+   [
+    "c",
+    "r",
+    "non"
+   ]
+  ]
+ },
+ "flux-gc-partage": {
+  "titre": "Un sous-réseau ou deux ?",
+  "alt": "Deux constructions partagent un sous-réseau si le produit de l’une nourrit l’autre, ou si elles suivent le même circuit et ne tournent pas en même temps, dans la limite de 8 canaux.",
+  "noeuds": {
+   "d": {
+    "t": "Deux constructions",
+    "g": "entree"
+   },
+   "a": {
+    "t": "L’une nourrit l’autre ?",
+    "g": "choix"
+   },
+   "b": {
+    "t": "Recettes en parallèle ?",
+    "g": "choix"
+   },
+   "c": {
+    "t": "8 canaux au plus ?",
+    "g": "choix"
+   },
+   "o": {
+    "t": "Un seul sous-réseau",
+    "s": "un filtre par bus",
+    "g": "sortie"
+   },
+   "x": {
+    "t": "Un sous-réseau chacune",
+    "s": "une Interface chacune",
+    "g": "verrou"
+   }
+  },
+  "liens": [
+   [
+    "d",
+    "a"
+   ],
+   [
+    "a",
+    "c",
+    "oui"
+   ],
+   [
+    "a",
+    "b",
+    "non"
+   ],
+   [
+    "b",
+    "x",
+    "oui"
+   ],
+   [
+    "b",
+    "c",
+    "non"
+   ],
+   [
+    "c",
+    "o",
+    "oui"
+   ],
+   [
+    "c",
+    "x",
+    "non"
+   ]
+  ]
+ },
+ "flux-gc-lingot": {
+  "titre": "Le trajet du lingot chaud",
+  "alt": "Le réseau principal envoie poudre et azote au sous-réseau. Le four rend un lingot chaud qui reste dans le sous-réseau, passe au Vacuum Freezer, et le lingot froid rentre au réseau principal.",
+  "noeuds": {
+   "p": {
+    "t": "Dual Interface",
+    "s": "1 poudre, 1 000 L d’azote",
+    "g": "entree"
+   },
+   "f": {
+    "t": "Electric Blast Furnace",
+    "s": "125 s"
+   },
+   "h": {
+    "t": "Hot Tungstensteel Ingot",
+    "s": "reste dans le vert",
+    "g": "produit"
+   },
+   "v": {
+    "t": "Vacuum Freezer",
+    "s": "17,85 s"
+   },
+   "r": {
+    "t": "Tungstensteel Ingot",
+    "s": "Output Bus (ME) cyan",
+    "g": "sortie"
+   }
+  },
+  "liens": [
+   [
+    "p",
+    "f"
+   ],
+   [
+    "f",
+    "h"
+   ],
+   [
+    "h",
+    "v"
+   ],
+   [
+    "v",
+    "r"
+   ],
+   [
+    "r",
+    "p",
+    "commande suivante",
+    "retour"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,261 @@
+---
+title: Big builds and subnets
+description: Large Chemical Reactor, furnace and freezer, tower, cracker, smelter, drawn block by block with their AE2 hookup, and how to choose between a direct connection and a subnet.
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: build the big multiblocks that are useful from EV to IV, and link them to AE2 without wasting channels.
+- **Recommended tier**: EV, because the ME outputs are EV hatches.<Ref id="C800 C801 C806" />
+- **Prerequisites**: an AE2 network with its controller, and the pages [Multiblocks and AE2](/en/ae2/multiblocs/) and [Subnets](/en/ae2/sous-reseaux/).
+- **Remember**: a recipe with items **and** fluids goes through a small subnet. It takes one channel on the main network, however many buses it has.<Ref id="G905" />
+
+## The chosen builds
+
+The LCR (Large Chemical Reactor) comes first: it does all the chemistry. The next ones are drawn with their AE2 hookup.
+
+| Build | Why it's here | Useful example | Worth it from |
+|---|---|---|---|
+| **LCR** | Four possible hookups | Sulfuric Acid | HV, then EV with AE2 |
+| **Electric Blast Furnace and Vacuum Freezer** | One step feeds the other | Tungstensteel | Late EV |
+| **Distillation Tower** | One ME output per layer | Wood Tar into 5 fluids | EV |
+| **Oil Cracking Unit** | Each fluid has its side | Ethylene | HV, then EV with AE2 |
+| **Multi Smelter** | Many items per batch | Dusts into ingots | EV, with good coils |
+| **Implosion Compressor** | Item and explosive together | Heavy Duty Plate | HV |
+
+The right-hand column is an opinion. <Conseil />
+
+## The LCR, block by block
+
+<Schema id="gc-lcr-forme" legende="The first view removes the top to show the core. The second shows the closed machine. The hatches in this example can be moved." />
+
+| Part | Rule |
+|---|---|
+| **Size** | 3 × 3 × 3, solid. Controller in the middle of the front face<Ref id="C6484" /> |
+| **Core** | 1 PTFE Pipe Casing<Ref id="C6485" /> |
+| **Coil** | Only 1, of any tier, at the center of a face<Ref id="C6486 C6489" /> |
+| **Casings** | At least 8 Chemically Inert Machine Casings<Ref id="C6487" /> |
+| **Hatches and buses** | In place of any casing<Ref id="C18900" /> |
+| **Muffler Hatch** | None: the structure doesn't accept it<Ref id="C18900" /> |
+
+The controller needs 4 HV circuits and 2 large PTFE pipes.<Ref id="C3804 C3849" /> The overclock is perfect.<Ref id="C6488" />
+
+1. **Place the bottom layer** with two Energy Hatches. With a single regular hatch, the machine only counts one amp.<Ref id="C8200 C8201" />
+2. **Place the pipe** in the center, then the controller in front of it.
+3. **Close the top** with the coil in the middle.
+4. **Replace casings** with the inputs, the outputs and the Maintenance Hatch.
+
+## Four ways to drive the same LCR
+
+<Flux id="flux-gc-pilotage" legende="Answer in order. The channels are those of the main network, outputs included." />
+
+| Method | Tier | Main network channels | Pro | Limit |
+|---|---|---|---|---|
+| **Direct Dual Interface** | EV | 3 | Nothing else to build | Fluids only |
+| **Dedicated subnet** | EV | 3, and 3 on the green | Items and fluids, all recipes | More settings |
+| **Stocking Input Bus and Export Bus** | EV<Ref id="C802" /> | 5 | Runs without CPU or pattern | A single recipe, cap to set |
+| **Crafting Input Buffer (ME)** | UEV<Ref id="C804 C810" /> | 3 | Patterns in the hatch, no mixing | Very late |
+
+*Math: the input, one Output Hatch (ME) and one Output Bus (ME) make 3. Nonstop: Stocking Bus, Export Bus, Level Emitter and two outputs make 5.* Each device takes one channel.<Ref id="C27 C29 C34" /> Remove the Output Bus if the recipe only returns fluids: you gain a channel.
+
+### Method 1: the ME Dual Interface against the hatch
+
+<Schema id="gc-lcr-dual" legende="The ME Dual Interface touches the Quadruple Input Hatch. The Input Bus on top only holds the programmed circuit." />
+
+**Example, at LV**: 1,000 L of Hydrogen Sulfide and 4,000 L of Oxygen give 1,000 L of Sulfuric Acid in 24 s, circuit 24.<Ref id="C7052 C7053 C7054" />
+
+1. **Place a Quadruple Input Hatch.** It exists from EV and holds 4 fluids.<Ref id="C18923" /> Its recipe takes 1 Quadruple Stainless Steel Fluid Pipe and 1 Machine Hull EV.<Ref id="C18925" /> Each tank holds 32,000 L.<Ref id="C18924" /> *Math: 8,000 × 16 ÷ 4.*
+2. **Stick an ME Dual Interface** against it. A regular ME Interface would send Fluid Packets.<Ref id="C709" />
+3. **Put the circuit** in the circuit slot of the Input Bus.<Ref id="C2049" />
+4. **Turn on Blocking Mode.** The next batch waits until the tanks are empty.<Ref id="C715" />
+
+**Why fluids only?** A block placed against a cube only touches one block of it. So the Interface can't touch both the Input Bus and the Input Hatch of the same LCR.
+
+### Method 2: the dedicated subnet
+
+This is the complete hookup, and the default choice. <Conseil />
+
+<Schema id="gc-lcr-sous-reseau" legende="The green cable is the subnet, the cyan one the main network. The green flat part facing the Dual Interface must also be an ME Dual Interface." />
+
+**Example, at LV**: 1 Sulfur Dust, 3,000 L of Oxygen and 1,000 L of Water give 1,000 L of Sulfuric Acid in 24 s, circuit 24.<Ref id="C7055 C7056 C7057 C7058" />
+
+1. **Place the pattern ME Dual Interface** on the main network.
+2. **Facing it, place a flat ME Dual Interface** on the green cable. Everything it receives goes into the subnet.<Ref id="C904 C714" />
+3. **Target the Input Bus** with an ME Storage Bus: it only handles items.<Ref id="C718" />
+4. **Target the Quadruple Input Hatch** with a single ME Fluid Storage Bus.<Ref id="C918" /> It sees all four tanks.<Ref id="C18926" />
+5. **Link the power** with a Quartz Fiber. It carries no channel.<Ref id="Q24 C48" />
+6. **Against mixing**: an Advanced Blocking Card in the green flat part, and Blocking Mode in the Interface facing it.<Ref id="Q905 C917" /> Set the Storage Buses to Report Inaccessible Items: **Yes**.<Ref id="C6005 C6006" />
+7. **Place the ME outputs** on the cyan cable. The product must go back into the main network to finish the order.<Ref id="G12" />
+
+A subnet without a controller carries 8 channels.<Ref id="C07" /> This one takes 3: 5 are left.
+
+### Method 3: the ME hatches
+
+<Schema id="gc-lcr-me" legende="First view: nonstop running, from EV. Second view: the Crafting Input Buffer (ME), at UEV, which replaces all the inputs." />
+
+**Nonstop, EV.** The Stocking Input Bus (ME) takes items straight from the network, 16 types at most.<Ref id="C830" /> Its fluid version, the Stocking Input Hatch (ME), only arrives at UV.<Ref id="C803 C808" /> Until then, an ME Fluid Export Bus fills the Input Hatch.
+
+1. **Mark** the item in the Stocking Input Bus and the fluids in the Export Bus.
+2. **Add a Redstone Card** to the Export Bus.<Ref id="C18931" /> Set it to run with a signal.
+3. **Place the ME Level Emitter** facing the Export Bus cable, set to the product and **Emit when levels are below the limit**.<Ref id="C1017 C1038" /> That's your cap: without fluid, the LCR stops.
+
+Don't try to put a Machine Controller Cover on the controller: the front face refuses it,<Ref id="C18933" /> and in an LCR the other faces are hidden.
+
+**On demand, LuV then UEV.** The Crafting Input Bus (ME) is LuV and refuses a pattern with a fluid.<Ref id="C804 C807 C839 C840" /> So on an LCR, it's almost never useful. You need the Crafting Input Buffer (ME), at UEV.<Ref id="C810 Q26" /> Each pattern in it is isolated from the others.<Ref id="C46" /> Recipe: check in NEI.
+
+## Two or four LCRs side by side
+
+Two LCRs can share a whole wall: casings, buses, hatches and maintenance.<Ref id="Q16809 Q18106" /> The center of the shared wall is allowed for the coil of both machines: one is enough. That last point is deduced from the code, not from an in-game test.
+
+<Schema id="gc-lcr-groupe" legende="A pair is the unit to repeat: its inputs are in the shared wall, so a single subnet feeds both machines. With four, each pair has its own color." />
+
+| Group | Width | Blocks excluding controllers, pipes and coils | Separate |
+|---|---|---|---|
+| **2 LCRs** | 5 | 40 | 48 |
+| **4 LCRs** | 9 | 71 | 96 |
+
+*Math, pair: 5 × 3 × 3 = 45, minus 2 controllers, 2 pipes and 1 coil. Four: 81, minus 4, 4 and 2. A single LCR: 27 − 3 = 24.*
+
+1. **Put the inputs in the shared wall.** Both LCRs read the same bus and the same tanks. The first free one takes the batch.
+2. **Keep the same circuit** for the pair: the Input Bus is shared.
+3. **Give each machine its own Energy Hatches.** A shared hatch must supply the power of both.<Ref id="Q16810" />
+4. **Share the maintenance**, but repair each machine separately.<Ref id="G16808" />
+5. **Check the 8 casings** of each controller.<Ref id="C18936" /> Those in the wall count for both sides.
+
+The pair takes 5 channels, the four LCRs take 9. A normal cable carries 8: switch to the ME Dense Smart Cable. *Math, four: 2 Interfaces, 4 Output Hatches (ME) and 3 Output Buses (ME), one of them shared by the middle machines.*
+
+## Furnace and freezer in a single subnet
+
+<Schema id="gc-four-freezer" legende="The furnace's Output Bus (ME) is on the green cable. The Vacuum Freezer's one is on the cyan cable. The hot ingot never goes through your main network." />
+
+**Example**: Tungstensteel. The furnace returns 1 Hot Tungstensteel Ingot in 125 s, at EV, at 4,000 K, circuit 11, with 1,000 L of Nitrogen.<Ref id="C6441 C6442 C6443 C6445" /> The Vacuum Freezer cools it in 17.85 s.<Ref id="C6448" />
+
+<Flux id="flux-gc-lingot" legende="A single order, two machines. The pattern lists the cold ingot directly." />
+
+- **Coils**: TPV, 4,501 K.<Ref id="C6458" /> Nichrome isn't enough at EV. *Math: 3,601 + 2 × 100 = 3,801 K.*<Ref id="C6457 C2043" />
+- **Furnace**: all hatches go at the bottom, the Muffler Hatch in the center of the roof.<Ref id="C18901 C2040" /> It needs air in front of it.<Ref id="C8361" />
+- **Freezer**: hollow cube, at least 16 Frost Proof Machine Casings, hatches wherever you want, no Muffler.<Ref id="C2050 C2051 C18902" />
+
+1. **Encode a single pattern**: the dust and the Nitrogen as input, the **cold** ingot as output.
+2. **Filter the Freezer's Storage Bus** to the Hot Tungstensteel Ingot.
+3. **Filter the furnace's one** to the dust. Without this filter, a hot ingot can go back into the furnace's Input Bus.
+4. **Count the channels**: 5 on the green, 2 on the cyan. *Math, green: 3 Storage Buses, the flat part and the furnace's Output Bus.*
+
+One Freezer keeps up with 7 furnaces with no overclock. *Math: 125 ÷ 17.85 = 7.* So add furnaces before a second Freezer. The details are in [Tungsten](/en/lignes/tungstene/).
+
+## Distillation Tower: one ME output per layer
+
+<Schema id="gc-tour-me" legende="A single column of cable links the five outputs. Keep a free space in front of the controller." />
+
+**Example**: 1,000 L of Wood Tar give 250 L of Creosote, 100 L of Phenol, 400 L of Benzene, 100 L of Toluene and 150 L of Dimethylbenzene.<Ref id="C7051 C18928 C18929" />
+
+- **Height**: one layer per fluid, plus the base. So five fluids make 6 blocks. The outputs follow the NEI order, from bottom to top.<Ref id="C18150" />
+- **A fluid without a layer is lost.**<Ref id="C18151" />
+- **The base** holds the energy, the input, the maintenance and the Output Bus.<Ref id="C18922" />
+- **Casings**: at least 37 for 6 blocks.<Ref id="C18921" /> *Math: 7 × 6 − 5.*
+- **Channels**: 6, that is 5 outputs and the Export Bus. A 12-block tower has 11 outputs: two cables, or a dense cable.
+- **Controller**: 4 EV circuits and 2 Electric Pumps HV.<Ref id="C3802" />
+- **One tank per fluid** rather than the network: see [Fluid reserves](/en/montages/reserves-de-liquides/).
+
+## Oil Cracking Unit
+
+<Schema id="gc-cracker-me" legende="Hydrocarbon on the west, Steam in the middle, cracked gas on the east. The input side and the output side can be swapped." />
+
+**Example**: Ethylene. With circuit 3, 1,000 L of Refinery Gas and 1,000 L of Steam make 1,200 L of severely cracked gas, in 3 s, at 240 EU/t.<Ref id="C7042 C7043 C7045 C18161 C18162" /> A tower gets 300 L of Ethylene from it per 1,000 L.<Ref id="C18930" /> *Math: 1,200 × 0.3 = 360 L of Ethylene for 1,000 L of gas.*
+
+- **Shape**: 5 × 3 × 3, two rings of coils, empty inside.<Ref id="C18918" /> 16 coils in total.<Ref id="C18920" />
+- **Fixed spots**: Steam or Hydrogen in the middle, hydrocarbon on one side, output opposite.<Ref id="C18163 C18164" />
+- **Hatches**: 7 at most, as in the schematic, since 18 casings are required.<Ref id="C18919" /> *Math: 45 − 16 coils − 3 empty spaces − 1 controller = 25, and 25 − 18 = 7.*
+- **Circuit**: in the Input Bus or in the controller.<Ref id="C18165" />
+- **Coils**: each tier cuts energy use by 10 %.<Ref id="C18166" />
+
+No pattern needed: it's a machine to run nonstop, with a cap. The rest is in [Oil](/en/lignes/petrole/).
+
+## Multi Smelter and Implosion Compressor
+
+These two machines only use items. A block ME Interface against the Input Bus is enough: 2 channels, no subnet.
+
+<Schema id="gc-objets" legende="The same connection for both: ME Interface against the Input Bus, Output Bus (ME) in front. The Muffler Hatch on top must stay open to the air." />
+
+### Multi Smelter
+
+- **Shape**: a base of casings, a ring of 8 coils, a roof with the Muffler Hatch in the center.<Ref id="C18903" /> Buses and energy go in the base.<Ref id="C18904" />
+- **Example**: smelting the metal dusts that don't require the Electric Blast Furnace, coming out of an [ore line](/en/lignes/minerais/).<Ref id="C18932" />
+- **Mixing allowed**: a batch can contain several different dusts.<Ref id="C18908" />
+- **Controller**: it needs HV circuits.<Ref id="C18935" />
+
+| Coils | Items per batch<Ref id="C18905 C2046 C2045 C6457 C6458" /> | EU/t<Ref id="C18906" /> | Items per hour, with no overclock<Ref id="C18907" /> |
+|---|---|---|---|
+| **Cupronickel** | 8 | 32 | 4,500 |
+| **Kanthal** | 16 | 64 | 9,000 |
+| **Nichrome** | 32 | 128 | 18,000 |
+| **TPV** | 64 | 256 | 36,000 |
+
+*Math: 128 ticks = 6.4 s, so 562.5 batches per hour; 8 × 562.5 = 4,500.*
+
+### Implosion Compressor
+
+- **Shape**: hollow cube, at least 16 Solid Steel Machine Casings, hatches wherever you want.<Ref id="C18909 C18910" />
+- **Example**: the tier 1 Heavy Duty Plate, for the rocket.<Ref id="C3861" />
+- **Explosive of your choice**<Ref id="C18914 C18915 C18916 C18917" />: 8 TNT, 16 Powderbarrels, 4 Dynamites or 2 Industrial TNT. Encode one pattern per explosive, not a mix.
+- **Pollution**: 10,000 per second, against 400 for a Multi Smelter or a furnace.<Ref id="C18911 C18912 C18913" /> *Math: 25 times more.* Keep it away from your base and don't let it run endlessly.
+- **Controller**: 3 Reinforced Concrete and 3 HV circuits.<Ref id="C18934" />
+
+## One workshop, one or several subnets?
+
+<Flux id="flux-gc-partage" legende="When in doubt, separate: one more Interface only costs one channel." />
+
+| Element | Share it? | Why |
+|---|---|---|
+| **Input Interface and green flat part** | Yes | One channel for the whole workshop<Ref id="G905" /> |
+| **Intermediate product** | Yes, with a filter | The hot ingot stays between the two machines |
+| **Input Bus of two different circuits** | No | The circuit slot applies to the whole bus |
+| **Fluids of two recipes** | No | A leftover occupies a tank and blocks the next one |
+| **Blocking Mode** | No, if you want parallel work | With the card, one full machine blocks the whole workshop<Ref id="C917" /> |
+
+**Separate** in three cases: more than 8 green channels,<Ref id="C08" /> two recipes to run at the same time, or two circuits on the same machine.
+
+**Workshop example**: the furnace and the freezer in one subnet, the LCR pair in a second one, the tower and the cracker directly on the main network. *Math: 2 + 5 + 6 + 3 = 16 channels, so two normal cables or one dense cable.*
+
+## Recommended
+
+<Recommande>
+- **Start with method 2** for an LCR that changes recipes. <Conseil />
+- **One LCR per circuit family.** You'll have no more leftovers to drain. <Conseil />
+- **Build in pairs** and keep a couple of free spaces at the end of the row. <Conseil />
+- **Filter every Storage Bus** as soon as two machines share a subnet.
+</Recommande>
+
+## Avoid
+
+<AEviter>
+- **An ME Dual Interface against an Input Hatch, with an item in the pattern.** The hatch also accepts an item through its front face.<Ref id="C18927" /> The item stays stuck there.
+- **A pipe between the Interface and the hatches.** A fluid that flows back into the Dual Interface goes into your network,<Ref id="C714" /> and the recipe waits.
+- **Starting chemistry with no gas reserve.** See [Gases](/en/montages/gaz/). <Conseil />
+- **One Energy Hatch shared by two LCRs** without the power for both.<Ref id="Q16810" />
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| The LCR doesn't form | Two coils, or fewer than 8 casings<Ref id="C6486 C18936" /> | A single coil, put casings back |
+| A pair: only one LCR forms | The other one's hatch is outside its structure | Inputs in the shared wall, energy for each |
+| The Interface keeps items and sends nothing more | It refuses any pattern while it still has something to deliver<Ref id="C623" /> | Empty the full bus or tank |
+| The LCR waits with all its fluids | Wrong circuit, or a tank taken by a leftover | Look at the 4 tanks |
+| The whole subnet drops to zero channels | More than 8 channels without a controller<Ref id="C08" /> | Split it in two |
+| The hot ingot doesn't go to the Freezer | Output Bus (ME) linked to the cyan cable | Link its front face to the green cable<Ref id="C823" /> |
+| A tower fluid is missing | No layer for it<Ref id="C18151" /> | Add a layer |
+| The multiblock with a Muffler doesn't start | Block placed in front of the Muffler Hatch<Ref id="C8361" /> | Free the space |
+
+## Sources
+
+<Sources />

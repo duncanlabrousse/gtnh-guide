@@ -1,0 +1,322 @@
+{
+  "flux-gaz-ordre": {
+    "titre": "Quelle chaîne à quel tier ?",
+    "alt": "En LV et MV, l’électrolyse de l’eau. En MV et HV, l’air centrifugé et l’électrolyse du sel. En EV, l’air liquide. En IV, l’Air Intake Hatch.",
+    "noeuds": {
+      "a": {
+        "t": "LV, MV : eau",
+        "s": "Electrolyzer",
+        "g": "entree"
+      },
+      "pa": {
+        "t": "Hydrogen, Oxygen",
+        "g": "produit"
+      },
+      "b": {
+        "t": "MV, HV : air et sel",
+        "s": "Compressor, Centrifuge, Electrolyzer"
+      },
+      "pb": {
+        "t": "Nitrogen, Chlorine",
+        "g": "produit"
+      },
+      "c": {
+        "t": "EV : air liquide",
+        "s": "Vacuum Freezer puis Centrifuge"
+      },
+      "pc": {
+        "t": "Argon, Helium",
+        "s": "et beaucoup de Nitrogen",
+        "g": "produit"
+      },
+      "d": {
+        "t": "IV : Air Intake Hatch",
+        "s": "finis les Compressors"
+      },
+      "pd": {
+        "t": "Le même air liquide",
+        "s": "à grand débit",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "a",
+        "pa"
+      ],
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "pb"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "c",
+        "pc"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "d",
+        "pd"
+      ]
+    ]
+  },
+  "flux-gaz-air": {
+    "titre": "L’air, de la cellule aux gaz nobles",
+    "alt": "L’air comprimé part soit à la Centrifuge pour le Nitrogen et l’Oxygen, soit au Vacuum Freezer. Le Liquid Air est ensuite centrifugé en Nitrogen, Oxygen, Argon et Noble Gases, puis les Noble Gases donnent de l’Helium.",
+    "noeuds": {
+      "a": {
+        "t": "Air",
+        "s": "Compressor ou Air Intake Hatch",
+        "g": "entree"
+      },
+      "c1": {
+        "t": "Centrifuge",
+        "s": "10 000 L, 80 s"
+      },
+      "f": {
+        "t": "Vacuum Freezer",
+        "s": "2 000 L d’air, 1,4 s"
+      },
+      "n": {
+        "t": "Nitrogen, Oxygen",
+        "s": "3 900 L et 1 000 L",
+        "g": "sortie"
+      },
+      "l": {
+        "t": "Liquid Air",
+        "s": "1 000 L",
+        "g": "produit"
+      },
+      "c2": {
+        "t": "Centrifuge",
+        "s": "53 parts"
+      },
+      "no": {
+        "t": "Nitrogen, Oxygen",
+        "s": "40 et 11 parts",
+        "g": "sortie"
+      },
+      "ar": {
+        "t": "Argon",
+        "s": "1 part",
+        "g": "sortie"
+      },
+      "ng": {
+        "t": "Noble Gases",
+        "s": "1 part",
+        "g": "produit"
+      },
+      "c3": {
+        "t": "Centrifuge",
+        "s": "34 parts"
+      },
+      "he": {
+        "t": "Helium",
+        "s": "9 parts",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "a",
+        "c1"
+      ],
+      [
+        "a",
+        "f"
+      ],
+      [
+        "c1",
+        "n"
+      ],
+      [
+        "f",
+        "l"
+      ],
+      [
+        "l",
+        "c2"
+      ],
+      [
+        "c2",
+        "no"
+      ],
+      [
+        "c2",
+        "ar"
+      ],
+      [
+        "c2",
+        "ng"
+      ],
+      [
+        "ng",
+        "c3"
+      ],
+      [
+        "c3",
+        "he"
+      ]
+    ]
+  },
+  "flux-gaz-chimie": {
+    "titre": "De l’eau et du sel aux acides",
+    "alt": "L’eau donne de l’Hydrogen et de l’Oxygen. Le sel donne du Chlorine. Hydrogen et Chlorine font l’Hydrochloric Acid, Hydrogen et Nitrogen font l’Ammonia, Hydrogen et Fluorine font le Hydrofluoric Acid.",
+    "noeuds": {
+      "e": {
+        "t": "Eau",
+        "s": "Electrolyzer LV",
+        "g": "entree"
+      },
+      "s": {
+        "t": "Salt",
+        "s": "Electrolyzer LV",
+        "g": "entree"
+      },
+      "n": {
+        "t": "Nitrogen",
+        "s": "Air centrifugé",
+        "g": "entree"
+      },
+      "c": {
+        "t": "Cryolite Dust",
+        "s": "Electrolyzer HV",
+        "g": "entree"
+      },
+      "h": {
+        "t": "Hydrogen",
+        "g": "produit"
+      },
+      "cl": {
+        "t": "Chlorine",
+        "g": "produit"
+      },
+      "f": {
+        "t": "Fluorine",
+        "g": "produit"
+      },
+      "hcl": {
+        "t": "Hydrochloric Acid",
+        "s": "1 000 L + 1 000 L",
+        "g": "sortie"
+      },
+      "nh": {
+        "t": "Ammonia",
+        "s": "3 000 L + 1 000 L",
+        "g": "sortie"
+      },
+      "hf": {
+        "t": "Hydrofluoric Acid",
+        "s": "1 000 L + 1 000 L",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "e",
+        "h"
+      ],
+      [
+        "s",
+        "cl"
+      ],
+      [
+        "c",
+        "f"
+      ],
+      [
+        "h",
+        "hcl"
+      ],
+      [
+        "cl",
+        "hcl"
+      ],
+      [
+        "h",
+        "nh"
+      ],
+      [
+        "n",
+        "nh"
+      ],
+      [
+        "h",
+        "hf"
+      ],
+      [
+        "f",
+        "hf"
+      ]
+    ]
+  },
+  "flux-gaz-mode": {
+    "titre": "Passif, à la demande ou récupéré ?",
+    "alt": "Un gaz qui sort d’une autre chaîne se récupère. Un gaz brûlé en continu se produit sans arrêt dans un tank. Les autres se commandent par lots.",
+    "noeuds": {
+      "g": {
+        "t": "Un gaz",
+        "g": "entree"
+      },
+      "q1": {
+        "t": "Il sort déjà d’une autre chaîne ?",
+        "g": "choix"
+      },
+      "r": {
+        "t": "Récupéré",
+        "s": "Helium du craquage, Argon",
+        "g": "sortie"
+      },
+      "q2": {
+        "t": "Matière gratuite, usage continu ?",
+        "g": "choix"
+      },
+      "p": {
+        "t": "Passif",
+        "s": "Hydrogen, Oxygen, Nitrogen",
+        "g": "sortie"
+      },
+      "d": {
+        "t": "À la demande",
+        "s": "Ammonia, acides, Fluorine",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "g",
+        "q1"
+      ],
+      [
+        "q1",
+        "r",
+        "oui"
+      ],
+      [
+        "q1",
+        "q2",
+        "non"
+      ],
+      [
+        "q2",
+        "p",
+        "oui"
+      ],
+      [
+        "q2",
+        "d",
+        "non"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,281 @@
+---
+title: "Gaz : lesquels produire, quand, et où les stocker"
+description: Quels gaz automatiser à chaque tier de GTNH 2.9.3, avec quelle machine, quelle réserve et quels crafts, puis comment relier le parc de tanks au réseau ME.
+---
+
+import Schema from '../../../components/Schema.astro';
+import Flux from '../../../components/Flux.astro';
+import Recommande from '../../../components/Recommande.astro';
+import AEviter from '../../../components/AEviter.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+## En bref
+
+- **À quoi ça sert** : ne plus jamais attendre un gaz pour un four, un plastique ou un circuit.
+- **Tier conseillé** : Hydrogen et Oxygen dès LV ou MV, Nitrogen et Chlorine avant la fin du HV, Argon et Helium en EV.
+- **Prérequis** : un Super Tank par gaz courant. Le montage du mur de tanks est dans [Réserves de liquides](/montages/reserves-de-liquides/), les bus dans [Fluides](/ae2/fluides/).
+- **À retenir** : le Nitrogen suffit à presque tout en EV. L'Argon vient du Liquid Air **centrifugé**, pas distillé.<Ref id="Q19100" />
+
+Les gaz à brûler (Methane, Benzene, Nitrobenzene) sont dans [Gaz et turbines](/energie/gaz-et-turbines/). L'Ethylene et ses voisins sont dans [Pétrole et distillation](/lignes/petrole/).
+
+## L'ordre des chaînes
+
+<Flux id="flux-gaz-ordre" legende="Chaque étage garde le précédent : l’électrolyse de l’eau tourne encore en IV." />
+
+Le livre de quêtes conseille d'automatiser Oxygen, Nitrogen et Hydrogen dès le MV.<Ref id="Q19105" />
+
+## Tableau central
+
+Les débits valent pour **une** machine du tier de la recette, sans overclock. Une machine simple va deux fois plus vite par tier au-dessus.<Ref id="C2053" /> Une recette ULV compte comme LV.<Ref id="C7453" />
+
+| Gaz | Dès | Source conseillée à ce tier | Débit | Mode |
+|---|---|---|---|---|
+| Hydrogen | LV | Electrolyzer : 1 000 L d'eau → 2 000 L, 100 s, 30 EU/t<Ref id="C3678 C3679 C19160" /> | 20 L/s | Passif |
+| Oxygen | LV | La même recette : 1 000 L<Ref id="C19161" /> | 10 L/s | Passif |
+| Nitrogen | MV | Centrifuge : 10 000 L d'air → 3 900 L, 80 s, 7 EU/t<Ref id="C19130 C19131 C19133 C19134" /> | 48,75 L/s | Passif |
+| Chlorine | MV | Electrolyzer : 2 Salt → 1 000 L, 16 s, LV<Ref id="C2022 C2024 C2025 C2026" /> | 62,5 L/s | Passif, tant qu'il y a du sel |
+| Hydrochloric Acid | HV | LCR : 1 000 L de Chlorine + 1 000 L d'Hydrogen → 1 000 L, 3 s<Ref id="C7059 C7060 C7061 C7062" /> | 333 L/s | À la demande |
+| Ammonia | HV | LCR : 1 000 L de Nitrogen + 3 000 L d'Hydrogen → 1 000 L, 16 s, 384 EU/t<Ref id="C19166 C19167 C19168 C19169" /> | 62,5 L/s | À la demande |
+| Fluorine | HV | Electrolyzer : 10 Cryolite Dust → 6 000 L, 5 s, HV<Ref id="C19164 C19165" /> | 1 200 L/s | À la demande |
+| Ethylene | HV | Refinery Gas craqué : voir [Pétrole](/lignes/petrole/) | selon la tour | Passif |
+| Argon | EV | Centrifuge : 53 parts de Liquid Air → 1 part<Ref id="C19140" /> | 13,5 L/s | Passif |
+| Helium | EV | Centrifuge : 36 Endstone Dust → 4 320 L, 576 s, 20 EU/t<Ref id="C19170 C19171 C19172" /> | 7,5 L/s | Passif ou récupéré |
+| Radon | EV | LCR : boucle de Plutonium, voir [Progression EV](/progression/ev/)<Ref id="C17400" /> | 10,7 L/s | À la demande |
+| Neon, Krypton, Xenon | LuV | Distillation du Liquid Air, ou barres de combustible usées pour le Krypton<Ref id="C19149 C19176" /> | très faible | Récupéré |
+
+LCR = Large Chemical Reactor, le réacteur multibloc. Le « Hydrogen Chloride » des chimistes porte ici le nom d'Hydrochloric Acid.
+
+*Calcul des débits : litres divisés par durée. Exemple : 3 900 ÷ 80 = 48,75 L/s. L'Argon est calculé plus bas.*
+
+### Qui consomme quoi
+
+| Gaz | Crafts principaux | Réserve conseillée |
+|---|---|---|
+| Hydrogen | Tungsten, Ammonia, acides, Energetic Alloy à l'EBF | 4 000 000 L |
+| Oxygen | Stainless Steel et Kanthal à l'EBF, plastiques, Nitric Acid<Ref id="C3628 C19115 C7067" /> | 1 000 000 L |
+| Nitrogen | Tungstensteel, Naquadah, boules de silicium, Ammonia | 1 000 000 L |
+| Chlorine | [Titanium](/lignes/titane/), Hydrochloric Acid, Tetrafluoroethylene<Ref id="C7108" /> | 256 000 L |
+| Hydrochloric Acid | [Tungsten](/lignes/tungstene/), PVC, [Platinum](/lignes/platine/) | 64 000 L |
+| Ammonia | Nitric Acid<Ref id="C7067" />, Ammonium Chloride de la ligne de platine<Ref id="C6805" /> | 64 000 L |
+| Fluorine | Hydrofluoric Acid, puis [PTFE](/lignes/plastiques/)<Ref id="C7063 C7106" /> | 64 000 L |
+| Argon | EBF, quand le four est ton goulot | 1 000 000 L |
+| Helium | Fils supraconducteurs<Ref id="C19174 C19175" />, Energy Hatch HV<Ref id="C3822" />, [fusion](/avance/fusion/) | 64 000 L, puis plus pour la fusion |
+| Radon | Quantum Eye (250 L)<Ref id="C4020" />, Quantum Star (1 250 L)<Ref id="C4265" />, wafers QBit (50 L)<Ref id="C4263" /> | 64 000 L |
+| Neon | Premier Void Miner : 20 000 L<Ref id="C19177" /> | Rien avant LuV |
+| Krypton, Xenon | Accélérer les Void Miners<Ref id="Q19103" /> | Rien avant LuV |
+
+Les pages [HV](/progression/hv/), [EV](/progression/ev/) et [IV](/progression/iv/) donnent 64 000 L comme plancher. Les valeurs plus hautes visent **huit heures de production sans la source**. <Conseil />
+
+- **Nitrogen** : *4 EBF de Tungstensteel × 1 000 L ÷ 125 s = 32 L/s. Sur 8 h : 32 × 28 800 = 921 600 L.*<Ref id="C6442 C6443" />
+- **Oxygen** : *2 EBF de Stainless Steel × 1 000 L ÷ 60 s = 33,3 L/s. Sur 8 h : 960 000 L.*<Ref id="C3628" />
+- **Hydrogen** : *128 L/s pour quatre fours à Tungstensteel, voir [Tungstène](/lignes/tungstene/). Sur 8 h : 3 686 400 L.* C'est un Super Tank I presque plein.<Ref id="C2100" />
+- **Argon** : *4 EBF de Tungstensteel × 850 L ÷ 100 s = 34 L/s. Sur 8 h : 979 200 L.*<Ref id="C6447" />
+- **Chlorine** : *12 000 L par lot de Tetrafluoroethylene. 256 000 ÷ 12 000 = 21 lots.*<Ref id="C7108" />
+- **Helium** : *64 fils supraconducteurs MV = 22 crafts × 2 000 L = 44 000 L.*<Ref id="C19174" />
+- **Radon** : *64 000 ÷ 250 = 256 Quantum Eyes.*<Ref id="C4020" />
+- **Ammonia** : *64 000 L = un seul lot d'Ammonium Chloride.*<Ref id="C6805" />
+
+### Passif, à la demande ou récupéré
+
+<Flux id="flux-gaz-mode" legende="Le mode décide du réglage : un tank qui se remplit seul, ou une commande par lots." />
+
+- **Passif** : la machine pousse dans son tank et s'arrête quand il est plein.
+- **À la demande** : un pattern et un ME Level Maintainer, qui commande un lot quand le stock passe sous le seuil.<Ref id="C1000 C1001" /> Il gère aussi les fluides.<Ref id="C727" /> Réglages : [Stocks minimum](/ae2/stocks-minimum/).
+- **Récupéré** : 1 000 L de Refinery Gas en craquage sévère à la vapeur rendent 300 L d'Ethylene **et 100 L d'Helium**.<Ref id="C19173" /> Garde-les : c'est de l'Helium sans machine en plus.
+
+## Chaîne 1 : l'eau (LV et MV)
+
+L'électrolyse donne deux fois plus d'Hydrogen que d'Oxygen.<Ref id="C3679 C19161" />
+
+1. **Règle le circuit.** Avec le 1, l'Hydrogen sort en fluide et l'Oxygen en cellule.<Ref id="C19153" /> Avec le 3, c'est l'inverse.<Ref id="C19154" /> Les circuits 2 et 4 font de même avec de l'eau distillée.<Ref id="C19155" />
+2. **Fais tourner les cellules.** Une Canning Machine vide la cellule et rend le récipient, qui repart à l'Electrolyzer.<Ref id="C7196" />
+3. **Compte tes machines.** *Pour les 128 L/s d'Hydrogen du tungstène : 128 ÷ 20 = 6,4, donc 7 Electrolyzers LV, ou 2 en HV (80 L/s chacun).*<Ref id="C2053" />
+4. **Passe à l'Industrial Electrolyzer en IV** : il part d'un Electrolyzer IV.<Ref id="C8240" /> Il travaille sans cellules<Ref id="C6227" />, 2,8 fois plus vite, avec 4 recettes en parallèle par tier.<Ref id="C8211 C8210" />
+
+## Chaîne 2 : le sel et les acides (MV et HV)
+
+<Flux id="flux-gaz-chimie" legende="L’Hydrogen entre dans les trois produits : c’est le gaz à surdimensionner." />
+
+| Recette | Entrée | Sortie | Débit en Chlorine |
+|---|---|---|---|
+| Salt | 2 Salt, 16 s, LV<Ref id="C2022 C2025 C2026" /> | 1 Sodium Dust, 1 000 L de Chlorine<Ref id="C2023 C2024" /> | 62,5 L/s |
+| Salt Water | 1 000 L, 36 s, LV<Ref id="C19162 C19163" /> | 3 Sodium Hydroxide Dust, 1 000 L de Chlorine, 1 000 L d'Hydrogen<Ref id="C7087 C7089" /> | 27,8 L/s |
+
+Le livre de quêtes propose de réserver ton premier Super Tank au Chlorine.<Ref id="Q19107" /> Prends le Salt pour le débit. Prends le Salt Water si tu as besoin de Sodium Hydroxide pour l'Epoxid. <Conseil /> Dans la ligne de titane, le Chlorine tourne en boucle : la réserve sert à l'amorcer.
+
+**Ammonia** : un LCR en HV prend 62,5 L/s de Nitrogen et 187,5 L/s d'Hydrogen. *Calcul : 1 000 ÷ 16 et 3 000 ÷ 16. Il faut donc 187,5 ÷ 20 = 9,4 Electrolyzers LV.*<Ref id="C19166 C19168" /> C'est pour cela qu'on le commande par lots. La Fermented Biomass en donne aussi, 100 L pour 1 000 L.<Ref id="Q19106" />
+
+## Chaîne 3 : l'air (MV à IV)
+
+<Flux id="flux-gaz-air" legende="À gauche, la voie du MV. À droite, la voie de l’EV, qui ajoute l’Argon et l’Helium." />
+
+### D'où vient l'air
+
+Il n'y a pas de machine nommée « Air Collector » : deux blocs font ce travail.
+
+| Source | Débit | Quand |
+|---|---|---|
+| Compressor : 1 cellule vide → 1 cellule d'air de 2 000 L, 15 s<Ref id="C19120 C19121 C19122" /> | 133 L/s en LV | MV à EV |
+| Air Intake Hatch : 5 000 L toutes les 20 ticks<Ref id="C19123 C19124" /> | 5 000 L/s | IV |
+
+L'**Air Intake Hatch** est un hatch d'entrée de multibloc : tu ne peux pas y brancher un tuyau pour en tirer de l'air. Il demande un Fluid Regulator IV et un Input Hatch IV.<Ref id="C19127" /> Il lui faut de l'air devant sa face avant<Ref id="C19126" />, et il garde 128 000 L.<Ref id="C19125" /> Le livre de quêtes le préfère aux rangées de Compressors.<Ref id="Q19101" />
+
+### Le montage du MV : Nitrogen et Oxygen
+
+Une Centrifuge prend 10 000 L d'air et rend 3 900 L de Nitrogen et une cellule d'Oxygen.<Ref id="C19130 C19131 C19132" />
+
+*Calcul : 10 000 ÷ 80 = 125 L/s d'air. Un Compressor LV (133 L/s) nourrit donc une Centrifuge LV. Cette paire donne 48,75 L/s de Nitrogen, de quoi tenir 6 EBF de Tungstensteel à 8 L/s.*
+
+Surveille l'Oxygen : si sa sortie se bouche, le Nitrogen s'arrête aussi. Le livre de quêtes propose un cover de trop-plein pour le cas inverse, un excès de Nitrogen.<Ref id="Q19104" /> Il sert ici de la même façon. <Conseil />
+
+### Le montage de l'EV : Liquid Air
+
+1. **Refroidis l'air.** Au Vacuum Freezer, 2 000 L d'air donnent 1 000 L de Liquid Air en 1,4 s, HV.<Ref id="C19135 C19136 C19122" /> La recette existe aussi en fluides purs, avec Input Hatch et Output Hatch.<Ref id="C19137" />
+2. **Centrifuge le Liquid Air.** 53 parts donnent 40 Nitrogen, 11 Oxygen, 1 Argon et 1 Noble Gases.<Ref id="C19138 C19139 C19140 C19141" /> La recette coûte 5 EU/t.<Ref id="C19143" />
+3. **Centrifuge les Noble Gases.** 34 parts donnent 9 Helium et 21 Carbon Dioxide, plus un peu de Methane et de Deuterium.<Ref id="C19144 C19145" />
+
+*Calcul de la durée : masse 14 × 2 × 53 cellules = 1 484 ticks, soit 74,2 s.*<Ref id="C19142" /> *Un Vacuum Freezer HV donne 1 000 ÷ 1,4 = 714 L/s, et une Centrifuge LV boit 53 000 ÷ 74,2 = 714 L/s : une pour une.* Vérifie la durée dans NEI.
+
+| Pour un Vacuum Freezer HV | Débit |
+|---|---|
+| Air consommé | 1 429 L/s, soit 11 Compressors LV ou 3 en HV |
+| Nitrogen | 539 L/s |
+| Oxygen | 148 L/s |
+| Argon | 13,5 L/s |
+| Helium, après la seconde Centrifuge | 3,6 L/s |
+
+*Calcul : 714 × 40 ÷ 53 = 539 ; 714 × 11 ÷ 53 = 148 ; 714 ÷ 53 = 13,5 ; 13,5 × 9 ÷ 34 = 3,6. Compressors : 1 429 ÷ 133 = 10,7 en LV, et quatre fois moins en HV.*
+
+Remplir la réserve d'un million de litres d'Argon prend alors 20,6 h. Lance la chaîne avant d'en avoir besoin.
+
+**Prends l'Industrial Centrifuge.** La Centrifuge simple traite le Liquid Air en cellules. Le multibloc a la même recette en fluides purs.<Ref id="C19146" /> Il part d'une Centrifuge EV<Ref id="C7480" />, demande un Muffler Hatch<Ref id="C7487" />, et commence à 4 recettes en parallèle par tier et 2 fois plus vite.<Ref id="C8230 C8233" /> Une recette prend 53 000 L : un Input Hatch EV en garde 128 000.<Ref id="C19188" />
+
+En IV, pose un Air Intake Hatch sur ce multibloc pour centrifuger l'air sans aucune cellule. *Calcul : 20 parallèles × 10 000 L ÷ 40 s = 5 000 L/s d'air, soit un hatch, pour 1 950 L/s de Nitrogen, avant overclock.*
+
+### Faut-il distiller le Liquid Air ?
+
+Non en EV. Le livre de quêtes le dit : la distillation ne vaut que pour les autres gaz.<Ref id="Q19100" />
+
+| | Centrifugation | Distillation Tower |
+|---|---|---|
+| Lot | 53 000 L | 100 000 000 L<Ref id="C19147" /> |
+| Argon | 1,89 % | 0,93 %<Ref id="C19148" /> |
+| Neon, Krypton, Xenon | Aucun | 1 818 L, 114 L et 9 L par lot<Ref id="C19149 C19150 C19151" /> |
+
+Le lot demande un Liquid Air Fluid Hatch, fait de 64 Input Hatches HV.<Ref id="C19152" /> *Avec un seul Vacuum Freezer HV, un lot prend 100 000 × 1,4 s = 38,9 h.* Pour l'Helium aussi, le livre de quêtes préfère l'Endstone ou la Monazite à l'air.<Ref id="Q19102" />
+
+## Quel gaz dans l'EBF
+
+L'EBF (Electric Blast Furnace) accepte huit gaz neutres dans les recettes prévues pour. En voici sept :
+
+| Gaz | Durée | Quantité | Source |
+|---|---|---|---|
+| Aucun, si la recette le permet | × 1,25 | 0 | <Ref id="C19104 C19105" /> |
+| Nitrogen | × 1 | × 1 | <Ref id="C6445" /> |
+| Helium | × 0,9 | × 1 | <Ref id="C6446" /> |
+| Argon | × 0,8 | × 0,85 | <Ref id="C6447" /> |
+| Radon | × 0,7 | × 0,7 | <Ref id="C19100" /> |
+| Neon | × 0,6 | × 0,55 | <Ref id="C19101" /> |
+| Krypton | × 0,5 | × 0,4 | <Ref id="C19102" /> |
+| Xenon | × 0,4 | × 0,25 | <Ref id="C19103" /> |
+
+Le Radon va plus vite que l'Argon, mais garde-le pour les circuits. <Conseil />
+
+| Cas | Recettes | Gaz |
+|---|---|---|
+| **Gaz obligatoire** | Naquadah (30 s, IV)<Ref id="C19106" />, Trinium (70 s, LuV)<Ref id="C19108" />, Osmiridium (75 s, LuV)<Ref id="C19107" /> | 1 000 L |
+| **Gaz obligatoire, gros volume** | Boule de silicium au phosphore, 10 min<Ref id="C19109 C19110 C19111" />, puis au Naquadah<Ref id="C19112" /> | 8 000 L |
+| **Gaz facultatif** | Titanium Dust<Ref id="C19113" />, Nichrome (60 s)<Ref id="C19114" />, Tungstensteel (125 s)<Ref id="C6442 C6443" />, Tungsten (500 s)<Ref id="C6451" /> | 1 000 L |
+| **Oxygen** | Stainless Steel : 60 s au lieu de 85<Ref id="C3627 C3628" />. Kanthal : 45 s au lieu de 60<Ref id="C19115 C19116" /> | 1 000 L |
+| **Hydrogen** | Energetic Alloy : 80 s au lieu de 160<Ref id="C19117 C19118" /> | 1 000 L |
+
+Le Titanium tiré du Titaniumtetrachloride ne prend pas de gaz neutre : voir [Titane](/lignes/titane/).
+
+**Quand passer à l'Argon ?** Quand le four est ton goulot, pas avant. *Sur le Tungstensteel : 125 s deviennent 100 s, soit 25 % de lingots en plus.*<Ref id="C6442 C6447" /> Un seul Vacuum Freezer HV nourrit 1,6 four (13,5 ÷ 8,5 L/s).
+
+## Où stocker chaque gaz
+
+| Contenant | Capacité | Pour quels gaz |
+|---|---|---|
+| Super Tank I | 4 000 000 L<Ref id="C2100" /> | Hydrogen, Oxygen, Nitrogen, Chlorine, Argon |
+| Super Tank IV | 32 000 000 L<Ref id="C2101" /> | Inutile pour les réserves de cette page |
+| ME Fluid Storage Cell | 2 048 L par octet, un seul fluide<Ref id="C721 C724" /> | Helium, Radon, Fluorine, Ammonia, Hydrochloric Acid |
+| YOTTank | 1 000 000 L par Fluid Cell Block T1, × 100 par tier<Ref id="C19190 C19191" />. Le T1 se fait en HV<Ref id="C19192" /> | Fusion et après, voir [Fusion](/avance/fusion/) |
+
+Un Super Tank I suffit pour chaque gaz passif, et sa sortie automatique sert une machine sans le réseau. Une cellule 1k garde déjà environ 2 000 000 L : c'est trente fois la réserve de Radon. *Calcul : (1 024 − 8) × 2 048 = 2 080 768.*<Ref id="C722 C723 C724" /> <Conseil />
+
+### Avec un sous-réseau
+
+<Schema id="gaz-parc-sous-reseau" legende="Sept tanks sur un sous-réseau vert sans contrôleur. Il ne prend qu'un canal au réseau principal, en cyan. La pièce blanche est la Quartz Fiber." />
+
+**Les canaux** : 7 ME Fluid Storage Bus et 1 ME Dual Interface.<Ref id="C27 C29" /> *Calcul : 7 + 1 = 8*, le maximum sans contrôleur.<Ref id="C07" />
+
+1. **Pose sept tanks en ligne.** La face avant ne regarde ni le bus ni la machine : elle refuse l'entrée.<Ref id="C2111" /> Verrouille chacun sur son gaz.<Ref id="C2117" />
+2. **Tire le câble vert** et pose un bus filtré vers chaque tank.
+3. **Colle le ME Dual Interface** au bout, sans rien configurer. Le bus du réseau principal lit tout le parc à travers lui.<Ref id="C2124" />
+4. **Relie l'énergie** par la Quartz Fiber, qui ne passe aucun canal.<Ref id="C48 Q24" />
+5. **Branche les machines passives droit sur leur tank**, comme la Centrifuge du plan. Elles ne prennent aucun canal.
+
+Ordre proposé : Hydrogen, Oxygen, Nitrogen, Chlorine, Argon, Ethylene, Helium. <Conseil /> Au huitième tank, ajoute un contrôleur : c'est le plan de [Réserves de liquides](/montages/reserves-de-liquides/).
+
+### Sans sous-réseau
+
+<Schema id="gaz-parc-direct" legende="Huit tanks de part et d'autre d'une branche du réseau principal. Plus simple, mais la branche est pleine." />
+
+Chaque tank coûte un canal.<Ref id="C27" /> La branche en porte 8.<Ref id="C01" /> C'est le bon choix avec un grand contrôleur et peu de gaz. <Conseil />
+
+### Seuils et débordement
+
+| Situation | Réglage |
+|---|---|
+| Gaz passif, tank plein | Rien à faire : le tank refuse et la machine s'arrête |
+| Deux gaz sortent ensemble, un seul sert | Overflow Voiding Mode sur le tank du gaz en trop<Ref id="C2115" /> |
+| Arrêter une chaîne à un seuil | Fluid Detector Cover sur le tank, Machine Controller Cover sur la machine<Ref id="C2133 C2134" /> |
+| Gaz à la demande | ME Level Maintainer : seuil 64 000 L, lot d'une recette ou plus |
+
+:::danger[Le vidage et le réseau ME]
+Un tank en Overflow Voiding Mode déclare tout accepter, même plein.<Ref id="C2113" /> S'il est prioritaire, le réseau y détruit chaque litre en trop.<Ref id="C2122" /> N'active ce mode que sur l'Oxygen ou le Nitrogen, jamais sur le Chlorine, l'Argon ou l'Helium.
+:::
+
+## Fuites et tuyaux
+
+- **Les tuyaux en bois et en Clay fuient.**<Ref id="C19184 C19189" /> Les tuyaux courants de GregTech, du Copper au Tungstensteel, sont étanches.<Ref id="C19185" /> Pour les autres, lis l'infobulle, à la ligne « Handles Gas ».<Ref id="C19186" />
+- **Une fuite coûte jusqu'à 20 L/s par bloc de tuyau.** *Calcul : 5 L toutes les 5 ticks, soit 4 fois par seconde.*<Ref id="C19180 C19181 C19182" /> Une paire Compressor et Centrifuge perd toute sa production de Nitrogen dans trois tuyaux en bois. *Calcul : 3 × 20 = 60 L/s, contre 48,75.*
+- **Un gaz froid blesse.** Sous 260 K, la fuite touche les êtres vivants à 2 blocs.<Ref id="C19183" /> Le Fluorine est à 53 K.<Ref id="C19187" />
+
+## Recommandé
+
+<Recommande>
+- **Commencer par l'eau, puis l'air, puis le sel.** Le reste en dépend. <Conseil />
+- **Un tank verrouillé par gaz.** Un tank verrouillé refuse tout autre fluide.<Ref id="C2114" />
+- **Du Nitrogen dans tous les EBF en EV.** Il évite les 25 % de durée en plus.<Ref id="C19105" />
+- **Lancer l'Argon et l'Helium en EV**, même à petit débit : ils se remplissent pendant que tu fais autre chose. <Conseil />
+- **Garder l'Helium du craquage.** Il sort avec ton Ethylene.<Ref id="C19173" />
+- **Passer aux multiblocs sans cellules** pour l'eau et l'air.<Ref id="C6227 C19146" />
+</Recommande>
+
+## À éviter
+
+<AEviter>
+- **Distiller le Liquid Air pour l'Argon.** Tu en tires deux fois moins qu'à la Centrifuge.<Ref id="Q19100 C19148" />
+- **Mettre l'Ammonia en passif.** Il viderait ton Hydrogen : 187,5 L/s par LCR. <Conseil />
+- **Un seul tank pour deux gaz.** Le premier arrivé bloque l'autre.
+- **Brûler l'Hydrogen quand la réserve est basse.** Il sert aux acides, à l'Ammonia et au tungstène. <Conseil />
+- **Des tuyaux en bois ou en Clay pour un gaz.** Ils fuient.<Ref id="C19184 C19189" />
+- **Viser Neon, Krypton ou Xenon avant LuV.** Aucun craft de l'EV n'en demande sur cette page. <Conseil />
+</AEviter>
+
+## Pièges et pannes
+
+- **Le Nitrogen ne sort plus.** Le tank d'Oxygen est plein, ou il manque des cellules vides.
+- **L'EBF ne démarre pas avec le bon gaz.** La recette avec gaz et la recette sans gaz ont deux circuits différents : 11 et 1 pour le Tungstensteel.<Ref id="C6441 C6443" />
+- **L'Air Intake Hatch reste vide.** Un bloc bouche sa face avant.<Ref id="C19126" />
+- **L'Industrial Centrifuge refuse le Liquid Air.** Son Input Hatch est peut-être trop petit : un lot prend 53 000 L, et un hatch MV n'en garde que 32 000.<Ref id="C19188" />
+- **Un gaz disparaît du réseau.** Cherche un tank en mode de vidage.<Ref id="C2113" />
+- **Tu prends des dégâts près d'un tuyau.** Un gaz froid ou brûlant fuit : remplace le tuyau par un tuyau étanche.<Ref id="C19183" />
+
+## Sources
+
+<Sources />

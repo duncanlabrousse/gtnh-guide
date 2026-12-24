@@ -1,0 +1,904 @@
+{
+ "gc-lcr-forme": {
+  "alt": "Un Large Chemical Reactor de 3 × 3 × 3. Première vue sans le dessus : contrôleur au milieu de la face avant, PTFE Pipe Casing au cœur. Seconde vue fermée, avec le coil au centre du dessus.",
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "P": "casing",
+   "o": "coil",
+   "n": "hatch-energie:n",
+   "w": "maintenance:o",
+   "h": "bus-entree:h",
+   "O": "hatch-me-fluide:s",
+   "Q": "hatch-me-sortie:s",
+   "i": "bus-entree:s",
+   "1": "hatch-entree-fluide:e",
+   "x": "hatch-sortie-fluide:s",
+   "y": "bus-sortie:s"
+  },
+  "noms": {
+   "K": "Large Chemical Reactor",
+   "P": "PTFE Pipe Casing",
+   "#": "Chemically Inert Machine Casing",
+   "I": "ME Dual Interface aux patterns",
+   "q": "Quadruple Input Hatch"
+  },
+  "vues": [
+   {
+    "titre": "Sans le dessus",
+    "etages": [
+     [
+      "n#n",
+      "w#1",
+      "x#y"
+     ],
+     [
+      "###",
+      "#P#",
+      "#K#"
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 1.5,
+      "y": 2.3,
+      "z": 1.5,
+      "texte": "PTFE Pipe Casing"
+     }
+    ],
+    "angle": [
+     1.0,
+     0.6
+    ]
+   },
+   {
+    "titre": "Fermé",
+    "etages": [
+     [
+      "n#n",
+      "w#1",
+      "x#y"
+     ],
+     [
+      "###",
+      "#P#",
+      "#K#"
+     ],
+     [
+      "###",
+      "#o#",
+      "#h#"
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 1.5,
+      "y": 3.4,
+      "z": 1.5,
+      "texte": "Coil"
+     },
+     {
+      "x": 1.5,
+      "y": 1.5,
+      "z": 3.6,
+      "texte": "Contrôleur"
+     }
+    ],
+    "angle": [
+     1.0,
+     0.6
+    ]
+   }
+  ]
+ },
+ "gc-lcr-dual": {
+  "alt": "Un Large Chemical Reactor avec une ME Dual Interface contre son Quadruple Input Hatch, sur le flanc est. Output Hatch (ME) et Output Bus (ME) en bas de la face avant, sur le câble cyan.",
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "P": "casing",
+   "o": "coil",
+   "n": "hatch-energie:n",
+   "w": "maintenance:o",
+   "h": "bus-entree:h",
+   "O": "hatch-me-fluide:s",
+   "Q": "hatch-me-sortie:s",
+   "q": "hatch-entree-fluide:e"
+  },
+  "noms": {
+   "K": "Large Chemical Reactor",
+   "P": "PTFE Pipe Casing",
+   "#": "Chemically Inert Machine Casing",
+   "I": "ME Dual Interface aux patterns",
+   "q": "Quadruple Input Hatch"
+  },
+  "vues": [
+   {
+    "titre": "Dual Interface directe",
+    "etages": [
+     [
+      "eee..",
+      "n#n..",
+      "w#qI.",
+      "O#QS.",
+      "SSSSS"
+     ],
+     [
+      ".....",
+      "###..",
+      "#P#..",
+      "#K#..",
+      "....."
+     ],
+     [
+      ".....",
+      "###..",
+      "#o#..",
+      "#h#..",
+      "....."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 3.5,
+      "y": 1.7,
+      "z": 2.5,
+      "texte": "Dual Interface"
+     },
+     {
+      "x": 1.5,
+      "y": 3.5,
+      "z": 3.5,
+      "texte": "Input Bus : le circuit"
+     },
+     {
+      "x": 4,
+      "y": 0.9,
+      "z": 4.6,
+      "texte": "Vers le réseau principal"
+     }
+    ],
+    "angle": [
+     1.0,
+     0.6
+    ]
+   }
+  ],
+  "canaux": 3
+ },
+ "gc-lcr-sous-reseau": {
+  "alt": "Un Large Chemical Reactor entièrement raccordé. Sur le flanc est, un sous-réseau vert remplit l’Input Bus et le Quadruple Input Hatch. Devant, les sorties ME sur le câble cyan. Derrière, deux Energy Hatches.",
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "P": "casing",
+   "o": "coil",
+   "n": "hatch-energie:n",
+   "w": "maintenance:o",
+   "h": "bus-entree:h",
+   "O": "hatch-me-fluide:s",
+   "Q": "hatch-me-sortie:s",
+   "2": "bus-entree:e",
+   "q": "hatch-entree-fluide:e",
+   "x": "smart@B+storage-bus:o",
+   "y": "smart@B+storage-bus-fluide:o+fibre:e",
+   "z": "smart@B+interface:s"
+  },
+  "noms": {
+   "K": "Large Chemical Reactor",
+   "P": "PTFE Pipe Casing",
+   "#": "Chemically Inert Machine Casing",
+   "I": "ME Dual Interface aux patterns",
+   "q": "Quadruple Input Hatch"
+  },
+  "vues": [
+   {
+    "titre": "LCR et son sous-réseau",
+    "etages": [
+     [
+      "eee...",
+      "nn2x..",
+      "w#qyS.",
+      "OQ#zS.",
+      "SS.IS.",
+      "SSSSS."
+     ],
+     [
+      "......",
+      "###...",
+      "#P#...",
+      "#K#...",
+      "......",
+      "......"
+     ],
+     [
+      "......",
+      "###...",
+      "#o#...",
+      "###...",
+      "......",
+      "......"
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 3.5,
+      "y": 1.8,
+      "z": 1.4,
+      "texte": "Sous-réseau : 3 canaux"
+     },
+     {
+      "x": 3.6,
+      "y": 1.5,
+      "z": 4.5,
+      "texte": "Dual Interface"
+     },
+     {
+      "x": 1,
+      "y": 0.9,
+      "z": 5.7,
+      "texte": "Réseau principal"
+     }
+    ],
+    "angle": [
+     1.0,
+     0.6
+    ]
+   }
+  ],
+  "canaux": 3
+ },
+ "gc-lcr-me": {
+  "alt": "Première vue : un LCR nourri par un Stocking Input Bus (ME) et un ME Fluid Export Bus, avec un Level Emitter au sud du bus. Seconde vue : le même LCR avec un seul Crafting Input Buffer (ME).",
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "P": "casing",
+   "o": "coil",
+   "n": "hatch-energie:n",
+   "w": "maintenance:o",
+   "h": "bus-entree:h",
+   "O": "hatch-me-fluide:s",
+   "Q": "hatch-me-sortie:s",
+   "s": "hatch-me-entree:e",
+   "q": "hatch-entree-fluide:e",
+   "y": "smart+export-bus-fluide:o",
+   "l": "smart+level-emitter:n",
+   "k": "hatch-me-craft:e"
+  },
+  "noms": {
+   "K": "Large Chemical Reactor",
+   "P": "PTFE Pipe Casing",
+   "#": "Chemically Inert Machine Casing",
+   "I": "ME Dual Interface aux patterns",
+   "q": "Quadruple Input Hatch",
+   "k": "Crafting Input Buffer (ME)"
+  },
+  "vues": [
+   {
+    "titre": "En continu, EV",
+    "etages": [
+     [
+      "eee..",
+      "nnsSS",
+      "w#qyS",
+      "OQ#lS",
+      "SS..S",
+      "SSSSS"
+     ],
+     [
+      ".....",
+      "###..",
+      "#P#..",
+      "#K#..",
+      ".....",
+      "....."
+     ],
+     [
+      ".....",
+      "###..",
+      "#o#..",
+      "###..",
+      ".....",
+      "....."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 2.7,
+      "y": 1.7,
+      "z": 1.5,
+      "texte": "Stocking Input Bus"
+     },
+     {
+      "x": 4.6,
+      "y": 1.3,
+      "z": 2.2,
+      "texte": "Export Bus"
+     },
+     {
+      "x": 3.7,
+      "y": 0.5,
+      "z": 4.6,
+      "texte": "Level Emitter"
+     }
+    ],
+    "angle": [
+     1.0,
+     0.6
+    ]
+   },
+   {
+    "titre": "Crafting Input Buffer, UEV",
+    "etages": [
+     [
+      "eee..",
+      "nn#..",
+      "w#kSS",
+      "OQ#.S",
+      "SS..S",
+      "SSSSS"
+     ],
+     [
+      ".....",
+      "###..",
+      "#P#..",
+      "#K#..",
+      ".....",
+      "....."
+     ],
+     [
+      ".....",
+      "###..",
+      "#o#..",
+      "###..",
+      ".....",
+      "....."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 3,
+      "y": 1.7,
+      "z": 2.5,
+      "texte": "Objets et fluides"
+     }
+    ],
+    "angle": [
+     1.0,
+     0.6
+    ]
+   }
+  ]
+ },
+ "gc-lcr-groupe": {
+  "alt": "Première vue : deux LCR qui partagent un mur, 5 blocs de large. Le mur commun porte le coil, l’Input Bus, le Quadruple Input Hatch et la maintenance. Seconde vue : quatre LCR alignés, 9 blocs de large, avec un sous-réseau par paire.",
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "P": "casing",
+   "o": "coil",
+   "n": "hatch-energie:n",
+   "w": "maintenance:o",
+   "h": "bus-entree:h",
+   "O": "hatch-me-fluide:s",
+   "Q": "hatch-me-sortie:s",
+   "q": "hatch-entree-fluide:s",
+   "2": "bus-entree:s",
+   "m": "maintenance:h",
+   "a": "smart@B+storage-bus-fluide:n+interface:s+fibre:e",
+   "b": "smart@B+storage-bus:n",
+   "c": "smart@R+storage-bus-fluide:n+interface:s+fibre:e",
+   "d": "smart@R+storage-bus:n"
+  },
+  "noms": {
+   "K": "Large Chemical Reactor",
+   "P": "PTFE Pipe Casing",
+   "#": "Chemically Inert Machine Casing",
+   "I": "ME Dual Interface aux patterns",
+   "q": "Quadruple Input Hatch"
+  },
+  "vues": [
+   {
+    "titre": "Une paire",
+    "etages": [
+     [
+      "eeeee",
+      "#n#n#",
+      "#####",
+      "QOqOQ",
+      "SSaSS",
+      "SSISS",
+      "SSSSS"
+     ],
+     [
+      "eeeee",
+      "#n#n#",
+      "#PoP#",
+      "#K2K#",
+      "..b..",
+      ".....",
+      "....."
+     ],
+     [
+      ".....",
+      "#####",
+      "##m##",
+      "#####",
+      ".....",
+      ".....",
+      "....."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 2.5,
+      "y": 2.4,
+      "z": 4.2,
+      "texte": "Entrées communes"
+     },
+     {
+      "x": 2.5,
+      "y": 3.6,
+      "z": 2.5,
+      "texte": "Mur commun : le coil est dessous"
+     },
+     {
+      "x": 2.5,
+      "y": 1.5,
+      "z": 5.5,
+      "texte": "Dual Interface"
+     }
+    ],
+    "angle": [
+     0.6,
+     0.6
+    ]
+   },
+   {
+    "titre": "Quatre LCR, deux paires",
+    "etages": [
+     [
+      "eeeeeeeee.",
+      "#n#n#n#n#.",
+      "#########.",
+      "QOqOQOqOQ.",
+      "SSaSSScSS.",
+      "SSISSSISS.",
+      "DDDDDDDDDC"
+     ],
+     [
+      "eeeeeeeee.",
+      "#n#n#n#n#.",
+      "#PoP#PoP#.",
+      "#K2K#K2K#.",
+      "..b...d...",
+      "..........",
+      ".........."
+     ],
+     [
+      "..........",
+      "#########.",
+      "##m###m##.",
+      "#########.",
+      "..........",
+      "..........",
+      ".........."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 2.5,
+      "y": 2.4,
+      "z": 4.2,
+      "texte": "Paire 1"
+     },
+     {
+      "x": 6.5,
+      "y": 2.4,
+      "z": 4.2,
+      "texte": "Paire 2"
+     },
+     {
+      "x": 4.5,
+      "y": 1,
+      "z": 6.6,
+      "texte": "9 canaux : câble dense"
+     }
+    ],
+    "angle": [
+     0.5,
+     0.6
+    ]
+   }
+  ]
+ },
+ "gc-four-freezer": {
+  "alt": "Un Electric Blast Furnace à gauche et un Vacuum Freezer à droite, reliés par un seul sous-réseau vert. Le lingot chaud sort du four dans le sous-réseau, entre dans le Freezer, et le lingot froid sort sur le réseau principal.",
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "k": "controleur-multibloc:s",
+   "o": "coil",
+   "u": "muffler:h",
+   "n": "hatch-energie:n",
+   "w": "maintenance:o",
+   "W": "maintenance:e",
+   "c": "casing",
+   "1": "hatch-entree-fluide:e",
+   "2": "bus-entree:e",
+   "F": "bus-entree:o",
+   "O": "hatch-me-sortie:e@B",
+   "Q": "hatch-me-sortie:s",
+   "x": "smart@B+storage-bus-fluide:o",
+   "y": "smart@B+storage-bus:o",
+   "v": "smart@B+storage-bus:e+fibre:s",
+   "z": "smart@B+interface:s"
+  },
+  "noms": {
+   "K": "Electric Blast Furnace",
+   "k": "Vacuum Freezer",
+   "#": "Heat Proof Machine Casing",
+   "c": "Frost Proof Machine Casing",
+   "o": "TPV-Alloy Coil Block",
+   "I": "ME Dual Interface aux patterns",
+   "O": "Output Bus (ME) du four",
+   "Q": "Output Bus (ME) du Freezer"
+  },
+  "vues": [
+   {
+    "titre": "Four et Freezer, un seul sous-réseau",
+    "etages": [
+     [
+      "eeeeeeee",
+      "nn1x.ncn",
+      "w#2yvFcW",
+      "#KOzSQcc",
+      "...ISS..",
+      "SSSSSS.."
+     ],
+     [
+      "........",
+      "ooo..ccc",
+      "o.o..c.c",
+      "ooo..ckc",
+      "........",
+      "........"
+     ],
+     [
+      "........",
+      "ooo..ccc",
+      "o.o..ccc",
+      "ooo..ccc",
+      "........",
+      "........"
+     ],
+     [
+      "........",
+      "###.....",
+      "#u#.....",
+      "###.....",
+      "........",
+      "........"
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 1.5,
+      "y": 4.5,
+      "z": 2.5,
+      "texte": "Muffler Hatch, air au-dessus"
+     },
+     {
+      "x": 4,
+      "y": 2.1,
+      "z": 2,
+      "texte": "Sous-réseau : 5 canaux"
+     },
+     {
+      "x": 7,
+      "y": 4.7,
+      "z": 2,
+      "texte": "Vacuum Freezer"
+     },
+     {
+      "x": 1.5,
+      "y": 0.9,
+      "z": 5.7,
+      "texte": "Réseau principal"
+     }
+    ],
+    "angle": [
+     1.0,
+     0.6
+    ]
+   }
+  ],
+  "canaux": 2
+ },
+ "gc-tour-me": {
+  "alt": "Une Distillation Tower de 6 blocs de haut. Chacun des cinq étages porte une Output Hatch (ME) tournée vers l’est, sur une colonne de câble cyan. À l’ouest, un ME Fluid Export Bus remplit l’Input Hatch du bas.",
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "n": "hatch-energie:n",
+   "i": "hatch-entree-fluide:o",
+   "m": "maintenance:s",
+   "O": "hatch-me-fluide:e",
+   "x": "smart+export-bus-fluide:e"
+  },
+  "noms": {
+   "K": "Distillation Tower (contrôleur)",
+   "#": "Clean Stainless Steel Machine Casing"
+  },
+  "vues": [
+   {
+    "titre": "Tour de 6 blocs, 5 sorties ME",
+    "etages": [
+     [
+      ".eee.",
+      ".n#n.",
+      "xi##S",
+      "S#KmS",
+      "S...S",
+      "SSSSS"
+     ],
+     [
+      ".....",
+      ".###.",
+      ".#.OS",
+      ".###.",
+      ".....",
+      "....."
+     ],
+     [
+      ".....",
+      ".###.",
+      ".#.OS",
+      ".###.",
+      ".....",
+      "....."
+     ],
+     [
+      ".....",
+      ".###.",
+      ".#.OS",
+      ".###.",
+      ".....",
+      "....."
+     ],
+     [
+      ".....",
+      ".###.",
+      ".#.OS",
+      ".###.",
+      ".....",
+      "....."
+     ],
+     [
+      ".....",
+      ".###.",
+      ".##OS",
+      ".###.",
+      ".....",
+      "....."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 4,
+      "y": 1.6,
+      "z": 3.2,
+      "texte": "Creosote"
+     },
+     {
+      "x": 4,
+      "y": 5.6,
+      "z": 3.2,
+      "texte": "Dimethylbenzene"
+     },
+     {
+      "x": 0.5,
+      "y": 1.2,
+      "z": 2.5,
+      "texte": "Wood Tar"
+     }
+    ],
+    "angle": [
+     1.0,
+     0.6
+    ]
+   }
+  ],
+  "canaux": 6
+ },
+ "gc-cracker-me": {
+  "alt": "Une Oil Cracking Unit de 5 × 3 × 3. L’hydrocarbure entre par le côté ouest, le Steam par le milieu, le fluide craqué sort par le côté est dans une Output Hatch (ME). Deux anneaux de coils entourent le milieu.",
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "o": "coil",
+   "n": "hatch-energie:n",
+   "w": "maintenance:s",
+   "1": "hatch-entree-fluide:o",
+   "t": "hatch-entree-fluide:s",
+   "h": "bus-entree:h",
+   "O": "hatch-me-fluide:e",
+   "x": "smart+export-bus-fluide:e",
+   "y": "smart+export-bus-fluide:n"
+  },
+  "noms": {
+   "K": "Oil Cracking Unit",
+   "#": "Clean Stainless Steel Machine Casing",
+   "t": "Input Hatch du Steam",
+   "1": "Input Hatch de l’hydrocarbure",
+   "o": "Cupronickel Coil Block"
+  },
+  "vues": [
+   {
+    "titre": "Oil Cracking Unit sur le réseau",
+    "etages": [
+     [
+      ".eeeee.",
+      ".no#on.",
+      "x1o#oOS",
+      "Swoto#S",
+      "S..y..S",
+      "SSSSSSS"
+     ],
+     [
+      ".......",
+      ".#o#o#.",
+      ".#...#.",
+      ".#oKo#.",
+      ".......",
+      "......."
+     ],
+     [
+      ".......",
+      ".#o#o#.",
+      ".#oho#.",
+      ".#o#o#.",
+      ".......",
+      "......."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 0.5,
+      "y": 1.5,
+      "z": 2.5,
+      "texte": "Refinery Gas"
+     },
+     {
+      "x": 3.5,
+      "y": 1.2,
+      "z": 4.5,
+      "texte": "Steam"
+     },
+     {
+      "x": 6.4,
+      "y": 1.5,
+      "z": 2.5,
+      "texte": "Gaz craqué"
+     }
+    ],
+    "angle": [
+     0.6,
+     0.6
+    ]
+   }
+  ],
+  "canaux": 3
+ },
+ "gc-objets": {
+  "alt": "Première vue : un Multi Smelter, base de casings, un anneau de 8 coils et un toit avec le Muffler Hatch au centre. Seconde vue : un Implosion Compressor, cube creux de 3 × 3 × 3 avec le Muffler Hatch sur le dessus. Chacun a une ME Interface contre son Input Bus.",
+  "symboles": {
+   "K": "controleur-multibloc:s",
+   "k": "controleur-multibloc:s",
+   "c": "casing",
+   "o": "coil",
+   "u": "muffler:h",
+   "n": "hatch-energie:n",
+   "w": "maintenance:o",
+   "2": "bus-entree:e",
+   "Q": "hatch-me-sortie:s"
+  },
+  "noms": {
+   "K": "Multi Smelter",
+   "k": "Implosion Compressor",
+   "#": "Heat Proof Machine Casing",
+   "c": "Solid Steel Machine Casing",
+   "I": "ME Interface aux patterns"
+  },
+  "vues": [
+   {
+    "titre": "Multi Smelter",
+    "etages": [
+     [
+      "eee..",
+      "nn#..",
+      "w#2I.",
+      "QK#S.",
+      "S..S.",
+      "SSSSS"
+     ],
+     [
+      ".....",
+      "ooo..",
+      "o.o..",
+      "ooo..",
+      ".....",
+      "....."
+     ],
+     [
+      ".....",
+      "###..",
+      "#u#..",
+      "###..",
+      ".....",
+      "....."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 1.5,
+      "y": 3.5,
+      "z": 2.5,
+      "texte": "Muffler Hatch"
+     },
+     {
+      "x": 3.5,
+      "y": 1.6,
+      "z": 2.5,
+      "texte": "ME Interface"
+     }
+    ],
+    "angle": [
+     1.0,
+     0.6
+    ]
+   },
+   {
+    "titre": "Implosion Compressor",
+    "etages": [
+     [
+      "eee..",
+      "ncn..",
+      "wc2I.",
+      "QccS.",
+      "S..S.",
+      "SSSSS"
+     ],
+     [
+      ".....",
+      "ccc..",
+      "c.c..",
+      "ckc..",
+      ".....",
+      "....."
+     ],
+     [
+      ".....",
+      "ccc..",
+      "cuc..",
+      "ccc..",
+      ".....",
+      "....."
+     ]
+    ],
+    "etiquettes": [
+     {
+      "x": 1.5,
+      "y": 3.5,
+      "z": 2.5,
+      "texte": "Muffler Hatch"
+     },
+     {
+      "x": 3.5,
+      "y": 1.6,
+      "z": 2.5,
+      "texte": "Objet et explosif"
+     }
+    ],
+    "angle": [
+     1.0,
+     0.6
+    ]
+   }
+  ],
+  "canaux": 2
+ }
+}

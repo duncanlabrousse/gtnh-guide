@@ -1,0 +1,646 @@
+{
+  "C19100": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/BlastFurnaceGasStat.java",
+    "extrait": "Radon(Materials.Radon.getGas(1L), 0.7, 0.7),",
+    "fait": "Radon à l’EBF : durée × 0,7, quantité × 0,7",
+    "ligne": 17
+  },
+  "C19101": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/BlastFurnaceGasStat.java",
+    "extrait": "Neon(WerkstoffLoader.Neon.getFluidOrGas(1), 0.6, 0.55),",
+    "fait": "Neon à l’EBF : durée × 0,6, quantité × 0,55",
+    "ligne": 18
+  },
+  "C19102": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/BlastFurnaceGasStat.java",
+    "extrait": "Krypton(WerkstoffLoader.Krypton.getFluidOrGas(1), 0.5, 0.4),",
+    "fait": "Krypton à l’EBF : durée × 0,5, quantité × 0,4",
+    "ligne": 19
+  },
+  "C19103": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/BlastFurnaceGasStat.java",
+    "extrait": "Xenon(WerkstoffLoader.Xenon.getFluidOrGas(1), 0.4, 0.25),",
+    "fait": "Xenon à l’EBF : durée × 0,4, quantité × 0,25",
+    "ligne": 20
+  },
+  "C19104": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "if (builder.getMetadataOrDefault(NO_GAS, false)) {",
+    "fait": "La recette sans gaz n’existe que si la recette porte la marque NO_GAS",
+    "ligne": 699
+  },
+  "C19105": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": ".duration((int) Math.max(baseDuration * 1.25, 1))",
+    "fait": "Sans gaz : durée × 1,25",
+    "ligne": 711
+  },
+  "C19106": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(30 * SECONDS).eut(TierEU.RECIPE_IV).metadata(COIL_HEAT, 5000).metadata(ADDITIVE_AMOUNT, 1000)",
+    "fait": "Naquadah à l’EBF : 1 000 L de gaz, 30 s, IV, et aucune marque NO_GAS",
+    "ligne": 284
+  },
+  "C19107": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 15 * SECONDS).eut(TierEU.RECIPE_LuV).metadata(COIL_HEAT, 4500)",
+    "fait": "Osmiridium à l’EBF : 75 s, LuV, gaz obligatoire (ligne suivante sans marque NO_GAS)",
+    "ligne": 479
+  },
+  "C19108": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(70 * SECONDS).eut(TierEU.RECIPE_LuV).metadata(COIL_HEAT, 7200).metadata(ADDITIVE_AMOUNT, 1000)",
+    "fait": "Trinium à l’EBF : 70 s, LuV, gaz obligatoire",
+    "ligne": 304
+  },
+  "C19109": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Silicon_Ingot2.get(1))",
+    "fait": "Boule de silicium dopée au phosphore : recette avec gaz (lignes voisines)",
+    "ligne": 411
+  },
+  "C19110": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(ADDITIVE_AMOUNT, 8000)",
+    "fait": "Boule au phosphore : 8 000 L de gaz, sans marque NO_GAS",
+    "ligne": 415
+  },
+  "C19111": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(10 * MINUTES)",
+    "fait": "Boule au phosphore : 10 minutes",
+    "ligne": 412
+  },
+  "C19112": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(ADDITIVE_AMOUNT, 8000)",
+    "fait": "Boule au Naquadah : 8 000 L de gaz",
+    "ligne": 428
+  },
+  "C19113": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".metadata(ADDITIVE_AMOUNT, 1000).metadata(NO_GAS, true).metadata(NO_GAS_CIRCUIT_CONFIG, 1)",
+    "fait": "Titanium Dust à l’EBF : 1 000 L de gaz, facultatif",
+    "ligne": 563
+  },
+  "C19114": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(60 * SECONDS).eut(TierEU.RECIPE_EV).metadata(COIL_HEAT, 2700).metadata(ADDITIVE_AMOUNT, 1000)",
+    "fait": "Nichrome à l’EBF : 60 s, EV, 1 000 L de gaz, facultatif (ligne suivante)",
+    "ligne": 609
+  },
+  "C19115": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".fluidInputs(Materials.Oxygen.getGas(1000L)).duration(45 * SECONDS).eut(TierEU.RECIPE_HV)",
+    "fait": "Kanthal avec 1 000 L d’Oxygen : 45 s, HV",
+    "ligne": 725
+  },
+  "C19116": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(60 * SECONDS).eut(TierEU.RECIPE_HV).metadata(COIL_HEAT, 1800).addTo(blastFurnaceRecipes);",
+    "fait": "Kanthal sans gaz : 60 s",
+    "ligne": 721
+  },
+  "C19117": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".fluidInputs(Materials.Hydrogen.getGas(1000L)).duration(1 * MINUTES + 20 * SECONDS)",
+    "fait": "Energetic Alloy avec 1 000 L d’Hydrogen : 80 s",
+    "ligne": 62
+  },
+  "C19118": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/BlastFurnaceRecipes.java",
+    "extrait": ".duration(2 * MINUTES + 40 * SECONDS).eut(TierEU.RECIPE_MV).metadata(COIL_HEAT, 2500)",
+    "fait": "Energetic Alloy sans gaz : 160 s",
+    "ligne": 67
+  },
+  "C19120": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CompressorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Cell_Air.get(1))",
+    "fait": "Compressor : une cellule vide devient une cellule d’air comprimé",
+    "ligne": 64
+  },
+  "C19121": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CompressorRecipes.java",
+    "extrait": ".duration(15 * SECONDS)",
+    "fait": "Cellule d’air comprimé : 15 s",
+    "ligne": 65
+  },
+  "C19122": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderGTBlockFluid.java",
+    "extrait": ".registerContainers(ItemList.Cell_Air.get(1L), ItemList.Cell_Empty.get(1L), 2000);",
+    "fait": "Une cellule d’air comprimé contient 2 000 L",
+    "ligne": 946
+  },
+  "C19123": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/api/metatileentity/implementations/MTEHatchAirIntake.java",
+    "extrait": "return 5000;",
+    "fait": "Air Intake Hatch : 5 000 L par cycle",
+    "ligne": 59
+  },
+  "C19124": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/api/metatileentity/implementations/MTEHatchAirIntake.java",
+    "extrait": "return 20;",
+    "fait": "Air Intake Hatch : un cycle toutes les 20 ticks",
+    "ligne": 64
+  },
+  "C19125": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/api/metatileentity/implementations/MTEHatchAirIntake.java",
+    "extrait": "return 128000;",
+    "fait": "Air Intake Hatch : 128 000 L de réserve interne",
+    "ligne": 69
+  },
+  "C19126": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/api/metatileentity/implementations/MTEHatchAirIntake.java",
+    "extrait": ".getAirAtSide(",
+    "fait": "Air Intake Hatch : il faut de l’air devant sa face avant",
+    "ligne": 75
+  },
+  "C19127": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachines.java",
+    "extrait": "ItemList.Casing_Grate, 'R', ItemList.FluidRegulator_IV, 'I', \"circuitElite\", 'H',",
+    "fait": "Air Intake Hatch : Fluid Regulator IV et deux circuits, puis Input Hatch IV",
+    "ligne": 124
+  },
+  "C19130": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidInputs(Materials.Air.getGas(10_000))",
+    "fait": "Air centrifugé : 10 000 L d’air",
+    "ligne": 80
+  },
+  "C19131": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Nitrogen.getGas(3_900))",
+    "fait": "Air centrifugé : 3 900 L de Nitrogen",
+    "ligne": 81
+  },
+  "C19132": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.cell, Materials.Oxygen, 1))",
+    "fait": "Air centrifugé : 1 cellule d’Oxygen",
+    "ligne": 79
+  },
+  "C19133": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 20 * SECONDS)",
+    "fait": "Air centrifugé : 80 s, recette ULV (ligne suivante)",
+    "ligne": 82
+  },
+  "C19134": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/GTValues.java",
+    "extrait": "// this will correctly map ULV to 7.",
+    "fait": "Une recette ULV coûte 7 EU/t",
+    "ligne": 101
+  },
+  "C19135": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/VacuumFreezerRecipes.java",
+    "extrait": ".duration(1 * SECONDS + 8 * TICKS)",
+    "fait": "Air liquide : une cellule d’air comprimé en 1,4 s, HV",
+    "ligne": 231
+  },
+  "C19136": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/VacuumFreezerRecipes.java",
+    "extrait": ".itemOutputs(GTOreDictUnificator.get(OrePrefixes.cell, Materials.LiquidAir, 1L))",
+    "fait": "Vacuum Freezer : une cellule d’air comprimé donne une cellule de Liquid Air",
+    "ligne": 230
+  },
+  "C19137": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/recipe/RecipeMaps.java",
+    "extrait": ".fluidInputs(in)",
+    "fait": "Vacuum Freezer : une recette de cellule à cellule existe aussi en fluides purs",
+    "ligne": 1117
+  },
+  "C19138": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.Nitrogen, 40)",
+    "fait": "Liquid Air centrifugé : 40 parts de Nitrogen",
+    "ligne": 10834
+  },
+  "C19139": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.Oxygen, 11)",
+    "fait": "Liquid Air centrifugé : 11 parts d’Oxygen",
+    "ligne": 10835
+  },
+  "C19140": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.Argon, 1)",
+    "fait": "Liquid Air centrifugé : 1 part d’Argon",
+    "ligne": 10836
+  },
+  "C19141": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.NobleGases, 1)",
+    "fait": "Liquid Air centrifugé : 1 part de Noble Gases",
+    "ligne": 10837
+  },
+  "C19142": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": ".duration(Math.max(1L, Math.abs(aMaterial.getMass() * 2L * tItemAmount)))",
+    "fait": "Centrifugation d’une cellule composée : durée = masse × 2 × nombre de cellules",
+    "ligne": 180
+  },
+  "C19143": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingCell.java",
+    "extrait": ".eut(5)",
+    "fait": "Centrifugation d’une cellule composée : 5 EU/t",
+    "ligne": 181
+  },
+  "C19144": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.CarbonDioxide, 21)",
+    "fait": "Noble Gases centrifugés : 21 parts de Carbon Dioxide",
+    "ligne": 6969
+  },
+  "C19145": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.Helium, 9)",
+    "fait": "Noble Gases centrifugés : 9 parts d’Helium",
+    "ligne": 6970
+  },
+  "C19146": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/GTplusplus.java",
+    "extrait": ".generateRecipesNotUsingCells(RecipeMaps.centrifugeRecipes, RecipeMaps.centrifugeNonCellRecipes);",
+    "fait": "Les recettes de Centrifuge existent en version sans cellules pour les multiblocs",
+    "ligne": 151
+  },
+  "C19147": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/processingLoaders/AdditionalRecipes.java",
+    "extrait": ".fluidInputs(Materials.LiquidAir.getFluid(100_000_000))",
+    "fait": "Distillation : 100 000 000 L de Liquid Air par recette",
+    "ligne": 411
+  },
+  "C19148": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/processingLoaders/AdditionalRecipes.java",
+    "extrait": "Materials.Argon.getGas(934_000),",
+    "fait": "Distillation du Liquid Air : 934 000 L d’Argon",
+    "ligne": 415
+  },
+  "C19149": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/processingLoaders/AdditionalRecipes.java",
+    "extrait": "WerkstoffLoader.Neon.getFluidOrGas(1_818),",
+    "fait": "Distillation du Liquid Air : 1 818 L de Neon",
+    "ligne": 417
+  },
+  "C19150": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/processingLoaders/AdditionalRecipes.java",
+    "extrait": "WerkstoffLoader.Krypton.getFluidOrGas(114),",
+    "fait": "Distillation du Liquid Air : 114 L de Krypton",
+    "ligne": 420
+  },
+  "C19151": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/processingLoaders/AdditionalRecipes.java",
+    "extrait": "WerkstoffLoader.Xenon.getFluidOrGas(9))",
+    "fait": "Distillation du Liquid Air : 9 L de Xenon",
+    "ligne": 422
+  },
+  "C19152": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/recipes/Assembler.java",
+    "extrait": ".itemInputs(ItemList.Hatch_Input_HV.get(64), Materials.LiquidAir.getCells(1))",
+    "fait": "Liquid Air Fluid Hatch : 64 Input Hatches HV et une cellule de Liquid Air",
+    "ligne": 83
+  },
+  "C19153": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".circuit(1)",
+    "fait": "Électrolyse de l’eau, circuit 1 : Hydrogen en fluide, Oxygen en cellule (lignes voisines)",
+    "ligne": 31
+  },
+  "C19154": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".circuit(3)",
+    "fait": "Électrolyse de l’eau, circuit 3 : Oxygen en fluide, Hydrogen en cellules (lignes voisines)",
+    "ligne": 51
+  },
+  "C19155": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidInputs(GTModHandler.getDistilledWater(1_000))",
+    "fait": "Électrolyse, circuit 2 : eau distillée",
+    "ligne": 43
+  },
+  "C19160": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_LV)",
+    "fait": "Électrolyse de l’eau : recette LV",
+    "ligne": 36
+  },
+  "C19161": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Oxygen.getGas(1_000))",
+    "fait": "Électrolyse de l’eau : 1 000 L d’Oxygen",
+    "ligne": 54
+  },
+  "C19162": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".duration(36 * SECONDS)",
+    "fait": "Électrolyse du Salt Water : 36 s, LV",
+    "ligne": 745
+  },
+  "C19163": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidInputs(Materials.SaltWater.getFluid(1_000))",
+    "fait": "Électrolyse du Salt Water : 1 000 L",
+    "ligne": 743
+  },
+  "C19164": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": "GTValues.RA.stdBuilder().itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Cryolite, 10L))",
+    "fait": "Électrolyse : 10 Cryolite Dust",
+    "ligne": 66
+  },
+  "C19165": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ElectrolyzerRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Fluorine.getGas(6000L)).duration(5 * SECONDS).eut(TierEU.RECIPE_HV)",
+    "fait": "Électrolyse de la Cryolite : 6 000 L de Fluorine, 5 s, HV",
+    "ligne": 70
+  },
+  "C19166": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidInputs(Materials.Nitrogen.getGas(1_000), Materials.Hydrogen.getGas(3_000))",
+    "fait": "Ammonia au LCR : 1 000 L de Nitrogen et 3 000 L d’Hydrogen",
+    "ligne": 5387
+  },
+  "C19167": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Ammonia.getGas(1_000))",
+    "fait": "Ammonia au LCR : 1 000 L",
+    "ligne": 5388
+  },
+  "C19168": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".duration(16 * SECONDS)",
+    "fait": "Ammonia au LCR : 16 s",
+    "ligne": 5389
+  },
+  "C19169": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/ChemicalRecipes.java",
+    "extrait": ".eut(TierEU.RECIPE_HV * 4 / 5)",
+    "fait": "Ammonia : quatre cinquièmes d’une recette HV, soit 384 EU/t",
+    "ligne": 5390
+  },
+  "C19170": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(OrePrefixes.dust, Materials.Endstone, 36))",
+    "fait": "Centrifugation : 36 Endstone Dust",
+    "ligne": 535
+  },
+  "C19171": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".fluidOutputs(Materials.Helium.getGas(4_320))",
+    "fait": "36 Endstone Dust : 4 320 L d’Helium",
+    "ligne": 541
+  },
+  "C19172": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/CentrifugeRecipes.java",
+    "extrait": ".duration(9 * MINUTES + 36 * SECONDS)",
+    "fait": "36 Endstone Dust : 576 s, 20 EU/t (ligne suivante)",
+    "ligne": 542
+  },
+  "C19173": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/DistilleryRecipes.java",
+    "extrait": "Materials.Ethylene.getGas(300), Materials.Methane.getGas(700), Materials.Helium.getGas(100) },",
+    "fait": "1 000 L de Refinery Gas en craquage sévère à la vapeur : 300 L d’Ethylene et 100 L d’Helium",
+    "ligne": 1042
+  },
+  "C19174": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Helium.getGas(2_000))",
+    "fait": "Fil supraconducteur MV : 2 000 L d’Helium pour 3 fils",
+    "ligne": 1860
+  },
+  "C19175": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.Helium.getGas(6_000))",
+    "fait": "Fil supraconducteur EV : 6 000 L d’Helium pour 9 fils",
+    "ligne": 1884
+  },
+  "C19176": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/load/FissionFuelLoader.java",
+    "extrait": ".fluidOutputs(WerkstoffLoader.Krypton.getFluidOrGas(30))",
+    "fait": "Barres de Thorium usées : 30 L de Krypton",
+    "ligne": 144
+  },
+  "C19177": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/recipes/AssemblyLine.java",
+    "extrait": "WerkstoffLoader.Neon.getFluidOrGas(20_000))",
+    "fait": "Premier Void Miner : 20 000 L de Neon",
+    "ligne": 40
+  },
+  "C19180": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEFluidPipe.java",
+    "extrait": "if (aBaseMetaTileEntity.isServerSide() && aTick % 5 == 0) {",
+    "fait": "Un tuyau se contrôle toutes les 5 ticks",
+    "ligne": 321
+  },
+  "C19181": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEFluidPipe.java",
+    "extrait": "tFluid.amount -= 5;",
+    "fait": "Tuyau non étanche : 5 L de gaz perdus à chaque contrôle",
+    "ligne": 371
+  },
+  "C19182": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEFluidPipe.java",
+    "extrait": "if (!mGasProof && tFluid.getFluid()",
+    "fait": "La fuite ne touche que les tuyaux non étanches et les fluides gazeux",
+    "ligne": 369
+  },
+  "C19183": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEFluidPipe.java",
+    "extrait": "} else if (tTemperature < 260) {",
+    "fait": "Une fuite sous 260 K blesse par le froid, à 2 blocs",
+    "ligne": 386
+  },
+  "C19184": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": "false).renameMaterial(\"Wooden\")",
+    "fait": "Les tuyaux en bois ne sont pas étanches au gaz",
+    "ligne": 583
+  },
+  "C19185": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+    "extrait": "true).renameMaterial(displayName)",
+    "fait": "Les tuyaux métalliques et plastiques de GregTech sont étanches au gaz",
+    "ligne": 1210
+  },
+  "C19189": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/xmod/gregtech/registration/gregtech/GregtechConduits.java",
+    "extrait": "generateGTFluidPipes(Materials.Clay, BasePipeID + 65, 100, 500, false);",
+    "fait": "Les tuyaux en Clay ne sont pas étanches au gaz",
+    "ligne": 107
+  },
+  "C19186": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEFluidPipe.java",
+    "extrait": "mGasProof ? \"GT5U.item.pipe.handles_gas.yes\" : \"GT5U.item.pipe.handles_gas.no\",",
+    "fait": "L’infobulle du tuyau dit s’il supporte le gaz",
+    "ligne": 954
+  },
+  "C19187": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderGTBlockFluid.java",
+    "extrait": ".withStateAndTemperature(GAS, 53)",
+    "fait": "Fluorine : gaz à 53 K",
+    "ligne": 1040
+  },
+  "C19188": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/metatileentity/implementations/MTEHatchInput.java",
+    "extrait": "return 8000 * (1 << mTier);",
+    "fait": "Input Hatch : 8 000 L × 2 par tier, soit 128 000 L en EV",
+    "ligne": 211
+  },
+  "C19190": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEYottaFluidTank.java",
+    "extrait": "final BigInteger baseStorage = BigInteger.valueOf(1_000_000);",
+    "fait": "YOTTank : 1 000 000 L par Fluid Cell Block T1",
+    "ligne": 479
+  },
+  "C19191": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEYottaFluidTank.java",
+    "extrait": "final BigInteger storageMultiplier = BigInteger.valueOf(100);",
+    "fait": "YOTTank : capacité × 100 par tier de cellule",
+    "ligne": 480
+  },
+  "Q19100": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/Argon-AAAAAAAAAAAAAAAAAAAGgg==.json",
+    "extrait": "Don\\u0027t bother with the DT recipe unless you need the other fluids from it",
+    "fait": "Argon : centrifuge le Liquid Air ; la distillation ne sert que pour les autres gaz",
+    "ligne": 20
+  },
+  "Q19101": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/Argon-AAAAAAAAAAAAAAAAAAAGgg==.json",
+    "extrait": "You can also make the Air Intake Hatch - it\\u0027s much better than spamming compressors!",
+    "fait": "L’Air Intake Hatch remplace une rangée de Compressors",
+    "ligne": 20
+  },
+  "Q19102": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/HeliumisNotJustf-AAAAAAAAAAAAAAAAAAAHcA==.json",
+    "extrait": "It\\u0027s probably better to get it from end stone dust or monazite from the Moon.",
+    "fait": "Helium : préfère la poudre d’Endstone ou la Monazite",
+    "ligne": 20
+  },
+  "Q19103": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/SomethingFromNot-AAAAAAAAAAAAAAAAAAAKbA==.json",
+    "extrait": "you can speed them up by supplying Neon, Krypton, Xenon, or Oganesson.",
+    "fait": "Neon, Krypton et Xenon accélèrent les Void Miners",
+    "ligne": 28
+  },
+  "Q19104": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/WhereDoesitAllGo-AAAAAAAAAAAAAAAAAAAJYw==.json",
+    "extrait": "Handy for an oxygen centrifuge setup when you don\\u0027t want to stop from excess nitrogen.",
+    "fait": "Un cover de trop-plein évite qu’une centrifugeuse s’arrête à cause du Nitrogen",
+    "ligne": 25
+  },
+  "Q19105": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/PipesPipesEveryw-AAAAAAAAAAAAAAAAAAAGyA==.json",
+    "extrait": "you\\u0027ll want to start automating Polyethylene, Oxygen, Nitrogen, Hydrogen",
+    "fait": "Le livre de quêtes conseille d’automatiser Oxygen, Nitrogen et Hydrogen dès MV",
+    "ligne": 20
+  },
+  "Q19106": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BiofortheMasses-AAAAAAAAAAAAAAAAAAAAFQ==/SkippedintoAmmon-AAAAAAAAAAAAAAAAAAAMNQ==.json",
+    "extrait": "1000L to 100L of Ammonia",
+    "fait": "1 000 L de Fermented Biomass donnent 100 L d’Ammonia à la distillation",
+    "ligne": 20
+  },
+  "Q19107": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ChlorineYourNewB-AAAAAAAAAAAAAAAAAAAKiQ==.json",
+    "extrait": "you may wish to consider using your first Super Tank to hold it all.",
+    "fait": "Le livre de quêtes réserve le premier Super Tank au Chlorine",
+    "ligne": 20
+  },
+  "C19192": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader2.java",
+    "extrait": ".itemOutputs(ItemRefer.YOTTank_Cell_T1.get(1))",
+    "fait": "Fluid Cell Block T1 du YOTTank : Assembler, HV, circuit 5",
+    "ligne": 429
+  }
+}

@@ -69,6 +69,8 @@ export const motifs = [
   [/^Verre/, vitre('bw:BoronSilicateGlassBlock')],
   // GregTech : contrôleurs.
   [/^Electric Blast Furnace/, controleur('gt:MACHINE_HEATPROOFCASING', gt('OVERLAY_FRONT_ELECTRIC_BLAST_FURNACE'))],
+  [/^Multi Smelter/, controleur('gt:MACHINE_HEATPROOFCASING', gt('OVERLAY_FRONT_MULTI_SMELTER'))],
+  [/^Implosion Compressor/, controleur(cas('SOLID_STEEL'), gt('OVERLAY_FRONT_IMPLOSION_COMPRESSOR'))],
   [/^Vacuum Freezer/, controleur(cas('FROST_PROOF'), gt('OVERLAY_FRONT_VACUUM_FREEZER'))],
   [/^Large Chemical Reactor/, controleur(cas('CHEMICALLY_INERT'), gt('OVERLAY_FRONT_LARGE_CHEMICAL_REACTOR'))],
   [/^Chemical Plant/, controleur(cas('SOLID_STEEL'), 'pf:chemicalPlant')],

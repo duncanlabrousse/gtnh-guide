@@ -1,0 +1,84 @@
+{
+  "gaz-parc-sous-reseau": {
+    "alt": "Sept tanks en ligne. Devant chacun, une case de câble vert porte un bus vers le tank. La ligne se termine par un ME Dual Interface, lu par un seul bus du réseau principal. Une Quartz Fiber apporte l’énergie. Une Centrifuge remplit directement le tank de Nitrogen.",
+    "symboles": {
+      "s": "smart@B+storage-bus-fluide:n",
+      "J": "interface@B",
+      "a": "smart+storage-bus-fluide:o",
+      "q": "smart@B+fibre:e"
+    },
+    "noms": {
+      "J": "ME Dual Interface",
+      "T": "Super Tank",
+      "G": "Centrifuge"
+    },
+    "vues": [
+      {
+        "titre": "7 gaz, 8 canaux verts, 1 canal côté réseau principal",
+        "etages": [
+          [
+            "..G......",
+            "TTTTTTT..",
+            "sssssssJa",
+            ".......qS"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 1.8,
+            "z": 0.5,
+            "texte": "Remplit le tank sans passer par AE2"
+          },
+          {
+            "x": 4.5,
+            "y": 1.5,
+            "z": 2.5,
+            "texte": "Un bus par tank"
+          },
+          {
+            "x": 8.5,
+            "y": 1.9,
+            "z": 2.5,
+            "texte": "Vers le réseau principal"
+          }
+        ]
+      }
+    ]
+  },
+  "gaz-parc-direct": {
+    "alt": "Un contrôleur porte une branche de quatre cases de câble. Chaque case a un bus vers le tank du nord et un vers le tank du sud, soit huit tanks.",
+    "symboles": {
+      "x": "smart+storage-bus-fluide:n+storage-bus-fluide:s"
+    },
+    "noms": {
+      "T": "Super Tank"
+    },
+    "vues": [
+      {
+        "titre": "8 gaz, 8 canaux du réseau principal",
+        "etages": [
+          [
+            "TTTT...",
+            "xxxxSCE",
+            "TTTT..."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2,
+            "y": 1.8,
+            "z": 1.5,
+            "texte": "Deux bus par case"
+          },
+          {
+            "x": 5.5,
+            "y": 1.8,
+            "z": 1.5,
+            "texte": "Contrôleur principal"
+          }
+        ]
+      }
+    ]
+  }
+}
