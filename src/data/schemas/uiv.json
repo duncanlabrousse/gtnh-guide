@@ -1,0 +1,41 @@
+{
+  "uiv-plasma-mixer": {
+    "alt": "Un Transcendent Plasma Mixer creux, de 5 blocs de large, 7 de haut et 5 de profondeur. Le contrôleur est au centre de la face avant, au quatrième étage. L'Input Bus est juste dessous, quatre Input Hatches sont empilées sur la face gauche et l'Output Hatch est à droite.",
+    "symboles": {
+      "A": "casing",
+      "B": "casing",
+      "C": "casing",
+      "K": "controleur-multibloc:s",
+      "b": "bus-entree:s",
+      "1": "hatch-entree-fluide:o",
+      "2": "hatch-entree-fluide:o",
+      "3": "hatch-entree-fluide:o",
+      "4": "hatch-entree-fluide:o",
+      "o": "hatch-sortie-fluide:e"
+    },
+    "noms": {
+      "A": "Dimensionally Transcendent Casing",
+      "B": "Dimensional Injection Casing",
+      "C": "Dimensional Bridge",
+      "K": "Transcendent Plasma Mixer"
+    },
+    "vues": [
+      {
+        "titre": "Transcendent Plasma Mixer : 5 × 7 × 5",
+        "etages": [
+          [".CAC.", "CBBBC", "ABBBA", "CBBBC", ".CAC."],
+          [".ABA.", "A...A", "4...B", "A...A", ".ABA."],
+          [".ABA.", "A...A", "3...B", "A...A", ".AbA."],
+          [".ABA.", "A...A", "2...o", "A...A", ".AKA."],
+          [".ABA.", "A...A", "1...B", "A...A", ".ABA."],
+          [".ABA.", "A...A", "B...B", "A...A", ".ABA."],
+          [".CAC.", "CBBBC", "ABBBA", "CBBBC", ".CAC."]
+        ],
+        "etiquettes": [
+          {"x": -0.5, "y": 3.5, "z": 2.5, "texte": "4 plasmas"},
+          {"x": 2.5, "y": 4.6, "z": 5.5, "texte": "Contrôleur"}
+        ]
+      }
+    ]
+  }
+}

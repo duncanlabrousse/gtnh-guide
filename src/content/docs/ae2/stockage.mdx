@@ -14,7 +14,7 @@ import Sources from '../../../components/Sources.astro';
 ## En bref
 
 - **À quoi ça sert** : ranger chaque objet au bon endroit, sans manquer de types ni de place.
-- **Tier conseillé** : EV, dès tes premières cellules.<Ref id="Q17" /> Recettes des Super Chests et des grosses cellules : à vérifier dans NEI.
+- **Tier conseillé** : EV, dès tes premières cellules.<Ref id="Q17" /> La recette du Super Chest I est dans [Stockage principal](/montages/stockage-principal/), les machines des composants dans [Comprendre AE2](/ae2/comprendre/).
 - **Prérequis** : un réseau avec des canaux libres. Voir [Contrôleur et câblage](/ae2/controleur-et-cablage/).
 - **À retenir** : le vrac dans des coffres filtrés et prioritaires, les familles d'objets dans des cellules partitionnées, le reste dans des cellules libres.
 
@@ -22,6 +22,7 @@ import Sources from '../../../components/Sources.astro';
 
 Une cellule standard accepte 63 types, quelle que soit sa taille.<Ref id="C40" />
 Chaque type réserve des octets dès le premier objet. Ensuite, un octet contient 8 objets.<Ref id="C404 C405" />
+Pour compter aussi tes canaux, ouvre le [calculateur](/ae2/calculateur/).
 
 | Cellule | Octets réservés par type | Avec 1 type | Avec 63 types | Source |
 |---|---|---|---|---|
@@ -74,7 +75,7 @@ Avec les trois niveaux du montage plus bas :
 <Flux id="flux-stockage-priorites" legende="Un objet descend quand le niveau est plein ou que son filtre le refuse. Les valeurs 100, 10 et 0 sont un exemple." />
 
 Les priorités ne déplacent rien toutes seules. Pour vider une cellule vers le bon niveau, passe-la dans un ME IO Port.<Ref id="G402 Q406" />
-Le ME Storage Reshuffle range tout le stockage selon les priorités. Recette : à vérifier dans NEI.<Ref id="C429" />
+Le ME Storage Reshuffle range tout le stockage selon les priorités. <Ref id="C429" /> Il se fait à l'établi : un casing EV au centre, 2 circuits ZPM, des ME IO Ports de chaque côté et des Acceleration Cards aux quatre coins.<Ref id="C19348" />
 
 La priorité se règle sur le ME Drive, pour toutes ses cellules, et sur chaque Storage Bus.<Ref id="Q12" />
 La Priority Card applique la même valeur à toute une rangée de bus.<Ref id="Q409" />

@@ -1468,5 +1468,138 @@
     "extrait": "in an EV chemical reactor",
     "fait": "NanoCPU Wafer : Chemical Reactor EV",
     "ligne": 24
+  },
+  "C19230": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AlloySmelterRecipes.java",
+    "extrait": "new MaterialStack(Materials.Boron, 1L), new MaterialStack(Materials.Glass, 7L),",
+    "fait": "Alloy Smelter : 1 Boron et 7 Glass donnent 8 lingots de Borosilicate Glass",
+    "ligne": 62
+  },
+  "C19231": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AlloySmelterRecipes.java",
+    "extrait": ".duration((int) materials[2].mAmount * 50)",
+    "fait": "Alloy Smelter : 50 ticks par lingot produit, 16 EU/t ; 8 lingots en 20 s",
+    "ligne": 104
+  },
+  "C19232": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/WiremillRecipes.java",
+    "extrait": "ItemList.Circuit_Parts_GlassFiber.get(8L)).duration(10 * SECONDS).eut(TierEU.RECIPE_MV)",
+    "fait": "Wiremill, circuit 3 : 1 lingot de Borosilicate Glass donne 8 Glass Fiber, 10 s, MV",
+    "ligne": 34
+  },
+  "C19233": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ExtruderRecipes.java",
+    "extrait": "ItemList.Circuit_Parts_GlassFiber.get(8L)).duration(8 * SECONDS).eut(96)",
+    "fait": "Extruder, Extruder Shape (Wire) : 8 Glass Fiber en 8 s, 96 EU/t",
+    "ligne": 26
+  },
+  "C19234": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalBathRecipes.java",
+    "extrait": "itemInputs(ItemList.Circuit_Parts_GlassFiber.get(1L))",
+    "fait": "Chemical Bath : 1 Glass Fiber et 144 L d’Epoxid donnent 1 Fiber Reinforced Epoxid Sheet",
+    "ligne": 124
+  },
+  "C19235": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalBathRecipes.java",
+    "extrait": ".duration(12 * SECONDS).eut(TierEU.RECIPE_LV / 2).addTo(chemicalBathRecipes);",
+    "fait": "Fiber Reinforced Epoxid Sheet : 12 s, LV",
+    "ligne": 126
+  },
+  "C19236": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalBathRecipes.java",
+    "extrait": "itemInputs(GTModHandler.getIC2Item(\"carbonFiber\", 1))",
+    "fait": "Chemical Bath : 1 Raw Carbon Fibre à la place de la Glass Fiber, même Epoxid",
+    "ligne": 127
+  },
+  "C19237": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AutoclaveRecipes.java",
+    "extrait": ".itemOutputs(GTModHandler.getIC2Item(\"carbonFiber\", 4L))",
+    "fait": "Autoclave : 4 Carbon Dust et 9 L d’Epoxid donnent 4 Raw Carbon Fibre",
+    "ligne": 158
+  },
+  "C19238": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AutoclaveRecipes.java",
+    "extrait": ".duration(18 * TICKS)",
+    "fait": "Raw Carbon Fibre à l’Epoxid : 0,9 s, HV",
+    "ligne": 161
+  },
+  "C19239": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AutoclaveRecipes.java",
+    "extrait": ".itemOutputs(GTModHandler.getIC2Item(\"carbonFiber\", 2L))",
+    "fait": "Autoclave : 4 Carbon Dust et 18 L de PTFE donnent 2 Raw Carbon Fibre, MV",
+    "ligne": 167
+  },
+  "C19240": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/AutoclaveRecipes.java",
+    "extrait": ".itemOutputs(GTModHandler.getIC2Item(\"carbonFiber\", 1L))",
+    "fait": "Autoclave : 4 Carbon Dust et 36 L de Polyethylene donnent 1 Raw Carbon Fibre, LV",
+    "ligne": 176
+  },
+  "C19241": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plate, Materials.EpoxidFiberReinforced, 1),",
+    "fait": "Fiber-Reinforced Circuit Board : 1 Fiber Reinforced Epoxid Sheet",
+    "ligne": 154
+  },
+  "C19242": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.foil, Materials.Aluminium, 12))",
+    "fait": "Fiber-Reinforced Circuit Board : 12 Aluminium Foil",
+    "ligne": 155
+  },
+  "C19243": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".fluidInputs(Materials.SulfuricAcid.getFluid(500L)).duration(25 * SECONDS).eut(10)",
+    "fait": "Fiber-Reinforced Circuit Board : 500 L de Sulfuric Acid, 25 s, 10 EU/t",
+    "ligne": 157
+  },
+  "C19244": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".duration(1 * MINUTES + 30 * SECONDS).eut(TierEU.RECIPE_LV).addTo(UniversalChemical);",
+    "fait": "More Advanced Circuit Board : 90 s, LV",
+    "ligne": 166
+  },
+  "C19245": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.Boron, 4)",
+    "fait": "Borax : 4 Boron pour 23 poudres, électrolysable",
+    "ligne": 10189
+  },
+  "C19246": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.item.shape_extruder.wire.tooltip=DEPRECATED! Will be removed in next major update.",
+    "fait": "L’Extruder Shape (Wire) est marqué obsolète",
+    "ligne": 5446
+  },
+  "Q19230": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/GlassFiber-AAAAAAAAAAAAAAAAAAAGiw==.json",
+    "extrait": "Borax can be extracted out of Salt ores",
+    "fait": "Glass Fiber : le Boron vient du Borax, tiré des minerais de sel",
+    "ligne": 20
+  },
+  "Q19231": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/FiberReinforcedE-AAAAAAAAAAAAAAAAAAAGjA==.json",
+    "extrait": "Mix glass fiber or carbon fiber with epoxid to get your sheets",
+    "fait": "Fiber Reinforced Epoxid Sheet : fibre de verre ou de carbone, avec de l’Epoxid",
+    "ligne": 24
   }
 }

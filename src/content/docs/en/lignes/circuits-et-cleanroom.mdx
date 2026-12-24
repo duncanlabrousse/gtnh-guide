@@ -180,7 +180,7 @@ One wafer gives 32 RAM,<Ref id="C7356" /> 16 NOR,<Ref id="C7360" /> 8 CPU,<Ref i
 
 ### Transformed wafers
 
-- **NanoCPU Wafer**: 1 CPU wafer, 16 Raw Carbon Fibre and 576 L of Molten Glowstone, 60 s, in EV.<Ref id="C7364 C7365 C7366 Q7216" />
+- **NanoCPU Wafer**: 1 CPU wafer, 16 Raw Carbon Fibre and 576 L of Molten Glowstone, 60 s, in EV.<Ref id="C7364 C7365 C7366 Q7216" /> Those 16 fibres cost 16 Carbon Dust and 36 L of Epoxid.<Ref id="C19237" />
 - **QBit Wafer**: 1 NanoCPU Wafer, 1 Indium Gallium Phosphide Dust and 50 L of Radon, 60 s, in EV.<Ref id="C7297 C7367 C7368 C7369" />
 
 ## Boards, components and solder
@@ -192,6 +192,43 @@ One wafer gives 32 RAM,<Ref id="C7356" /> 16 NOR,<Ref id="C7360" /> 8 CPU,<Ref i
 | More Advanced Circuit Board | Quantum | Fiber-Reinforced Circuit Board, 12 Energetic Alloy Foil, 1,000 L of Iron III Chloride, Cleanroom | <Ref id="C7218 C7379 C7380" /> |
 
 One Polyethylene plate gives 1 Plastic Circuit Board. One Polytetrafluoroethylene plate gives 4, one Polybenzimidazole plate 8.<Ref id="C7371 C7372 C7373" />
+
+### Fibres and Quantum boards
+
+The More Advanced Circuit Board starts from a Fiber Reinforced Epoxid Sheet. This plate is made with glass fibre or carbon fibre, your choice.<Ref id="Q19231" />
+
+<Flux id="flux-fibres" legende="Two fibres, a single plate. Carbon fibre is also used for the NanoCPU Wafer." />
+
+| Step | Inputs | Output | Machine | Time, tier |
+|---|---|---|---|---|
+| Borosilicate Glass | 1 Boron Dust, 7 Glass Dust | 8 ingots | Alloy Smelter | 20 s, LV<Ref id="C19230 C19231" /> |
+| Glass Fiber | 1 Borosilicate Glass ingot | 8 | Wiremill, circuit 3 | 10 s, MV<Ref id="C19232" /> |
+| Raw Carbon Fibre | 4 Carbon Dust, 9 L of Epoxid | 4 | Autoclave | 0.9 s, HV<Ref id="C19237 C19238" /> |
+| Fiber Reinforced Epoxid Sheet | 1 fibre, 144 L of Epoxid | 1 | Chemical Bath | 12 s, LV<Ref id="C19234 C19235 C19236" /> |
+| Fiber-Reinforced Circuit Board | 1 plate, 12 Aluminium Foil, 500 L of Sulfuric Acid | 1 | Chemical Reactor | 25 s, LV<Ref id="C19241 C19242 C19243" /> |
+| More Advanced Circuit Board | 1 board, 12 Energetic Alloy Foil, 1,000 L of Iron III Chloride | 1 | Chemical Reactor, Cleanroom | 90 s, LV<Ref id="C7379 C7380 C19244" /> |
+
+- **Boron**: run Borax through the Electrolyzer. Borax comes from salt ores.<Ref id="Q19230" /> 23 Borax Dust contain 4 Boron Dust.<Ref id="C19245" />
+- **Extruder**: it also makes Glass Fiber, but its Extruder Shape (Wire) is marked deprecated.<Ref id="C19233 C19246" /> Use the Wiremill.
+- **Raw Carbon Fibre without Epoxid**: with 18 L of PTFE, 4 Carbon Dust give only 2, in MV. With 36 L of Polyethylene, just one, in LV.<Ref id="C19239 C19240" />
+
+**Which one to pick?** Glass fibre for the boards: it costs next to nothing. Keep carbon fibre for the NanoCPU Wafers, which require it.<Ref id="C7364" /> <Conseil />
+
+**For 64 boards:**
+
+| Material | Quantity | Math |
+|---|---|---|
+| Boron Dust, Glass Dust | 1 and 7 | 8 ingots × 8 = 64 Glass Fiber |
+| Or Carbon Dust | 64, and 144 L of Epoxid | 16 runs × 4 |
+| Epoxid | 9,216 L | 64 × 144 L |
+| Aluminium Foil | 768 | 64 × 12 |
+| Sulfuric Acid | 32,000 L | 64 × 500 L |
+| Energetic Alloy Foil | 768 | 64 × 12 |
+| Iron III Chloride | 64,000 L | 64 × 1,000 L |
+
+The real cost is Epoxid: start [its line](/en/lignes/plastiques/) first. In LV, the 64 plates take 12 min 48 s of Chemical Bath. *Math: 64 × 12 s = 768 s.* In EV, stop at the plates: these boards are for the Quantum family, in IV.<Ref id="Q17403" />
+
+### SMD components and solder
 
 SMD components are made in the Assembler, **all with circuit 3**, in HV.
 

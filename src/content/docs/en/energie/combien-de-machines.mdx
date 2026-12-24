@@ -1,0 +1,42 @@
+---
+title: How many machines?
+description: "GregTech calculator: from the recipe to the number of machines, with overclocking, parallels, EU/t and amps."
+---
+
+import Calculateur from '../../../../components/CalculateurMachines.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+Copy the recipe from NEI, without overclock, then pick your machine. The starting values are those of dense Lead plates, the example from [Scaling up a GregTech workshop](/en/ae2/agrandir-un-atelier/).
+
+<Calculateur />
+
+## Filling in the calculator
+
+- **EU/t and duration**: those of the recipe in NEI, not those of your machine.
+- **Products per recipe**: the number of items you get, or the litres for a fluid.
+- **Products wanted per hour**: *example, 72 plates in 15 minutes make 288 per hour.*
+- **Parallels and speed**: they are in the controller's tooltip. Leave 1 if it doesn't mention them.
+- **Energy Hatches**: a single normal hatch only counts for 1 A. Two hatches count for 4 A.<Ref id="C12030 C12031" />
+
+## How it's calculated
+
+- **Overclock**: each tier multiplies EU/t by 4 and divides the duration by 2.<Ref id="C12020 C12021" /> With a perfect overclock, the duration is divided by 4.<Ref id="C12022" />
+- **Single-block machine**: the overclock starts from the machine's voltage.<Ref id="C18716" /> A ULV recipe counts as LV.<Ref id="C7453" />
+- **Multiblock**: power goes to parallels first, then to overclocking with what is left.<Ref id="C8204 C8205" />
+- **Voltage**: a multiblock accepts a recipe one tier above its hatches, if there is enough power.<Ref id="C12034" />
+- **Electric Blast Furnace**: heat comes from the coils, plus 100 K per power tier above MV.<Ref id="C2043" /> Every extra 1,800 K gives one perfect overclock,<Ref id="C12023" /> and every extra 900 K removes 5% of the energy.<Ref id="C6650" />
+
+## What it doesn't count
+
+- Cable losses, maintenance and pauses between two recipes.
+- The time AE2 takes to deliver the ingredients.
+- Machines with their own rules: fusion, Assembly Line, TecTech.
+- Output chances. For a product at 50%, double the amount you want.
+
+Take one machine more than the result when it is exact. <Conseil /> To go further, see [Understanding power](/en/energie/comprendre/) and [Power supply](/en/montages/alimentation/).
+
+## Sources
+
+<Sources />

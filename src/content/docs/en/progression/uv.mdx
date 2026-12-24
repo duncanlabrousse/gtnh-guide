@@ -9,6 +9,7 @@ import Conseil from '../../../../components/Conseil.astro';
 import Flux from '../../../../components/Flux.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
+import Schema from '../../../../components/Schema.astro';
 
 ## In short
 
@@ -64,6 +65,8 @@ You need a ZPM Circuit Assembling Machine, or a UV Energy Hatch on your circuit 
 
 ### Getting biology started
 
+The cultures and the Bacterial Vat are detailed in [Biology](/en/avance/biologie/).
+
 <Flux id="flux-uv-wetware" legende="From the culture to the Wetware Mainframe." />
 
 1. Produce Bacteria in the Brewing Machine. The vat is more efficient, but it already needs a culture.<Ref id="Q4806" />
@@ -71,7 +74,7 @@ You need a ZPM Circuit Assembling Machine, or a UV Energy Hatch on your circuit 
 3. Make an Ova Evolutionis culture, in a Bio Lab placed in a Cleanroom.<Ref id="C18348" /> It only succeeds 15 times in 100.<Ref id="Q4808" />
 4. Move to Uranium rods and IV glass for the Raw Growth Catalyst Medium.<Ref id="Q4809" /> Set up a steady source of meat, also used for Agar.<Ref id="Q4811" />
 5. Sterilize the medium in an IV Fluid Heater.<Ref id="C4888" />
-6. Make Stemcells: 1,000 L of medium, 4 Mysterious Crystal and 2 Osmiridium Dust give 64.<Ref id="C4886 C4887 C4895" /> Plan an output: the recipe also returns 1,000 L of Bacterial Sludge.<Ref id="C8659 C8660" />
+6. Make Stemcells: 1,000 L of medium, 4 Unknown Crystal Shards and 2 Osmiridium Dust give 64.<Ref id="C4886 C4887 C4895" /> Plan an output: the recipe also returns 1,000 L of Bacterial Sludge.<Ref id="C8659 C8660" />
 
 A culture isn't consumed in the vat.<Ref id="Q4810" /> So one success per vat is enough.
 
@@ -151,7 +154,7 @@ It asks for nine lenses, one after the other.<Ref id="C4851" /> A redstone signa
 
 1. EBF at 9,000 K: one doped boule, with 4 Americium ingots.<Ref id="C4855 C4856" />
 2. Cutting with grade 5 water: 128 wafers.<Ref id="C4852" />
-3. Cleanroom engraving, at UV voltage: one QPIC wafer per wafer.<Ref id="C4857" />
+3. Cleanroom engraving, at UV voltage: one QPIC wafer per wafer.<Ref id="C4857" /> The [beamline](/en/avance/beamline/) gives 128.<Ref id="C19459 C19467" />
 
 The MK III controller takes whole QPIC **wafers**.<Ref id="C4813" /> The **chips** are used later for the UHV Energy Hatch.<Ref id="C4864" /> Cutting them is at UHV voltage: plan a UHV machine or an overclocked multiblock.<Ref id="C4914 Q4828" />
 
@@ -225,6 +228,17 @@ All the rockets and planets, with their ores, are in [Space](/en/progression/esp
 | Neutronium Compressor | Singularities | 12 blocks of Cosmic Neutronium, 4 UHV circuits<Ref id="C4928 C4929" /> |
 
 The PCB Factory doesn't overclock without cooling.<Ref id="C4890 Q4832" /> Its Cooling Tower needs Infinity: that's for later.<Ref id="C4872" />
+
+### The tier 1 PCB Factory
+
+<Schema id="uv-pcb-factory" legende="The same machine, from the front and then from the back. No bus goes on the controller face." />
+
+- **Size**: 7 × 6 × 7.<Ref id="C19520" /> You need 67 to 72 Basic Photolithographic Framework Casings, 40 Damascus Steel frames, 9 Vibrant Alloy frames, 25 Plascrete and 25 glass.<Ref id="C19521 C19522 C19523 C19524" />
+- **Hatch spots**: the two bottom rows of the back face, so 10 blocks.<Ref id="C19526" /> They need an Input Bus, an Input Hatch, an Output Bus, a maintenance and one or two Energy Hatches.<Ref id="C19525" />
+- **Mistake to avoid**: putting the back against a wall. Keep a passage behind for cables and pipes.<Conseil />
+- Tier 2 adds a second structure next to it, with 158 casings.<Ref id="C19527" /> Leave room for it now.<Conseil />
+
+### Where to start
 
 The first nanites are expensive: 16 UV circuits and 16 Robot Arms (UV) for two.<Ref id="C4874 C4875 C4876" />
 

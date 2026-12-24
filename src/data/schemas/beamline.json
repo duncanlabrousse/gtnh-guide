@@ -1,0 +1,883 @@
+{
+  "beamline-source": {
+    "alt": "Source Chamber de 5 de large, 5 de haut et 6 de long. Le contrôleur est en bas au centre de la face avant, l'entrée de matière au centre de cette face, et le Beam Output Hatch au centre de la face arrière. La vue ouverte montre les Electrode Casings aux deux bouts du tube.",
+    "symboles": {
+      "c": "casing",
+      "k": "verre",
+      "e": "casing",
+      "b": "bus-sortie:n",
+      "i": "bus-entree:s",
+      "o": "bus-sortie:b",
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "E": "hatch-energie:s"
+    },
+    "noms": {
+      "c": "Shielded Accelerator Casing",
+      "k": "Shielded Accelerator Glass",
+      "e": "Electrode Casing",
+      "b": "Beam Output Hatch",
+      "i": "Input Bus",
+      "K": "Source Chamber"
+    },
+    "vues": [
+      {
+        "titre": "Vue de face",
+        "etages": [
+          [
+            "ccccc",
+            "ccccc",
+            "ccccc",
+            "ccccc",
+            "ccocc",
+            "cEKmc"
+          ],
+          [
+            "ckkkc",
+            "keeek",
+            "k...k",
+            "k...k",
+            "keeek",
+            "ckkkc"
+          ],
+          [
+            "ckbkc",
+            "ke.ek",
+            "k...k",
+            "k...k",
+            "ke.ek",
+            "ckikc"
+          ],
+          [
+            "ckkkc",
+            "keeek",
+            "k...k",
+            "k...k",
+            "keeek",
+            "ckkkc"
+          ],
+          [
+            "ccccc",
+            "ckkkc",
+            "ckkkc",
+            "ckkkc",
+            "ckkkc",
+            "ccccc"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2,
+            "y": 2.6,
+            "z": 5.6,
+            "texte": "Matière"
+          },
+          {
+            "x": 2,
+            "y": 0.6,
+            "z": 5.8,
+            "texte": "Contrôleur"
+          },
+          {
+            "x": 2,
+            "y": 3.2,
+            "z": -0.4,
+            "texte": "Sortie du faisceau"
+          }
+        ],
+        "angle": [
+          -0.5,
+          0.4
+        ]
+      },
+      {
+        "titre": "Ouverte par le milieu",
+        "etages": [
+          [
+            "ccc",
+            "ccc",
+            "ccc",
+            "ccc",
+            "occ",
+            "Kmc"
+          ],
+          [
+            "kkc",
+            "eek",
+            "..k",
+            "..k",
+            "eek",
+            "kkc"
+          ],
+          [
+            "bkc",
+            ".ek",
+            "..k",
+            "..k",
+            ".ek",
+            "ikc"
+          ],
+          [
+            "kkc",
+            "eek",
+            "..k",
+            "..k",
+            "eek",
+            "kkc"
+          ],
+          [
+            "ccc",
+            "kkc",
+            "kkc",
+            "kkc",
+            "kkc",
+            "ccc"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 0,
+            "y": 2.8,
+            "z": 5.6,
+            "texte": "Matière"
+          },
+          {
+            "x": 0,
+            "y": 2.9,
+            "z": -0.3,
+            "texte": "Faisceau"
+          }
+        ],
+        "angle": [
+          -1.1,
+          0.35
+        ]
+      }
+    ]
+  },
+  "beamline-linac": {
+    "alt": "LINAC coupé en deux dans sa longueur, 7 de haut. À l'entrée, le Beam Input Hatch est au centre de la grille, trois blocs au-dessus du contrôleur, et l'Input Hatch sur le toit de la huitième tranche. À la sortie, l'Output Hatch est sur le toit et le Beam Output Hatch au centre du verre.",
+    "symboles": {
+      "c": "casing",
+      "k": "verre",
+      "v": "casing",
+      "g": "casing",
+      "q": "verre",
+      "d": "casing",
+      "y": "coil",
+      "i": "bus-entree:s",
+      "o": "bus-sortie:n",
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:e",
+      "E": "hatch-energie:e",
+      "h": "hatch-entree-fluide:h",
+      "x": "hatch-sortie-fluide:h"
+    },
+    "noms": {
+      "c": "Shielded Accelerator Casing",
+      "k": "Shielded Accelerator Glass",
+      "v": "Electrode Casing",
+      "g": "Grate Machine Casing",
+      "q": "Verre de tier LuV",
+      "d": "Coolant Delivery Casing",
+      "y": "Superconducting Coil Block",
+      "i": "Beam Input Hatch",
+      "o": "Beam Output Hatch",
+      "K": "Linear Accelerator",
+      "h": "Input Hatch",
+      "x": "Output Hatch"
+    },
+    "vues": [
+      {
+        "titre": "Entrée : 8 tranches",
+        "etages": [
+          [
+            "cccc",
+            "cccm",
+            "cccc",
+            "cccE",
+            "cccE",
+            "cccc",
+            "gggg",
+            "Kggg"
+          ],
+          [
+            "dddc",
+            "vvdc",
+            "dddc",
+            "vvdc",
+            "dddc",
+            "vvvc",
+            "cccg",
+            "qqqg"
+          ],
+          [
+            "yydk",
+            "vvvk",
+            "yydk",
+            "vvvk",
+            "yydk",
+            "vvvk",
+            "cccg",
+            "qqqg"
+          ],
+          [
+            ".ydk",
+            ".vdk",
+            ".ydk",
+            ".vdk",
+            ".ydk",
+            ".vvk",
+            ".ccg",
+            "iqqg"
+          ],
+          [
+            "yydk",
+            "vvvk",
+            "yydk",
+            "vvvk",
+            "yydk",
+            "vvvk",
+            "cccg",
+            "qqqg"
+          ],
+          [
+            "dddc",
+            "vvdc",
+            "dddc",
+            "vvdc",
+            "dddc",
+            "vvvc",
+            "cccg",
+            "qqqg"
+          ],
+          [
+            "hkcc",
+            "kkcc",
+            "kkcc",
+            "kkcc",
+            "kkcc",
+            "cccc",
+            "gggg",
+            "gggg"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 0,
+            "y": 3.8,
+            "z": 7.6,
+            "texte": "Faisceau"
+          },
+          {
+            "x": 0,
+            "y": 7.6,
+            "z": 0,
+            "texte": "Coolant"
+          },
+          {
+            "x": 0,
+            "y": 0.8,
+            "z": 7.8,
+            "texte": "Contrôleur"
+          }
+        ],
+        "angle": [
+          -1.0,
+          0.35
+        ]
+      },
+      {
+        "titre": "Sortie : 9 tranches",
+        "etages": [
+          [
+            "cccc",
+            "cccc",
+            "cccc",
+            "cccc",
+            "cccc",
+            "cccc",
+            "cccc",
+            "cccc",
+            "cccc"
+          ],
+          [
+            "qqqc",
+            "cccc",
+            "vvvc",
+            "dddc",
+            "vvdc",
+            "dddc",
+            "vvdc",
+            "dddc",
+            "vvdc"
+          ],
+          [
+            "qqqc",
+            "cccc",
+            "vvvk",
+            "yydk",
+            "vvvk",
+            "yydk",
+            "vvvk",
+            "yydk",
+            "vvvk"
+          ],
+          [
+            "oqqc",
+            ".ccc",
+            ".vvk",
+            ".ydk",
+            ".vdk",
+            ".ydk",
+            ".vdk",
+            ".ydk",
+            ".vdk"
+          ],
+          [
+            "qqqc",
+            "cccc",
+            "vvvk",
+            "yydk",
+            "vvvk",
+            "yydk",
+            "vvvk",
+            "yydk",
+            "vvvk"
+          ],
+          [
+            "qqqc",
+            "cccc",
+            "vvvc",
+            "dddc",
+            "vvdc",
+            "dddc",
+            "vvdc",
+            "dddc",
+            "vvdc"
+          ],
+          [
+            "cccc",
+            "cccc",
+            "cccc",
+            "kkcc",
+            "kkcc",
+            "kkcc",
+            "kkcc",
+            "xkcc",
+            "kkcc"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 0,
+            "y": 7.6,
+            "z": 7,
+            "texte": "Coolant chaud"
+          },
+          {
+            "x": 0,
+            "y": 3.9,
+            "z": -0.4,
+            "texte": "Faisceau"
+          }
+        ],
+        "angle": [
+          -1.9,
+          0.35
+        ]
+      }
+    ]
+  },
+  "beamline-synchrotron": {
+    "alt": "Tranche d'un des deux bras du Synchrotron, 7 blocs de large et de haut, 5 de long. Deux Energy Hatches sont sur le toit, chacune au-dessus d'une Antenna Casing. Entre elles, une Input Hatch sur le toit et une Output Hatch dessous.",
+    "symboles": {
+      "c": "casing",
+      "k": "coil",
+      "n": "casing",
+      "d": "casing",
+      "a": "casing",
+      "E": "hatch-energie:h",
+      "i": "hatch-entree-fluide:h",
+      "o": "hatch-sortie-fluide:b"
+    },
+    "noms": {
+      "c": "Shielded Accelerator Casing",
+      "k": "Superconducting Coil Block",
+      "n": "Niobium Cavity Machine Casing",
+      "d": "Coolant Delivery Casing",
+      "a": "Antenna Casing",
+      "i": "Input Hatch",
+      "o": "Output Hatch"
+    },
+    "vues": [
+      {
+        "titre": "Le bras gauche, 5 tranches",
+        "etages": [
+          [
+            "..ccc..",
+            "..ccc..",
+            "..coc..",
+            "..ccc..",
+            "..ccc.."
+          ],
+          [
+            ".ckkkcc",
+            ".cnnnc.",
+            ".cndnc.",
+            ".cnnnc.",
+            ".ckkkcc"
+          ],
+          [
+            "ck...kc",
+            "cn...nc",
+            "cn...nc",
+            "cn...nc",
+            "ck...kc"
+          ],
+          [
+            "ck...kc",
+            "cn...nc",
+            "cn...nc",
+            "cn...nc",
+            "ck...kc"
+          ],
+          [
+            "ck...kc",
+            "cn...nc",
+            "cn...nc",
+            "cn...nc",
+            "ck...kc"
+          ],
+          [
+            ".ckkkcc",
+            ".cnanc.",
+            ".cndnc.",
+            ".cnanc.",
+            ".ckkkcc"
+          ],
+          [
+            "..ccc..",
+            "..cEc..",
+            "..cic..",
+            "..cEc..",
+            "..ccc.."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 3,
+            "y": 7.7,
+            "z": 1,
+            "texte": "Énergie"
+          },
+          {
+            "x": 3,
+            "y": 7.7,
+            "z": 3,
+            "texte": "Énergie"
+          },
+          {
+            "x": 3,
+            "y": -0.6,
+            "z": 2,
+            "texte": "Coolant chaud"
+          }
+        ],
+        "angle": [
+          -0.6,
+          0.5
+        ]
+      },
+      {
+        "titre": "Ouvert par le milieu",
+        "etages": [
+          [
+            "cc..",
+            "cc..",
+            "oc..",
+            "cc..",
+            "cc.."
+          ],
+          [
+            "kkcc",
+            "nnc.",
+            "dnc.",
+            "nnc.",
+            "kkcc"
+          ],
+          [
+            "..kc",
+            "..nc",
+            "..nc",
+            "..nc",
+            "..kc"
+          ],
+          [
+            "..kc",
+            "..nc",
+            "..nc",
+            "..nc",
+            "..kc"
+          ],
+          [
+            "..kc",
+            "..nc",
+            "..nc",
+            "..nc",
+            "..kc"
+          ],
+          [
+            "kkcc",
+            "anc.",
+            "dnc.",
+            "anc.",
+            "kkcc"
+          ],
+          [
+            "cc..",
+            "Ec..",
+            "ic..",
+            "Ec..",
+            "cc.."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 0,
+            "y": 7.7,
+            "z": 2,
+            "texte": "Coolant"
+          },
+          {
+            "x": 0,
+            "y": 5.6,
+            "z": 3.4,
+            "texte": "Antenne"
+          }
+        ],
+        "angle": [
+          -1.1,
+          0.35
+        ]
+      }
+    ]
+  },
+  "beamline-target": {
+    "alt": "Target Chamber de 5 de large, 5 de haut et 6 de long. Le faisceau entre au centre de la face avant. Le bus des masques est sur le toit près de l'avant, celui des wafers sur le toit près de l'arrière, et la sortie au centre de la face arrière.",
+    "symboles": {
+      "c": "casing",
+      "g": "casing",
+      "q": "verre",
+      "s": "verre",
+      "r": "casing",
+      "f": "casing",
+      "u": "casing",
+      "t": "casing",
+      "B": "bus-entree:s",
+      "M": "bus-entree:h",
+      "W": "bus-entree:h",
+      "O": "bus-sortie:n",
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "E": "hatch-energie:s"
+    },
+    "noms": {
+      "c": "Shielded Accelerator Casing",
+      "g": "Grate Machine Casing",
+      "q": "Verre de tier LuV",
+      "s": "Shielded Accelerator Glass",
+      "r": "Focus Manipulator",
+      "f": "Focus Holder",
+      "u": "Target Receptacle",
+      "t": "Target Holder",
+      "B": "Beam Input Hatch",
+      "M": "Input Bus des masques",
+      "W": "Input Bus des wafers",
+      "K": "Target Chamber"
+    },
+    "vues": [
+      {
+        "titre": "Vue de face",
+        "etages": [
+          [
+            "ggggg",
+            "ccccc",
+            "ccccc",
+            "ccccc",
+            "ccccc",
+            "gEKmg"
+          ],
+          [
+            "gqqqg",
+            "s.u.s",
+            "s...s",
+            "s...s",
+            "s.r.s",
+            "gqqqg"
+          ],
+          [
+            "gqOqg",
+            "sutus",
+            "s...s",
+            "s...s",
+            "srfrs",
+            "gqBqg"
+          ],
+          [
+            "gqqqg",
+            "s.u.s",
+            "s...s",
+            "s...s",
+            "s.r.s",
+            "gqqqg"
+          ],
+          [
+            "ggggg",
+            "csWsc",
+            "csssc",
+            "csssc",
+            "csMsc",
+            "ggggg"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2,
+            "y": 5.6,
+            "z": 4,
+            "texte": "Masques"
+          },
+          {
+            "x": 2,
+            "y": 5.6,
+            "z": 1,
+            "texte": "Wafers"
+          },
+          {
+            "x": 2,
+            "y": 2.7,
+            "z": 5.7,
+            "texte": "Faisceau"
+          }
+        ],
+        "angle": [
+          -0.5,
+          0.45
+        ]
+      },
+      {
+        "titre": "Ouverte par le milieu",
+        "etages": [
+          [
+            "ggg",
+            "ccc",
+            "ccc",
+            "ccc",
+            "ccc",
+            "Kmg"
+          ],
+          [
+            "qqg",
+            "u.s",
+            "..s",
+            "..s",
+            "r.s",
+            "qqg"
+          ],
+          [
+            "Oqg",
+            "tus",
+            "..s",
+            "..s",
+            "frs",
+            "Bqg"
+          ],
+          [
+            "qqg",
+            "u.s",
+            "..s",
+            "..s",
+            "r.s",
+            "qqg"
+          ],
+          [
+            "ggg",
+            "Wsc",
+            "ssc",
+            "ssc",
+            "Msc",
+            "ggg"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 0,
+            "y": 5.6,
+            "z": 4,
+            "texte": "Masques"
+          },
+          {
+            "x": 0,
+            "y": 5.6,
+            "z": 1,
+            "texte": "Wafers"
+          },
+          {
+            "x": 0,
+            "y": 2.8,
+            "z": -0.3,
+            "texte": "Produit"
+          }
+        ],
+        "angle": [
+          -1.1,
+          0.35
+        ]
+      }
+    ]
+  },
+  "beamline-ae2": {
+    "alt": "Target Chamber avec son sous-réseau vert posé sur le toit. Une ME Dual Interface cyan pousse masque, wafers et barres dans une plaque Interface verte. Un ME Drive vert les garde, et deux Stocking Input Bus (ME) les lisent. À l'arrière, un Output Bus (ME) rend le produit au réseau principal cyan.",
+    "symboles": {
+      "c": "casing",
+      "g": "casing",
+      "q": "verre",
+      "s": "verre",
+      "r": "casing",
+      "f": "casing",
+      "u": "casing",
+      "t": "casing",
+      "B": "bus-entree:s",
+      "M": "hatch-me-entree:h@B",
+      "W": "hatch-me-entree:h@B",
+      "O": "hatch-me-sortie:n",
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "E": "hatch-energie:s",
+      "D": "drive@B",
+      "x": "smart@B+interface:o",
+      "z": "smart+fibre:e",
+      "p": "tuyau"
+    },
+    "noms": {
+      "c": "Shielded Accelerator Casing",
+      "g": "Grate Machine Casing",
+      "q": "Verre de tier LuV",
+      "s": "Shielded Accelerator Glass",
+      "r": "Focus Manipulator",
+      "f": "Focus Holder",
+      "u": "Target Receptacle",
+      "t": "Target Holder",
+      "B": "Beam Input Hatch",
+      "K": "Target Chamber",
+      "M": "Stocking Input Bus (ME) des masques",
+      "W": "Stocking Input Bus (ME) des wafers",
+      "I": "ME Dual Interface aux patterns",
+      "p": "Beam Pipe"
+    },
+    "vues": [
+      {
+        "titre": "Le sous-réseau sur le toit",
+        "etages": [
+          [
+            "........",
+            "..ggggg.",
+            "..ccccc.",
+            "..ccccc.",
+            "..ccccc.",
+            "..ccccc.",
+            "..gEKmg.",
+            "........",
+            "........"
+          ],
+          [
+            "........",
+            "..gqqqg.",
+            "..s.u.s.",
+            "..s...s.",
+            "..s...s.",
+            "..s.r.s.",
+            "..gqqqg.",
+            "........",
+            "........"
+          ],
+          [
+            "..SSS...",
+            "..gqOqg.",
+            "..sutus.",
+            "..s...s.",
+            "..s...s.",
+            "..srfrs.",
+            "..gqBqg.",
+            "....p...",
+            "....p..."
+          ],
+          [
+            "..S.....",
+            "..gqqqg.",
+            "..s.u.s.",
+            "..s...s.",
+            "..s...s.",
+            "..s.r.s.",
+            "..gqqqg.",
+            "........",
+            "........"
+          ],
+          [
+            "..S.....",
+            "..ggggg.",
+            "..csWsc.",
+            "..csssc.",
+            "..csssc.",
+            "..csMsc.",
+            "..ggggg.",
+            "........",
+            "........"
+          ],
+          [
+            "..S.....",
+            "..S.....",
+            "..S.b...",
+            "SSzbb...",
+            "..IxbD..",
+            "....b...",
+            "....b...",
+            "........",
+            "........"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2,
+            "y": 6.8,
+            "z": 4,
+            "texte": "Patterns"
+          },
+          {
+            "x": 5.4,
+            "y": 6.8,
+            "z": 4,
+            "texte": "Stock du lot"
+          },
+          {
+            "x": 4,
+            "y": 6.6,
+            "z": 6.6,
+            "texte": "Vers la Source Chamber"
+          },
+          {
+            "x": 4,
+            "y": 2.8,
+            "z": -0.4,
+            "texte": "Produit"
+          }
+        ],
+        "angle": [
+          -0.5,
+          0.6
+        ]
+      }
+    ]
+  }
+}

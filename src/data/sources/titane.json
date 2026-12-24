@@ -599,5 +599,19 @@
     "extrait": "public static final int DEFAULT_ORE_DUPLICATION_ORE_AMOUNT = 4;",
     "fait": "Multiplication : 4 minerais purifiés pour 1 broyé",
     "ligne": 85
+  },
+  "C19369": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/materials/MaterialsInit.java",
+    "extrait": ".addMaterial(Materials.Aluminium, 16)",
+    "fait": "Bauxite : 16 Aluminium, 10 Hydrogen et 11 Oxygen pour 2 Rutile",
+    "ligne": 10037
+  },
+  "C19370": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/oreprocessing/ProcessingDust.java",
+    "extrait": ".eut(Math.min(4, tList.size()) * 30)",
+    "fait": "Électrolyse d’une poudre : 30 EU/t par sortie solide, 4 au plus",
+    "ligne": 242
   }
 }

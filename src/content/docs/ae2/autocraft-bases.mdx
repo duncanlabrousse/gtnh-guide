@@ -14,7 +14,7 @@ import Sources from '../../../components/Sources.astro';
 ## En bref
 
 - **À quoi ça sert** : tu commandes un objet au terminal, le réseau fabrique tout seul les étapes intermédiaires.
-- **Tier conseillé** : dès ton réseau en EV.<Ref id="Q17" /> Recettes et tiers des blocs : à vérifier dans NEI.
+- **Tier conseillé** : dès ton réseau en EV.<Ref id="Q17" /> La ME Interface, le Molecular Assembler et le Crafting Unit se font à l'Assembler HV, avec 4 plaques de Titanium chacun.<Ref id="C19300 C19301 C19302" />
 - **Prérequis** : un réseau alimenté avec du stockage, et quelques canaux libres. Voir [Contrôleur et câblage](/ae2/controleur-et-cablage/).
 - **À retenir** : un Crafting CPU par commande, un pattern par recette, une ME Interface pour livrer.
 
@@ -118,6 +118,103 @@ Le saut est au cinquième emplacement : de 25 à 50. Au repos, un Assembler ne c
 4. **Encode une recette simple** en mode établi. Range le pattern dans l'Interface.
 5. **Commande l'objet** depuis un terminal.
 6. **Agrandis** : d'autres Interfaces en damier, puis des Co-Processing Units quand les Assemblers attendent.
+
+## Le Large Molecular Assembler
+
+Le **Large Molecular Assembler** (LMA) est un multibloc GregTech. Il fait le travail d'un grand damier de Molecular Assemblers, sur un seul canal.<Ref id="C19314" />
+Il n'exécute que des Crafting Patterns. Il ignore les Processing Patterns.<Ref id="C19309" />
+
+**Quand le construire ?** Son contrôleur est une recette IV.<Ref id="C19307" /> En IV et en LuV, il sert surtout à économiser des canaux. Sa vitesse devient intéressante à partir du ZPM. <Conseil />
+
+### La forme
+
+<Schema id="lma-forme" legende="Première vue, le cube fermé : contrôleur en bas au centre de la face avant, câble du réseau contre lui. Seconde vue, la moitié arrière : l'intérieur est vide." />
+
+C'est un cube creux de 5 × 5 × 5. L'intérieur doit rester vide, centre compris.<Ref id="C19303" />
+
+| Bloc | Quantité | Où |
+|---|---|---|
+| Vibrant Quartz Glass | 54 | le centre de chaque face, 9 blocs par face<Ref id="C19304" /> |
+| Robust Tungstensteel Machine Casing | 24 à 40 | les arêtes<Ref id="C19305" /> |
+| Energy Hatch | 1 ou plus | à la place d'un casing<Ref id="C19326" /> |
+| Maintenance Hatch | 1 | à la place d'un casing |
+| Crafting Pattern Provider ou Input Bus | 1 ou plus | à la place d'un casing<Ref id="C19326" /> |
+
+*Calcul : 6 faces × 9 = 54 verres. 5 × 5 × 5 − 27 cases vides − 54 verres − 1 contrôleur = 43 places. Avec 3 hatches, il reste 40 casings.*
+
+Il n'y a pas d'Output Bus : les produits partent directement dans le réseau.<Ref id="Q19300" />
+
+- **Le contrôleur** : 8 ME Interfaces, 8 Molecular Assemblers, 4 Emitters IV, 1 Robust Tungstensteel Machine Casing et 1 296 L de Polyethylene fondu, à l'Assembler IV.<Ref id="C19306 C19307" />
+- **Le verre** : 1 Quartz Glass et 8 Glowstone Dust par bloc, à l'Assembler LV.<Ref id="C19308" />
+
+### Le mettre en route
+
+1. **Monte le cube** et répare la maintenance.
+2. **Mets une Data Orb vide dans le contrôleur.** Sans elle, rien ne se passe.<Ref id="C19316" /> Une orbe qui porte déjà d'autres données est refusée.<Ref id="C19317" /> La Data Orb se fait au Circuit Assembler, en salle blanche.<Ref id="C19327" />
+3. **Câble le contrôleur** au réseau principal. Il prend un canal.<Ref id="Q19300 C19314" />
+4. **Range tes Crafting Patterns** dans le Crafting Pattern Provider.
+5. **Allume la machine**, puis commande un objet.
+
+**Tu dois voir** : le LMA dans l'Interface Terminal, avec les cases de son Pattern Provider, et l'objet fabricable dans ton terminal.
+
+**Input Bus ou Crafting Pattern Provider ?** Prends le second : il a plus de cases, et l'Interface Terminal le voit.<Ref id="Q19301" />
+
+| Crafting Pattern Provider | Patterns |
+|---|---|
+| IV | 36<Ref id="C19311" /> |
+| LuV | 45 |
+| ZPM | 63 |
+| UV | 81 |
+| UHV | 99<Ref id="C19312" /> |
+
+*Calcul : 36 patterns demandent 4 ME Interfaces de 9 patterns, donc 4 canaux. Le LMA en prend 1.*<Ref id="C512 C29" />
+Le modèle IV se fait avec 1 Input Bus IV, 1 ME Interface et 3 Pattern Capacity Cards.<Ref id="C19313" />
+
+### Vitesse et énergie
+
+<Flux id="flux-lma-chemin" legende="La file et l'envoi groupé expliquent pourquoi une petite commande ne va pas plus vite." />
+
+Au repos, il prend 16 EU/t.<Ref id="C19318" /> En travail, il part de 64 EU/t pour 2 crafts par seconde.<Ref id="C19319 C19320" /> Les deux premiers overclocks ramènent le cycle de 1 s à 0,25 s. Chaque overclock suivant double les crafts par cycle.<Ref id="C19321 C19320" /> La consommation est multipliée par 4 à chaque fois.<Ref id="C19322" />
+
+| Energy Hatch | Crafts par seconde | EU/t en travail | Équivalent en Molecular Assemblers à 5 cartes |
+|---|---|---|---|
+| EV | 8 | 1 024 | 0,8 |
+| IV | 16 | 4 096 | 1,6 |
+| LuV | 32 | 16 384 | 3,2 |
+| ZPM | 64 | 65 536 | 6,4 |
+| UV | 128 | 262 144 | 12,8 |
+| UHV | 256 | 1 048 576 | 25,6 |
+| UEV | 512 | 4 194 304 | 51,2 |
+| UIV | 1 024 | 16 777 216 | 102,4 |
+
+*Calcul : en IV, 3 overclocks depuis le MV. 4 crafts par cycle de 0,25 s = 16 par seconde, et 64 × 4 × 4 × 4 = 4 096 EU/t. Un Molecular Assembler à 5 cartes fait un craft en 2 ticks, soit 10 par seconde.*<Ref id="C508 C509" />
+
+Le livre de quêtes donne le même plafond : 1 024 crafts par seconde.<Ref id="Q19303" />
+Les tensions des Energy Hatches s'additionnent.<Ref id="C19325" /> Deux hatches IV donnent 16 384, donc la ligne LuV.
+
+### LMA ou damier ?
+
+| | Damier de Molecular Assemblers | LMA |
+|---|---|---|
+| Accès | dès l'EV<Ref id="Q17" /> | IV<Ref id="C19307" /> |
+| Canaux | 1 par ME Interface<Ref id="C29" /> | 1 en tout<Ref id="C19314" /> |
+| Au repos | rien<Ref id="C519" /> | 16 EU/t<Ref id="C19318" /> |
+| Petite commande | réponse rapide | jusqu'à 2 s d'attente par étape<Ref id="C19324" /> |
+| Grosse commande | il faut ajouter des blocs | il suffit de monter en tension |
+
+Garde ton damier pour les petites commandes, et donne au LMA les gros volumes. <Conseil />
+
+### Les pièges du LMA
+
+- **La machine éteinte quitte le réseau.** À l'arrêt, le contrôleur ne se relie plus par aucune face.<Ref id="C19315" /> Ses patterns disparaissent des terminaux.
+- **Le CPU ne suit pas.** Un CPU envoie au mieux 5 lots par seconde et par opération.<Ref id="C10440" /> *Calcul : pour 128 crafts par seconde, 128 ÷ 5 = 25,6, donc 26 opérations, soit 25 Co-Processing Units simples.*
+- **Les commandes à étapes traînent.** Les produits partent au réseau toutes les 2 s environ.<Ref id="C19324" /> Une recette à cinq étapes attend cinq fois.
+- **Le tarif est plein, même pour un seul craft.** Un cycle consomme pareil, plein ou presque vide.<Ref id="C19322" /> Ne surdimensionne pas l'Energy Hatch.
+- **Au-delà de l'UIV, plus aucun gain.** La file s'arrête à 256 crafts.<Ref id="C19323" /> *Calcul : 256 par cycle de 0,25 s = 1 024 par seconde.*
+- **Un Crafting Input (ME) ne marche pas ici.** Le LMA l'ignore.<Ref id="C19310" />
+- **Deux LMA collés** peuvent partager un mur, mais fais attention à la place de l'Input Bus : toutes les machines pourraient ne pas servir.<Ref id="Q19302" />
+- **Évite de redémarrer en pleine commande.** Le code n'écrit pas la file de crafts dans la Data Orb : elle risque de se perdre.<Ref id="C19398" /> Pas testé en jeu.
+- **L'animation des crafts** peut se couper dans l'interface du contrôleur.<Ref id="C19328" />
 
 ## Passer une commande et lire l'écran
 

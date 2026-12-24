@@ -1,0 +1,21 @@
+---
+// Avancement par tier : lit les cases cochées sur les pages de progression.
+const en = Astro.locals.starlightRoute.lang === 'en';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const pages = import.meta.glob('../content/docs/progression/*.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const ordre = ['age-de-pierre', 'steam', 'lv', 'mv', 'hv', 'ev', 'iv', 'luv', 'zpm', 'uv', 'uhv', 'uev', 'uiv', 'umv'];
+const noms: Record<string, string> = { 'age-de-pierre': en ? 'Stone Age' : 'Âge de pierre', steam: 'Steam', luv: 'LuV' };
+const lignes = ordre.map((p) => ({
+  page: `progression/${p}`, nom: noms[p] ?? p.toUpperCase(),
+  total: (pages[`../content/docs/progression/${p}.mdx`].match(/^\s*- \[ \]/gm) ?? []).length,
+})).filter((l) => l.total);
+---
+<ul class="avancements not-content">
+  {lignes.map((l) => (
+    <li data-avancement={l.page} data-total={l.total}>
+      <a href={`${base}${en ? '/en' : ''}/${l.page}/`}>{l.nom}</a>
+      <progress max={l.total} value="0" aria-label={l.nom}></progress>
+      <span>0 / {l.total}</span>
+    </li>
+  ))}
+</ul>

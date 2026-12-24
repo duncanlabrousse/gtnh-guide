@@ -1,0 +1,63 @@
+{
+  "umv-implosion-compressor": {
+    "alt": "Un Electric Implosion Compressor de 15 blocs de large, 7 de haut et 7 de profondeur. Le corps central porte le contrôleur, les bus, les hatches et deux bandes de verre. De chaque côté, un piston relié au corps par des blocs de Naquadah. La coupe montre les deux couches de Containment Blocks, séparées par un étage vide.",
+    "symboles": {
+      "A": "verre",
+      "B": "casing",
+      "C": "casing",
+      "D": "cadre",
+      "E": "casing",
+      "F": "casing",
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "o": "hatch-sortie-fluide:s",
+      "i": "bus-entree:s",
+      "h": "hatch-entree-fluide:s",
+      "e": "hatch-energie:s",
+      "f": "hatch-energie:s"
+    },
+    "noms": {
+      "A": "Verre",
+      "B": "Robust Tungstensteel Machine Casing",
+      "C": "PTFE Pipe Casing",
+      "D": "Naquadah Frame Box",
+      "E": "Block of Neutronium",
+      "F": "Naquadah Reinforced Block",
+      "K": "Electric Implosion Compressor"
+    },
+    "vues": [
+      {
+        "titre": "La machine entière : 15 × 7 × 7",
+        "etages": [
+          ["...............", "F.F.........F.F", "F.F.........F.F", "F.F.........F.F", "F.F.........F.F", "F.F.........F.F", "..............."],
+          ["F.F.........F.F", "F.F...FFF...F.F", "FBF..FFCFF..FBF", "FBFFFFCCCFFFFBF", "FBF..FFCFF..FBF", "F.F...mKo...F.F", "F.F.........F.F"],
+          ["F.F.........F.F", "FBF..FFAFF..FBF", "F.FFFEEEEEFFF.F", "F.FBBBEDEBBBF.F", "F.FFFEEEEEFFF.F", "FBF..FiAhF..FBF", "F.F.........F.F"],
+          ["F.F.........F.F", "FBF..AAAAA..FBF", "F.FAA.....AAF.F", "F.F.........F.F", "F.FAA.....AAF.F", "FBF..AAAAA..FBF", "F.F.........F.F"],
+          ["F.F.........F.F", "FBF..FFAFF..FBF", "F.FFFEEEEEFFF.F", "F.FBBBEDEBBBF.F", "F.FFFEEEEEFFF.F", "FBF..FeAfF..FBF", "F.F.........F.F"],
+          ["F.F.........F.F", "F.F...FFF...F.F", "FBF..FFCFF..FBF", "FBFFFFCCCFFFFBF", "FBF..FFCFF..FBF", "F.F...FFF...F.F", "F.F.........F.F"],
+          ["...............", "F.F.........F.F", "F.F.........F.F", "F.F.........F.F", "F.F.........F.F", "F.F.........F.F", "..............."]
+        ],
+        "etiquettes": [
+          {"x": 7.5, "y": 0.8, "z": 6.9, "texte": "Contrôleur"},
+          {"x": 7.5, "y": 5.6, "z": 6.7, "texte": "Énergie"}
+        ]
+      },
+      {
+        "titre": "Coupe au milieu : les Containment Blocks",
+        "etages": [
+          ["...............", "F.F.........F.F", "F.F.........F.F", "F.F.........F.F"],
+          ["F.F.........F.F", "F.F...FFF...F.F", "FBF..FFCFF..FBF", "FBFFFFCCCFFFFBF"],
+          ["F.F.........F.F", "FBF..FFAFF..FBF", "F.FFFEEEEEFFF.F", "F.FBBBEDEBBBF.F"],
+          ["F.F.........F.F", "FBF..AAAAA..FBF", "F.FAA.....AAF.F", "F.F.........F.F"],
+          ["F.F.........F.F", "FBF..FFAFF..FBF", "F.FFFEEEEEFFF.F", "F.FBBBEDEBBBF.F"],
+          ["F.F.........F.F", "F.F...FFF...F.F", "FBF..FFCFF..FBF", "FBFFFFCCCFFFFBF"],
+          ["...............", "F.F.........F.F", "F.F.........F.F", "F.F.........F.F"]
+        ],
+        "etiquettes": [
+          {"x": 7.5, "y": 3.5, "z": 4.3, "texte": "Étage vide"}
+        ],
+        "angle": [-0.3, 0.3]
+      }
+    ]
+  }
+}

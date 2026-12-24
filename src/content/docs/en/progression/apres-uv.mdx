@@ -8,6 +8,7 @@ import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
 import Flux from '../../../../components/Flux.astro';
+import Schema from '../../../../components/Schema.astro';
 
 ## In short
 - **What it's for.** See at a glance what blocks each tier after UV, and in what order to clear those gates.
@@ -34,6 +35,16 @@ MHDCSM means Magnetohydrodynamically Constrained Star Matter. The DTPF is the Di
 ### The marker for each tier
 From UHV to UMV, an Energy Hatch needs 2 circuits of its tier and 2 power chips: QPIC in UHV, FPIC in UEV, APIC in UIV, ZPIC in UMV.<Ref id="C5015 C5016 C5017 C5018" />
 When you can make it again on order, you've really entered the tier.<Conseil />
+
+### The machine to upgrade
+The Component Assembly Line (CoAL) makes the components of each tier. You don't rebuild it: you swap its 43 tier casings.<Ref id="C19581" />
+
+<Schema id="apres-uv-coal" legende="The first 5 slices. The machine has 33, and the Output Bus is at the other end of the conveyor." />
+
+- **Size**: 9 × 10 × 33, including at least 516 Advanced Iridium Plated Machine Casings.<Ref id="C19580 C19582" /> The 43 tier casings are on the center line of the roof, so they're easy to replace. A casing that is too weak rejects the recipe.<Ref id="C19588" />
+- **Energy Hatches** on the second layer from the top, **Input Hatches** on the bottom side edges.<Ref id="C19583 C19585" />
+- **1 to 8 Input Buses** at the start of the conveyor, the **Output Bus** at the end.<Ref id="C19584 C19586" />
+- **Mistake to avoid**: a second Maintenance Hatch. You need exactly one, near the controller.<Ref id="C19587" />
 
 ## UHV: the first Infinity
 1. Make the UHV Energy Hatch: the T8 rocket depends on it.<Ref id="Q5012" />

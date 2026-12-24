@@ -8,6 +8,7 @@ import Conseil from '../../../components/Conseil.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
 import Flux from '../../../components/Flux.astro';
+import Schema from '../../../components/Schema.astro';
 
 ## En bref
 - **À quoi ça sert.** Voir d'un coup ce qui bloque chaque tier après l'UV, et dans quel ordre lever ces verrous.
@@ -34,6 +35,16 @@ MHDCSM veut dire Magnetohydrodynamically Constrained Star Matter. La DTPF est la
 ### Le repère de chaque tier
 De l'UHV à l'UMV, une Energy Hatch demande 2 circuits de son tier et 2 puces de puissance : QPIC en UHV, FPIC en UEV, APIC en UIV, ZPIC en UMV.<Ref id="C5015 C5016 C5017 C5018" />
 Quand tu sais la refaire à la commande, tu es vraiment entré dans le tier.<Conseil />
+
+### La machine à remettre à niveau
+La Component Assembly Line (CoAL) fabrique les composants de chaque tier. Tu ne la reconstruis pas : tu changes ses 43 casings de tier.<Ref id="C19581" />
+
+<Schema id="apres-uv-coal" legende="Les 5 premières tranches. La machine en compte 33, et l’Output Bus est à l’autre bout du tapis." />
+
+- **Taille** : 9 × 10 × 33, dont 516 Advanced Iridium Plated Machine Casings au moins.<Ref id="C19580 C19582" /> Les 43 casings de tier sont sur la ligne centrale du toit, donc faciles à remplacer. Un casing trop faible refuse la recette.<Ref id="C19588" />
+- **Energy Hatches** au deuxième étage en partant du haut, **Input Hatches** sur les bords latéraux du bas.<Ref id="C19583 C19585" />
+- **1 à 8 Input Buses** au début du tapis, l'**Output Bus** au bout.<Ref id="C19584 C19586" />
+- **Erreur à éviter** : une seconde Maintenance Hatch. Il en faut exactement une, près du contrôleur.<Ref id="C19587" />
 
 ## UHV : le premier Infinity
 1. Fabrique l'Energy Hatch UHV : la fusée T8 en dépend.<Ref id="Q5012" />

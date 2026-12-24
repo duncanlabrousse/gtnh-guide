@@ -9,6 +9,7 @@ import Conseil from '../../../components/Conseil.astro';
 import Flux from '../../../components/Flux.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
+import Schema from '../../../components/Schema.astro';
 
 ## En bref
 
@@ -100,6 +101,15 @@ En IV, on fond le Naquadah Oxide Mixture directement à l'EBF. C'est inefficace 
 5. **EBF** : 3 Naquadahine et du carbone donnent un lingot chaud, à 5000 K.<Ref id="C4436 C4437" />
 
 Ne construis pas de ligne pour le P-507 : il se recycle à 100 %.<Ref id="Q4408" />
+
+### Le Precise Assembler
+
+<Schema id="luv-precise-assembler" legende="Bus, hatches, maintenance et muffler remplacent n’importe quel Unit Casing." />
+
+- **Taille** : 9 × 5 × 5.<Ref id="C19500" /> Il faut 42 Unit Casings au moins, 42 verres EV ou mieux, 21 Machine Casings et 12 frames de Tungstensteel.<Ref id="C19501 C19502 C19503 C19504" />
+- **Obligatoires** : un Input Bus, un Output Bus, une Muffler Hatch et une seule Maintenance Hatch.<Ref id="C19505" />
+- **La tension** est la plus faible entre les Machine Casings et l'Energy Hatch.<Ref id="C19506" /> Le Neutron Activator est une recette IV : prends 21 IV Machine Casings et une IV Energy Hatch.<Ref id="C19507" />
+- **Erreur à éviter** : les Imprecise Electronic Unit Casings. Le Neutron Activator demande au moins des Precise Electronic Unit Casings Mk-I.<Ref id="C19507 C19508" />
 
 :::caution[Neutron Activator hors plage]
 Si l'énergie des neutrons n'est pas dans la plage, la machine consomme quand même tes entrées et sort des déchets.<Ref id="Q4409" /> Règle le capteur à vide, avant d'ouvrir l'arrivée de fluide. <Conseil />

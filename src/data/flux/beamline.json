@@ -1,0 +1,250 @@
+{
+  "flux-beamline-chaine": {
+    "titre": "Les quatre machines, dans l'ordre du faisceau",
+    "alt": "La Source Chamber produit des électrons, le LINAC les accélère et le Synchrotron les change en photons. La Target Chamber grave les wafers avec ces photons ; le coolant chaud repart se faire refroidir.",
+    "noeuds": {
+      "barre": {
+        "t": "Barre longue de LaB6",
+        "s": "1 par seconde",
+        "g": "entree"
+      },
+      "sc": {
+        "t": "Source Chamber",
+        "s": "électrons",
+        "g": "machine"
+      },
+      "li": {
+        "t": "LINAC",
+        "s": "plus d'énergie",
+        "g": "machine"
+      },
+      "sy": {
+        "t": "Synchrotron",
+        "s": "électrons en photons",
+        "g": "machine"
+      },
+      "cool": {
+        "t": "Coolant froid",
+        "s": "chaque seconde",
+        "g": "entree"
+      },
+      "froid": {
+        "t": "Refroidissement",
+        "s": "coolant chaud",
+        "g": "machine"
+      },
+      "wafer": {
+        "t": "Masque et wafers",
+        "g": "entree"
+      },
+      "tc": {
+        "t": "Target Chamber",
+        "s": "gravure",
+        "g": "machine"
+      },
+      "prod": {
+        "t": "Wafers gravés",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "barre",
+        "sc"
+      ],
+      [
+        "sc",
+        "li",
+        "faisceau"
+      ],
+      [
+        "li",
+        "sy",
+        "faisceau"
+      ],
+      [
+        "cool",
+        "li"
+      ],
+      [
+        "cool",
+        "sy"
+      ],
+      [
+        "sy",
+        "tc",
+        "photons"
+      ],
+      [
+        "wafer",
+        "tc"
+      ],
+      [
+        "tc",
+        "prod"
+      ],
+      [
+        "li",
+        "froid",
+        "chaud"
+      ],
+      [
+        "sy",
+        "froid",
+        "chaud"
+      ],
+      [
+        "froid",
+        "cool",
+        "froid",
+        "retour"
+      ]
+    ]
+  },
+  "flux-beamline-masques": {
+    "titre": "Du verre au masque gravé",
+    "alt": "Une plaque de quartz couverte de fer donne le masque vierge T1, et une plaque de verre donne le substrat des masques T2, T3 et Crystal. Chaque masque vierge passe ensuite au laser avec de l'eau purifiée.",
+    "noeuds": {
+      "q": {
+        "t": "Iron Quartz Plate",
+        "g": "entree"
+      },
+      "v": {
+        "t": "Plaque de verre",
+        "g": "entree"
+      },
+      "sub": {
+        "t": "Processed Mask Substrate",
+        "s": "autoclave, EBF, laser",
+        "g": "produit"
+      },
+      "et": {
+        "t": "Etched Mask",
+        "s": "autoclave",
+        "g": "produit"
+      },
+      "t1": {
+        "t": "Masque vierge T1",
+        "g": "produit"
+      },
+      "t2": {
+        "t": "Masque vierge T2",
+        "g": "produit"
+      },
+      "t3": {
+        "t": "Masques vierges T3 et Crystal",
+        "g": "produit"
+      },
+      "laser": {
+        "t": "Laser Engraver",
+        "s": "eau purifiée et lentille",
+        "g": "machine"
+      },
+      "fin": {
+        "t": "Masque gravé",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "q",
+        "t1"
+      ],
+      [
+        "v",
+        "sub"
+      ],
+      [
+        "sub",
+        "t2"
+      ],
+      [
+        "sub",
+        "et"
+      ],
+      [
+        "et",
+        "t3"
+      ],
+      [
+        "t1",
+        "laser",
+        "grades 1 à 3"
+      ],
+      [
+        "t2",
+        "laser",
+        "grades 4 et 5"
+      ],
+      [
+        "t3",
+        "laser",
+        "grades 6 à 8"
+      ],
+      [
+        "laser",
+        "fin"
+      ]
+    ]
+  },
+  "flux-beamline-choix": {
+    "titre": "Faut-il la construire maintenant ?",
+    "alt": "Avant l'UV, le laser suffit. À partir de l'UV, la beamline se justifie par le nombre de wafers à graver, et elle devient obligatoire pour le Beam Crafter.",
+    "noeuds": {
+      "uv": {
+        "t": "Circuits UV en stock ?",
+        "g": "choix"
+      },
+      "laser": {
+        "t": "Reste au laser",
+        "s": "1 wafer NPIC par wafer",
+        "g": "sortie"
+      },
+      "besoin": {
+        "t": "Des centaines de wafers à graver ?",
+        "g": "choix"
+      },
+      "beam": {
+        "t": "Beam Crafter en vue ?",
+        "g": "choix"
+      },
+      "oui": {
+        "t": "Construis la beamline",
+        "s": "64 wafers NPIC par wafer",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "uv",
+        "laser",
+        "non"
+      ],
+      [
+        "uv",
+        "besoin",
+        "oui"
+      ],
+      [
+        "besoin",
+        "oui",
+        "oui"
+      ],
+      [
+        "besoin",
+        "beam",
+        "non"
+      ],
+      [
+        "beam",
+        "oui",
+        "oui"
+      ],
+      [
+        "beam",
+        "laser",
+        "non"
+      ]
+    ]
+  }
+}

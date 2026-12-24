@@ -1,0 +1,62 @@
+{
+  "uv-pcb-factory": {
+    "alt": "Une PCB Factory de tier 1, 7 blocs de large, 6 de haut et 7 de profondeur. La première vue montre la face avant, avec le contrôleur en bas au milieu et le toit en verre. La seconde montre la face arrière : tous les bus et hatches y tiennent sur les deux rangées du bas.",
+    "symboles": {
+      "E": "cadre",
+      "F": "cadre",
+      "A": "verre",
+      "B": "casing",
+      "C": "casing",
+      "P": "casing",
+      "D": "casing",
+      "K": "controleur-multibloc:s",
+      "i": "bus-entree:n",
+      "h": "hatch-entree-fluide:n",
+      "m": "maintenance:n",
+      "o": "bus-sortie:n",
+      "e": "hatch-energie:n",
+      "f": "hatch-energie:n"
+    },
+    "noms": {
+      "E": "Damascus Steel Frame Box",
+      "F": "Vibrant Alloy Frame Box",
+      "A": "Verre",
+      "B": "Grate Machine Casing",
+      "C": "Basic Photolithographic Framework Casing",
+      "P": "Basic Photolithographic Framework Casing",
+      "D": "Plascrete Block",
+      "K": "PCB Factory"
+    },
+    "vues": [
+      {
+        "titre": "Face avant : 7 × 6 × 7",
+        "etages": [
+          ["EihmoeE", "CDDDDDC", "CDDDDDC", "CDDDDDC", "CDDDDDC", "CDDDDDC", "ECCKCCE"],
+          ["EPPPPfE", "C.....C", "B.FFF.B", "B.FFF.B", "B.FFF.B", "C.....C", "EAAAAAE"],
+          ["ECCCCCE", "C.....C", "B.....B", "B.....B", "B.....B", "C.....C", "EAAAAAE"],
+          ["ECCCCCE", "C.....C", "C.....C", "C.....C", "C.....C", "C.....C", "EAAAAAE"],
+          ["E.....E", "CCCCCCC", "CCCCCCC", "CCCCCCC", "CAAAAAC", "CAAAAAC", "EEEEEEE"],
+          [".......", "E.....E", "E.....E", "EEEEEEE", "E.....E", "E.....E", "......."]
+        ],
+        "etiquettes": [
+          {"x": 3.5, "y": 0.5, "z": 7.7, "texte": "Contrôleur"}
+        ]
+      },
+      {
+        "titre": "Face arrière : les 10 places à hatches",
+        "etages": [
+          ["EihmoeE", "CDDDDDC", "CDDDDDC", "CDDDDDC", "CDDDDDC", "CDDDDDC", "ECCKCCE"],
+          ["EPPPPfE", "C.....C", "B.FFF.B", "B.FFF.B", "B.FFF.B", "C.....C", "EAAAAAE"],
+          ["ECCCCCE", "C.....C", "B.....B", "B.....B", "B.....B", "C.....C", "EAAAAAE"],
+          ["ECCCCCE", "C.....C", "C.....C", "C.....C", "C.....C", "C.....C", "EAAAAAE"],
+          ["E.....E", "CCCCCCC", "CCCCCCC", "CCCCCCC", "CAAAAAC", "CAAAAAC", "EEEEEEE"],
+          [".......", "E.....E", "E.....E", "EEEEEEE", "E.....E", "E.....E", "......."]
+        ],
+        "etiquettes": [
+          {"x": 3.5, "y": 2.6, "z": -0.4, "texte": "Hatches : ces deux rangées"}
+        ],
+        "angle": [2.54, 0.45]
+      }
+    ]
+  }
+}

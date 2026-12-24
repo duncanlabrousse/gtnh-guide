@@ -12,6 +12,8 @@ export default defineConfig({
   // Anciennes adresses.
   redirects: Object.fromEntries(['', '/en'].map((l) => [`${l}/montages/ligne-titane`, `${base ?? ''}${l}/lignes/titane/`])),
   integrations: [
+    // Listes à cocher mémorisées, sur toutes les pages.
+    { name: 'coches', hooks: { 'astro:config:setup': ({ injectScript }) => injectScript('page', "import '/src/scripts/coches.js';") } },
     starlight({
       title: { fr: 'Guide GTNH', en: 'GTNH Guide' },
       logo: { src: './src/assets/logo.svg' },
@@ -41,6 +43,7 @@ export default defineConfig({
             'methode/organiser-sa-base',
             'methode/multiblocs',
             'methode/automatiser',
+            'methode/glossaire',
           ],
         },
         {
@@ -67,7 +70,7 @@ export default defineConfig({
         {
           label: 'Énergie', translations: { en: 'Power' },
           collapsed: true,
-          items: ['energie/comprendre', 'energie/choisir', 'energie/stocker-et-transporter', 'energie/gaz-et-turbines', 'energie/nucleaire-et-fusion'],
+          items: ['energie/comprendre', 'energie/choisir', 'energie/stocker-et-transporter', 'energie/gaz-et-turbines', 'energie/nucleaire-et-fusion', 'energie/combien-de-machines'],
         },
         {
           label: 'Applied Energistics 2',
@@ -131,6 +134,7 @@ export default defineConfig({
             'avance/naquadah',
             'avance/fusion',
             'avance/purification-eau',
+            'avance/beamline',
             'avance/tectech-et-lasers',
             'avance/ae2-fin-de-partie',
           ],

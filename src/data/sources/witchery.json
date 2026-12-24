@@ -348,5 +348,19 @@
     "extrait": "\"dustTinyNetherStar\");",
     "fait": "Duplication à l’établi : 1 petite pile de Nether Star par catalyseur",
     "ligne": 92
+  },
+  "C19390": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/preload/LoaderGTOreDictionary.java",
+    "extrait": "GTOreDictUnificator.set(OrePrefixes.gem, Materials.NetherStar, new ItemStack(Items.nether_star, 1));",
+    "fait": "La Nether Star est la gemme du matériau Nether Star",
+    "ligne": 74
+  },
+  "C19391": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeRegistrator.java",
+    "extrait": "outputs.add(GTOreDictUnificator.getDust(aData.mMaterial));",
+    "fait": "Macerator : un objet rend la poudre de son matériau, 1 pour une gemme",
+    "ligne": 482
   }
 }

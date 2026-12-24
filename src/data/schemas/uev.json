@@ -1,0 +1,56 @@
+{
+  "uev-assembly-matrix": {
+    "alt": "Un module Assembly Matrix du NAC, de 7 blocs de côté. Un anneau de verre, de casings de CoAL et de Reinforcement Casings repose sur une base plate. Le contrôleur est au milieu du bord avant de la base, entre un Vacuum Conveyor Input et un Vacuum Conveyor Output. Quatre Input Hatches sont sur le bord gauche.",
+    "symboles": {
+      "B": "casing",
+      "C": "casing",
+      "D": "casing",
+      "E": "cadre",
+      "F": "verre",
+      "G": "casing",
+      "V": "casing",
+      "P": "casing",
+      "Z": "casing",
+      "K": "controleur-multibloc:s",
+      "v": "bus-entree:s",
+      "w": "bus-sortie:s",
+      "1": "hatch-entree-fluide:o",
+      "2": "hatch-entree-fluide:o",
+      "3": "hatch-entree-fluide:o",
+      "4": "hatch-entree-fluide:o"
+    },
+    "noms": {
+      "B": "Component Assembly Line Casing (UHV)",
+      "C": "Nanochip Mesh Interface Casing",
+      "D": "Nanochip Reinforcement Casing",
+      "E": "Naquadah Alloy Frame Box",
+      "F": "Nanochip Complex Glass",
+      "G": "Naquadah Alloy Sheetmetal",
+      "V": "Nanochip Mesh Interface Casing",
+      "P": "Nanochip Mesh Interface Casing",
+      "Z": "Nanochip Reinforcement Casing",
+      "K": "Nanochip Assembly Matrix",
+      "v": "Vacuum Conveyor Input",
+      "w": "Vacuum Conveyor Output"
+    },
+    "vues": [
+      {
+        "titre": "Assembly Matrix et sa base : 7 × 7 × 7",
+        "etages": [
+          [".VVVVV.", "VVVVVVV", "VVVVVVV", "VVVVVVV", "VVVVVVV", "VVVVVVV", ".VVVVV."],
+          [".......", ".ZZZZZ.", ".ZZZZZ.", ".ZZZZZ.", ".ZZZZZ.", ".ZZZZZ.", "......."],
+          [".VVVVV.", "4PPPPPV", "3PPPPPV", "2PPPPPV", "1PPPPPV", "VPPPPPV", ".vVKVw."],
+          ["..BFB..", ".DEEED.", "BE...EB", "FE.G.EF", "BE...EB", ".DEEED.", "..BFB.."],
+          [".DDFDD.", "DB...BD", "D.....D", "F..G..F", "D.....D", "DB...BD", ".DDFDD."],
+          ["..BFB..", ".D...D.", "B.....B", "F..G..F", "B.....B", ".D...D.", "..BFB.."],
+          [".......", "..CFC..", ".CFFFC.", ".FFDFF.", ".CFFFC.", "..CFC..", "......."]
+        ],
+        "etiquettes": [
+          {"x": -0.4, "y": 2.5, "z": 3.5, "texte": "4 fluides"},
+          {"x": 1.5, "y": 3.5, "z": 7.4, "texte": "VCI"},
+          {"x": 5.5, "y": 3.5, "z": 7.4, "texte": "VCO"}
+        ]
+      }
+    ]
+  }
+}

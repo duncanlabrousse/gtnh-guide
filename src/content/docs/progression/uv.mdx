@@ -9,6 +9,7 @@ import Conseil from '../../../components/Conseil.astro';
 import Flux from '../../../components/Flux.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
+import Schema from '../../../components/Schema.astro';
 
 ## En bref
 
@@ -64,6 +65,8 @@ Il te faut une Circuit Assembling Machine ZPM, ou une UV Energy Hatch sur ton mu
 
 ### Lancer la biologie
 
+Le détail des cultures et du Bacterial Vat est dans [Biologie](/avance/biologie/).
+
 <Flux id="flux-uv-wetware" legende="De la culture au Wetware Mainframe." />
 
 1. Produis du Bacteria à la Brewing Machine. La cuve est plus efficace, mais elle demande déjà une culture.<Ref id="Q4806" />
@@ -71,7 +74,7 @@ Il te faut une Circuit Assembling Machine ZPM, ou une UV Energy Hatch sur ton mu
 3. Fabrique une culture Ova Evolutionis, dans un Bio Lab placé en Cleanroom.<Ref id="C18348" /> Elle ne réussit que 15 fois sur 100.<Ref id="Q4808" />
 4. Passe aux barres d'Uranium et au verre IV pour le Raw Growth Catalyst Medium.<Ref id="Q4809" /> Prévois une source stable de viande, qui sert aussi à l'Agar.<Ref id="Q4811" />
 5. Stérilise le milieu dans un Fluid Heater IV.<Ref id="C4888" />
-6. Fais des Stemcells : 1 000 L de milieu, 4 Mysterious Crystal et 2 Osmiridium Dust en donnent 64.<Ref id="C4886 C4887 C4895" /> Prévois une sortie : la recette rend aussi 1 000 L de Bacterial Sludge.<Ref id="C8659 C8660" />
+6. Fais des Stemcells : 1 000 L de milieu, 4 Unknown Crystal Shards et 2 Osmiridium Dust en donnent 64.<Ref id="C4886 C4887 C4895" /> Prévois une sortie : la recette rend aussi 1 000 L de Bacterial Sludge.<Ref id="C8659 C8660" />
 
 Une culture n'est pas consommée dans la cuve.<Ref id="Q4810" /> Une seule réussite suffit donc par cuve.
 
@@ -151,7 +154,7 @@ Elle demande neuf lentilles, l'une après l'autre.<Ref id="C4851" /> Un signal r
 
 1. EBF à 9 000 K : une boule dopée, avec 4 lingots d'Americium.<Ref id="C4855 C4856" />
 2. Découpe à l'eau de grade 5 : 128 wafers.<Ref id="C4852" />
-3. Gravure en salle blanche, en tension UV : un wafer QPIC par wafer.<Ref id="C4857" />
+3. Gravure en salle blanche, en tension UV : un wafer QPIC par wafer.<Ref id="C4857" /> La [beamline](/avance/beamline/) en donne 128.<Ref id="C19459 C19467" />
 
 Le contrôleur MK III prend des **wafers** QPIC entiers.<Ref id="C4813" /> Les **puces** servent plus tard à l'UHV Energy Hatch.<Ref id="C4864" /> Leur découpe est en tension UHV : prévois une machine UHV ou un multibloc overclocké.<Ref id="C4914 Q4828" />
 
@@ -225,6 +228,17 @@ Toutes les fusées et les planètes, avec leurs minerais, sont dans [Espace](/pr
 | Neutronium Compressor | Singularités | 12 blocs de Cosmic Neutronium, 4 circuits UHV<Ref id="C4928 C4929" /> |
 
 La PCB Factory ne s'overclocke pas sans refroidissement.<Ref id="C4890 Q4832" /> Sa Cooling Tower demande de l'Infinity : c'est pour plus tard.<Ref id="C4872" />
+
+### La PCB Factory de tier 1
+
+<Schema id="uv-pcb-factory" legende="La même machine, de devant puis de derrière. Aucun bus ne va sur la face du contrôleur." />
+
+- **Taille** : 7 × 6 × 7.<Ref id="C19520" /> Il faut 67 à 72 Basic Photolithographic Framework Casings, 40 frames de Damascus Steel, 9 de Vibrant Alloy, 25 Plascrete et 25 verres.<Ref id="C19521 C19522 C19523 C19524" />
+- **Places des hatches** : les deux rangées du bas de la face arrière, soit 10 blocs.<Ref id="C19526" /> Il y faut un Input Bus, une Input Hatch, un Output Bus, une maintenance et une ou deux Energy Hatches.<Ref id="C19525" />
+- **Erreur à éviter** : coller le dos à un mur. Garde un passage derrière pour les câbles et les tuyaux.<Conseil />
+- Le tier 2 ajoute une seconde structure à côté, avec 158 casings.<Ref id="C19527" /> Laisse la place dès maintenant.<Conseil />
+
+### Par où commencer
 
 Les premiers nanites sont chers : 16 circuits UV et 16 Robot Arms (UV) pour deux.<Ref id="C4874 C4875 C4876" />
 

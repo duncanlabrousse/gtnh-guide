@@ -1,0 +1,286 @@
+---
+title: "Beamline: engraving wafers with an accelerator"
+description: "The beamline in GTNH 2.9.3: Source Chamber, LINAC, Synchrotron and Target Chamber, cost, energy and focus settings, coolant, masks, AE2 and failures."
+---
+
+import Schema from '../../../../components/Schema.astro';
+import Flux from '../../../../components/Flux.astro';
+import Recommande from '../../../../components/Recommande.astro';
+import AEviter from '../../../../components/AEviter.astro';
+import Conseil from '../../../../components/Conseil.astro';
+import Ref from '../../../../components/Ref.astro';
+import Sources from '../../../../components/Sources.astro';
+
+## In short
+
+- **What it's for**: engraving wafers and crystals with a photon beam. A Europium wafer gives 64 NPIC wafers, versus 1 in the Laser Engraver.<Ref id="C19459 C19477" />
+- **Recommended tier**: UV. In EV, only read this section. <Conseil />
+- **Prerequisites**: a ZPM assembler, an Assembly Line, 10 UV circuits for the controllers, and lots of Mu-metal.<Ref id="C19486 C19487 C19488" />
+- **Remember**: no chip forces you to build it. It becomes mandatory for the Beam Crafter, whose controller takes a Target Chamber.<Ref id="C19481" />
+
+## Is it mandatory?
+
+The quest says that in ZPM the laser is no longer enough.<Ref id="Q19400" /> The recipes say otherwise: every chip keeps a recipe in the Laser Engraver or the chemical reactor.
+
+| Product | Without the beamline | With the beamline | Source |
+|---|---|---|---|
+| NPIC wafer | LuV laser, 90 s: 1 per Europium wafer | 64 per Europium wafer | <Ref id="C19477 C19459 C19465" /> |
+| PPIC wafer | Chemical reactor, from an NPIC wafer | 64 per Europium wafer | <Ref id="C19479 C19459 C19466" /> |
+| QPIC wafer | UV laser, 120 s: 1 per Americium wafer | 128 per Americium wafer | <Ref id="C19478 C19459 C19467" /> |
+| FPIC wafer | UHV chemical reactor, from a QPIC wafer | 128 per Americium wafer | <Ref id="C19480 C19459 C19468" /> |
+| Beam Crafter | No other route | A Target Chamber in the controller | <Ref id="C19481" /> |
+
+The Beam Crafter does exist in 2.9.3. It's another machine, in UV. It collides two beams instead of using one.<Ref id="C19483" /> Two endgame projects depend on it:
+
+- the Large Hadron Collider takes 8 CMS Casings, which come out of the Beam Crafter;<Ref id="C19482 C19483" />
+- grade 8 water requires research on the Stable Baryon Containment Unit, which also comes out of it.<Ref id="C19484 C19485" /> See [Water purification](/en/avance/purification-eau/).
+
+<Flux id="flux-beamline-choix" legende="Before UV circuits, the question doesn't come up. After that, count the wafers you need to engrave." />
+
+## The chain
+
+<Flux id="flux-beamline-chaine" legende="The beam goes from one machine to the next. The LINAC and the Synchrotron drink coolant every second and return it hot." />
+
+A beam has four values: particle, energy, focus (its precision, out of 100) and amount.<Ref id="Q19404" />
+
+| Machine | What it changes | Source |
+|---|---|---|
+| Source Chamber | Creates the beam from an item | <Ref id="Q19406" /> |
+| Linear Accelerator (LINAC) | Raises energy, lowers focus, keeps the amount | <Ref id="Q19401 C19414" /> |
+| Synchrotron | Turns electrons into photons | <Ref id="C19432" /> |
+| Target Chamber | Engraves the wafers with the photons | <Ref id="Q19403" /> |
+
+The beam leaves a Beam Output Hatch and enters a Beam Input Hatch. Between the two, place Beam Pipes: **in a straight line**, 128 at most, with no turns or crossings.<Ref id="C19450 C19451" />
+
+## Build in order
+
+### 1. Source Chamber
+
+<Schema id="beamline-source" legende="The Source Chamber, 5 × 5 × 6. The beam leaves from the center of the back face, opposite the controller. The Output Bus is under the chamber." />
+
+You need 56 Shielded Accelerator Casings, 52 Shielded Accelerator Glass and 16 Electrode Casings.<Ref id="C19400 C19401 C19402" /> A single Energy Hatch, on the bottom of the front face.<Ref id="C19403" /> The Output Bus is required even if your recipe returns nothing.
+
+### 2. LINAC
+
+<Schema id="beamline-linac" legende="Both ends of the shortest LINAC, cut in half. Entrance on the left, exit on the right. A longer LINAC repeats slices between the two." />
+
+The LINAC is 7 × 7, and 19 to 83 blocks long.<Ref id="C19410" />
+
+| Block | 19 long | Per 2-block slice | Source |
+|---|---|---|---|
+| Shielded Accelerator Casing, 1,285 at 83 blocks | 325 | + 30 | <Ref id="C19405" /> |
+| Coolant Delivery Casing | 148 | + 22 | <Ref id="C19406" /> |
+| Electrode Casing | 156 | + 18 | <Ref id="C19407" /> |
+| Shielded Accelerator Glass | 127 | + 18 | <Ref id="C19408" /> |
+| Superconducting Coil Block | 56 | + 8 | <Ref id="C19409" /> |
+
+The Energy Hatches (1 or 2) and the Maintenance Hatch go on the bottom edges, from block 3 to block 8.<Ref id="C19420" /> The coolant Input Hatch is on the roof, on the eighth block from the front.<Ref id="C19421" /> The Output Hatch is on the eighth block from the back.<Ref id="C19422" />
+
+### 3. Synchrotron
+
+<Schema id="beamline-synchrotron" legende="One slice of a Synchrotron arm. Each Energy Hatch sits on an Antenna Casing. The Input Hatch is between the two, the Output Hatch underneath. The second arm is identical." />
+
+The Synchrotron is 36 × 7 × 34.<Ref id="C19423" /> It's too big for a full schematic: use the hologram projector. <Conseil />
+
+| Block | Amount | Source |
+|---|---|---|
+| Shielded Accelerator Casing | 1,690 | <Ref id="C19424" /> |
+| Superconducting Coil Block | 90 | <Ref id="C19425" /> |
+| Niobium Cavity Machine Casing | 64 | <Ref id="C19426" /> |
+| Coolant Delivery Casing | 28 | <Ref id="C19427" /> |
+| Antenna Casing, all of the same tier | 4 | <Ref id="C19428" /> |
+| Energy Hatch, all identical | 4 | <Ref id="Q19402" /> |
+
+The beam enters to the left of the controller.<Ref id="C19438" /> It comes out on the right and at the back, turned by a quarter turn.<Ref id="C19439" />
+
+### 4. Target Chamber
+
+<Schema id="beamline-target" legende="The Target Chamber, 5 × 5 × 6. The mask bus is near the front, the wafer bus near the back. The two are not interchangeable." />
+
+You need 28 Shielded Accelerator Casings, 34 Shielded Accelerator Glass, 27 to 29 Grate Machine Casings, 4 Focus Manipulators and 4 Target Receptacles.<Ref id="C19442 C19440 C19441 C19444 C19443" /> Both buses are ordinary Input Buses.<Ref id="C19445" />
+
+### Lining up the machines
+
+The beam doesn't turn: decide height and axis before placing the first block.
+
+1. Place the LINAC and the Synchrotron on the same floor level. Their beam runs at the fourth block up.
+2. Raise the Source Chamber and the Target Chamber by one block. Their beam runs at the third block up.
+3. Turn the Source Chamber's controller away from the LINAC. The beam leaves through the back.
+4. Turn the LINAC's controller toward the Source Chamber, and the Synchrotron's toward the back of the LINAC.
+5. Put the Target Chamber on the right side of the Synchrotron, controller facing it.
+
+## What it costs
+
+This counts two LINACs (19 and 21 blocks), one Synchrotron and both chambers. It's the build of the example below.
+
+| Item | Amount | What it takes | Source |
+|---|---|---|---|
+| Shielded Accelerator Casing | 2,454 | 6 dense Mu-metal plates each | <Ref id="C19489" /> |
+| Coolant Delivery Casing | 346 | 3 LuV Electric Pumps and 3 Capillary Exchanges each | <Ref id="C19491" /> |
+| Capillary Exchange | 1,038 | 1 LuV Electric Pump each | <Ref id="C19492" /> |
+| Electrode Casing | 346 | 6 dense gold plates each | <Ref id="C19474" /> |
+| Superconducting Coil Block | 210 | In the structures, controllers not included | <Ref id="C19409 C19425" /> |
+| T2 Antenna Casing | 4 | 4 UV circuits and 6 ZPM Emitters each | <Ref id="C19493" /> |
+
+*Math: 56 + 325 + 355 + 1,690 + 28 = 2,454 casings. A dense plate is 9 ingots*<Ref id="C18710" /> *: 2,454 × 6 × 9 = 132,516 Mu-metal ingots.*
+
+*Math: 346 × 3 + 1,038 = 2,076 LuV Electric Pumps. 346 × 6 × 9 = 18,684 gold ingots.*
+
+Mu-metal comes out of the EBF at 4,500 K, 11 ingots per recipe.<Ref id="C19490" /> So you need about 12,050 of them. **Start Mu-metal and LuV pumps weeks before everything else.** <Conseil />
+
+The controllers are made in the ZPM assembler. They take ZPM circuits: 4 for the Source Chamber<Ref id="C19486" />, 8 per LINAC<Ref id="C19429" />, 8 for the Synchrotron and 4 for the Target Chamber. On top of that come UV circuits: 8 for the Synchrotron<Ref id="C19488" /> and 2 for the Target Chamber<Ref id="C19487" />.
+
+## Tuning the beam
+
+A Target Chamber recipe asks for an energy range, a minimum focus and an amount of photons. The recipe's EU/t is only a minimum: the flow rate alone sets the duration.<Ref id="Q19403" />
+
+### What each setting does
+
+| You change | Effect | Source |
+|---|---|---|
+| The item in the Source Chamber | Starting particle, amount and energy | <Ref id="C19452 C19453" /> |
+| LINAC length | Energy goes up, focus goes down | <Ref id="C19411 C19414" /> |
+| The LINAC's Energy Hatch | EU/t × 8: energy × 2 | <Ref id="C19411" /> |
+| Coolant | The colder it is, the higher the focus | <Ref id="C19414 C19434" /> |
+| Tier of the four antennas | T1: photons of a few eV. T2: up to several keV | <Ref id="C19432" /> |
+| The Synchrotron's Energy Hatches | EU/t × 4: flow rate × 2 | <Ref id="C19436" /> |
+
+**The source: the long LaB6 rod.** Lanthanum Hexaboride gives 60 electrons per second, focus 99, and up to 5,000 keV.<Ref id="C19453 C19454 C19455" /> You need a LuV Energy Hatch: in IV, the beam caps at 712 keV.<Ref id="C19404" /> The gem is made in the autoclave in IV, then on the lathe.<Ref id="C19457 C19458" /> For Lanthanum, see [Rare earths](/en/avance/terres-rares/).
+
+**Two short LINACs beat one long one.** The second one receives more than 7,500 keV, the useful cap.<Ref id="C19412" /> It then multiplies its own energy by 316, versus 100 for the first. A third one adds nothing: the cap is already reached.
+
+*Math: 10^(1 + 7,500 ÷ 5,000) = 316. For the first one, 10^(1 + 4,997 ÷ 5,000) = 99.9.*<Ref id="C19413" />
+
+### Full example: 4,480 NPIC wafers
+
+The NPIC mask asks for 1 to 4 keV, a focus of 50, and engraves 70 wafers.<Ref id="C19465" />
+
+| Machine | Setting | Energy | Focus | Amount |
+|---|---|---|---|---|
+| Source Chamber | LaB6, 1 LuV hatch | 4,997 keV | 99 | 60 |
+| LINAC 1 | 19 blocks, 1 LuV hatch, IC2 Coolant | 14,382 keV | 79.1 | 60 |
+| LINAC 2 | 21 blocks, 2 ZPM hatches, IC2 Coolant | 127,495 keV | 66.3 | 60 |
+| Synchrotron | T2 antennas, 4 ZPM hatches, Super Coolant | 1.77 keV | 59.7 | 25 |
+
+1. *Source: 5,000 × (1 − 1.001^(−0.3 × (32,768 − 7,680))) = 4,997 keV.*<Ref id="C19404 C19454" />
+2. *LINAC 1, energy: 18 ÷ 4 × ∛32,768 = 144, then 144 × 99.9 = 14,382 keV.*<Ref id="C19411 C19413" />
+3. *LINAC 1, focus: 110 − 0.9 × 18 × 1.1^(0.2 × 60) = 59.2, then (99 + 59.2) ÷ 2 = 79.1.*<Ref id="C19414 C19415" />
+4. *LINAC 2, energy: two hatches count as 4 A. 20 ÷ 4 × ∛(4 × 131,072) = 403, then 403 × 316 = 127,495 keV.*<Ref id="C19411 C19413" />
+5. *LINAC 2, focus: 110 − 0.9 × 20 × 3.14 = 53.5, then (79.1 + 53.5) ÷ 2 = 66.3.*<Ref id="C19414 C19415" />
+6. *Synchrotron, energy: 127,495^1.538 ÷ 40,000,000 = 1.77 keV. The exponent is 1.13 × 2^(4/9) with T2 antennas.*<Ref id="C19432 C19433" />
+7. *Synchrotron, focus: at 1 K the machine is worth 90, so 66.3 × 90 ÷ 100 = 59.7.*<Ref id="C19434 C19435" />
+8. *Synchrotron, amount: 60 × √1,048,576 ÷ 1,500 × 2.5² ÷ 10 = 25.6, rounded to 25.*<Ref id="C19436" />
+9. *Photons required: 4 × √8 × 70 = 792, because Europium is the fourth wafer.*<Ref id="C19460" />
+10. *Duration: 792 ÷ 25 × 5 = 158 s, for 70 × 64 = 4,480 NPIC wafers.*<Ref id="C19448 C19459" />
+
+The whole setup draws 1,566,720 EU/t, with a LuV hatch on the Target Chamber.<Ref id="C19419 C19437" /> *Math: 30,720 + 30,720 + 4 × 122,880 + 8 × 122,880 + 30,720.* That makes 1.1 million EU per NPIC wafer, versus 55.3 million in the laser without overclock. *Math: 1,566,720 × 20 × 158.4 ÷ 4,480, against 30,720 × 20 × 90.*
+
+### Six settings that cover the masks
+
+The same machines serve everywhere. Only the Energy Hatches and antennas change. All rows assume the LaB6 source in LuV, IC2 Coolant in the LINACs and Super Coolant in the Synchrotron.
+
+| LINAC 19 | LINAC 21 | Antennas, Synchrotron hatches | Photons | Masks | Source |
+|---|---|---|---|---|---|
+| 2 LuV | None | T1, LuV | 2.10 eV | All T1: RAM is the narrowest | <Ref id="C19472" /> |
+| 1 LuV | 2 LuV | T1, LuV | 8.72 eV | CPU, NAND, SoC, PIC, NanoCPU, QBit and NOR, the narrowest | <Ref id="C19473" /> |
+| 2 LuV | None | T2, ZPM | 126 eV | ASoC, HPIC | <Ref id="C19471 C19469" /> |
+| 2 ZPM | None | T2, ZPM | 256 eV | UHPIC | <Ref id="C19470" /> |
+| 1 LuV | 2 ZPM | T2, ZPM | 1.77 keV | NPIC, PPIC | <Ref id="C19465 C19466" /> |
+| 1 LuV | 2 UV | T2, ZPM | 3.61 keV | NPIC, PPIC, QPIC, Advanced Crystal Chip | <Ref id="C19467 C19476" /> |
+
+With 2 UHV hatches on LINAC 21, you get to 7.34 keV: that's the FPIC range.<Ref id="C19468" /> The Living Crystal Chip fits in it too, but its focus of 60 requires Super Coolant in the LINACs.<Ref id="C19475" />
+
+Crystal masks engrave crystal chips: 4 products per crystal, with at least a LuV Energy Hatch.<Ref id="C19462 C19463" /> One LuAG gem gives 64 of them.<Ref id="C19464" />
+
+## Coolant
+
+| Coolant | Temperature counted | Synchrotron's own focus | Own focus of a 19 LINAC |
+|---|---|---|---|
+| Super Coolant | 1 K | 90 | 90 |
+| IC2 Coolant | 60 K<Ref id="C19498" /> | 70.6 | 59.2 |
+| Liquid Nitrogen | 77 K | 59.4 | 39.7 |
+| Liquid Oxygen | 90 K | 52.1 | 19.9 |
+
+The two focus columns come from the code's formulas.<Ref id="C19414 C19434" /> The beam loses focus at each machine, even a cold one.
+
+- The LINAC drinks 1,000 L per block of length, every second.<Ref id="C19416" />
+- The Synchrotron drinks 32,000 L per second.<Ref id="C19430" />
+- The coolant comes out hot, in the same amount. You need to cool it, not buy it again.
+
+*Math: the example takes 19,000 + 21,000 = 40,000 L/s of IC2 Coolant and 32,000 L/s of Super Coolant. Over 159 s, that's 6.4 and 5.1 million liters.*
+
+Hot Super Coolant is cooled in the Vacuum Freezer, in EV: 1,000 L in 10 s.<Ref id="C19499" /> Keeping up with the Synchrotron continuously takes 320 recipes in parallel, before overclock. *Math: 32,000 × 10 ÷ 1,000.* **Instead, keep one batch ahead in storage**, and let the freezers cool it between two batches. <Conseil /> See [Fluid reserves](/en/montages/reserves-de-liquides/).
+
+IC2 Hot Coolant is cooled in the Large Heat Exchanger.<Ref id="C5616" /> Check its real flow rate in NEI.
+
+## Masks
+
+<Flux id="flux-beamline-masques" legende="T2, T3 and Crystal masks share the same substrate. Purified water only comes in when engraving the mask." />
+
+| Blank mask | Last step | Water to engrave it | Source |
+|---|---|---|---|
+| T1 | LuV autoclave, cleanroom | Grade 1, 2 or 3 | <Ref id="C19494 C9979" /> |
+| T2 | ZPM EBF, Lithium Chloride and Potassium Hydroxide | Grade 4 or 5 | <Ref id="C19495 C9980" /> |
+| T3 | ZPM EBF, 3,600 K | Grade 6, 7 or 8, like Crystal masks | <Ref id="C19496 C9981 C19461" /> |
+
+Each mask engraving takes 32,000 L of purified water.<Ref id="C19497" /> A mask doesn't last forever: the recipe consumes it along with its 50 to 200 wafers.<Ref id="C19472 C19466" />
+
+The PPIC mask starts from an already engraved NPIC mask, prepared in the chemical reactor.<Ref id="C19466" /> The FPIC one likewise starts from a QPIC mask.<Ref id="C19468" />
+
+## Hooking it up to AE2
+
+<Schema id="beamline-ae2" legende="The green subnet only holds the current batch. The two Stocking Input Bus (ME) each read their item from it. The product goes back to the main network from the back." />
+
+1. Put a separate subnet on the Target Chamber, with an ME Drive and a single cell. The principle is in [Subnets](/en/ae2/sous-reseaux/).
+2. Put a Stocking Input Bus (ME) where the mask bus goes and set it to the mask. Put the other where the wafer bus goes and set it to the wafer. The machine accepts them.<Ref id="C19449" />
+3. Write one pattern per mask: 1 mask, 70 Europium wafers and 160 LaB6 rods give 4,480 NPIC wafers.
+4. Send the rods to the Source Chamber from this same subnet. It burns one per second, even if nothing is being engraved.<Ref id="C19456" /> So the pattern's count limits the spending.
+5. Return the product through an Output Bus (ME). A batch of 4,480 wafers makes 70 stacks, too many for most ordinary Output Buses. <Conseil />
+6. Keep coolant out of the pattern. It loops between its tanks and the machines.
+
+*Math: 158.4 s at one rod per second makes 159 rods. The 160th covers the startup.* Adjust this number after your first batch. <Conseil />
+
+The basic hookup is in [Integrating into the network](/en/lignes/integrer-au-reseau/).
+
+## Recommended
+
+<Recommande>
+
+- Stay on the laser until UV, then build the whole chain in one go. <Conseil />
+- Start with the NPIC and PPIC masks: a single setting serves both.<Ref id="C19465 C19466" />
+- Go straight to T2 antennas if you only aim for NPIC chips and above. <Conseil />
+- Check each machine with the Tricorder before building the next: it shows the input and output beam.<Ref id="Q19404" />
+- Use the beamline for FPIC wafers: the quest advises it too.<Ref id="Q19405" />
+
+</Recommande>
+
+## Avoid
+
+<AEviter>
+
+- A single very long LINAC: focus drops, and you need Super Coolant everywhere.<Ref id="C19414" />
+- Liquid Oxygen in a LINAC: from 19 blocks on, there's almost no focus left.<Ref id="C19414" />
+- Leaving the Source Chamber running with no batch to engrave.<Ref id="C19456" />
+- Mixing different Energy Hatches on the Synchrotron: you need four identical ones.<Ref id="Q19402" />
+- A single bus for the mask and the wafers.<Ref id="C19446" />
+
+</AEviter>
+
+## Pitfalls and failures
+
+| Symptom | Cause | Fix | Source |
+|---|---|---|---|
+| "No coolant present in machine!" | The Input Hatch is empty. The LINAC also gets a maintenance problem | Fill, repair, restart | <Ref id="C19417" /> |
+| "Insufficient coolant in machine!" | Less than one second of coolant in the hatch | Raise the supply flow rate | <Ref id="C19416" /> |
+| "Particle type can't be accelerated!" | Neutrons or photons at the input | Go back to LaB6 | <Ref id="C19418" /> |
+| The Synchrotron does nothing, with no message | Input focus under 25 | Colder coolant or shorter LINAC | <Ref id="C19431" /> |
+| "Input EU/t too low to produce photons!" | The rounded flow rate drops to 0 | Stronger Energy Hatches | <Ref id="C19436" /> |
+| The Target Chamber won't start | Mask in the wafer bus, or focus too low | Swap the buses, read the Tricorder | <Ref id="C19446" /> |
+| Engraving stops partway | Beam cut, out of range or weaker than at the start | Restore the beam: nothing is lost | <Ref id="C19447" /> |
+| The beam doesn't arrive | Turn, gap, or more than 128 Beam Pipes | Realign | <Ref id="C19450 C19451" /> |
+
+A photon with too much energy is rejected, just like one with too little. Group your batches by row of the settings table: you'll swap Energy Hatches less often.
+
+## Sources
+
+<Sources />

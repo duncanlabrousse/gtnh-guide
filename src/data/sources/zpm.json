@@ -1347,5 +1347,61 @@
     "extrait": "Materials.NaquadahEnriched.getMolten(64 * 144)",
     "fait": "HIP Unit : 64 lingots d’Enriched Naquadah fondu",
     "ligne": 1153
+  },
+  "C19510": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/compressor/MTEHIPCompressor.java",
+    "extrait": ".beginStructureBlock(15, 10, 7, true)",
+    "fait": "HIP Unit : 15 × 10 × 7",
+    "ligne": 201
+  },
+  "C19511": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/compressor/MTEHIPCompressor.java",
+    "extrait": "checkCasingMin(errors, mCasingAmount, 95);",
+    "fait": "HIP Unit : 95 casings au minimum",
+    "ligne": 246
+  },
+  "C19512": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/compressor/MTEHIPCompressor.java",
+    "extrait": ".addCasing(\"60-61\", Casings.CompressionPipeCasing.getLocalizedName(), false)",
+    "fait": "HIP Unit : 60 ou 61 Compression Pipe Casings",
+    "ligne": 204
+  },
+  "C19513": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/compressor/MTEHIPCompressor.java",
+    "extrait": ".addCasing(\"30\", StatCollector.translateToLocal(\"GT5U.tooltip.structure.heating_coil\"), true)",
+    "fait": "HIP Unit : 30 bobines",
+    "ligne": 205
+  },
+  "C19514": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/compressor/MTEHIPCompressor.java",
+    "extrait": ".addCasing(\"22\", StatCollector.translateToLocal(\"gt.mbtt.structure.any_tiered_glass\"), false)",
+    "fait": "HIP Unit : 22 verres",
+    "ligne": 206
+  },
+  "C19515": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/compressor/MTEHIPCompressor.java",
+    "extrait": ".addCasing(\"12\", Casings.CoolantDuct.getLocalizedName(), false)",
+    "fait": "HIP Unit : 12 Coolant Ducts, et autant de Heating Ducts",
+    "ligne": 207
+  },
+  "C19516": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/compressor/MTEHIPCompressor.java",
+    "extrait": ".atLeast(Maintenance, Energy, MTEHeatSensor.HeatSensorHatchElement.HeatSensor)",
+    "fait": "Maintenance, énergie et Heat Sensor : sur les Electric Compressor Casings",
+    "ligne": 105
+  },
+  "C19517": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/compressor/MTEHIPCompressor.java",
+    "extrait": "buildHatchAdder(MTEHIPCompressor.class).atLeast(InputBus, OutputBus, InputHatch)",
+    "fait": "Bus et Input Hatch : sur les Compression Pipe Casings latéraux seulement",
+    "ligne": 117
   }
 }

@@ -1116,5 +1116,68 @@
     "extrait": ".fluidInputs(Materials.Lava.getFluid(100))",
     "fait": "Hot Netherite Scrap : 100 L de lave par scrap",
     "ligne": 362
+  },
+  "C19500": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEPreciseAssembler.java",
+    "extrait": ".beginStructureBlock(9, 5, 5, true)",
+    "fait": "Precise Assembler : 9 × 5 × 5",
+    "ligne": 300
+  },
+  "C19501": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEPreciseAssembler.java",
+    "extrait": "checkCasingMin(errors, casingAmount, 42);",
+    "fait": "Precise Assembler : 42 Unit Casings au minimum",
+    "ligne": 280
+  },
+  "C19502": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEPreciseAssembler.java",
+    "extrait": ".addCasing(\"42\", StatCollector.translateToLocalFormatted(\"gt.mbtt.structure.min_tiered_glass\", GTValues.VN[VoltageIndex.EV]), false)",
+    "fait": "42 blocs de verre, EV au minimum",
+    "ligne": 303
+  },
+  "C19503": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEPreciseAssembler.java",
+    "extrait": ".addCasing(\"21\", StatCollector.translateToLocal(\"GT5U.MBTT.Tiers.MachineCasing\"), true)",
+    "fait": "21 Machine Casings",
+    "ligne": 304
+  },
+  "C19504": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEPreciseAssembler.java",
+    "extrait": ".addCasing(\"12\", OrePrefixes.frameGt.getLocalizedNameForItem(Materials.TungstenSteel), false)",
+    "fait": "12 frames de Tungstensteel",
+    "ligne": 305
+  },
+  "C19505": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEPreciseAssembler.java",
+    "extrait": "checkOneMaintenanceHatch(errors);",
+    "fait": "Precise Assembler : une seule Maintenance Hatch, avec muffler, Input Bus et Output Bus obligatoires",
+    "ligne": 282
+  },
+  "C19506": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEPreciseAssembler.java",
+    "extrait": "Math.min(machineTier, energyHatchTier)",
+    "fait": "La tension admise est la plus faible entre Machine Casings et Energy Hatch",
+    "ligne": 241
+  },
+  "C19507": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/loader/RecipeLoader.java",
+    "extrait": ".metadata(PRECISE_ASSEMBLER_CASING_TIER, 1)",
+    "fait": "Neutron Activator : Unit Casings de tier 1, recette en tension IV",
+    "ligne": 1353
+  },
+  "C19508": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/goodgenerator/blocks/tileEntity/MTEPreciseAssembler.java",
+    "extrait": "if (recipe.mSpecialValue > (casingTier + 1)) {",
+    "fait": "Des Unit Casings trop faibles refusent la recette",
+    "ligne": 208
   }
 }

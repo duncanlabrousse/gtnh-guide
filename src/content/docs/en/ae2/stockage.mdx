@@ -14,7 +14,7 @@ import Sources from '../../../../components/Sources.astro';
 ## In short
 
 - **What it's for**: putting each item in the right place, without running out of types or space.
-- **Recommended tier**: EV, from your first cells.<Ref id="Q17" /> Recipes for Super Chests and big cells: check in NEI.
+- **Recommended tier**: EV, from your first cells.<Ref id="Q17" /> The Super Chest I recipe is in [Main storage](/en/montages/stockage-principal/), the component machines in [Understanding AE2](/en/ae2/comprendre/).
 - **Prerequisites**: a network with free channels. See [Controller and cabling](/en/ae2/controleur-et-cablage/).
 - **Remember**: bulk in filtered, high-priority chests, item families in partitioned cells, the rest in free cells.
 
@@ -22,6 +22,7 @@ import Sources from '../../../../components/Sources.astro';
 
 A standard cell accepts 63 types, whatever its size.<Ref id="C40" />
 Each type reserves bytes from the first item. After that, one byte holds 8 items.<Ref id="C404 C405" />
+To count your channels too, open the [calculator](/en/ae2/calculateur/).
 
 | Cell | Bytes reserved per type | With 1 type | With 63 types | Source |
 |---|---|---|---|---|
@@ -74,7 +75,7 @@ With the three levels of the build further down:
 <Flux id="flux-stockage-priorites" legende="An item moves down when the level is full or its filter refuses it. The values 100, 10 and 0 are an example." />
 
 Priorities don't move anything on their own. To empty a cell into the right level, run it through an ME IO Port.<Ref id="G402 Q406" />
-The ME Storage Reshuffle sorts all your storage according to priorities. Recipe: check in NEI.<Ref id="C429" />
+The ME Storage Reshuffle sorts all your storage according to priorities.  <Ref id="C429" /> It's made at the Crafting Table: an EV casing in the middle, 2 ZPM circuits, ME IO Ports on each side and Acceleration Cards in the four corners.<Ref id="C19348" />
 
 Priority is set on the ME Drive, for all its cells, and on each Storage Bus.<Ref id="Q12" />
 The Priority Card applies the same value to a whole row of buses.<Ref id="Q409" />

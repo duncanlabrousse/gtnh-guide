@@ -7,6 +7,7 @@ import Recommande from '../../../../components/Recommande.astro';
 import AEviter from '../../../../components/AEviter.astro';
 import Conseil from '../../../../components/Conseil.astro';
 import Flux from '../../../../components/Flux.astro';
+import Schema from '../../../../components/Schema.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
 
@@ -78,7 +79,7 @@ An EV Energy Hatch and an EV Dynamo Hatch each take 2 Extreme Voltage Coils, at 
 9. **Build the Nano line.** Order the 8 Nano Mainframes from AE2.<Ref id="Q4004" />
 10. **Assemble the rocket.** First get the schematic from a lunar dungeon.<Ref id="Q4020" />
 11. **Mine Mars.** Bring back Desh first: the next rocket asks for it.<Ref id="Q4008" />
-12. **Fill the stocks** from the "Stocks to build before IV" section, then tick the checklist.
+12. **Start Graphene**, then fill the stocks from the "Stocks to build before IV" section. Then tick the checklist.
 
 ## Machines and multiblocks that matter
 
@@ -134,11 +135,37 @@ The real lock is the EV Circuit Assembler. Walk back up its chain:
 
 **After Mars, switch to the Radon loop.** You need Plutonium 239 and Uranium 238.<Ref id="Q17400" /> In the Large Chemical Reactor, 64 Plutonium Ingots, 1 Uranium Dust and 8,000 L of air give 800 L of Radon in 75 s. The Plutonium comes back as dust: smelt it again.<Ref id="C17400" /> Start it before IV, which uses a lot of Radon. <Conseil />
 
-You also need Epoxid for the boards.<Ref id="Q4014" /> See [Plastics](/en/lignes/plastiques/) and [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/).
+### Where to let Radium decay
+
+| | Lead-Lined Box | Decay Warehouse |
+|---|---|---|
+| Capacity | 15 Radium, one per slot<Ref id="C19251 C19252" /> | 10,000 with a Super Chest I<Ref id="C19259 C419 Q19250" /> |
+| Time | 75 minutes per load<Ref id="Q4006" /> | Half the stock in 4 min 41<Ref id="C19260 C19261" /> |
+| Power | None | 512 EU/t for 1 s, per item in or out<Ref id="C19263" /> |
+| Recipe | MV Assembler, with 9 Dense Lead Plates<Ref id="C19253" /> | Controller in the EV Assembler, casings in **IV**<Ref id="C19255 C19257" /> |
+
+*Math for the capacity: 4,000,000 items ÷ 400 = 10,000. Half-life: 90,000 ticks ÷ 320 = 281 s. In 18 min 45, or four half-lives, 94% of the stock has decayed.*
+
+**In EV, use Lead-Lined Boxes.** They accept pipes.<Ref id="Q19251" /> A load of 15 gives 2,160 L of Radon, so 8 Quantum Eyes.<Ref id="C4020" /> *Math: 15 × 144 L.* The HV Electrolyzer takes 90 s per dust.<Ref id="C19254" /> To go faster, add more boxes. <Conseil />
+
+**The Decay Warehouse waits for IV**, even though its quest opens in EV. Its casings need an IV Assembler.<Ref id="C19257" /> You need up to 52 of them, plus one for the controller, at 6 Dense Lead Plates and 1 Tungstensteel Frame Box each.<Ref id="C19258 C19256" /> *Math: 53 × 6 + 4 = 322 dense plates, or 2,898 Lead ingots, and 53 × 2 = 106 Tungstensteel ingots.*<Ref id="C19267 C19268" /> Only build it if you sift a lot of Radium. Otherwise, the Plutonium loop is enough. <Conseil />
+
+<Schema id="ev-decay-warehouse" legende="Front view, controller facing south. Buses and hatches can replace any casing." />
+
+1. Build the casings, with the Super Chest in the middle of the middle layer.<Ref id="C19258" />
+2. Add the water by hand: 17 blocks, only once.<Ref id="C19258 C19266" />
+3. Place an Input Bus, an Output Bus, a Maintenance Hatch and the power. One EV hatch, or two HV ones, let 3 items per second through. **A single HV hatch lets none through.**<Ref id="C19262 C19264" /> *Math: 0.95 × 2,048 ÷ 512 = 3.8, rounded down to 3; 0.95 × 512 ÷ 512 = 0.95, rounded down to 0.*
+4. Put the Radium in the Input Bus, never in the Super Chest.<Ref id="C19265" />
+
+It only holds one isotope at a time, and decay goes on without power. If you break the controller, all the contents are lost.<Ref id="Q19250" />
 
 :::caution[Radium]
 Without full protection, Radium gives you debuffs. Wear the Hazmat suit and store it in a Lead-Lined Box.<Ref id="Q4006" />
 :::
+
+### The boards
+
+You also need Epoxid for the boards.<Ref id="Q4014" /> See [Plastics](/en/lignes/plastiques/) and [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/).
 
 ## Titanium
 
@@ -234,6 +261,8 @@ A single EBF on an EV recipe draws 1,920 EU/t.<Ref id="C2054" /> Aim first for e
 - **You burn diesel**: go for the Large Combustion Engine. <Conseil />
 - **You burn Benzene or gas**: go for the turbine. In mid-EV, Nitrobenzene more than triples the energy of your Benzene.<Ref id="Q4035" />
 
+<Schema id="ev-combustion-engine" legende="Input Hatches: against the Titanium Gear Box Casings. Maintenance and muffler: on a Stable Titanium Machine Casing that touches none of them. Keep at least 10 of these titanium casings, and open air in front of the 8 Engine Intake Casings." />
+
 **Transition to IV.** The Extreme Combustion Engine swaps titanium for Tungstensteel. It only accepts High Octane Gasoline and runs with Liquid Oxygen, for nearly 4 A IV.<Ref id="Q4037" /> To smooth out consumption, build a Lapotronic Supercapacitor.<Ref id="Q4047" /> Details: [Which power to choose](/en/energie/choisir/) and [Gas and turbines](/en/energie/gaz-et-turbines/).
 
 ## AE2 network
@@ -261,7 +290,7 @@ The thresholds are a player's opinion <Conseil />. A Level Maintainer has 5 line
 | Workstation, then Nano Assembly | 16 | EV machines |
 | EV motors, pumps and conveyors | 8 | Avoids long orders |
 
-Leave Nano Mainframes, Indium and HSS-G as manual orders at first. A Level Maintainer needs a free CPU: keep one for it.<Ref id="C1003" />
+Leave Nano Mainframes and HSS-G as manual orders at first. Indium has its own small, continuous line: see [the stocks](#stocks-to-build-before-iv). A Level Maintainer needs a free CPU: keep one for it.<Ref id="C1003" />
 
 ## Useful crops and bees
 
@@ -280,14 +309,26 @@ On the bee side, the Titanium one is bred from Aluminium and Redstone. It needs 
 | Material | Quantity | Why |
 |---|---|---|
 | Tungstensteel Ingot | 64 at least<Ref id="Q4043" /> | 8 plates per IV Machine Casing<Ref id="C4001" /> |
-| Graphene | 2 stacks of dust <Conseil /> | IV motors<Ref id="Q4012 C4048" /> |
+| Graphene | 2 stacks of dust <Conseil /> | 8 IV motors<Ref id="Q4012 C4048" />, see [below](#graphene) |
 | Tungsten Ingot | 64 <Conseil /> | IV motor cables,<Ref id="C4048" /> to be sheathed in Polyphenylene Sulfide<Ref id="Q4013" /> |
 | Platinum Residue | Keep all of it | Rhodium, Ruthenium, Osmium and Iridium in IV<Ref id="Q4010" /> |
-| Indium | A slow, continuous production | Heavy demand later<Ref id="Q4011" /> |
-| Fiber Reinforced Epoxid Sheet | 64 <Conseil /> | Boards for the IV circuit line<Ref id="Q17403" /> |
+| Indium | A continuous line, 5 to 10 per hour <Conseil /> | Heavy demand later: the quest advises automating it as soon as possible<Ref id="Q4011" /> |
+| Fiber Reinforced Epoxid Sheet | 64 <Conseil /> | Boards for the IV circuit line,<Ref id="Q17403" /> see [the fibers](/en/lignes/circuits-et-cleanroom/) |
 | Desh | As much as possible | Next rocket<Ref id="Q4008" /> |
 
 *Math: 64 Tungstensteel Ingots × 125 s<Ref id="C4005" /> = 8,000 s, about 2 h 13 in an EBF without overclock.* Do keep the platinum residue: it contains Iridium, and the IV Emitter takes 4 rods of it.<Ref id="Q4010 C4049" />
+
+**Indium.** Nothing pushes you to stock a lot of it in EV, but start the line as soon as your Aluminium keeps up. Run it at a low rate, with a stock cap. <Conseil /> The full math is in [What to automate](/en/methode/automatiser/).
+
+### Graphene
+
+You can start it as soon as you have an EV Assembler. The recipe takes 64 Graphite Dust, 32 Phosphorus doped Wafers and 500 L of Advanced Glue, for 64 Graphene Dust in 160 s.<Ref id="C19200 C19201 C19202 C19203" />
+
+- **For 2 stacks**: 128 Graphite Dust, 64 wafers (2 phosphorus boules) and 1,000 L of glue.<Ref id="C7318" /> *Math: 2 recipes.*
+- **What it covers**: 8 IV motors. *Math: one motor takes 4 4x wires, at 4 dust each, so 16; 128 ÷ 16 = 8.*<Ref id="C4048 C19250" />
+- **The glue**: a single mix gives 5,000 L, enough for 10 recipes.<Ref id="C19206" /> It starts from Ethylene.
+
+All the chemistry, step by step, is in [Plastics](/en/lignes/plastiques/).
 
 ## "Ready for IV" checklist
 

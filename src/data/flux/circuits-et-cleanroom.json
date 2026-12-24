@@ -225,5 +225,94 @@
         "nor"
       ]
     ]
+  },
+  "flux-fibres": {
+    "titre": "Des fibres aux cartes Quantum",
+    "alt": "Le Boron et le verre donnent la Glass Fiber, le carbone et l’Epoxid donnent la Raw Carbon Fibre. L’une ou l’autre, trempée dans l’Epoxid, fait la Fiber Reinforced Epoxid Sheet, puis les deux cartes. La fibre de carbone sert aussi au NanoCPU Wafer.",
+    "noeuds": {
+      "bo": {
+        "t": "Boron et Glass Dust",
+        "s": "1 et 7",
+        "g": "entree"
+      },
+      "ca": {
+        "t": "Carbon Dust",
+        "s": "4, et 9 L d’Epoxid",
+        "g": "entree"
+      },
+      "al": {
+        "t": "Alloy Smelter",
+        "s": "8 lingots"
+      },
+      "wi": {
+        "t": "Wiremill",
+        "s": "8 Glass Fiber par lingot"
+      },
+      "au": {
+        "t": "Autoclave HV",
+        "s": "4 Raw Carbon Fibre"
+      },
+      "ba": {
+        "t": "Chemical Bath",
+        "s": "144 L d’Epoxid par fibre"
+      },
+      "na": {
+        "t": "NanoCPU Wafer",
+        "s": "16 fibres de carbone",
+        "g": "sortie"
+      },
+      "sh": {
+        "t": "Fiber Reinforced Epoxid Sheet",
+        "g": "produit"
+      },
+      "fb": {
+        "t": "Fiber-Reinforced Circuit Board",
+        "s": "12 Aluminium Foil"
+      },
+      "ma": {
+        "t": "More Advanced Circuit Board",
+        "s": "en Cleanroom",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "bo",
+        "al"
+      ],
+      [
+        "al",
+        "wi"
+      ],
+      [
+        "wi",
+        "ba"
+      ],
+      [
+        "ca",
+        "au"
+      ],
+      [
+        "au",
+        "ba",
+        "au choix"
+      ],
+      [
+        "au",
+        "na"
+      ],
+      [
+        "ba",
+        "sh"
+      ],
+      [
+        "sh",
+        "fb"
+      ],
+      [
+        "fb",
+        "ma"
+      ]
+    ]
   }
 }

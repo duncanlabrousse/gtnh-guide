@@ -9,6 +9,7 @@ import Conseil from '../../../../components/Conseil.astro';
 import Flux from '../../../../components/Flux.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
+import Schema from '../../../../components/Schema.astro';
 
 ## In short
 
@@ -100,6 +101,15 @@ In IV, you smelt the Naquadah Oxide Mixture directly in the EBF. It's inefficien
 5. **EBF**: 3 Naquadahine and carbon give a hot ingot, at 5000 K.<Ref id="C4436 C4437" />
 
 Don't build a line for P-507: it recycles 100%.<Ref id="Q4408" />
+
+### The Precise Assembler
+
+<Schema id="luv-precise-assembler" legende="Buses, hatches, maintenance and muffler replace any Unit Casing." />
+
+- **Size**: 9 × 5 × 5.<Ref id="C19500" /> You need at least 42 Unit Casings, 42 glass EV or better, 21 Machine Casings and 12 Tungstensteel frames.<Ref id="C19501 C19502 C19503 C19504" />
+- **Required**: an Input Bus, an Output Bus, a Muffler Hatch and exactly one Maintenance Hatch.<Ref id="C19505" />
+- **The voltage** is the lowest of the Machine Casings and the Energy Hatch.<Ref id="C19506" /> The Neutron Activator is an IV recipe: use 21 IV Machine Casings and an IV Energy Hatch.<Ref id="C19507" />
+- **Mistake to avoid**: Imprecise Electronic Unit Casings. The Neutron Activator needs at least Precise Electronic Unit Casings Mk-I.<Ref id="C19507 C19508" />
 
 :::caution[Neutron Activator out of range]
 If the neutron energy isn't in the window, the machine still consumes your inputs and outputs waste.<Ref id="Q4409" /> Set up the sensor with nothing inside, before you open the fluid supply. <Conseil />

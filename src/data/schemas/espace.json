@@ -1,0 +1,48 @@
+{
+  "espace-void-miner": {
+    "alt": "Un Void Miner I de 7 blocs de côté au sol et 9 de haut, en forme de derrick. Trois frames d'Osmiridium forment la pointe, au-dessus d'une colonne centrale. Le contrôleur est au deuxième étage. La maintenance et l'Output Bus sont dans les pieds avant, l'Input Hatch du gaz dans un pied gauche, l'Energy Hatch dans un pied droit.",
+    "symboles": {
+      "A": "casing",
+      "B": "cadre",
+      "C": "casing",
+      "D": "casing",
+      "E": "casing",
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "o": "bus-sortie:s",
+      "g": "hatch-entree-fluide:o",
+      "e": "hatch-energie:e"
+    },
+    "noms": {
+      "A": "Mining Osmiridium Casing",
+      "B": "Osmiridium Frame Box",
+      "C": "Rebolted Osmiridium Casing",
+      "D": "Bolted Osmiridium Casing",
+      "E": "Mining Osmiridium Casing",
+      "K": "Void Miner I",
+      "g": "Input Hatch (gaz noble)",
+      "e": "LuV Energy Hatch"
+    },
+    "vues": [
+      {
+        "titre": "Void Miner I : 7 × 9 × 7",
+        "etages": [
+          ["..E.E..", ".BBBBB.", "EB...BE", ".B.C.B.", "gB...Be", ".BBBBB.", "..m.o.."],
+          [".......", ".BABAB.", ".A...A.", ".B.C.B.", ".A...A.", ".BAKAB.", "..D.D.."],
+          [".......", ".B...B.", "..DAD..", "..ACA..", "..DAD..", ".B...B.", "......."],
+          [".......", ".......", "...B...", "..BCB..", "...B...", ".......", "......."],
+          [".......", ".......", "...B...", "..BCB..", "...B...", ".......", "......."],
+          [".......", ".......", "...B...", "..BCB..", "...B...", ".......", "......."],
+          [".......", ".......", ".......", "...B...", ".......", ".......", "......."],
+          [".......", ".......", ".......", "...B...", ".......", ".......", "......."],
+          [".......", ".......", ".......", "...B...", ".......", ".......", "......."]
+        ],
+        "etiquettes": [
+          {"x": -0.5, "y": 1.3, "z": 4.5, "texte": "Gaz"},
+          {"x": 3.5, "y": 2.7, "z": 6.3, "texte": "Contrôleur"},
+          {"x": 4.8, "y": -0.2, "z": 7.6, "texte": "Hatches : les pieds"}
+        ]
+      }
+    ]
+  }
+}

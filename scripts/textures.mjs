@@ -161,6 +161,7 @@ const dossiers = {
   fo: mod('ForestryMC', 'forestry'), cr: mod('CropsNH', 'cropsnh'), oc: mod('OpenComputers', 'opencomputers'), vm: mod('VendingMachine', 'vendingmachine'),
   bm2: mod('BloodMagic', 'alchemicalwizardry'), nc: mod('NewHorizonsCoreMod', 'dreamcraft'), en: mod('ThaumicEnergistics', 'thaumicenergistics'),
   ar: mod('ThaumicBoots', 'thaumicboots'), ga: mod('Gadomancy', 'gadomancy'),
+  la: `${GT}gtnhlanth/textures/blocks/`, ae: AE,
   ch: `${R}sources/textures/Chisel/src/main/resources/assets/chisel/textures/blocks/`,
 };
 async function couche(ecrit) {

@@ -761,5 +761,12 @@
     "extrait": "for (MTEHatchEnergy tHatch : validMTEList(mEnergyHatches)) rVoltage += tHatch.getBaseMetaTileEntity()",
     "fait": "Multibloc : les tensions des Energy Hatches s’additionnent, et l’EBF en tire son bonus de chaleur",
     "ligne": 1693
+  },
+  "C19371": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/system/material/werkstoff_loaders/recipe/DustLoader.java",
+    "extrait": "werkstoffStats.getMass() / werkstoff.getContents()",
+    "fait": "Électrolyse : durée égale à la masse divisée par le nombre de composants",
+    "ligne": 208
   }
 }

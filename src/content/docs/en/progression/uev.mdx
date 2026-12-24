@@ -9,6 +9,7 @@ import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
 import Flux from '../../../../components/Flux.astro';
+import Schema from '../../../../components/Schema.astro';
 
 ## In short
 
@@ -142,6 +143,13 @@ The **NAC** (Nanochip Assembly Complex) makes circuits at high speed, from modul
 | Controller | 8 UEV circuits, 36,864 L of living solder, UIV voltage | <Ref id="C10885 C10886 C10887 C10888" /> |
 | Assembly Matrix | A Space Assembler MK-I, an Advanced Assembly Line, 4 UEV CoAL casings | <Ref id="C10889 C10890 C10891" /> |
 | Optical Organizer | A Purification Plant and 4 UEV circuits | <Ref id="C10892 C10894" /> |
+
+<Schema id="uev-assembly-matrix" legende="The module on its base. VCI and VCO: Vacuum Conveyor Input and Output, the NAC's own inputs and outputs." />
+
+- **Matrix size**: 7 × 7 × 7, base included.<Ref id="C19540" /> All hatches go on the Nanochip Mesh Interface Casings at the edge of the base.<Ref id="C19544" />
+- **Its 20 CoAL casings** (Component Assembly Line) set the maximum recipe tier.<Ref id="C19541 C19542" /> Optical circuits need UHV tier ones.<Ref id="C19543" />
+- **Plan for four Input Hatches**: the Optical Assembly takes living solder, Radon plasma, Super Coolant and Oganesson.<Ref id="C19547" />
+- **Mistakes to avoid**: looking for an Energy Hatch spot, since power comes from the NAC control room.<Ref id="C19545" /> And connecting two inputs to the same output: a Vacuum Conveyor only links one output to one input.<Ref id="C19546" />
 
 The quest book recommends the NAC before optical.<Ref id="Q10818" /> But 2.9.3 reverted the price increase on optical circuits.<Ref id="W10800" />
 My take: make your first Optical Mainframes by hand, then build the NAC for the 36 in the DTPF controller.<Conseil />

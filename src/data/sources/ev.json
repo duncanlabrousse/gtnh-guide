@@ -921,5 +921,152 @@
     "extrait": "can copy the configuration of multiple hatches",
     "fait": "Data Orb : copie les réglages de plusieurs hatches d’un multibloc",
     "ligne": 25
+  },
+  "C19250": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeRegistrator.java",
+    "extrait": ".itemInputs(GTOreDictUnificator.get(prefix1, aMaterial, 4L / multiplier))",
+    "fait": "Wiremill : 4 poudres de Graphene pour un fil 4x (multiplicateur 1)",
+    "ligne": 792
+  },
+  "C19251": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/inventories/InventoryDecayablesChest.java",
+    "extrait": "public static final int INV_SIZE = 15;",
+    "fait": "Lead Lined Box : 15 cases",
+    "ligne": 12
+  },
+  "C19252": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/inventories/InventoryDecayablesChest.java",
+    "extrait": "return 1;",
+    "fait": "Lead Lined Box : un seul objet par case",
+    "ligne": 108
+  },
+  "C19253": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesMachines.java",
+    "extrait": ".itemOutputs(new ItemStack(ModBlocks.blockDecayablesChest))",
+    "fait": "Lead Lined Box : 1 Hull LV, 32 plaques de caoutchouc, 9 Dense Lead Plates, 1 coffre, 2 304 L de Lead ; 90 s, MV",
+    "ligne": 69
+  },
+  "C19254": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/recipe/RecipesGregTech.java",
+    "extrait": ".fluidOutputs(Materials.Radon.getGas(1 * INGOTS))",
+    "fait": "Electrolyzer : 1 Decayed Radium-226 donne 144 L de Radon, 90 s, HV",
+    "ligne": 899
+  },
+  "C19255": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblerRecipes.java",
+    "extrait": ".fluidInputs(Materials.SolderingAlloy.getMolten(144 * 8)).itemOutputs(ItemList.DecayWarehouse.get(1))",
+    "fait": "Contrôleur : 1 Radiation Proof Machine Casing, 2 circuits IV, 2 Conveyors et 2 Robot Arms EV, 4 Dense Lead Plates, 1 Computer Monitor Cover, 1 152 L de soudure ; 30 s, EV",
+    "ligne": 9794
+  },
+  "C19256": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/recipes/Assembler.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plateDense, Materials.Lead, 6),",
+    "fait": "Radiation Proof Machine Casing : 6 Dense Lead Plates, 1 Tungstensteel Frame Box et 1 296 L de béton",
+    "ligne": 100
+  },
+  "C19257": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/bartworks/common/loaders/recipes/Assembler.java",
+    "extrait": ".eut(TierEU.RECIPE_IV)",
+    "fait": "Radiation Proof Machine Casing : recette IV, 2 s",
+    "ligne": 105
+  },
+  "C19258": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDecayWarehouse.java",
+    "extrait": ".addCasing(\"48-52\", Casings.RadiationProofMachineCasing.getLocalizedName(), false)",
+    "fait": "Decay Warehouse : 48 à 52 casings, 17 eaux, 1 Super Chest ; 5 × 3 × 5",
+    "ligne": 222
+  },
+  "C19259": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDecayWarehouse.java",
+    "extrait": "public static final int CAPACITY_DIVISOR = 400;",
+    "fait": "Capacité : celle du Super Chest divisée par 400",
+    "ligne": 84
+  },
+  "C19260": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/handler/Recipes/DecayableRecipe.java",
+    "extrait": ".metadata(GTRecipeConstants.HALF_LIFE, time / 320d)",
+    "fait": "Demi-vie au Decay Warehouse : durée en ticks ÷ 320, en secondes",
+    "ligne": 31
+  },
+  "C19261": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtPlusPlus/core/item/ModItems.java",
+    "extrait": "90000,",
+    "fait": "Radium-226 : 90 000 ticks de décroissance",
+    "ligne": 779
+  },
+  "C19262": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDecayWarehouse.java",
+    "extrait": "int remainingIOQuota = GTUtility.safeInt(availableEUt / EU_PER_IO, 0);",
+    "fait": "Débit par seconde : 95 % de la puissance divisée par 512, arrondi en dessous",
+    "ligne": 421
+  },
+  "C19263": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDecayWarehouse.java",
+    "extrait": "lEUt -= EU_PER_IO * toConsume.stackSize;",
+    "fait": "512 EU/t pendant une seconde par objet entré ; autant par objet sorti",
+    "ligne": 500
+  },
+  "C19264": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEDecayWarehouse.java",
+    "extrait": "long availableEUt = mEnergyHatches.size() > 1 ? getMaxInputPower() : getMaxInputVoltage();",
+    "fait": "Un seul hatch : 1 A compté ; deux ou plus : toute la puissance",
+    "ligne": 417
+  },
+  "C19265": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.mbtt.structure.decay_no_isotopes_in_chest=Do not insert isotopes into the super/quantum chest",
+    "fait": "Les isotopes ne vont pas dans le Super Chest",
+    "ligne": 2188
+  },
+  "C19266": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US.lang",
+    "extrait": "gt.mbtt.structure.decay_water_place_manually=The water is a one-time-cost to prime the machine, place manually",
+    "fait": "L’eau se pose à la main, une seule fois",
+    "ligne": 2187
+  },
+  "Q19250": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/DecayWarehouse-bLz_cD33RE24mtOb2aLxXg==.json",
+    "extrait": "stores a single type of radioactive isotope",
+    "fait": "Decay Warehouse : un seul isotope à la fois, décroissance même sans courant ; contenu perdu si le contrôleur est cassé",
+    "ligne": 20
+  },
+  "Q19251": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/WhatsintheBox-AAAAAAAAAAAAAAAAAAAHhQ==.json",
+    "extrait": "more efficient but comes at a much higher cost",
+    "fait": "Decay Warehouse : plus efficace que la Lead-Lined Box, bien plus cher ; la boîte accepte les tuyaux",
+    "ligne": 20
+  },
+  "C19267": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OrePrefixes.java",
+    "extrait": ".materialAmount(M * 9)",
+    "fait": "Une plaque dense contient 9 lingots",
+    "ligne": 841
+  },
+  "C19268": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/enums/OrePrefixes.java",
+    "extrait": ".materialAmount(M * 2)",
+    "fait": "Une Frame Box contient 2 lingots",
+    "ligne": 1710
   }
 }

@@ -374,5 +374,111 @@
         "retour"
       ]
     ]
+  },
+  "flux-graphene": {
+    "titre": "De l’Ethylene au Graphene",
+    "alt": "L’Ethylene devient Acetic Acid, qui fait le Vinyl Acetate puis le Polyvinyl Acetate d’un côté, et le Methyl Acetate de l’autre. Les deux se mélangent en Advanced Glue, qui transforme le Graphite et les wafers au phosphore en Graphene.",
+    "noeuds": {
+      "et": {
+        "t": "Ethylene",
+        "s": "7 000 L",
+        "g": "entree"
+      },
+      "me": {
+        "t": "Methanol",
+        "s": "3 000 L",
+        "g": "entree"
+      },
+      "aa": {
+        "t": "Acetic Acid",
+        "s": "5 000 L, circuit 8"
+      },
+      "va": {
+        "t": "Vinyl Acetate",
+        "s": "2 000 L, circuit 4"
+      },
+      "ma": {
+        "t": "Methyl Acetate",
+        "s": "3 000 L, circuit 2"
+      },
+      "pv": {
+        "t": "Polyvinyl Acetate",
+        "s": "2 160 L, circuit 1"
+      },
+      "gl": {
+        "t": "Advanced Glue",
+        "s": "Mixer, 5 000 L",
+        "g": "produit"
+      },
+      "gr": {
+        "t": "Graphite Dust",
+        "s": "64 par recette",
+        "g": "entree"
+      },
+      "wa": {
+        "t": "Phosphorus doped Wafer",
+        "s": "32 par recette",
+        "g": "entree"
+      },
+      "as": {
+        "t": "Assembler EV",
+        "s": "500 L de colle, 160 s"
+      },
+      "gn": {
+        "t": "Graphene Dust",
+        "s": "64 par recette",
+        "g": "sortie"
+      }
+    },
+    "liens": [
+      [
+        "et",
+        "aa"
+      ],
+      [
+        "et",
+        "va"
+      ],
+      [
+        "aa",
+        "va"
+      ],
+      [
+        "aa",
+        "ma"
+      ],
+      [
+        "me",
+        "ma"
+      ],
+      [
+        "va",
+        "pv"
+      ],
+      [
+        "pv",
+        "gl"
+      ],
+      [
+        "ma",
+        "gl"
+      ],
+      [
+        "gl",
+        "as"
+      ],
+      [
+        "gr",
+        "as"
+      ],
+      [
+        "wa",
+        "as"
+      ],
+      [
+        "as",
+        "gn"
+      ]
+    ]
   }
 }

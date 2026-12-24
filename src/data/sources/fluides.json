@@ -341,5 +341,33 @@
     "extrait": "It can store up to nine different fluids at once",
     "fait": "Valeur contredite par le code au tag 1.6.3 : 6 cuves",
     "ligne": 26
+  },
+  "C19336": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAE2FC.java",
+    "extrait": ".itemOutputs(AE2FC_FLUID_STORAGE_BUS).duration(15 * SECONDS).eut(TierEU.RECIPE_MV)",
+    "fait": "ME Fluid Storage Bus : 1 ME Storage Bus et 3 plaques de Lapis, Assembler MV",
+    "ligne": 404
+  },
+  "C19337": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptAE2FC.java",
+    "extrait": ".itemOutputs(AE2FC_EXPORTBUS).duration(3 * SECONDS).eut(TierEU.RECIPE_HV)",
+    "fait": "ME Fluid Export Bus : Assembler HV, avec un Formation Core et un Electric Piston LV ; l’Import Bus prend un Annihilation Core",
+    "ligne": 789
+  },
+  "C19338": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptCoreMod.java",
+    "extrait": ".itemOutputs(NHItemList.EngineeringProcessorFluidDiamondCore.get())",
+    "fait": "Fluid Processor Tier I : 1 Engineering Processor et 1 Fluid Circuit Tier I, Assembler EV",
+    "ligne": 829
+  },
+  "C19339": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptCoreMod.java",
+    "extrait": ".itemOutputs(NHItemList.EngineeringProcessorFluidEmeraldCore.get())",
+    "fait": "Fluid Processor Tier II : Assembler IV",
+    "ligne": 835
   }
 }

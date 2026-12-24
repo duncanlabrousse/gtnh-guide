@@ -1,0 +1,79 @@
+---
+import { TIERS, COILS } from '../lib/machines.mjs';
+const en = Astro.locals.starlightRoute.lang === 'en';
+const t = (fr: string, anglais: string) => (en ? anglais : fr);
+const nombres = [
+  ['eut', t('EU/t de la recette', 'Recipe EU/t'), 96, 1],
+  ['secondes', t('Durée de la recette, en secondes', 'Recipe duration, in seconds'), 93.15, 'any'],
+  ['quantite', t('Produits par recette', 'Products per recipe'), 1, 'any'],
+  ['voulu', t('Produits voulus par heure', 'Products wanted per hour'), 288, 'any'],
+] as const;
+const genres = [
+  ['simple', t('Machine simple', 'Single-block machine')],
+  ['multibloc', t('Multibloc ordinaire', 'Ordinary multiblock')],
+  ['parfait', t('Multibloc à overclock parfait (LCR…)', 'Perfect-overclock multiblock (LCR…)')],
+  ['four', 'Electric Blast Furnace'],
+];
+const hatches = [
+  ['un', t('1 hatch normale (1 A compté)', '1 normal hatch (1 A counted)')],
+  ['deux', t('2 hatches normales (4 A)', '2 normal hatches (4 A)')],
+  ['a4', t('1 hatch 4A', '1 4A hatch')],
+  ['a16', t('1 hatch 16A', '1 16A hatch')],
+];
+const lignes = [
+  ['nombre', t('Machines à construire', 'Machines to build')],
+  ['ticks', t('Durée réelle d’un cycle', 'Actual cycle time')],
+  ['lots', t('Recettes par cycle', 'Recipes per cycle')],
+  ['overclocks', t('Overclocks', 'Overclocks')],
+  ['parHeure', t('Produits par heure et par machine', 'Products per hour per machine')],
+  ['eutMachine', t('EU/t par machine', 'EU/t per machine')],
+  ['eutTotal', t('EU/t au total', 'Total EU/t')],
+  ['amperes', t('Ampères au total, à la tension choisie', 'Total amps, at the chosen voltage')],
+  ['euParProduit', t('EU par produit', 'EU per product')],
+];
+---
+<form class="calculateur machines not-content">
+  {nombres.map(([nom, texte, valeur, pas]) => <label>{texte} <input name={nom} type="number" inputmode="decimal" min="0" step={pas} value={valeur} /></label>)}
+  <label>{t('Type de machine', 'Machine type')} <select name="genre">{genres.map(([v, x]) => <option value={v}>{x}</option>)}</select></label>
+  <label>{t('Tier de la machine ou des hatches', 'Tier of the machine or its hatches')} <select name="tier">{TIERS.map((x, i) => i > 0 && <option value={i} selected={x === 'HV'}>{x}</option>)}</select></label>
+  <label data-pour="multibloc parfait four">Energy Hatches <select name="hatches">{hatches.map(([v, x]) => <option value={v}>{x}</option>)}</select></label>
+  <label data-pour="multibloc parfait">{t('Parallèles permis', 'Allowed parallels')} <input name="paralleles" type="number" inputmode="numeric" min="1" value="1" /></label>
+  <label data-pour="multibloc parfait">{t('Vitesse, en multiple (2 = deux fois plus vite)', 'Speed, as a multiple (2 = twice as fast)')} <input name="vitesse" type="number" inputmode="decimal" min="0" step="any" value="1" /></label>
+  <label data-pour="four">{t('Chaleur de la recette, en K', 'Recipe heat, in K')} <input name="chaleur" type="number" inputmode="numeric" min="0" value="1700" /></label>
+  <label data-pour="four">Coils <select name="coil">{COILS.map(([x, k], i) => <option value={i}>{`${x} (${k.toLocaleString(en ? 'en-GB' : 'fr-FR')} K)`}</option>)}</select></label>
+  <p class="avis-calcul" aria-live="polite"></p>
+  <dl aria-live="polite">{lignes.map(([cle, texte]) => <div><dt>{texte}</dt><dd data-cle={cle}>—</dd></div>)}</dl>
+</form>
+<script>
+  import { machines } from '../lib/machines.mjs';
+  const en = document.documentElement.lang === 'en';
+  const nb = (n: number, d = 1) => n.toLocaleString(en ? 'en-GB' : 'fr-FR', { maximumFractionDigits: d });
+  document.querySelectorAll<HTMLFormElement>('.calculateur.machines').forEach((f) => {
+    const champ = (n: string) => f.elements.namedItem(n) as HTMLInputElement;
+    const avis = f.querySelector('.avis-calcul')!;
+    const maj = () => {
+      const genre = champ('genre').value;
+      f.querySelectorAll<HTMLElement>('[data-pour]').forEach((l) => { l.hidden = !l.dataset.pour!.split(' ').includes(genre); });
+      const v = (n: string) => champ(n).valueAsNumber;
+      const r: Record<string, any> = machines({
+        genre, eut: v('eut'), secondes: v('secondes'), quantite: v('quantite'), voulu: v('voulu'),
+        tier: Number(champ('tier').value), hatches: champ('hatches').value,
+        paralleles: genre === 'four' ? 1 : v('paralleles'), vitesse: genre === 'four' ? 1 : v('vitesse'),
+        chaleur: v('chaleur'), coil: Number(champ('coil').value),
+      });
+      f.querySelectorAll<HTMLElement>('[data-cle]').forEach((e) => {
+        const k = e.dataset.cle!;
+        e.textContent = r.erreur ? '—' : k === 'ticks' ? `${nb(r.ticks / 20, 2)} s` : k === 'overclocks' && r.parfaits
+          ? `${r.overclocks} (${r.parfaits} ${en ? 'perfect' : r.parfaits > 1 ? 'parfaits' : 'parfait'})` : nb(r[k]);
+      });
+      const messages: Record<string, string> = en
+        ? { tension: 'This recipe needs a higher tier.', puissance: 'Not enough power: add a second hatch or go up a tier.', chaleur: `Not enough heat: this furnace reaches ${nb(r.chaleurFour ?? 0)} K.` }
+        : { tension: 'Cette recette demande un tier plus haut.', puissance: 'Puissance trop faible : ajoute une seconde hatch ou monte d’un tier.', chaleur: `Chaleur trop faible : ce four atteint ${nb(r.chaleurFour ?? 0)} K.` };
+      avis.textContent = r.erreur ? messages[r.erreur] : r.sousUnTick
+        ? (en ? 'The cycle hits the 1-tick floor. A multiblock then gains parallels, not counted here.' : 'Le cycle atteint le plancher de 1 tick. Un multibloc gagne alors des parallèles, non comptés ici.') : '';
+    };
+    f.addEventListener('input', maj);
+    f.addEventListener('submit', (e) => e.preventDefault());
+    maj();
+  });
+</script>

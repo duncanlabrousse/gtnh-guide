@@ -180,7 +180,7 @@ Un wafer donne 32 RAM,<Ref id="C7356" /> 16 NOR,<Ref id="C7360" /> 8 CPU,<Ref id
 
 ### Les wafers transformés
 
-- **NanoCPU Wafer** : 1 wafer de CPU, 16 Raw Carbon Fibre et 576 L de Molten Glowstone, 60 s, en EV.<Ref id="C7364 C7365 C7366 Q7216" />
+- **NanoCPU Wafer** : 1 wafer de CPU, 16 Raw Carbon Fibre et 576 L de Molten Glowstone, 60 s, en EV.<Ref id="C7364 C7365 C7366 Q7216" /> Ces 16 fibres coûtent 16 Carbon Dust et 36 L d'Epoxid.<Ref id="C19237" />
 - **QBit Wafer** : 1 NanoCPU Wafer, 1 Indium Gallium Phosphide Dust et 50 L de Radon, 60 s, en EV.<Ref id="C7297 C7367 C7368 C7369" />
 
 ## Cartes, composants et soudure
@@ -192,6 +192,43 @@ Un wafer donne 32 RAM,<Ref id="C7356" /> 16 NOR,<Ref id="C7360" /> 8 CPU,<Ref id
 | More Advanced Circuit Board | Quantum | Fiber-Reinforced Circuit Board, 12 Energetic Alloy Foil, 1 000 L d'Iron III Chloride, Cleanroom | <Ref id="C7218 C7379 C7380" /> |
 
 Une plaque de Polyethylene donne 1 Plastic Circuit Board. Une plaque de Polytetrafluoroethylene en donne 4, une de Polybenzimidazole 8.<Ref id="C7371 C7372 C7373" />
+
+### Les fibres et les cartes Quantum
+
+La More Advanced Circuit Board part d'une Fiber Reinforced Epoxid Sheet. Cette plaque se fait avec de la fibre de verre ou de la fibre de carbone, au choix.<Ref id="Q19231" />
+
+<Flux id="flux-fibres" legende="Deux fibres, une seule plaque. La fibre de carbone sert aussi au NanoCPU Wafer." />
+
+| Étape | Entrées | Sortie | Machine | Durée, tier |
+|---|---|---|---|---|
+| Borosilicate Glass | 1 Boron Dust, 7 Glass Dust | 8 lingots | Alloy Smelter | 20 s, LV<Ref id="C19230 C19231" /> |
+| Glass Fiber | 1 lingot de Borosilicate Glass | 8 | Wiremill, circuit 3 | 10 s, MV<Ref id="C19232" /> |
+| Raw Carbon Fibre | 4 Carbon Dust, 9 L d'Epoxid | 4 | Autoclave | 0,9 s, HV<Ref id="C19237 C19238" /> |
+| Fiber Reinforced Epoxid Sheet | 1 fibre, 144 L d'Epoxid | 1 | Chemical Bath | 12 s, LV<Ref id="C19234 C19235 C19236" /> |
+| Fiber-Reinforced Circuit Board | 1 plaque, 12 Aluminium Foil, 500 L de Sulfuric Acid | 1 | Chemical Reactor | 25 s, LV<Ref id="C19241 C19242 C19243" /> |
+| More Advanced Circuit Board | 1 carte, 12 Energetic Alloy Foil, 1 000 L d'Iron III Chloride | 1 | Chemical Reactor, Cleanroom | 90 s, LV<Ref id="C7379 C7380 C19244" /> |
+
+- **Boron** : passe du Borax à l'Electrolyzer. Le Borax vient des minerais de sel.<Ref id="Q19230" /> 23 Borax Dust contiennent 4 Boron Dust.<Ref id="C19245" />
+- **Extruder** : il fait aussi la Glass Fiber, mais son Extruder Shape (Wire) est marqué obsolète.<Ref id="C19233 C19246" /> Prends le Wiremill.
+- **Raw Carbon Fibre sans Epoxid** : avec 18 L de PTFE, 4 Carbon Dust n'en donnent que 2, en MV. Avec 36 L de Polyethylene, une seule, en LV.<Ref id="C19239 C19240" />
+
+**Laquelle choisir ?** La fibre de verre pour les cartes : elle coûte presque rien. Garde la fibre de carbone pour les NanoCPU Wafers, qui l'exigent.<Ref id="C7364" /> <Conseil />
+
+**Pour 64 cartes :**
+
+| Matière | Quantité | Calcul |
+|---|---|---|
+| Boron Dust, Glass Dust | 1 et 7 | 8 lingots × 8 = 64 Glass Fiber |
+| Ou Carbon Dust | 64, et 144 L d'Epoxid | 16 passages × 4 |
+| Epoxid | 9 216 L | 64 × 144 L |
+| Aluminium Foil | 768 | 64 × 12 |
+| Sulfuric Acid | 32 000 L | 64 × 500 L |
+| Energetic Alloy Foil | 768 | 64 × 12 |
+| Iron III Chloride | 64 000 L | 64 × 1 000 L |
+
+Le vrai coût est l'Epoxid : lance [sa ligne](/lignes/plastiques/) d'abord. En LV, les 64 plaques prennent 12 min 48 s de Chemical Bath. *Calcul : 64 × 12 s = 768 s.* En EV, arrête-toi aux plaques : ces cartes servent à la famille Quantum, en IV.<Ref id="Q17403" />
+
+### Composants SMD et soudure
 
 Les composants SMD se font à l'Assembler, **tous avec le circuit 3**, en HV.
 

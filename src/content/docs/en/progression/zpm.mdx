@@ -9,6 +9,7 @@ import Conseil from '../../../../components/Conseil.astro';
 import Flux from '../../../../components/Flux.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
+import Schema from '../../../../components/Schema.astro';
 
 ## In short
 
@@ -178,11 +179,22 @@ The controller takes 4 UV circuits, 1 superdense Europium plate, 2 ZPM Field Gen
 
 *Math: 33 × 4 = 132 LuV circuits, 66 MV Field Generators and 66 Neutron Reflectors.*
 
-*Math: 48 PPIC wafers = 3,072 Indium Gallium Phosphide and 69,120 L of Sunnarium. At 90 s per NPIC engraving, 48 wafers take 72 min on a machine without overclock.*<Ref id="C4686" />
+*Math: 48 PPIC wafers = 3,072 Indium Gallium Phosphide and 69,120 L of Sunnarium. At 90 s per NPIC engraving, 48 wafers take 72 min on a machine without overclock.*<Ref id="C4686" /> For large volumes, the [beamline](/en/avance/beamline/) gives 64 PPIC wafers per Europium wafer.<Ref id="C19459 C19466" />
 
 **Netherite becomes a bottleneck.** A plate takes one bonded nanoparticle, a block takes nine, and four foils take just one.<Ref id="C17522 C17524 C17523" /> The HIP Unit takes 4 blocks, with 64 ingots of Enriched Naquadah and 256 of Incoloy-903.<Ref id="C17525 C17527 C17526" />
 
 *Math: 108 (casings) + 36 (HIP) + 16 (64 foils) = 160 nanoparticles, so 4.4 times the LuV Dense Netherite Plate, which takes 36.*<Ref id="C4459" /> Keep the Netherite line running for the whole tier. <Conseil />
+
+### The HIP Unit
+
+HIP stands for Hot Isostatic Pressurization: hot compression.
+
+<Schema id="zpm-hip-unit" legende="The cutaway keeps the back half. Both buses are on the sides of the chamber, facing the columns." />
+
+- **Size**: 15 × 10 × 7.<Ref id="C19510" /> You need at least 95 casings, 60 Compression Pipe Casings, 30 coils, 22 glass, 12 Coolant Ducts and 12 Heating Ducts.<Ref id="C19511 C19512 C19513 C19514 C19515" />
+- **Energy Hatch, maintenance and Heat Sensor Hatch** replace Electric Compressor Casings.<Ref id="C19516" />
+- **Input Bus, Output Bus and Input Hatch** replace Compression Pipe Casings, only on the left and right sides of the chamber.<Ref id="C19517" />
+- **Mistake to avoid**: placing a bus on the Compression Pipe Casings of the front or back face. It's the same block, but it doesn't accept a bus there.<Ref id="C19517" />
 
 ### Starting with 10 Energy Hatches
 

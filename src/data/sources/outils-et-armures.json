@@ -915,5 +915,103 @@
     "extrait": "This upgrade allows unlimited range.",
     "fait": "Infinity Booster Card : portée illimitée",
     "ligne": 24
+  },
+  "C19270": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "item.metaitem.25.desc=Allows a Prototype Matter Manipulator to remove blocks",
+    "fait": "Excavation Manipulator Upgrade : le Prototype peut retirer des blocs",
+    "ligne": 36
+  },
+  "C19271": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/java/com/recursive_pineapple/matter_manipulator/common/items/manipulator/ItemMatterManipulator.java",
+    "extrait": "ImmutableList.of(MMUpgrades.Mining, MMUpgrades.Speed, MMUpgrades.PowerEff),",
+    "fait": "Seul le Prototype accepte l’Excavation Manipulator Upgrade",
+    "ligne": 184
+  },
+  "C19272": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.foil, Materials.VibrantAlloy, 16),",
+    "fait": "Blank Manipulator Upgrade : 16 Vibrant Alloy Foil, 8 Titanium Plates, 16 Gold Foil, 2 circuits EV",
+    "ligne": 466
+  },
+  "C19273": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": ".fluidInputs(Materials.SolderingAlloy.getMolten(INGOTS * 8)).itemOutputs(MMItemList.UpgradeBlank.get(1))",
+    "fait": "Blank Manipulator Upgrade : 1 152 L de Soldering Alloy ; Assembler HV, 10 s",
+    "ligne": 470
+  },
+  "C19274": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": "getModItem(Thaumcraft.ID, \"FocusExcavation\"), // excavation focus",
+    "fait": "Excavation Manipulator Upgrade : Blank Upgrade, 8 Casings et 8 Screws de Thaumium, Wand Focus: Excavation, bois de baguette Greatwood, Primal Charm",
+    "ligne": 479
+  },
+  "C19275": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/scripts/ScriptMatterManipulator.java",
+    "extrait": ".itemOutputs(MMItemList.UpgradePrototypeMining.get(1)).eut(TierEU.RECIPE_HV).duration(10 * SECONDS)",
+    "fait": "Excavation Manipulator Upgrade : 1 152 L de Shadow Metal ; Assembler HV, 10 s",
+    "ligne": 483
+  },
+  "C19276": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "mm.upgrade.hint=Craft together with one of the following manipulators to install this upgrade",
+    "fait": "Une amélioration s’installe en la craftant avec le Manipulator",
+    "ligne": 42
+  },
+  "C19277": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "3. It inserts into the player's inventory",
+    "fait": "Blocs retirés : réseau ME, uplink, inventaire, puis au sol",
+    "ligne": 141
+  },
+  "C19278": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "mm.gui.remove_all=Remove All",
+    "fait": "Menu Set Remove Mode : Remove None, Remove Replaceable, Remove All",
+    "ligne": 55
+  },
+  "C19279": {
+    "depot": "mattermanipulator",
+    "fichier": "README.md",
+    "extrait": "hold shift + right click for 10 ticks",
+    "fait": "Démarrage : Maj et clic droit maintenus ; pas d’annulation",
+    "ligne": 123
+  },
+  "Q19270": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/BuildingBetterBa-AAAAAAAAAAAAAAAAAAAADQ==/ExcavationUpgrad-Avz75EgSTdG48xI3HPGUMA==.json",
+    "extrait": "the ability to remove blocks quickly",
+    "fait": "Excavation Upgrade : creuser vite de grands volumes",
+    "ligne": 24
+  },
+  "C19290": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "item.metaitem.26.desc=Doubles manipulator place rate",
+    "fait": "Auxiliary Teleporter Manipulator Upgrade : vitesse doublée",
+    "ligne": 38
+  },
+  "C19291": {
+    "depot": "mattermanipulator",
+    "fichier": "src/main/resources/assets/matter-manipulator/lang/en_US.lang",
+    "extrait": "item.metaitem.27.desc=Reduces manipulator power usage by 50%",
+    "fait": "Adaptive Wiring Harness Manipulator Upgrade : consommation réduite de moitié",
+    "ligne": 40
+  },
+  "C19292": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/items/armor/MechArmorAugmentRegistries.java",
+    "extrait": "Cloak(ItemList.Augment_Cloak, new AugmentBuilder()",
+    "fait": "Augments Cloak, Magnet et Haste : enregistrés ici, aucune recette dans GT5-Unofficial ni NewHorizonsCoreMod",
+    "ligne": 556
   }
 }

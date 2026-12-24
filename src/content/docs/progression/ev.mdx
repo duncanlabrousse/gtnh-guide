@@ -7,6 +7,7 @@ import Recommande from '../../../components/Recommande.astro';
 import AEviter from '../../../components/AEviter.astro';
 import Conseil from '../../../components/Conseil.astro';
 import Flux from '../../../components/Flux.astro';
+import Schema from '../../../components/Schema.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
 
@@ -78,7 +79,7 @@ Un Energy Hatch EV et un Dynamo Hatch EV prennent chacun 2 Extreme Voltage Coils
 9. **Construis la ligne Nano.** Commande les 8 Nano Mainframes à AE2.<Ref id="Q4004" />
 10. **Assemble la fusée.** Récupère d'abord le plan dans un donjon lunaire.<Ref id="Q4020" />
 11. **Mine Mars.** Rapporte le Desh en priorité : la fusée suivante en demande.<Ref id="Q4008" />
-12. **Remplis les stocks** de la section « Stocks à constituer », puis coche la checklist.
+12. **Lance le Graphene**, puis remplis les stocks de la section « Stocks à constituer ». Coche ensuite la checklist.
 
 ## Machines et multiblocs qui comptent
 
@@ -134,11 +135,37 @@ Le vrai verrou est le Circuit Assembler EV. Remonte sa chaîne :
 
 **Après Mars, passe à la boucle de Radon.** Il faut du Plutonium 239 et de l'Uranium 238.<Ref id="Q17400" /> Au Large Chemical Reactor, 64 Plutonium Ingots, 1 Uranium Dust et 8 000 L d'air donnent 800 L de Radon en 75 s. Le Plutonium revient en poudre : refonds-le.<Ref id="C17400" /> Lance-la avant l'IV, qui consomme beaucoup de Radon. <Conseil />
 
-Il te faut aussi de l'Epoxid pour les cartes.<Ref id="Q4014" /> Voir [Plastiques](/lignes/plastiques/) et [Circuits et cleanroom](/lignes/circuits-et-cleanroom/).
+### Où faire décroître le Radium
+
+| | Lead-Lined Box | Decay Warehouse |
+|---|---|---|
+| Capacité | 15 Radium, un par case<Ref id="C19251 C19252" /> | 10 000 avec un Super Chest I<Ref id="C19259 C419 Q19250" /> |
+| Durée | 75 minutes par charge<Ref id="Q4006" /> | La moitié du stock en 4 min 41<Ref id="C19260 C19261" /> |
+| Énergie | Aucune | 512 EU/t pendant 1 s, par objet entré ou sorti<Ref id="C19263" /> |
+| Recette | Assembler MV, avec 9 Dense Lead Plates<Ref id="C19253" /> | Contrôleur à l'Assembler EV, casings en **IV**<Ref id="C19255 C19257" /> |
+
+*Calcul de la capacité : 4 000 000 d'objets ÷ 400 = 10 000. Demi-vie : 90 000 ticks ÷ 320 = 281 s. En 18 min 45, soit quatre demi-vies, 94 % du stock a décru.*
+
+**En EV, prends des Lead-Lined Boxes.** Elles acceptent les tuyaux.<Ref id="Q19251" /> Une charge de 15 donne 2 160 L de Radon, donc 8 Quantum Eyes.<Ref id="C4020" /> *Calcul : 15 × 144 L.* L'Electrolyzer HV met 90 s par poudre.<Ref id="C19254" /> Pour aller plus vite, ajoute des boîtes. <Conseil />
+
+**Le Decay Warehouse attend l'IV**, même si sa quête s'ouvre en EV. Ses casings demandent un Assembler IV.<Ref id="C19257" /> Il en faut jusqu'à 52, plus un pour le contrôleur, à 6 Dense Lead Plates et 1 Tungstensteel Frame Box pièce.<Ref id="C19258 C19256" /> *Calcul : 53 × 6 + 4 = 322 plaques denses, soit 2 898 lingots de Lead, et 53 × 2 = 106 lingots de Tungstensteel.*<Ref id="C19267 C19268" /> Ne le construis que si tu tamises beaucoup de Radium. Sinon, la boucle de Plutonium suffit. <Conseil />
+
+<Schema id="ev-decay-warehouse" legende="Vue de face, contrôleur au sud. Les bus et les hatches peuvent remplacer n'importe quel casing." />
+
+1. Monte les casings, avec le Super Chest au centre de l'étage du milieu.<Ref id="C19258" />
+2. Verse l'eau à la main : 17 blocs, une seule fois.<Ref id="C19258 C19266" />
+3. Pose un Input Bus, un Output Bus, une Maintenance Hatch et l'énergie. Un hatch EV, ou deux HV, laissent passer 3 objets par seconde. **Un seul hatch HV n'en laisse passer aucun.**<Ref id="C19262 C19264" /> *Calcul : 0,95 × 2 048 ÷ 512 = 3,8, arrondi à 3 ; 0,95 × 512 ÷ 512 = 0,95, arrondi à 0.*
+4. Mets le Radium dans l'Input Bus, jamais dans le Super Chest.<Ref id="C19265" />
+
+Il ne garde qu'un isotope à la fois, et la décroissance continue sans courant. Si tu casses le contrôleur, tout le contenu est perdu.<Ref id="Q19250" />
 
 :::caution[Radium]
 Sans protection complète, le Radium te donne des malus. Porte la tenue Hazmat et range-le dans une Lead-Lined Box.<Ref id="Q4006" />
 :::
+
+### Les cartes
+
+Il te faut aussi de l'Epoxid pour les cartes.<Ref id="Q4014" /> Voir [Plastiques](/lignes/plastiques/) et [Circuits et cleanroom](/lignes/circuits-et-cleanroom/).
 
 ## Titane
 
@@ -234,6 +261,8 @@ Un seul EBF en recette EV tire 1 920 EU/t.<Ref id="C2054" /> Vise d'abord de quo
 - **Tu brûles du diesel** : va vers la Large Combustion Engine. <Conseil />
 - **Tu brûles du Benzene ou du gaz** : va vers la turbine. En milieu d'EV, le Nitrobenzene fait plus que tripler l'énergie de ton Benzene.<Ref id="Q4035" />
 
+<Schema id="ev-combustion-engine" legende="Input Hatches : contre les Titanium Gear Box Casings. Maintenance et muffler : sur un Stable Titanium Machine Casing qui n'en touche pas. Garde au moins 10 de ces casings en titane, et l'air libre devant les 8 Engine Intake Casings." />
+
 **Transition vers l'IV.** L'Extreme Combustion Engine remplace le titane par du Tungstensteel. Elle n'accepte que du High Octane Gasoline et tourne avec du Liquid Oxygen, pour près de 4 A IV.<Ref id="Q4037" /> Pour lisser la consommation, monte un Lapotronic Supercapacitor.<Ref id="Q4047" /> Détails : [Quelle énergie choisir](/energie/choisir/) et [Gaz et turbines](/energie/gaz-et-turbines/).
 
 ## Réseau AE2
@@ -261,7 +290,7 @@ Les seuils sont des avis de joueur <Conseil />. Un Level Maintainer a 5 lignes e
 | Workstation, puis Nano Assembly | 16 | Machines EV |
 | Moteurs, pompes et conveyors EV | 8 | Évite les longues commandes |
 
-Laisse les Nano Mainframes, l'Indium et le HSS-G en commande à la main au début. Un Level Maintainer demande un CPU libre : garde-lui-en un.<Ref id="C1003" />
+Laisse les Nano Mainframes et le HSS-G en commande à la main au début. L'Indium a sa propre ligne, petite et continue : voir [les stocks](#stocks-à-constituer-avant-liv). Un Level Maintainer demande un CPU libre : garde-lui-en un.<Ref id="C1003" />
 
 ## Cultures et abeilles utiles
 
@@ -280,14 +309,26 @@ Côté abeilles, celle du Titanium se croise à partir d'Aluminium et de Redston
 | Matière | Quantité | Pourquoi |
 |---|---|---|
 | Tungstensteel Ingot | 64 au minimum<Ref id="Q4043" /> | 8 plaques par IV Machine Casing<Ref id="C4001" /> |
-| Graphene | 2 stacks de poudre <Conseil /> | Moteurs IV<Ref id="Q4012 C4048" /> |
+| Graphene | 2 stacks de poudre <Conseil /> | 8 moteurs IV<Ref id="Q4012 C4048" />, voir [plus bas](#graphene) |
 | Tungsten Ingot | 64 <Conseil /> | Câbles des moteurs IV,<Ref id="C4048" /> à gainer de Polyphenylene Sulfide<Ref id="Q4013" /> |
 | Platinum Residue | Tout garder | Rhodium, Ruthenium, Osmium et Iridium en IV<Ref id="Q4010" /> |
-| Indium | Une production lente et continue | Grosse demande plus tard<Ref id="Q4011" /> |
-| Fiber Reinforced Epoxid Sheet | 64 <Conseil /> | Cartes de la ligne de circuits IV<Ref id="Q17403" /> |
+| Indium | Une ligne continue, 5 à 10 par heure <Conseil /> | Grosse demande plus tard : la quête conseille de l'automatiser au plus vite<Ref id="Q4011" /> |
+| Fiber Reinforced Epoxid Sheet | 64 <Conseil /> | Cartes de la ligne de circuits IV,<Ref id="Q17403" /> voir [les fibres](/lignes/circuits-et-cleanroom/) |
 | Desh | Autant que possible | Fusée suivante<Ref id="Q4008" /> |
 
 *Calcul : 64 Tungstensteel Ingots × 125 s<Ref id="C4005" /> = 8 000 s, environ 2 h 13 dans un EBF sans overclock.* Garde bien le résidu de platine : il contient l'Iridium, et l'Emitter IV en prend 4 tiges.<Ref id="Q4010 C4049" />
+
+**Indium.** Rien ne te presse d'en stocker beaucoup en EV, mais lance la ligne dès que ton Aluminium suit. Garde-la à bas débit, avec un plafond de stock. <Conseil /> Le calcul complet est dans [Quoi automatiser](/methode/automatiser/).
+
+### Graphene
+
+Tu peux le lancer dès que tu as un Assembler EV. La recette prend 64 Graphite Dust, 32 Phosphorus doped Wafers et 500 L d'Advanced Glue, pour 64 Graphene Dust en 160 s.<Ref id="C19200 C19201 C19202 C19203" />
+
+- **Pour 2 stacks** : 128 Graphite Dust, 64 wafers (2 boules au phosphore) et 1 000 L de colle.<Ref id="C7318" /> *Calcul : 2 recettes.*
+- **Ce que ça couvre** : 8 moteurs IV. *Calcul : un moteur prend 4 fils 4x, à 4 poudres chacun, donc 16 ; 128 ÷ 16 = 8.*<Ref id="C4048 C19250" />
+- **La colle** : un seul mélange en donne 5 000 L, assez pour 10 recettes.<Ref id="C19206" /> Elle part de l'Ethylene.
+
+Toute la chimie, étape par étape, est dans [Plastiques](/lignes/plastiques/).
 
 ## Checklist « prêt pour l'IV »
 

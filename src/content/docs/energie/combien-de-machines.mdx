@@ -1,0 +1,42 @@
+---
+title: Combien de machines ?
+description: "Calculateur GregTech : de la recette au nombre de machines, avec l'overclock, les parallèles, les EU/t et les ampères."
+---
+
+import Calculateur from '../../../components/CalculateurMachines.astro';
+import Conseil from '../../../components/Conseil.astro';
+import Ref from '../../../components/Ref.astro';
+import Sources from '../../../components/Sources.astro';
+
+Recopie la recette depuis NEI, sans overclock, puis choisis ta machine. Les valeurs de départ sont celles des plaques denses de Lead, l'exemple de [Agrandir un atelier GregTech](/ae2/agrandir-un-atelier/).
+
+<Calculateur />
+
+## Remplir le calculateur
+
+- **EU/t et durée** : ceux de la recette dans NEI, pas ceux de ta machine.
+- **Produits par recette** : le nombre d'objets rendus, ou les litres pour un fluide.
+- **Produits voulus par heure** : *exemple, 72 plaques en 15 minutes font 288 par heure.*
+- **Parallèles et vitesse** : ils sont dans l'infobulle du contrôleur. Laisse 1 si elle n'en parle pas.
+- **Energy Hatches** : une seule hatch normale ne compte que pour 1 A. Deux hatches comptent pour 4 A.<Ref id="C12030 C12031" />
+
+## Comment c'est calculé
+
+- **Overclock** : chaque tier multiplie les EU/t par 4 et divise la durée par 2.<Ref id="C12020 C12021" /> En overclock parfait, la durée est divisée par 4.<Ref id="C12022" />
+- **Machine simple** : l'overclock part de la tension de la machine.<Ref id="C18716" /> Une recette ULV compte comme LV.<Ref id="C7453" />
+- **Multibloc** : la puissance sert d'abord aux parallèles, puis à l'overclock avec le reste.<Ref id="C8204 C8205" />
+- **Tension** : un multibloc accepte une recette d'un tier de plus que ses hatches, si la puissance suffit.<Ref id="C12034" />
+- **Electric Blast Furnace** : la chaleur vient des coils, plus 100 K par tier d'énergie au-dessus du MV.<Ref id="C2043" /> Chaque tranche de 1 800 K en trop rend un overclock parfait,<Ref id="C12023" /> et chaque tranche de 900 K retire 5 % d'énergie.<Ref id="C6650" />
+
+## Ce qu'il ne compte pas
+
+- Les pertes dans les câbles, l'entretien et les pauses entre deux recettes.
+- Le temps qu'AE2 met à livrer les ingrédients.
+- Les machines aux règles propres : fusion, Assembly Line, TecTech.
+- Les chances de sortie. Pour un produit à 50 %, double la quantité voulue.
+
+Prends une machine de plus que le résultat quand il tombe juste. <Conseil /> Pour la suite, vois [Comprendre l'énergie](/energie/comprendre/) et [Alimentation](/montages/alimentation/).
+
+## Sources
+
+<Sources />

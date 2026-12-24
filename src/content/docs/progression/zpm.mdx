@@ -9,6 +9,7 @@ import Conseil from '../../../components/Conseil.astro';
 import Flux from '../../../components/Flux.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
+import Schema from '../../../components/Schema.astro';
 
 ## En bref
 
@@ -178,11 +179,22 @@ Le controller prend 4 circuits UV, 1 plaque superdense d'Europium, 2 ZPM Field G
 
 *Calcul : 33 × 4 = 132 circuits LuV, 66 Field Generators MV et 66 Neutron Reflectors.*
 
-*Calcul : 48 wafers PPIC = 3 072 Indium Gallium Phosphide et 69 120 L de Sunnarium. À 90 s la gravure NPIC, 48 wafers prennent 72 min sur une machine sans overclock.*<Ref id="C4686" />
+*Calcul : 48 wafers PPIC = 3 072 Indium Gallium Phosphide et 69 120 L de Sunnarium. À 90 s la gravure NPIC, 48 wafers prennent 72 min sur une machine sans overclock.*<Ref id="C4686" /> Pour de gros volumes, la [beamline](/avance/beamline/) donne 64 wafers PPIC par wafer d'Europium.<Ref id="C19459 C19466" />
 
 **La Netherite devient un goulot.** Une plaque prend une nanoparticule liée, un bloc neuf, et quatre feuilles une seule.<Ref id="C17522 C17524 C17523" /> La HIP Unit prend 4 blocs, avec 64 lingots d'Enriched Naquadah et 256 d'Incoloy-903.<Ref id="C17525 C17527 C17526" />
 
 *Calcul : 108 (casings) + 36 (HIP) + 16 (64 feuilles) = 160 nanoparticules, soit 4,4 fois la Dense Netherite Plate du LuV, qui en prend 36.*<Ref id="C4459" /> Garde la ligne de Netherite en marche pendant tout le tier. <Conseil />
+
+### La HIP Unit
+
+HIP veut dire Hot Isostatic Pressurization : compression à chaud.
+
+<Schema id="zpm-hip-unit" legende="La coupe garde la moitié arrière. Les deux bus sont sur les côtés de la chambre, face aux colonnes." />
+
+- **Taille** : 15 × 10 × 7.<Ref id="C19510" /> Il faut 95 casings au moins, 60 Compression Pipe Casings, 30 bobines, 22 verres, 12 Coolant Ducts et 12 Heating Ducts.<Ref id="C19511 C19512 C19513 C19514 C19515" />
+- **Energy Hatch, maintenance et Heat Sensor Hatch** remplacent des Electric Compressor Casings.<Ref id="C19516" />
+- **Input Bus, Output Bus et Input Hatch** remplacent des Compression Pipe Casings, seulement sur les côtés gauche et droit de la chambre.<Ref id="C19517" />
+- **Erreur à éviter** : poser un bus sur les Compression Pipe Casings de la face avant ou arrière. C'est le même bloc, mais il n'accepte pas de bus à cet endroit.<Ref id="C19517" />
 
 ### Démarrer avec 10 Energy Hatches
 

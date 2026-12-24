@@ -1,0 +1,73 @@
+{
+  "zpm-hip-unit": {
+    "alt": "Une HIP Unit de 15 blocs de large, 10 de haut et 7 de profondeur. La chambre ronde est au centre, avec le contrôleur en bas de la face avant. Une colonne à conduits se dresse de chaque côté : Coolant Ducts à gauche, Heating Ducts à droite. La coupe montre les bobines, les Compression Pipe Casings latéraux et les deux bus posés dessus.",
+    "symboles": {
+      "A": "verre",
+      "B": "casing",
+      "C": "casing",
+      "D": "casing",
+      "F": "coil",
+      "G": "casing",
+      "H": "casing",
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "n": "hatch-energie:s",
+      "t": "maintenance:s",
+      "i": "bus-entree:o",
+      "o": "bus-sortie:e"
+    },
+    "noms": {
+      "A": "Verre",
+      "B": "Electric Compressor Casing",
+      "C": "Coolant Duct",
+      "D": "Heating Duct",
+      "G": "Compression Pipe Casing",
+      "H": "Compression Pipe Casing",
+      "K": "Hot Isostatic Pressurization Unit",
+      "t": "Heat Sensor Hatch"
+    },
+    "vues": [
+      {
+        "titre": "La machine entière : 15 × 10 × 7",
+        "etages": [
+          ["......BBB......", ".....BBBBB.....", ".B..BBBBBBB..B.", "BBB.BBBBBBB.BBB", ".B..BBBBBBB..B.", ".....BBBBB.....", "......mKn......"],
+          ["......HHH......", ".....B...B.....", ".A..BF...FB..A.", "A.A.BF...FB.A.A", ".A..BF...FB..A.", ".....B...B.....", "......HHH......"],
+          ["......HAH......", ".....B...B.....", ".A..GF...FG..A.", "A.A.GF...FG.A.A", ".A..GF...FG..A.", ".....B...B.....", "......HAH......"],
+          ["......HAH......", ".....B...B.....", ".B..GF...FG..B.", "BBB.iF...Fo.BBB", ".B..GF...FG..B.", ".....B...B.....", "......HAH......"],
+          ["......HAH......", ".....B...B.....", "....GF...FG....", ".C..GF...FG..D.", "....GF...FG....", ".....B...B.....", "......HAH......"],
+          ["......HHH......", ".....B...B.....", "....BF...FB....", ".C..BF...FB..D.", "....BF...FB....", ".....B...B.....", "......HHH......"],
+          ["......BBB......", ".....BBBBB.....", "....BBBBBBB....", ".C..BBBBBBB..D.", "....BBBBBBB....", ".....BBBBB.....", "......BtB......"],
+          ["...............", "......HHH......", ".....HHHHH.....", ".C...HHHHH...D.", ".....HHHHH.....", "......HHH......", "..............."],
+          ["...............", "...............", "...............", ".C....C.D....D.", "...............", "...............", "..............."],
+          ["...............", "...............", "...............", ".CCCCCC.DDDDDD.", "...............", "...............", "..............."]
+        ],
+        "etiquettes": [
+          {"x": 2.5, "y": 10.6, "z": 3.5, "texte": "Coolant Ducts"},
+          {"x": 12.5, "y": 10.6, "z": 3.5, "texte": "Heating Ducts"},
+          {"x": 7.5, "y": 0.5, "z": 7.8, "texte": "Contrôleur"}
+        ]
+      },
+      {
+        "titre": "Coupe au milieu : bobines et bus",
+        "etages": [
+          ["......BBB......", ".....BBBBB.....", ".B..BBBBBBB..B.", "BBB.BBBBBBB.BBB"],
+          ["......HHH......", ".....B...B.....", ".A..BF...FB..A.", "A.A.BF...FB.A.A"],
+          ["......HAH......", ".....B...B.....", ".A..GF...FG..A.", "A.A.GF...FG.A.A"],
+          ["......HAH......", ".....B...B.....", ".B..GF...FG..B.", "BBB.iF...Fo.BBB"],
+          ["......HAH......", ".....B...B.....", "....GF...FG....", ".C..GF...FG..D."],
+          ["......HHH......", ".....B...B.....", "....BF...FB....", ".C..BF...FB..D."],
+          ["......BBB......", ".....BBBBB.....", "....BBBBBBB....", ".C..BBBBBBB..D."],
+          ["...............", "......HHH......", ".....HHHHH.....", ".C...HHHHH...D."],
+          ["...............", "...............", "...............", ".C....C.D....D."],
+          ["...............", "...............", "...............", ".CCCCCC.DDDDDD."]
+        ],
+        "etiquettes": [
+          {"x": 4.5, "y": 3.6, "z": 4.3, "texte": "Input Bus"},
+          {"x": 10.5, "y": 3.6, "z": 4.3, "texte": "Output Bus"},
+          {"x": 7.5, "y": 5, "z": 3.6, "texte": "30 bobines"}
+        ],
+        "angle": [-0.25, 0.35]
+      }
+    ]
+  }
+}

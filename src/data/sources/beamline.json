@@ -1,0 +1,751 @@
+{
+  "C19400": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESourceChamber.java",
+    "extrait": ".addCasing(\"56\", Casings.ShieldedAcceleratorCasing.getLocalizedName(), false)",
+    "fait": "Source Chamber : 56 Shielded Accelerator Casings",
+    "ligne": 147
+  },
+  "C19401": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESourceChamber.java",
+    "extrait": ".addCasing(\"52\", LanthItemList.SHIELDED_ACCELERATOR_GLASS.getLocalizedName(), false)",
+    "fait": "Source Chamber : 52 Shielded Accelerator Glass",
+    "ligne": 148
+  },
+  "C19402": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESourceChamber.java",
+    "extrait": ".addCasing(\"16\", LanthItemList.ELECTRODE_CASING.getLocalizedName(), false)",
+    "fait": "Source Chamber : 16 Electrode Casings",
+    "ligne": 149
+  },
+  "C19403": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESourceChamber.java",
+    "extrait": ".addEnergyHatch(\"1\", StatCollector.translateToLocal(\"gt.mbtt.structure.any_front_bottom_casing\"), 3)",
+    "fait": "Source Chamber : 1 Energy Hatch, bas de la face avant",
+    "ligne": 151
+  },
+  "C19404": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESourceChamber.java",
+    "extrait": "maxMaterialEnergy * (1 - Math.pow(1.001, -(metadata.energyRatio) * (tVoltageMaxTier - tRecipe.mEUt))),",
+    "fait": "Source Chamber : l’énergie du faisceau suit l’écart entre la tension du hatch et celle de la recette",
+    "ligne": 204
+  },
+  "C19405": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": ".addCasing(\"325-1285\", Casings.ShieldedAcceleratorCasing.getLocalizedName(), false)",
+    "fait": "LINAC : 325 à 1 285 Shielded Accelerator Casings",
+    "ligne": 185
+  },
+  "C19406": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": ".addCasing(\"148-852\", LanthItemList.COOLANT_DELIVERY_CASING.getLocalizedName(), false)",
+    "fait": "LINAC : 148 à 852 Coolant Delivery Casings",
+    "ligne": 186
+  },
+  "C19407": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": ".addCasing(\"156-732\", LanthItemList.ELECTRODE_CASING.getLocalizedName(), false)",
+    "fait": "LINAC : 156 à 732 Electrode Casings",
+    "ligne": 187
+  },
+  "C19408": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": ".addCasing(\"127-703\", LanthItemList.SHIELDED_ACCELERATOR_GLASS.getLocalizedName(), false)",
+    "fait": "LINAC : 127 à 703 Shielded Accelerator Glass",
+    "ligne": 188
+  },
+  "C19409": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": ".addCasing(\"56-312\", Casings.SuperconductingCoilBlock.getLocalizedName(), false)",
+    "fait": "LINAC : 56 à 312 Superconducting Coil Blocks",
+    "ligne": 189
+  },
+  "C19410": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": ".addChannel(GTStructureChannels.STRUCTURE_LENGTH.get(), 19, 83)",
+    "fait": "LINAC : longueur de 19 à 83 blocs",
+    "ligne": 124
+  },
+  "C19411": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": "float machineEnergy = (float) Math.max((this.length - 1) / 4.0 * Math.pow(voltage, 1.0 / 3.0), 50);",
+    "fait": "LINAC : l’énergie croît avec la longueur et la racine cubique des EU/t",
+    "ligne": 244
+  },
+  "C19412": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": "inputEnergy = Math.min(inputEnergy, 7500); // Does not scale past 7500 keV, prevents double LINAC issue",
+    "fait": "LINAC : au-delà de 7 500 keV en entrée, plus aucun gain",
+    "ligne": 245
+  },
+  "C19413": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": "this.outputEnergy = (float) Math.pow(10, 1 + inputEnergy / inputParticle.maxSourceEnergy()) * machineEnergy;",
+    "fait": "LINAC : énergie de sortie",
+    "ligne": 246
+  },
+  "C19414": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": "float machineFocus = ((-0.9f) * (this.length - 1) * tempFactor) + 110;",
+    "fait": "LINAC : le focus propre baisse avec la longueur et la chaleur du coolant",
+    "ligne": 250
+  },
+  "C19415": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": "this.outputFocus = (inputFocus > machineFocus) ? ((inputFocus + machineFocus) / 2)",
+    "fait": "LINAC : focus de sortie, moyenne du faisceau et de la machine",
+    "ligne": 252
+  },
+  "C19416": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": "final int fluidConsumed = 1000 * (this.length);",
+    "fait": "LINAC : 1 000 L de coolant par bloc de longueur et par seconde",
+    "ligne": 257
+  },
+  "C19417": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": "this.doRandomMaintenanceDamage();",
+    "fait": "LINAC : sans coolant, une panne de maintenance puis l’arrêt",
+    "ligne": 212
+  },
+  "C19418": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": "stopMachine(SimpleShutDownReason.ofCritical(\"gtnhlanth.noaccel\"));",
+    "fait": "LINAC : une particule neutre arrête la machine",
+    "ligne": 229
+  },
+  "C19419": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTELINAC.java",
+    "extrait": "this.lEUt = (int) ((this.mEnergyHatches.size() == 1) ? -GTValues.VP[(int) this.getInputVoltageTier()]",
+    "fait": "LINAC : consommation selon le nombre d’Energy Hatches",
+    "ligne": 239
+  },
+  "C19420": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gtnhlanth/lang/en_US.lang",
+    "extrait": "gtnhlanth.tt.linac.structure.hatch_pos=Any bottom edge casing 3-8 blocks from front",
+    "fait": "LINAC : Energy et Maintenance Hatches sur les arêtes du bas, blocs 3 à 8",
+    "ligne": 17
+  },
+  "C19421": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gtnhlanth/lang/en_US.lang",
+    "extrait": "gtnhlanth.tt.linac.structure.input_hatch_pos=Top center casing 8th block from front",
+    "fait": "LINAC : Input Hatch en haut au centre, huitième bloc depuis l’avant",
+    "ligne": 18
+  },
+  "C19422": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gtnhlanth/lang/en_US.lang",
+    "extrait": "gtnhlanth.tt.linac.structure.output_hatch_pos=Top center casing 8th block from back",
+    "fait": "LINAC : Output Hatch en haut au centre, huitième bloc depuis l’arrière",
+    "ligne": 19
+  },
+  "C19423": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": ".beginStructureBlock(36, 7, 34, true)",
+    "fait": "Synchrotron : 36 × 7 × 34",
+    "ligne": 517
+  },
+  "C19424": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": ".addCasing(\"1690\", Casings.ShieldedAcceleratorCasing",
+    "fait": "Synchrotron : 1 690 Shielded Accelerator Casings",
+    "ligne": 519
+  },
+  "C19425": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": ".addCasing(\"90\", Casings.SuperconductingCoilBlock",
+    "fait": "Synchrotron : 90 Superconducting Coil Blocks",
+    "ligne": 520
+  },
+  "C19426": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": ".addCasing(\"64\", LanthItemList.NIOBIUM_CAVITY_CASING",
+    "fait": "Synchrotron : 64 Niobium Cavity Casings",
+    "ligne": 521
+  },
+  "C19427": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": ".addCasing(\"28\", LanthItemList.COOLANT_DELIVERY_CASING",
+    "fait": "Synchrotron : 28 Coolant Delivery Casings",
+    "ligne": 522
+  },
+  "C19428": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": "\"gtnhlanth.tt.synch.structure.antenna_casing\"",
+    "fait": "Synchrotron : 4 Antenna Casings",
+    "ligne": 524
+  },
+  "C19429": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.ZPM, 8),",
+    "fait": "LINAC : contrôleur, 8 circuits ZPM, 2 Superconducting Coil Blocks, 2 Electric Pumps LuV",
+    "ligne": 181
+  },
+  "C19430": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": "public static final int CONSUMED_FLUID = 32_000; // Fluid consumed per processed recipe, maybe increase with EU",
+    "fait": "Synchrotron : 32 000 L de coolant par seconde",
+    "ligne": 92
+  },
+  "C19431": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": "public static final int MIN_INPUT_FOCUS = 25; // Inclusive",
+    "fait": "Synchrotron : focus d’entrée minimal de 25",
+    "ligne": 93
+  },
+  "C19432": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": "return (Math.pow(inputParticleEnergy, 1.13 * Math.pow(antennaTier, 4.0 / 9.0)) / 40_000_000)",
+    "fait": "Synchrotron : l’énergie du photon suit une puissance de l’énergie d’entrée et du tier d’antenne",
+    "ligne": 714
+  },
+  "C19433": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": "* (1 - (Math.pow(0.15, (voltage) / ((Math.pow(antennaTier, 2.5) * 30384.0)))));",
+    "fait": "Synchrotron : part de l’énergie obtenue selon les EU/t",
+    "ligne": 715
+  },
+  "C19434": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": "return (float) Math.clamp(Math.pow(1.5, -1.0 / 40.0 * (temperature - 480)), 10, 90);",
+    "fait": "Synchrotron : focus propre selon la température, de 10 à 90",
+    "ligne": 720
+  },
+  "C19435": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": "this.outputFocus = (inputFocus > this.machineFocus) ? ((inputFocus + this.machineFocus) / 2.5f)",
+    "fait": "Synchrotron : focus de sortie",
+    "ligne": 645
+  },
+  "C19436": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": "return (float) (Math.sqrt(mEU) / 1500);",
+    "fait": "Synchrotron : le débit suit la racine carrée des EU/t",
+    "ligne": 703
+  },
+  "C19437": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTESynchrotron.java",
+    "extrait": "this.lEUt = -GTValues.VP[GTUtility.getTier(this.getAverageInputVoltage())] * this.getMaxInputAmps();",
+    "fait": "Synchrotron : consommation, tous les ampères des hatches",
+    "ligne": 631
+  },
+  "C19438": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gtnhlanth/lang/en_US.lang",
+    "extrait": "gtnhlanth.tt.synch.structure.beam_input_pos=Left of controller",
+    "fait": "Synchrotron : entrée du faisceau à gauche du contrôleur",
+    "ligne": 25
+  },
+  "C19439": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gtnhlanth/lang/en_US.lang",
+    "extrait": "gtnhlanth.tt.synch.structure.beam_output_pos=Right and back of controller",
+    "fait": "Synchrotron : sortie du faisceau à droite et à l’arrière",
+    "ligne": 26
+  },
+  "C19440": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTETargetChamber.java",
+    "extrait": ".addCasing(\"34\", LanthItemList.SHIELDED_ACCELERATOR_GLASS.getLocalizedName(), false)",
+    "fait": "Target Chamber : 34 Shielded Accelerator Glass",
+    "ligne": 248
+  },
+  "C19441": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTETargetChamber.java",
+    "extrait": ".addCasing(\"27-29\", Casings.GrateMachineCasing.getLocalizedName(), false)",
+    "fait": "Target Chamber : 27 à 29 Grate Machine Casings",
+    "ligne": 249
+  },
+  "C19442": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTETargetChamber.java",
+    "extrait": ".addCasing(\"28\", Casings.ShieldedAcceleratorCasing.getLocalizedName(), false)",
+    "fait": "Target Chamber : 28 Shielded Accelerator Casings",
+    "ligne": 250
+  },
+  "C19443": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTETargetChamber.java",
+    "extrait": ".addCasing(\"4\", LanthItemList.TARGET_RECEPTACLE_CASING.getLocalizedName(), false)",
+    "fait": "Target Chamber : 4 Target Receptacles",
+    "ligne": 252
+  },
+  "C19444": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTETargetChamber.java",
+    "extrait": ".addCasing(\"4\", LanthItemList.FOCUS_MANIPULATION_CASING.getLocalizedName(), false)",
+    "fait": "Target Chamber : 4 Focus Manipulators",
+    "ligne": 253
+  },
+  "C19445": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTETargetChamber.java",
+    "extrait": ".addInputBus(\"2\", StatCollector.translateToLocal(\"gtnhlanth.tt.tc.structure.input_bus_pos\"), 2, 3)",
+    "fait": "Target Chamber : 2 Input Buses",
+    "ligne": 259
+  },
+  "C19446": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTETargetChamber.java",
+    "extrait": "if (stack != null && stack.getItem() instanceof ItemPhotolithographicMask) {",
+    "fait": "Target Chamber : un masque dans le bus des wafers bloque la recette",
+    "ligne": 303
+  },
+  "C19447": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTETargetChamber.java",
+    "extrait": "if (inputRate < this.lastTCRecipeRate) return;",
+    "fait": "Target Chamber : un faisceau hors plage met la recette en pause",
+    "ligne": 152
+  },
+  "C19448": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTETargetChamber.java",
+    "extrait": "return (float) particleAmount / particleRate * 5 * TickTime.SECOND;",
+    "fait": "Target Chamber : durée = quantité ÷ débit × 5 s",
+    "ligne": 420
+  },
+  "C19449": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/MTETargetChamber.java",
+    "extrait": "aware.startRecipeProcessing();",
+    "fait": "Target Chamber : les Stocking Input Buses (ME) sont pris en charge",
+    "ligne": 505
+  },
+  "C19450": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/hatch/MTEHatchOutputBeamline.java",
+    "extrait": "for (int distance = 1; distance <= 129; distance++) { // 128 pipes max",
+    "fait": "Beam Pipe : 128 au plus",
+    "ligne": 82
+  },
+  "C19451": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gtnhlanth/lang/en_US.lang",
+    "extrait": "beamline.pipe.desc.1=Beams cannot cross or bend",
+    "fait": "Beam Pipe : ni croisement ni virage",
+    "ligne": 158
+  },
+  "C19452": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/recipe/beamline/BeamlineRecipeLoader.java",
+    "extrait": ".itemInputs(WerkstoffMaterialPool.LanthanumHexaboride.get(OrePrefixes.stickLong, 1))",
+    "fait": "LaB6 : la recette de Source Chamber prend une barre longue",
+    "ligne": 82
+  },
+  "C19453": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/recipe/beamline/BeamlineRecipeLoader.java",
+    "extrait": ".rate(60)",
+    "fait": "LaB6 : débit 60",
+    "ligne": 87
+  },
+  "C19454": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/recipe/beamline/BeamlineRecipeLoader.java",
+    "extrait": ".energy(5000, 0.3f)",
+    "fait": "LaB6 : 5 000 keV au plus, rapport 0,3",
+    "ligne": 88
+  },
+  "C19455": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/recipe/beamline/BeamlineRecipeLoader.java",
+    "extrait": ".focus(99)",
+    "fait": "LaB6 : focus 99",
+    "ligne": 89
+  },
+  "C19456": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/recipe/beamline/BeamlineRecipeLoader.java",
+    "extrait": ".duration(20)",
+    "fait": "Source Chamber : une recette dure 1 s",
+    "ligne": 77
+  },
+  "C19457": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": ".itemOutputs(WerkstoffMaterialPool.LanthanumHexaboride.get(OrePrefixes.gemFlawless))",
+    "fait": "LaB6 : autoclave, tension IV, 1 Lanthanum Oxide et 8 000 L de Boron Trichloride pour une gemme",
+    "ligne": 1172
+  },
+  "C19458": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LatheRecipes.java",
+    "extrait": "WerkstoffMaterialPool.LanthanumHexaboride.get(OrePrefixes.stickLong, 1),",
+    "fait": "LaB6 : au tour, une gemme donne une barre longue et une poussière",
+    "ligne": 34
+  },
+  "C19459": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/recipe/beamline/BeamlineRecipeLoader.java",
+    "extrait": "(int) GTUtility.powInt(2, index + 2) * mask.getMaxUses(),",
+    "fait": "Wafers : 2^(rang + 2) produits par wafer",
+    "ligne": 204
+  },
+  "C19460": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/recipe/beamline/BeamlineRecipeLoader.java",
+    "extrait": "mask.getBaselineAmount() * Math.sqrt(GTUtility.powInt(2, index - 1))",
+    "fait": "Wafers : quantité de photons par recette",
+    "ligne": 214
+  },
+  "C19461": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "CBLANK(\"cblank\", \"Crystal\", 0, \"X-RAY\"",
+    "fait": "Masque Crystal vierge : même famille X-RAY que le T3",
+    "ligne": 23
+  },
+  "C19462": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/recipe/beamline/BeamlineRecipeLoader.java",
+    "extrait": ".itemOutputs(GTUtility.copyAmountUnsafe(4 * mask.getMaxUses(), mask.getProducedItem()))",
+    "fait": "Cristaux : 4 produits par utilisation du masque",
+    "ligne": 235
+  },
+  "C19463": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/recipe/beamline/BeamlineRecipeLoader.java",
+    "extrait": ".eut(TierEU.RECIPE_LuV)",
+    "fait": "Cristaux : tension LuV au moins",
+    "ligne": 245
+  },
+  "C19464": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/tileentity/recipe/beamline/BeamlineRecipeLoader.java",
+    "extrait": "GTUtility.copyAmountUnsafe(64 * MaskList.ACC.getMaxUses(), ItemList.Circuit_Chip_CrystalSoC2.get(1)))",
+    "fait": "LuAG : 64 Advanced Crystal SoC par gemme",
+    "ligne": 282
+  },
+  "C19465": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "NPIC(\"npic\"",
+    "fait": "Masque NPIC : 70 wafers, 1 à 4 keV, focus 50, quantité 4",
+    "ligne": 78
+  },
+  "C19466": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "PPIC(\"ppic\"",
+    "fait": "Masque PPIC : 50 wafers, 1,5 à 10 keV, focus 50",
+    "ligne": 85
+  },
+  "C19467": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "QPIC(\"qpic\"",
+    "fait": "Masque QPIC : 50 wafers, 3,2 à 9 keV, focus 50",
+    "ligne": 89
+  },
+  "C19468": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "FPIC(\"fpic\"",
+    "fait": "Masque FPIC : 50 wafers, 6 à 14 keV, focus 50",
+    "ligne": 97
+  },
+  "C19469": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "HPIC(\"hpic\"",
+    "fait": "Masque HPIC : 80 wafers, 100 à 200 eV, focus 50",
+    "ligne": 56
+  },
+  "C19470": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "UHPIC(\"uhpic\"",
+    "fait": "Masque UHPIC : 60 wafers, 190 à 400 eV, focus 50",
+    "ligne": 68
+  },
+  "C19471": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "ASOC(\"asoc\"",
+    "fait": "Masque ASoC : 120 wafers, 100 à 200 eV, focus 50",
+    "ligne": 48
+  },
+  "C19472": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "RAM(\"ram\"",
+    "fait": "Masque RAM : 200 wafers, 2 à 4 eV, focus 40",
+    "ligne": 28
+  },
+  "C19473": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "NOR(\"nor\"",
+    "fait": "Masque NOR : 100 wafers, 8 à 10 eV, focus 40",
+    "ligne": 35
+  },
+  "C19474": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.plateDense, Materials.Gold, 6))",
+    "fait": "Electrode Casing : 6 plaques denses d’or, assembleur IV",
+    "ligne": 261
+  },
+  "C19475": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "LCC(\"lcc\"",
+    "fait": "Masque Living Crystal Chip : 5 à 12 keV, focus 60",
+    "ligne": 111
+  },
+  "C19476": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/common/item/MaskList.java",
+    "extrait": "ACC(\"acc\"",
+    "fait": "Masque Advanced Crystal Chip : 3 à 9 keV, focus 55",
+    "ligne": 109
+  },
+  "C19477": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Wafer_NPIC.get(1))",
+    "fait": "Laser : 1 wafer NPIC par wafer d’Europium, 90 s, LuV",
+    "ligne": 331
+  },
+  "C19478": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/LaserEngraverRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Wafer_QPIC.get(1))",
+    "fait": "Laser : 1 wafer QPIC par wafer d’Americium, 120 s, UV",
+    "ligne": 136
+  },
+  "C19479": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Wafer_PPIC.get(1L))",
+    "fait": "Réacteur chimique : NPIC en PPIC",
+    "ligne": 257
+  },
+  "C19480": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/ChemicalReactorRecipes.java",
+    "extrait": ".itemOutputs(ItemList.Circuit_Wafer_FPIC.get(1L))",
+    "fait": "Réacteur chimique : QPIC en FPIC, UHV",
+    "ligne": 261
+  },
+  "C19481": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/AssemblyLine.java",
+    "extrait": "LanthItemList.TARGET_CHAMBER,",
+    "fait": "Le contrôleur du Beam Crafter prend une Target Chamber",
+    "ligne": 178
+  },
+  "C19482": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/tectech/loader/recipe/ResearchStationAssemblyLine.java",
+    "extrait": "ItemList.Electromagnet_Samarium.get(1), ItemList.CMSCasing.get(8) },",
+    "fait": "Le Large Hadron Collider prend 8 CMS Casings",
+    "ligne": 2204
+  },
+  "C19483": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/beamcrafter/BeamCrafterRecipes.java",
+    "extrait": ".itemOutputs(ItemList.CMSCasing.get(4))",
+    "fait": "Les CMS Casings sortent du Beam Crafter",
+    "ligne": 103
+  },
+  "C19484": {
+    "depot": "coremod",
+    "fichier": "src/main/java/com/dreammaster/gthandler/recipes/AssemblingLineRecipes.java",
+    "extrait": "ItemList.StableBaryonContainmentUnit.get(1),",
+    "fait": "Le bloc Quark Containment de l’eau de grade 8 se recherche avec un Stable Baryon Containment Unit",
+    "ligne": 1414
+  },
+  "C19485": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/loaders/postload/recipes/beamcrafter/BeamCrafterRecipes.java",
+    "extrait": ".itemOutputs(ItemList.StableBaryonContainmentUnit.get(1))",
+    "fait": "Le Stable Baryon Containment Unit sort du Beam Crafter",
+    "ligne": 298
+  },
+  "C19486": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.ZPM, 4),",
+    "fait": "Source Chamber : contrôleur, 4 circuits ZPM, assembleur ZPM",
+    "ligne": 164
+  },
+  "C19487": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.UV, 2),",
+    "fait": "Target Chamber : contrôleur, 2 circuits UV",
+    "ligne": 199
+  },
+  "C19488": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": "GTOreDictUnificator.get(OrePrefixes.circuit, Materials.UV, 8),",
+    "fait": "Synchrotron : contrôleur, 8 circuits UV",
+    "ligne": 216
+  },
+  "C19489": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": "WerkstoffMaterialPool.MuMetal.get(OrePrefixes.plateDense, 6))",
+    "fait": "Shielded Accelerator Casing : 6 plaques denses de Mu-metal",
+    "ligne": 248
+  },
+  "C19490": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": ".itemOutputs(WerkstoffMaterialPool.MuMetal.get(OrePrefixes.ingot, 11))",
+    "fait": "Mu-metal : 11 lingots par recette d’EBF, 4 500 K, EV",
+    "ligne": 238
+  },
+  "C19491": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": "ItemList.Electric_Pump_LuV.get(3L),",
+    "fait": "Coolant Delivery Casing : 3 Electric Pumps LuV et 3 Capillary Exchanges, Assembly Line LuV",
+    "ligne": 278
+  },
+  "C19492": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": "ItemList.Electric_Pump_LuV.get(1),",
+    "fait": "Capillary Exchange : 1 Electric Pump LuV",
+    "ligne": 437
+  },
+  "C19493": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": "new Object[] { OrePrefixes.circuit.get(Materials.UV), 4 },",
+    "fait": "Antenna Casing T2 : 4 circuits UV, 6 Emitters ZPM",
+    "ligne": 340
+  },
+  "C19494": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": ".itemOutputs(new ItemStack(LanthItemList.maskMap.get(MaskList.BLANK1)))",
+    "fait": "Masque T1 vierge : autoclave LuV, salle blanche, 1 000 L d’Oxygen",
+    "ligne": 589
+  },
+  "C19495": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": ".itemOutputs(new ItemStack(LanthItemList.maskMap.get(MaskList.BLANK2)))",
+    "fait": "Masque T2 vierge : EBF ZPM, 2 Lithium Chloride et 4 Potassium Hydroxide",
+    "ligne": 661
+  },
+  "C19496": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": ".itemOutputs(new ItemStack(LanthItemList.maskMap.get(MaskList.BLANK3)))",
+    "fait": "Masque T3 vierge : EBF ZPM, 3 600 K",
+    "ligne": 675
+  },
+  "C19497": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/api/util/GTRecipeConstants.java",
+    "extrait": "Materials.Grade1PurifiedWater.getFluid(32000L)",
+    "fait": "Gravure d’un masque : 32 000 L d’eau purifiée",
+    "ligne": 506
+  },
+  "C19498": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/util/Util.java",
+    "extrait": "fluidTemperature = 60; // Default temp of 300 is unreasonable",
+    "fait": "IC2 Coolant : compté à 60 K",
+    "ligne": 61
+  },
+  "C19499": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gtnhlanth/loader/RecipeLoader.java",
+    "extrait": ".fluidInputs(WerkstoffMaterialPool.HotSuperCoolant.getFluidOrGas(1_000))",
+    "fait": "Hot Super Coolant : 1 000 L refroidis en 10 s au Vacuum Freezer, EV",
+    "ligne": 3298
+  },
+  "Q19400": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/NoMoreICEngravin-isBmh7T0Sr63O2m5N4pCIQ==.json",
+    "extrait": "resort to means other than mere laser engraving",
+    "fait": "La quête annonce la beamline au ZPM",
+    "ligne": 20
+  },
+  "Q19401": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/HundredsofThousa-Y1kiJC_kRGKkW7h3qOPI8A==.json",
+    "extrait": "A Linear Accelerator (LINAC) can be used to boost the energy of your beam",
+    "fait": "Rôle du LINAC",
+    "ligne": 20
+  },
+  "Q19402": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/SynchrotronNoRel-QfQHCy0PRn-rABmKuvwQfw==.json",
+    "extrait": "Yes, you need all four energy hatches.",
+    "fait": "Synchrotron : les quatre Energy Hatches sont obligatoires",
+    "ligne": 20
+  },
+  "Q19403": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/CollisionCourse-9Pc7p99ASnybsIbWmmg0LQ==.json",
+    "extrait": "recipe time is entirely determined by the Amount of photons",
+    "fait": "Target Chamber : la durée dépend du débit de photons",
+    "ligne": 20
+  },
+  "Q19404": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/ABeginnersGuidet-NGG2rHQ4T4SInwXT8XTGSg==.json",
+    "extrait": "by using a Tricorder on the controller",
+    "fait": "Le Tricorder montre les faisceaux d’entrée et de sortie",
+    "ligne": 20
+  },
+  "Q19405": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/FemtoPowerICs-m0Xg_WY_ToWE8Mc-8J28vg==.json",
+    "extrait": "Perhaps invest in Beamline to craft these",
+    "fait": "Quête : la beamline est conseillée pour les puces FPIC",
+    "ligne": 20
+  },
+  "Q19406": {
+    "depot": "pack",
+    "fichier": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/NoMoreICEngravin-isBmh7T0Sr63O2m5N4pCIQ==.json",
+    "extrait": "To begin with, you\\u0027ll need a Source Chamber",
+    "fait": "Ordre des quêtes : la Source Chamber d’abord",
+    "ligne": 20
+  }
+}

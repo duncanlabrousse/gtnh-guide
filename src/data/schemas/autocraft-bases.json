@@ -1,22 +1,51 @@
 {
   "cpu-valide": {
     "alt": "Deux Crafting CPU valides : un seul bloc de Crafting Storage relié par un câble, et un pavé plein de 2 × 2 × 2 blocs avec quatre Crafting Storage, trois Co-Processing Units et un Crafting Monitor.",
-    "symboles": { "P": "cpu-stockage", "O": "cpu-coprocesseur", "N": "cpu-moniteur" },
+    "symboles": {
+      "P": "cpu-stockage",
+      "O": "cpu-coprocesseur",
+      "N": "cpu-moniteur"
+    },
     "vues": [
       {
         "titre": "Le plus petit : un Crafting Storage",
-        "etages": [["CSP"]]
+        "etages": [
+          [
+            "CSP"
+          ]
+        ]
       },
       {
         "titre": "Pavé plein de 2 × 2 × 2",
         "etages": [
-          ["CSPP", "..PO"],
-          ["..PO", "..NO"]
+          [
+            "CSPP",
+            "..PO"
+          ],
+          [
+            "..PO",
+            "..NO"
+          ]
         ],
         "etiquettes": [
-          { "x": 1.5, "y": 1.4, "z": 0.5, "texte": "1 canal pour tout le CPU" },
-          { "x": 3.2, "y": 2.5, "z": 0.3, "texte": "Stockage" },
-          { "x": 2.5, "y": 2.4, "z": 2.3, "texte": "Moniteur vers toi" }
+          {
+            "x": 1.5,
+            "y": 1.4,
+            "z": 0.5,
+            "texte": "1 canal pour tout le CPU"
+          },
+          {
+            "x": 3.2,
+            "y": 2.5,
+            "z": 0.3,
+            "texte": "Stockage"
+          },
+          {
+            "x": 2.5,
+            "y": 2.4,
+            "z": 2.3,
+            "texte": "Moniteur vers toi"
+          }
         ]
       }
     ]
@@ -28,12 +57,30 @@
       {
         "titre": "8 Interfaces, 8 Molecular Assemblers, une branche",
         "etages": [
-          ["..IAIA", "..AIAI", "CSSSSS"],
-          ["..AIAI", "..IAIA", "......"]
+          [
+            "..IAIA",
+            "..AIAI",
+            "CSSSSS"
+          ],
+          [
+            "..AIAI",
+            "..IAIA",
+            "......"
+          ]
         ],
         "etiquettes": [
-          { "x": 1.5, "y": 1.4, "z": 2.5, "texte": "Branche : 8 canaux" },
-          { "x": 4, "y": 2.5, "z": 0.3, "texte": "Chaque Interface touche plusieurs Assemblers" }
+          {
+            "x": 1.5,
+            "y": 1.4,
+            "z": 2.5,
+            "texte": "Branche : 8 canaux"
+          },
+          {
+            "x": 4,
+            "y": 2.5,
+            "z": 0.3,
+            "texte": "Chaque Interface touche plusieurs Assemblers"
+          }
         ]
       }
     ]
@@ -102,6 +149,127 @@
             "y": 1.3,
             "z": 2,
             "texte": "Case vide"
+          }
+        ]
+      }
+    ]
+  },
+  "lma-forme": {
+    "alt": "Un cube creux de cinq blocs de côté : arêtes en Robust Tungstensteel Machine Casing, faces en Vibrant Quartz Glass. Le contrôleur est en bas au centre de la face avant, entre les hatches, avec un câble devant lui.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "#": "casing",
+      "g": "verre",
+      "n": "hatch-energie:s",
+      "w": "maintenance:s",
+      "P": "bus-entree:s"
+    },
+    "noms": {
+      "K": "Large Molecular Assembler",
+      "#": "Robust Tungstensteel Machine Casing",
+      "g": "Vibrant Quartz Glass",
+      "P": "Crafting Pattern Provider"
+    },
+    "vues": [
+      {
+        "titre": "Le cube fermé, 5 × 5 × 5",
+        "etages": [
+          [
+            "#####",
+            "#ggg#",
+            "#ggg#",
+            "#ggg#",
+            "nwKP#",
+            "..S..",
+            "..S.."
+          ],
+          [
+            "#ggg#",
+            "g...g",
+            "g...g",
+            "g...g",
+            "#ggg#",
+            ".....",
+            "....."
+          ],
+          [
+            "#ggg#",
+            "g...g",
+            "g...g",
+            "g...g",
+            "#ggg#",
+            ".....",
+            "....."
+          ],
+          [
+            "#ggg#",
+            "g...g",
+            "g...g",
+            "g...g",
+            "#ggg#",
+            ".....",
+            "....."
+          ],
+          [
+            "#####",
+            "#ggg#",
+            "#ggg#",
+            "#ggg#",
+            "#####",
+            ".....",
+            "....."
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 1.6,
+            "z": 6.6,
+            "texte": "Vers le réseau : 1 canal"
+          },
+          {
+            "x": 2.5,
+            "y": 5.5,
+            "z": 2.5,
+            "texte": "Verre au centre des six faces"
+          }
+        ]
+      },
+      {
+        "titre": "La moitié arrière : l’intérieur est vide",
+        "etages": [
+          [
+            "#####",
+            "#ggg#",
+            "#ggg#"
+          ],
+          [
+            "#ggg#",
+            "g...g",
+            "g...g"
+          ],
+          [
+            "#ggg#",
+            "g...g",
+            "g...g"
+          ],
+          [
+            "#ggg#",
+            "g...g",
+            "g...g"
+          ],
+          [
+            "#####",
+            "#ggg#",
+            "#ggg#"
+          ]
+        ],
+        "etiquettes": [
+          {
+            "x": 2.5,
+            "y": 2.5,
+            "z": 2.5,
+            "texte": "27 cases vides"
           }
         ]
       }

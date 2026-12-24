@@ -1,0 +1,42 @@
+{
+  "luv-precise-assembler": {
+    "alt": "Un Precise Assembler de 9 blocs de large, 5 de haut et 5 de profondeur. Le socle et le toit sont en Unit Casings, les parois en verre, les quatre angles en frames de Tungstensteel. Le contrôleur est au milieu de la face avant, en bas, entouré des bus, des hatches et de la maintenance. La Muffler Hatch est au centre du toit.",
+    "symboles": {
+      "C": "casing",
+      "F": "cadre",
+      "G": "verre",
+      "M": "casing",
+      "K": "controleur-multibloc:s",
+      "1": "bus-entree:s",
+      "2": "hatch-entree-fluide:s",
+      "3": "maintenance:s",
+      "4": "bus-sortie:s",
+      "5": "hatch-energie:s",
+      "u": "muffler:h"
+    },
+    "noms": {
+      "C": "Precise Electronic Unit Casing Mk-I",
+      "F": "Tungstensteel Frame Box",
+      "G": "Verre EV ou mieux",
+      "M": "IV Machine Casing",
+      "K": "Precise Auto-Assembler MT-3662"
+    },
+    "vues": [
+      {
+        "titre": "Precise Assembler : 9 × 5 × 5",
+        "etages": [
+          ["CCCCCCCCC", "CMMMMMMMC", "CMMMMMMMC", "CMMMMMMMC", "C123K45CC"],
+          ["F.......F", "CGGGGGGGC", "C.......C", "CGGGGGGGC", "F.......F"],
+          ["F.......F", "CGGGGGGGC", "C.......C", "CGGGGGGGC", "F.......F"],
+          ["F.......F", "CGGGGGGGC", "C.......C", "CGGGGGGGC", "F.......F"],
+          ["CCCCCCCCC", "CCCCCCCCC", "CCCCuCCCC", "CCCCCCCCC", "CCCCCCCCC"]
+        ],
+        "etiquettes": [
+          {"x": 4.5, "y": 5.7, "z": 2.5, "texte": "Muffler"},
+          {"x": 4.5, "y": 0.5, "z": 5.6, "texte": "Contrôleur"},
+          {"x": 4.5, "y": 3, "z": 4.6, "texte": "42 verres"}
+        ]
+      }
+    ]
+  }
+}

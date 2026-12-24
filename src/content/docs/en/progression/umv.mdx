@@ -9,6 +9,7 @@ import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
 import Flux from '../../../../components/Flux.astro';
+import Schema from '../../../../components/Schema.astro';
 
 ## In short
 
@@ -59,7 +60,7 @@ A UMV Field Generator needs 4 **UXV** circuits.<Ref id="C11200" /> The EoH contr
 
 | Item | Where | What to plan for | Source |
 |---|---|---|---|
-| Zepto wafer | Beam Crafter, UIV | Atto wafer, SpaceTime dust, 576 L of Creon, 576 L of Mellion, gravitons and glueballs | <Ref id="C11220 C11221 C11222 C11223 C11224" /> |
+| Zepto wafer | [Beam Crafter](/en/avance/beamline/), UIV | Atto wafer, SpaceTime dust, 576 L of Creon, 576 L of Mellion, gravitons and glueballs | <Ref id="C11220 C11221 C11222 C11223 C11224" /> |
 | Zepto chip | Laser, UMV, cleanroom | 2 chips per wafer, with the gravitational lens | <Ref id="C11225" /> |
 | UXV (Quantum) circuit | NAC, MAX voltage, 400 s base | 1 rack of 2 Pico circuits, 8 Zepto chips, 500 L of Space | <Ref id="C11226 C11227 C11228 C11229 C11230 C11231" /> |
 | MAX (Planck) circuit | NAC, MAX voltage, 600 s base | Yocto chips, Magmatter, Eternity, Universium | <Ref id="C11232 C11233 C11234 C11235 C11236" /> |
@@ -74,12 +75,22 @@ A UMV Field Generator needs 4 **UXV** circuits.<Ref id="C11200" /> The EoH contr
 |---|---|---|---|
 | Shirabon | DTPF, 13,500 K: 1,152 L of Metastable Oganesson, 2,304 L of Precious Metal Alloy, 288 L of SpaceTime, 5,000 L of residue → 144 L | Eternal coils required, 1.5 GEU/t | <Ref id="C11240 C11241 C11242 C11243 C11244 C11245 C11246" /> |
 | Hexanite | MK-V fusion: 576 L of redstone plasma and 576 L of molten Ichorium → 576 L of Unformed Hexanite | Redstone plasma needs the Forge of the Gods | <Ref id="C11247 C11248 C11249 Q11210" /> |
-| Boundless Cosmic Solder | Beam Crafter, UMV: 160,000 L of Inactive Cosmic Solder, 2,304 L of SpaceTime, 64 Pseudo Stars, 2 Transcendent Metal nanites → 160,000 L | The nanites only come back 80% of the time | <Ref id="C11250 C11251 C11252 C11253 C11254" /> |
+| Boundless Cosmic Solder | [Beam Crafter](/en/avance/beamline/), UMV: 160,000 L of Inactive Cosmic Solder, 2,304 L of SpaceTime, 64 Pseudo Stars, 2 Transcendent Metal nanites → 160,000 L | The nanites only come back 80% of the time | <Ref id="C11250 C11251 C11252 C11253 C11254" /> |
 | Eternity | Quantum Force Transformer (QFT) | 25% success per attempt, 20,736 L of Universium for the first five. You also need a Temporal Harmony Catalyst | <Ref id="Q11211 Q11212 C17700" /> |
 | MHDCSM | Electric Implosion Compressor, UXV: White Dwarf, Black Dwarf and Universium nanites, 9,216 L of Raw Stellar Plasma → 2,304 L | You use it to coat Eternity parts | <Ref id="C11255 C11256 C11257 C11258 Q11213" /> |
 | Magmatter | Forge of the Gods, Heliofusion Exoticizer module | EE upgrade and a second module | <Ref id="Q11214 Q11215" /> |
 
 *Math: 8 ingots × 144 = 1,152 L; 16 × 144 = 2,304 L; 2 × 144 = 288 L; 4 × 144 = 576 L; 64 × 144 = 9,216 L.*
+
+### The Electric Implosion Compressor
+
+<Schema id="umv-implosion-compressor" legende="The cutaway keeps the back half. Hatches replace Naquadah Reinforced Blocks." />
+
+- **Size**: 15 × 7 × 7.<Ref id="C19560" /> You need at least 230 Naquadah Reinforced Blocks, 36 Robust Tungstensteel Machine Casings and 24 Containment Blocks.<Ref id="C19561 C19562 C19563" /> All hatches replace Naquadah Reinforced Blocks.<Ref id="C19565" />
+- **The 24 Containment Blocks** set the parallels: 1 in Neutronium, 4 in Infinity, 16 in Transcendent Metal, 64 in SpaceTime, 256 in Universium.<Ref id="C19564 C19567" />
+- **Mistake to avoid**: an Energy Hatch that is too weak. The machine only allows one tier of difference with the recipe:<Ref id="C19566" /> MHDCSM, in UXV,<Ref id="C11258" /> therefore needs at least UMV hatches.
+
+### The other materials
 
 - The Temporal Harmony Catalyst is made at UXV voltage: 16 blocks of Shirabon, 1 Universium nanite, 1 Timepiece and 92,160 L of molten Dark Iron.<Ref id="C17701 C17702 C17703 C17704" /> *Math: 10 × 64 × 144 = 92,160 L.* Count that Universium on top of the 20,736 L.<Conseil />
 - Inactive Cosmic Solder comes out of the TPM and needs 25 L of Raw Stellar Plasma per 4,000 L.<Ref id="C11259 C11260" /> So you need a first EoH run.

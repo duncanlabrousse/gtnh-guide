@@ -1,0 +1,115 @@
+{
+  "ev-decay-warehouse": {
+    "alt": "Le Decay Warehouse, un bassin de 5 blocs sur 5 et 3 de haut. Le Super Chest est au centre de l’étage du milieu, entouré de 8 eaux, avec 9 eaux au-dessus. Le contrôleur est au milieu de la face avant.",
+    "symboles": {
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "n": "hatch-energie:n",
+      "i": "bus-entree:o",
+      "o": "bus-sortie:e",
+      "w": "verre",
+      "S": "coffre"
+    },
+    "noms": {
+      "#": "Radiation Proof Machine Casing",
+      "K": "Decay Warehouse (contrôleur)",
+      "w": "Eau",
+      "S": "Super Chest I"
+    },
+    "vues": [
+      {
+        "titre": "Deux premiers étages : le Super Chest au centre",
+        "etages": [
+          [
+            "#####",
+            "#####",
+            "#####",
+            "#####",
+            "#####"
+          ],
+          [
+            "##n##",
+            "#www#",
+            "iwSwo",
+            "#www#",
+            "#mK##"
+          ]
+        ]
+      },
+      {
+        "titre": "La structure complète, ouverte sur le dessus",
+        "etages": [
+          [
+            "#####",
+            "#####",
+            "#####",
+            "#####",
+            "#####"
+          ],
+          [
+            "##n##",
+            "#www#",
+            "iwSwo",
+            "#www#",
+            "#mK##"
+          ],
+          [
+            "#####",
+            "#www#",
+            "#www#",
+            "#www#",
+            "#####"
+          ]
+        ]
+      }
+    ]
+  },
+  "ev-combustion-engine": {
+    "alt": "Une Large Combustion Engine de 8 blocs de long, 3 de haut et 3 de profondeur. Le contrôleur est au milieu de la face avant, à une extrémité, avec la Maintenance Hatch au-dessus. Les 8 Engine Intake Casings occupent le reste de cette face. La Muffler Hatch et trois Input Hatches sont sur le dessus, la Dynamo Hatch à l'autre bout.",
+    "symboles": {
+      "E": "cadre",
+      "B": "casing",
+      "F": "casing",
+      "C": "casing",
+      "D": "casing",
+      "A": "casing",
+      "K": "controleur-multibloc:s",
+      "m": "maintenance:s",
+      "u": "muffler:h",
+      "1": "hatch-entree-fluide:h",
+      "2": "hatch-entree-fluide:h",
+      "3": "hatch-entree-fluide:h",
+      "G": "hatch-energie:e"
+    },
+    "noms": {
+      "E": "PTFE Frame Box",
+      "B": "Stable Titanium Machine Casing",
+      "F": "Stable Titanium Machine Casing",
+      "C": "Engine Intake Casing",
+      "D": "Chemically Inert Machine Casing",
+      "A": "Titanium Gear Box Casing",
+      "K": "Large Combustion Engine",
+      "1": "Input Hatch (carburant)",
+      "2": "Input Hatch (Lubricant)",
+      "3": "Input Hatch (Oxygen)",
+      "G": "Dynamo Hatch"
+    },
+    "vues": [
+      {
+        "titre": "Large Combustion Engine : 8 × 3 × 3",
+        "etages": [
+          ["EDEDDDDE", "DDDDDDDD", "EDEDDDDE"],
+          ["EBEFFFFE", "DBBAAAAG", "EKECCCCE"],
+          ["EuEBBBBE", "EBE123FE", "EmECCCCE"]
+        ],
+        "etiquettes": [
+          {"x": 1.5, "y": 3.7, "z": 0.5, "texte": "Muffler"},
+          {"x": 4.5, "y": 3.7, "z": 1.5, "texte": "3 entrées"},
+          {"x": 8.4, "y": 1.5, "z": 1.5, "texte": "Dynamo"},
+          {"x": 4.5, "y": 1, "z": 3.4, "texte": "Garde 4 × 2 blocs d’air"}
+        ],
+        "angle": [0.6, 0.6]
+      }
+    ]
+  }
+}

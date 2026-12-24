@@ -1,0 +1,70 @@
+{
+  "uhv-chemical-plant": {
+    "alt": "Une Chemical Plant de 7 blocs de côté. Le toit, le bord du sol et les quatre angles sont en Rugged Botmium Machine Casings. Le contrôleur est en bas de la face avant, avec la Catalyst Housing, l'Input Bus, la maintenance et l'Output Hatch. Trois Input Hatches sont à gauche, deux Energy Hatches à droite. La coupe montre les bobines et les Pipe Casings du centre.",
+    "symboles": {
+      "C": "casing",
+      "M": "casing",
+      "H": "coil",
+      "P": "casing",
+      "K": "controleur-multibloc:s",
+      "c": "bus-entree:s",
+      "i": "bus-entree:s",
+      "m": "maintenance:s",
+      "o": "hatch-sortie-fluide:s",
+      "1": "hatch-entree-fluide:o",
+      "2": "hatch-entree-fluide:o",
+      "3": "hatch-entree-fluide:o",
+      "e": "hatch-energie:e",
+      "f": "hatch-energie:e"
+    },
+    "noms": {
+      "C": "Rugged Botmium Machine Casing",
+      "M": "UHV Machine Casing",
+      "H": "Awakened Draconium Coil Block",
+      "P": "Neutronium Pipe Casing",
+      "K": "ExxonMobil Chemical Plant",
+      "c": "Catalyst Housing",
+      "1": "Input Hatch (plasma d’étain)",
+      "2": "Input Hatch (plasma de bismuth)",
+      "3": "Input Hatch (Gelid Cryotheum)",
+      "e": "UHV Energy Hatch",
+      "f": "UHV Energy Hatch"
+    },
+    "vues": [
+      {
+        "titre": "Chemical Plant pour la soudure : 7 × 7 × 7",
+        "etages": [
+          ["CCCCCCC", "CMMMMMC", "3MMMMMf", "2MMMMMC", "1MMMMMe", "CMMMMMC", "CciKmoC"],
+          ["C.....C", ".MMMMM.", ".MHHHM.", ".MHHHM.", ".MHHHM.", ".MMMMM.", "C.....C"],
+          ["C.....C", ".......", "..PPP..", "..PPP..", "..PPP..", ".......", "C.....C"],
+          ["C.....C", ".......", "..HHH..", "..HHH..", "..HHH..", ".......", "C.....C"],
+          ["C.....C", ".......", "..PPP..", "..PPP..", "..PPP..", ".......", "C.....C"],
+          ["C.....C", ".MMMMM.", ".MHHHM.", ".MHHHM.", ".MHHHM.", ".MMMMM.", "C.....C"],
+          ["CCCCCCC", "CCCCCCC", "CCCCCCC", "CCCCCCC", "CCCCCCC", "CCCCCCC", "CCCCCCC"]
+        ],
+        "etiquettes": [
+          {"x": -0.4, "y": 1.4, "z": 3.5, "texte": "3 fluides"},
+          {"x": 1.5, "y": 1.6, "z": 7.4, "texte": "Catalyseur"}
+        ]
+      },
+      {
+        "titre": "Coupe au milieu : bobines et Pipe Casings",
+        "etages": [
+          ["CCCCCCC", "CMMMMMC", "3MMMMMf", "2MMMMMC"],
+          ["C.....C", ".MMMMM.", ".MHHHM.", ".MHHHM."],
+          ["C.....C", ".......", "..PPP..", "..PPP.."],
+          ["C.....C", ".......", "..HHH..", "..HHH.."],
+          ["C.....C", ".......", "..PPP..", "..PPP.."],
+          ["C.....C", ".MMMMM.", ".MHHHM.", ".MHHHM."],
+          ["CCCCCCC", "CCCCCCC", "CCCCCCC", "CCCCCCC"]
+        ],
+        "etiquettes": [
+          {"x": 3.5, "y": 3.5, "z": 4.4, "texte": "Bobines"},
+          {"x": 3.5, "y": 2.5, "z": 4.4, "texte": "Pipe Casings"},
+          {"x": 3.5, "y": 4.5, "z": 4.4, "texte": "Pipe Casings"}
+        ],
+        "angle": [-0.3, 0.35]
+      }
+    ]
+  }
+}

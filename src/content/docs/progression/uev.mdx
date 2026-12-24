@@ -9,6 +9,7 @@ import Conseil from '../../../components/Conseil.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
 import Flux from '../../../components/Flux.astro';
+import Schema from '../../../components/Schema.astro';
 
 ## En bref
 
@@ -142,6 +143,13 @@ Le **NAC** (Nanochip Assembly Complex) fabrique les circuits à grande vitesse, 
 | Contrôleur | 8 circuits UEV, 36 864 L de living solder, tension UIV | <Ref id="C10885 C10886 C10887 C10888" /> |
 | Assembly Matrix | Un Space Assembler MK-I, une Advanced Assembly Line, 4 casings de CoAL UEV | <Ref id="C10889 C10890 C10891" /> |
 | Optical Organizer | Une Purification Plant et 4 circuits UEV | <Ref id="C10892 C10894" /> |
+
+<Schema id="uev-assembly-matrix" legende="Le module sur sa base. VCI et VCO : Vacuum Conveyor Input et Output, les entrées et sorties propres au NAC." />
+
+- **Taille de la matrice** : 7 × 7 × 7, base comprise.<Ref id="C19540" /> Toutes les hatches vont sur les Nanochip Mesh Interface Casings du bord de la base.<Ref id="C19544" />
+- **Ses 20 casings de CoAL** (Component Assembly Line) fixent le tier maximal des recettes.<Ref id="C19541 C19542" /> Les circuits optiques en demandent de tier UHV.<Ref id="C19543" />
+- **Prévois quatre Input Hatches** : l'Optical Assembly prend de la living solder, du plasma de Radon, du Super Coolant et de l'Oganesson.<Ref id="C19547" />
+- **Erreurs à éviter** : chercher une place pour l'Energy Hatch, car le courant vient de la salle de contrôle du NAC.<Ref id="C19545" /> Et relier deux entrées à la même sortie : un Vacuum Conveyor ne relie qu'une sortie à une entrée.<Ref id="C19546" />
 
 Le livre conseille le NAC avant l'optique.<Ref id="Q10818" /> Mais la 2.9.3 a annulé la hausse de prix des circuits optiques.<Ref id="W10800" />
 Mon avis : fais tes premiers Optical Mainframe à la main, puis construis le NAC pour les 36 du contrôleur de la DTPF.<Conseil />

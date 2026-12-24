@@ -117,7 +117,7 @@ In the single block Chemical Reactor: 1 Ethylene cell and 2,000 L of Chlorine, c
 - **Chloroform**: 1 Methane cell, 2 empty cells and 6,000 L of Chlorine give 1,000 L, and 3 Hydrochloric Acid cells. 4 s, LV.<Ref id="C7111 C7112 C7113" />
 - **Tetrafluoroethylene**: 2 Chloroform cells, 4 empty cells and 4,000 L of Hydrofluoric Acid give 1,000 L, and 6 Hydrochloric Acid cells. 24 s, MV.<Ref id="C7114 C7115 C7116" />
 
-**Fluorine**: the quest names cryolite as the best source before the Moon, then Bastnasite.<Ref id="Q7002" /> Electrolysis quantities: check in NEI.
+**Fluorine**: the quest names cryolite as the best source before the Moon, then Bastnasite.<Ref id="Q7002" /> In the Electrolyzer, 10 Cryolite Dust give 6,000 L of Fluorine in 5 s, HV recipe, plus 3 Sodium Dust and 1 Aluminium Dust.<Ref id="C19219 C19220" />
 
 ## Epoxid
 
@@ -149,6 +149,50 @@ The last recipe skips Bisphenol A. In the Chemical Reactor, it is still mandator
 3. **Vulcanisation**: 9 dusts and 1 Sulfur Dust give 1,296 L, in 30 s, LV.<Ref id="C7162 C7163 C7164" />
 
 **Which one first?** Silicone: cheaper per cable, and it reuses the chlorine and Methane from PTFE. <Conseil /> The quest book advises having both, and only considers the improved rubber mandatory at the start of IV.<Ref id="Q7009 Q7013" />
+
+## Advanced Glue and Graphene
+
+The IV motor needs Graphene: prepare it at the end of EV.<Ref id="Q4012" /> It is peeled off graphite with a strong adhesive, Advanced Glue.<Ref id="Q19200" />
+
+<Flux id="flux-graphene" legende="Quantities for one mix of Advanced Glue, or 5,000 L. The Oxygen is not drawn." />
+
+| Step | Inputs | Outputs | Machine, circuit | Time, tier |
+|---|---|---|---|---|
+| Acetic Acid | 1,000 L of Ethylene, 2,000 L of Oxygen | 1,000 L | LCR, 8 | 5 s, LV<Ref id="C19207 C19208 C7028" /> |
+| Vinyl Acetate | 1,000 L of Ethylene, 1,000 L of Acetic Acid, 1,000 L of Oxygen | 1,000 L, 1,000 L of Water | LCR, 4 | 9 s, LV<Ref id="C19209" /> |
+| Polyvinyl Acetate | 144 L of Vinyl Acetate, 1,000 L of Oxygen | 216 L | LCR, 1 | 8 s, LV<Ref id="C19210 C7019 C7020 C7021" /> |
+| Methanol | 1 Carbon Dust, 4,000 L of Hydrogen, 1,000 L of Oxygen | 1,000 L | LCR, 23 | 16 s, 96 EU/t<Ref id="C19211 C19212" /> |
+| Methyl Acetate | 1,000 L of Acetic Acid, 1,000 L of Methanol | 1,000 L | LCR, 2 | 12 s, LV<Ref id="C19213 C19214" /> |
+| Advanced Glue | 2,000 L of Polyvinyl Acetate, 3 Methyl Acetate cells | 5,000 L, 3 empty cells | Mixer | 5 s, ULV<Ref id="C19204 C19206" /> |
+| Graphene | 64 Graphite Dust, 32 Phosphorus doped Wafers, 500 L of Advanced Glue | 64 Graphene Dust | EV Assembler, 1 | 160 s, EV<Ref id="C19200 C19201 C19202 C19203" /> |
+
+- **Graphite**: it is the main ore of the Diamond vein, in the Overworld, between Y 5 and 20.<Ref id="C19217" /> Macerate it.
+- **Wafers**: a phosphorus boule gives 32.<Ref id="C7318" /> Take them raw, without engraving. See [Circuits and cleanroom](/en/lignes/circuits-et-cleanroom/).
+- **Acetone or Methyl Acetate?** The Mixer accepts both, in the same quantity.<Ref id="C19204 C19205" /> In the LCR, circuit 3, 2,000 L of Acetic Acid give 1,000 L of Acetone in 20 s, HV, with a Quicklime Dust that is not consumed.<Ref id="C19215 C19216" /> It is simpler, but costs twice as much acid: 6,000 L instead of 3,000 L per mix. Keep the Acetone from the Phenol recipe for Epoxid. <Conseil />
+
+**For 2 stacks of Graphene**, you need two recipes:
+
+| To supply | Quantity |
+|---|---|
+| Graphite Dust | 128 |
+| Phosphorus doped Wafer | 64, or 2 boules |
+| Advanced Glue | 1,000 L |
+| EV Assembler | 320 s |
+
+*Math: 128 ÷ 64 = 2 recipes; 2 × 32 wafers, 2 × 500 L and 2 × 160 s.*
+
+**A single mix is more than enough.** It yields 5,000 L of glue, enough to make 640 Graphene Dust. *Math: 5,000 ÷ 500 = 10 recipes of 64.* For this mix, prepare:
+
+| Material | Quantity | Math |
+|---|---|---|
+| Ethylene | 7,000 L | 5,000 for the acid, 2,000 for the Vinyl Acetate |
+| Oxygen | 25,000 L | 10,000 + 2,000 + 10,000 + 3,000 |
+| Hydrogen | 12,000 L | 3 × 4,000 |
+| Carbon Dust | 3 | 1 per 1,000 L of Methanol |
+
+*Math: 2,000 L of Polyvinyl Acetate ÷ 216 = 10 polymerisations, or 1,440 L of Vinyl Acetate, so 2 batches. The acid: 2,000 L for these batches and 3,000 L for the Methyl Acetate.*
+
+A single LCR does all the chemistry, one step after another: change its circuit in between. Do not make it a permanent line in EV. <Conseil /> In IV, another recipe takes 8 Naquadah doped Wafers and 250 L of glue for the same quantity, in 40 s.<Ref id="C19218" />
 
 ## Preview: PPS and PBI
 

@@ -14,7 +14,7 @@ import Sources from '../../../components/Sources.astro';
 ## En bref
 
 - **À quoi ça sert** : amener ton réseau AE2 dans une autre salle, une autre base ou une autre dimension.
-- **Tier conseillé** : le sans-fil dès qu'un mur te gêne, le Quantum Bridge quand tu changes de dimension. Tiers des recettes : à vérifier dans NEI.
+- **Tier conseillé** : le sans-fil dès qu'un mur te gêne, le Quantum Bridge quand tu changes de dimension. Le Wireless Connector et les deux blocs du Quantum Bridge se font à l'Assembler HV.<Ref id="C19353 C19351 C19352" /> Le Wireless Hub demande un Assembler IV et un Emitter LuV.<Ref id="C19350" />
 - **Prérequis** : un réseau avec contrôleur, et de l'énergie en réserve. Voir [Contrôleur et câblage](/ae2/controleur-et-cablage/).
 - **À retenir** : même dimension → Wireless Connector. Autre dimension → Quantum Bridge. Dans les deux cas, 32 canaux par liaison.
 
@@ -89,7 +89,15 @@ Garde donc les deux bouts chargés :<Ref id="G1102" />
 - une **Personal Anchor** charge ses chunks tant que tu es connecté ;<Ref id="Q1115" />
 - une **World Anchor** les charge en permanence, mais elle est désactivée sur les serveurs officiels.<Ref id="Q1113 Q1114" />
 
-Les règles de chunkloading varient d'un serveur à l'autre : à vérifier sur le tien. Durée et carburant des ancres : à vérifier dans NEI.
+Les règles de chunkloading varient d'un serveur à l'autre : à vérifier sur le tien.
+
+| Carburant | Personal Anchor | World Anchor |
+|---|---|---|
+| Ender Pearl | 4 h | refusée |
+| Chunkloader Coin Tier I | 48 h | 12 h |
+| Chunkloader Coin Tier V | 768 h | 192 h |
+
+*Durées réglées par le pack.*<Ref id="C19354 C19355" /> Elles sont approximatives : le nombre de chunks et les TPS les font varier.
 
 ## Un contrôleur ou deux
 

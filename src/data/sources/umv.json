@@ -1748,5 +1748,61 @@
     "extrait": "By incorporating Black Dwarf Matter into their structure, Refined Components",
     "fait": "Les composants Refined contiennent de la Black Dwarf Matter",
     "ligne": 20
+  },
+  "C19560": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricImplosionCompressor.java",
+    "extrait": ".beginStructureBlock(15, 7, 7, true)",
+    "fait": "Electric Implosion Compressor : 15 × 7 × 7",
+    "ligne": 140
+  },
+  "C19561": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricImplosionCompressor.java",
+    "extrait": "checkCasingMin(errors, casingAmount, 230);",
+    "fait": "230 Naquadah Reinforced Blocks au minimum",
+    "ligne": 239
+  },
+  "C19562": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricImplosionCompressor.java",
+    "extrait": ".addCasing(\"36\", Casings.RobustTungstenSteelMachineCasing.getLocalizedName(), false)",
+    "fait": "36 Robust Tungstensteel Machine Casings",
+    "ligne": 143
+  },
+  "C19563": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricImplosionCompressor.java",
+    "extrait": ".addCasing(\"24\", StatCollector.translateToLocal(\"gt.mbtt.structure.containment_block\"), true)",
+    "fait": "24 Containment Blocks",
+    "ligne": 144
+  },
+  "C19564": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricImplosionCompressor.java",
+    "extrait": "return (int) GTUtility.powInt(4, Math.max(pistonTier - 1, 0));",
+    "fait": "Parallèles : 1, 4, 16, 64 puis 256 selon le Containment Block",
+    "ligne": 222
+  },
+  "C19565": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricImplosionCompressor.java",
+    "extrait": ".addEnergyHatch(\"1+\", StatCollector.translateToLocal(\"gt.mbtt.structure.any_reinforced_block\"), 1)",
+    "fait": "Les hatches remplacent des Naquadah Reinforced Blocks",
+    "ligne": 148
+  },
+  "C19566": {
+    "depot": "gt5u",
+    "fichier": "src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricImplosionCompressor.java",
+    "extrait": ".addMaxTierSkips(1)",
+    "fait": "Un seul tier d’écart admis entre la hatch et la recette",
+    "ligne": 138
+  },
+  "C19567": {
+    "depot": "gt5u",
+    "fichier": "src/main/resources/assets/gregtech/lang/en_US/tooltip/electric-implosion-compressor.md",
+    "extrait": "{dark_aqua:Universium}: {gold:{var:tier_5_para}}",
+    "fait": "Containment Blocks : Neutronium, Infinity, Transcendent Metal, SpaceTime, Universium",
+    "ligne": 7
   }
 }

@@ -87,3 +87,19 @@
 .flux .choix rect { stroke: #d3a63a; }
 .flux .verrou rect { stroke: #d0605a; stroke-width: 2.2; }
 .flux figcaption { margin-top: .6rem; font-size: .85rem; color: var(--sl-color-gray-2); }
+
+/* Calculateur de machines, listes à cocher */
+.calculateur select { max-width: 60%; padding: .4rem .5rem; border: 1px solid var(--sl-color-gray-4); border-radius: 4px; background: var(--sl-color-bg); color: var(--sl-color-white); font: inherit; }
+.calculateur [hidden] { display: none; }
+.task-list-item { cursor: pointer; }
+.task-list-item > input { width: 1.1rem; height: 1.1rem; margin-inline-end: .4rem; vertical-align: -.15rem; accent-color: var(--sl-color-accent); cursor: pointer; }
+.avancement, .avancements li { display: flex; align-items: center; gap: .75rem; }
+.avancement { margin: 1rem 0; font-size: var(--sl-text-sm); }
+.avancement button { padding: .2rem .6rem; border: 1px solid var(--sl-color-gray-5); border-radius: 4px; background: none; color: var(--sl-color-gray-2); font: inherit; cursor: pointer; }
+.avancement progress, .avancements progress { flex: 1; height: .6rem; accent-color: var(--g-oui); }
+.avancement span, .avancements span { min-width: 3.5rem; text-align: right; font-variant-numeric: tabular-nums; }
+.avancements { list-style: none; margin: 1.25rem 0; padding: 0; font-size: var(--sl-text-sm); }
+.avancements li { padding: .25rem 0; }
+.avancements a { width: 7rem; }
+.avancements a { color: var(--sl-color-accent-high); }
+.sl-markdown-content ul:has(> .task-list-item) { list-style: none; padding-inline-start: 0; }

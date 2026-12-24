@@ -9,6 +9,7 @@ import Conseil from '../../../../components/Conseil.astro';
 import Ref from '../../../../components/Ref.astro';
 import Sources from '../../../../components/Sources.astro';
 import Flux from '../../../../components/Flux.astro';
+import Schema from '../../../../components/Schema.astro';
 
 ## In short
 
@@ -194,8 +195,14 @@ Output: 40,320 L in 13 min 20 s.<Ref id="C10686 C10687" /> *Math: 40,320 ÷ 5,76
 1. **Solid casings**: Rugged Botmium Casings.<Ref id="Q10610 C10689" /> Each one costs 8 Botmium plates and 2 ingots of molten Advanced Nitinol.<Ref id="C10696 C10697 C10698" /> It's made in a Chemical Plant of the previous tier.<Ref id="C10699" />
 2. **Advanced Nitinol**: 2 blocks of Nitinol 60 in the Laser Engraver, with a Quantum Anomaly that isn't consumed.<Ref id="C10700" />
 3. **Machine casings**: 57 blocks,<Ref id="C10693" /> at least of the tier of your best hatch.<Ref id="C10692" /> With UHV Energy Hatches, you therefore need 57 **UHV** casings.
-4. **Pipe casings**: 18 Tungstensteel. **Coils**: 27 Awakened Draconium.<Ref id="C10694 C10695" /> Together, they stop the catalyst from wearing out.<Ref id="Q10611" />
+4. **Pipe casings**: 18 Neutronium Pipe Casings. **Coils**: 27 Awakened Draconium.<Ref id="C10694 C10695" /> Together, they stop the catalyst from wearing out.<Ref id="C19533 C19534" /> The quest mentions Tungstensteel:<Ref id="Q10611" /> it's tier 4, and you need 7.<Ref id="C19534 C19535" />
 5. **Catalyst**: the Infinite Mutation Catalyst takes one Infinity dust and 10 Naquadria for 5 pieces.<Ref id="C10690 C10691" />
+
+<Schema id="uhv-chemical-plant" legende="Buses, hatches and Catalyst Housing replace Rugged Botmium Machine Casings. The cutaway keeps the back half." />
+
+- **Size**: 7 × 7 × 7.<Ref id="C19536" /> Keep at least 70 solid casings, all of the same type.<Ref id="C19530 C19531" />
+- **Only one Catalyst Housing**: with two, the structure doesn't form.<Ref id="C19532" />
+- **Three Input Hatches**: the solder takes two plasmas and Gelid Cryotheum.<Ref id="C10683 C10684 C10685" /> **Two Energy Hatches**: with only one, the machine counts just one amp.<Ref id="C10613" />
 
 *Why not UV hatches: the limit is four times their voltage, that is 4 × 524,288 = 2,097,152 EU/t. The recipe needs 3,842,160.*
 
@@ -207,7 +214,7 @@ These lines mostly serve the next tier. Start them here, because they're slow.<C
 
 1. Go through the culture, the DNA sample, then the Barnardafis Data Orb.<Ref id="Q10632" />
 2. Cross the plasmid with the algae culture: 38.7% success.<Ref id="Q10615" />
-3. Once you have the first Xenoxene, multiply the cultures in the Beam Crafter.<Ref id="Q10616" />
+3. Once you have the first Xenoxene, multiply the cultures in the [Beam Crafter](/en/avance/beamline/).<Ref id="Q10616" />
 
 **Xenoxene**: 16 Antimony Trioxide, 16 Osmium and Oil, in a glass 8 vat.<Ref id="C10710 C10711 C10712" /> The recipe is at UEV voltage, while its quest is in UHV: you need two UHV hatches on the vat.
 
@@ -300,7 +307,7 @@ Set them to be maintained automatically: [Minimum stocks](/en/ae2/stocks-minimum
 |---|---|---|
 | The Chemical Plant doesn't form | Machine casings below the hatch tier | Place 57 UHV casings.<Ref id="C10692 C10693" /> |
 | It forms, but rejects the solder | Only one Energy Hatch, or casings without Botmium | Add a hatch.<Ref id="C10613 C10689" /> |
-| The catalyst wears out | Pipe casings or coils too weak | Tungstensteel and Awakened Draconium.<Ref id="Q10611" /> |
+| The catalyst wears out | Pipe casings or coils too weak | Neutronium and Awakened Draconium.<Ref id="C19533 C19534" /> |
 | The vat reports the wrong radioactivity | Rod from another recipe | One vat per recipe.<Ref id="C10650" /> |
 | The vat produces very little | Input hatch almost empty | Fill it before starting.<Ref id="C10648 C10649" /> |
 | The Biocell line stops | Mutagen full | Drain it to a tank.<Ref id="C10656" /> |

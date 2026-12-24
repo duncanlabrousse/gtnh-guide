@@ -9,6 +9,7 @@ import Conseil from '../../../components/Conseil.astro';
 import Ref from '../../../components/Ref.astro';
 import Sources from '../../../components/Sources.astro';
 import Flux from '../../../components/Flux.astro';
+import Schema from '../../../components/Schema.astro';
 
 ## En bref
 
@@ -194,8 +195,14 @@ Sortie : 40 320 L en 13 min 20 s.<Ref id="C10686 C10687" /> *Calcul : 40 320 ÷ 
 1. **Casings solides** : Rugged Botmium Casings.<Ref id="Q10610 C10689" /> Chacun coûte 8 plaques de Botmium et 2 lingots d'Advanced Nitinol fondu.<Ref id="C10696 C10697 C10698" /> Il se fait dans une Chemical Plant du palier précédent.<Ref id="C10699" />
 2. **Advanced Nitinol** : 2 blocs de Nitinol 60 au Laser Engraver, avec une Quantum Anomaly qui n'est pas consommée.<Ref id="C10700" />
 3. **Machine casings** : 57 blocs,<Ref id="C10693" /> au moins du tier de ta meilleure hatch.<Ref id="C10692" /> Avec des UHV Energy Hatches, il te faut donc 57 casings **UHV**.
-4. **Pipe casings** : 18 Tungstensteel. **Bobines** : 27 Awakened Draconium.<Ref id="C10694 C10695" /> Ensemble, elles empêchent le catalyseur de s'user.<Ref id="Q10611" />
+4. **Pipe casings** : 18 Neutronium Pipe Casings. **Bobines** : 27 Awakened Draconium.<Ref id="C10694 C10695" /> Ensemble, elles empêchent le catalyseur de s'user.<Ref id="C19533 C19534" /> La quête cite le Tungstensteel :<Ref id="Q10611" /> il est au tier 4, il en faut 7.<Ref id="C19534 C19535" />
 5. **Catalyseur** : l'Infinite Mutation Catalyst prend une poussière d'Infinity et 10 Naquadria pour 5 pièces.<Ref id="C10690 C10691" />
+
+<Schema id="uhv-chemical-plant" legende="Bus, hatches et Catalyst Housing remplacent des Rugged Botmium Machine Casings. La coupe garde la moitié arrière." />
+
+- **Taille** : 7 × 7 × 7.<Ref id="C19536" /> Garde au moins 70 casings solides, tous du même type.<Ref id="C19530 C19531" />
+- **Une seule Catalyst Housing** : avec deux, la structure ne se forme pas.<Ref id="C19532" />
+- **Trois Input Hatches** : la soudure prend deux plasmas et du Gelid Cryotheum.<Ref id="C10683 C10684 C10685" /> **Deux Energy Hatches** : avec une seule, la machine ne compte qu'un ampère.<Ref id="C10613" />
 
 *Pourquoi pas des hatches UV : la limite est de quatre fois leur tension, soit 4 × 524 288 = 2 097 152 EU/t. La recette en demande 3 842 160.*
 
@@ -207,7 +214,7 @@ Ces lignes servent surtout au tier suivant. Lance-les ici, car elles sont lentes
 
 1. Passe par la culture, l'échantillon d'ADN, puis le Data Orb de Barnardafis.<Ref id="Q10632" />
 2. Croise le plasmide avec la culture d'algue : 38,7 % de réussite.<Ref id="Q10615" />
-3. Une fois le premier Xenoxene obtenu, multiplie les cultures au Beam Crafter.<Ref id="Q10616" />
+3. Une fois le premier Xenoxene obtenu, multiplie les cultures au [Beam Crafter](/avance/beamline/).<Ref id="Q10616" />
 
 **Le Xenoxene** : 16 Antimony Trioxide, 16 Osmium et de l'Oil, dans une cuve à verre 8.<Ref id="C10710 C10711 C10712" /> La recette est en tension UEV, alors que sa quête est en UHV : il faut deux hatches UHV sur la cuve.
 
@@ -300,7 +307,7 @@ Règle-les en maintien automatique : [Stocks minimum](/ae2/stocks-minimum/).
 |---|---|---|
 | La Chemical Plant ne se forme pas | Machine casings sous le tier des hatches | Pose 57 casings UHV.<Ref id="C10692 C10693" /> |
 | Elle se forme, mais refuse la soudure | Une seule Energy Hatch, ou casings sans Botmium | Ajoute une hatch.<Ref id="C10613 C10689" /> |
-| Le catalyseur s'use | Pipe casings ou bobines trop faibles | Tungstensteel et Awakened Draconium.<Ref id="Q10611" /> |
+| Le catalyseur s'use | Pipe casings ou bobines trop faibles | Neutronium et Awakened Draconium.<Ref id="C19533 C19534" /> |
 | La cuve annonce une mauvaise radioactivité | Barre d'une autre recette | Une cuve par recette.<Ref id="C10650" /> |
 | La cuve produit très peu | Hatch d'entrée presque vide | Remplis-la avant de lancer.<Ref id="C10648 C10649" /> |
 | La ligne de Biocells s'arrête | Mutagen plein | Vide-le vers un tank.<Ref id="C10656" /> |
